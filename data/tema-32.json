@@ -1,0 +1,1324 @@
+{
+ "tema": 32,
+ "titol": "Accidents de mobilitat viària",
+ "font": "Tema-32-MAN.SVVH.000.pdf",
+ "preguntes": [
+  {
+   "id": "t32-o001",
+   "tema": 32,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Indica quin element forma part de la seguretat passiva del vehicle:",
+   "o": [
+    "Direcció assistida.",
+    "ABS.",
+    "Coixí de seguretat (airbag).",
+    "Control de tracció."
+   ],
+   "a": 2,
+   "e": "El manual inclou els airbags dins la seguretat secundària o passiva (minimitzen lesions un cop produït l'accident). L'ABS és seguretat primària o activa.",
+   "p": "9"
+  },
+  {
+   "id": "t32-o002",
+   "tema": 32,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quin dels següents sistemes de seguretat forma part de la seguretat activa del vehicle?",
+   "o": [
+    "El coixí de seguretat (airbag).",
+    "El volant d’absorció d’energia.",
+    "L’ABS.",
+    "El cinturó de seguretat."
+   ],
+   "a": 2,
+   "e": "La seguretat primària o activa preveu l'accident i inclou l'ABS i l'ESP; airbag, cinturó i estructures deformables són seguretat passiva.",
+   "p": "9"
+  },
+  {
+   "id": "t32-o003",
+   "tema": 32,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quan es parla de muntant o pilar B, a l’estructura d’un vehicle turisme de quatre portes, es refereix a:",
+   "o": [
+    "Al que se situa darrere de les portes davanteres i que pot servir com a punt d’ancoratge del cinturó de seguretat.",
+    "Al que es troba a la part posterior de les portes de darrere i que suporta el vidre posterior.",
+    "Un turisme amb 4 portes mai portarà un muntant B.",
+    "Al que es troba davant del conductor i que suporta el vidre davanter."
+   ],
+   "a": 0,
+   "e": "Els muntants es denominen per ordre alfabètic des de la part davantera: l'A suporta el parabrisa, el B és el següent, darrere de les portes davanteres. La majoria de turismes tenen A, B i C.",
+   "p": "6"
+  },
+  {
+   "id": "t32-o004",
+   "tema": 32,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "En un cotxe, el sistema de control dinàmic d’estabilitat evita que es produeixin situacions extremes de subviratge i sobreviratge. Quina de les sigles següents correspon a aquest sistema?",
+   "o": [
+    "ESP.",
+    "ABS.",
+    "ASR.",
+    "HHC."
+   ],
+   "a": 0,
+   "e": "El manual cita el control electrònic d'estabilitat (ESP) com a sistema de seguretat primària o activa; l'ABS és el sistema de frenada antiblocatge.",
+   "p": "9"
+  },
+  {
+   "id": "t32-g001",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual MAN.SVVH.000, quina va ser la mitjana aproximada anual d'accidents amb víctimes a Catalunya en el període 2014–2023?",
+   "o": [
+    "Uns 12.000.",
+    "Uns 18.000.",
+    "Uns 22.000.",
+    "Uns 30.000."
+   ],
+   "a": 2,
+   "e": "El manual indica una mitjana d'uns 22.000 accidents amb víctimes cada any en el període 2014–2023.",
+   "p": "4"
+  },
+  {
+   "id": "t32-g002",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quin va ser l'any amb més accidentalitat del període 2014–2023, superant els 24.000 accidents amb víctimes?",
+   "o": [
+    "2019",
+    "2023",
+    "2014",
+    "2020"
+   ],
+   "a": 0,
+   "e": "L'any amb més accidentalitat va ser el 2019; el 2023 va tancar amb 23.591 accidents, lleugerament per sobre de la mitjana.",
+   "p": "4"
+  },
+  {
+   "id": "t32-g003",
+   "tema": 32,
+   "of": null,
+   "q": "D'acord amb el manual, quants accidents amb víctimes va registrar Catalunya el 2023?",
+   "o": [
+    "22.000",
+    "23.591",
+    "24.150",
+    "21.873"
+   ],
+   "a": 1,
+   "e": "El 2023 va tancar amb 23.591 accidents amb víctimes, una xifra lleugerament superior a la mitjana de la dècada.",
+   "p": "4"
+  },
+  {
+   "id": "t32-g004",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, els accidents de mobilitat que habitualment són més freqüents i solen implicar menys víctimes, però poden presentar situacions complexes d'excarceració, són els accidents amb:",
+   "o": [
+    "Camions.",
+    "Autobusos i autocars.",
+    "Trens.",
+    "Turismes."
+   ],
+   "a": 3,
+   "e": "Els accidents amb turismes són els més freqüents, amb menys víctimes, però amb possibles excarceracions complexes.",
+   "p": "5"
+  },
+  {
+   "id": "t32-g005",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, els muntants o columnes d'un vehicle es denominen:",
+   "o": [
+    "Per ordre alfabètic a partir de la part davantera del vehicle, en sentit de la marxa.",
+    "Per ordre numèric a partir de la part posterior del vehicle.",
+    "Per ordre alfabètic a partir de la part posterior del vehicle, en sentit contrari a la marxa.",
+    "Segons el costat: D per als drets i E per als esquerres."
+   ],
+   "a": 0,
+   "e": "Es denominen per ordre alfabètic des de la part davantera i en sentit de la marxa: A dret, A esquerre, B dret...",
+   "p": "6"
+  },
+  {
+   "id": "t32-g006",
+   "tema": 32,
+   "of": null,
+   "q": "Quins són els elements estructurals horitzontals, longitudinals o transversals, que juntament amb els muntants conformen l'habitacle del vehicle?",
+   "o": [
+    "Les taloneres.",
+    "Els travessers.",
+    "Els parafangs.",
+    "Les safates."
+   ],
+   "a": 1,
+   "e": "Els travessers són elements estructurals horitzontals que, amb els muntants, conformen l'habitacle.",
+   "p": "6"
+  },
+  {
+   "id": "t32-g007",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, en la porta posterior d'un vehicle les frontisses:",
+   "o": [
+    "Treballen verticalment i s'articulen amb el muntant C.",
+    "Treballen verticalment i s'articulen amb el muntant B.",
+    "Treballen horitzontalment i s'articulen amb el travesser transversal posterior del sostre.",
+    "Treballen horitzontalment i s'articulen amb la safata posterior i el travesser inferior del maleter."
+   ],
+   "a": 2,
+   "e": "En les portes laterals les frontisses treballen verticalment amb els muntants; en la posterior, horitzontalment amb el travesser transversal posterior del sostre. La porta posterior sol ser via preferent d'extracció.",
+   "p": "6"
+  },
+  {
+   "id": "t32-g008",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quin tipus de vidre està format per dues capes de vidre unides per una làmina polimèrica i s'utilitza habitualment en parabrises?",
+   "o": [
+    "Vidre temperat.",
+    "Policarbonat.",
+    "Vidre trempat químicament.",
+    "Vidre laminat."
+   ],
+   "a": 3,
+   "e": "El vidre laminat té dues capes amb làmina polimèrica i els fragments queden adherits; el temperat es fragmenta en trossos petits.",
+   "p": "7"
+  },
+  {
+   "id": "t32-g009",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el vidre temperat:",
+   "o": [
+    "En trencar-se es fragmenta en múltiples trossos petits i es fa servir en finestretes i llunes posteriors.",
+    "En trencar-se queda adherit a la làmina intermèdia i es fa servir sobretot en els parabrises dels turismes.",
+    "És un termoplàstic difícil de trencar en cas de rescat.",
+    "No s'utilitza actualment en turismes."
+   ],
+   "a": 0,
+   "e": "El vidre temperat es tracta tèrmicament o químicament i es fragmenta en trossos petits; s'utilitza en finestretes i llunes posteriors.",
+   "p": "7"
+  },
+  {
+   "id": "t32-g010",
+   "tema": 32,
+   "of": null,
+   "q": "Quin material de vidres, segons el manual, és un termoplàstic altament resistent als impactes i difícil de trencar en cas de rescat?",
+   "o": [
+    "El vidre laminat.",
+    "El policarbonat.",
+    "El vidre temperat.",
+    "El metacrilat laminat."
+   ],
+   "a": 1,
+   "e": "El policarbonat és un termoplàstic molt resistent als impactes, amb bones propietats òptiques, i difícil de trencar en un rescat.",
+   "p": "7"
+  },
+  {
+   "id": "t32-g011",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, en els cotxes tipus berlina (sense porta posterior) la safata posterior sol ser:",
+   "o": [
+    "De fibra o plàstic i extraïble.",
+    "De vidre i abatible.",
+    "Metàl·lica i fixa.",
+    "Inexistent."
+   ],
+   "a": 2,
+   "e": "En les berlines la safata sol ser metàl·lica i fixa; en models amb porta posterior sol ser de fibra o plàstic i extraïble.",
+   "p": "7"
+  },
+  {
+   "id": "t32-g012",
+   "tema": 32,
+   "of": null,
+   "q": "Quina de les afirmacions següents és correcta segons el manual?",
+   "o": [
+    "El capó és un element estructural del vehicle.",
+    "Els parafangs són elements estructurals que, juntament amb els muntants, conformen l'habitacle.",
+    "El parabrisa mai es pot considerar part estructural.",
+    "El capó és un element de recobriment del compartiment motor i no és estructural."
+   ],
+   "a": 3,
+   "e": "El capó i els parafangs no són estructurals; en canvi, el parabrisa actualment es pot considerar part estructural.",
+   "p": "7"
+  },
+  {
+   "id": "t32-g013",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, els vehicles bivalents són aquells amb motor de combustió adaptat a treballar amb:",
+   "o": [
+    "Gas natural comprimit (GNC) o gas liquat del petroli (GLP).",
+    "Electricitat i gasolina alhora.",
+    "Hidrogen i oxigen.",
+    "Biodièsel o etanol."
+   ],
+   "a": 0,
+   "e": "Els bivalents són vehicles amb motor de combustió adaptat a GNC o GLP; els híbrids combinen combustió i motor elèctric.",
+   "p": "7"
+  },
+  {
+   "id": "t32-g014",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, els vehicles de pila de combustible d'hidrogen:",
+   "o": [
+    "Cremen hidrogen en un motor de combustió interna en lloc de gasolina o dièsel.",
+    "Generen electricitat a partir d'una reacció química entre hidrogen i oxigen.",
+    "Combinen un motor dièsel i un motor elèctric.",
+    "Utilitzen hidrogen comprimit per moure un motor d'aire."
+   ],
+   "a": 1,
+   "e": "Els vehicles de pila de combustible generen electricitat a partir de la reacció química entre hidrogen i oxigen.",
+   "p": "8"
+  },
+  {
+   "id": "t32-g015",
+   "tema": 32,
+   "of": null,
+   "q": "Com s'anomena el moviment pivotant d'un vehicle a dreta i esquerra sense desplaçament longitudinal?",
+   "o": [
+    "Capcineig.",
+    "Guinyada.",
+    "Balanceig.",
+    "Desplaçament transversal."
+   ],
+   "a": 2,
+   "e": "El balanceig és el moviment pivotant a dreta i esquerra; el capcineig és endavant i endarrere.",
+   "p": "8"
+  },
+  {
+   "id": "t32-g016",
+   "tema": 32,
+   "of": null,
+   "q": "Com s'anomena el moviment d'un vehicle a dreta o esquerra sobre un eix vertical imaginari que passa pel centre del vehicle?",
+   "o": [
+    "Balanceig.",
+    "Capcineig.",
+    "Desplaçament longitudinal.",
+    "Guinyada."
+   ],
+   "a": 3,
+   "e": "La guinyada és el moviment sobre l'eix vertical imaginari pel centre del vehicle.",
+   "p": "9"
+  },
+  {
+   "id": "t32-g017",
+   "tema": 32,
+   "of": null,
+   "q": "El moviment pivotant d'un vehicle endavant i endarrere sense desplaçament longitudinal s'anomena:",
+   "o": [
+    "Capcineig.",
+    "Balanceig.",
+    "Guinyada.",
+    "Bolcada."
+   ],
+   "a": 0,
+   "e": "El capcineig és el moviment pivotant endavant i endarrere sense desplaçament longitudinal.",
+   "p": "8"
+  },
+  {
+   "id": "t32-g018",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, la seguretat del vehicle que actua després de l'accident i inclou sistemes com l'eCall és la:",
+   "o": [
+    "Seguretat primària o activa.",
+    "Seguretat terciària.",
+    "Seguretat secundària o passiva.",
+    "Seguretat preventiva."
+   ],
+   "a": 1,
+   "e": "La seguretat terciària actua després de l'accident i inclou l'eCall, la facilitat d'accés per al rescat o la identificació del vehicle.",
+   "p": "9-10"
+  },
+  {
+   "id": "t32-g019",
+   "tema": 32,
+   "of": null,
+   "q": "Quin dels elements següents forma part de la seguretat secundària o passiva, segons el manual?",
+   "o": [
+    "Els sensors de fatiga.",
+    "El sistema eCall.",
+    "Els reposacaps.",
+    "Els llums automàtics."
+   ],
+   "a": 2,
+   "e": "Reposacaps, cinturons, airbags, estructures deformables i seients infantils són seguretat passiva. Sensors de fatiga i llums automàtics són activa; l'eCall és terciària.",
+   "p": "9"
+  },
+  {
+   "id": "t32-g020",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quina és la diferència operativa entre autocars i autobusos?",
+   "o": [
+    "Els autobusos fan trajectes mitjans o llargs i disposen de bodegues; els autocars són urbans i molts passatgers hi van dempeus.",
+    "Els autocars són urbans i molts passatgers viatgen dempeus.",
+    "No hi ha cap diferència operativa rellevant.",
+    "Els autocars fan trajectes mitjans o llargs amb tothom assegut; els autobusos, de curt recorregut, admeten passatgers dempeus."
+   ],
+   "a": 3,
+   "e": "Els autocars prioritzen la comoditat, tenen bodegues i els passatgers sempre van asseguts; els autobusos faciliten l'entrada i sortida ràpida i molts passatgers van dempeus.",
+   "p": "11"
+  },
+  {
+   "id": "t32-g021",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quina és l'alçada màxima que estableix la normativa per a un autobús o autocar?",
+   "o": [
+    "4 metres.",
+    "3,5 metres.",
+    "4,5 metres.",
+    "2,55 metres."
+   ],
+   "a": 0,
+   "e": "La normativa estableix una alçada màxima de 4 metres; 2,55 m és l'amplada general.",
+   "p": "11"
+  },
+  {
+   "id": "t32-g022",
+   "tema": 32,
+   "of": null,
+   "q": "D'acord amb el manual, quina amplada màxima general estableix la normativa per als autobusos i autocars?",
+   "o": [
+    "2,40 metres.",
+    "2,55 metres (2,60 m en casos especials).",
+    "2,75 metres.",
+    "3 metres (3,20 m en casos especials)."
+   ],
+   "a": 1,
+   "e": "L'amplada és de fins a 2,55 metres, o 2,60 m en casos especials.",
+   "p": "11"
+  },
+  {
+   "id": "t32-g023",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quin pes màxim autoritzat (PMA) pot arribar a tenir un autocar convencional de 55 places?",
+   "o": [
+    "12 tones.",
+    "26 tones.",
+    "18 tones.",
+    "40 tones."
+   ],
+   "a": 2,
+   "e": "Un autocar convencional de 55 places pot arribar a les 18 tones de PMA.",
+   "p": "11"
+  },
+  {
+   "id": "t32-g024",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, la longitud d'un autobús o autocar oscil·la, segons el nombre d'eixos o si és articulat, entre:",
+   "o": [
+    "10 i 15 metres.",
+    "12 i 16,5 metres.",
+    "15 i 20 metres.",
+    "13,5 i 18,75 metres."
+   ],
+   "a": 3,
+   "e": "La longitud oscil·la entre 13,5 i 18,75 metres segons el nombre d'eixos o si és articulat.",
+   "p": "11"
+  },
+  {
+   "id": "t32-g025",
+   "tema": 32,
+   "of": null,
+   "q": "En un autobús, la part estructural superior on s'ubica l'habitacle de passatgers, construïda amb perfils que formen anells rígids perpendiculars a l'eix del vehicle, s'anomena:",
+   "o": [
+    "Superestructura.",
+    "Bastidor.",
+    "Xassís autoportant.",
+    "Carrosseria tubular."
+   ],
+   "a": 0,
+   "e": "La superestructura és la part superior de l'habitacle; el bastidor és l'esquelet inferior on hi ha motor, suspensió i transmissió.",
+   "p": "11"
+  },
+  {
+   "id": "t32-g026",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, on es troben habitualment els accessos d'un autobús?",
+   "o": [
+    "A la banda esquerra, del costat del conductor.",
+    "A la banda dreta, oposada al conductor.",
+    "A la part posterior exclusivament.",
+    "Al sostre, mitjançant claraboies."
+   ],
+   "a": 1,
+   "e": "Els accessos habituals es troben a la banda dreta, oposada al conductor, normalment amb dues portes principals i a vegades una tercera per a PMR.",
+   "p": "12"
+  },
+  {
+   "id": "t32-g027",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, les plataformes per a persones amb mobilitat reduïda (PMR) dels autobusos funcionen mitjançant mecanismes:",
+   "o": [
+    "Elèctrics de baixa tensió.",
+    "Pneumàtics de la suspensió.",
+    "Hidràulics.",
+    "Manuals amb contrapès."
+   ],
+   "a": 2,
+   "e": "Les plataformes PMR funcionen amb mecanismes hidràulics que poden interferir si no es desactiven adequadament.",
+   "p": "12"
+  },
+  {
+   "id": "t32-g028",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, la normativa ECE R66, en vigor des de 1994, estableix:",
+   "o": [
+    "Els requisits dels coixins de seguretat dels autocars.",
+    "El nombre mínim de sortides d'emergència d'un autobús.",
+    "Els sistemes de retenció obligatoris dels passatgers i la resistència dels ancoratges dels seients en cas de xoc.",
+    "Els criteris mínims de la superestructura en cas de bolcada, preservant un espai de supervivència."
+   ],
+   "a": 3,
+   "e": "L'ECE R66 fixa els criteris mínims de la superestructura en bolcada per preservar un espai de supervivència lliure de deformacions.",
+   "p": "13"
+  },
+  {
+   "id": "t32-g029",
+   "tema": 32,
+   "of": null,
+   "q": "Quina limitació de l'assaig de la normativa ECE R66 esmenta el manual?",
+   "o": [
+    "Es fa sense passatgers ni equipatge i no considera l'energia cinètica a altes velocitats.",
+    "Només s'aplica a autobusos urbans.",
+    "Es fa a velocitats superiors a 100 km/h.",
+    "No contempla la bolcada lateral, sinó només l'impacte frontal contra una barrera rígida fixa."
+   ],
+   "a": 0,
+   "e": "L'assaig es fa sense passatgers ni equipatge i no considera l'energia cinètica a altes velocitats; per això l'estructura pot fallar en accidents reals.",
+   "p": "13"
+  },
+  {
+   "id": "t32-g030",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, les butaques dels autobusos acostumen a estar fixades:",
+   "o": [
+    "Amb soldadura al bastidor.",
+    "Amb cargols als laterals i al terra.",
+    "Amb rails desmuntables sense cargols.",
+    "Amb reblons al sostre i al terra."
+   ],
+   "a": 1,
+   "e": "Les butaques acostumen a estar fixades amb cargols als laterals i al terra, i poden tenir cinturons de dos o tres punts.",
+   "p": "14"
+  },
+  {
+   "id": "t32-g031",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el camió que consta d'un cap tractor (motor i cabina) i un semiremolc s'anomena:",
+   "o": [
+    "Camió rígid.",
+    "Camió amb remolc.",
+    "Camió articulat (tràiler).",
+    "Camió portacontenidors."
+   ],
+   "a": 2,
+   "e": "El camió articulat o tràiler consta de cap tractor i semiremolc; l'articulació central pot complicar l'estabilització.",
+   "p": "14"
+  },
+  {
+   "id": "t32-g032",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el camió en què la cabina i la caixa de càrrega formen una sola unitat fixa:",
+   "o": [
+    "Té més capacitat de càrrega i menys maniobrabilitat, i és el més habitual en llarg recorregut.",
+    "Pot tenir fins a tres elements enganxats.",
+    "És el més habitual en el transport de llarg recorregut.",
+    "És el camió rígid, amb menys capacitat de càrrega però més maniobrabilitat."
+   ],
+   "a": 3,
+   "e": "El camió rígid té cabina i caixa en una unitat fixa, és habitual en repartiment urbà i té menys capacitat però més maniobrabilitat.",
+   "p": "14"
+  },
+  {
+   "id": "t32-g033",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quina configuració d'eixos de camió és habitual en vehicles de menor tonatge?",
+   "o": [
+    "2 eixos (4x2).",
+    "3 eixos (6x2).",
+    "3 eixos (6x4).",
+    "4 eixos (8x4)."
+   ],
+   "a": 0,
+   "e": "Els camions de 2 eixos (4x2) són habituals en vehicles de menor tonatge; els de 3 eixos en transports mitjans i pesants.",
+   "p": "15"
+  },
+  {
+   "id": "t32-g034",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el sistema elèctric dels camions:",
+   "o": [
+    "Sol funcionar a 12 V amb una sola bateria.",
+    "Sol funcionar a 24 V, amb bateries dobles.",
+    "Sol funcionar a 48 V, amb bateries d'alt voltatge.",
+    "Sol funcionar a 400 V, com els vehicles elèctrics."
+   ],
+   "a": 1,
+   "e": "El sistema elèctric dels camions sol ser a 24 V amb bateries dobles i pot originar curtcircuits o espurnes.",
+   "p": "16"
+  },
+  {
+   "id": "t32-g035",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, on es troben ubicats normalment els dipòsits de combustible dels camions?",
+   "o": [
+    "Sota la cabina basculant.",
+    "A la part posterior del semiremolc.",
+    "Entre eixos.",
+    "Damunt del xassís, darrere de la cabina."
+   ],
+   "a": 2,
+   "e": "Els dipòsits de combustible estan ubicats normalment entre eixos, són de gran capacitat i poden generar fuites importants.",
+   "p": "16"
+  },
+  {
+   "id": "t32-g036",
+   "tema": 32,
+   "of": null,
+   "q": "En accidents amb camions que transporten matèries perilloses, el manual indica que cal identificar pictogrames o consultar la documentació:",
+   "o": [
+    "CMR.",
+    "ITV.",
+    "TIR.",
+    "ADR."
+   ],
+   "a": 3,
+   "e": "En cas de risc químic cal identificar pictogrames o consultar la documentació ADR.",
+   "p": "16"
+  },
+  {
+   "id": "t32-g037",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, els trens d'alta velocitat (TAV) poden assolir velocitats de:",
+   "o": [
+    "Més de 300 km/h.",
+    "Fins a 160 km/h.",
+    "Fins a 220 km/h.",
+    "Més de 450 km/h."
+   ],
+   "a": 0,
+   "e": "Els trens d'alta velocitat com el TAV (AVE) poden assolir més de 300 km/h en infraestructures específiques.",
+   "p": "17"
+  },
+  {
+   "id": "t32-g038",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, sota cada cotxe d'un tren hi ha un o dos bogis. Cada bogi conté:",
+   "o": [
+    "Quatre rodes independents.",
+    "Dues rodes solidàries (un eix).",
+    "Una sola roda motriu.",
+    "Dos eixos amb suspensió pneumàtica."
+   ],
+   "a": 1,
+   "e": "Segons el manual, cada bogi conté dues rodes solidàries (un eix), i un tren descarrilat pot presentar els bogis encara adherits.",
+   "p": "18"
+  },
+  {
+   "id": "t32-g039",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quins sistemes de frenada utilitzen els trens?",
+   "o": [
+    "Hidràulica de disc a la locomotora exclusivament.",
+    "Mecànica de tambor a cada vagó.",
+    "Pneumàtica o electromagnètica, que actuen sobre cada vagó.",
+    "Regenerativa exclusivament."
+   ],
+   "a": 2,
+   "e": "Els trens utilitzen frenada pneumàtica o electromagnètica, que actua sobre cada vagó, i solen activar-se automàticament si es trenca una connexió.",
+   "p": "19"
+  },
+  {
+   "id": "t32-g040",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, abans de començar qualsevol intervenció a la via, l'únic que pot garantir que no hi circulin altres trens per la línia és:",
+   "o": [
+    "El maquinista del comboi sinistrat.",
+    "La Sala Central de Bombers.",
+    "El cap d'intervenció de Bombers.",
+    "El centre de control ferroviari."
+   ],
+   "a": 3,
+   "e": "Cal coordinar-se amb el centre de control ferroviari i obtenir confirmació oficial que la circulació està tallada i la tracció elèctrica desconnectada.",
+   "p": "20"
+  },
+  {
+   "id": "t32-g041",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quan les estructures reforçades d'un tren són molt difícils de tallar amb eines convencionals com les cisalles hidràuliques, cal:",
+   "o": [
+    "Buscar punts més febles o utilitzar equips especialitzats com serres de tall tèrmic o discos d'abrasió.",
+    "Renunciar a l'accés i esperar els tècnics ferroviaris.",
+    "Accedir sempre pel sostre amb serra de sabre.",
+    "Utilitzar coixins pneumàtics per deformar l'estructura fins a obrir un espai suficient per accedir a la víctima."
+   ],
+   "a": 0,
+   "e": "El manual indica buscar punts més febles o equips especialitzats com serres de tall tèrmic o discos d'abrasió.",
+   "p": "20"
+  },
+  {
+   "id": "t32-g042",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quin tipus d'impacte sol ser el més sever pel que fa a les conseqüències?",
+   "o": [
+    "La sortida de via.",
+    "El xoc frontal.",
+    "El xoc lateral.",
+    "El xoc posterior."
+   ],
+   "a": 1,
+   "e": "El xoc frontal sol ser el més sever i pot donar lloc a TCE i lesions a extremitats inferiors, tòrax, abdomen i columna.",
+   "p": "21"
+  },
+  {
+   "id": "t32-g043",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el xoc posterior provoca típicament:",
+   "o": [
+    "Lesions focalitzades al costat de l'impacte per intrusió de la porta i del muntant B.",
+    "Fractures espiroides d'extremitats.",
+    "Lesions de columna cervical per fuetada (hiperextensió seguida d'hiperflexió).",
+    "Lesions per projecció fora del vehicle."
+   ],
+   "a": 2,
+   "e": "El xoc posterior causa lesions cervicals per fuetada: hiperextensió seguida d'hiperflexió.",
+   "p": "21"
+  },
+  {
+   "id": "t32-g044",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, en quina posició del vehicle cal prestar especial atenció perquè hi pot haver víctimes atrapades sota el propi vehicle?",
+   "o": [
+    "Ordre de marxa.",
+    "Bolcada total.",
+    "Precipitació.",
+    "Bolcada lateral."
+   ],
+   "a": 3,
+   "e": "En bolcada lateral pot haver-hi víctimes atrapades sota el vehicle; en bolcada total cal pensar en víctimes projectades.",
+   "p": "22"
+  },
+  {
+   "id": "t32-g045",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, com es denomina el vehicle implicat en un accident en què hi ha víctimes a l'interior?",
+   "o": [
+    "Vehicle A.",
+    "Vehicle B.",
+    "Vehicle 1.",
+    "Vehicle principal."
+   ],
+   "a": 0,
+   "e": "Vehicle A és el que té víctimes a l'interior i vehicle B el que no en té; si n'hi ha més d'un s'hi afegeix color o model.",
+   "p": "22"
+  },
+  {
+   "id": "t32-g046",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quan les víctimes, il·leses o molt lleus, no poden sortir del vehicle per les deformacions de l'estructura, parlem d'atrapament:",
+   "o": [
+    "Físic 1.",
+    "Mecànic.",
+    "Físic 2.",
+    "Estructural."
+   ],
+   "a": 1,
+   "e": "L'atrapament mecànic és quan les víctimes il·leses o molt lleus no poden sortir per deformacions i cal forçar un accés.",
+   "p": "22"
+  },
+  {
+   "id": "t32-g047",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quan no hi ha atrapament estructural però les lesions de les víctimes obliguen a crear un major espai per al rescat, parlem d'atrapament:",
+   "o": [
+    "Mecànic.",
+    "Físic 2.",
+    "Físic 1.",
+    "Funcional."
+   ],
+   "a": 2,
+   "e": "En l'atrapament físic 1 la víctima està atrapada per les seves pròpies lesions; en el físic 2 hi ha atrapament estructural entre la ferralla.",
+   "p": "22"
+  },
+  {
+   "id": "t32-g048",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, l'alliberament d'emergència s'aplicaria només en cas de:",
+   "o": [
+    "Víctima conscient amb dolor cervical.",
+    "Atrapament mecànic sense lesions.",
+    "Pla A consensuat amb el servei sanitari quan la víctima està estable i conscient.",
+    "Aturada cardíaca presenciada o incendi no controlable de forma immediata."
+   ],
+   "a": 3,
+   "e": "L'alliberament d'emergència és el cas extrem de l'immediat: aturada cardíaca presenciada o incendi no controlable; si és possible s'opta per la maniobra de Rautek.",
+   "p": "23"
+  },
+  {
+   "id": "t32-g049",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, en l'alliberament d'emergència s'acostuma a optar, si és possible, per:",
+   "o": [
+    "La maniobra de Rautek.",
+    "El desmunt total de sostre.",
+    "El desplaçament de davantal.",
+    "L'estabilització secundària completa."
+   ],
+   "a": 0,
+   "e": "En l'alliberament d'emergència s'acostuma a optar per la maniobra de Rautek.",
+   "p": "23"
+  },
+  {
+   "id": "t32-g050",
+   "tema": 32,
+   "of": null,
+   "q": "Segons la fórmula de l'energia cinètica (Ec = ½ m·V²), quin és el factor més determinant de l'energia prèvia al xoc?",
+   "o": [
+    "La massa, perquè es multiplica per ½.",
+    "La velocitat, perquè s'eleva al quadrat.",
+    "La massa i la velocitat tenen el mateix pes.",
+    "El temps de frenada."
+   ],
+   "a": 1,
+   "e": "La velocitat és el factor més determinant perquè a la fórmula s'eleva al quadrat.",
+   "p": "23"
+  },
+  {
+   "id": "t32-g051",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, és un indicador d'impacte d'alta energia l'impacte a més de:",
+   "o": [
+    "20 km/h sense cinturó o a més de 30 km/h amb cinturó.",
+    "45 km/h sense cinturó o a més de 60 km/h amb cinturó.",
+    "30 km/h sense cinturó o SRI o a més de 45 km/h amb cinturó o SRI.",
+    "50 km/h amb o sense cinturó."
+   ],
+   "a": 2,
+   "e": "L'indicador és impacte a més de 30 km/h sense cinturó o SRI, o a més de 45 km/h amb cinturó o SRI.",
+   "p": "23"
+  },
+  {
+   "id": "t32-g052",
+   "tema": 32,
+   "of": null,
+   "q": "Quin dels següents NO és un indicador d'impacte d'alta energia segons el manual?",
+   "o": [
+    "Desplaçament del vehicle a més de 7 metres del lloc de l'impacte.",
+    "Precipitació de més de 3 metres.",
+    "Activació dels coixins de seguretat.",
+    "Desplaçament del vehicle a menys de 3 metres sense deformacions."
+   ],
+   "a": 3,
+   "e": "Són indicadors el desplaçament a més de 7 m, la precipitació de més de 3 m, l'activació dels airbags, la bolcada o l'expulsió de víctimes, entre d'altres.",
+   "p": "23"
+  },
+  {
+   "id": "t32-g053",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quin mecanisme de lesió es basa en l'aplicació d'una força de rotació respecte a l'eix longitudinal i dona lloc a fractures espiroides?",
+   "o": [
+    "La torsió.",
+    "La compressió.",
+    "La flexió.",
+    "La tracció."
+   ],
+   "a": 0,
+   "e": "La torsió produeix fractures espiroides; la compressió, comminutes; la flexió, transversals.",
+   "p": "24"
+  },
+  {
+   "id": "t32-g054",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, la compressió, basada en dues forces oposades que tendeixen a l'escurçament, dona lloc a:",
+   "o": [
+    "Fractures espiroides.",
+    "Fractures comminutes.",
+    "Estrips cutanis i musculars.",
+    "Fractures transversals i luxacions."
+   ],
+   "a": 1,
+   "e": "La compressió dona lloc a fractures comminutes; la tracció provoca estrips i luxacions.",
+   "p": "24"
+  },
+  {
+   "id": "t32-g055",
+   "tema": 32,
+   "of": null,
+   "q": "En el Pla d'acció de la intervenció (PAI), el pla B:",
+   "o": [
+    "És l'opció prioritària quan la víctima és estable.",
+    "Només es defineix si falla el pla A.",
+    "Està previst en paral·lel al pla A i es posa en marxa si hi ha un agreujament sobtat de la víctima.",
+    "Consisteix en una gran generació d'espais retirant muntants i sostre abans d'extreure la víctima en fusta espinal."
+   ],
+   "a": 2,
+   "e": "El pla B es preveu en paral·lel al pla A, s'activa per agreujament sobtat o situació sobrevinguda i ha d'estar preestablert i consensuat. La gran generació d'espais és el pla A.",
+   "p": "24"
+  },
+  {
+   "id": "t32-g056",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual (amb la correcció de la guia orientativa), quants tipus de maniobres es distingeixen en les intervencions de rescat en accidents de mobilitat?",
+   "o": [
+    "Dos: estabilització i excarceració.",
+    "Tres: estabilització, abordatge i excarceració.",
+    "Cinc: valoració, estabilització, abordatge, excarceració i extracció.",
+    "Quatre: estabilització, abordatge, excarceració i complementàries."
+   ],
+   "a": 3,
+   "e": "La guia de correccions indica que són quatre tipus: estabilització, abordatge, excarceració i complementàries (el text original deia 'tres').",
+   "p": "24"
+  },
+  {
+   "id": "t32-g057",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, l'estabilització manual d'emergència es realitza:",
+   "o": [
+    "Només quan la víctima està inconscient i l'accés del sanitari és urgent.",
+    "Sempre com a primer pas en tots els accidents.",
+    "Només en vehicles B.",
+    "Quan es disposa de puntals i eslingues suficients."
+   ],
+   "a": 0,
+   "e": "L'estabilització manual d'emergència es fa només quan la víctima és inconscient i l'accés sanitari és urgent.",
+   "p": "25"
+  },
+  {
+   "id": "t32-g058",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, l'estabilització manual d'emergència en vehicles en ordre de marxa es fa actuant sobre els ponts de roda amb un mínim de:",
+   "o": [
+    "2 bombers.",
+    "4 bombers.",
+    "3 bombers.",
+    "6 bombers."
+   ],
+   "a": 1,
+   "e": "Consisteix a neutralitzar els amortidors actuant sobre els ponts de roda amb un mínim de 4 bombers.",
+   "p": "25"
+  },
+  {
+   "id": "t32-g059",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quants punts d'estabilització té l'estabilització primària mínima en ordre de marxa?",
+   "o": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "a": 2,
+   "e": "La mínima té 3 punts (habitual en vehicles B), la intermèdia 4 i la completa 5.",
+   "p": "26"
+  },
+  {
+   "id": "t32-g060",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quina estabilització primària en ordre de marxa és recomanable per a cotxes A en casos d'extracció posterior de les víctimes?",
+   "o": [
+    "La mínima, amb 3 punts.",
+    "La intermèdia, amb 4 punts.",
+    "La manual d'emergència.",
+    "La completa, amb 5 punts, que inclou la cinquena falca."
+   ],
+   "a": 3,
+   "e": "La completa té 5 punts i inclou la cinquena falca als baixos de la part de darrere, evitant elements tous com els para-xocs.",
+   "p": "26"
+  },
+  {
+   "id": "t32-g061",
+   "tema": 32,
+   "of": null,
+   "q": "En l'estabilització primària d'un vehicle en bolcada lateral, el manual indica col·locar les falques:",
+   "o": [
+    "A la banda del sostre i, sempre que es pugui, sota els muntants, especialment el muntant B.",
+    "Únicament sota les rodes.",
+    "Als para-xocs davanter i posterior i, sempre que es pugui, sota les rodes de la banda inferior.",
+    "Sota el capó i la porta posterior."
+   ],
+   "a": 0,
+   "e": "En bolcada lateral les falques van a la banda del sostre i sota els muntants, especialment el B; es pot completar amb cunyes sota les taloneres.",
+   "p": "26"
+  },
+  {
+   "id": "t32-g062",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, en l'estabilització primària en bolcada total sol ser suficient col·locar cunyes:",
+   "o": [
+    "Sota el muntant B i les taloneres.",
+    "Als travessers longitudinals en el seu mateix sentit i sota els muntants A.",
+    "A la cinquena falca de la part posterior.",
+    "Sota les quatre rodes."
+   ],
+   "a": 1,
+   "e": "En bolcada total n'hi ha prou amb cunyes als travessers longitudinals i sota els muntants A, ja que el pes del vehicle estabilitza la posició.",
+   "p": "26"
+  },
+  {
+   "id": "t32-g063",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual (amb la correcció), quins elements s'utilitzen en l'estabilització secundària?",
+   "o": [
+    "Només tacs i cunyes.",
+    "Exclusivament estabilització manual.",
+    "Puntals, eslingues, coixins pneumàtics, pistons o tractel.",
+    "Cons i balises."
+   ],
+   "a": 2,
+   "e": "L'estabilització secundària complementa la primària amb puntals, eslingues, coixins pneumàtics, pistons, tractel o altres; cal lligar els elements en unió solidària.",
+   "p": "27"
+  },
+  {
+   "id": "t32-g064",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quan una porta no obre accionant el pany i cal forçar-la, sol fer-se:",
+   "o": [
+    "Sempre per la zona de les frontisses.",
+    "Tallant directament el muntant A.",
+    "Trencant primer el parabrisa.",
+    "Per la zona del pany, però si cal també per la zona de les frontisses."
+   ],
+   "a": 3,
+   "e": "L'obertura forçada sol fer-se per la zona del pany i, si cal, per les frontisses.",
+   "p": "27"
+  },
+  {
+   "id": "t32-g065",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, si no hi ha prou espai per introduir les puntes del separador en una porta:",
+   "o": [
+    "La primera acció s'ha d'encaminar a obtenir aquest espai.",
+    "Cal descartar l'obertura de portes i fer un desmunt de sostre.",
+    "S'ha de fer servir directament la cisalla al pany.",
+    "Cal fer sempre una estabilització secundària prèvia."
+   ],
+   "a": 0,
+   "e": "La primera acció s'ha d'encaminar a obtenir l'espai per a les puntes del separador.",
+   "p": "28"
+  },
+  {
+   "id": "t32-g066",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual corregit, el desmunt lateral, que consisteix a retirar els muntants i les portes d'un lateral, pot aplicar-se en turismes de:",
+   "o": [
+    "Dues o quatre portes.",
+    "Cinc o tres portes.",
+    "Només cinc portes.",
+    "Només dues portes."
+   ],
+   "a": 1,
+   "e": "La guia de correccions canvia 'dues o quatre portes' per 'cinc o tres portes', coincidint amb les il·lustracions del manual.",
+   "p": "28"
+  },
+  {
+   "id": "t32-g067",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el desmunt parcial de sostre respecte al total:",
+   "o": [
+    "És més lent però dona més espai.",
+    "Augmenta el risc de moviments incontrolats del sostre, tot i que és més ràpid que el desmunt total.",
+    "És més ràpid i més segur, minimitzant el risc de moviments incontrolats del sostre.",
+    "Només es pot fer en vehicles en bolcada total."
+   ],
+   "a": 2,
+   "e": "El desmunt parcial és més ràpid que el total i més segur perquè minimitza els moviments incontrolats del sostre.",
+   "p": "29"
+  },
+  {
+   "id": "t32-g068",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, quin desmunt parcial de sostre és molt apropiat quan es preveu una extracció posterior de la víctima?",
+   "o": [
+    "El desmunt parcial posterior.",
+    "El desmunt lateral en bolcada lateral.",
+    "La llauna de sardines amb serra de sabre.",
+    "El desmunt parcial anterior."
+   ],
+   "a": 3,
+   "e": "El manual indica que el desmunt parcial anterior de sostre és molt apropiat quan es preveu una extracció posterior.",
+   "p": "29"
+  },
+  {
+   "id": "t32-g069",
+   "tema": 32,
+   "of": null,
+   "q": "La maniobra coneguda com la «llauna de sardines» consisteix en:",
+   "o": [
+    "Un desmunt parcial de sostre amb serra de sabre fent dos talls propers i paral·lels als travessers longitudinals.",
+    "El desplaçament del davantal amb pistons hidràulics.",
+    "L'elevació del sostre amb separador a través de la lluna posterior.",
+    "L'abatiment del sostre cap al terra en bolcada lateral."
+   ],
+   "a": 0,
+   "e": "És el desmunt parcial de sostre amb serra de sabre en ordre de marxa, amb dos talls paral·lels als travessers longitudinals.",
+   "p": "30"
+  },
+  {
+   "id": "t32-g070",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, les maniobres amb serra de sabre:",
+   "o": [
+    "Són silencioses i no generen vibracions.",
+    "Són sorolloses, poden provocar moltes vibracions i generen cantells vius que cal protegir.",
+    "Eviten la generació de cantells vius.",
+    "Només es poden fer en bolcada total."
+   ],
+   "a": 1,
+   "e": "Les maniobres amb serra són sorolloses, generen vibracions i cantells vius que s'han de protegir.",
+   "p": "30"
+  },
+  {
+   "id": "t32-g071",
+   "tema": 32,
+   "of": null,
+   "q": "El desmunt lateral de sostre en bolcada lateral consisteix a:",
+   "o": [
+    "Retirar tot el sostre aixecant-lo cap amunt.",
+    "Desplaçar el sostre amb un pistó vertical.",
+    "Abatre el sostre en direcció al terra.",
+    "Fer un tall en forma de tenda a la lluna posterior."
+   ],
+   "a": 2,
+   "e": "Consisteix a abatre el sostre cap al terra, amb eines hidràuliques sobre els muntants o amb serra de sabre per sota del travesser longitudinal.",
+   "p": "30"
+  },
+  {
+   "id": "t32-g072",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, les maniobres d'excarceració són les que s'utilitzen per alliberar víctimes en:",
+   "o": [
+    "Atrapament mecànic.",
+    "Atrapament físic 1.",
+    "Qualsevol accident amb víctimes.",
+    "Atrapament físic 2."
+   ],
+   "a": 3,
+   "e": "Les maniobres d'excarceració s'utilitzen per alliberar víctimes en atrapament físic 2, en què hi ha atrapament estructural.",
+   "p": "31"
+  },
+  {
+   "id": "t32-g073",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el desplaçament de volant i columna de direcció:",
+   "o": [
+    "Separa el volant i la columna del tors de la víctima, però no és útil en atrapaments de les extremitats inferiors.",
+    "És la maniobra indicada en atrapaments de les extremitats inferiors, ja que desplaça alhora el davantal i els pedals.",
+    "S'aplica sobretot en impactes laterals.",
+    "Requereix desmuntar prèviament el sostre."
+   ],
+   "a": 0,
+   "e": "Aquesta maniobra separa volant i columna del tors, però no serveix per atrapaments d'extremitats inferiors; per a aquests hi ha el desplaçament de davantal.",
+   "p": "31"
+  },
+  {
+   "id": "t32-g074",
+   "tema": 32,
+   "of": null,
+   "q": "Quina maniobra d'excarceració té com a objectiu ampliar l'espai en atrapaments físics tipus 2 de les extremitats inferiors en víctimes dels seients davanters, especialment en col·lisions frontals d'alta energia?",
+   "o": [
+    "El desplaçament de muntant B.",
+    "El desplaçament de davantal.",
+    "El desplaçament de sostre.",
+    "L'abatiment de seient."
+   ],
+   "a": 1,
+   "e": "El desplaçament de davantal amplia l'espai de la zona inferior davantera amb eines d'expansió o pistons.",
+   "p": "31"
+  },
+  {
+   "id": "t32-g075",
+   "tema": 32,
+   "of": null,
+   "q": "En el desplaçament de muntant B, el pistó hidràulic s'ha de recolzar preferiblement sobre:",
+   "o": [
+    "El sostre del vehicle.",
+    "El volant i la columna de direcció.",
+    "El muntant B del costat oposat, la talonera contrària o el túnel central.",
+    "El para-xocs posterior."
+   ],
+   "a": 2,
+   "e": "El pistó s'ha de recolzar sobre punts sòlids: muntant B oposat, talonera contrària o túnel central.",
+   "p": "32"
+  },
+  {
+   "id": "t32-g076",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, el desplaçament de sostre té com a objectiu recuperar l'espai de l'habitacle quan hi ha atrapament físic tipus 2 per compromís de:",
+   "o": [
+    "Les extremitats inferiors.",
+    "Les extremitats superiors.",
+    "El tòrax per intrusió del volant.",
+    "La zona cranial de la víctima."
+   ],
+   "a": 3,
+   "e": "El desplaçament de sostre retorna el sostre a la posició original amb un pistó vertical quan hi ha compromís de la zona cranial.",
+   "p": "32"
+  },
+  {
+   "id": "t32-g077",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual corregit, quina maniobra complementària es coneix com a «catalana»?",
+   "o": [
+    "L'abatiment de seient.",
+    "El desplaçament o tall del seient.",
+    "El tall de volant.",
+    "L'elevació de sostre amb separador."
+   ],
+   "a": 0,
+   "e": "Segons la guia de correccions, la «catalana» és l'abatiment de seient, no el desplaçament o tall del seient.",
+   "p": "33"
+  },
+  {
+   "id": "t32-g078",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, l'elevació de sostre amb separador s'anomena també:",
+   "o": [
+    "Llauna de sardines.",
+    "Tenda.",
+    "Catalana.",
+    "Davantal."
+   ],
+   "a": 1,
+   "e": "L'elevació de sostre amb separador és la «tenda», especialment en turismes berlina a través del forat de la lluna posterior.",
+   "p": "33"
+  },
+  {
+   "id": "t32-g079",
+   "tema": 32,
+   "of": null,
+   "q": "En la maniobra de desplaçament o tall de pedals, el manual indica que cal evitar, si és possible:",
+   "o": [
+    "El desplaçament dels pedals.",
+    "L'estabilització prèvia.",
+    "El tall dels pedals, per reduir riscos addicionals.",
+    "L'accés del sanitari a la víctima."
+   ],
+   "a": 2,
+   "e": "L'objectiu és alliberar els peus i evitar, si és possible, el tall dels pedals per reduir riscos addicionals.",
+   "p": "33"
+  },
+  {
+   "id": "t32-g080",
+   "tema": 32,
+   "of": null,
+   "q": "En l'organització de l'AGO, a la zona de transició entre la zona calenta i la zona tèbia es delimiten tres àrees. Quina NO n'és una?",
+   "o": [
+    "Àrea d'eines.",
+    "Àrea per ferralla.",
+    "Àrea de relleu i SOS.",
+    "Àrea de classificació de ferits."
+   ],
+   "a": 3,
+   "e": "Les tres àrees són d'eines, per ferralla i de relleu i SOS.",
+   "p": "34"
+  },
+  {
+   "id": "t32-g081",
+   "tema": 32,
+   "of": null,
+   "q": "Segons el manual, en un accident de trànsit la zona on s'executen les maniobres de salvament i rescat, i que genera més risc, és:",
+   "o": [
+    "La zona calenta.",
+    "La zona tèbia.",
+    "La zona freda.",
+    "L'àrea d'eines."
+   ],
+   "a": 0,
+   "e": "La zona calenta és on es fan les maniobres; la tèbia acull vehicles i mitjans, i la freda el personal aliè.",
+   "p": "34"
+  },
+  {
+   "id": "t32-g082",
+   "tema": 32,
+   "of": null,
+   "q": "Per protegir-se de talls amb vidres, el manual recomana l'ús d'EPI com guants antitall, ulleres o pantalla facial i mascareta de tipus:",
+   "o": [
+    "FFP1.",
+    "FFP3.",
+    "FFP2.",
+    "Quirúrgica."
+   ],
+   "a": 1,
+   "e": "Davant vidres, xapes i talls cal portar guants antitall, ulleres o pantalla facial i mascareta FFP3.",
+   "p": "36"
+  },
+  {
+   "id": "t32-g083",
+   "tema": 32,
+   "of": null,
+   "q": "Quina de les mesures següents recull el manual davant el risc elèctric en vehicles híbrids o elèctrics?",
+   "o": [
+    "Tallar directament els cables taronja amb cisalla.",
+    "Mullar el vehicle abans de manipular-lo.",
+    "Identificar els components d'alta tensió i utilitzar guants aïllants.",
+    "Desconnectar la bateria d'alta tensió amb eines hidràuliques."
+   ],
+   "a": 2,
+   "e": "Les mesures són identificar components d'alta tensió, usar guants aïllants i coordinar-se amb tècnics de les companyies si cal.",
+   "p": "37"
+  }
+ ]
+}

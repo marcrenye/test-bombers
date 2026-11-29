@@ -1,0 +1,979 @@
+{
+ "tema": 30,
+ "titol": "Estructures col·lapsades",
+ "font": "Tema-30-MAN.SVES.000.pdf",
+ "preguntes": [
+  {
+   "id": "t30-g001",
+   "tema": 30,
+   "of": null,
+   "q": "Segons el manual MAN.SVES.000, l'esfondrament d'un edifici a Badalona l'any 2024 va activar el pla:",
+   "o": [
+    "SISMICAT",
+    "PLASEQCAT",
+    "PROCICAT",
+    "INFOCAT"
+   ],
+   "a": 2,
+   "e": "El manual explica que l'esfondrament de Badalona (2024) va activar el PROCICAT i va requerir Bombers, Mossos, SEM i tècnics municipals.",
+   "p": "3"
+  },
+  {
+   "id": "t30-g002",
+   "tema": 30,
+   "of": null,
+   "q": "Quins dos terratrèmols cita el manual com a casos que van fer veure la necessitat de coordinació internacional en el rescat?",
+   "o": [
+    "Haití (2010) i Turquia (2023)",
+    "Kobe (1995) i Izmit (1999)",
+    "Ciutat de Mèxic (1985) i Armènia (1988)",
+    "Lorca (2011) i L'Aquila (2009)"
+   ],
+   "a": 2,
+   "e": "Els terratrèmols de Ciutat de Mèxic (1985) i d'Armènia (1988) van impulsar la coordinació i estandardització que va donar lloc a l'INSARAG.",
+   "p": "4"
+  },
+  {
+   "id": "t30-g003",
+   "tema": 30,
+   "of": null,
+   "q": "Què és l'INSARAG?",
+   "o": [
+    "El mecanisme de protecció civil de la Unió Europea",
+    "Un equip USAR de la UME",
+    "El Grup Assessor Internacional de Recerca i Rescat, una xarxa de Nacions Unides",
+    "El centre de coordinació d'emergències del Govern d'Espanya per a grans catàstrofes"
+   ],
+   "a": 2,
+   "e": "INSARAG (International Search and Rescue Advisory Group) és una xarxa de Nacions Unides que coordina la resposta internacional en ensorraments greus.",
+   "p": "4 i 6"
+  },
+  {
+   "id": "t30-g004",
+   "tema": 30,
+   "of": null,
+   "q": "A través de quin sistema es coordinen els equips certificats sota l'INSARAG?",
+   "o": [
+    "El CECAT, liderat per la Generalitat",
+    "El CCA, liderat pels Bombers locals",
+    "El centre ERCC de la Comissió Europea, liderat pel Mecanisme Europeu de Protecció Civil",
+    "L'OSOCC (On-Site Operations Coordination Centre), liderat per Nacions Unides"
+   ],
+   "a": 3,
+   "e": "Els equips INSARAG es coordinen a través del sistema OSOCC, liderat per Nacions Unides.",
+   "p": "4"
+  },
+  {
+   "id": "t30-g005",
+   "tema": 30,
+   "of": null,
+   "q": "En quantes categories es classifiquen els equips USAR certificats sota l'INSARAG?",
+   "o": [
+    "Dues: lleugers i pesats",
+    "Quatre: bàsics, lleugers, mitjans i pesats",
+    "Tres: lleugers, mitjans i pesats",
+    "Cinc nivells numerats de l'1 al 5"
+   ],
+   "a": 2,
+   "e": "Els equips estan classificats en tres categories (lleugers, mitjans i pesats) segons la seva capacitat operativa.",
+   "p": "4"
+  },
+  {
+   "id": "t30-g006",
+   "tema": 30,
+   "of": null,
+   "q": "Quina característica tenen els equips certificats sota l'INSARAG segons el manual?",
+   "o": [
+    "Només actuen dins de la Unió Europea",
+    "Actuen de forma autònoma, sense dependre de recursos locals",
+    "Actuen sense protocols de comunicació compartits",
+    "Depenen de la logística i dels recursos locals del país afectat per l'emergència"
+   ],
+   "a": 1,
+   "e": "Els equips INSARAG actuen de forma autònoma, tenen protocols compartits i es coordinen via OSOCC.",
+   "p": "4"
+  },
+  {
+   "id": "t30-g007",
+   "tema": 30,
+   "of": null,
+   "q": "Segons el manual, quants equips USAR van treballar coordinats sota el sistema INSARAG després del terratrèmol d'Haití (2010)?",
+   "o": [
+    "Més de 40",
+    "Més de 100",
+    "Uns 10",
+    "Exactament 25"
+   ],
+   "a": 0,
+   "e": "Després del terratrèmol d'Haití (2010) més de 40 equips USAR de diferents països van treballar coordinats sota l'INSARAG.",
+   "p": "4"
+  },
+  {
+   "id": "t30-g008",
+   "tema": 30,
+   "of": null,
+   "q": "En quin any es va constituir oficialment el Grup de Recolzament en Estructures Col·lapsades (GREC)?",
+   "o": [
+    "2010",
+    "2024",
+    "2017",
+    "2021"
+   ],
+   "a": 3,
+   "e": "Tot i que sempre hi ha hagut experts, el GREC es va constituir oficialment el 2021.",
+   "p": "5"
+  },
+  {
+   "id": "t30-g009",
+   "tema": 30,
+   "of": null,
+   "q": "Com es configura el GREC dins del Cos de Bombers de la Generalitat?",
+   "o": [
+    "Com una unitat del GRAE",
+    "Com una unitat adscrita a Protecció Civil",
+    "Com un subàmbit de la guàrdia de suport",
+    "Com una secció del GEM"
+   ],
+   "a": 2,
+   "e": "El GREC es va constituir com un subàmbit de la guàrdia de suport.",
+   "p": "5"
+  },
+  {
+   "id": "t30-g010",
+   "tema": 30,
+   "of": null,
+   "q": "Quina d'aquestes actuacions NO figura entre les actuacions destacades del GREC segons el manual?",
+   "o": [
+    "La valoració de la nau incendiada i col·lapsada a Badalona (2020)",
+    "La valoració d'afectacions estructurals a Armènia per inundacions (2024)",
+    "La valoració de l'afectació de la urbanització en l'incendi de Pont de Vilomara (2022)",
+    "La valoració de l'atemptat de la Rambla de Barcelona (2017)"
+   ],
+   "a": 3,
+   "e": "Les actuacions citades són Badalona (2020), Pont de Vilomara (2022) i Armènia (2024). A més, el GREC no existia oficialment el 2017.",
+   "p": "5"
+  },
+  {
+   "id": "t30-g011",
+   "tema": 30,
+   "of": null,
+   "q": "Segons el manual, l'any 2025 el GREC ha començat la seva certificació com a equip:",
+   "o": [
+    "STRAC del Mecanisme Europeu de Protecció Civil",
+    "GROS Índia",
+    "USAR pesat de l'INSARAG",
+    "INSARAG lleuger"
+   ],
+   "a": 0,
+   "e": "L'any 2025 el GREC ha començat la certificació com a equip STRAC per poder ser activat pel Mecanisme Europeu de Protecció Civil.",
+   "p": "5"
+  },
+  {
+   "id": "t30-g012",
+   "tema": 30,
+   "of": null,
+   "q": "Quin d'aquests NO és un objectiu principal de l'INSARAG segons el manual?",
+   "o": [
+    "Substituir els serveis de rescat locals del país afectat",
+    "Validar equips USAR mitjançant processos de classificació internacional",
+    "Establir protocols i guies internacionals per a equips USAR",
+    "Millorar la preparació i la interoperabilitat entre països"
+   ],
+   "a": 0,
+   "e": "Els objectius de l'INSARAG són establir protocols, millorar la interoperabilitat, validar equips i promoure un sistema modular, escalable i autosuficient. No pretén substituir els serveis locals.",
+   "p": "6"
+  },
+  {
+   "id": "t30-g013",
+   "tema": 30,
+   "of": null,
+   "q": "Què són els equips USAR?",
+   "o": [
+    "Equips de valoració d'incendis forestals",
+    "Unitats de suport sanitari avançat",
+    "Dispositius especialitzats en recerca i rescat en entorns urbans col·lapsats",
+    "Equips de rescat aquàtic en zones urbanes inundades després de grans aiguats"
+   ],
+   "a": 2,
+   "e": "USAR (Urban Search and Rescue) són dispositius especialitzats en recerca i rescat en entorns urbans col·lapsats.",
+   "p": "6"
+  },
+  {
+   "id": "t30-g014",
+   "tema": 30,
+   "of": null,
+   "q": "Com defineix el manual el col·lapse estructural?",
+   "o": [
+    "La caiguda d'elements no estructurals de la façana",
+    "Qualsevol esquerda visible en un element de càrrega, encara que l'estructura mantingui intacta la seva capacitat resistent i elàstica",
+    "L'enderroc controlat d'una edificació",
+    "La fallida sobtada o progressiva d'una construcció quan algun element estructural supera el seu límit resistent o elàstic"
+   ],
+   "a": 3,
+   "e": "Col·lapse estructural és la fallida sobtada o progressiva quan algun element (forjats, murs, pilars, cobertes) supera el seu límit resistent o elàstic.",
+   "p": "6"
+  },
+  {
+   "id": "t30-g015",
+   "tema": 30,
+   "of": null,
+   "q": "Quina de les causes següents de col·lapse és d'origen natural segons el manual?",
+   "o": [
+    "Una negligència constructiva",
+    "La falta de manteniment",
+    "Una reforma mal executada",
+    "Una nevada"
+   ],
+   "a": 3,
+   "e": "Són causes naturals els terratrèmols, aiguats, nevades, esllavissades o vents intensos; les reformes, la falta de manteniment o les negligències són humanes.",
+   "p": "7"
+  },
+  {
+   "id": "t30-g016",
+   "tema": 30,
+   "of": null,
+   "q": "En quants grans tipus es classifiquen habitualment els col·lapses estructurals en l'àmbit de Bombers?",
+   "o": [
+    "Tres: total, parcial i secundari",
+    "Dos: total i parcial",
+    "Tres: vertical, horitzontal i inclinat",
+    "Quatre: total, parcial, secundari i diferit"
+   ],
+   "a": 0,
+   "e": "Es classifiquen en col·lapse total, parcial i secundari. 'Vertical, horitzontal i inclinat' és la classificació dels apuntalaments.",
+   "p": "7"
+  },
+  {
+   "id": "t30-g017",
+   "tema": 30,
+   "of": null,
+   "q": "Quin tipus de col·lapse és molt freqüent i pot passar desapercebut en una primera valoració, cosa que el fa especialment perillós?",
+   "o": [
+    "El col·lapse total",
+    "El col·lapse parcial",
+    "El col·lapse secundari",
+    "El col·lapse diferit"
+   ],
+   "a": 1,
+   "e": "El col·lapse parcial afecta només una part de l'estructura, és molt freqüent i pot passar desapercebut en una primera valoració.",
+   "p": "8"
+  },
+  {
+   "id": "t30-g018",
+   "tema": 30,
+   "of": null,
+   "q": "Com defineix el manual el col·lapse secundari?",
+   "o": [
+    "El que es produeix després d'un primer col·lapse com a conseqüència de la inestabilitat de l'estructura restant",
+    "El que afecta la segona planta d'un edifici",
+    "El col·lapse provocat per un segon terratrèmol",
+    "El col·lapse que afecta elements no estructurals, com envans i falsos sostres, després de la fallida de la façana"
+   ],
+   "a": 0,
+   "e": "El col·lapse secundari es produeix després d'un primer col·lapse per la inestabilitat generada a l'estructura restant.",
+   "p": "9"
+  },
+  {
+   "id": "t30-g019",
+   "tema": 30,
+   "of": null,
+   "q": "En quin tipus d'edificacions és especialment habitual el col·lapse secundari segons el manual?",
+   "o": [
+    "Edificis d'estructura metàl·lica moderna",
+    "Naus industrials prefabricades de formigó",
+    "Edificis de nova construcció amb estructura de formigó armat i forjats reticulars de gran llum",
+    "Edificacions antigues amb sistemes constructius tradicionals (murs de càrrega, bigues de fusta)"
+   ],
+   "a": 3,
+   "e": "El col·lapse secundari és especialment habitual en edificacions antigues amb murs de càrrega i bigues de fusta.",
+   "p": "9"
+  },
+  {
+   "id": "t30-g020",
+   "tema": 30,
+   "of": null,
+   "q": "Quin dels signes següents NO s'esmenta com a signe premonitori d'un col·lapse secundari?",
+   "o": [
+    "La caiguda de pols",
+    "L'augment de la temperatura ambiental",
+    "Els canvis en les esquerdes",
+    "Els sorolls secs"
+   ],
+   "a": 1,
+   "e": "Els signes premonitoris són la caiguda de pols, els sorolls secs, els moviments de runa i els canvis en les esquerdes.",
+   "p": "9"
+  },
+  {
+   "id": "t30-g021",
+   "tema": 30,
+   "of": null,
+   "q": "En què es basa exclusivament la recerca física de víctimes en una estructura col·lapsada?",
+   "o": [
+    "En l'ús de geòfons",
+    "En càmeres tèrmiques",
+    "En els sentits dels bombers (vista i oïda)",
+    "En l'olfacte dels gossos"
+   ],
+   "a": 2,
+   "e": "La recerca física es basa exclusivament en la vista i l'oïda dels bombers i no requereix equipament especialitzat.",
+   "p": "10"
+  },
+  {
+   "id": "t30-g022",
+   "tema": 30,
+   "of": null,
+   "q": "Quin d'aquests NO és un patró sistemàtic de recerca física esmentat al manual?",
+   "o": [
+    "Els cercles concèntrics",
+    "L'avanç en línia",
+    "El patró en habitacions múltiples",
+    "El patró en espiral ascendent"
+   ],
+   "a": 3,
+   "e": "La recerca física pot seguir l'avanç en línia, els cercles concèntrics o el patró en habitacions múltiples.",
+   "p": "10"
+  },
+  {
+   "id": "t30-g023",
+   "tema": 30,
+   "of": null,
+   "q": "Per garantir l'eficàcia de la recerca física, el manual indica:",
+   "o": [
+    "Mantenir els motors dels vehicles en marxa",
+    "Reduir el nombre d'intervinents dins de la zona calenta",
+    "Moure la runa per accedir més ràpid a les víctimes",
+    "Augmentar el nombre d'intervinents per cobrir més superfície"
+   ],
+   "a": 1,
+   "e": "Cal mantenir silenci, reduir el nombre d'intervinents a la zona calenta, evitar moure la runa innecessàriament i vigilar els col·lapses secundaris.",
+   "p": "10"
+  },
+  {
+   "id": "t30-g024",
+   "tema": 30,
+   "of": null,
+   "q": "En què consisteix la tècnica de crida i escolta?",
+   "o": [
+    "Aturar l'activitat, fer silenci, emetre una crida clara i escoltar possibles respostes sonores",
+    "Utilitzar un altaveu per donar instruccions a la població i demanar-li que abandoni la zona col·lapsada",
+    "Cridar el gos de recerca perquè marqui la víctima",
+    "Fer servir un geòfon per escoltar vibracions"
+   ],
+   "a": 0,
+   "e": "La crida i escolta consisteix a aturar l'activitat, fer silenci absolut, emetre una crida clara i esperar respostes (veus, cops o sorolls).",
+   "p": "10"
+  },
+  {
+   "id": "t30-g025",
+   "tema": 30,
+   "of": null,
+   "q": "Quan s'utilitza la recerca instrumentalitzada segons el manual?",
+   "o": [
+    "Només quan la recerca canina ha fracassat",
+    "Mentre es desenruna amb maquinària pesada",
+    "Un cop completada la recerca física superficial, en condicions de silenci i estabilitat",
+    "Abans de qualsevol altra tècnica, com a primera fase, mentre treballa la maquinària pesada"
+   ],
+   "a": 2,
+   "e": "La recerca instrumentalitzada s'utilitza un cop completada la recerca física superficial i sempre en condicions de silenci i estabilitat estructural.",
+   "p": "11"
+  },
+  {
+   "id": "t30-g026",
+   "tema": 30,
+   "of": null,
+   "q": "Què detecten els geòfons?",
+   "o": [
+    "La concentració de gasos tòxics",
+    "Partícules d'olor corporal",
+    "La calor corporal de les víctimes",
+    "Vibracions o sorolls provocats per les víctimes"
+   ],
+   "a": 3,
+   "e": "Els geòfons detecten vibracions o sorolls provocats per les víctimes, com cops o moviments; necessiten un entorn sense sorolls externs.",
+   "p": "11"
+  },
+  {
+   "id": "t30-g027",
+   "tema": 30,
+   "of": null,
+   "q": "Com s'anomena la maniobra pròpia del gos de recerca en què rastreja l'aire buscant partícules d'olor corporal?",
+   "o": [
+    "Marcatge",
+    "Venteig",
+    "Rastreig",
+    "Escolta"
+   ],
+   "a": 1,
+   "e": "El venteig és la maniobra del gos que rastreja l'aire buscant partícules d'olor corporal.",
+   "p": "12"
+  },
+  {
+   "id": "t30-g028",
+   "tema": 30,
+   "of": null,
+   "q": "Mentre treballa un gos de recerca, què cal fer segons el manual?",
+   "o": [
+    "Continuar desenrunant per agilitzar la recerca",
+    "Aturar tota activitat i retirar els equips d'intervenció de la zona calenta",
+    "Fer servir els geòfons simultàniament a la mateixa zona",
+    "Acompanyar el gos amb diversos bombers per marcar-ne el recorregut i desenrunar on s'aturi"
+   ],
+   "a": 1,
+   "e": "Cal aturar tota activitat (silenci i immobilitat), retirar els equips de la zona calenta i coordinar-se amb el guia caní.",
+   "p": "12"
+  },
+  {
+   "id": "t30-g029",
+   "tema": 30,
+   "of": null,
+   "q": "Segons els criteris bàsics d'apuntalament dels Bombers de la Generalitat, quina distància màxima hi pot haver entre puntals?",
+   "o": [
+    "50 centímetres",
+    "1 metre",
+    "1,5 metres",
+    "2 metres"
+   ],
+   "a": 1,
+   "e": "La distància entre puntals no pot superar el metre. (Atenció: '1,5 m' apareix com a distractor en exàmens antics.)",
+   "p": "13"
+  },
+  {
+   "id": "t30-g030",
+   "tema": 30,
+   "of": null,
+   "q": "Quina resistència màxima es considera per a un puntal en els criteris d'apuntalament dels Bombers?",
+   "o": [
+    "1.000 kg",
+    "500 kg",
+    "2.000 kg",
+    "5.000 kg"
+   ],
+   "a": 0,
+   "e": "Es considera que un puntal té una resistència màxima de 1.000 kg.",
+   "p": "13"
+  },
+  {
+   "id": "t30-g031",
+   "tema": 30,
+   "of": null,
+   "q": "Quin dels criteris següents NO és un criteri bàsic d'apuntalament dels Bombers de la Generalitat?",
+   "o": [
+    "Mantenir una via d'escapament neta d'obstacles",
+    "Entrar els puntals en càrrega de manera uniforme",
+    "Romandre a la zona afectada el temps i el personal imprescindibles",
+    "Intentar restituir la posició original de l'element danyat"
+   ],
+   "a": 3,
+   "e": "Un dels criteris és precisament NO intentar restituir la posició de l'element danyat.",
+   "p": "13"
+  },
+  {
+   "id": "t30-g032",
+   "tema": 30,
+   "of": null,
+   "q": "Segons el manual, quins són els tres grans grups d'apuntalaments segons la direcció de la càrrega que suporten?",
+   "o": [
+    "Interiors, exteriors i mixtos",
+    "Simples, dobles i triples",
+    "Verticals, horitzontals i inclinats",
+    "Verticals, horitzontals i en creu"
+   ],
+   "a": 2,
+   "e": "Es distingeixen apuntalaments verticals, horitzontals i inclinats (també anomenats oblics).",
+   "p": "13"
+  },
+  {
+   "id": "t30-g033",
+   "tema": 30,
+   "of": null,
+   "q": "Quins són els apuntalaments més habituals en les intervencions de bombers en col·lapses estructurals?",
+   "o": [
+    "Els horitzontals",
+    "Els inclinats",
+    "Els oblics de tornapuntes",
+    "Els verticals"
+   ],
+   "a": 3,
+   "e": "Els apuntalaments verticals són els més habituals; sostenen elements horitzontals com forjats, sostres o bigues.",
+   "p": "13"
+  },
+  {
+   "id": "t30-g034",
+   "tema": 30,
+   "of": null,
+   "q": "En un apuntalament vertical bàsic, quin element és el tauló de fusta que recull i reparteix la càrrega de l'element danyat?",
+   "o": [
+    "El jaç de taulons",
+    "El tornapuntes",
+    "El sotapont",
+    "La falca"
+   ],
+   "a": 2,
+   "e": "El sotapont recull i reparteix la càrrega de l'element danyat (a dalt); el jaç de taulons distribueix el pes a la base.",
+   "p": "13"
+  },
+  {
+   "id": "t30-g035",
+   "tema": 30,
+   "of": null,
+   "q": "Quina funció té el jaç de taulons en un apuntalament vertical?",
+   "o": [
+    "Fer de puntal inclinat",
+    "Recollir la càrrega de l'element danyat a la part superior",
+    "Distribuir el pes al terra o a l'estructura inferior",
+    "Fixar el puntal a la paret lateral"
+   ],
+   "a": 2,
+   "e": "El jaç de taulons està situat a la base i distribueix el pes al terra o a l'estructura inferior.",
+   "p": "13"
+  },
+  {
+   "id": "t30-g036",
+   "tema": 30,
+   "of": null,
+   "q": "Com treballen els apuntalaments horitzontals segons el manual?",
+   "o": [
+    "En empenta lateral, oferint resistència a pressions o desplaçaments horitzontals",
+    "Suspenent l'element danyat des de dalt",
+    "En tracció i compressió diagonal",
+    "Traslladant les càrregues verticals cap avall fins al terreny a través de jaços"
+   ],
+   "a": 0,
+   "e": "Els horitzontals no traslladen càrregues cap avall, sinó que treballen en empenta lateral.",
+   "p": "15"
+  },
+  {
+   "id": "t30-g037",
+   "tema": 30,
+   "of": null,
+   "q": "Quina d'aquestes és una situació habitual d'ús dels apuntalaments horitzontals?",
+   "o": [
+    "Substituir puntualment un pilar",
+    "Sostenir un forjat que ha perdut capacitat portant",
+    "Reforçar parets laterals en excavacions o rases",
+    "Sostenir una biga des del terra"
+   ],
+   "a": 2,
+   "e": "S'utilitzen per estabilitzar murs que poden desplomar-se, reforçar parets en rases o excavacions i assegurar murs mitgers.",
+   "p": "15"
+  },
+  {
+   "id": "t30-g038",
+   "tema": 30,
+   "of": null,
+   "q": "En intervencions amb persones atrapades dins d'una rasa, com es fan els apuntalaments horitzontals segons el manual?",
+   "o": [
+    "Tots alhora abans de començar a excavar, des de la part superior de la rasa",
+    "Només un cop extreta la víctima",
+    "De manera successiva a mesura que s'aprofundeix el desenrunament",
+    "Només a la part superior de la rasa"
+   ],
+   "a": 2,
+   "e": "És habitual fer apuntalaments horitzontals successius a mesura que s'aprofundeix el desenrunament.",
+   "p": "16"
+  },
+  {
+   "id": "t30-g039",
+   "tema": 30,
+   "of": null,
+   "q": "Com treballen els apuntalaments inclinats o oblics?",
+   "o": [
+    "En tracció i compressió diagonal",
+    "Transmetent càrregues verticals al sotapont",
+    "Només a tracció",
+    "En empenta lateral pura"
+   ],
+   "a": 0,
+   "e": "Els oblics treballen en tracció i compressió diagonal per contrarestar el desplaçament o enfonsament d'un mur.",
+   "p": "16"
+  },
+  {
+   "id": "t30-g040",
+   "tema": 30,
+   "of": null,
+   "q": "Com s'anomenen els elements oblics que fan la funció de puntal inclinat?",
+   "o": [
+    "Sotaponts",
+    "Falques",
+    "Jaços",
+    "Tornapuntes"
+   ],
+   "a": 3,
+   "e": "Els tornapuntes són els elements oblics que fan de puntal inclinat; poden ser metàl·lics o de fusta.",
+   "p": "16"
+  },
+  {
+   "id": "t30-g041",
+   "tema": 30,
+   "of": null,
+   "q": "Quin angle amb el terra recomana el manual per als apuntalaments inclinats?",
+   "o": [
+    "Entre 60º i 80º",
+    "Exactament 90º",
+    "Entre 15º i 30º",
+    "Entre 45º i 60º"
+   ],
+   "a": 3,
+   "e": "L'apuntalament inclinat ha de formar generalment un angle d'entre 45º i 60º amb el terra.",
+   "p": "17"
+  },
+  {
+   "id": "t30-g042",
+   "tema": 30,
+   "of": null,
+   "q": "En la senyalització de seguretat d'una estructura col·lapsada, què indica el color verd?",
+   "o": [
+    "Presència de víctimes",
+    "Rutes transitables",
+    "Zones de perill",
+    "Prohibició de pas"
+   ],
+   "a": 1,
+   "e": "El vermell indica perill, el verd rutes transitables i la X prohibeix el pas.",
+   "p": "17"
+  },
+  {
+   "id": "t30-g043",
+   "tema": 30,
+   "of": null,
+   "q": "Quan es detecta una víctima en una estructura col·lapsada, quin símbol s'ha de marcar i de quina mida aproximada?",
+   "o": [
+    "Una gran V d'uns 50 cm",
+    "Una V d'uns 20 cm",
+    "Una gran X d'uns 50 cm",
+    "Un cercle d'1 m"
+   ],
+   "a": 0,
+   "e": "Cal marcar el punt amb una gran V d'uns 50 cm, que indica la presència d'una víctima potencial, viva o morta, sense confirmar.",
+   "p": "18"
+  },
+  {
+   "id": "t30-g044",
+   "tema": 30,
+   "of": null,
+   "q": "En el marcatge de víctimes, què indica la inscripció 'D - 2' sota la V?",
+   "o": [
+    "Dues víctimes vives confirmades",
+    "Dues víctimes mortes confirmades",
+    "Dos dies de treball al sector",
+    "Dos desapareguts"
+   ],
+   "a": 1,
+   "e": "L - n indica el nombre de víctimes vives confirmades i D - n el de víctimes mortes confirmades.",
+   "p": "18"
+  },
+  {
+   "id": "t30-g045",
+   "tema": 30,
+   "of": null,
+   "q": "Si sota una V hi ha escrit 'L - 2' i es rescata una víctima viva, com s'ha d'actualitzar el marcatge?",
+   "o": [
+    "Afegir 'L + 1' a sota",
+    "Ratllar la línia anterior i escriure 'L - 1'",
+    "Esborrar la V i fer-ne una de nova",
+    "No cal actualitzar-lo fins al final"
+   ],
+   "a": 1,
+   "e": "Cal ratllar la línia anterior i escriure 'L - 1' per reflectir que queda una víctima viva pendent de rescat.",
+   "p": "18"
+  },
+  {
+   "id": "t30-g046",
+   "tema": 30,
+   "of": null,
+   "q": "Què significa que totes les línies 'L' i 'D' sota una V hagin estat ratllades?",
+   "o": [
+    "Que totes les víctimes detectades han estat evacuades i la zona queda revisada",
+    "Que les dades eren errònies",
+    "Que cal fer recerca canina",
+    "Que la zona és insegura i cal abandonar-la"
+   ],
+   "a": 0,
+   "e": "Quan totes les línies han estat ratllades, s'entén que totes les víctimes detectades han estat evacuades i la zona queda revisada ('Clear').",
+   "p": "18"
+  },
+  {
+   "id": "t30-g047",
+   "tema": 30,
+   "of": null,
+   "q": "Com a norma general, a quina distància mínima del lloc del col·lapse s'han de col·locar els vehicles?",
+   "o": [
+    "A una distància d'una edificació",
+    "A una distància de dues edificacions no afectades",
+    "Just davant de l'edificació afectada",
+    "A 10 metres"
+   ],
+   "a": 1,
+   "e": "Els vehicles s'haurien de col·locar a una distància mínima de dues edificacions no afectades respecte al lloc del col·lapse.",
+   "p": "20"
+  },
+  {
+   "id": "t30-g048",
+   "tema": 30,
+   "of": null,
+   "q": "En carrers amb pendent, on s'han de situar els vehicles respecte l'edificació col·lapsada?",
+   "o": [
+    "Per sobre de l'edificació afectada",
+    "Indistintament, segons l'espai disponible",
+    "Per sota de l'edificació afectada",
+    "Davant mateix de la façana"
+   ],
+   "a": 0,
+   "e": "En carrers amb pendent cal situar els vehicles per sobre de l'edificació afectada per no quedar atrapats per fluxos de runa.",
+   "p": "20"
+  },
+  {
+   "id": "t30-g049",
+   "tema": 30,
+   "of": null,
+   "q": "Quina característica ha de tenir l'equip SOS en una intervenció en estructures col·lapsades?",
+   "o": [
+    "Ha de fer també les tasques de recerca física",
+    "No ha de tenir cap altra funció operativa mentre estigui assignat com a equip de suport d'emergència",
+    "Només s'activa un cop finalitzat el rescat",
+    "Ha d'estar format pel guaita i el comandament, que també col·laboren en les tasques de rescat quan l'operatiu ho requereix"
+   ],
+   "a": 1,
+   "e": "L'equip SOS ha d'estar equipat, conèixer les rutes d'evacuació i no ha de tenir cap altra funció mentre està assignat.",
+   "p": "20"
+  },
+  {
+   "id": "t30-g050",
+   "tema": 30,
+   "of": null,
+   "q": "Quina mesura bàsica per a la població afectada consisteix a evacuar edificis adjacents que puguin veure's afectats per un col·lapse en cadena?",
+   "o": [
+    "Atenció psicosocial",
+    "Perímetre de seguretat",
+    "Control de circulació",
+    "Desallotjament preventiu"
+   ],
+   "a": 3,
+   "e": "El desallotjament preventiu és l'evacuació d'edificis adjacents que puguin veure's afectats per col·lapse en cadena o efecte dominó.",
+   "p": "21"
+  },
+  {
+   "id": "t30-g051",
+   "tema": 30,
+   "of": null,
+   "q": "En l'explosió d'un bloc de pisos a Torroella de Montgrí (2021), segons el manual, es va activar:",
+   "o": [
+    "L'equip d'atenció psicosocial",
+    "Un equip USAR internacional",
+    "El Mecanisme Europeu de Protecció Civil",
+    "El GREC per primera vegada"
+   ],
+   "a": 0,
+   "e": "El manual cita que a Torroella de Montgrí (2021) es va activar l'equip d'atenció psicosocial per atendre veïns i familiars.",
+   "p": "21"
+  },
+  {
+   "id": "t30-g052",
+   "tema": 30,
+   "of": null,
+   "q": "Quina protecció respiratòria indica el manual davant la presència de pols en suspensió en una estructura col·lapsada?",
+   "o": [
+    "Mascareta quirúrgica",
+    "Mascareta FFP3",
+    "Cap: només cal en presència d'amiant",
+    "Mascareta FFP1"
+   ],
+   "a": 1,
+   "e": "La pols en suspensió fa imprescindible portar mascareta FFP3; amb risc d'amiant o partícules tòxiques cal ERA.",
+   "p": "21"
+  },
+  {
+   "id": "t30-g053",
+   "tema": 30,
+   "of": null,
+   "q": "En el protocol de seguretat LACES, què representa la lletra L?",
+   "o": [
+    "Look (guaita)",
+    "Lliure pas",
+    "Línia de vida",
+    "Llum"
+   ],
+   "a": 0,
+   "e": "LACES: Look (guaita), Ancoratge, Comunicacions, Escapament i Seguretat (refugi).",
+   "p": "22"
+  },
+  {
+   "id": "t30-g054",
+   "tema": 30,
+   "of": null,
+   "q": "En el protocol LACES, què és l'Ancoratge?",
+   "o": [
+    "Assegurar els bombers amb arnès a un punt fix de l'estructura abans d'entrar a la zona calenta",
+    "Establir un punt d'entrada controlat i identificable per a la traçabilitat de l'equip",
+    "Ancorar els vehicles en carrers amb pendent",
+    "Fixar els puntals al terra amb falques"
+   ],
+   "a": 1,
+   "e": "L'ancoratge és establir un punt d'entrada controlat i identificable que assegura que tothom que entra està registrat i en contacte.",
+   "p": "22"
+  },
+  {
+   "id": "t30-g055",
+   "tema": 30,
+   "of": null,
+   "q": "En el protocol LACES, com ha de ser la zona de Seguretat (refugi)?",
+   "o": [
+    "Un espai prèviament avaluat dins l'escenari, relativament estable i accessible en pocs segons",
+    "L'Àrea Sanitària",
+    "Una zona fora del perímetre, a dues edificacions de distància",
+    "El vehicle de comandament"
+   ],
+   "a": 0,
+   "e": "El refugi és un espai dins la zona calenta, prèviament avaluat, relativament estable i accessible en pocs segons; no substitueix l'evacuació.",
+   "p": "22"
+  },
+  {
+   "id": "t30-g056",
+   "tema": 30,
+   "of": null,
+   "q": "Quin senyal acústic indica l'evacuació immediata de la zona per perill imminent?",
+   "o": [
+    "Tocs curts repetitius",
+    "3 tocs curts",
+    "1 toc llarg + 1 toc curt",
+    "1 toc llarg"
+   ],
+   "a": 1,
+   "e": "3 tocs curts: evacuació immediata; 1 toc llarg: aturada mantenint posicions; 1 llarg + 1 curt: es reprenen les operacions; tocs curts repetitius: socors.",
+   "p": "23"
+  },
+  {
+   "id": "t30-g057",
+   "tema": 30,
+   "of": null,
+   "q": "Què significa el senyal acústic d'1 toc llarg en una intervenció en estructures col·lapsades?",
+   "o": [
+    "Reprendre les operacions",
+    "Socors",
+    "Evacuació immediata",
+    "Aturada de totes les operacions, mantenint posicions"
+   ],
+   "a": 3,
+   "e": "1 toc llarg indica l'aturada de totes les operacions mantenint posicions.",
+   "p": "23"
+  },
+  {
+   "id": "t30-g058",
+   "tema": 30,
+   "of": null,
+   "q": "Quin senyal acústic indica que es reprenen les operacions perquè la situació s'ha estabilitzat?",
+   "o": [
+    "Tocs curts repetitius",
+    "3 tocs curts",
+    "1 toc llarg + 1 toc curt",
+    "2 tocs llargs"
+   ],
+   "a": 2,
+   "e": "1 toc llarg + 1 toc curt indica que es reprenen les operacions.",
+   "p": "23"
+  },
+  {
+   "id": "t30-g059",
+   "tema": 30,
+   "of": null,
+   "q": "Segons el manual, quins gasos tòxics poden contaminar l'atmosfera d'una estructura col·lapsada?",
+   "o": [
+    "Butà, propà i hidrogen",
+    "Ozó, nitrogen i argó",
+    "Clor, amoníac i fosgè",
+    "CO, CO₂ i metà"
+   ],
+   "a": 3,
+   "e": "L'ambient pot estar contaminat per gasos tòxics com el CO, el CO₂ o el metà, ser deficient en oxigen o contenir pols nociva (amiant).",
+   "p": "24"
+  },
+  {
+   "id": "t30-g060",
+   "tema": 30,
+   "of": null,
+   "q": "Davant el risc d'incendi latent sota la runa, què indica el manual?",
+   "o": [
+    "Retirar ràpidament els elements de runa per ventilar la zona i aplicar raig directe sobre els punts calents",
+    "Inundar sempre la zona amb aigua",
+    "Fer una detecció tèrmica prèvia, controlar les atmosferes i treballar amb extintors i línies de seguretat",
+    "Esperar 24 h abans d'intervenir"
+   ],
+   "a": 2,
+   "e": "Cal fer detecció tèrmica prèvia, controlar les atmosferes i treballar amb extintors i línies de seguretat preparades.",
+   "p": "24"
+  },
+  {
+   "id": "t30-o001",
+   "tema": 30,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "88. Quina de les afirmacions següents és CORRECTA?",
+   "o": [
+    "El sotapont és l’element que assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà al terra.",
+    "El sotapont és l’element que no assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà inclinat en cas de murs de contenció.",
+    "El sotapont és l’element que assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà perpendicular al sostre.",
+    "El sotapont és l’element que assegura la uniforme repartició dels esforços a absorbir pels puntals i es col·locarà al sostre."
+   ],
+   "a": 3,
+   "e": "El sotapont recull i reparteix la càrrega de l'element danyat, és a dir, va a dalt, contra el sostre. El que va a terra és el jaç de taulons.",
+   "p": "13"
+  },
+  {
+   "id": "t30-o002",
+   "tema": 30,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "56. Per apuntalar una jàssera plana, quin és el tipus d’apuntalament més adequat?",
+   "o": [
+    "Creu de Sant Andreu",
+    "Horitzontal",
+    "Inclinat",
+    "Vertical"
+   ],
+   "a": 3,
+   "e": "Els apuntalaments verticals sostenen elements horitzontals com forjats, sostres o bigues i transmeten la càrrega cap al sòl.",
+   "p": "13"
+  },
+  {
+   "id": "t30-o003",
+   "tema": 30,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "63. En funció dels esforços que han d’absorbir els apuntalaments, es poden dividir en els següents tipus:",
+   "o": [
+    "Verticals i horitzontals",
+    "Verticals",
+    "Verticals, horitzontals i oblics",
+    "Horitzontals i oblics"
+   ],
+   "a": 2,
+   "e": "Segons la direcció de la càrrega es distingeixen apuntalaments verticals, horitzontals i inclinats (també anomenats oblics).",
+   "p": "13 i 16"
+  },
+  {
+   "id": "t30-o004",
+   "tema": 30,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "44. El concepte d’apuntalament es defineix així:",
+   "o": [
+    "És una armadura feta de puntals que serveix de sosteniment temporal d’un element estructural",
+    "Són uns pilars metàl·lics molt prims que es col·loquen per si l’estructura principal falla",
+    "És una estructura de suport complementària a la pròpia de l’edifici",
+    "És una estructura que serveix fins que l’estructura principal entra en càrrega"
+   ],
+   "a": 0,
+   "e": "Els apuntalaments són estructures provisionals que permeten assegurar elements inestables en una construcció col·lapsada o malmesa.",
+   "p": "12"
+  }
+ ]
+}

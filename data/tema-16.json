@@ -1,0 +1,997 @@
+{
+ "tema": 16,
+ "titol": "Assistències tècniques",
+ "font": "Tema-16-MAN.ATXX.000.pdf",
+ "preguntes": [
+  {
+   "id": "t16-g001",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el MAN.ATXX.000, quina de les següents NO és una de les particularitats pròpies de cada assistència tècnica que cal tenir en compte?",
+   "o": [
+    "L'equipament i les tècniques adequades a cada entorn",
+    "El marc legal que fixa els límits i responsabilitats",
+    "Els riscos específics, que s'han d'identificar i minimitzar",
+    "El cost econòmic del servei per a la persona sol·licitant"
+   ],
+   "a": 3,
+   "e": "El manual cita tres particularitats: riscos específics, equipament i tècniques adequades i marc legal. El cost del servei no hi apareix.",
+   "p": "3"
+  },
+  {
+   "id": "t16-g002",
+   "tema": 16,
+   "of": null,
+   "q": "D'acord amb la carta de serveis del Cos de Bombers, el salvament d'animals:",
+   "o": [
+    "Requereix sempre la presència prèvia d'un veterinari al lloc",
+    "Pot incloure una primera assistència sanitària a l'animal mentre no arriba un veterinari",
+    "Només es pot fer fora de la zona calenta de l'emergència",
+    "No hi és inclòs i correspon en exclusiva als Agents Rurals o al servei veterinari municipal"
+   ],
+   "a": 1,
+   "e": "La carta de serveis inclou explícitament el salvament d'animals, fins i tot dins la zona calenta, i els bombers poden fer una primera assistència sanitària mentre no arriba el veterinari.",
+   "p": "4"
+  },
+  {
+   "id": "t16-g003",
+   "tema": 16,
+   "of": null,
+   "q": "Quin és el primer dels passos previs que indica el manual abans d'entrar en contacte amb un animal?",
+   "o": [
+    "Adoptar una aproximació progressiva respectant el seu espai vital",
+    "Explorar alternatives sense contacte directe, com localitzar el propietari",
+    "Protegir-se amb un EPI resistent a mossegades i preparar el material de captura adequat",
+    "Valorar la força i el pes de l'animal abans de la captura"
+   ],
+   "a": 1,
+   "e": "El pas 1 és explorar alternatives sense contacte (localitzar el propietari, confinar l'animal, demanar suport especialitzat). La resta són els passos 3, 4 i 5.",
+   "p": "4"
+  },
+  {
+   "id": "t16-g004",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el manual, l'actuació en una intervenció amb animals ha de ser:",
+   "o": [
+    "Ràpida, contundent, sorollosa i dissuasiva",
+    "Immediata, directa, visible i enèrgica",
+    "Coordinada, ràpida, il·luminada i amb sirena",
+    "Silenciosa, gradual, tranquil·la i segura"
+   ],
+   "a": 3,
+   "e": "El resum del manual és: silenciosa, gradual, tranquil·la i segura (silenci, gradualitat, serenitat i fermesa).",
+   "p": "4"
+  },
+  {
+   "id": "t16-g005",
+   "tema": 16,
+   "of": null,
+   "q": "La captura química d'animals descrita al manual:",
+   "o": [
+    "Es fa amb xarxes de niló impregnades de sedant",
+    "És la tècnica preferent per a gats i aus petites",
+    "La pot fer qualsevol bomber equipat amb llaç, salabre i guants gruixuts de cuir",
+    "Està reservada a veterinaris o personal acreditat i usa dards anestèsics"
+   ],
+   "a": 3,
+   "e": "La captura química és reservada a veterinaris o personal acreditat, amb dards anestèsics disparats amb sarbatanes o rifles de CO2, per a animals agressius o d'alt risc.",
+   "p": "4"
+  },
+  {
+   "id": "t16-g006",
+   "tema": 16,
+   "of": null,
+   "q": "Dins dels recursos de captura física, els salabres s'utilitzen principalment per a:",
+   "o": [
+    "Rèptils grans",
+    "Animals petits",
+    "Bestiar boví",
+    "Mamífers mitjans"
+   ],
+   "a": 1,
+   "e": "El manual indica salabres per a animals petits; els llaços són per a mamífers mitjans o rèptils grans.",
+   "p": "4"
+  },
+  {
+   "id": "t16-g007",
+   "tema": 16,
+   "of": null,
+   "q": "En un gos, un lladruc greu i mantingut indica:",
+   "o": [
+    "Seguretat i voluntat de defensar-se",
+    "Inseguretat i nerviosisme",
+    "Incertesa o actitud indefinida",
+    "Dolor intens per lesions internes"
+   ],
+   "a": 0,
+   "e": "El lladruc greu i mantingut mostra seguretat i voluntat de defensar-se. El feble i espaiat indica incertesa; l'agut i repetitiu, inseguretat.",
+   "p": "5"
+  },
+  {
+   "id": "t16-g008",
+   "tema": 16,
+   "of": null,
+   "q": "Davant d'un gos amb un lladruc agut i repetitiu, el manual aconsella:",
+   "o": [
+    "Mantenir-li el contacte visual directe i prolongat per mostrar-li autoritat",
+    "Procedir directament a la captura química",
+    "No acorralar-lo i deixar-li sempre una via d'escapament",
+    "Acostar-s'hi ràpidament per sorpresa per darrere"
+   ],
+   "a": 2,
+   "e": "Aquest lladruc reflecteix inseguretat i nerviosisme: convé no acorralar l'animal i deixar-li una via d'escapament.",
+   "p": "5"
+  },
+  {
+   "id": "t16-g009",
+   "tema": 16,
+   "of": null,
+   "q": "Un cop assegurat un gos, què és imprescindible segons el manual?",
+   "o": [
+    "Col·locar-li un morrió, comercial o improvisat",
+    "Transportar-lo sempre dins d'una gàbia tancada",
+    "Embolicar-lo amb una tovallola per tapar-li la cara",
+    "Aplicar-li un travó en una extremitat"
+   ],
+   "a": 0,
+   "e": "El manual diu que, un cop assegurat el gos, és imprescindible col·locar un morrió, ja sigui comercial o improvisat.",
+   "p": "5"
+  },
+  {
+   "id": "t16-g010",
+   "tema": 16,
+   "of": null,
+   "q": "En quin entorn el risc de mossegada d'un gos és especialment elevat, segons el manual?",
+   "o": [
+    "En parcs oberts amb vies de fugida",
+    "Dins de vehicles, percebuts com a territori propi",
+    "A la via pública, lluny del seu entorn habitual",
+    "En finques aïllades amb tanca o jardí"
+   ],
+   "a": 1,
+   "e": "Els vehicles són espais petits que el gos percep com a territori propi, on el risc de mossegada és especialment elevat.",
+   "p": "5-6"
+  },
+  {
+   "id": "t16-g011",
+   "tema": 16,
+   "of": null,
+   "q": "Per què s'ha d'evitar sempre l'ús del llaç de captura amb els gats?",
+   "o": [
+    "Perquè augmenta el risc d'estampida",
+    "Perquè el gat pot perdre la cua per autotomia",
+    "Perquè hi ha un alt risc d'asfíxia",
+    "Perquè només el poden usar veterinaris"
+   ],
+   "a": 2,
+   "e": "El manual indica que en gats cal evitar el llaç de captura per l'alt risc d'asfíxia.",
+   "p": "6"
+  },
+  {
+   "id": "t16-g012",
+   "tema": 16,
+   "of": null,
+   "q": "Abans de fer un rescat en alçada d'un gat enfilat a un arbre, és recomanable confirmar que hi porta almenys:",
+   "o": [
+    "6 hores",
+    "48 hores",
+    "12 hores",
+    "24 hores"
+   ],
+   "a": 3,
+   "e": "El manual recomana confirmar que el gat porta almenys 24 hores a l'arbre, ja que normalment baixa sol.",
+   "p": "6"
+  },
+  {
+   "id": "t16-g013",
+   "tema": 16,
+   "of": null,
+   "q": "Si un gat es deixa manipular, el manual indica que es pot agafar:",
+   "o": [
+    "Pel plec del clatell, sostenint alhora les potes posteriors",
+    "Amb un llaç al coll i una mà sota el ventre",
+    "Per la cua i el plec del clatell alhora",
+    "Per les potes anteriors, amb el cap cap avall i allunyat del cos"
+   ],
+   "a": 0,
+   "e": "Si el gat es deixa manipular, s'agafa pel plec del clatell sostenint les potes posteriors.",
+   "p": "6"
+  },
+  {
+   "id": "t16-g014",
+   "tema": 16,
+   "of": null,
+   "q": "Quin és el principal perill quan s'intervé amb porcs i ovelles en grup?",
+   "o": [
+    "La transmissió de ràbia",
+    "L'autotomia de la cua",
+    "Les coces laterals",
+    "L'estampida"
+   ],
+   "a": 3,
+   "e": "En suids i òvids el principal perill és l'estampida, ja que el pànic col·lectiu pot provocar lesions a animals i persones.",
+   "p": "6"
+  },
+  {
+   "id": "t16-g015",
+   "tema": 16,
+   "of": null,
+   "q": "Amb suids i òvids, la manipulació directa només és recomanable:",
+   "o": [
+    "Si el grup és de més de deu animals",
+    "Quan es fa amb un mínim de tres bombers",
+    "Quan l'animal està sedat amb teleanestèsia per un veterinari acreditat",
+    "En animals joves o aplicant tècniques específiques de granja"
+   ],
+   "a": 3,
+   "e": "La manipulació directa només es recomana en animals joves o amb tècniques de granja; a la resta, tanques, passadissos o elements dissuasius.",
+   "p": "7"
+  },
+  {
+   "id": "t16-g016",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el manual, pel que fa a les coces d'èquids i bòvids:",
+   "o": [
+    "Els cavalls coceen sobretot cap enrere i els bovins també de forma lateral",
+    "Cap dels dos grups cou; el risc principal és la mossegada",
+    "Els bovins coceen només cap enrere i els cavalls sobretot de forma lateral",
+    "Tots dos coceen sobretot cap endavant"
+   ],
+   "a": 0,
+   "e": "El risc més important són les coces: en cavalls principalment cap enrere i en bovins també de forma lateral.",
+   "p": "7"
+  },
+  {
+   "id": "t16-g017",
+   "tema": 16,
+   "of": null,
+   "q": "Què són els travons que es poden aplicar a cavalls i bestiar boví?",
+   "o": [
+    "Bènes per tapar els ulls de l'animal",
+    "Cordes que subjecten una extremitat",
+    "Eslingues per aixecar animals grans",
+    "Tanques mòbils per conduir el bestiar"
+   ],
+   "a": 1,
+   "e": "El manual defineix els travons com cordes que subjecten una extremitat.",
+   "p": "7"
+  },
+  {
+   "id": "t16-g018",
+   "tema": 16,
+   "of": null,
+   "q": "Quan cal immobilitzar o aixecar un animal gran, el manual indica que:",
+   "o": [
+    "S'ha d'aixecar sempre amb cordes lligades al coll",
+    "Mai s'ha de manipular ni arrossegar per les extremitats posteriors",
+    "S'ha d'arrossegar per les extremitats posteriors si no hi ha eslingues",
+    "S'han de fer servir eslingues només si l'animal està conscient"
+   ],
+   "a": 1,
+   "e": "S'han d'usar eslingues ben col·locades; en cap cas s'ha d'arrossegar o manipular l'animal per les extremitats posteriors.",
+   "p": "7"
+  },
+  {
+   "id": "t16-g019",
+   "tema": 16,
+   "of": null,
+   "q": "Quan és imprescindible actuar amb mamífers salvatges, la manipulació s'ha de fer, com a mínim, amb:",
+   "o": [
+    "Dues persones",
+    "Tres persones",
+    "Una persona",
+    "Quatre persones"
+   ],
+   "a": 0,
+   "e": "La manipulació de mamífers salvatges s'ha de fer, com a mínim, amb dues persones.",
+   "p": "7"
+  },
+  {
+   "id": "t16-g020",
+   "tema": 16,
+   "of": null,
+   "q": "Per a mamífers salvatges grans o perillosos, el manual indica que l'única opció viable és:",
+   "o": [
+    "La captura amb salabres i guants gruixuts",
+    "La conducció amb sorolls i planxes",
+    "La captura química amb teleanestèsia sota supervisió veterinària",
+    "La immobilització física amb xarxes i llaços, sense necessitat de veterinari"
+   ],
+   "a": 2,
+   "e": "Per als grans o perillosos només és viable la captura química amb teleanestèsia, sempre sota supervisió veterinària.",
+   "p": "7"
+  },
+  {
+   "id": "t16-g021",
+   "tema": 16,
+   "of": null,
+   "q": "Com s'ha de subjectar una au gran segons el manual?",
+   "o": [
+    "Dins la mà, amb suavitat però sense estrènyer",
+    "Contra el cos amb un braç, mentre l'altre controla el coll",
+    "Amb les potes cap enrere i les ales recollides, sense controlar el coll",
+    "Per les ales esteses, lluny del cos"
+   ],
+   "a": 1,
+   "e": "Les aus grans s'aguanten contra el cos amb un braç mentre l'altre controla el coll. Les petites, dins la mà; les mitjanes, potes enrere i ales recollides.",
+   "p": "8"
+  },
+  {
+   "id": "t16-g022",
+   "tema": 16,
+   "of": null,
+   "q": "El transport d'aus s'ha de fer preferentment:",
+   "o": [
+    "En gàbies compartides amb altres espècies",
+    "Subjectades per les potes",
+    "En un ambient il·luminat i ventilat",
+    "En un ambient fosc"
+   ],
+   "a": 3,
+   "e": "Les aus es transporten preferentment en ambient fosc; cal evitar barrejar espècies en una mateixa gàbia.",
+   "p": "7-8"
+  },
+  {
+   "id": "t16-g023",
+   "tema": 16,
+   "of": null,
+   "q": "Quines espècies verinoses autòctones de Catalunya esmenta el manual?",
+   "o": [
+    "Els escurçons pirinenc i ibèric",
+    "La serp verda i la serp d'aigua",
+    "L'escurçó ibèric i la serp de collaret",
+    "La vibra cornuda i la serp blanca"
+   ],
+   "a": 0,
+   "e": "El manual esmenta els escurçons pirinenc i ibèric com a espècies verinoses autòctones.",
+   "p": "8"
+  },
+  {
+   "id": "t16-g024",
+   "tema": 16,
+   "of": null,
+   "q": "Els sauris (llangardaixos) s'han de subjectar:",
+   "o": [
+    "Per darrere les extremitats anteriors, controlant la cua",
+    "Per la cua, mantenint-los cap avall",
+    "Pels costats del cos, com les tortugues",
+    "Pel cap, amb ganxo o pinça"
+   ],
+   "a": 0,
+   "e": "S'han de subjectar per darrere les extremitats anteriors, controlant la cua, que poden perdre per autotomia.",
+   "p": "8"
+  },
+  {
+   "id": "t16-g025",
+   "tema": 16,
+   "of": null,
+   "q": "Com s'ha d'agafar una tortuga segons el manual?",
+   "o": [
+    "Per la part posterior de la closca i la cua, amb el cap cap avall",
+    "Pels costats de la closca, evitant apropar-se a la boca",
+    "Amb un ganxo de serps per la part inferior",
+    "Pel cap i la closca alhora"
+   ],
+   "a": 1,
+   "e": "Els quelonis s'agafen pels costats de la closca, evitant la boca.",
+   "p": "8"
+  },
+  {
+   "id": "t16-g026",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el criteri operatiu dels Bombers, en quin cas d'himenòpters NO s'ha d'intervenir i es deriva a serveis apícoles?",
+   "o": [
+    "Eixam establert en una propietat privada sense afectació greu a tercers",
+    "Eixam volàtil davant d'una escola o un hospital",
+    "Eixam volàtil a la via pública",
+    "Vesper amb risc immediat per a les persones en una zona de concurrència pública"
+   ],
+   "a": 0,
+   "e": "Només s'intervé amb risc immediat per a persones o béns amb afectació a tercers. Els eixams establerts en propietats privades sense afectació greu es deriven a serveis apícoles.",
+   "p": "8-9"
+  },
+  {
+   "id": "t16-g027",
+   "tema": 16,
+   "of": null,
+   "q": "Les vespes (Vespula, Polistes) fan els nius de:",
+   "o": [
+    "Fibres vegetals mastegades (cel·lulosa)",
+    "Fulles seques enganxades amb resina",
+    "Cera amb cel·les hexagonals",
+    "Fang i saliva endurida"
+   ],
+   "a": 0,
+   "e": "Les vespes fan nius de fibres vegetals mastegades (cel·lulosa); les abelles viuen en ruscs de cera amb cel·les hexagonals.",
+   "p": "9"
+  },
+  {
+   "id": "t16-g028",
+   "tema": 16,
+   "of": null,
+   "q": "Quina afirmació sobre la vespa asiàtica (Vespa velutina) és correcta segons el manual?",
+   "o": [
+    "Fa els nius enterrats a nivell de terra",
+    "És més petita que les vespes autòctones i fa els nius sota teulades",
+    "És una espècie invasora que depreda sobretot abelles",
+    "Té un comportament poc defensiu"
+   ],
+   "a": 2,
+   "e": "És una espècie invasora del sud-est asiàtic, més gran que les autòctones, que depreda abelles; fa nius grans en zones altes i és molt defensiva.",
+   "p": "9"
+  },
+  {
+   "id": "t16-g029",
+   "tema": 16,
+   "of": null,
+   "q": "En un rescat aquàtic d'un animal, el risc principal és:",
+   "o": [
+    "La hipotèrmia",
+    "La fractura d'extremitats",
+    "La intoxicació per fums",
+    "El cop de calor"
+   ],
+   "a": 0,
+   "e": "En els rescats aquàtics el risc principal és la hipotèrmia: cal treure l'animal ràpid, protegir-lo amb mantes i vigilar les constants.",
+   "p": "10"
+  },
+  {
+   "id": "t16-g030",
+   "tema": 16,
+   "of": null,
+   "q": "D'acord amb el manual (amb la correcció de la guia orientativa), davant un cop de calor en un animal cal:",
+   "o": [
+    "Administrar-li oxigen i analgèsia abans del trasllat",
+    "Aplicar alcohol a les zones més irrigades del cos i hidratar-lo ràpidament amb aigua freda",
+    "Cobrir-lo amb mantes i mantenir-lo en un lloc fosc",
+    "Baixar-li la temperatura amb ruixats d'aigua, ombra i hidratació progressiva"
+   ],
+   "a": 3,
+   "e": "Amb la correcció de la guia, el text queda: ruixats d'aigua, ombra i hidratació progressiva fins al relleu veterinari. La referència a l'alcohol es va suprimir (trampa).",
+   "p": "10"
+  },
+  {
+   "id": "t16-g031",
+   "tema": 16,
+   "of": null,
+   "q": "En un rescat d'un animal en altura o paret, abans del moviment s'ha de:",
+   "o": [
+    "Administrar-li analgèsia en tots els casos",
+    "Comprovar que no hi hagi fractures que requereixin immobilització prèvia",
+    "Esperar sempre l'arribada del veterinari",
+    "Tapar-li els ulls i lligar-li les quatre extremitats per evitar que es mogui"
+   ],
+   "a": 1,
+   "e": "En rescats en altura cal utilitzar arnesos o bosses adaptades i, abans del moviment, comprovar que no hi hagi fractures.",
+   "p": "10"
+  },
+  {
+   "id": "t16-g032",
+   "tema": 16,
+   "of": null,
+   "q": "Quin element afegeix el manual a l'EPI en intervencions apícoles de risc elevat?",
+   "o": [
+    "Una màscara filtrant FFP3",
+    "Pantalons antitall i canyalleres",
+    "L'equip de respiració autònoma (ERA)",
+    "Un vestit de protecció química tipus 1"
+   ],
+   "a": 2,
+   "e": "Per a intervencions apícoles en risc elevat s'afegeix l'ús de l'ERA.",
+   "p": "11"
+  },
+  {
+   "id": "t16-g033",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el manual, els punts de risc propis dels rèptils són:",
+   "o": [
+    "Coces, banyes i urpes",
+    "Mossegades, cops de cua i constricció",
+    "Becades i cops d'ales",
+    "Picades i reaccions al·lèrgiques"
+   ],
+   "a": 1,
+   "e": "Rèptils: mossegades, cops de cua i constricció. Becades i cops d'ales són de les aus; picades, dels himenòpters.",
+   "p": "11"
+  },
+  {
+   "id": "t16-g034",
+   "tema": 16,
+   "of": null,
+   "q": "Després de serveis amb fauna salvatge, per prevenir zoonosis i paràsits, cal:",
+   "o": [
+    "Vacunar-se contra la ràbia en les 24 hores següents, en qualsevol cas de contacte",
+    "Esperar 48 hores abans de tornar a intervenir",
+    "Rentar només el material que ha tocat sang",
+    "Fer una autoinspecció per detectar paparres o altres ectoparàsits"
+   ],
+   "a": 3,
+   "e": "Entre les mesures bàsiques hi ha l'autoinspecció posterior a serveis amb fauna salvatge per detectar paparres i ectoparàsits.",
+   "p": "11"
+  },
+  {
+   "id": "t16-g035",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el manual, les lesions associades a l'ús de la motoserra solen afectar especialment:",
+   "o": [
+    "Mans, cames i cara",
+    "Tòrax, abdomen i braços",
+    "Esquena, espatlles i coll",
+    "Peus, genolls i malucs"
+   ],
+   "a": 0,
+   "e": "Les lesions solen ser greus i afectar especialment mans, cames i cara.",
+   "p": "12"
+  },
+  {
+   "id": "t16-g036",
+   "tema": 16,
+   "of": null,
+   "q": "Quin tipus de motoserra és més lleugera i maniobrable per a treballs en altura o espais reduïts?",
+   "o": [
+    "La compacta o d'arboricultura",
+    "L'estàndard d'ús general",
+    "La de benzina d'alta cilindrada",
+    "La de gran espasa"
+   ],
+   "a": 0,
+   "e": "Les compactes o d'arboricultura són més lleugeres i maniobrables per a treballs en altura o espais reduïts.",
+   "p": "12"
+  },
+  {
+   "id": "t16-g037",
+   "tema": 16,
+   "of": null,
+   "q": "Les motoserres elèctriques o de bateria es recomanen sobretot per a:",
+   "o": [
+    "Treballs amb pluja intensa o neu",
+    "Troncs de gran diàmetre en zones forestals",
+    "Treballs intensius i de llarga durada en zones forestals sense accés a electricitat",
+    "Entorns urbans o interiors, pel baix soroll i l'absència d'emissions"
+   ],
+   "a": 3,
+   "e": "Les de benzina són per a treballs intensius sense electricitat; les elèctriques o de bateria, per a entorns urbans o interiors.",
+   "p": "12"
+  },
+  {
+   "id": "t16-g038",
+   "tema": 16,
+   "of": null,
+   "q": "En una motoserra, l'espasa també s'anomena:",
+   "o": [
+    "Captor de cadena",
+    "Pinyó de tracció",
+    "Baula motriu",
+    "Barra guia"
+   ],
+   "a": 3,
+   "e": "L'espasa, també anomenada barra guia, és la peça metàl·lica allargada sobre la qual es desplaça la cadena.",
+   "p": "13"
+  },
+  {
+   "id": "t16-g039",
+   "tema": 16,
+   "of": null,
+   "q": "Com es defineix el pas de cadena d'una motoserra segons el manual?",
+   "o": [
+    "Distància entre tres reblons dividida per 2",
+    "Nombre total de dents de la cadena",
+    "Distància entre dos reblons consecutius",
+    "Amplada de la baula motriu"
+   ],
+   "a": 0,
+   "e": "El pas de cadena és la distància entre tres reblons dividida per 2. L'amplada de la baula motriu és la galga o espessor.",
+   "p": "13"
+  },
+  {
+   "id": "t16-g040",
+   "tema": 16,
+   "of": null,
+   "q": "L'amplada de la baula motriu d'una cadena de motoserra també es coneix com:",
+   "o": [
+    "Calibre de tall",
+    "Pas de cadena",
+    "Galga o espessor",
+    "Longitud d'espasa"
+   ],
+   "a": 2,
+   "e": "L'amplada de la baula motriu també es coneix com a galga o espessor.",
+   "p": "13"
+  },
+  {
+   "id": "t16-g041",
+   "tema": 16,
+   "of": null,
+   "q": "El fre de cadena atura immediatament el moviment de la cadena:",
+   "o": [
+    "Quan la cadena perd tensió",
+    "Només quan s'esgota l'oli de cadena",
+    "Quan el motor supera la temperatura màxima de funcionament de manera continuada",
+    "En cas de retrocés sobtat (kickback) o quan s'acciona manualment"
+   ],
+   "a": 3,
+   "e": "El fre de cadena és un element de seguretat que atura la cadena en cas de kickback o quan el bomber l'acciona manualment.",
+   "p": "13"
+  },
+  {
+   "id": "t16-g042",
+   "tema": 16,
+   "of": null,
+   "q": "Quina empunyadura de la motoserra incorpora l'accelerador?",
+   "o": [
+    "La davantera",
+    "Cap; l'accelerador és al cos del motor",
+    "La posterior",
+    "La lateral"
+   ],
+   "a": 2,
+   "e": "La davantera guia el tall; la posterior incorpora l'accelerador i permet regular la potència.",
+   "p": "13"
+  },
+  {
+   "id": "t16-g043",
+   "tema": 16,
+   "of": null,
+   "q": "Quina afirmació sobre l'oli de cadena és correcta segons el manual?",
+   "o": [
+    "És imprescindible tant en motoserres de combustió com en elèctriques",
+    "Només és necessari en les motoserres de benzina",
+    "Es barreja amb el combustible en un únic dipòsit en els models de dos temps",
+    "Només s'utilitza en espases de gran longitud"
+   ],
+   "a": 0,
+   "e": "Els models de benzina tenen dos dipòsits (combustible i oli de cadena) i l'oli és imprescindible tant en motoserres de combustió com elèctriques.",
+   "p": "13"
+  },
+  {
+   "id": "t16-g044",
+   "tema": 16,
+   "of": null,
+   "q": "Quan hi ha perill de caiguda de l'arbre, la zona de risc A ha de tenir un perímetre equivalent a:",
+   "o": [
+    "Dues vegades i mitja l'alçada de l'arbre",
+    "Una vegada l'alçada de l'arbre",
+    "Tres vegades l'alçada de l'arbre",
+    "Dues vegades l'alçada de l'arbre"
+   ],
+   "a": 0,
+   "e": "La zona de risc A és un perímetre de 2,5 vegades l'alçada de l'arbre, sense pas de vianants ni vehicles.",
+   "p": "15"
+  },
+  {
+   "id": "t16-g045",
+   "tema": 16,
+   "of": null,
+   "q": "La zona de risc B al voltant de l'operador de la motoserra té un radi mínim de:",
+   "o": [
+    "1 metre",
+    "2 metres",
+    "5 metres",
+    "3 metres"
+   ],
+   "a": 1,
+   "e": "Ningú, ni tan sols altres bombers, pot ser dins d'un radi mínim de 2 metres al voltant del bomber que talla.",
+   "p": "15"
+  },
+  {
+   "id": "t16-g046",
+   "tema": 16,
+   "of": null,
+   "q": "En el tall d'un arbre, el tall en forma de falca serveix per:",
+   "o": [
+    "Alliberar la tensió de les branques",
+    "Fer de frontissa durant la caiguda",
+    "Marcar la direcció de caiguda",
+    "Evitar el retrocés de la cadena"
+   ],
+   "a": 2,
+   "e": "El primer tall en falca marca la direcció de caiguda; el tall des de la part oposada deixa uns centímetres que fan de frontissa.",
+   "p": "16"
+  },
+  {
+   "id": "t16-g047",
+   "tema": 16,
+   "of": null,
+   "q": "Per facilitar la posterior retirada per part dels serveis municipals, quina alçada de tronc cal deixar per sobre del terra?",
+   "o": [
+    "Un metre",
+    "Dos metres",
+    "Mig metre",
+    "Un metre i mig"
+   ],
+   "a": 0,
+   "e": "Cal deixar un metre de tronc per sobre del terra per possibilitar l'embragatge i l'extracció de la resta.",
+   "p": "16"
+  },
+  {
+   "id": "t16-g048",
+   "tema": 16,
+   "of": null,
+   "q": "En un tall horitzontal d'una branca o tronc amb un sol punt de recolzament:",
+   "o": [
+    "Es fa primer un tall en falca i després la frontissa",
+    "Es fa un únic tall des de la part superior",
+    "El primer tall és el superior i el segon l'inferior",
+    "El primer tall és l'inferior i el segon el superior"
+   ],
+   "a": 3,
+   "e": "Amb un punt de recolzament: primer l'inferior, després el superior. Amb dos punts és a l'inrevés (primer el superior).",
+   "p": "16-17"
+  },
+  {
+   "id": "t16-g049",
+   "tema": 16,
+   "of": null,
+   "q": "Abans de trossejar una branca caiguda, quines branques secundàries s'han de retallar primer?",
+   "o": [
+    "Les que no estan recolzades al terra",
+    "Les de més diàmetre",
+    "Les més properes al tronc principal",
+    "Les que estan recolzades al terra"
+   ],
+   "a": 0,
+   "e": "Cal retallar les secundàries començant sempre per les que no estan recolzades al terra, i treballar amb una sola motoserra.",
+   "p": "16"
+  },
+  {
+   "id": "t16-g050",
+   "tema": 16,
+   "of": null,
+   "q": "Per a l'exposició a pols de fusta en treballs amb motoserra, el manual indica l'ús de:",
+   "o": [
+    "Màscara filtrant tipus FFP1",
+    "Màscara filtrant tipus FFP3",
+    "Mascareta quirúrgica",
+    "Equip de respiració autònoma"
+   ],
+   "a": 1,
+   "e": "Davant l'exposició a pols de fusta, cal usar màscara filtrant tipus FFP3.",
+   "p": "18"
+  },
+  {
+   "id": "t16-g051",
+   "tema": 16,
+   "of": null,
+   "q": "En el tall d'arbrat en alçada, l'escala colissa:",
+   "o": [
+    "És el mitjà preferent per treballar a partir de 2 metres d'alçada si no hi ha autoescala",
+    "Es pot usar per treballar si s'ancora a una branca",
+    "Només pot emprar-se com a mitjà d'accés a l'arbre, no per treballar-hi",
+    "Substitueix l'autoescala quan hi ha vent fort"
+   ],
+   "a": 2,
+   "e": "Cal prioritzar l'autoescala; l'escala colissa només serveix d'accés i mai per treballar-hi, tret que se'n garanteixi l'estabilitat absoluta.",
+   "p": "18"
+  },
+  {
+   "id": "t16-g052",
+   "tema": 16,
+   "of": null,
+   "q": "Per evitar el risc d'incendi en proveir de carburant una motoserra, cal fer-ho:",
+   "o": [
+    "Dins del vehicle per protegir-se del vent",
+    "Amb el motor al ralentí per evitar que s'ofegui",
+    "Immediatament després de l'últim tall",
+    "En zones ventilades, amb la motoserra aturada i freda"
+   ],
+   "a": 3,
+   "e": "El repostatge s'ha de fer en zones ventilades, amb la motoserra aturada i freda.",
+   "p": "18"
+  },
+  {
+   "id": "t16-g053",
+   "tema": 16,
+   "of": null,
+   "q": "L'accés a un domicili sense consentiment explícit del propietari només és legalment possible en cas de:",
+   "o": [
+    "Activació de qualsevol alarma antirobatori",
+    "Autorització verbal de la Sala de Control",
+    "Perill potencial per a persones o béns, o ordre o requeriment judicial",
+    "Petició d'un veí, del president de la comunitat o de l'administrador de la finca"
+   ],
+   "a": 2,
+   "e": "El manual limita l'accés sense consentiment a dos casos: perill potencial per a persones o béns i ordre o requeriment judicial.",
+   "p": "19"
+  },
+  {
+   "id": "t16-g054",
+   "tema": 16,
+   "of": null,
+   "q": "Segons la classificació per urgència, davant una persona atrapada o amb símptomes mèdics però conscient (rescat), l'obertura recomanada és:",
+   "o": [
+    "Esperar sempre l'arribada de la policia",
+    "Només tècniques no destructives o accés alternatiu",
+    "Una tècnica ràpida amb dany mínim",
+    "Una obertura immediata, destructiva si cal"
+   ],
+   "a": 2,
+   "e": "Rescat: tècnica ràpida amb dany mínim. El salvament urgent admet obertura destructiva; el treball, tècniques no destructives.",
+   "p": "20"
+  },
+  {
+   "id": "t16-g055",
+   "tema": 16,
+   "of": null,
+   "q": "Quin tipus de porta té una estructura interior totalment metàl·lica, amb premarc i marc metàl·lic de gran resistència?",
+   "o": [
+    "Blindada",
+    "Cuirassada",
+    "Fullola",
+    "Fusta massissa"
+   ],
+   "a": 1,
+   "e": "La cuirassada té estructura interior totalment metàl·lica; la blindada és de fusta massissa amb reforços metàl·lics puntuals.",
+   "p": "20"
+  },
+  {
+   "id": "t16-g056",
+   "tema": 16,
+   "of": null,
+   "q": "Quina característica correspon als panys sobreposats?",
+   "o": [
+    "Són els més habituals en portes exteriors modernes",
+    "Van integrats dins del perfil de la porta",
+    "Només en són visibles l'escut i el forat del bombí",
+    "Es col·loquen visibles per la cara interior de la porta"
+   ],
+   "a": 3,
+   "e": "Els sobreposats es col·loquen visibles per la cara interior, freqüents en habitatges antics o com a reforç. Els encastats van integrats dins la porta.",
+   "p": "21"
+  },
+  {
+   "id": "t16-g057",
+   "tema": 16,
+   "of": null,
+   "q": "Per a una porta cuirassada, la taula orientativa d'eines recomana:",
+   "o": [
+    "Palanca gran, escamotejadora i ariet",
+    "Serra o talladora, o accés alternatiu",
+    "Només palanca i mall",
+    "Radiografia, palanca i mall"
+   ],
+   "a": 1,
+   "e": "Per a la cuirassada: serra o talladora o accés alternatiu (evitar la porta com a via primària). Palanca gran, escamotejadora i ariet són per a la blindada.",
+   "p": "22"
+  },
+  {
+   "id": "t16-g058",
+   "tema": 16,
+   "of": null,
+   "q": "Quins són els dos elements principals que componen una alarma?",
+   "o": [
+    "Sensor tèrmic i sensor de moviment",
+    "Mecanisme detector i mecanisme d'avís",
+    "Central receptora i bateria",
+    "Sirena i llum estroboscòpica"
+   ],
+   "a": 1,
+   "e": "Una alarma es compon bàsicament d'un mecanisme detector i d'un mecanisme d'avís.",
+   "p": "23"
+  },
+  {
+   "id": "t16-g059",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el manual, una alarma antirobatori només es pot desconnectar:",
+   "o": [
+    "Per decisió del cap de la dotació de bombers, si el soroll causa molèsties greus als veïns",
+    "Quan sigui una alarma d'incendi sense risc real",
+    "A petició de qualsevol veí afectat pel soroll",
+    "A requeriment i sota la responsabilitat de la policia, amb la seva presència"
+   ],
+   "a": 3,
+   "e": "Com que és un sistema privat de seguretat, només es pot desconnectar a requeriment i sota responsabilitat de la policia competent i amb la seva presència.",
+   "p": "23"
+  },
+  {
+   "id": "t16-g060",
+   "tema": 16,
+   "of": null,
+   "q": "Quina d'aquestes accions NO figura entre les que es poden fer, a petició de la policia, en una alarma antirobatori accidental?",
+   "o": [
+    "Desconnectar la bateria de la central",
+    "Tallar el cable de l'altaveu exterior",
+    "Desmuntar i retirar els detectors de moviment",
+    "Anul·lar el fusible d'alimentació"
+   ],
+   "a": 2,
+   "e": "El manual preveu tallar el cable de l'altaveu, anul·lar el fusible o desconnectar la bateria de la central; no la retirada de detectors.",
+   "p": "24"
+  },
+  {
+   "id": "t16-g061",
+   "tema": 16,
+   "of": null,
+   "q": "Davant d'una alarma d'incendi activada sense risc real, els bombers:",
+   "o": [
+    "Anul·len el fusible d'alimentació del sistema i ho comuniquen després a la propietat",
+    "No manipulen el sistema i contacten amb la central d'alarmes o la propietat",
+    "Tallen el cable de la sirena exterior",
+    "Desconnecten la bateria de la central"
+   ],
+   "a": 1,
+   "e": "En alarma d'incendi sense risc real no es manipula el sistema; es contacta amb la central d'alarmes o la propietat perquè ho solucionin.",
+   "p": "24"
+  },
+  {
+   "id": "t16-g062",
+   "tema": 16,
+   "of": null,
+   "q": "En la retirada d'elements perillosos de façanes, l'objectiu principal dels Bombers és:",
+   "o": [
+    "Fer la reparació definitiva de la façana",
+    "Eliminar o reduir el perill de manera provisional fins a la reparació definitiva",
+    "Determinar la responsabilitat de la propietat",
+    "Substituir els elements trencats per altres de nous i deixar la façana reparada definitivament"
+   ],
+   "a": 1,
+   "e": "L'actuació busca eliminar o reduir el perill provisionalment fins que la propietat o l'empresa responsable en faci la reparació definitiva.",
+   "p": "24"
+  },
+  {
+   "id": "t16-g063",
+   "tema": 16,
+   "of": null,
+   "q": "Segons el manual, els grans vessaments a la via pública:",
+   "o": [
+    "Es tracten com una neteja de calçada ordinària",
+    "Corresponen exclusivament als serveis municipals",
+    "Queden inclosos en les intervencions amb risc NRBQ",
+    "Es resolen només amb aigua a pressió"
+   ],
+   "a": 2,
+   "e": "La neteja de calçada inclou vessaments de petites quantitats; els grans vessaments queden inclosos en les intervencions amb risc NRBQ.",
+   "p": "25"
+  },
+  {
+   "id": "t16-g064",
+   "tema": 16,
+   "of": null,
+   "q": "Quina afirmació sobre l'ús d'absorbents en la neteja de calçada és correcta?",
+   "o": [
+    "L'absorbent neutralitza químicament el contaminant",
+    "Només s'utilitza amb combustibles, mai amb àcids, perquè hi reacciona violentament",
+    "La barreja absorbent-contaminant manté el mateix potencial contaminant",
+    "La barreja es pot escombrar cap al clavegueram"
+   ],
+   "a": 2,
+   "e": "La barreja absorbent-contaminant manté el mateix potencial contaminant i s'ha de recollir i gestionar correctament; amb àcids o pintures el procediment és anàleg.",
+   "p": "25"
+  },
+  {
+   "id": "t16-g065",
+   "tema": 16,
+   "of": null,
+   "q": "Quan es treballa amb motoserra en un arbre amb possible presència d'animals o insectes, cal:",
+   "o": [
+    "Fumigar l'arbre abans de començar el tall",
+    "Retirar-se i derivar sempre el servei a l'empresa de control de plagues o als serveis apícoles",
+    "Treballar amb la pantalla facial baixada i guants de protecció",
+    "Treballar sense guants per tenir més sensibilitat"
+   ],
+   "a": 2,
+   "e": "El manual indica treballar amb la pantalla facial baixada i guants, mantenint una actitud preventiva.",
+   "p": "19"
+  },
+  {
+   "id": "t16-g066",
+   "tema": 16,
+   "of": null,
+   "q": "En una intervenció amb motoserra, què vol dir l'AGO que cal delimitar per a l'autoprotecció?",
+   "o": [
+    "Àrea de Gestió Operativa",
+    "Àrea de Govern Operatiu",
+    "Àrea General d'Operacions",
+    "Àmbit General d'Obertura"
+   ],
+   "a": 2,
+   "e": "Cal delimitar l'AGO (Àrea General d'Operacions) d'autoprotecció amb un perímetre senyalitzat.",
+   "p": "15"
+  }
+ ]
+}

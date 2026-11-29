@@ -1,0 +1,1432 @@
+{
+ "tema": 27,
+ "titol": "Intervenció bàsica en riscos NRBQ",
+ "font": "Tema-27.-Intervencio-NRBQ.pdf",
+ "preguntes": [
+  {
+   "id": "t27-o001",
+   "tema": 27,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Segons l’ADR, quin número de perill té una matèria líquida inflamable que reacciona amb l’aigua desprenent gasos inflamables?",
+   "o": [
+    "X333.",
+    "323.",
+    "223.",
+    "423."
+   ],
+   "a": 1,
+   "e": "La taula de combinacions del manual indica que 323 és un líquid inflamable que reacciona amb l'aigua i desprèn gasos inflamables; 333 és matèria líquida pirofòrica.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o002",
+   "tema": 27,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quin perill identifica un número 2 en el color groc d’un diamant de perill NFPA-704?",
+   "o": [
+    "Eviteu l’ús de l’aigua.",
+    "Un canvi químic violent és possible a temperatures i pressions elevades.",
+    "Perill moderat per a la salut.",
+    "Provoca o afavoreix la combustió d’una substància."
+   ],
+   "a": 1,
+   "e": "El quadrant groc és la reactivitat; el 2 indica inestabilitat en cas de canvi químic violent. Salut és el blau i «no usar aigua» va al blanc.",
+   "p": "14"
+  },
+  {
+   "id": "t27-o003",
+   "tema": 27,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Una etiqueta amb forma romboidal amb 7 barres verticals negres a la meitat superior, fons blanc i el número 9 de color negre subratllat a la part inferior, què indica segons l'ADR?",
+   "o": [
+    "Peròxid orgànic inflamable.",
+    "Matèries i objectes perillosos diversos.",
+    "Matèries molt corrosives que reaccionen perillosament amb l'aigua.",
+    "Aquesta etiqueta no forma part de l'ADR"
+   ],
+   "a": 1,
+   "e": "L'etiqueta de classe 9 (barres verticals negres) correspon a matèries i objectes perillosos diversos.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o004",
+   "tema": 27,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Segons l'ADR hi ha 13 classes de mercaderies perilloses (MP). Indica a quina mercaderia perillosa correspon la classe 5.2:",
+   "o": [
+    "Peròxids orgànics.",
+    "Matèries que en contacte amb l'aigua desprenen gasos inflamables.",
+    "Matèries tòxiques.",
+    "Matèries infeccioses."
+   ],
+   "a": 0,
+   "e": "Les etiquetes ADR del manual mostren 5.2 = peròxids orgànics; 4.3 és perillós amb humitat i 6.1/6.2 tòxiques/infeccioses.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o005",
+   "tema": 27,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Segons l'ADR, un producte amb una classe de perill 7 correspon a:",
+   "o": [
+    "Matèries i objectes explosius.",
+    "Líquids inflamables.",
+    "Matèries corrosives.",
+    "Matèries radioactives."
+   ],
+   "a": 3,
+   "e": "La classe 7 són les matèries radioactives (també citada com a transport radiològic, classe 7 de l'ADR).",
+   "p": "6 i 12"
+  },
+  {
+   "id": "t27-o006",
+   "tema": 27,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quins perills identifica el diamant de perill NFPA-704?",
+   "o": [
+    "Risc per a la salut (blanc), inflamabilitat (vermell), reactivitat (blau), riscos específics (groc).",
+    "Risc per a la salut (vermell), inflamabilitat (blau), reactivitat (groc), riscos específics (blanc).",
+    "Risc per a la salut (blau), inflamabilitat (vermell), reactivitat (groc), riscos específics (blanc).",
+    "Risc per a la salut (groc), inflamabilitat (vermell), reactivitat (blau), riscos específics (blanc)."
+   ],
+   "a": 2,
+   "e": "Rombe NFPA 704: blau salut, vermell inflamabilitat, groc reactivitat i blanc risc específic.",
+   "p": "14"
+  },
+  {
+   "id": "t27-o007",
+   "tema": 27,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "La classe de perill 4.3 segons la classificació ADR es correspon:",
+   "o": [
+    "Matèries que en contacte amb l’aigua desprenen gasos inflamables.",
+    "Matèries que poden experimentar inflamació espontània.",
+    "Matèries i objectes explosius.",
+    "Matèries i objectes perillosos diversos."
+   ],
+   "a": 0,
+   "e": "L'etiqueta 4.3 és «perillós amb humitat»: matèries que amb aigua desprenen gasos inflamables; 4.2 és inflamació espontània.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o008",
+   "tema": 27,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Segons el diamant de perill de la norma NFPA 704 identifiqueu els següents perills de la substància a classificar:",
+   "o": [
+    "Inflamabilitat, radioctivitat, corrosivitat i reactivitat.",
+    "Inflamabilitat, salut, reactivitat i corrosivitat.",
+    "Inflamabilitat, corrosivitat, salut i reactivitat.",
+    "Inflamabilitat, reactivitat, salut i risc específic."
+   ],
+   "a": 3,
+   "e": "Els quatre quadrants són inflamabilitat, reactivitat, salut i risc específic; corrosivitat o radioactivitat són símbols del risc específic.",
+   "p": "14"
+  },
+  {
+   "id": "t27-o009",
+   "tema": 27,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "D’acord amb l’ADR, a quines mercaderies perilloses podem associar el número de model d’etiqueta de perill 2.1?",
+   "o": [
+    "A les matèries i objectes explosius.",
+    "A els gasos inflamables.",
+    "Als gasos no inflamables, no tòxics.",
+    "Als gasos tòxics."
+   ],
+   "a": 1,
+   "e": "Etiqueta 2.1: gasos inflamables; 2.2 no inflamables no tòxics; 2.3 tòxics.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o010",
+   "tema": 27,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Quina substància perillosa transporta un vehicle amb un codi de perill 33 i número ONU 1203?",
+   "o": [
+    "Gasolina.",
+    "Gasoil.",
+    "Querosè.",
+    "Etanol."
+   ],
+   "a": 0,
+   "e": "L'exemple del manual: placa «33/1203» = gasolina, substància altament inflamable.",
+   "p": "11-12"
+  },
+  {
+   "id": "t27-o011",
+   "tema": 27,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "En el diamant de perill NFPA-704, el número 1 inscrit en color groc indica:",
+   "o": [
+    "Risc poc perillós per a la salut.",
+    "Inflamable per sobre de 93 ºC.",
+    "Risc corrosiu.",
+    "Inestable en cas d’escalfament."
+   ],
+   "a": 3,
+   "e": "El groc és la reactivitat; l'1 indica inestable en cas d'escalfament. «Poc perillós» és el blau i «sobre 93 ºC» el vermell.",
+   "p": "14"
+  },
+  {
+   "id": "t27-o012",
+   "tema": 27,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Una matèria amb codi de perill 423, és una matèria:",
+   "o": [
+    "Sòlida que reacciona amb l’aigua emetent gasos inflamables.",
+    "Gasosa que sublima en un sòlid inflamable.",
+    "Sòlida o gasosa, segons temperatura de transport, inflamable.",
+    "Trifàsica (sòlida, líquida i gasosa en condicions ambientals), inflamable"
+   ],
+   "a": 0,
+   "e": "El primer número és el perill principal (4 sòlid inflamable); com X423 a la taula del manual, és un sòlid que amb aigua desprèn gasos inflamables (sense X, la reacció no és violenta).",
+   "p": "11-12"
+  },
+  {
+   "id": "t27-o013",
+   "tema": 27,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Quin pla d’emergència s’activaria en un nucli de producció industrial a Catalunya en situació d’accident greu per substàncies perilloses?",
+   "o": [
+    "NEUCAT.",
+    "PLASEQCAT.",
+    "QUIMICAT.",
+    "INFOCAT."
+   ],
+   "a": 1,
+   "e": "Per a les instal·lacions industrials hi ha el Pla d'emergència exterior del sector químic, PLASEQCAT.",
+   "p": "6"
+  },
+  {
+   "id": "t27-o014",
+   "tema": 27,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Als tancs d'emmagatzematge de líquids inflamables, trobem una identificació coneguda com a \"diamant de perill”. Si el contingut fos gasoil, que té una temperatura d'inflamació de 52 graus centígrads, quina numeració ha d'aparèixer en el vèrtex superior del \"diamant de perill” corresponent?",
+   "o": [
+    "El número 2.",
+    "El vèrtex superior està reservat als riscos per a la salut.",
+    "El número 1.",
+    "El número 3."
+   ],
+   "a": 0,
+   "e": "El vèrtex superior (vermell) és la inflamabilitat: 2 = per sota de 93 ºC (i per sobre de 37 ºC); 3 = per sota de 37 ºC.",
+   "p": "13-14"
+  },
+  {
+   "id": "t27-o015",
+   "tema": 27,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "La lletra X en el codi de perill del panell taronja (ADR) informa que:",
+   "o": [
+    "Es tracta d’una matèria corrosiva",
+    "Es tracta d’una substància nociva",
+    "La substància és incompatible amb l’aigua",
+    "La substància presenta risc d’explosió"
+   ],
+   "a": 2,
+   "e": "Una X davant del codi de perill indica reacció violenta amb l'aigua.",
+   "p": "11"
+  },
+  {
+   "id": "t27-o016",
+   "tema": 27,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Una substància comburent, a quina classe de mercaderia perillosa (ADR) correspon?",
+   "o": [
+    "Classe 3",
+    "Classe 2",
+    "Classe 5",
+    "Classe 6"
+   ],
+   "a": 2,
+   "e": "Les etiquetes ADR mostren 5.1 comburents (i 5.2 peròxids orgànics), dins la classe 5.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o017",
+   "tema": 27,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Respecte al panell taronja d’informació de productes i perill dels transports per carretera de matèries perilloses, indica’n la resposta correcta:",
+   "o": [
+    "El número superior indica el tipus d’extinció que s’ha de realitzar",
+    "El número superior indica el codi de perill",
+    "El número superior indica el tipus de càrrega de les cisternes",
+    "Els números de la part superior indiquen el tipus de producte segons el número ONU"
+   ],
+   "a": 1,
+   "e": "El panell taronja té a la part superior el codi de perill i a la inferior el número ONU.",
+   "p": "11"
+  },
+  {
+   "id": "t27-o018",
+   "tema": 27,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Amb quina xifra s’identifica un producte tòxic?",
+   "o": [
+    "Amb el número 8",
+    "Amb el número 2",
+    "Amb el número 3",
+    "Amb el número 6"
+   ],
+   "a": 3,
+   "e": "En els codis de perill, el 6 és toxicitat (8 corrosivitat, 2 emissió de gasos, 3 inflamabilitat de líquids).",
+   "p": "11"
+  },
+  {
+   "id": "t27-o019",
+   "tema": 27,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "Quin és el significat de la primera xifra en el número de perill?",
+   "o": [
+    "Nombre de compartiments que té la cisterna del camió",
+    "Perill principal",
+    "Família principal de producte",
+    "Classe de producte"
+   ],
+   "a": 1,
+   "e": "El primer número del codi de perill és el perill principal.",
+   "p": "11"
+  },
+  {
+   "id": "t27-o020",
+   "tema": 27,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Quantes xifres té el número ONU de la matèria perillosa?",
+   "o": [
+    "Quatre",
+    "Tres",
+    "Dues com a mínim",
+    "Tres com a mínim i precedides de la lletra X quan calgui"
+   ],
+   "a": 0,
+   "e": "El número ONU és un número de 4 xifres que identifica la substància (ex. 1203 = gasolina).",
+   "p": "11"
+  },
+  {
+   "id": "t27-g001",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual d'intervenció bàsica en riscos NRBQ, què signifiquen les sigles NRBQ?",
+   "o": [
+    "Nuclear, residual, biològic i químic",
+    "Natural, radiològic, biològic i químic",
+    "Nuclear, radiològic, biològic i químic",
+    "Nuclear, radioactiu, bacteriològic i químic"
+   ],
+   "a": 2,
+   "e": "NRBQ: nuclear, radiològic, biològic o químic (en anglès CBRN).",
+   "p": "4"
+  },
+  {
+   "id": "t27-g002",
+   "tema": 27,
+   "of": null,
+   "q": "Quins dos incidents dels anys 80 i 90 cita el manual com a impulsors del focus en la seguretat de les centrals i el control radiològic?",
+   "o": [
+    "Three Mile Island (1979) i Tokaimura (1999)",
+    "Goiânia (1987) i Fukushima (2011)",
+    "Txernòbil (1986) i Tokaimura (1999)",
+    "Fukushima (2011) i Txernòbil (1986)"
+   ],
+   "a": 2,
+   "e": "Als anys 80 i 90 el manual cita Txernòbil (1986) i Tokaimura (1999).",
+   "p": "4"
+  },
+  {
+   "id": "t27-g003",
+   "tema": 27,
+   "of": null,
+   "q": "En quin any es crea el Grup de Recolzament en Intervencions Tecnològiques (GRIT)?",
+   "o": [
+    "2018",
+    "2020",
+    "2021",
+    "2019"
+   ],
+   "a": 1,
+   "e": "El GRIT es crea el 2020; el desplegament estava previst l'1 de gener de 2021 però la Covid-19 el va avançar.",
+   "p": "4-5"
+  },
+  {
+   "id": "t27-g004",
+   "tema": 27,
+   "of": null,
+   "q": "Per a quina data estava previst inicialment el desplegament del GRIT?",
+   "o": [
+    "L'1 de gener de 2020",
+    "L'1 de gener de 2021",
+    "L'1 de març de 2020",
+    "L'1 de juliol de 2021"
+   ],
+   "a": 1,
+   "e": "Estava previst per a l'1 de gener de 2021, però la pandèmia (febrer 2020) va obligar a avançar-lo.",
+   "p": "4-5"
+  },
+  {
+   "id": "t27-g005",
+   "tema": 27,
+   "of": null,
+   "q": "Quins són els reactors nuclears presents a Catalunya, segons el manual?",
+   "o": [
+    "Ascó I, Ascó II i Garoña",
+    "Vandellós II, Ascó I i Cofrents",
+    "Vandellós I, Vandellós II i Ascó I",
+    "Vandellós II, Ascó I i Ascó II"
+   ],
+   "a": 3,
+   "e": "Tres reactors a Tarragona: Vandellós II, Ascó I i Ascó II.",
+   "p": "5"
+  },
+  {
+   "id": "t27-g006",
+   "tema": 27,
+   "of": null,
+   "q": "Quantes instal·lacions radioactives té Catalunya, segons el manual?",
+   "o": [
+    "164",
+    "324",
+    "94",
+    "234"
+   ],
+   "a": 3,
+   "e": "Catalunya té 234 instal·lacions radioactives (més de la meitat a Barcelona i rodalia); 164 són les indústries Seveso.",
+   "p": "5"
+  },
+  {
+   "id": "t27-g007",
+   "tema": 27,
+   "of": null,
+   "q": "Quin pla especial de Catalunya fa front al risc radiològic?",
+   "o": [
+    "PLASEQCAT",
+    "RADCAT",
+    "PENTA",
+    "TRANSCAT"
+   ],
+   "a": 1,
+   "e": "El Pla especial per a emergències radiològiques de Catalunya és el RADCAT; PENTA és nuclear, PLASEQCAT químic i TRANSCAT transport.",
+   "p": "5"
+  },
+  {
+   "id": "t27-g008",
+   "tema": 27,
+   "of": null,
+   "q": "Quin accident radiològic de 1987 cita el manual, causat per una font de cesi-137 d'un hospital abandonat?",
+   "o": [
+    "Tokaimura (Japó)",
+    "Fukushima (Japó)",
+    "Goiânia (Brasil)",
+    "Txernòbil (Ucraïna)"
+   ],
+   "a": 2,
+   "e": "A Goiânia (Brasil, 1987) una font de cesi-137 va provocar l'exposició de centenars de persones.",
+   "p": "6"
+  },
+  {
+   "id": "t27-g009",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quina és la principal dificultat del risc biològic en les emergències?",
+   "o": [
+    "La necessitat d'evacuar sempre la població",
+    "El risc d'explosió dels agents",
+    "La detecció, perquè no és habitual tenir aparells de mesura",
+    "La gran quantitat de radiació ionitzant que alliberen els agents patògens"
+   ],
+   "a": 2,
+   "e": "La principal dificultat radica en la detecció, perquè no és habitual tenir aparells de mesura.",
+   "p": "6"
+  },
+  {
+   "id": "t27-g010",
+   "tema": 27,
+   "of": null,
+   "q": "Quantes tones de mercaderia perillosa es mouen anualment a Catalunya, segons el manual?",
+   "o": [
+    "Uns 9 milions",
+    "Uns 19 milions",
+    "Uns 90 milions",
+    "Uns 900.000"
+   ],
+   "a": 0,
+   "e": "A Catalunya es mouen uns 9 milions de tones anuals i hi ha 164 indústries Seveso.",
+   "p": "6"
+  },
+  {
+   "id": "t27-g011",
+   "tema": 27,
+   "of": null,
+   "q": "Quantes indústries Seveso hi ha a Catalunya, segons el manual?",
+   "o": [
+    "234",
+    "346",
+    "64",
+    "164"
+   ],
+   "a": 3,
+   "e": "Hi ha 164 indústries Seveso; 234 són les instal·lacions radioactives (trampa).",
+   "p": "6"
+  },
+  {
+   "id": "t27-g012",
+   "tema": 27,
+   "of": null,
+   "q": "Quin pla s'ha d'activar si l'afectació d'una matèria perillosa té lloc durant el transport per carretera o ferrocarril?",
+   "o": [
+    "RADCAT",
+    "TRANSCAT",
+    "PLASEQCAT",
+    "PROCICAT"
+   ],
+   "a": 1,
+   "e": "TRANSCAT és el pla per accidents en el transport de mercaderies perilloses per carretera i ferrocarril.",
+   "p": "6"
+  },
+  {
+   "id": "t27-g013",
+   "tema": 27,
+   "of": null,
+   "q": "Quin accident químic de Tarragona (2020) cita el manual com a exemple de risc químic?",
+   "o": [
+    "La fuita de clor de Flix",
+    "El descarrilament de Sant Vicenç",
+    "L'incendi de la refineria de Repsol",
+    "L'explosió de l'empresa IQOXE"
+   ],
+   "a": 3,
+   "e": "L'accident d'IQOXE (Tarragona, 2020), amb explosió d'una planta química.",
+   "p": "6"
+  },
+  {
+   "id": "t27-g014",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quin risc NRBQ és el més freqüent i perillós per als serveis d'emergència a Catalunya?",
+   "o": [
+    "El risc nuclear",
+    "El risc biològic",
+    "El risc radiològic",
+    "El risc químic"
+   ],
+   "a": 3,
+   "e": "El risc químic és el més freqüent i perillós per la indústria química i el volum de transport.",
+   "p": "8"
+  },
+  {
+   "id": "t27-g015",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quin és l'origen habitual dels incidents amb productes químics?",
+   "o": [
+    "Atemptats terroristes",
+    "Grans fuites en instal·lacions Seveso per fallades estructurals dels dipòsits",
+    "Errors humans, barreges incompatibles o reaccions fora de control",
+    "Fenòmens meteorològics extrems"
+   ],
+   "a": 2,
+   "e": "Sovint tenen origen en errors humans, barreges incompatibles o reaccions fora de control, més que en grans fuites.",
+   "p": "8"
+  },
+  {
+   "id": "t27-g016",
+   "tema": 27,
+   "of": null,
+   "q": "Quin dels següents NO és un mecanisme de l'efecte dòmino citat al manual?",
+   "o": [
+    "La dilució del producte amb aigua",
+    "Les ones de sobrepressió",
+    "La radiació tèrmica",
+    "La projecció de fragments"
+   ],
+   "a": 0,
+   "e": "Mecanismes: radiació tèrmica, ones de sobrepressió, projecció de fragments i fuites secundàries.",
+   "p": "9"
+  },
+  {
+   "id": "t27-g017",
+   "tema": 27,
+   "of": null,
+   "q": "Quina de les següents és una mesura de prevenció de l'efecte dòmino esmentada al manual?",
+   "o": [
+    "Refredar estructures properes (tancs, vàlvules, canonades)",
+    "Aproximar-se a sotavent",
+    "Ventilar amb ventiladors no certificats ATEX",
+    "Diluir el producte amb grans quantitats d'aigua per reduir-ne la concentració"
+   ],
+   "a": 0,
+   "e": "Es prevé amb separacions, parets tallafocs, sistemes automàtics, actuació ràpida i refredament d'estructures properes.",
+   "p": "10"
+  },
+  {
+   "id": "t27-g018",
+   "tema": 27,
+   "of": null,
+   "q": "Quin és el sistema d'etiquetatge de substàncies a nivell de les Nacions Unides?",
+   "o": [
+    "NFPA 704",
+    "SGA (Sistema Globalment Harmonitzat)",
+    "CLP",
+    "ADR"
+   ],
+   "a": 1,
+   "e": "L'SGA és el sistema de les Nacions Unides; el CLP és el reglament de la UE que n'integra els criteris.",
+   "p": "10"
+  },
+  {
+   "id": "t27-g019",
+   "tema": 27,
+   "of": null,
+   "q": "Què indica la repetició d'un número en el codi de perill del panell taronja ADR?",
+   "o": [
+    "Increment del perill",
+    "Que hi ha dos productes diferents",
+    "Que la cisterna està buida",
+    "Que el producte reacciona amb l'aigua"
+   ],
+   "a": 0,
+   "e": "La repetició d'un número indica increment del perill; la X indica reacció violenta amb l'aigua.",
+   "p": "11"
+  },
+  {
+   "id": "t27-g020",
+   "tema": 27,
+   "of": null,
+   "q": "Segons la taula de combinacions de números de perill del manual, què significa el codi 333?",
+   "o": [
+    "Gas refrigerat inflamable",
+    "Líquid inflamable que reacciona amb l'aigua",
+    "Matèria líquida pirofòrica",
+    "Líquid molt inflamable"
+   ],
+   "a": 2,
+   "e": "333 = matèria líquida pirofòrica; 323 = líquid inflamable que reacciona amb l'aigua.",
+   "p": "12"
+  },
+  {
+   "id": "t27-g021",
+   "tema": 27,
+   "of": null,
+   "q": "Segons la taula del manual, quin codi de perill correspon a una matèria infecciosa?",
+   "o": [
+    "539",
+    "66",
+    "90",
+    "606"
+   ],
+   "a": 3,
+   "e": "606 = matèria infecciosa; 90 = matèria perillosa diversa; 539 = peròxid orgànic inflamable.",
+   "p": "12"
+  },
+  {
+   "id": "t27-g022",
+   "tema": 27,
+   "of": null,
+   "q": "Què significa el codi de perill 99?",
+   "o": [
+    "Matèria molt tòxica",
+    "Matèria radioactiva",
+    "Matèria perillosa diversa transportada en calent",
+    "Matèria perillosa diversa, sense cap altre risc afegit"
+   ],
+   "a": 2,
+   "e": "99 = matèria perillosa diversa transportada en calent; 90 = matèria perillosa diversa.",
+   "p": "12"
+  },
+  {
+   "id": "t27-g023",
+   "tema": 27,
+   "of": null,
+   "q": "Què significa el codi de perill 44 segons el manual?",
+   "o": [
+    "Sòlid inflamable que reacciona violentament amb l'aigua",
+    "Sòlid inflamable que a una temperatura elevada es troba en estat fos",
+    "Peròxid orgànic inflamable",
+    "Gas refrigerat"
+   ],
+   "a": 1,
+   "e": "44 = sòlid inflamable en estat fos a temperatura elevada.",
+   "p": "12"
+  },
+  {
+   "id": "t27-g024",
+   "tema": 27,
+   "of": null,
+   "q": "Quin codi de perill correspon a un gas refrigerat, segons el manual?",
+   "o": [
+    "33",
+    "22",
+    "20",
+    "99"
+   ],
+   "a": 1,
+   "e": "22 = gas refrigerat.",
+   "p": "12"
+  },
+  {
+   "id": "t27-g025",
+   "tema": 27,
+   "of": null,
+   "q": "Quina característica té una cisterna de secció el·líptica?",
+   "o": [
+    "És d'acer inoxidable i transporta petites quantitats de corrosius",
+    "No pot estar pressuritzada i és la que tenen els dipòsits que transporten líquids",
+    "Té aïllament tèrmic per a gasos liquats criogènics",
+    "Resisteix millor la pressió interna i és la que s'utilitza per transportar GLP, amoníac o clor"
+   ],
+   "a": 1,
+   "e": "La cisterna el·líptica no està pressuritzada, abaixa el centre de gravetat i transporta líquids. La circular és per a productes a pressió.",
+   "p": "13"
+  },
+  {
+   "id": "t27-g026",
+   "tema": 27,
+   "of": null,
+   "q": "Quin tipus de cisterna s'utilitza per transportar productes a pressió com GLP, amoníac o clor?",
+   "o": [
+    "Criogènica",
+    "Circular",
+    "El·líptica",
+    "Cuba d'acer inoxidable petita"
+   ],
+   "a": 1,
+   "e": "La geometria circular resisteix millor la pressió interior.",
+   "p": "13"
+  },
+  {
+   "id": "t27-g027",
+   "tema": 27,
+   "of": null,
+   "q": "Per a quins productes s'utilitza la cisterna criogènica amb aïllament tèrmic, segons el manual?",
+   "o": [
+    "Àcids i bases corrosius",
+    "GLP i butà",
+    "Gasos liquats com el nitrogen o l'oxigen",
+    "Líquids inflamables com la gasolina"
+   ],
+   "a": 2,
+   "e": "La cisterna criogènica és per a gasos liquats com nitrogen o oxigen.",
+   "p": "13"
+  },
+  {
+   "id": "t27-g028",
+   "tema": 27,
+   "of": null,
+   "q": "Quines dues normatives s'utilitzen a Catalunya per identificar dipòsits fixos o mòbils de les indústries químiques?",
+   "o": [
+    "L'SGA i el RID",
+    "El codi Hazchem britànic i el panell taronja de l'ADR per carretera",
+    "El rombe de perill NFPA 704 i el reglament REACH-CLP",
+    "L'ADR i el RID"
+   ],
+   "a": 2,
+   "e": "Per a dipòsits fixos o mòbils no transportats per carretera: rombe NFPA 704 i REACH-CLP.",
+   "p": "13"
+  },
+  {
+   "id": "t27-g029",
+   "tema": 27,
+   "of": null,
+   "q": "Quina informació NO proporciona el rombe NFPA 704, a diferència del panell taronja ADR?",
+   "o": [
+    "L'estat d'agregació del producte",
+    "La inflamabilitat",
+    "El risc per a la salut",
+    "La incompatibilitat amb l'aigua"
+   ],
+   "a": 0,
+   "e": "El rombe NFPA no identifica l'estat d'agregació, cosa que sí fa el panell taronja ADR; sí que indica incompatibilitat amb l'aigua.",
+   "p": "13"
+  },
+  {
+   "id": "t27-g030",
+   "tema": 27,
+   "of": null,
+   "q": "Al rombe NFPA 704, quin valor del quadrant blau (salut) correspon a «mortal»?",
+   "o": [
+    "4",
+    "0",
+    "3",
+    "1"
+   ],
+   "a": 0,
+   "e": "Nivell de risc per a la salut: 4 mortal, 3 molt perillós, 2 perillós, 1 poc perillós, 0 sense risc.",
+   "p": "14"
+  },
+  {
+   "id": "t27-g031",
+   "tema": 27,
+   "of": null,
+   "q": "Al rombe NFPA 704, què indica un 4 al quadrant vermell (inflamabilitat)?",
+   "o": [
+    "Inflamable per sota de 25 ºC",
+    "Inflamable per sobre de 93 ºC",
+    "Inflamable per sota de 37 ºC",
+    "Inflamable per sota de 93 ºC"
+   ],
+   "a": 0,
+   "e": "Inflamabilitat: 4 per sota de 25 ºC, 3 per sota de 37 ºC, 2 per sota de 93 ºC, 1 per sobre de 93 ºC, 0 no s'inflama.",
+   "p": "14"
+  },
+  {
+   "id": "t27-g032",
+   "tema": 27,
+   "of": null,
+   "q": "Quin detector permet identificar compostos químics per anàlisi de l'espectre?",
+   "o": [
+    "Tires reactives de pH",
+    "Detector amb sensors catalítics",
+    "Espectròmetres portàtils (Raman, FTIR)",
+    "Tubs colorimètrics"
+   ],
+   "a": 2,
+   "e": "Els espectròmetres Raman i FTIR identifiquen compostos per anàlisi de l'espectre.",
+   "p": "14"
+  },
+  {
+   "id": "t27-g033",
+   "tema": 27,
+   "of": null,
+   "q": "Quin sistema de detecció química pot canviar de color i, en alguns casos, determinar les quantitats en ppm?",
+   "o": [
+    "Els espectròmetres FTIR",
+    "Els radiòmetres",
+    "Els tubs colorimètrics",
+    "Els dosímetres individuals"
+   ],
+   "a": 2,
+   "e": "Els tubs colorimètrics canvien de color davant alguns productes i altres poden determinar quantitats en ppm.",
+   "p": "14"
+  },
+  {
+   "id": "t27-g034",
+   "tema": 27,
+   "of": null,
+   "q": "Quina és la funció dels dosímetres individuals en la detecció radiològica?",
+   "o": [
+    "Discriminar quin tipus d'isòtop hi ha",
+    "Controlar l'exposició acumulada del personal",
+    "Detectar gasos inflamables",
+    "Mesurar el nivell de radiació ambiental"
+   ],
+   "a": 1,
+   "e": "Dosímetres: exposició acumulada; radiòmetres: radiació ambiental; detector d'isòtops: tipus de material.",
+   "p": "15"
+  },
+  {
+   "id": "t27-g035",
+   "tema": 27,
+   "of": null,
+   "q": "Quin aparell permet discriminar quin tipus de material radioactiu hi ha (p. ex. cobalt-60 o cesi-137)?",
+   "o": [
+    "Dosímetre individual",
+    "Tub colorimètric",
+    "Detector d'isòtops",
+    "Radiòmetre"
+   ],
+   "a": 2,
+   "e": "El detector d'isòtops permet discriminar el tipus de material radioactiu.",
+   "p": "15"
+  },
+  {
+   "id": "t27-g036",
+   "tema": 27,
+   "of": null,
+   "q": "En la metodologia Font-Flux-Diana, què és el flux?",
+   "o": [
+    "Les persones, els béns o el medi ambient exposats al perill de la fuita",
+    "La manera com el risc es propaga des de la font cap a l'entorn",
+    "El conjunt de mitjans d'intervenció",
+    "El punt d'origen del risc"
+   ],
+   "a": 1,
+   "e": "El flux és la manera com el risc es propaga de la font a l'entorn; la diana és el que pot resultar afectat.",
+   "p": "17"
+  },
+  {
+   "id": "t27-g037",
+   "tema": 27,
+   "of": null,
+   "q": "En l'exemple de fuita d'amoníac en una planta SEVESO, què són els veïns del barri proper?",
+   "o": [
+    "La font",
+    "Les dianes potencials",
+    "El flux",
+    "La zona tèbia"
+   ],
+   "a": 1,
+   "e": "Els veïns del barri proper són les dianes potencials del núvol tòxic.",
+   "p": "17"
+  },
+  {
+   "id": "t27-g038",
+   "tema": 27,
+   "of": null,
+   "q": "En la metodologia inversa de la intervenció NRBQ, en quin ordre s'actua?",
+   "o": [
+    "Primer font, després dianes i finalment flux",
+    "Primer font, després flux i finalment dianes",
+    "Primer dianes, després flux i finalment font",
+    "Primer flux, després font i finalment dianes"
+   ],
+   "a": 2,
+   "e": "Invertint l'ordre natural, primer es protegeixen les dianes, després es controla el flux i finalment s'actua sobre la font.",
+   "p": "17-18"
+  },
+  {
+   "id": "t27-g039",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quina part de la intervenció NRBQ és la més tècnica i arriscada?",
+   "o": [
+    "La protecció de les dianes",
+    "El control del flux",
+    "L'actuació sobre la font",
+    "La zonificació inicial"
+   ],
+   "a": 2,
+   "e": "La intervenció sobre la font (embridament, taponament, transvasament...) és la més tècnica i arriscada.",
+   "p": "18"
+  },
+  {
+   "id": "t27-g040",
+   "tema": 27,
+   "of": null,
+   "q": "En l'avaluació dinàmica d'una emergència NRBQ, quin paper destaca el manual?",
+   "o": [
+    "La participació de la guàrdia de suport GRIT",
+    "La participació dels agents rurals",
+    "La participació de les ADF",
+    "La participació del GRAF"
+   ],
+   "a": 0,
+   "e": "La participació de la guàrdia de suport GRIT és una peça fonamental per mantenir la valoració dinàmica.",
+   "p": "19"
+  },
+  {
+   "id": "t27-g041",
+   "tema": 27,
+   "of": null,
+   "q": "Sobre què actuen principalment les maniobres defensives (de protecció i seguretat)?",
+   "o": [
+    "Sobre la font de la fuita",
+    "Sobre el flux del contaminant, per contenir-lo i reconduir-lo",
+    "Sobre les dianes, tant la població com els actuants",
+    "Sobre els residus generats"
+   ],
+   "a": 2,
+   "e": "Defensives: actuen sobre les dianes. Ofensives (contenció i mitigació): sobre el flux o la font.",
+   "p": "19"
+  },
+  {
+   "id": "t27-g042",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, en quins incidents és especialment efectiu el confinament?",
+   "o": [
+    "En incidents amb núvols tòxics lleugers i temporals",
+    "En vessaments de líquids pesants",
+    "En incendis amb risc d'explosió imminent",
+    "En situacions persistents i greus"
+   ],
+   "a": 0,
+   "e": "El confinament és especialment efectiu amb núvols tòxics lleugers i temporals; si no és segur o és persistent, evacuació.",
+   "p": "20"
+  },
+  {
+   "id": "t27-g043",
+   "tema": 27,
+   "of": null,
+   "q": "Quina maniobra consisteix a aplicar mordasses, collarets o pinces sobre una canonada o conducte trencat?",
+   "o": [
+    "Despressurització",
+    "Taponament",
+    "Transvasament",
+    "Embridament"
+   ],
+   "a": 3,
+   "e": "L'embridament redueix o atura el flux amb mordasses, collarets o pinces sobre canonades.",
+   "p": "20"
+  },
+  {
+   "id": "t27-g044",
+   "tema": 27,
+   "of": null,
+   "q": "En la maniobra de taponament, a quina pressió acostumen a funcionar els coixins de taponament?",
+   "o": [
+    "Per sobre de 10 bar",
+    "Entre 6 i 8 bar",
+    "Exactament a 3 bar",
+    "Sovint per sota d'1,5 bar"
+   ],
+   "a": 3,
+   "e": "Els coixins de taponament funcionen amb pressió d'aire, sovint per sota d'1,5 bar.",
+   "p": "21"
+  },
+  {
+   "id": "t27-g045",
+   "tema": 27,
+   "of": null,
+   "q": "Per a quin tipus de fuita està indicat el taponament?",
+   "o": [
+    "Un gas liquat a alta pressió que s'escapa per una vàlvula o una brida mal tancada",
+    "Una canonada trencada amb gas a pressió",
+    "Un líquid contingut a pressió atmosfèrica que s'escapa per una esquerda",
+    "Un núvol tòxic en dispersió"
+   ],
+   "a": 2,
+   "e": "El taponament redueix la fuita d'un líquid a pressió atmosfèrica dins un recipient o cisterna per una esquerda.",
+   "p": "21"
+  },
+  {
+   "id": "t27-g046",
+   "tema": 27,
+   "of": null,
+   "q": "En l'exemple de transvasament del manual, on es transfereix l'acetona d'una cisterna danyada?",
+   "o": [
+    "A la xarxa de clavegueram",
+    "A una bassa de fortuna feta amb lones",
+    "A una cisterna criogènica",
+    "A un GRG (Gran contenidor a granel) nou en zona segura"
+   ],
+   "a": 3,
+   "e": "Es fa el transvasament a un GRG nou en zona segura controlant atmosferes amb detectors.",
+   "p": "21"
+  },
+  {
+   "id": "t27-g047",
+   "tema": 27,
+   "of": null,
+   "q": "Per a quins productes és especialment útil l'abatiment de núvol?",
+   "o": [
+    "Fonts radioactives desprotegides",
+    "Sòlids que reaccionen amb l'aigua",
+    "Vessaments de líquids pesants i inflamables que s'acumulen en zones baixes del terreny",
+    "Núvols tòxics volàtils com l'amoníac o gasos solubles en aigua"
+   ],
+   "a": 3,
+   "e": "L'abatiment amb cortina d'aigua polvoritzada és útil en núvols tòxics volàtils (amoníac, gasos solubles).",
+   "p": "22"
+  },
+  {
+   "id": "t27-g048",
+   "tema": 27,
+   "of": null,
+   "q": "En la supressió de vapors amb escumes, segons què cal seleccionar l'escumogen?",
+   "o": [
+    "Segons el número ONU del producte",
+    "Segons la polaritat i la densitat del producte respecte de l'aigua",
+    "Segons el color, l'olor i la temperatura d'ebullició del producte vessat",
+    "Segons la temperatura ambient"
+   ],
+   "a": 1,
+   "e": "Cal seleccionar l'escumogen segons la polaritat i la densitat respecte de l'aigua.",
+   "p": "22"
+  },
+  {
+   "id": "t27-g049",
+   "tema": 27,
+   "of": null,
+   "q": "En una fuita de gas liquat, quin efecte natural pot reduir parcialment la pressió interna i el cabal de la fuita?",
+   "o": [
+    "La reacció del gas amb l'oxigen",
+    "El refredament provocat pel canvi d'estat de líquid a gas",
+    "L'augment de la temperatura ambient",
+    "L'escalfament per radiació solar"
+   ],
+   "a": 1,
+   "e": "El canvi d'estat de líquid a gas refreda la cisterna o el punt de fuita i pot reduir pressió i cabal.",
+   "p": "22"
+  },
+  {
+   "id": "t27-g050",
+   "tema": 27,
+   "of": null,
+   "q": "En la maniobra de reducció de la fuita d'un gas liquat, per què es cobreix el recipient amb lones?",
+   "o": [
+    "Per evitar que absorbeixi calor de l'ambient i mantenir la temperatura del producte",
+    "Per evitar que el gas s'escapi completament i es formi un núvol inflamable al voltant",
+    "Per crear una atmosfera inert al voltant",
+    "Per neutralitzar químicament el gas"
+   ],
+   "a": 0,
+   "e": "Es cobreix el recipient per evitar que absorbeixi calor i mantenir la temperatura interior.",
+   "p": "23"
+  },
+  {
+   "id": "t27-g051",
+   "tema": 27,
+   "of": null,
+   "q": "Per què el manual considera poc recomanables les maniobres de dilució amb aigua?",
+   "o": [
+    "Requereixen grans quantitats d'aigua i generen més producte a gestionar",
+    "Només es poden fer amb aigua destil·lada",
+    "Augmenten la concentració del producte i en dificulten la posterior neutralització",
+    "Sempre provoquen reaccions violentes"
+   ],
+   "a": 0,
+   "e": "La dilució requereix molta aigua i genera més producte a gestionar; és més eficient l'absorció.",
+   "p": "24"
+  },
+  {
+   "id": "t27-g052",
+   "tema": 27,
+   "of": null,
+   "q": "Quins materials absorbents cita el manual per a la maniobra d'absorció?",
+   "o": [
+    "Carbó actiu i calç viva",
+    "Escumes d'alta expansió",
+    "Terres i sepiolita",
+    "Serradures i paper"
+   ],
+   "a": 2,
+   "e": "S'apliquen terres i sepiolita; el material absorbent es considera residu contaminat.",
+   "p": "24"
+  },
+  {
+   "id": "t27-g053",
+   "tema": 27,
+   "of": null,
+   "q": "En ambients potencialment explosius, quina ventilació es recomana prioritzar si els ventiladors no són ATEX?",
+   "o": [
+    "La ventilació natural, obrint punts alts i baixos",
+    "Cap ventilació fins que arribi el GRIT",
+    "La ventilació per pressió positiva amb motor de combustió",
+    "La ventilació forçada a màxima potència"
+   ],
+   "a": 0,
+   "e": "Els ventiladors no ATEX poden generar ignició; es recomana ventilació natural obrint punts alts i baixos.",
+   "p": "25"
+  },
+  {
+   "id": "t27-g054",
+   "tema": 27,
+   "of": null,
+   "q": "En què consisteix la maniobra de despressuritzar un dipòsit de gas liquat?",
+   "o": [
+    "Refredar el dipòsit amb escuma",
+    "Perforar el dipòsit a la part superior",
+    "Obrir la vàlvula de fase líquida per buidar ràpidament el dipòsit a l'exterior",
+    "Obrir controladament una vàlvula de fase gas per alliberar la pressió"
+   ],
+   "a": 3,
+   "e": "Es redueix la pressió obrint controladament una vàlvula de fase gas del dipòsit.",
+   "p": "25"
+  },
+  {
+   "id": "t27-g055",
+   "tema": 27,
+   "of": null,
+   "q": "Quina maniobra de contenció consisteix a crear un tap amb lones i sorra sobre un punt de clavegueram?",
+   "o": [
+    "Supressió de vapors",
+    "Taponament",
+    "Embridament",
+    "Maniobra 2 de contenció i reconducció"
+   ],
+   "a": 3,
+   "e": "La maniobra 2 de contenció crea un tap amb lones i sorra sobre un punt de dispersió (clavegueram).",
+   "p": "26"
+  },
+  {
+   "id": "t27-g056",
+   "tema": 27,
+   "of": null,
+   "q": "Segons la guia de correccions, on s'ubiquen els punts de descontaminació de persones i equips (ABD)?",
+   "o": [
+    "A la zona calenta",
+    "Fora de l'AGO",
+    "A la zona freda",
+    "A la zona tèbia"
+   ],
+   "a": 0,
+   "e": "La correcció del punt 5.1.1 situa els punts de descontaminació (ABD) a la zona calenta, com a pas de sortida cap a la tèbia.",
+   "p": "28-29"
+  },
+  {
+   "id": "t27-g057",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual corregit, quina és la funció de la zona tèbia?",
+   "o": [
+    "Única zona on pot haver-hi personal no operatiu",
+    "Zona on s'ubica el Centre de Comandament Avançat",
+    "Zona on es fan les maniobres d'intervenció directa sobre la font, amb el nivell màxim de protecció",
+    "Franja de transició amb àrees de preparació logística i personal amb EPI de nivell inferior"
+   ],
+   "a": 3,
+   "e": "La zona tèbia és de transició, amb preparació logística i accés de personal autoritzat amb EPI de nivell inferior.",
+   "p": "28-29"
+  },
+  {
+   "id": "t27-g058",
+   "tema": 27,
+   "of": null,
+   "q": "Quina és l'única zona on hi pot haver personal no operatiu o en reserva?",
+   "o": [
+    "La zona calenta",
+    "La zona tèbia",
+    "L'ABD",
+    "La zona freda"
+   ],
+   "a": 3,
+   "e": "La zona freda acull el CCA, la coordinació amb altres cossos i és l'única amb personal no operatiu.",
+   "p": "29"
+  },
+  {
+   "id": "t27-g059",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quan ha d'estar operatiu el punt de descontaminació en una emergència NRBQ?",
+   "o": [
+    "Quan ho demani el servei sanitari",
+    "Només quan hi hagi víctimes contaminades",
+    "Un cop finalitzades les tasques a la zona calenta, abans de retirar el material",
+    "Abans que comencin les tasques dins la zona contaminada"
+   ],
+   "a": 3,
+   "e": "El muntatge del punt de descontaminació ha de ser de les primeres accions i estar operatiu abans d'entrar.",
+   "p": "30"
+  },
+  {
+   "id": "t27-g060",
+   "tema": 27,
+   "of": null,
+   "q": "Quina entitat destaca el manual en la gestió de residus de la descontaminació?",
+   "o": [
+    "L'Agència Catalana de Residus",
+    "El Consell de Seguretat Nuclear",
+    "L'Agència Catalana de l'Aigua",
+    "L'Institut Cartogràfic"
+   ],
+   "a": 0,
+   "e": "El manual destaca l'Agència Catalana de Residus; les aigües es poden tractar a les EDAR.",
+   "p": "31"
+  },
+  {
+   "id": "t27-g061",
+   "tema": 27,
+   "of": null,
+   "q": "Quin tipus de descontaminació es basa en l'airejament i és efectiva, per exemple, en entorns amb amoníac?",
+   "o": [
+    "Descontaminació química",
+    "Descontaminació a l'aire (venteig)",
+    "Descontaminació per encapsulament",
+    "Descontaminació amb aigua d'alt cabal"
+   ],
+   "a": 1,
+   "e": "El venteig és per a substàncies molt volàtils o gasos lleugers, com en entorns amb amoníac.",
+   "p": "31"
+  },
+  {
+   "id": "t27-g062",
+   "tema": 27,
+   "of": null,
+   "q": "En quin tipus de descontaminació amb aigua cal recollir l'aigua contaminada?",
+   "o": [
+    "En la d'alt cabal",
+    "En cap de les dues",
+    "En totes dues",
+    "En la de baix cabal"
+   ],
+   "a": 3,
+   "e": "En la descontaminació amb baix cabal cal recollir l'aigua contaminada.",
+   "p": "31"
+  },
+  {
+   "id": "t27-g063",
+   "tema": 27,
+   "of": null,
+   "q": "A quina concentració s'acostuma a utilitzar l'hipoclorit sòdic per a contaminants biològics?",
+   "o": [
+    "Diluït al 0,5%",
+    "Diluït al 0,05%",
+    "Diluït al 5%",
+    "Concentrat al 50%"
+   ],
+   "a": 0,
+   "e": "És habitual l'ús de solucions d'hipoclorit sòdic diluïdes al 0,5%.",
+   "p": "32"
+  },
+  {
+   "id": "t27-g064",
+   "tema": 27,
+   "of": null,
+   "q": "Quins agents permeten neutralitzar tant àcids com bases de manera segura en la descontaminació química?",
+   "o": [
+    "Agents humectants",
+    "Agents oxidants",
+    "Agents amfòters",
+    "Agents encapsuladors"
+   ],
+   "a": 2,
+   "e": "S'utilitzen solucions sabonoses o agents amfòters que neutralitzen àcids i bases.",
+   "p": "32"
+  },
+  {
+   "id": "t27-g065",
+   "tema": 27,
+   "of": null,
+   "q": "Quina limitació té la descontaminació per encapsulament?",
+   "o": [
+    "No elimina el contaminant; cal neteja o tractament posterior",
+    "Només serveix per a gasos lleugers",
+    "Requereix grans quantitats d'aigua",
+    "No permet el transport segur dels objectes fins al punt de tractament"
+   ],
+   "a": 0,
+   "e": "L'encapsulament evita la dispersió i permet el transport, però no elimina el contaminant.",
+   "p": "32"
+  },
+  {
+   "id": "t27-g066",
+   "tema": 27,
+   "of": null,
+   "q": "Què es fa just davant de l'Àrea Bàsica de Descontaminació (ABD)?",
+   "o": [
+    "El control d'accessos i ERA (CACE)",
+    "L'àrea de premsa",
+    "El Centre de Comandament Avançat",
+    "La zona de concentració de la població"
+   ],
+   "a": 0,
+   "e": "Just davant de l'ABD es fa el control d'accessos i ERA (CACE).",
+   "p": "32"
+  },
+  {
+   "id": "t27-g067",
+   "tema": 27,
+   "of": null,
+   "q": "Segons quina norma es classifiquen els vestits antiesquitxos de tipus 3 o 4?",
+   "o": [
+    "EN 943-1",
+    "EN 465",
+    "EN 943-2",
+    "EN 469"
+   ],
+   "a": 1,
+   "e": "Els antiesquitxos són de tipus 3 o 4 segons l'EN 465; els vestits estancs als gasos, EN 943.",
+   "p": "33"
+  },
+  {
+   "id": "t27-g068",
+   "tema": 27,
+   "of": null,
+   "q": "Quina afirmació sobre els vestits antiesquitxos és correcta segons el manual?",
+   "o": [
+    "Són estancs al gas i tenen pressió positiva",
+    "No són estancs al gas ni pressuritzats i no tenen protecció tèrmica",
+    "Es fan servir sense l'EPI d'intervenció a sota",
+    "Són adequats per a atmosferes amb gasos tòxics concentrats si es porta l'ERA"
+   ],
+   "a": 1,
+   "e": "No són estancs al gas ni pressuritzats, no tenen protecció tèrmica i s'utilitzen sobre l'EPI habitual.",
+   "p": "33"
+  },
+  {
+   "id": "t27-g069",
+   "tema": 27,
+   "of": null,
+   "q": "Quin tipus de vestit NRBQ s'utilitza específicament pels equips d'emergència?",
+   "o": [
+    "Tipus 1 ET, segons la norma EN 943-2",
+    "Tipus 3, segons la norma EN 465",
+    "Tipus 4, segons la norma EN 465",
+    "Tipus 1c, segons la norma EN 943-1"
+   ],
+   "a": 0,
+   "e": "Els equips d'emergència utilitzen vestits Tipus 1 ET (Emergency Team) segons l'EN 943-2, amb pressió positiva.",
+   "p": "34"
+  },
+  {
+   "id": "t27-g070",
+   "tema": 27,
+   "of": null,
+   "q": "Quin vestit encapsulat, segons l'EN 943-1, porta l'ERA a fora i permet canviar-lo sense treure's el vestit?",
+   "o": [
+    "Tipus 1 ET",
+    "Tipus 1a",
+    "Tipus 1c",
+    "Tipus 1b"
+   ],
+   "a": 3,
+   "e": "Tipus 1a: ERA dins; 1b: ERA a fora; 1c: subministrament d'aire extern.",
+   "p": "34"
+  },
+  {
+   "id": "t27-g071",
+   "tema": 27,
+   "of": null,
+   "q": "Quin és el desavantatge principal del vestit Tipus 1c, amb subministrament d'aire extern?",
+   "o": [
+    "Té una autonomia molt limitada",
+    "La línia d'aire limita el moviment de l'usuari",
+    "No té pressió positiva",
+    "L'ERA queda exposat a l'exterior"
+   ],
+   "a": 1,
+   "e": "El Tipus 1c porta una línia d'aire externa que limita el moviment, tot i permetre jornades més llargues.",
+   "p": "34"
+  }
+ ]
+}

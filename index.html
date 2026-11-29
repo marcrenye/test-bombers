@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Bombers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: eina d'estudi seriosa, clara, com un full d'examen oficial
+   IDEA: la fitxa d'intervenció / full de respostes del parc de bombers
+   PICTURE: la pregunta mateixa, gran, amb opcions com a caselles de full òptic
+   COLOUR and TYPE: vermell bomber dominant, blanc, groc reflectant d'accent; Barlow Condensed + Barlow
+   LAYOUT: una columna, barra d'accions fixa a baix per al polze */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4f1,#141213);--card:light-dark(#fff,#1f1c1d);--ink:light-dark(#1b1617,#f3eeee);
+--mute:light-dark(#6b6264,#a99fa1);--line:light-dark(#e4dedb,#342f30);
+--red:#c8102e;--redd:light-dark(#9e0c24,#e8475f);--yel:#ffd100;
+--ok:light-dark(#1f7a3d,#4cc27a);--okbg:light-dark(#e7f5ec,#15301f);
+--ko:light-dark(#b3141c,#ff6b6b);--kobg:light-dark(#fdeaea,#3a1718);}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--yel);outline-offset:2px}
+header{background:var(--red);color:#fff;padding:14px max(5vw,16px) 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:760px;margin:auto}
+.brand{display:flex;align-items:center;gap:10px}
+.brand h1{font-size:26px;letter-spacing:.3px}
+.tabs{display:flex;gap:4px;max-width:760px;margin:12px auto 0}
+.tab{flex:1;background:transparent;border:0;color:#ffd9de;padding:12px 8px;font-weight:600;border-bottom:4px solid transparent;min-height:48px}
+.tab[aria-selected=true]{color:#fff;border-color:var(--yel)}
+.badge[hidden]{display:none}.badge{display:inline-block;min-width:22px;padding:0 6px;border-radius:11px;background:var(--yel);color:#1b1617;font-size:13px;line-height:22px;margin-inline-start:6px}
+main{max-width:760px;margin:auto;padding:20px max(4vw,14px) 120px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.sec{margin-bottom:22px}
+.sec h2{font-size:22px;margin-bottom:10px}
+.hint{color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.chk{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:48px;background:var(--card)}
+.chk input{flex:none;width:20px;height:20px;accent-color:var(--red)}
+.chk.on{border-color:var(--red)}
+.chk small{margin-inline-start:auto;color:var(--mute)}
+.chk.dis{opacity:.45}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{flex:1;border:0;background:var(--card);padding:12px 6px;min-height:48px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--red);color:#fff}
+.num{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.num input{width:90px;font-size:22px;text-align:center;padding:8px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-family:"Barlow Condensed"}
+.pill{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{border:0;border-radius:12px;padding:14px 20px;min-height:52px;font-weight:600;font-size:17px}
+.btn.p{background:var(--red);color:#fff}.btn.p:disabled{opacity:.4;cursor:not-allowed}
+.btn.s{background:transparent;border:1.5px solid var(--line)}
+.bar{position:fixed;inset:auto 0 0 0;background:var(--card);border-top:1px solid var(--line);padding:12px max(4vw,14px) calc(12px + env(safe-area-inset-bottom))}
+.bar .in{max-width:760px;margin:auto;display:flex;gap:10px}
+.bar .btn{flex:1}
+.prog{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.count{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:28px;white-space:nowrap}
+.count span{color:var(--mute);font-size:20px}
+.track{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;background:var(--red);transition:width .3s}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:6px;background:var(--line)}
+.tag.of{background:var(--yel);color:#1b1617}
+.q{font-size:clamp(20px,4.6vw,25px);font-weight:600;line-height:1.3;margin:0 0 16px;font-family:Barlow,system-ui,sans-serif}
+.opt{display:flex;gap:12px;width:100%;text-align:start;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;min-height:52px;line-height:1.4}
+.opt .l{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--mute);display:grid;place-items:center;font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:17px}
+.opt.sel{border-color:var(--red)}.opt.sel .l{background:var(--red);border-color:var(--red);color:#fff}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .l{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.ko{border-color:var(--ko);background:var(--kobg)}.opt.ko .l{background:var(--ko);border-color:var(--ko);color:#fff}
+.opt:disabled{cursor:default}
+.fb{border-radius:12px;padding:14px 16px;margin-top:6px;border-inline-start:6px solid}
+.fb.ok{background:var(--okbg);border-color:var(--ok)}.fb.ko{background:var(--kobg);border-color:var(--ko)}.fb.bl{background:var(--line);border-color:var(--mute)}
+.fb h3{font-size:22px;margin-bottom:6px}
+.fb p{margin:6px 0}
+.ref{display:inline-block;margin-top:6px;font-weight:600;font-size:14px;padding:4px 10px;border-radius:6px;background:var(--card)}
+.score{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.ring{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;text-align:center}
+.ring b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:46px;line-height:1;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:28px;display:block}
+.formula{font-size:14px;color:var(--mute);margin-top:12px}
+.rev{border-top:1px solid var(--line);padding:12px 0}
+.rev p{margin:4px 0}
+.err{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0}
+.steps{display:flex;gap:4px;flex:none;margin-top:6px}
+.steps i{width:14px;height:14px;border-radius:50%;border:2px solid var(--mute)}
+.steps i.f{background:var(--ok);border-color:var(--ok)}
+.empty{text-align:center;padding:30px 10px;color:var(--mute)}
+.legend{font-size:14px;color:var(--mute);margin:8px 0 0;padding-inline-start:18px}
+@media(max-width:520px){.score{grid-template-columns:1fr;justify-items:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){.track i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2c3 6 10 9 10 18a10 10 0 0 1-20 0c0-5 3-8 5-10 0 4 2 6 4 6-1-5 0-10 1-14z" fill="#ffd100"/><path d="M17 16c2 3 5 5 5 9a5 5 0 0 1-10 0c0-3 2-4 3-5 0 2 1 3 2 3-1-2-1-5 0-7z" fill="#c8102e"/></svg>
+      <h1>Test Bombers</h1>
+    </div>
+    <span class="hint" id="ver" style="color:#ffd9de;font-size:13px;text-align:right"></span>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab" id="tab-new" role="tab" aria-selected="true">Nou test</button>
+    <button class="tab" id="tab-err" role="tab" aria-selected="false">Errors<span class="badge" id="errBadge" hidden>0</span></button>
+  </nav>
+</header>
+<main id="app"></main>
+<div class="bar" id="bar" hidden><div class="in" id="barIn"></div></div>
+
+<script>
+{
+/* ---------- BANC DE PREGUNTES (prova: 10 preguntes, temes 1 i 2) ---------- */
+let TEMES={},BANC=[],byId={};
+async function loadData(){
+  const idx=await (await fetch("data/index.json",{cache:"no-cache"})).json();
+  const files=await Promise.all(idx.temes.map(t=>fetch("data/"+t.fitxer,{cache:"no-cache"}).then(r=>r.json())));
+  files.forEach(f=>{TEMES[f.tema]=f.titol;BANC.push(...f.preguntes)});
+  byId=Object.fromEntries(BANC.map(q=>[q.id,q]));
+  return idx;
+}
+
+/* ---------- ESTAT I DESAT ---------- */
+const KEY="bombers_test_v1";
+let store={errors:{}};
+try{const s=localStorage.getItem(KEY);if(s)store=Object.assign(store,JSON.parse(s))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}};
+const DAY=864e5;
+const today0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const L="ABCD";
+
+/* Repàs d'errors: nivell 0 = pendent ara; 1 = toca l'endemà; 2 = toca al cap de 4 dies; encert al nivell 2 = surt */
+function markWrong(id){store.errors[id]={lvl:0,due:Date.now()};save()}
+function markRightInReview(id){
+  const e=store.errors[id];if(!e)return null;
+  if(e.lvl===0){e.lvl=1;e.due=today0()+DAY}
+  else if(e.lvl===1){e.lvl=2;e.due=today0()+4*DAY}
+  else{delete store.errors[id];save();return "fora"}
+  save();return e.lvl;
+}
+const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<=Date.now()).map(([id])=>id);
+function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
+
+let cfg={temes:new Set(),tipus:"totes",n:20};
+let run=null,errTema="tots";
+const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
+
+const pool=()=>BANC.filter(q=>cfg.temes.has(q.tema)&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of)));
+const tagHtml=q=>`<span class="tag">Tema ${q.tema}</span>`+(q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`);
+
+function setTab(t){
+  document.getElementById("tab-new").setAttribute("aria-selected",t==="new");
+  document.getElementById("tab-err").setAttribute("aria-selected",t==="err");
+}
+
+/* ---------- PANTALLA: CONFIGURACIÓ ---------- */
+function viewSetup(){
+  run=null;setTab("new");updBadge();
+  const temaCount=t=>BANC.filter(q=>q.tema==t&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of))).length;
+  const max=pool().length;if(cfg.n>max)cfg.n=max;if(cfg.n<1&&max)cfg.n=Math.min(10,max);
+  const all=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
+  app.innerHTML=`
+  <div class="sec"><h2>Temes</h2>
+    <div class="row" style="margin-bottom:10px"><button class="pill" id="allT">${all?"Desmarcar tots":"Marcar tots"}</button></div>
+    <div class="grid">${Object.entries(TEMES).map(([t,n])=>`<label class="chk ${cfg.temes.has(+t)?"on":""}" title="${esc(n)}"><input type="checkbox" data-t="${t}" ${cfg.temes.has(+t)?"checked":""}><span><b>Tema ${t}</b><br><span class="hint">${esc(n)}</span></span><small>${temaCount(t)}</small></label>`).join("")}</div>
+    <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
+  </div>
+  <div class="sec"><h2>Tipus de preguntes</h2>
+    <div class="seg">${[["totes","Totes"],["oficials","Només oficials"],["generades","Només generades"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
+  </div>
+  <div class="sec"><h2>Nombre de preguntes</h2>
+    <div class="num"><input id="nq" type="number" inputmode="numeric" min="1" max="${max}" value="${cfg.n}" aria-label="Nombre de preguntes">
+      <span class="hint">de ${max} disponibles</span></div>
+    <div class="row" style="margin-top:10px">${[5,10,20,40,70].map(v=>`<button class="pill" data-n="${v}" ${v>max?"disabled style='opacity:.4'":""}>${v}</button>`).join("")}</div>
+    <p class="hint">L'examen oficial té 70 preguntes. Nota sobre 8; cada error resta 1/4 d'encert.</p>
+  </div>`;
+  app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
+  document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
+  app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
+  app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{if(+b.dataset.n<=max){cfg.n=+b.dataset.n;viewSetup()}});
+  const nq=document.getElementById("nq");
+  nq.oninput=()=>{let v=parseInt(nq.value,10)||0;cfg.n=Math.max(0,Math.min(max,v));sb()};
+  nq.onblur=()=>{nq.value=cfg.n};
+  const sb=()=>{barIn.innerHTML=`<button class="btn p" id="go" ${(!max||cfg.n<1)?"disabled":""}>Començar test (${cfg.n})</button>`;document.getElementById("go").onclick=()=>start(shuffle(pool()).slice(0,cfg.n).map(q=>q.id),"test")};
+  bar.hidden=false;sb();
+}
+
+/* ---------- TEST ---------- */
+function start(ids,mode){
+  run={mode,items:ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null})),i:0};
+  viewQ();
+}
+function viewQ(){
+  const it=run.items[run.i],q=byId[it.id],N=run.items.length,done=it.state!==null;
+  const fb=!done?"":it.state==="ok"?`<div class="fb ok"><h3>Correcta</h3>`:it.state==="ko"?`<div class="fb ko"><h3>Incorrecta</h3><p>La correcta és la <b>${L[it.order.indexOf(q.a)]}</b>.</p>`:`<div class="fb bl"><h3>En blanc</h3><p>La correcta és la <b>${L[it.order.indexOf(q.a)]}</b>.</p>`;
+  const extra=done&&run.mode==="errors"&&it.note?`<p><b>${esc(it.note)}</b></p>`:"";
+  app.innerHTML=`
+  <div class="prog"><div class="count">${run.i+1}<span>/${N}</span></div><div class="track"><i style="width:${(run.i+(done?1:0))/N*100}%"></i></div><button class="pill" id="fin">Finalitzar</button></div>
+  <div id="finBox" hidden class="card sec" style="border-color:var(--red)"></div>
+  <div class="card">
+    <div class="tags">${tagHtml(q)}${run.mode==="errors"?`<span class="tag">Repàs d'errors</span>`:""}</div>
+    <p class="q">${esc(q.q)}</p>
+    ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
+      return `<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`}).join("")}
+    ${done?`${fb}<p>${esc(q.e)}</p>${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:""}
+  </div>`;
+  if(!done)app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{it.pick=+b.dataset.o;viewQ()});
+  const last=run.i===N-1;
+  barIn.innerHTML=done
+    ?`<button class="btn p" id="nx">${last?"Veure resultat":"Següent"}</button>`
+    :`<button class="btn s" id="bl">En blanc</button><button class="btn p" id="va" ${it.pick===null?"disabled":""}>Validar</button>`;
+  bar.hidden=false;
+  document.getElementById("fin").onclick=()=>{
+    const box=document.getElementById("finBox"),n=run.items.filter(x=>x.state!==null).length;
+    box.hidden=!box.hidden;
+    box.innerHTML=n?`<p style="margin:0 0 10px">Vols acabar ara? Es comptaran només les <b>${n}</b> preguntes que has validat de les ${N}.</p><div class="row"><button class="btn p" id="finY">Sí, finalitzar</button><button class="btn s" id="finN">Continuar</button></div>`
+      :`<p style="margin:0 0 10px">Encara no has validat cap pregunta. Si surts, el test no es comptarà.</p><div class="row"><button class="btn p" id="finY">Sortir del test</button><button class="btn s" id="finN">Continuar</button></div>`;
+    document.getElementById("finN").onclick=()=>{box.hidden=true};
+    document.getElementById("finY").onclick=()=>{n?viewResult():viewSetup();scrollTo(0,0)};
+  };
+  if(done)document.getElementById("nx").onclick=()=>{last?viewResult():(run.i++,viewQ());scrollTo(0,0)};
+  else{
+    document.getElementById("va").onclick=()=>validate(it.pick===q.a?"ok":"ko");
+    document.getElementById("bl").onclick=()=>{it.pick=null;validate("bl")};
+  }
+}
+function validate(st){
+  const it=run.items[run.i];it.state=st;
+  if(st==="ok"){if(run.mode==="errors"){const r=markRightInReview(it.id);it.note=r==="fora"?"Superada! Ja surt de l'apartat d'errors.":r===1?"Tornarà a sortir demà.":"Tornarà a sortir d'aquí a 4 dies."}}
+  else{markWrong(it.id);it.note="Torna al principi del repàs."}
+  updBadge();viewQ();
+}
+
+/* ---------- RESULTAT ---------- */
+function viewResult(){
+  const tot=run.items.length,its=run.items.filter(x=>x.state!==null),N=its.length,A=its.filter(x=>x.state==="ok").length,E=its.filter(x=>x.state==="ko").length,B=N-A-E;
+  const raw=(A-E/4)*8/N,Q=Math.max(0,raw),pass=Q>=4;
+  const col=pass?"var(--ok)":"var(--ko)",pct=Math.round(Q/8*100);
+  const bad=its.filter(x=>x.state!=="ok");
+  app.innerHTML=`
+  <div class="card sec">
+    <div class="score">
+      <div class="ring" style="background:conic-gradient(${col} ${pct}%,var(--line) 0)"><div style="width:108px;height:108px;border-radius:50%;background:var(--card);display:grid;place-items:center"><div><b>${Q.toFixed(2).replace(".",",")}</b><span class="hint">sobre 8</span></div></div></div>
+      <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2>
+        <p style="margin:6px 0 0">Equival a un <b>${(Q*10/8).toFixed(2).replace(".",",")}</b> sobre 10. Per aprovar la prova cal un 4 sobre 8.</p>
+        ${N<tot?`<p class="hint" style="margin:6px 0 0">Test finalitzat abans d'hora: has respost ${N} de ${tot} preguntes i només es compten aquestes.</p>`:""}</div>
+    </div>
+    <div class="stats"><div class="stat"><b style="color:var(--ok)">${A}</b>Encerts</div><div class="stat"><b style="color:var(--ko)">${E}</b>Errors</div><div class="stat"><b>${B}</b>En blanc</div></div>
+    <p class="formula">Criteri de la convocatòria: Q = (A − E/4) × 8 / N = (${A} − ${E}/4) × 8 / ${N}${raw<0?" (resultat negatiu, es mostra 0)":""}.</p>
+  </div>
+  <div class="card"><h2 style="font-size:22px">Repàs: ${bad.length?bad.length+" preguntes per revisar":"cap error, perfecte!"}</h2>
+    ${bad.map(x=>{const q=byId[x.id];return `<div class="rev"><div class="tags">${tagHtml(q)}</div><p><b>${esc(q.q)}</b></p>
+      ${x.pick!==null?`<p style="color:var(--ko)">La teva: ${esc(q.o[x.pick])}</p>`:`<p class="hint">En blanc</p>`}
+      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint">${esc(q.e)}</p><span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
+    ${bad.length?`<p class="hint" style="margin-top:12px">Totes aquestes preguntes ja són a l'apartat Errors.</p>`:""}
+  </div>`;
+  barIn.innerHTML=`<button class="btn s" id="er">Anar a errors</button><button class="btn p" id="nw">Nou test</button>`;
+  document.getElementById("nw").onclick=()=>{viewSetup();scrollTo(0,0)};
+  document.getElementById("er").onclick=()=>{viewErrors();scrollTo(0,0)};
+  updBadge();
+}
+
+/* ---------- ERRORS ---------- */
+function viewErrors(){
+  run=null;setTab("err");updBadge();
+  const allEnt=Object.entries(store.errors).filter(([id])=>byId[id]);
+  if(errTema!=="tots"&&!allEnt.some(([id])=>byId[id].tema===errTema))errTema="tots";
+  const inT=id=>errTema==="tots"||byId[id].tema===errTema;
+  const ent=allEnt.filter(([id])=>inT(id)).sort((a,b)=>a[1].due-b[1].due);
+  const due=dueList().filter(inT);
+  const temesErr=[...new Set(allEnt.map(([id])=>byId[id].tema))].sort((a,b)=>a-b);
+  const dueT=t=>dueList().filter(id=>t==="tots"||byId[id].tema===t).length;
+  const filt=temesErr.length?`<div class="sec"><h2>Quins errors vols repassar?</h2><div class="row">
+    ${["tots",...temesErr].map(t=>`<button class="pill" data-et="${t}" aria-pressed="${errTema===t}" style="${errTema===t?"background:var(--red);color:#fff;border-color:var(--red)":""}">${t==="tots"?"Tots els temes":"Tema "+t} · ${dueT(t)}</button>`).join("")}
+    </div><p class="hint">El número indica les preguntes que et toquen avui.</p></div>`:"";
+  const when=e=>{if(e.due<=Date.now())return "Pendent ara";const d=Math.round((e.due-today0())/DAY);return d===1?"Toca demà":`Toca d'aquí a ${d} dies`};
+  app.innerHTML=`
+  <div class="card sec"><h2 style="font-size:26px">Errors per repassar</h2>
+    <p style="margin:8px 0 0">${due.length?`Avui et toquen <b>${due.length}</b> preguntes${errTema==="tots"?"":" del tema "+errTema}.`:ent.length?"Avui no et toca cap pregunta. Torna demà!":"No tens cap error guardat."}</p>
+    <ul class="legend"><li>Fallada → la pots repassar ara</li><li>Encertada → torna a sortir demà</li><li>Encertada demà → torna al cap de 4 dies</li><li>Encertada al cap de 4 dies → surt d'aquí. Si falles en qualsevol pas, torna a començar.</li></ul>
+  </div>
+  ${filt}
+  <div class="card">${ent.length?ent.map(([id,e])=>{const q=byId[id];return `<div class="err"><div class="steps" title="Pas ${e.lvl} de 3">${[0,1,2].map(k=>`<i class="${k<e.lvl?"f":""}"></i>`).join("")}</div>
+    <div><div class="tags">${tagHtml(q)}<span class="tag">${when(e)}</span></div><p style="margin:0">${esc(q.q)}</p></div></div>`}).join(""):`<div class="empty">Quan fallis o deixis en blanc una pregunta, apareixerà aquí.</div>`}</div>`;
+  barIn.innerHTML=`<button class="btn p" id="rv" ${due.length?"":"disabled"}>Repassar pendents (${due.length})</button>`;
+  bar.hidden=false;
+  document.getElementById("rv").onclick=()=>due.length&&start(shuffle(due),"errors");
+  app.querySelectorAll("[data-et]").forEach(b=>b.onclick=()=>{errTema=b.dataset.et==="tots"?"tots":+b.dataset.et;viewErrors()});
+}
+
+document.getElementById("tab-new").onclick=()=>{if(!run||confirmLeave())viewSetup()};
+document.getElementById("tab-err").onclick=()=>{if(!run||confirmLeave())viewErrors()};
+let leaveArmed=false;
+function confirmLeave(){
+  if(run.items.every(x=>x.state!==null)||leaveArmed){leaveArmed=false;return true}
+  leaveArmed=true;
+  const n=document.createElement("p");n.className="hint";n.style.textAlign="center";n.textContent="Tens un test a mitges. Torna a tocar la pestanya per sortir-ne.";
+  app.prepend(n);setTimeout(()=>{leaveArmed=false;n.remove()},4000);return false;
+}
+app.innerHTML=`<div class="empty">Carregant preguntes…</div>`;
+loadData().then(idx=>{cfg.temes=new Set(Object.keys(TEMES).map(Number));document.getElementById("ver").textContent="Versió "+idx.versio+" · "+BANC.length+" preguntes";viewSetup()})
+  .catch(()=>{app.innerHTML=`<div class="empty">No s'han pogut carregar les preguntes. Comprova la connexió i torna a obrir la pàgina.</div>`});
+}
+</script>
+</body>
+</html>

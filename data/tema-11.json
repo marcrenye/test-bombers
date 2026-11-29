@@ -1,0 +1,1231 @@
+{
+ "tema": 11,
+ "titol": "Electricitat",
+ "font": "Tema-11-MAN.GRAL.005.pdf",
+ "preguntes": [
+  {
+   "id": "t11-o001",
+   "tema": 11,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Un bomber detecta una tensió residual de 120 V entre una estructura metàl·lica i el terra, en una zona mullada. Si un company, amb una resistència corporal total estimada de 600 Ω, fa contacte entre aquests dos punts, quina intensitat aproximada li travessaria el cos?",
+   "o": [
+    "0,2 A: equivalent a 200 mA, amb risc elevat de fibril·lació ventricular.",
+    "20 mA: límits segurs segons normativa IEC.",
+    "2,0 A: possible només si la resistència és inferior a 100 Ω.",
+    "0,02 kA: equival a 20 A, propi d’un curtcircuit."
+   ],
+   "a": 0,
+   "e": "Llei d'Ohm: I = V/R = 120/600 = 0,2 A = 200 mA, molt per sobre del llindar crític de 30 mA per a la fibril·lació ventricular.",
+   "p": "9 i 24"
+  },
+  {
+   "id": "t11-o002",
+   "tema": 11,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Tens una estufa elèctrica de resistència interna de 23 Ω, que vols endollar a la xarxa a 230 V. Quina és la potència d’aquesta estufa?",
+   "o": [
+    "2.300 W.",
+    "23 W.",
+    "230 W.",
+    "10 W."
+   ],
+   "a": 0,
+   "e": "I = V/R = 230/23 = 10 A; P = V·I = 230·10 = 2.300 W. 10 seria la intensitat, no la potència.",
+   "p": "9-10"
+  },
+  {
+   "id": "t11-o003",
+   "tema": 11,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "En un circuit elèctric en sèrie, quina tensió hauria de tenir la font per alimentar dues bombetes de 2 Ω (ohms) cadascuna i un corrent de 4 A (ampers)?",
+   "o": [
+    "2 volts (V).",
+    "1 volt (V).",
+    "16 volts (V).",
+    "8 volts (V)."
+   ],
+   "a": 2,
+   "e": "En sèrie Rtotal = 2 + 2 = 4 Ω; V = I·R = 4·4 = 16 V. 8 V seria el resultat amb una sola bombeta.",
+   "p": "9 i 13"
+  },
+  {
+   "id": "t11-o004",
+   "tema": 11,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina de les següents definicions, referents a les magnituds elèctriques, correspon a la tensió elèctrica?",
+   "o": [
+    "Magnitud necessària per moure les càrregues. Equival al treball per unitat de càrrega.",
+    "Nombre d’electrons o càrregues que travessen una secció de cable en un segon.",
+    "Dificultat que posen els diferents materials a ser travessats pel corrent elèctric.",
+    "Proporció de corrent elèctric que es transfereix en un circuit elèctric per unitat de temps."
+   ],
+   "a": 0,
+   "e": "La tensió és la «força» que impulsa els electrons; sense tensió no hi ha moviment. El nombre de càrregues per segon defineix la intensitat, i la dificultat al pas del corrent, la resistència.",
+   "p": "7"
+  },
+  {
+   "id": "t11-o005",
+   "tema": 11,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Si tenim un circuit elèctric de corrent continu on augmenta la intensitat però el voltatge es manté constant, indiqueu la resposta INCORRECTA:",
+   "o": [
+    "Ha augmentat la potència elèctrica.",
+    "Ha disminuït la resistència.",
+    "Ha augmentat el potencial elèctric.",
+    "Les càrregues elèctriques circulen sempre en el mateix sentit."
+   ],
+   "a": 2,
+   "e": "Si el voltatge (diferència de potencial) es manté, no pot haver augmentat. Amb V constant, més I implica menys R (I = V/R) i més potència (P = V·I); en DC el sentit no canvia.",
+   "p": "9-10 i 15"
+  },
+  {
+   "id": "t11-o006",
+   "tema": 11,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quina és la unitat que utilitza el Sistema Internacional per mesurar la quantitat d'electricitat?",
+   "o": [
+    "L’ampere (A).",
+    "El coulomb (C).",
+    "El volt (V).",
+    "L’ohm (Ω)."
+   ],
+   "a": 1,
+   "e": "La càrrega elèctrica (quantitat d'electricitat) es mesura en coulombs; l'ampere mesura la intensitat.",
+   "p": "7"
+  },
+  {
+   "id": "t11-o007",
+   "tema": 11,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "T’han explicat que pel circuit elèctric de les llanternes d’intervenció del teu parc circula un corrent de 4 ampers, connectat a una bateria d’un voltatge de 2 volts. El teu cap de torn ha de demanar recanvis de bombetes per si es fonen. Quina és la resistència de la bombeta en aquest circuit?",
+   "o": [
+    "No ho puc saber perquè les dades són errònies; en un circuit amb una bateria de 2 volts no hi pot haver un corrent de 4 ampers, independentment de la resistència.",
+    "0,5 ohms.",
+    "4 ohms.",
+    "5 ohms."
+   ],
+   "a": 1,
+   "e": "R = V/I = 2/4 = 0,5 Ω.",
+   "p": "9"
+  },
+  {
+   "id": "t11-o008",
+   "tema": 11,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Tenint en compte que intensitats de 25 mA no causen trastorns a l’organisme i la resistència del cos humà oscil·la entre 1.000 i 2.000 ohms, la tensió de seguretat és aquella que es pot aplicar indefinidament al cos humà sense perill. De quina tensió parlem en ambients secs?",
+   "o": [
+    "50 V.",
+    "24 V.",
+    "12 V.",
+    "75 V."
+   ],
+   "a": 0,
+   "e": "Es consideren tensions segures per sota de 50 V AC (120 V DC) en ambient sec; en ambient humit es redueixen a la meitat (25 V AC).",
+   "p": "24"
+  },
+  {
+   "id": "t11-o009",
+   "tema": 11,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quan per un conductor circula un corrent elèctric i aquest s'escalfa, com es diu aquest efecte?",
+   "o": [
+    "Efecte Coulomb.",
+    "Efecte fotoelèctric.",
+    "Efecte electromotriu.",
+    "Efecte Joule."
+   ],
+   "a": 3,
+   "e": "L'efecte Joule és la transformació d'energia elèctrica en calor quan el corrent circula per un conductor amb resistència.",
+   "p": "10"
+  },
+  {
+   "id": "t11-o010",
+   "tema": 11,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "La intensitat elèctrica és:",
+   "o": [
+    "Directament proporcional a la resistència i inversament al voltatge.",
+    "Directament proporcional al voltatge i inversament a la resistència.",
+    "La que marca el comptador elèctric mecànic de l'habitatge.",
+    "La que marca el comptador elèctric intel·ligent de l'habitatg"
+   ],
+   "a": 1,
+   "e": "Llei d'Ohm: I = V/R; la intensitat és directament proporcional a la tensió i inversament proporcional a la resistència.",
+   "p": "9"
+  },
+  {
+   "id": "t11-o011",
+   "tema": 11,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Què és el voltatge?",
+   "o": [
+    "És la mateixa magnitud que l’amper",
+    "És el nivell d’aïllament que té un conductor",
+    "És la diferència de potencial que hi ha entre dos pols",
+    "És la unitat de resistència elèctrica"
+   ],
+   "a": 2,
+   "e": "Tensió, voltatge o diferència de potencial són sinònims; es mesura en volts.",
+   "p": "7"
+  },
+  {
+   "id": "t11-o012",
+   "tema": 11,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "La intensitat de corrent és:",
+   "o": [
+    "És el terme que s’utilitza per calcular el consum elèctric",
+    "És la quantitat d’electricitat que recorre un circuit en una unitat de temps",
+    "La força amb què circula el corrent",
+    "El temps que triga el corrent a travessar un circuit"
+   ],
+   "a": 1,
+   "e": "La intensitat és la quantitat de càrrega que passa per un punt en un temps determinat. La «força» que mou els electrons és la tensió.",
+   "p": "7"
+  },
+  {
+   "id": "t11-o013",
+   "tema": 11,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Una cuina elèctrica consumeix 2’3 KW a una tensió de 230 V. La resistència elèctrica de la cuina és igual a:",
+   "o": [
+    "23 ohms",
+    "17’3 ohms",
+    "2’3 ohms",
+    "230 ohms"
+   ],
+   "a": 0,
+   "e": "I = P/V = 2.300/230 = 10 A; R = V/I = 230/10 = 23 Ω.",
+   "p": "9-10"
+  },
+  {
+   "id": "t11-o014",
+   "tema": 11,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Si tenim una tensió de 220 V i una resistència de 100 ohms, obtindrem una intensitat de:",
+   "o": [
+    "22 A",
+    "2’2 A",
+    "2’2 V",
+    "2’2 ohms"
+   ],
+   "a": 1,
+   "e": "I = V/R = 220/100 = 2,2 A. Les opcions en volts o ohms tenen la unitat equivocada.",
+   "p": "9"
+  },
+  {
+   "id": "t11-o015",
+   "tema": 11,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "La unitat de resistència elèctrica és:",
+   "o": [
+    "Metre (m)",
+    "Ohm (Ω)",
+    "Amper (A)",
+    "Volt (V)"
+   ],
+   "a": 1,
+   "e": "La resistència es mesura en ohms (Ω).",
+   "p": "8"
+  },
+  {
+   "id": "t11-o016",
+   "tema": 11,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "En corrent altern trifàsic, si cada fase té respecte al terra 230 V, entre fases tindrem:",
+   "o": [
+    "125 V",
+    "0 Volts",
+    "230 V",
+    "400 V"
+   ],
+   "a": 3,
+   "e": "Entre fase i neutre hi ha 230 V i entre dues fases (tensió de línia), 400 V a Europa.",
+   "p": "17-18"
+  },
+  {
+   "id": "t11-o017",
+   "tema": 11,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "La resistència elèctrica entre dos punts d’un conductor és igual a:",
+   "o": [
+    "El quocient entre la diferència de potencial i la intensitat del corrent que hi circula",
+    "El producte de la resistivitat per la distància entre els dos punts",
+    "El producte de la intensitat del corrent que hi circula i la diferència de potencial",
+    "El quocient entre la intensitat del corrent que hi circula i la diferència de potencial"
+   ],
+   "a": 0,
+   "e": "De la llei d'Ohm, R = V/I. El producte V·I és la potència.",
+   "p": "9"
+  },
+  {
+   "id": "t11-o018",
+   "tema": 11,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Com es considera un motor elèctric en un circuit elèctric",
+   "o": [
+    "Com una càrrega capacitiva",
+    "Com una càrrega mecànica",
+    "Com una càrrega resistiva",
+    "Com una càrrega inductiva"
+   ],
+   "a": 3,
+   "e": "Els motors contenen bobines: són càrregues inductives, igual que els transformadors i els solenoides.",
+   "p": "19"
+  },
+  {
+   "id": "t11-o019",
+   "tema": 11,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "Un circuit està connectat en sèrie:",
+   "o": [
+    "Quan en cada element del circuit el voltatge va augmentat",
+    "Sempre que per tots els elements passa la mateixa intensitat",
+    "Sempre que tots els elements estan sotmesos a la mateixa tensió",
+    "Sempre que hi ha corrent altern"
+   ],
+   "a": 1,
+   "e": "En sèrie hi ha un únic camí i la intensitat és la mateixa per a tots els elements; la mateixa tensió és pròpia del paral·lel.",
+   "p": "13"
+  },
+  {
+   "id": "t11-o020",
+   "tema": 11,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Si connectem directament un transformador on la relació de transformació entre el primari i el secundari es 1:2 a una bateria de cotxe de 12 V, quina tensió obtindrem al secundari del transformador?",
+   "o": [
+    "6 V.",
+    "24 V.",
+    "No funcionarà.",
+    "12 V."
+   ],
+   "a": 2,
+   "e": "Els transformadors només funcionen amb corrent altern: cal un camp magnètic variable per induir corrent al secundari, i una bateria dona corrent continu.",
+   "p": "23"
+  },
+  {
+   "id": "t11-o021",
+   "tema": 11,
+   "of": {
+    "any": "2005",
+    "conv": "2005"
+   },
+   "q": "En un transformador, l’energia elèctrica del primari es transfereix al secundari:",
+   "o": [
+    "A través del nucli de ferro comú i el camp magnètic variable",
+    "Gràcies al contacte directe entre els bobinats",
+    "Gràcies als fenòmens d’histèresi i de corrents de Foucault",
+    "A través del nucli de ferro comú que fa de contacte elèctric entre ambdós debanats"
+   ],
+   "a": 0,
+   "e": "Les dues bobines comparteixen un camp magnètic: el corrent altern del primari genera un camp variable que indueix corrent al secundari, sense contacte elèctric.",
+   "p": "23"
+  },
+  {
+   "id": "t11-o022",
+   "tema": 11,
+   "of": {
+    "any": "2003",
+    "conv": "2003"
+   },
+   "q": "La potència d’un transformador elèctric es mesura en:",
+   "o": [
+    "Quilovoltampers (KVA)",
+    "Ampers (A)",
+    "Volts (V)",
+    "Quilowattshora (Kwh)"
+   ],
+   "a": 0,
+   "e": "En generadors, transformadors o inversors és habitual indicar la capacitat màxima en kVA (potència aparent). El kWh és energia.",
+   "p": "20-21"
+  },
+  {
+   "id": "t11-o023",
+   "tema": 11,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "Un alternador elèctric és un aparell que:",
+   "o": [
+    "Transforma el corrent altern en corrent continu",
+    "Transforma l’energia elèctrica en energia mecànica, gràcies a la inducció electromagnètica",
+    "Transforma el corrent continu en corrent altern",
+    "Transforma l’energia mecànica en energia elèctrica, gràcies a la inducció electromagnètica"
+   ],
+   "a": 3,
+   "e": "Els generadors fan el procés invers al motor: converteixen energia mecànica en elèctrica per inducció. Passar d'AC a DC és rectificar.",
+   "p": "23"
+  },
+  {
+   "id": "t11-g001",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, l'electricitat es manifesta en forma de camp elèctric quan:",
+   "o": [
+    "Les càrregues romanen en repòs",
+    "Les càrregues es desplacen a través d'un conductor",
+    "El corrent canvia de sentit periòdicament",
+    "Hi ha un camp magnètic variable"
+   ],
+   "a": 0,
+   "e": "Es manifesta com a corrent elèctric quan les càrregues es desplacen i com a camp elèctric quan romanen en repòs.",
+   "p": "6"
+  },
+  {
+   "id": "t11-g002",
+   "tema": 11,
+   "of": null,
+   "q": "En la realitat física, els electrons es mouen:",
+   "o": [
+    "Del pol positiu al pol negatiu",
+    "Sempre del neutre cap a la fase",
+    "Del pol negatiu al pol positiu",
+    "De la presa de terra cap al pol positiu"
+   ],
+   "a": 2,
+   "e": "Històricament es va establir el sentit + → −, però els electrons van del pol negatiu (excés) al positiu (manca).",
+   "p": "6"
+  },
+  {
+   "id": "t11-g003",
+   "tema": 11,
+   "of": null,
+   "q": "Quin d'aquests és, segons el manual, un exemple de font de corrent continu?",
+   "o": [
+    "Els panells solars",
+    "La xarxa elèctrica domèstica",
+    "Els generadors de les centrals",
+    "La xarxa elèctrica industrial"
+   ],
+   "a": 0,
+   "e": "Piles, bateries i panells solars donen corrent continu; la xarxa domèstica i industrial i els generadors, altern.",
+   "p": "6"
+  },
+  {
+   "id": "t11-g004",
+   "tema": 11,
+   "of": null,
+   "q": "Quins d'aquests materials són exemples de semiconductors?",
+   "o": [
+    "El coure i l'alumini",
+    "El silici i el germani",
+    "El vidre i la ceràmica",
+    "La goma i la fusta seca"
+   ],
+   "a": 1,
+   "e": "Els semiconductors tenen una conductivitat intermèdia controlable i són la base dels components electrònics.",
+   "p": "6"
+  },
+  {
+   "id": "t11-g005",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, un material aïllant (dielèctric) pot comportar-se com a conductor quan:",
+   "o": [
+    "Està completament sec",
+    "S'arriba a la seva tensió de ruptura",
+    "Té poca longitud i molta secció transversal",
+    "Es troba a baixa temperatura"
+   ],
+   "a": 1,
+   "e": "Els aïllants impedeixen el pas del corrent en condicions normals, però a la tensió de ruptura poden conduir.",
+   "p": "6"
+  },
+  {
+   "id": "t11-g006",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, un coulomb equival aproximadament a:",
+   "o": [
+    "6,242·10^18 electrons",
+    "6,022·10^23 electrons",
+    "6,242·10^9 electrons",
+    "1.000 electrons"
+   ],
+   "a": 0,
+   "e": "Més de sis mil milions de milions d'electrons (6,242·10^18). 6,022·10^23 és el nombre d'Avogadro.",
+   "p": "7"
+  },
+  {
+   "id": "t11-g007",
+   "tema": 11,
+   "of": null,
+   "q": "Un ampere es defineix com:",
+   "o": [
+    "El pas d'un coulomb de càrrega per cada hora",
+    "El pas d'un coulomb de càrrega per cada segon",
+    "La tensió d'un volt sobre un ohm durant un minut",
+    "El treball d'un joule per cada coulomb"
+   ],
+   "a": 1,
+   "e": "1 A = 1 C/s.",
+   "p": "7"
+  },
+  {
+   "id": "t11-g008",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, en la majoria de materials, en augmentar la temperatura la resistència elèctrica:",
+   "o": [
+    "Augmenta",
+    "Disminueix",
+    "No varia",
+    "S'anul·la"
+   ],
+   "a": 0,
+   "e": "En la majoria de materials, a més temperatura, més resistència.",
+   "p": "8"
+  },
+  {
+   "id": "t11-g009",
+   "tema": 11,
+   "of": null,
+   "q": "Un termo elèctric de 1.000 W que escalfa aigua durant 2 hores consumeix:",
+   "o": [
+    "0,5 kWh",
+    "2 kWh",
+    "2.000 kW",
+    "20 kWh"
+   ],
+   "a": 1,
+   "e": "E = P·t = 1 kW · 2 h = 2 kWh. kW és una unitat de potència, no d'energia.",
+   "p": "8"
+  },
+  {
+   "id": "t11-g010",
+   "tema": 11,
+   "of": null,
+   "q": "No s'ha de confondre l'energia emmagatzemada d'una bateria, que es mesura en Wh, amb la seva capacitat, que es mesura en:",
+   "o": [
+    "W",
+    "V",
+    "Ah",
+    "kVA"
+   ],
+   "a": 2,
+   "e": "L'energia emmagatzemada es mesura en Wh; la capacitat, en Ah (per exemple, una bateria Hilti de 22 V i 5,2 Ah té uns 115 Wh).",
+   "p": "8"
+  },
+  {
+   "id": "t11-g011",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, quines lleis permeten analitzar circuits complexos (múltiples fonts, malles) i queden fora del seu abast?",
+   "o": [
+    "Les lleis de Kirchhoff",
+    "La llei d'Ohm",
+    "L'efecte Joule",
+    "La llei de conservació de Lavoisier"
+   ],
+   "a": 0,
+   "e": "Les lleis de Kirchhoff (i les equacions de Maxwell per a l'electromagnetisme) queden fora de l'abast del manual bàsic.",
+   "p": "9 i 14"
+  },
+  {
+   "id": "t11-g012",
+   "tema": 11,
+   "of": null,
+   "q": "Segons l'efecte Joule, si la intensitat que circula per un conductor es duplica, la calor generada:",
+   "o": [
+    "Es duplica",
+    "Es quadruplica",
+    "Es manté igual",
+    "Es redueix a la meitat"
+   ],
+   "a": 1,
+   "e": "Q = I²·R·t: la calor és proporcional al quadrat de la intensitat.",
+   "p": "10"
+  },
+  {
+   "id": "t11-g013",
+   "tema": 11,
+   "of": null,
+   "q": "La calor generada per efecte Joule es calcula amb la fórmula:",
+   "o": [
+    "Q = V·R·t",
+    "Q = I·R²·t",
+    "Q = R·t / I",
+    "Q = I²·R·t"
+   ],
+   "a": 3,
+   "e": "Q en joules, I en amperes, R en ohms i t en segons.",
+   "p": "10"
+  },
+  {
+   "id": "t11-g014",
+   "tema": 11,
+   "of": null,
+   "q": "Per una resistència de 10 Ω circula un corrent de 2 A. Quina potència hi dissipa?",
+   "o": [
+    "20 W",
+    "5 W",
+    "40 W",
+    "200 W"
+   ],
+   "a": 2,
+   "e": "P = I²·R = 2²·10 = 40 W. 20 W seria I·R (la tensió, en volts).",
+   "p": "10"
+  },
+  {
+   "id": "t11-g015",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, per què el transport de grans potències es fa a voltatges alts?",
+   "o": [
+    "Perquè els voltatges alts són més segurs que els baixos",
+    "Perquè així augmenta la intensitat transportada i es pot reduir molt la secció dels cables de la línia",
+    "Perquè permet transportar la mateixa potència amb intensitats més baixes i menys pèrdues",
+    "Perquè així es redueix la freqüència de la xarxa"
+   ],
+   "a": 2,
+   "e": "Amb més tensió, la mateixa potència requereix menys intensitat, de manera que es redueixen les pèrdues per efecte Joule i la secció dels cables.",
+   "p": "11"
+  },
+  {
+   "id": "t11-g016",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, perquè s'estableixi la circulació del corrent elèctric cal que hi hagi:",
+   "o": [
+    "Només una diferència de potencial entre dos punts",
+    "Un circuit obert amb un receptor",
+    "Una resistència nul·la al circuit",
+    "Tensió i un circuit conductor tancat"
+   ],
+   "a": 3,
+   "e": "Si el circuit s'obre, el corrent s'interromp encara que hi hagi tensió.",
+   "p": "11"
+  },
+  {
+   "id": "t11-g017",
+   "tema": 11,
+   "of": null,
+   "q": "Quin d'aquests NO és un dels quatre components essencials d'un circuit elèctric simple segons el manual?",
+   "o": [
+    "La font de tensió",
+    "El receptor o càrrega",
+    "El fusible",
+    "L'interruptor o element de control"
+   ],
+   "a": 2,
+   "e": "Els quatre components són font de tensió, conductors, receptor i interruptor.",
+   "p": "11-12"
+  },
+  {
+   "id": "t11-g018",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, en una electrocució el cos humà actua com a:",
+   "o": [
+    "Font de tensió",
+    "Interruptor que obre el circuit",
+    "Aïllant en sèrie",
+    "Conductor i receptor alhora"
+   ],
+   "a": 3,
+   "e": "Quan l'electricitat busca camins no desitjats pot circular pel cos humà, que fa de conductor i de receptor.",
+   "p": "12"
+  },
+  {
+   "id": "t11-g019",
+   "tema": 11,
+   "of": null,
+   "q": "En una connexió en sèrie, si un dels receptors falla:",
+   "o": [
+    "El circuit s'obre i tots els receptors deixen de funcionar",
+    "La resta de receptors continuen funcionant amb tota normalitat",
+    "La intensitat de la resta de receptors augmenta",
+    "La tensió dels altres receptors es duplica"
+   ],
+   "a": 0,
+   "e": "Hi ha un únic camí per al corrent; en paral·lel, en canvi, els altres continuen funcionant.",
+   "p": "13"
+  },
+  {
+   "id": "t11-g020",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, els guants i botes dielèctrics, la perxa i la banqueta dielèctrica són elements que posem:",
+   "o": [
+    "En sèrie amb el nostre cos per augmentar molt la resistència total",
+    "En paral·lel amb el nostre cos per derivar el corrent cap a la presa de terra",
+    "En paral·lel per reduir la tensió aplicada",
+    "En sèrie per reduir la resistència del circuit"
+   ],
+   "a": 0,
+   "e": "Afegir resistència en sèrie fa que el corrent que ens travessi sigui insignificant.",
+   "p": "13"
+  },
+  {
+   "id": "t11-g021",
+   "tema": 11,
+   "of": null,
+   "q": "En una connexió en paral·lel, la tensió:",
+   "o": [
+    "És la mateixa en tots els receptors i coincideix amb la de la font",
+    "Es reparteix entre els receptors",
+    "És la suma de les tensions de cada branca",
+    "Depèn de la intensitat de cada branca"
+   ],
+   "a": 0,
+   "e": "En paral·lel la tensió és comuna i la intensitat total es divideix entre les branques.",
+   "p": "14"
+  },
+  {
+   "id": "t11-g022",
+   "tema": 11,
+   "of": null,
+   "q": "Dues resistències de 6 Ω connectades en paral·lel tenen una resistència equivalent de:",
+   "o": [
+    "12 Ω",
+    "6 Ω",
+    "3 Ω",
+    "36 Ω"
+   ],
+   "a": 2,
+   "e": "1/R = 1/6 + 1/6 = 1/3 → R = 3 Ω. 12 Ω seria la connexió en sèrie.",
+   "p": "14"
+  },
+  {
+   "id": "t11-g023",
+   "tema": 11,
+   "of": null,
+   "q": "En un circuit en paral·lel, si un receptor es desconnecta, la intensitat total que subministra la font:",
+   "o": [
+    "Augmenta",
+    "Es manté igual",
+    "Disminueix",
+    "S'anul·la"
+   ],
+   "a": 2,
+   "e": "Hi ha una branca menys per on circula corrent i Itotal = I1 + I2 + ...",
+   "p": "14"
+  },
+  {
+   "id": "t11-g024",
+   "tema": 11,
+   "of": null,
+   "q": "En el símil hidràulic de l'electricitat, la intensitat equival a:",
+   "o": [
+    "La pressió de l'aigua",
+    "L'escanyament de la canonada",
+    "La bomba d'aigua",
+    "El cabal"
+   ],
+   "a": 3,
+   "e": "Tensió = pressió; intensitat = cabal; resistència = escanyament o rugositat; generador = bomba.",
+   "p": "15"
+  },
+  {
+   "id": "t11-g025",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el símil hidràulic, una vàlvula oberta equival a:",
+   "o": [
+    "Un circuit obert",
+    "Un interruptor obert",
+    "Una resistència infinita",
+    "Un circuit tancat"
+   ],
+   "a": 3,
+   "e": "El manual avisa que és contraintuïtiu: vàlvula oberta = circuit tancat (hi ha circulació), i a l'inrevés.",
+   "p": "15"
+  },
+  {
+   "id": "t11-g026",
+   "tema": 11,
+   "of": null,
+   "q": "La tensió d'una bateria disminueix a mesura que es descarrega. Segons el manual, el corrent que subministra:",
+   "o": [
+    "Passa a ser corrent altern en baixar la tensió",
+    "Deixa de ser continu quan es descarrega per sota de la meitat de la seva tensió",
+    "Continua essent corrent continu, perquè la polaritat no canvia",
+    "Es converteix en corrent trifàsic"
+   ],
+   "a": 2,
+   "e": "El que defineix el corrent continu és que la seva polaritat no canvia mai, encara que la magnitud variï.",
+   "p": "15"
+  },
+  {
+   "id": "t11-g027",
+   "tema": 11,
+   "of": null,
+   "q": "A Europa, amb una freqüència de 50 Hz, quant dura cada cicle del corrent altern?",
+   "o": [
+    "50 ms",
+    "10 ms",
+    "100 ms",
+    "20 ms"
+   ],
+   "a": 3,
+   "e": "1/50 s = 20 ms.",
+   "p": "16"
+  },
+  {
+   "id": "t11-g028",
+   "tema": 11,
+   "of": null,
+   "q": "Amb una freqüència de 50 Hz, quantes vegades per segon s'inverteix el sentit del corrent?",
+   "o": [
+    "50",
+    "25",
+    "100",
+    "200"
+   ],
+   "a": 2,
+   "e": "La polaritat canvia dues vegades per cicle: 2 · 50 = 100 vegades per segon.",
+   "p": "16"
+  },
+  {
+   "id": "t11-g029",
+   "tema": 11,
+   "of": null,
+   "q": "Quina és la tensió màxima de pic aproximada de l'ona sinusoïdal de la xarxa monofàsica europea de 230 V eficaços?",
+   "o": [
+    "230 V",
+    "325 V",
+    "400 V",
+    "566 V"
+   ],
+   "a": 1,
+   "e": "Els 230 V són el valor eficaç (RMS); el pic és d'uns 325 V. 566 V és el pic de la tensió de línia de 400 V.",
+   "p": "17"
+  },
+  {
+   "id": "t11-g030",
+   "tema": 11,
+   "of": null,
+   "q": "La tensió eficaç o RMS és:",
+   "o": [
+    "El valor de tensió en contínua que produiria el mateix efecte en calor o treball en una càrrega resistiva",
+    "El valor màxim de pic que assoleix l'ona sinusoïdal",
+    "La mitjana aritmètica dels valors de l'ona en un cicle",
+    "La tensió entre dues fases d'un sistema trifàsic"
+   ],
+   "a": 0,
+   "e": "RMS = mitjana quadràtica; a la xarxa europea són 230 V.",
+   "p": "17"
+  },
+  {
+   "id": "t11-g031",
+   "tema": 11,
+   "of": null,
+   "q": "En condicions normals, el conductor neutre d'una instal·lació monofàsica:",
+   "o": [
+    "Té 230 V respecte a terra",
+    "Té 400 V respecte a terra",
+    "No té tensió respecte a terra",
+    "És el que transporta la tensió activa"
+   ],
+   "a": 2,
+   "e": "El neutre sol estar connectat a terra i serveix de referència; la tensió activa la porta la fase.",
+   "p": "17"
+  },
+  {
+   "id": "t11-g032",
+   "tema": 11,
+   "of": null,
+   "q": "En un sistema trifàsic, els tres corrents alterns estan desfasats entre si:",
+   "o": [
+    "120°",
+    "90°",
+    "180°",
+    "60°"
+   ],
+   "a": 0,
+   "e": "Tres ones desfasades 120° (com tres operaris que colpegen una estaca en moments diferents).",
+   "p": "17-18"
+  },
+  {
+   "id": "t11-g033",
+   "tema": 11,
+   "of": null,
+   "q": "En un sistema trifàsic equilibrat, el corrent que circula pel neutre és:",
+   "o": [
+    "El triple del d'una fase",
+    "Igual al d'una fase",
+    "El doble del d'una fase",
+    "Pràcticament zero"
+   ],
+   "a": 3,
+   "e": "En condicions equilibrades el corrent pel neutre és pràcticament nul.",
+   "p": "18"
+  },
+  {
+   "id": "t11-g034",
+   "tema": 11,
+   "of": null,
+   "q": "En un sistema trifàsic equilibrat on cada fase consumeix 2 kW, la potència total és:",
+   "o": [
+    "2 kW",
+    "3,46 kW",
+    "4 kW",
+    "6 kW"
+   ],
+   "a": 3,
+   "e": "Ptotal = 3 · Pfase = 6 kW.",
+   "p": "18"
+  },
+  {
+   "id": "t11-g035",
+   "tema": 11,
+   "of": null,
+   "q": "Quin d'aquests és, segons el manual, un exemple de càrrega capacitiva?",
+   "o": [
+    "Els motors",
+    "Les estufes",
+    "Els llums LED",
+    "Els transformadors"
+   ],
+   "a": 2,
+   "e": "Capacitives: condensadors, fonts d'alimentació, LED. Motors i transformadors són inductius i les estufes, resistives.",
+   "p": "19"
+  },
+  {
+   "id": "t11-g036",
+   "tema": 11,
+   "of": null,
+   "q": "En una càrrega inductiva, la intensitat:",
+   "o": [
+    "Va avançada respecte a la tensió",
+    "Va endarrerida respecte a la tensió",
+    "Està en fase amb la tensió",
+    "Està desfasada 180° respecte a la tensió"
+   ],
+   "a": 1,
+   "e": "Símil de la molla: inductiva → intensitat endarrerida; capacitiva → avançada; resistiva → en fase.",
+   "p": "19"
+  },
+  {
+   "id": "t11-g037",
+   "tema": 11,
+   "of": null,
+   "q": "La potència reactiva (Q) es mesura en:",
+   "o": [
+    "W o kW",
+    "VA o kVA",
+    "kWh",
+    "var o kvar"
+   ],
+   "a": 3,
+   "e": "Activa: W; reactiva: var; aparent: VA.",
+   "p": "20"
+  },
+  {
+   "id": "t11-g038",
+   "tema": 11,
+   "of": null,
+   "q": "En el símil del got de cervesa, l'escuma representa:",
+   "o": [
+    "La potència activa",
+    "La potència aparent",
+    "El factor de potència",
+    "La potència reactiva"
+   ],
+   "a": 3,
+   "e": "El líquid és la potència activa, l'escuma la reactiva i el volum total del got l'aparent.",
+   "p": "20"
+  },
+  {
+   "id": "t11-g039",
+   "tema": 11,
+   "of": null,
+   "q": "El factor de potència es defineix com:",
+   "o": [
+    "La relació entre la potència reactiva i l'activa",
+    "La relació entre la potència aparent i la potència reactiva",
+    "El producte de la tensió per la intensitat",
+    "La relació entre la potència activa i la potència aparent"
+   ],
+   "a": 3,
+   "e": "És el cos φ; proper a 1 en càrregues resistives.",
+   "p": "20"
+  },
+  {
+   "id": "t11-g040",
+   "tema": 11,
+   "of": null,
+   "q": "Per millorar el factor de potència en indústries amb molts motors, s'instal·len habitualment:",
+   "o": [
+    "Bobines en sèrie",
+    "Bateries de condensadors",
+    "Resistències de càrrega",
+    "Transformadors elevadors"
+   ],
+   "a": 1,
+   "e": "Els condensadors generen potència reactiva oposada a la de les càrregues inductives.",
+   "p": "21"
+  },
+  {
+   "id": "t11-g041",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, un generador de 10 kVA que alimenta electrobombes amb un factor de potència baix podria subministrar:",
+   "o": [
+    "10 kW de potència activa",
+    "12 kW de potència activa",
+    "Només 8 o 9 kW de potència activa",
+    "10 kvar de potència activa"
+   ],
+   "a": 2,
+   "e": "Amb càrregues inductives no tota la potència aparent és energia útil.",
+   "p": "21"
+  },
+  {
+   "id": "t11-g042",
+   "tema": 11,
+   "of": null,
+   "q": "La conversió de corrent altern en corrent continu s'anomena:",
+   "o": [
+    "Inversió, i es fa amb onduladors",
+    "Rectificació, i es fa principalment amb díodes",
+    "Transformació, i es fa amb bobines i nuclis de ferro",
+    "Commutació, i es fa amb relés"
+   ],
+   "a": 1,
+   "e": "Rectificació (AC → DC) amb díodes i condensadors; inversió (DC → AC) amb inversors.",
+   "p": "22"
+  },
+  {
+   "id": "t11-g043",
+   "tema": 11,
+   "of": null,
+   "q": "Quin dispositiu converteix el corrent continu de la bateria d'un vehicle elèctric en corrent altern per al motor?",
+   "o": [
+    "El rectificador",
+    "El díode",
+    "L'inversor (ondulador)",
+    "El transformador"
+   ],
+   "a": 2,
+   "e": "Els inversors commuten el corrent DC perquè simuli una ona AC; també s'usen en fotovoltaica i SAI.",
+   "p": "22"
+  },
+  {
+   "id": "t11-g044",
+   "tema": 11,
+   "of": null,
+   "q": "La força del camp magnètic que genera un conductor pel qual circula corrent:",
+   "o": [
+    "Augmenta a mesura que ens n'allunyem",
+    "No depèn de la intensitat del corrent",
+    "És constant a qualsevol distància encara que el corrent sigui altern",
+    "Disminueix ràpidament a mesura que ens n'allunyem"
+   ],
+   "a": 3,
+   "e": "És proporcional a la intensitat i inversament proporcional a la distància.",
+   "p": "23"
+  },
+  {
+   "id": "t11-g045",
+   "tema": 11,
+   "of": null,
+   "q": "Per què s'enrotlla un conductor formant espires en una bobina o electroimant?",
+   "o": [
+    "Per reduir la resistència elèctrica del conductor",
+    "Per convertir el corrent altern en continu",
+    "Per aïllar el conductor de la resta del circuit",
+    "Per sumar el camp magnètic de cada espira i obtenir més força magnètica"
+   ],
+   "a": 3,
+   "e": "Les bobines són la base de moltes màquines elèctriques.",
+   "p": "23"
+  },
+  {
+   "id": "t11-g046",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, quin és el llindar crític de corrent altern (50 Hz) establert per a la fibril·lació ventricular?",
+   "o": [
+    "10 mA",
+    "300 mA",
+    "3 mA",
+    "30 mA"
+   ],
+   "a": 3,
+   "e": "Per sota de 30 mA la probabilitat de fibril·lació és menor en un percentatge elevat de la població.",
+   "p": "24"
+  },
+  {
+   "id": "t11-g047",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, amb corrent continu:",
+   "o": [
+    "Es produeix fibril·lació a partir de 30 mA, igual que en altern",
+    "No hi ha cap efecte perillós sobre el cor",
+    "No es produeix fibril·lació ventricular, però a intensitats superiors pot aturar el cor",
+    "Només es poden produir cremades externes"
+   ],
+   "a": 2,
+   "e": "En DC no hi ha fibril·lació, però una contracció involuntària del cor pot acabar en aturada cardíaca.",
+   "p": "24"
+  },
+  {
+   "id": "t11-g048",
+   "tema": 11,
+   "of": null,
+   "q": "En un ambient humit o amb la pell mullada, quines tensions es consideren segures segons el manual?",
+   "o": [
+    "50 V AC i 120 V DC",
+    "25 V AC i 60 V DC",
+    "12 V AC i 24 V DC",
+    "50 V AC i 60 V DC"
+   ],
+   "a": 1,
+   "e": "En ambient sec 50 V AC i 120 V DC; en humit, la meitat.",
+   "p": "24"
+  },
+  {
+   "id": "t11-g049",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, a més tensió aplicada, la resistència del cos humà:",
+   "o": [
+    "Tendeix a augmentar",
+    "Tendeix a disminuir",
+    "Es manté constant",
+    "Depèn només de la humitat"
+   ],
+   "a": 1,
+   "e": "Això facilita encara més el pas del corrent.",
+   "p": "24"
+  },
+  {
+   "id": "t11-g050",
+   "tema": 11,
+   "of": null,
+   "q": "L'ocell posat sobre un cable o el bomber sobre l'estora aïllant són exemples d'una situació en què:",
+   "o": [
+    "Som el circuit (circuit en sèrie)",
+    "No formem part del circuit",
+    "Som part del circuit (circuit en paral·lel)",
+    "Patim una tensió de pas"
+   ],
+   "a": 1,
+   "e": "Estem al mateix potencial que l'element, però mentre estiguem aïllats de potencials diferents el corrent no circula.",
+   "p": "25"
+  },
+  {
+   "id": "t11-g051",
+   "tema": 11,
+   "of": null,
+   "q": "Un camió grua toca una línia elèctrica i una persona toca el camió. Segons el manual, aquesta situació correspon a:",
+   "o": [
+    "No formar part del circuit",
+    "Ser l'únic camí del circuit (en sèrie)",
+    "Ser part del circuit (en paral·lel amb els pneumàtics)",
+    "Un cas de tensió de pas sense contacte"
+   ],
+   "a": 2,
+   "e": "La persona ofereix un camí cap a terra amb menys resistència que els pneumàtics, en paral·lel.",
+   "p": "25"
+  },
+  {
+   "id": "t11-g052",
+   "tema": 11,
+   "of": null,
+   "q": "Davant d'un risc de tensió de pas a prop d'un cable caigut, el manual recomana:",
+   "o": [
+    "Fer passes llargues per sortir com més aviat millor",
+    "Estirar-se a terra per repartir el corrent",
+    "Córrer en línia recta cap al cable",
+    "Fer passos petits amb els peus junts i tocant-se, sense estirar-se a terra"
+   ],
+   "a": 3,
+   "e": "Com més grans les passes i més a prop del cable, més diferència de potencial entre els peus.",
+   "p": "26"
+  },
+  {
+   "id": "t11-g053",
+   "tema": 11,
+   "of": null,
+   "q": "L'arc elèctric es produeix quan:",
+   "o": [
+    "El corrent salta per l'aire, que s'ionitza i es converteix en conductor (plasma)",
+    "Un fusible es fon per efecte Joule",
+    "Un diferencial detecta una fuita a terra",
+    "La tensió baixa per sota del valor nominal"
+   ],
+   "a": 0,
+   "e": "Genera calor i llum intensa, pot fondre metalls, cremar a distància, projectar material i lesionar la vista.",
+   "p": "26"
+  },
+  {
+   "id": "t11-g054",
+   "tema": 11,
+   "of": null,
+   "q": "Segons el manual, per què una subtensió pot ser perillosa?",
+   "o": [
+    "Perquè en molts aparells el corrent augmenta per mantenir la potència i es poden sobreescalfar",
+    "Perquè la tensió baixa sempre provoca un arc elèctric entre els conductors",
+    "Perquè augmenta la tensió de pas al voltant de l'aparell connectat",
+    "Perquè anul·la la presa de terra i el diferencial deixa de funcionar"
+   ],
+   "a": 0,
+   "e": "És paradoxal però real: més intensitat comporta més efecte Joule.",
+   "p": "27"
+  }
+ ]
+}

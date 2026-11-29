@@ -1,0 +1,1012 @@
+{
+ "tema": 29,
+ "titol": "Incidents de múltiples víctimes (IMV)",
+ "font": "Tema-29-MAN.SANI.001.pdf",
+ "preguntes": [
+  {
+   "id": "t29-g001",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual MAN.SANI.001, què és un incident de múltiples víctimes (IMV)?",
+   "o": [
+    "Un incident amb víctimes mortals en via pública",
+    "Qualsevol incident amb més de tres víctimes que requereixin trasllat hospitalari",
+    "Una situació d'emergència que desborda la capacitat assistencial local",
+    "Una catàstrofe que afecta una regió sencera"
+   ],
+   "a": 2,
+   "e": "Un IMV és una situació que desborda la capacitat assistencial local: les necessitats sanitàries superen els recursos disponibles en un temps útil.",
+   "p": "3"
+  },
+  {
+   "id": "t29-g002",
+   "tema": 29,
+   "of": null,
+   "q": "D'acord amb el manual, de què depèn el concepte d'IMV?",
+   "o": [
+    "De la relació entre el nombre de víctimes i els recursos presents o disponibles",
+    "Exclusivament del nombre de víctimes",
+    "Del nombre de víctimes mortals",
+    "De l'extensió geogràfica de l'incident i del nombre de municipis i comarques afectats"
+   ],
+   "a": 0,
+   "e": "El concepte no depèn exclusivament del nombre de víctimes, sinó de la relació entre aquestes i els recursos disponibles en aquell moment.",
+   "p": "3"
+  },
+  {
+   "id": "t29-g003",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el protocol APCAT, es considera un IMV quan hi ha, com a mínim:",
+   "o": [
+    "10 o més víctimes greus o mortals, o 20 o més que requereixin trasllat hospitalari",
+    "5 o més víctimes mortals",
+    "6 o més víctimes greus o mortals, o 10 o més que requereixin trasllat hospitalari",
+    "3 o més víctimes greus o 5 o més que requereixin trasllat"
+   ],
+   "a": 2,
+   "e": "L'APCAT fixa com a mínim 6 o més víctimes greus o mortals, o 10 o més víctimes que requereixen trasllat hospitalari (reals o potencials).",
+   "p": "3"
+  },
+  {
+   "id": "t29-g004",
+   "tema": 29,
+   "of": null,
+   "q": "Què signifiquen les sigles APCAT segons el manual?",
+   "o": [
+    "Protocol d'Atenció a les Persones davant Emergències Greus a Catalunya",
+    "Pla d'Actuació de Protecció Civil davant Accidents de Trànsit a Catalunya",
+    "Pla d'Atenció a les Catàstrofes de Catalunya",
+    "Protocol d'Assistència Prehospitalària de Catalunya"
+   ],
+   "a": 0,
+   "e": "APCAT és el Protocol d'Atenció a les Persones davant Emergències Greus a Catalunya.",
+   "p": "3"
+  },
+  {
+   "id": "t29-g005",
+   "tema": 29,
+   "of": null,
+   "q": "Quina de les característiques següents NO és pròpia d'un IMV segons el manual?",
+   "o": [
+    "L'escenari afecta un territori ampli o una regió sencera",
+    "Les estructures socials i assistencials es troben en situació de normalitat",
+    "Hi ha un nombre important de víctimes i afectats",
+    "En el moment inicial el risc està descontrolat o mal definit"
+   ],
+   "a": 0,
+   "e": "L'IMV se situa en un entorn geogràfic limitat; no és una catàstrofe que afecti un territori ampli o una regió sencera.",
+   "p": "3"
+  },
+  {
+   "id": "t29-g006",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, en un IMV les estructures socials i assistencials:",
+   "o": [
+    "Han deixat de funcionar a tot el territori",
+    "Estan col·lapsades de manera general",
+    "Estan en situació de guerra o pandèmia",
+    "Es troben en una situació de normalitat"
+   ],
+   "a": 3,
+   "e": "Una de les quatre característiques és que les estructures socials i assistencials es troben en normalitat (no hi ha guerra, pandèmia descontrolada ni col·lapse general).",
+   "p": "3"
+  },
+  {
+   "id": "t29-g007",
+   "tema": 29,
+   "of": null,
+   "q": "Quina de les funcions següents correspon als bombers en un IMV, segons el manual?",
+   "o": [
+    "Decidir la ubicació del Centre de Comandament Avançat (CCA)",
+    "Assumir el comandament en casos d'il·lícit penal",
+    "Fer el triatge avançat META",
+    "Decidir la distribució hospitalària de les víctimes segons la seva gravetat"
+   ],
+   "a": 0,
+   "e": "Entre les funcions dels bombers hi ha decidir la ubicació del CCA i establir el zonatge. El META i la distribució hospitalària són del SEM, i l'il·lícit penal és dels Mossos.",
+   "p": "3-4"
+  },
+  {
+   "id": "t29-g008",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, els bombers estableixen el zonatge operatiu (zona calenta, tèbia i freda) en els IMV:",
+   "o": [
+    "Sempre, incloent-hi els casos d'il·lícit penal",
+    "Només quan ho demana el SEM",
+    "Només quan hi ha víctimes mortals",
+    "Excepte en els casos d'il·lícit penal"
+   ],
+   "a": 3,
+   "e": "Els bombers estableixen el zonatge i delimiten la zona calenta, tèbia i freda, a excepció dels casos d'il·lícit penal.",
+   "p": "4"
+  },
+  {
+   "id": "t29-g009",
+   "tema": 29,
+   "of": null,
+   "q": "Quin és l'objectiu de la intervenció en un IMV, segons el manual?",
+   "o": [
+    "Obtenir el benefici més gran per al major nombre de persones",
+    "Salvar cada víctima per separat",
+    "Atendre primer les víctimes més properes al Centre de Comandament Avançat",
+    "Evacuar totes les víctimes alhora"
+   ],
+   "a": 0,
+   "e": "En un IMV no es tracta de salvar cada víctima per separat, sinó de prendre decisions que aportin el benefici més gran al major nombre de persones.",
+   "p": "4"
+  },
+  {
+   "id": "t29-g010",
+   "tema": 29,
+   "of": null,
+   "q": "En la resposta coordinada a un IMV, quin cos lidera l'atenció sanitària i l'evacuació de ferits?",
+   "o": [
+    "El Cos de Mossos d'Esquadra",
+    "El Servei d'Emergències Mèdiques (SEM)",
+    "Protecció Civil",
+    "El Cos de Bombers"
+   ],
+   "a": 1,
+   "e": "El SEM lidera l'atenció sanitària i l'evacuació de ferits; els bombers lideren l'estabilització inicial i el control del perill.",
+   "p": "4"
+  },
+  {
+   "id": "t29-g011",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, en quins protocols preestablerts es basa la col·laboració entre serveis en un IMV?",
+   "o": [
+    "L'INFOCAT i el triatge SALT",
+    "L'APCAT i el triatge START",
+    "El PROCICAT i el triatge META",
+    "El NEUCAT i el CareFlight"
+   ],
+   "a": 1,
+   "e": "La col·laboració entre serveis es basa en protocols preestablerts com l'APCAT i el triatge START.",
+   "p": "4"
+  },
+  {
+   "id": "t29-g012",
+   "tema": 29,
+   "of": null,
+   "q": "Quin exemple d'accident en mitjà de transport col·lectiu cita el manual?",
+   "o": [
+    "L'accident d'autocar de Pineda de Mar del juliol de 2024, amb 55 ocupants",
+    "L'accident d'autocar de Freginals (AP-7) del març de 2016, amb 13 víctimes mortals",
+    "L'accident d'avió de Germanwings del 2015",
+    "L'accident de tren de Gelida del 2023"
+   ],
+   "a": 0,
+   "e": "El manual cita l'accident d'autocar a la C-32 a Pineda de Mar (juliol de 2024), amb 55 ocupants.",
+   "p": "5"
+  },
+  {
+   "id": "t29-g013",
+   "tema": 29,
+   "of": null,
+   "q": "Com a exemple d'emergència en una àrea de pública concurrència, el manual cita:",
+   "o": [
+    "L'incendi d'una nau industrial a Badalona el 2020",
+    "Les inundacions del riu Francolí el 2019",
+    "L'allau humana del Madrid Arena l'any 2012",
+    "L'atemptat de la Rambla de Barcelona del 2017"
+   ],
+   "a": 2,
+   "e": "L'allau humana durant una festa de Halloween al Madrid Arena (2012) és l'exemple d'emergència en àrea de pública concurrència. La Rambla és il·lícit penal; Badalona, emergència estructural.",
+   "p": "6"
+  },
+  {
+   "id": "t29-g014",
+   "tema": 29,
+   "of": null,
+   "q": "Dins la classificació dels IMV segons la causa, en quina categoria s'inclou l'incendi d'una nau industrial a Badalona (2020)?",
+   "o": [
+    "Emergències estructurals i tecnològiques",
+    "Catàstrofes naturals amb afectació humana directa",
+    "Accidents en mitjans de transport col·lectiu",
+    "Incidents intencionats amb finalitat delictiva"
+   ],
+   "a": 0,
+   "e": "Les explosions, incendis i ensorraments en edificis, fàbriques o instal·lacions industrials són emergències estructurals i tecnològiques.",
+   "p": "6"
+  },
+  {
+   "id": "t29-g015",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, les inundacions del riu Francolí (2019) il·lustren el tipus d'IMV de:",
+   "o": [
+    "Accidents en mitjans de transport col·lectiu",
+    "Catàstrofes naturals amb afectació humana directa",
+    "Emergències en àrees de pública concurrència",
+    "Emergències estructurals i tecnològiques"
+   ],
+   "a": 1,
+   "e": "Les catàstrofes naturals poden generar IMV en un punt localitzat; la imatge de les inundacions del Francolí (2019) acompanya aquest apartat.",
+   "p": "6-7"
+  },
+  {
+   "id": "t29-g016",
+   "tema": 29,
+   "of": null,
+   "q": "En els incidents intencionats amb finalitats delictives o terroristes, qui assumeix el lideratge de la intervenció segons el manual?",
+   "o": [
+    "El SEM",
+    "El Centre de Coordinació d'Emergències de Catalunya",
+    "El Cos de Bombers",
+    "El cos policial"
+   ],
+   "a": 3,
+   "e": "En casos d'il·lícit penal és el cos policial qui assumeix el lideratge; els bombers fan suport un cop l'escenari és segur o sota indicacions estrictes.",
+   "p": "7"
+  },
+  {
+   "id": "t29-g017",
+   "tema": 29,
+   "of": null,
+   "q": "Quins atemptats cita el manual com a exemples d'IMV per il·lícit penal?",
+   "o": [
+    "Niça (2016) i Brussel·les (2016)",
+    "Madrid (2004) i Londres (2005)",
+    "Hipercor (1987) i Vic (1991)",
+    "La Rambla de Barcelona (2017) i París (2015)"
+   ],
+   "a": 3,
+   "e": "El manual cita l'atemptat de la Rambla de Barcelona (2017) i els atemptats de París (2015).",
+   "p": "7"
+  },
+  {
+   "id": "t29-g018",
+   "tema": 29,
+   "of": null,
+   "q": "Quin dels elements següents NO esmenta el manual com a consideració addicional que pot influir en l'actuació en un IMV?",
+   "o": [
+    "La franja horària i les condicions meteorològiques",
+    "L'existència de més d'un escenari actiu",
+    "El perfil de les víctimes (infants, gent gran, persones amb mobilitat reduïda)",
+    "La titularitat pública o privada de l'espai afectat"
+   ],
+   "a": 3,
+   "e": "Les consideracions són: franja horària i meteorologia, perfil de les víctimes, més d'un escenari actiu i implicacions emocionals i socials.",
+   "p": "8"
+  },
+  {
+   "id": "t29-g019",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, què és el triatge?",
+   "o": [
+    "El registre d'identitat de les víctimes",
+    "Un procediment de classificació ràpida de les víctimes segons el seu estat i necessitats prioritàries",
+    "La valoració mèdica completa de cada víctima",
+    "El trasllat ordenat de les víctimes als hospitals segons la distància i la disponibilitat de llits de cada centre"
+   ],
+   "a": 1,
+   "e": "El triatge és la classificació ràpida de les víctimes segons el seu estat i les seves necessitats prioritàries.",
+   "p": "8"
+  },
+  {
+   "id": "t29-g020",
+   "tema": 29,
+   "of": null,
+   "q": "Qui pot aplicar el triatge, segons el manual?",
+   "o": [
+    "Només personal d'infermeria del SEM o metges amb formació específica en emergències",
+    "Només el comandament de Bombers",
+    "Tant personal sanitari com no sanitari, sempre que conegui la metodologia",
+    "Només personal mèdic"
+   ],
+   "a": 2,
+   "e": "El triatge el pot aplicar personal sanitari i no sanitari que conegui la metodologia; els bombers poden aplicar el triatge bàsic.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g021",
+   "tema": 29,
+   "of": null,
+   "q": "Què signifiquen les sigles START?",
+   "o": [
+    "Simple Treatment And Rapid Transport",
+    "Standard Triage And Rescue Team",
+    "Systematic Triage And Rapid Transfer",
+    "Simple Triage And Rapid Treatment"
+   ],
+   "a": 3,
+   "e": "START és Simple Triage And Rapid Treatment.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g022",
+   "tema": 29,
+   "of": null,
+   "q": "Quin és el temps màxim recomanat per víctima en el triatge bàsic START?",
+   "o": [
+    "5 minuts",
+    "2 minuts",
+    "1 minut",
+    "30 segons"
+   ],
+   "a": 2,
+   "e": "El triatge START ha de ser ràpid i funcional: el temps màxim recomanat és d'1 minut per víctima.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g023",
+   "tema": 29,
+   "of": null,
+   "q": "Quines són les dues úniques maniobres salvadores que es poden fer durant el triatge START?",
+   "o": [
+    "Obrir la via aèria i controlar una hemorràgia externa greu",
+    "Col·locar un collaret cervical i obrir la via aèria amb la maniobra front-mentó",
+    "Controlar una hemorràgia i administrar oxigen",
+    "Fer RCP i col·locar un DEA"
+   ],
+   "a": 0,
+   "e": "Durant el triatge START només es pot obrir la via aèria i controlar una hemorràgia externa greu.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g024",
+   "tema": 29,
+   "of": null,
+   "q": "Quines funcions vitals bàsiques valora el triatge START?",
+   "o": [
+    "Pols, saturació d'oxigen i glucèmia",
+    "Respiració, pressió arterial i dolor",
+    "Respiració, circulació i estat mental",
+    "Via aèria, temperatura i pressió arterial"
+   ],
+   "a": 2,
+   "e": "El START no valora lesions específiques, sinó funcions vitals bàsiques: respiració, circulació i estat mental.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g025",
+   "tema": 29,
+   "of": null,
+   "q": "En cas de dubte en classificar una víctima amb el triatge START, què s'ha de fer?",
+   "o": [
+    "Classificar-la sempre de color groc",
+    "Classificar-la amb el color de prioritat inferior",
+    "Deixar-la sense classificar fins a l'arribada del metge",
+    "Classificar-la amb el color de prioritat superior"
+   ],
+   "a": 3,
+   "e": "En cas de dubte es classifica amb el color de prioritat superior per evitar infravaloracions.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g026",
+   "tema": 29,
+   "of": null,
+   "q": "En el mètode START, quina és la primera pregunta que es fa?",
+   "o": [
+    "Té pols radial?",
+    "Camina?",
+    "Segueix ordres simples?",
+    "Respira?"
+   ],
+   "a": 1,
+   "e": "L'ordre dels paràmetres és: 1. Camina? 2. Respira? 3. Perfusió (pols radial). 4. Estat mental.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g027",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el triatge START, una víctima que pot caminar es classifica com a:",
+   "o": [
+    "Groga (prioritat 2)",
+    "Verda (prioritat 3)",
+    "Vermella (prioritat 1)",
+    "Negra (prioritat 4)"
+   ],
+   "a": 1,
+   "e": "Si la víctima pot caminar es considera lleu, s'etiqueta VERDA (prioritat 3) i es dirigeix a un punt segur.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g028",
+   "tema": 29,
+   "of": null,
+   "q": "En el START, una víctima que no respira però comença a respirar després d'obrir-li la via aèria es classifica com a:",
+   "o": [
+    "Verda (prioritat 3)",
+    "Negra (prioritat 4)",
+    "Vermella (prioritat 1)",
+    "Groga (prioritat 2)"
+   ],
+   "a": 2,
+   "e": "Si no respira i respira després d'obrir la via aèria: VERMELL. Si continua sense respirar: NEGRE.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g029",
+   "tema": 29,
+   "of": null,
+   "q": "En el START, a partir de quina freqüència respiratòria una víctima que respira espontàniament es classifica directament com a VERMELLA?",
+   "o": [
+    "Més de 20 respiracions per minut",
+    "Menys de 10 respiracions per minut",
+    "Més de 40 respiracions per minut",
+    "Més de 30 respiracions per minut"
+   ],
+   "a": 3,
+   "e": "Si respira espontàniament i té més de 30 rpm és VERMELL; amb menys de 30 es passa al paràmetre següent.",
+   "p": "9"
+  },
+  {
+   "id": "t29-g030",
+   "tema": 29,
+   "of": null,
+   "q": "En el START, què indica l'absència de pols radial?",
+   "o": [
+    "Classificació VERMELLA",
+    "Que cal mesurar el reompliment capil·lar",
+    "Classificació GROGA",
+    "Classificació NEGRA"
+   ],
+   "a": 0,
+   "e": "Si no hi ha pols radial, la víctima és VERMELLA (perfusió deficient, indicativa de xoc).",
+   "p": "9 i 13"
+  },
+  {
+   "id": "t29-g031",
+   "tema": 29,
+   "of": null,
+   "q": "Per què s'aconsella actualment utilitzar el pols radial en lloc del reompliment capil·lar en el START?",
+   "o": [
+    "Perquè és més objectiu i menys influenciat per les condicions externes",
+    "Perquè és més ràpid de mesurar en infants",
+    "Perquè el reompliment capil·lar només és vàlid en hospitals i amb llum artificial",
+    "Perquè no requereix contacte amb la víctima"
+   ],
+   "a": 0,
+   "e": "El manual diu que el pols radial és més objectiu i menys influenciat per les condicions externes.",
+   "p": "10"
+  },
+  {
+   "id": "t29-g032",
+   "tema": 29,
+   "of": null,
+   "q": "En el START, una víctima amb respiració inferior a 30 rpm, pols radial present i que pot seguir ordres simples es classifica com a:",
+   "o": [
+    "Verda (prioritat 3)",
+    "Groga (prioritat 2)",
+    "Vermella (prioritat 1)",
+    "Negra (prioritat 4)"
+   ],
+   "a": 1,
+   "e": "Si supera els passos de respiració i perfusió i pot seguir ordres, és GROC (prioritat 2). Si no pot seguir ordres o està confusa, és VERMELL.",
+   "p": "10"
+  },
+  {
+   "id": "t29-g033",
+   "tema": 29,
+   "of": null,
+   "q": "Segons la codificació utilitzada a Catalunya, què indica el color negre (prioritat 4)?",
+   "o": [
+    "Víctimes crítiques amb possibilitat de supervivència si reben assistència immediata",
+    "Víctimes pendents de triatge avançat",
+    "Víctimes que han de rebre atenció ambulatòria",
+    "Víctimes sense senyals vitals o amb lesions incompatibles amb la vida"
+   ],
+   "a": 3,
+   "e": "Negre (prioritat 4): víctimes sense senyals vitals o amb lesions incompatibles amb la vida.",
+   "p": "11"
+  },
+  {
+   "id": "t29-g034",
+   "tema": 29,
+   "of": null,
+   "q": "Quines víctimes s'etiqueten amb color groc (prioritat 2)?",
+   "o": [
+    "Víctimes amb lesions lleus",
+    "Víctimes crítiques que necessiten assistència immediata per tenir possibilitats de sobreviure",
+    "Víctimes sense senyals vitals",
+    "Víctimes greus que poden esperar un temps limitat abans de rebre assistència"
+   ],
+   "a": 3,
+   "e": "Groc: víctimes greus però que poden esperar un temps limitat. Vermell: crítiques amb possibilitat de supervivència si reben assistència immediata.",
+   "p": "11"
+  },
+  {
+   "id": "t29-g035",
+   "tema": 29,
+   "of": null,
+   "q": "Quina de les dades següents NO s'esmenta al manual com a dada addicional que poden incloure les targetes de triatge?",
+   "o": [
+    "Les observacions o maniobres realitzades",
+    "El grup sanguini de la víctima",
+    "L'hora i el lloc del triatge",
+    "Els signes vitals observats"
+   ],
+   "a": 1,
+   "e": "Les targetes poden incloure hora i lloc del triatge, signes vitals, nom, sexe i edat (si es coneixen) i observacions o maniobres.",
+   "p": "11"
+  },
+  {
+   "id": "t29-g036",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, on es col·loquen les cintes de colors per identificar les víctimes?",
+   "o": [
+    "Només al front de la víctima",
+    "A la llitera on reposa la víctima",
+    "Sempre a la roba, a l'esquena",
+    "Al canell, al turmell o en un lloc visible del cos"
+   ],
+   "a": 3,
+   "e": "Les cintes de colors es col·loquen al canell, al turmell o en un lloc visible del cos.",
+   "p": "11"
+  },
+  {
+   "id": "t29-g037",
+   "tema": 29,
+   "of": null,
+   "q": "Qui és responsable del triatge avançat o sistema META?",
+   "o": [
+    "El cap de la cèl·lula d'avaluació",
+    "El personal mèdic",
+    "Els bombers del primer vehicle",
+    "Els Mossos d'Esquadra"
+   ],
+   "a": 1,
+   "e": "El triatge avançat META és responsabilitat del personal mèdic i es fa quan les víctimes arriben a l'Àrea Sanitària.",
+   "p": "11"
+  },
+  {
+   "id": "t29-g038",
+   "tema": 29,
+   "of": null,
+   "q": "A diferència del START, què té en compte el sistema META?",
+   "o": [
+    "Diagnòstics mèdics, valoracions detallades i necessitats terapèutiques",
+    "Només la capacitat de caminar",
+    "Només la freqüència respiratòria, el pols radial i la capacitat de caminar",
+    "La ubicació geogràfica de les víctimes"
+   ],
+   "a": 0,
+   "e": "El META té en compte diagnòstics mèdics, valoracions detallades i necessitats terapèutiques per afinar la classificació inicial.",
+   "p": "12"
+  },
+  {
+   "id": "t29-g039",
+   "tema": 29,
+   "of": null,
+   "q": "Segons els casos pràctics del manual, com es classifica un home adult que no respon a ordres verbals però respira a 28 rpm i té pols?",
+   "o": [
+    "Negre (prioritat 4)",
+    "Vermell (prioritat 1)",
+    "Groc (prioritat 2)",
+    "Verd (prioritat 3)"
+   ],
+   "a": 1,
+   "e": "No segueix ordres simples (estat mental alterat): és VERMELL encara que les constants siguin normals.",
+   "p": "13"
+  },
+  {
+   "id": "t29-g040",
+   "tema": 29,
+   "of": null,
+   "q": "Segons els casos pràctics del manual, com es classifica una dona estirada que respira a 22 rpm, sense pols al canell, però conscient?",
+   "o": [
+    "Verd (prioritat 3)",
+    "Negre (prioritat 4)",
+    "Groc (prioritat 2)",
+    "Vermell (prioritat 1)"
+   ],
+   "a": 3,
+   "e": "L'absència de pols radial indica perfusió deficient (xoc): VERMELL, encara que estigui conscient.",
+   "p": "13"
+  },
+  {
+   "id": "t29-g041",
+   "tema": 29,
+   "of": null,
+   "q": "En el cas pràctic d'un nen petit que pot caminar però té una cremada parcial a la cara, quina classificació proposa el manual?",
+   "o": [
+    "Vermell (prioritat 1)",
+    "Verd, sense necessitat de seguiment",
+    "Groc (prioritat 2)",
+    "Verd (prioritat 3), amb observació"
+   ],
+   "a": 3,
+   "e": "Pot caminar i té funcions vitals estables: VERD amb observació, i cal assegurar el seguiment mèdic per ser menor.",
+   "p": "13"
+  },
+  {
+   "id": "t29-g042",
+   "tema": 29,
+   "of": null,
+   "q": "Segons la classificació dels mètodes de triatge per operativitat, a quina categoria pertany el CareFlight (Austràlia)?",
+   "o": [
+    "Mètodes hospitalaris",
+    "Mètodes basats en lesions",
+    "Mètodes funcionals",
+    "Mètodes mixtos"
+   ],
+   "a": 2,
+   "e": "Són mètodes funcionals el START i el CareFlight; el TSI i el RTS es basen en lesions; el SALT és mixt.",
+   "p": "14"
+  },
+  {
+   "id": "t29-g043",
+   "tema": 29,
+   "of": null,
+   "q": "Quin dels mètodes de triatge següents és un mètode mixt segons el manual?",
+   "o": [
+    "TSI",
+    "SALT",
+    "START",
+    "CareFlight"
+   ],
+   "a": 1,
+   "e": "El SALT (Sort, Assess, Lifesaving Interventions, Treatment/Transport) combina funcions vitals i tipus de lesions.",
+   "p": "14"
+  },
+  {
+   "id": "t29-g044",
+   "tema": 29,
+   "of": null,
+   "q": "Segons la taula comparativa del manual, quin inconvenient té el mètode CareFlight?",
+   "o": [
+    "No valora l'estat mental",
+    "Només es pot aplicar a l'hospital",
+    "És lent i tècnic",
+    "Requereix dades clíniques i temps"
+   ],
+   "a": 0,
+   "e": "El CareFlight és molt ràpid (valoració per mobilitat), però no valora l'estat mental. 'Lent i tècnic' és del SALT i 'requereix dades clíniques' del TSI/RTS.",
+   "p": "14"
+  },
+  {
+   "id": "t29-g045",
+   "tema": 29,
+   "of": null,
+   "q": "Quins mètodes de triatge s'utilitzen habitualment en fase hospitalària o en triatge avançat, segons el manual?",
+   "o": [
+    "Cap: a l'hospital no es fa triatge",
+    "Els mètodes funcionals, com el START",
+    "Els mètodes basats en lesions, com el TSI o el RTS",
+    "El CareFlight"
+   ],
+   "a": 2,
+   "e": "Els mètodes basats en lesions (TSI, RTS) són més precisos però requereixen més temps i coneixement mèdic; s'usen a l'hospital o en triatge avançat.",
+   "p": "14"
+  },
+  {
+   "id": "t29-g046",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, qui fa la primera valoració de la gravetat i activa el protocol en un possible IMV?",
+   "o": [
+    "Sempre el comandament de Bombers",
+    "Sempre el SEM",
+    "El primer operatiu que arriba al lloc del sinistre",
+    "El CECAT des de la sala"
+   ],
+   "a": 2,
+   "e": "El primer operatiu que arriba (bombers, SEM, Mossos o policia local) fa la primera valoració i activa el protocol si escau.",
+   "p": "15"
+  },
+  {
+   "id": "t29-g047",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, el criteri per activar el protocol APCAT és:",
+   "o": [
+    "Que hi hagi com a mínim una víctima mortal",
+    "Estrictament numèric: a partir de 20 víctimes",
+    "Operatiu, no matemàtic: una desproporció clara entre víctimes i mitjans disponibles",
+    "Decidit exclusivament pel conseller d'Interior a proposta del director del Pla"
+   ],
+   "a": 2,
+   "e": "El criteri no és matemàtic sinó operatiu: si es percep una desproporció clara entre víctimes i mitjans, s'activa l'APCAT.",
+   "p": "15"
+  },
+  {
+   "id": "t29-g048",
+   "tema": 29,
+   "of": null,
+   "q": "Quines figures formen la cèl·lula d'avaluació en un IMV?",
+   "o": [
+    "Un representant de Bombers, un de Protecció Civil i l'alcalde del municipi afectat",
+    "Un representant del SEM, un de Bombers i un de Mossos d'Esquadra (o policia local)",
+    "Dos representants del SEM i un de Bombers",
+    "El cap de Bombers, el jutge i el metge forense"
+   ],
+   "a": 1,
+   "e": "La cèl·lula d'avaluació està formada per un representant del SEM, un de Bombers i un de Mossos (o policia local si és el cos disponible).",
+   "p": "15"
+  },
+  {
+   "id": "t29-g049",
+   "tema": 29,
+   "of": null,
+   "q": "Què passa amb la cèl·lula d'avaluació un cop superada la fase inicial de l'IMV?",
+   "o": [
+    "Assumeix la filiació de les víctimes",
+    "Continua fins al final de la intervenció i assumeix la direcció del CCA",
+    "Es converteix en l'Àrea Sanitària",
+    "És rellevada pels comandaments naturals, que es coordinen al CCA"
+   ],
+   "a": 3,
+   "e": "La cèl·lula actua només en la fase inicial; després és rellevada pels comandaments naturals, que es coordinen al CCA.",
+   "p": "16"
+  },
+  {
+   "id": "t29-g050",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el model del protocol APCAT, a qui correspon el comandament operatiu en un IMV per accident de trànsit sense indicis d'il·lícit penal?",
+   "o": [
+    "A la policia local",
+    "Als Bombers",
+    "Al SEM",
+    "Als Mossos d'Esquadra"
+   ],
+   "a": 1,
+   "e": "Els Bombers assumeixen el comandament operatiu en situacions amb risc associat però sense indicis d'il·lícit penal (accidents, incendis, ensorraments...).",
+   "p": "16"
+  },
+  {
+   "id": "t29-g051",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, quan correspon el comandament operatiu als Mossos d'Esquadra en un IMV?",
+   "o": [
+    "Quan hi ha presumpte il·lícit penal i un risc afegit per als operatius",
+    "Quan el primer operatiu que arriba al lloc de l'incident és un cos policial",
+    "Quan l'incident es produeix a la via pública",
+    "Sempre que hi hagi víctimes mortals"
+   ],
+   "a": 0,
+   "e": "El comandament recau en els Mossos quan hi ha presumpte il·lícit penal i un risc afegit (atemptats, tiroteigs, agressors actius...). No depèn de qui arriba primer.",
+   "p": "16"
+  },
+  {
+   "id": "t29-g052",
+   "tema": 29,
+   "of": null,
+   "q": "Segons l'equivalència funcional entre zonatges, el primer cercle de seguretat dels Mossos d'Esquadra engloba:",
+   "o": [
+    "Només la zona calenta de Bombers",
+    "La zona freda de Bombers",
+    "La zona calenta i la zona tèbia de Bombers",
+    "Les zones tèbia i freda de Bombers"
+   ],
+   "a": 2,
+   "e": "El primer cercle inclou la zona calenta i la tèbia definides per Bombers; el segon cercle correspon a la zona freda.",
+   "p": "17"
+  },
+  {
+   "id": "t29-g053",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, on s'instal·len l'Àrea Sanitària i el CCA?",
+   "o": [
+    "A la zona calenta, a prop de les víctimes",
+    "Al segon cercle de seguretat, que correspon a la zona freda de Bombers",
+    "Fora de tots els cercles de seguretat, a l'hospital de referència més proper",
+    "Al primer cercle, dins la zona tèbia"
+   ],
+   "a": 1,
+   "e": "Al segon cercle (zona freda) s'instal·len l'Àrea Sanitària, el CCA i els punts logístics.",
+   "p": "17"
+  },
+  {
+   "id": "t29-g054",
+   "tema": 29,
+   "of": null,
+   "q": "Qui gestiona l'Àrea Sanitària en un IMV?",
+   "o": [
+    "El SEM, amb suport logístic dels bombers per al muntatge i la protecció",
+    "Protecció Civil municipal",
+    "Els bombers en exclusiva",
+    "Els Mossos d'Esquadra"
+   ],
+   "a": 0,
+   "e": "L'Àrea Sanitària la gestiona el SEM, però el seu muntatge i protecció requereixen sovint suport logístic dels bombers.",
+   "p": "18"
+  },
+  {
+   "id": "t29-g055",
+   "tema": 29,
+   "of": null,
+   "q": "Quina característica ha de tenir l'Àrea Sanitària segons el manual?",
+   "o": [
+    "Estar a la zona calenta per reduir els temps",
+    "Diverses entrades per agilitzar l'evacuació",
+    "Una única entrada i sortida controlada",
+    "Estar situada dins la zona tèbia"
+   ],
+   "a": 2,
+   "e": "L'Àrea Sanitària ha d'estar senyalitzada, ordenada i protegida, amb una única entrada i sortida controlada, i dins la zona freda.",
+   "p": "18"
+  },
+  {
+   "id": "t29-g056",
+   "tema": 29,
+   "of": null,
+   "q": "Què és el Centre de Comandament Avançat (CCA)?",
+   "o": [
+    "El centre hospitalari de referència",
+    "El punt on es fa el triatge START",
+    "El punt de trobada dels comandaments dels diferents cossos que intervenen a l'incident",
+    "L'àrea on s'agrupen les víctimes per rebre atenció mèdica abans de ser evacuades als hospitals"
+   ],
+   "a": 2,
+   "e": "El CCA és el punt de trobada dels comandaments dels cossos; és la continuació natural de la cèl·lula d'avaluació.",
+   "p": "18"
+  },
+  {
+   "id": "t29-g057",
+   "tema": 29,
+   "of": null,
+   "q": "En quin ordre s'evacuen les víctimes cap als hospitals segons el grau de gravetat?",
+   "o": [
+    "1r verds, 2n grocs i 3r vermells",
+    "1r grocs, 2n vermells i 3r verds",
+    "1r vermells, 2n grocs i 3r verds, si cal",
+    "1r negres, 2n vermells i 3r grocs"
+   ],
+   "a": 2,
+   "e": "L'evacuació es fa per gravetat: primer els vermells, després els grocs i finalment els verds, si cal.",
+   "p": "19"
+  },
+  {
+   "id": "t29-g058",
+   "tema": 29,
+   "of": null,
+   "q": "Per què es distribueixen les víctimes d'un IMV entre diversos hospitals?",
+   "o": [
+    "Per facilitar la filiació policial",
+    "Per evitar el col·lapse d'un únic centre hospitalari",
+    "Perquè la llei obliga a repartir-les a parts iguals",
+    "Perquè cada cos operatiu té un hospital assignat"
+   ],
+   "a": 1,
+   "e": "Cal evitar el col·lapse d'un únic centre, i per això es distribueixen entre hospitals comarcals, de referència i d'alta tecnologia.",
+   "p": "19"
+  },
+  {
+   "id": "t29-g059",
+   "tema": 29,
+   "of": null,
+   "q": "Qui pren les decisions d'evacuació i distribució hospitalària en un IMV?",
+   "o": [
+    "La cèl·lula d'avaluació",
+    "Els Mossos d'Esquadra",
+    "El SEM",
+    "Els Bombers"
+   ],
+   "a": 2,
+   "e": "Les decisions d'evacuació i distribució les pren el SEM; Bombers pot donar suport logístic (helicòpter, 4x4...).",
+   "p": "19"
+  },
+  {
+   "id": "t29-g060",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, a qui correspon principalment la filiació de les víctimes d'un IMV?",
+   "o": [
+    "Exclusivament als Bombers",
+    "Als cossos policials i al SEM",
+    "Al jutjat de guàrdia",
+    "Als hospitals de destinació"
+   ],
+   "a": 1,
+   "e": "La filiació recau principalment en els cossos policials i el SEM; els bombers sovint ajuden a les fases inicials.",
+   "p": "19"
+  },
+  {
+   "id": "t29-g061",
+   "tema": 29,
+   "of": null,
+   "q": "Quina de les finalitats següents NO s'atribueix a la filiació de víctimes segons el manual?",
+   "o": [
+    "Informar els familiars",
+    "Mantenir un registre ordenat per a l'avaluació posterior",
+    "Determinar el color de triatge de cada víctima",
+    "Fer el seguiment de les víctimes traslladades"
+   ],
+   "a": 2,
+   "e": "La filiació permet fer seguiment, informar familiars, gestionar la informació amb autoritats judicials i sanitàries i mantenir un registre. El color el dona el triatge.",
+   "p": "20"
+  },
+  {
+   "id": "t29-g062",
+   "tema": 29,
+   "of": null,
+   "q": "Quins són els tres conceptes fonamentals per al control del perill causant d'un IMV?",
+   "o": [
+    "Valorar l'abast de l'incident, zonificar l'escenari en cercles i evacuar totes les persones afectades de la zona",
+    "Triar, tractar i traslladar",
+    "Avisar, protegir i socórrer",
+    "Identificar l'origen del perill, assignar responsabilitats i establir mesures per neutralitzar-lo o aïllar-lo"
+   ],
+   "a": 3,
+   "e": "Els tres conceptes són: identificar clarament l'origen del perill, assignar responsabilitats (Mossos en cas de delicte, Bombers en la resta) i neutralitzar-lo o aïllar-lo.",
+   "p": "20"
+  },
+  {
+   "id": "t29-g063",
+   "tema": 29,
+   "of": null,
+   "q": "Quan hi ha sospita d'il·lícit penal en un IMV, quan poden accedir els bombers al primer cercle de seguretat?",
+   "o": [
+    "Quan la policia ho autoritza, en les condicions de seguretat establertes",
+    "Després de la filiació de totes les víctimes",
+    "Quan ho decideix el SEM",
+    "Immediatament, per rescatar les víctimes, encara que la policia no hagi confirmat l'absència d'amenaces"
+   ],
+   "a": 0,
+   "e": "Els Bombers només poden accedir al primer cercle quan la policia ho autoritza i confirma l'absència de noves amenaces.",
+   "p": "21"
+  },
+  {
+   "id": "t29-g064",
+   "tema": 29,
+   "of": null,
+   "q": "Quina de les tasques següents correspon als Bombers quan el perill d'un IMV és d'origen ambiental, estructural o tecnològic?",
+   "o": [
+    "Decidir l'hospital de destinació de les víctimes",
+    "Preservar les proves per a la investigació",
+    "Buscar explosius secundaris",
+    "Aturar o confinar la fuita de gas o productes químics"
+   ],
+   "a": 3,
+   "e": "En aquests IMV el control de la causa depèn de Bombers: confinar fuites, extingir l'incendi, estabilitzar estructures i fer servir equips especialitzats.",
+   "p": "21"
+  },
+  {
+   "id": "t29-g065",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el manual, quan cal utilitzar aparell de respiració autònoma a la zona calenta d'un IMV?",
+   "o": [
+    "Si hi ha risc d'ambient tòxic, asfixiant o fums",
+    "Sempre, en tots els IMV",
+    "Només en incidents amb il·lícit penal",
+    "Només quan ho indica el SEM"
+   ],
+   "a": 0,
+   "e": "L'EPI pot incloure aparell de respiració autònoma si hi ha risc d'ambient tòxic, asfixiant o fums.",
+   "p": "22"
+  },
+  {
+   "id": "t29-g066",
+   "tema": 29,
+   "of": null,
+   "q": "Davant d'escenaris amb sospita de contaminació química, biològica o radiològica en un IMV, què cal aplicar?",
+   "o": [
+    "Les pautes d'actuació NRBQ, amb zones de descontaminació i equips especials",
+    "El triatge CareFlight",
+    "Només el triatge META",
+    "El protocol LACES"
+   ],
+   "a": 0,
+   "e": "En escenaris amb sospita de contaminació cal aplicar les pautes NRBQ, que inclouen zones de descontaminació i equips especials.",
+   "p": "22"
+  },
+  {
+   "id": "t29-g067",
+   "tema": 29,
+   "of": null,
+   "q": "Quina de les mesures següents recull el manual per prevenir el desgast físic i emocional dels equips en un IMV?",
+   "o": [
+    "Allargar els torns per no perdre la continuïtat",
+    "Crear espais de descompressió o atenció emocional al final de la intervenció",
+    "Prescindir de relleus si la intervenció és curta",
+    "Evitar donar informació sobre l'escenari per no alarmar el personal que hi ha d'entrar"
+   ],
+   "a": 1,
+   "e": "Cal fer relleus i garantir descans, oferir suport psicològic, crear espais de descompressió i donar informació clara.",
+   "p": "22"
+  }
+ ]
+}

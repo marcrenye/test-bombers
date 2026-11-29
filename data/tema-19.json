@@ -1,0 +1,1120 @@
+{
+ "tema": 19,
+ "titol": "Conducció i mecànica",
+ "font": "Tema-19-MAN.EQIP.002.pdf",
+ "preguntes": [
+  {
+   "id": "t19-o001",
+   "tema": 19,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quina és la funció del diferencial en un vehicle?",
+   "o": [
+    "Permet que les dues rodes motrius girin solidàries en els girs.",
+    "Permet que les rodes motrius girin a diferents velocitats, evitant que patinin les rodes en els girs:la interior al gir va més lenta i l'exterior al gir va més ràpida.",
+    "Permet que totes les rodes girin solidàries sempre.",
+    "Permet que les rodes motrius girin a diferents velocitats, evitant que patinin les rodes en els girs: la interior al gir va més ràpida i l'exterior al gir va més lenta."
+   ],
+   "a": 1,
+   "e": "El diferencial permet un nombre diferent de revolucions a les rodes motrius: en un revolt cada roda dibuixa un radi diferent i la roda exterior fa més recorregut (va més ràpida). Compte amb l'opció que inverteix les velocitats (interior més ràpida).",
+   "p": "17"
+  },
+  {
+   "id": "t19-o002",
+   "tema": 19,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Indica quin element forma part de la seguretat passiva del vehicle:",
+   "o": [
+    "Direcció assistida.",
+    "ABS.",
+    "Coixí de seguretat (airbag).",
+    "Control de tracció."
+   ],
+   "a": 2,
+   "e": "Els coixins de seguretat (airbags) són seguretat passiva: redueixen les lesions un cop el xoc és inevitable. Direcció assistida, ABS i control de tracció són seguretat activa.",
+   "p": "20-22"
+  },
+  {
+   "id": "t19-o003",
+   "tema": 19,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quin dels següents sistemes de seguretat forma part de la seguretat activa del vehicle?",
+   "o": [
+    "El coixí de seguretat (airbag).",
+    "El volant d’absorció d’energia.",
+    "L’ABS.",
+    "El cinturó de seguretat."
+   ],
+   "a": 2,
+   "e": "L'ABS evita el bloqueig de les rodes i ajuda a prevenir l'accident: és seguretat activa. Airbag, cinturó i elements d'absorció d'energia són seguretat passiva.",
+   "p": "20-21"
+  },
+  {
+   "id": "t19-o004",
+   "tema": 19,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En un terreny molt adherent, quin tipus de tracció del vehicle tindrà dificultats per compensar la diferència de recorregut de les rodes del davant sobre les del darrere fent patir la mecànica quan estem amb la tracció a les 4 rodes?",
+   "o": [
+    "La tracció opcional convencional dels vehicles 4x4.",
+    "La tracció permanent dels vehicles 4x4.",
+    "Aquesta dificultat només dependrà de la velocitat del vehicle.",
+    "Mentre el vehicle tingui dos diferencials, això no passarà."
+   ],
+   "a": 0,
+   "e": "En els 4x4 opcionals la tracció total no s'ha d'usar sobre asfalt o superfícies molt adherents perquè pot causar trencaments o desgast prematur; en el 4x4 permanent no augmenta el risc de trencament en terrenys adherents.",
+   "p": "16"
+  },
+  {
+   "id": "t19-o005",
+   "tema": 19,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "En un cotxe, el sistema de control dinàmic d’estabilitat evita que es produeixin situacions extremes de subviratge i sobreviratge. Quina de les sigles següents correspon a aquest sistema?",
+   "o": [
+    "ESP.",
+    "ABS.",
+    "ASR.",
+    "HHC."
+   ],
+   "a": 0,
+   "e": "El control d'estabilitat (ESP, ESC, VDC, VSC...) evita derrapatges actuant sobre els frens de rodes concretes. L'ABS evita el bloqueig de rodes i l'ASR és el control de tracció.",
+   "p": "21"
+  },
+  {
+   "id": "t19-o006",
+   "tema": 19,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "La transmissió d’un vehicle és el conjunt de mecanismes que fan possible que el gir del motor arribi a les rodes. Quin és l’ordre correcte des del motor fins a les rodes?",
+   "o": [
+    "Motor, distribució, caixa de canvis, arbre de transmissió, diferencial, semieixos, rodes",
+    "Motor, caixa de canvis, embragatge, arbre de transmissió, diferencial, semieixos, rodes",
+    "Motor, embragatge, caixa de canvis, arbre de transmissió, diferencial, semieixos, rodes",
+    "Motor, embragatge, arbre de transmissió, semieixos, satèl·lits, planetaris, rodes"
+   ],
+   "a": 2,
+   "e": "La cadena cinemàtica és: motor, embragatge, caixa de canvis, palier i arbre de transmissió, pont diferencial i rodes. Compte amb l'opció que posa l'embragatge després de la caixa de canvis.",
+   "p": "12-13"
+  },
+  {
+   "id": "t19-g001",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el Manual operatiu de conducció i mecànica, la conducció d’emergència fa referència al desplaçament d’un vehicle de bombers quan:",
+   "o": [
+    "Circula de retorn al parc un cop finalitzat qualsevol servei operatiu, amb els senyals activats",
+    "Actua com a vehicle prioritari en serveis que requereixen resposta ràpida i immediata",
+    "Es desplaça per fer serveis no prioritaris de prevenció o de suport",
+    "Circula en comboi amb altres vehicles, sigui o no un servei urgent"
+   ],
+   "a": 1,
+   "e": "La conducció d'emergència és el desplaçament quan el vehicle actua com a prioritari en serveis que requereixen resposta ràpida i immediata per protegir vides, béns o el medi.",
+   "p": "5"
+  },
+  {
+   "id": "t19-g002",
+   "tema": 19,
+   "of": null,
+   "q": "D’acord amb el manual, la finalitat de la conducció d’emergència és:",
+   "o": [
+    "Escurçar al màxim el temps d'arribada al lloc del servei, encara que augmenti el risc",
+    "Arribar abans que qualsevol altre servei d'emergència al lloc",
+    "Aplicar sempre les excepcions a la normativa general del trànsit",
+    "Reduir els riscos en el trajecte i minimitzar el temps global de la intervenció"
+   ],
+   "a": 3,
+   "e": "El manual diu que la finalitat no és escurçar el temps a qualsevol preu, sinó reduir els riscos en el trajecte i minimitzar el temps global de la intervenció.",
+   "p": "5"
+  },
+  {
+   "id": "t19-g003",
+   "tema": 19,
+   "of": null,
+   "q": "Quina característica dels vehicles de bombers afecta greument la maniobrabilitat, el fre i l’estabilitat, sobretot en corbes i rotondes?",
+   "o": [
+    "Són pesats, voluminosos i amb un centre de gravetat elevat",
+    "Disposen sempre de tracció total permanent i reductora",
+    "Tenen un centre de gravetat molt baix i una via estreta",
+    "Porten sempre els dipòsits d'aigua buits durant els trajectes"
+   ],
+   "a": 0,
+   "e": "Els vehicles de bombers són molt més pesats, voluminosos i amb un centre de gravetat elevat, la qual cosa afecta la maniobrabilitat, el fre i l'estabilitat.",
+   "p": "6"
+  },
+  {
+   "id": "t19-g004",
+   "tema": 19,
+   "of": null,
+   "q": "En la circulació en comboi, la velocitat s’ha d’adaptar:",
+   "o": [
+    "Al vehicle que encapçala el comboi, sigui quin sigui",
+    "Al vehicle amb més dotació de personal a bord",
+    "Al vehicle més lent o al més condicionat per la via",
+    "Al límit genèric de la via per a vehicles prioritaris"
+   ],
+   "a": 2,
+   "e": "Circular en comboi requereix mantenir distàncies de seguretat i adaptar la velocitat al vehicle més lent o al més condicionat per la via.",
+   "p": "6"
+  },
+  {
+   "id": "t19-g005",
+   "tema": 19,
+   "of": null,
+   "q": "Quina de les conductes següents NO és pròpia de la disciplina operativa de la circulació en comboi?",
+   "o": [
+    "Fer avançaments entre vehicles del comboi per guanyar temps",
+    "Mantenir la línia de visió entre els vehicles del comboi",
+    "Facilitar la incorporació a vies ràpides",
+    "No bloquejar cruïlles o interseccions"
+   ],
+   "a": 0,
+   "e": "Circular en comboi exigeix no fer avançaments innecessaris, mantenir la línia de visió, facilitar la incorporació a vies ràpides i no bloquejar cruïlles.",
+   "p": "6"
+  },
+  {
+   "id": "t19-g006",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, els dispositius acústics (sirenes) del vehicle d’emergència:",
+   "o": [
+    "Es poden usar en qualsevol servei, urgent o no, sempre que el conductor ho consideri oportú",
+    "Es poden usar sols, sense llums, en entorns urbans densos",
+    "Només es poden usar en serveis d'urgència i sempre simultàniament amb els llums",
+    "S'han d'usar de forma continuada durant tot el trajecte urgent"
+   ],
+   "a": 2,
+   "e": "La normativa estableix que només poden utilitzar-se durant la prestació de serveis d'urgència i sempre de forma simultània amb la senyalització lluminosa.",
+   "p": "7"
+  },
+  {
+   "id": "t19-g007",
+   "tema": 19,
+   "of": null,
+   "q": "Els llums de senyalització visual dels vehicles d’emergència, segons la normativa estatal, han de ser de color:",
+   "o": [
+    "Ambre, situats a la part superior i posterior del vehicle",
+    "Vermell, situats a la part davantera i als laterals",
+    "Blau, situats obligatòriament només a la part posterior",
+    "Blau, situats a la part superior i davantera del vehicle"
+   ],
+   "a": 3,
+   "e": "La senyalització visual es basa en dispositius lluminosos de color blau, situats a la part superior i davantera, i opcionalment a la posterior si no és visible el frontal.",
+   "p": "7"
+  },
+  {
+   "id": "t19-g008",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, la prioritat de pas d’un vehicle de bombers només és efectiva quan:",
+   "o": [
+    "Circula amb els senyals lluminosos activats, encara que sigui sense la sirena",
+    "Circula amb els senyals lluminosos i acústics activats simultàniament",
+    "El conductor fa senyals amb les llums llargues als altres usuaris",
+    "Circula en comboi amb un mínim de dos vehicles d'emergència"
+   ],
+   "a": 1,
+   "e": "La prioritat de pas només és efectiva quan el vehicle circula amb els senyals lluminosos i acústics activats simultàniament.",
+   "p": "7"
+  },
+  {
+   "id": "t19-g009",
+   "tema": 19,
+   "of": null,
+   "q": "Entre les recomanacions d’ús de sirenes i llums, el manual indica que cal reduir-ne l’ús:",
+   "o": [
+    "En autopistes i vies ràpides de doble calçada",
+    "En l'aproximació a interseccions semaforitzades",
+    "En zones escolars o durant la nit",
+    "En entorns urbans densos amb trànsit intens"
+   ],
+   "a": 2,
+   "e": "Es recomana reduir-ne l'ús en zones escolars o durant la nit, quan pot generar alarma innecessària o confusió.",
+   "p": "7"
+  },
+  {
+   "id": "t19-g010",
+   "tema": 19,
+   "of": null,
+   "q": "En serveis amb indicis d’una possible conducta d’autòlisi, el manual recomana que en la fase final del desplaçament:",
+   "o": [
+    "Es desactivin sirenes i llums prioritaris si no compromet la seguretat viària",
+    "S'incrementi l'ús de la sirena i la megafonia per alertar l'entorn de l'arribada imminent",
+    "Es mantinguin els llums però es desactivi només la megafonia",
+    "S'aturin els vehicles a més de 500 m i s'hi accedeixi a peu"
+   ],
+   "a": 0,
+   "e": "Es recomana desactivar sirenes i llums prioritaris en la fase final, sempre que no comprometi la seguretat viària, per reduir l'impacte emocional i afavorir una aproximació discreta.",
+   "p": "7-8"
+  },
+  {
+   "id": "t19-g011",
+   "tema": 19,
+   "of": null,
+   "q": "En vehicles amb tracció 4x4 opcional que han de circular per camins forestals, el manual indica que:",
+   "o": [
+    "S'activa automàticament quan una roda perd adherència",
+    "El conductor l'ha d'activar abans d'entrar en camins amb baixa adherència",
+    "El conductor l'ha d'activar només un cop el vehicle ja ha quedat encallat al camí",
+    "Només es pot activar amb el vehicle aturat i en punt mort"
+   ],
+   "a": 1,
+   "e": "En els vehicles amb tracció 4x4 opcional és responsabilitat del conductor activar-la abans d'entrar en camins on hi hagi baixa adherència.",
+   "p": "9"
+  },
+  {
+   "id": "t19-g012",
+   "tema": 19,
+   "of": null,
+   "q": "Per activar la reductora en un vehicle de bombers, segons el manual cal:",
+   "o": [
+    "Circular a menys de 40 km/h i en línia recta",
+    "Circular a menys de 5 km/h amb el volant recte",
+    "Bloquejar prèviament tots els diferencials",
+    "Aturar completament el vehicle"
+   ],
+   "a": 3,
+   "e": "Per activar la reductora cal aturar completament el vehicle perquè els engranatges de la caixa de transferència no pateixin danys; mai s'ha de connectar en moviment.",
+   "p": "9"
+  },
+  {
+   "id": "t19-g013",
+   "tema": 19,
+   "of": null,
+   "q": "En la conducció per camins forestals, l’expressió «encreuament de ponts» fa referència a la situació en què:",
+   "o": [
+    "Dos vehicles es creuen en un pas estret",
+    "El vehicle travessa un pont de càrrega limitada",
+    "Els dos eixos queden bloquejats alhora",
+    "Una roda pot perdre el contacte amb el terra"
+   ],
+   "a": 3,
+   "e": "Als camins forestals és fàcil trobar situacions on una roda pot perdre el contacte amb el terra (encreuament de ponts).",
+   "p": "9"
+  },
+  {
+   "id": "t19-g014",
+   "tema": 19,
+   "of": null,
+   "q": "Respecte al moment d’ús dels bloquejadors de diferencial en camins forestals, el manual estableix que:",
+   "o": [
+    "S'han de bloquejar només quan el vehicle ja ha quedat encallat, per poder sortir-ne",
+    "S'han de bloquejar abans d'entrar a la zona complicada i mai amb el vehicle encallat",
+    "Es poden bloquejar indistintament abans o després de l'obstacle",
+    "S'han de bloquejar sempre que es circula per asfalt mullat"
+   ],
+   "a": 1,
+   "e": "Sempre s'han de bloquejar abans d'entrar en una zona complicada i mai quan el vehicle ja està encallat, ja que es poden danyar els mecanismes.",
+   "p": "9"
+  },
+  {
+   "id": "t19-g015",
+   "tema": 19,
+   "of": null,
+   "q": "Bloquejar els diferencials circulant per asfalt o terreny amb bona adherència pot provocar:",
+   "o": [
+    "Desgast prematur, sobreescalfament o fins i tot la ruptura de paliers",
+    "Una millora de l'estabilitat en corbes tancades",
+    "Una reducció del radi de gir del vehicle",
+    "Una disminució del consum de combustible"
+   ],
+   "a": 0,
+   "e": "Mai no s'han de bloquejar diferencials en asfalt o terreny amb bona adherència: pot generar desgast prematur, sobreescalfament o ruptura de paliers.",
+   "p": "9"
+  },
+  {
+   "id": "t19-g016",
+   "tema": 19,
+   "of": null,
+   "q": "Quina tècnica de conducció recomana el manual per circular per camins forestals?",
+   "o": [
+    "Marxa curta amb revolucions altes per tenir sempre disponible la màxima potència del motor",
+    "Aturar-se a mitja pujada per comprovar l'estat del camí",
+    "Marxa llarga amb revolucions baixes per aprofitar la inèrcia del vehicle",
+    "Frenar amb el pedal en baixades prolongades en lloc del fre motor"
+   ],
+   "a": 2,
+   "e": "Es recomana mantenir una marxa llarga amb revolucions baixes, no aturar-se a mitja pujada i usar el fre motor en baixades prolongades.",
+   "p": "10"
+  },
+  {
+   "id": "t19-g017",
+   "tema": 19,
+   "of": null,
+   "q": "En baixades prolongades per camins forestals, el manual recomana utilitzar el fre motor per:",
+   "o": [
+    "Prevenir el sobreescalfament dels frens",
+    "Evitar l'entrada en funcionament de l'ABS",
+    "Mantenir els diferencials desbloquejats",
+    "Reduir el consum d'AdBlue del vehicle"
+   ],
+   "a": 0,
+   "e": "Cal utilitzar sempre que sigui possible el fre motor en baixades prolongades per prevenir el sobreescalfament dels frens.",
+   "p": "10"
+  },
+  {
+   "id": "t19-g018",
+   "tema": 19,
+   "of": null,
+   "q": "En la travessa de guals o torrents, el manual adverteix que un vehicle pot perdre l’adherència:",
+   "o": [
+    "Només quan l'aigua supera l'alçada dels eixos",
+    "Només si el vehicle circula amb la reductora posada",
+    "Només si la profunditat supera el mig metre",
+    "Amb molt poca fondària si hi ha velocitat lateral de l'aigua"
+   ],
+   "a": 3,
+   "e": "Cal verificar profunditat i força de l'aigua: un vehicle pot perdre l'adherència amb molt poca fondària si hi ha velocitat lateral.",
+   "p": "10"
+  },
+  {
+   "id": "t19-g019",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, quin risc presenten els camins estrets amb talussos de terra sobreposada?",
+   "o": [
+    "Provoquen sempre el bloqueig automàtic dels diferencials i la pèrdua de tracció",
+    "Obliguen a circular amb la reductora i a més de 40 km/h",
+    "Poden no tenir la resistència esperada i hi ha risc de bolcada",
+    "Augmenten l'adherència i permeten circular més ràpid"
+   ],
+   "a": 2,
+   "e": "Els talussos amb terra sobreposada poden no tenir la resistència esperada i es pot córrer el risc de bolcada en cas de fallada del terreny.",
+   "p": "10"
+  },
+  {
+   "id": "t19-g020",
+   "tema": 19,
+   "of": null,
+   "q": "En la conducció amb pluja, quant a la il·luminació, el manual recomana:",
+   "o": [
+    "Llums llargs de manera permanent per millorar la visibilitat, encara que la pluja sigui intensa",
+    "Llums curts i, si cal, antiboira posteriors, evitant els llargs amb pluja intensa",
+    "Només llums de posició per evitar enlluernar els altres",
+    "Llums llargs i antiboira davanters en tot moment"
+   ],
+   "a": 1,
+   "e": "Cal activar els llums curts i, si cal, els antiboira posteriors, i evitar els llums llargs si hi ha pluja intensa que pugui reflectir-se.",
+   "p": "11"
+  },
+  {
+   "id": "t19-g021",
+   "tema": 19,
+   "of": null,
+   "q": "Amb pluja, un mal estat o una pressió incorrecta dels pneumàtics pot accentuar:",
+   "o": [
+    "L'hidroplanatge o aquaplaning",
+    "El sobreescalfament dels frens de disc",
+    "El trencament dels paliers del pont posterior",
+    "L'activació de l'alarma d'immobilitat"
+   ],
+   "a": 0,
+   "e": "En condicions de pluja un mal estat dels pneumàtics pot accentuar l'hidroplanatge o aquaplaning.",
+   "p": "11"
+  },
+  {
+   "id": "t19-g022",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, en la conducció amb boira, l’article 106 del Codi de circulació estableix, entre altres coses, que cal:",
+   "o": [
+    "Circular amb llums llargs per veure millor els obstacles",
+    "Mantenir la velocitat i reduir la distància amb el vehicle de davant per no perdre'l de vista",
+    "Circular pel voral amb els llums d'emergència encesos",
+    "Evitar els llums llargs, reduir molt la velocitat i ampliar la distància de seguretat"
+   ],
+   "a": 3,
+   "e": "Segons l'art. 106 del Codi de circulació cal utilitzar la il·luminació adequada, evitar els llums llargs, reduir molt la velocitat i ampliar la distància de seguretat.",
+   "p": "11"
+  },
+  {
+   "id": "t19-g023",
+   "tema": 19,
+   "of": null,
+   "q": "Per sota de quina temperatura, segons el manual, els pneumàtics convencionals perden gran part de la seva capacitat d’adherència?",
+   "o": [
+    "0 °C",
+    "7 °C",
+    "4 °C",
+    "10 °C"
+   ],
+   "a": 1,
+   "e": "Per sota dels 7 °C els pneumàtics convencionals perden gran part de la seva capacitat d'adherència.",
+   "p": "11"
+  },
+  {
+   "id": "t19-g024",
+   "tema": 19,
+   "of": null,
+   "q": "En vehicles pesants, les cadenes de neu s’han de col·locar:",
+   "o": [
+    "Al davant",
+    "A les quatre rodes sempre",
+    "Al darrere",
+    "A l'eix que no és motriu"
+   ],
+   "a": 2,
+   "e": "El manual recomana col·locar les cadenes correctament: al darrere en vehicles pesants.",
+   "p": "11"
+  },
+  {
+   "id": "t19-g025",
+   "tema": 19,
+   "of": null,
+   "q": "Amb les cadenes de neu posades, el manual recomana:",
+   "o": [
+    "No superar els 70 km/h i mantenir-les també sobre asfalt sec",
+    "Muntar-les un cop el vehicle ha quedat aturat a la neu",
+    "Circular a menys de 5 km/h i amb diferencials bloquejats",
+    "No superar els 40 o 50 km/h i retirar-les en tornar a l'asfalt"
+   ],
+   "a": 3,
+   "e": "Amb cadenes cal evitar superar els 40 o 50 km/h, conduir suaument, usar-les només sobre neu o gel i muntar-les abans d'entrar a la zona complicada.",
+   "p": "12"
+  },
+  {
+   "id": "t19-g026",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, el risc del vent lateral per a vehicles de grans dimensions és especialment alt en:",
+   "o": [
+    "Trams elevats, ponts, túnels o zones exposades",
+    "Zones urbanes amb edificis alts i carrers estrets",
+    "Camins forestals amb vegetació densa",
+    "Rotondes i interseccions semaforitzades"
+   ],
+   "a": 0,
+   "e": "El risc és especialment alt en trams elevats, ponts, túnels o zones exposades de carretera.",
+   "p": "12"
+  },
+  {
+   "id": "t19-g027",
+   "tema": 19,
+   "of": null,
+   "q": "La cadena cinemàtica d’un vehicle és:",
+   "o": [
+    "El conjunt de sistemes de frenada i suspensió del vehicle",
+    "El mecanisme que mou elements auxiliars del camió, com la bomba d'aigua o la grua",
+    "El conjunt de components que transmeten la força del motor fins a les rodes",
+    "El conjunt d'elements de seguretat activa del vehicle"
+   ],
+   "a": 2,
+   "e": "La cadena cinemàtica és el conjunt de components que transmeten la força generada pel motor fins a les rodes, transformant l'energia mecànica en moviment.",
+   "p": "12"
+  },
+  {
+   "id": "t19-g028",
+   "tema": 19,
+   "of": null,
+   "q": "Dins la cadena cinemàtica, quin element permet connectar o desconnectar el motor de la resta de la transmissió?",
+   "o": [
+    "La caixa de canvis",
+    "L'embragatge",
+    "El pont diferencial",
+    "El palier"
+   ],
+   "a": 1,
+   "e": "L'embragatge permet connectar o desconnectar el motor de la resta de la transmissió; en vehicles manuals és el pedal que es prem per canviar de marxa.",
+   "p": "13"
+  },
+  {
+   "id": "t19-g029",
+   "tema": 19,
+   "of": null,
+   "q": "Quin element de la cadena cinemàtica reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents?",
+   "o": [
+    "El pont diferencial",
+    "La caixa de canvis",
+    "L'embragatge",
+    "L'arbre de transmissió"
+   ],
+   "a": 0,
+   "e": "El pont diferencial reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents, important en corbes.",
+   "p": "13"
+  },
+  {
+   "id": "t19-g030",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, la tracció posterior (propulsió):",
+   "o": [
+    "És més comuna en vehicles lleugers i és menys estable quan el vehicle va carregat",
+    "Reparteix el moviment a les quatre rodes del vehicle",
+    "És habitual en vehicles pesants i ofereix millor estabilitat amb càrrega",
+    "Només s'utilitza en vehicles tot terreny lleugers"
+   ],
+   "a": 2,
+   "e": "La tracció posterior transmet la força a les rodes del darrere, és habitual en vehicles pesants i ofereix millor estabilitat amb càrrega.",
+   "p": "13"
+  },
+  {
+   "id": "t19-g031",
+   "tema": 19,
+   "of": null,
+   "q": "Com es denomina el dispositiu auxiliar de frenada en vehicles pesants que el manual esmenta juntament amb el fre motor?",
+   "o": [
+    "Pretensor",
+    "Viscoacoblador",
+    "Servofre ESP",
+    "Retardador o «intarder»"
+   ],
+   "a": 3,
+   "e": "És habitual l'ús del fre motor i del retardador o «intarder» com a dispositiu auxiliar en vehicles pesants.",
+   "p": "14"
+  },
+  {
+   "id": "t19-g032",
+   "tema": 19,
+   "of": null,
+   "q": "Els amortidors de la suspensió:",
+   "o": [
+    "Suporten el pes del vehicle i absorbeixen directament els impactes de les irregularitats",
+    "Treballen amb oli o gas comprimit i controlen el moviment dels molls",
+    "Uneixen les suspensions de les rodes d'un mateix eix",
+    "Funcionen amb bosses d'aire per ajustar l'altura"
+   ],
+   "a": 1,
+   "e": "Els amortidors treballen amb oli o gas comprimit i s'encarreguen de controlar el moviment dels molls; sense ells el vehicle continuaria rebotant.",
+   "p": "14"
+  },
+  {
+   "id": "t19-g033",
+   "tema": 19,
+   "of": null,
+   "q": "Quina conseqüència té, segons el manual, el mal estat dels amortidors?",
+   "o": [
+    "Bloqueig automàtic del diferencial central",
+    "Augment de l'adherència en corbes",
+    "Reducció del consum de combustible",
+    "Augment del temps de frenada i desgast irregular dels pneumàtics"
+   ],
+   "a": 3,
+   "e": "El mal estat dels amortidors provoca augment del temps de frenada, desgast irregular dels pneumàtics i pèrdua d'estabilitat en corbes.",
+   "p": "14"
+  },
+  {
+   "id": "t19-g034",
+   "tema": 19,
+   "of": null,
+   "q": "Quin tipus de molls és la millor opció per a camions pesants i de càrrega, tot i oferir menys confort?",
+   "o": [
+    "Els molls helicoïdals",
+    "Els molls pneumàtics",
+    "Els molls de fulla (ballestes)",
+    "Les barres estabilitzadores"
+   ],
+   "a": 2,
+   "e": "Els molls de fulla (ballestes) són molt resistents i duradors, la millor opció per a camions pesants, però transmeten més vibracions.",
+   "p": "15"
+  },
+  {
+   "id": "t19-g035",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, els molls helicoïdals s’utilitzen sobretot:",
+   "o": [
+    "En els eixos posteriors dels camions de gran tonatge i en vehicles de càrrega extrema",
+    "En vehicles de mida mitjana o en els eixos davanters dels camions",
+    "Quan cal suportar càrregues extremes",
+    "Per ajustar l'altura del vehicle segons la càrrega"
+   ],
+   "a": 1,
+   "e": "Els helicoïdals proporcionen una conducció més suau i s'utilitzen en vehicles de mida mitjana o en els eixos davanters dels camions.",
+   "p": "15"
+  },
+  {
+   "id": "t19-g036",
+   "tema": 19,
+   "of": null,
+   "q": "Quin avantatge principal tenen els molls pneumàtics (suspensió pneumàtica)?",
+   "o": [
+    "Permeten ajustar l'altura del vehicle i la duresa de la suspensió",
+    "Són els més senzills, els més econòmics i els que requereixen menys manteniment",
+    "Són els que suporten millor les càrregues extremes",
+    "Eviten el balanceig unint les rodes del mateix eix"
+   ],
+   "a": 0,
+   "e": "Funcionen amb bosses d'aire comprimit i permeten ajustar l'altura i la duresa segons la càrrega i el terreny; són més complexos i requereixen més manteniment.",
+   "p": "15"
+  },
+  {
+   "id": "t19-g037",
+   "tema": 19,
+   "of": null,
+   "q": "Les barres estabilitzadores són:",
+   "o": [
+    "Eixos metàl·lics flexibles que uneixen les suspensions de les rodes d'un mateix eix",
+    "Elements que uneixen l'eix davanter amb el posterior",
+    "Làmines metàl·liques superposades que suporten el pes",
+    "Amortidors de gas situats entre el xassís i la cabina"
+   ],
+   "a": 0,
+   "e": "Les barres estabilitzadores són eixos metàl·lics flexibles que uneixen les suspensions de les rodes d'un mateix eix i redueixen el balanceig.",
+   "p": "15-16"
+  },
+  {
+   "id": "t19-g038",
+   "tema": 19,
+   "of": null,
+   "q": "La caixa de transferència és el mecanisme que:",
+   "o": [
+    "Permet que les rodes d'un mateix eix girin a velocitats diferents quan el vehicle pren una corba",
+    "Connecta i desconnecta el motor de la resta de la transmissió",
+    "Mou elements auxiliars com la bomba d'aigua del camió",
+    "Reparteix el parell motor de la caixa de canvis cap als eixos davanter i posterior"
+   ],
+   "a": 3,
+   "e": "La caixa de transferència reparteix el parell motor cap als eixos davanter i posterior; tots els 4x4, permanents o opcionals, en disposen.",
+   "p": "16"
+  },
+  {
+   "id": "t19-g039",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, a més de la conducció fora d’asfalt, la reductora és especialment útil:",
+   "o": [
+    "En carreteres mullades per evitar l'aquaplaning quan es circula a velocitat elevada",
+    "Per circular a velocitat elevada per autopista",
+    "En marxa enrere a llargues distàncies o per moure's a baixa velocitat",
+    "Per reduir el consum en trajectes llargs per asfalt"
+   ],
+   "a": 2,
+   "e": "La reductora és útil fora d'asfalt, en marxa enrere a llargues distàncies o quan cal moure's a baixa velocitat sense canviar constantment de marxa.",
+   "p": "16"
+  },
+  {
+   "id": "t19-g040",
+   "tema": 19,
+   "of": null,
+   "q": "En un vehicle 4x4 opcional, per passar de 2H a 4H:",
+   "o": [
+    "Cal aturar-se completament i passar per punt mort",
+    "Es pot fer en marxa a menys de 40 km/h i en línia recta",
+    "Es pot fer a qualsevol velocitat si el volant és recte",
+    "Cal circular a menys de 5 km/h i amb la reductora"
+   ],
+   "a": 1,
+   "e": "En 4x4 opcional, de 2H a 4H es pot passar en marxa a menys de 40 km/h i en línia recta; de 4H a 4L cal aturar-se i passar per punt mort.",
+   "p": "16"
+  },
+  {
+   "id": "t19-g041",
+   "tema": 19,
+   "of": null,
+   "q": "Per passar de 4H a 4L o de 4L a 4H, el manual indica que cal:",
+   "o": [
+    "Circular a menys de 40 km/h en línia recta",
+    "Aturar-se completament i passar per punt mort",
+    "Circular a menys de 5 km/h en línia recta",
+    "Bloquejar abans el diferencial anterior"
+   ],
+   "a": 1,
+   "e": "Per passar de 4H a 4L o de 4L a 4H cal aturar-se completament i passar per punt mort.",
+   "p": "16"
+  },
+  {
+   "id": "t19-g042",
+   "tema": 19,
+   "of": null,
+   "q": "Quan una roda de l’eix motriu perd adherència en un vehicle amb diferencial que no es pot bloquejar:",
+   "o": [
+    "Tota la força es transmet a aquesta roda i el vehicle queda aturat",
+    "La força es reparteix automàticament a la roda que té adherència i el vehicle avança",
+    "El diferencial es bloqueja automàticament per seguretat",
+    "S'activa la reductora i el vehicle continua avançant"
+   ],
+   "a": 0,
+   "e": "En els diferencials que no es bloquegen, quan una roda perd adherència tota la força es transmet a aquesta roda i el vehicle queda aturat (cas dels turismes 4x2).",
+   "p": "17"
+  },
+  {
+   "id": "t19-g043",
+   "tema": 19,
+   "of": null,
+   "q": "Els vehicles pesants de la DGPEIS amb diferencials de bloqueig manual poden bloquejar:",
+   "o": [
+    "Fins a dos diferencials mitjançant un sistema hidràulic",
+    "Un únic diferencial central mitjançant un sistema elèctric",
+    "Fins a tres diferencials mitjançant un sistema pneumàtic",
+    "Fins a quatre diferencials mitjançant un sistema mecànic"
+   ],
+   "a": 2,
+   "e": "Els diferencials de bloqueig manual, habituals en vehicles pesants de la DGPEIS, poden bloquejar fins a tres diferencials mitjançant un sistema pneumàtic.",
+   "p": "17"
+  },
+  {
+   "id": "t19-g044",
+   "tema": 19,
+   "of": null,
+   "q": "Quin dels següents NO és un tipus de diferencial autoblocant esmentat al manual?",
+   "o": [
+    "Torsen",
+    "Haldex",
+    "Viscoacoblador",
+    "Intarder"
+   ],
+   "a": 3,
+   "e": "Els autoblocants citats són de cons de fricció, discos de fricció, viscoacoblador, Torsen o Haldex. L'intarder és un retardador de frenada.",
+   "p": "17"
+  },
+  {
+   "id": "t19-g045",
+   "tema": 19,
+   "of": null,
+   "q": "Quina és la seqüència correcta per bloquejar els diferencials segons el manual?",
+   "o": [
+    "Anterior, posterior i finalment central",
+    "Posterior, anterior i finalment central",
+    "Central, anterior i finalment posterior",
+    "Central (longitudinal), posterior i finalment anterior"
+   ],
+   "a": 3,
+   "e": "Primer es bloqueja el diferencial central (o longitudinal), després el posterior i finalment l'anterior.",
+   "p": "17"
+  },
+  {
+   "id": "t19-g046",
+   "tema": 19,
+   "of": null,
+   "q": "Fins a quina velocitat es pot bloquejar en moviment el diferencial central, segons el manual?",
+   "o": [
+    "Fins a 5 km/h i en línia recta",
+    "Fins a 20 km/h i en qualsevol trajectòria",
+    "Fins a 40 km/h i en línia recta",
+    "Fins a 50 km/h i en línia recta"
+   ],
+   "a": 2,
+   "e": "El central es pot bloquejar fins a 40 km/h i en línia recta; el posterior i l'anterior, fins a 5 km/h.",
+   "p": "18"
+  },
+  {
+   "id": "t19-g047",
+   "tema": 19,
+   "of": null,
+   "q": "Quin diferencial, un cop bloquejat, impedeix qualsevol gir del vehicle?",
+   "o": [
+    "El central",
+    "L'anterior",
+    "El posterior",
+    "El longitudinal"
+   ],
+   "a": 1,
+   "e": "L'anterior es pot bloquejar fins a 5 km/h i en línia recta, però impedeix qualsevol gir.",
+   "p": "18"
+  },
+  {
+   "id": "t19-g048",
+   "tema": 19,
+   "of": null,
+   "q": "L’angle màxim entre el terra i la part frontal del vehicle abans que el para-xocs toqui l’obstacle s’anomena:",
+   "o": [
+    "Angle d'atac",
+    "Angle de sortida",
+    "Angle ventral",
+    "Angle de bolcada"
+   ],
+   "a": 0,
+   "e": "L'angle d'atac (frontal) és l'angle màxim entre el terra i la part frontal abans que el para-xocs o altres elements toquin l'obstacle.",
+   "p": "18"
+  },
+  {
+   "id": "t19-g049",
+   "tema": 19,
+   "of": null,
+   "q": "L’angle que permet superar un obstacle central, com una cresta, sense que la part inferior del xassís toqui el terra és:",
+   "o": [
+    "L'angle d'atac",
+    "L'angle de sortida",
+    "L'angle ventral o de panxa",
+    "L'angle de deriva"
+   ],
+   "a": 2,
+   "e": "L'angle ventral o de panxa és l'angle màxim que permet superar un obstacle central sense que la part inferior del xassís toqui el terra.",
+   "p": "19"
+  },
+  {
+   "id": "t19-g050",
+   "tema": 19,
+   "of": null,
+   "q": "La presa de força d’un vehicle de bombers és un mecanisme que:",
+   "o": [
+    "Aprofita l'energia de la cadena cinemàtica per moure elements auxiliars",
+    "Reparteix el parell motor entre els eixos davanter i posterior",
+    "Augmenta la força del vehicle sacrificant velocitat",
+    "Evita que les rodes patinin en acceleracions fortes"
+   ],
+   "a": 0,
+   "e": "La presa de força aprofita l'energia de la cadena cinemàtica per moure elements auxiliars del camió, com la bomba d'aigua o els sistemes hidràulics.",
+   "p": "19"
+  },
+  {
+   "id": "t19-g051",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, les alertes de color vermell del quadre de comandament indiquen que:",
+   "o": [
+    "Cal continuar amb precaució i revisar-ho aviat",
+    "Cal aturar el vehicle immediatament",
+    "Cal revisar-ho a l'arribada al parc",
+    "Es tracta d'un avís informatiu sense risc"
+   ],
+   "a": 1,
+   "e": "Les alertes taronja indiquen continuar amb precaució i revisar aviat; les vermelles obliguen a aturar el vehicle immediatament.",
+   "p": "20"
+  },
+  {
+   "id": "t19-g052",
+   "tema": 19,
+   "of": null,
+   "q": "Respecte a les avaries, el manual estableix que el conductor:",
+   "o": [
+    "Ha de reparar-les in situ amb les eines del vehicle abans de continuar el servei",
+    "Només ha de comunicar-les en finalitzar el torn",
+    "No té cap responsabilitat en el manteniment preventiu",
+    "Ha de saber detectar-les, descriure-les i actuar de manera segura"
+   ],
+   "a": 3,
+   "e": "Un bon conductor no ha de solucionar l'avaria (tasca del taller), però sí detectar-la, descriure-la i actuar de manera segura; el manteniment preventiu és responsabilitat directa seva.",
+   "p": "20"
+  },
+  {
+   "id": "t19-g053",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, quin és el factor més important de la seguretat activa?",
+   "o": [
+    "El sistema ABS",
+    "El control d'estabilitat ESP",
+    "Els pneumàtics",
+    "La conducció del propi conductor"
+   ],
+   "a": 3,
+   "e": "Malgrat frens, pneumàtics, ABS, ESP, etc., el factor més important de seguretat continua sent la conducció del propi conductor.",
+   "p": "20"
+  },
+  {
+   "id": "t19-g054",
+   "tema": 19,
+   "of": null,
+   "q": "Des de quin any és obligatori l’ABS en tots els vehicles nous de la UE, segons el manual?",
+   "o": [
+    "2004",
+    "2006",
+    "2014",
+    "2018"
+   ],
+   "a": 0,
+   "e": "L'ABS és obligatori a tots els vehicles nous de la UE des del 2004 (ESP 2014, airbags 2006, eCall 2018).",
+   "p": "21"
+  },
+  {
+   "id": "t19-g055",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, el control d’estabilitat (ESP) és obligatori a la UE des de:",
+   "o": [
+    "2004",
+    "2014",
+    "2006",
+    "2018"
+   ],
+   "a": 1,
+   "e": "El control d'estabilitat (ESP, ESC, VDC, VSC...) és obligatori a la UE des del 2014.",
+   "p": "21"
+  },
+  {
+   "id": "t19-g056",
+   "tema": 19,
+   "of": null,
+   "q": "El control de tracció (ASR, TCS, TC):",
+   "o": [
+    "Evita que les rodes es bloquegin en frenades fortes",
+    "Corregeix la trajectòria si no coincideix amb el volant",
+    "Evita que les rodes patinin en acceleracions fortes",
+    "Avisa del canvi involuntari de carril"
+   ],
+   "a": 2,
+   "e": "El control de tracció evita que les rodes patinin en acceleracions fortes reduint parell, tallant injecció o frenant la roda que ha perdut adherència.",
+   "p": "21"
+  },
+  {
+   "id": "t19-g057",
+   "tema": 19,
+   "of": null,
+   "q": "Els vidres laminats, element de seguretat passiva, estan formats per:",
+   "o": [
+    "Una sola capa de vidre trempat que es trenca en trossos petits",
+    "Dues capes de vidre unides amb una làmina adhesiva",
+    "Tres capes de policarbonat unides per pressió",
+    "Dues capes de vidre separades per una cambra d'aire"
+   ],
+   "a": 1,
+   "e": "Els vidres laminats tenen dues capes de vidre unides amb una làmina adhesiva i, en cas d'impacte, es mantenen enganxats.",
+   "p": "21"
+  },
+  {
+   "id": "t19-g058",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, des de quin any són obligatoris els coixins de seguretat (airbags) als vehicles fabricats a la UE?",
+   "o": [
+    "2006",
+    "2004",
+    "2014",
+    "2018"
+   ],
+   "a": 0,
+   "e": "Des de 2006 els airbags són obligatoris als vehicles fabricats a la Unió Europea.",
+   "p": "22"
+  },
+  {
+   "id": "t19-g059",
+   "tema": 19,
+   "of": null,
+   "q": "Perquè el reposacaps sigui efectiu, el seu centre ha de quedar:",
+   "o": [
+    "A l'alçada del clatell i inclinat cap enrere",
+    "A l'alçada de la part superior del cap",
+    "A l'alçada de les orelles i en posició vertical",
+    "A l'alçada de les espatlles i inclinat endavant"
+   ],
+   "a": 2,
+   "e": "El centre del reposacaps ha de quedar a l'alçada de les orelles i en posició vertical.",
+   "p": "22"
+  },
+  {
+   "id": "t19-g060",
+   "tema": 19,
+   "of": null,
+   "q": "El sistema eCall, obligatori a Europa des de 2018:",
+   "o": [
+    "Activa els pretensors del cinturó i els coixins de seguretat en detectar una frenada brusca",
+    "Avisa el conductor del canvi involuntari de carril",
+    "Talla la injecció quan detecta pèrdua d'adherència",
+    "Envia automàticament una trucada al 112 amb la posició i dades del vehicle"
+   ],
+   "a": 3,
+   "e": "L'eCall és un sistema automàtic d'avís que, mitjançant GPS i targeta SIM, envia una trucada al 112 amb la posició exacta i dades del vehicle.",
+   "p": "22"
+  },
+  {
+   "id": "t19-g061",
+   "tema": 19,
+   "of": null,
+   "q": "El concepte de «cel·la de supervivència» fa referència a:",
+   "o": [
+    "Les zones de la carrosseria que es deformen per absorbir energia",
+    "El conjunt de coixins de seguretat de cortina i laterals",
+    "L'espai reservat a la dotació a la part posterior de la cabina del camió de bombers",
+    "La cabina de seguretat rígida que evita intrusions i conserva l'espai vital"
+   ],
+   "a": 3,
+   "e": "La carrosseria té zones d'absorció programada, però la cabina de seguretat es manté rígida per evitar intrusions: és la «cel·la de supervivència».",
+   "p": "22"
+  },
+  {
+   "id": "t19-g062",
+   "tema": 19,
+   "of": null,
+   "q": "Respecte a l’ús del cinturó de seguretat als vehicles de bombers, el manual remarca que:",
+   "o": [
+    "Molts dels accidents de trànsit a Bombers es produeixen en trajectes no urgents",
+    "Només és obligatori per al conductor i el cap de sortida",
+    "Es pot descordar en marxa per posar-se l'EPI",
+    "Només és obligatori en els trajectes urgents"
+   ],
+   "a": 0,
+   "e": "Tots els ocupants han de portar el cinturó durant tot el trajecte, sense excepció; molts accidents a Bombers es produeixen en trajectes no urgents.",
+   "p": "23"
+  },
+  {
+   "id": "t19-g063",
+   "tema": 19,
+   "of": null,
+   "q": "Qui valora si cal portar tot l’EPI abans del trajecte o si es pot completar un cop arribats al lloc d’intervenció?",
+   "o": [
+    "El conductor del vehicle",
+    "El cap de sortida",
+    "Cada bomber individualment",
+    "La sala de coordinació"
+   ],
+   "a": 1,
+   "e": "El cap de sortida és qui valora si cal portar tot l'EPI abans del trajecte o es pot completar en arribar.",
+   "p": "23"
+  },
+  {
+   "id": "t19-g064",
+   "tema": 19,
+   "of": null,
+   "q": "Quina limitació té el conductor quant a l’equipament durant la conducció?",
+   "o": [
+    "No pot portar el casc d'intervenció posat",
+    "No pot portar guants d'intervenció",
+    "No pot utilitzar taps ni protectors d'oïda que redueixin la seva capacitat auditiva",
+    "No pot portar la jaqueta d'intervenció cordada ni el casc posat mentre condueix"
+   ],
+   "a": 2,
+   "e": "El conductor no pot utilitzar taps ni protectors d'oïda que redueixin la seva capacitat auditiva, ja que ha de percebre els senyals i sorolls.",
+   "p": "23"
+  },
+  {
+   "id": "t19-g065",
+   "tema": 19,
+   "of": null,
+   "q": "Segons el manual, qui ha de definir prèviament l’itinerari més segur i ràpid, amb el suport de cartografia i fitxes FOER?",
+   "o": [
+    "Només la sala central de Bombers",
+    "El cap de parc i el cap de torn",
+    "El conductor i el cap de sortida",
+    "El conductor exclusivament"
+   ],
+   "a": 2,
+   "e": "El conductor i el cap de sortida han de definir prèviament l'itinerari més segur i ràpid amb eines operatives (cartografia, fitxes de risc FOER...).",
+   "p": "23"
+  },
+  {
+   "id": "t19-g066",
+   "tema": 19,
+   "of": null,
+   "q": "Quina posició de les mans al volant recomana el manual?",
+   "o": [
+    "Les «9 i les 3»",
+    "Les «10 i les 2»",
+    "Les «8 i les 4»",
+    "Les «12 i les 6»"
+   ],
+   "a": 0,
+   "e": "El conductor ha de mantenir les mans a les posicions de les «9 i les 3» del volant.",
+   "p": "24"
+  },
+  {
+   "id": "t19-g067",
+   "tema": 19,
+   "of": null,
+   "q": "En arribar al parc, el manual indica que cal garantir:",
+   "o": [
+    "Que el vehicle quedi amb el dipòsit d'aigua buit per reduir pes",
+    "Que els diferencials quedin bloquejats per a la propera sortida",
+    "Que el vehicle es deixi a la via pública per sortir més ràpid",
+    "Nivell suficient de combustible i d'AdBlue i, si escau, deixar endollats els vehicles de nova generació"
+   ],
+   "a": 3,
+   "e": "A l'arribada cal restaurar l'operativitat, garantir combustible i AdBlue suficients i deixar endollats els vehicles de nova generació.",
+   "p": "24"
+  }
+ ]
+}

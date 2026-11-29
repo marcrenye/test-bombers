@@ -1,0 +1,607 @@
+{
+ "tema": 22,
+ "titol": "Sistema de Comandament (SISCOM)",
+ "font": "Tema-22-MAN.COMD.001.pdf",
+ "preguntes": [
+  {
+   "id": "t22-g001",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, en quina dècada es va desenvolupar l'Incident Command System (ICS) als Estats Units?",
+   "o": [
+    "Dècada del 1960",
+    "Dècada del 1990",
+    "Dècada del 1980",
+    "Dècada del 1970"
+   ],
+   "a": 3,
+   "e": "L'ICS es va desenvolupar a la dècada del 1970 als EUA després d'una sèrie d'incendis catastròfics a la interfície urbana de Califòrnia.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g002",
+   "tema": 22,
+   "of": null,
+   "q": "D'acord amb el MAN.COMD.001, a què van atribuir els estudis els danys dels incendis de Califòrnia que van originar l'ICS?",
+   "o": [
+    "A la manca de recursos materials i humans",
+    "Al fracàs de les tàctiques d'extinció",
+    "A una gestió i coordinació inadequades",
+    "A la falta de formació dels bombers"
+   ],
+   "a": 2,
+   "e": "Els estudis van concloure que no es podien atribuir a la manca de recursos ni al fracàs de la tàctica, sinó a una gestió i coordinació inadequades.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g003",
+   "tema": 22,
+   "of": null,
+   "q": "Des de quin any està instaurat el SISCOM als Bombers de la Generalitat de Catalunya?",
+   "o": [
+    "2005",
+    "2008",
+    "2015",
+    "2010"
+   ],
+   "a": 3,
+   "e": "El SISCOM s'instaura a partir del 2010 com a adaptació de l'ICS. El 2015 és l'any en què l'instaura el cos de Bombers de l'Ajuntament de Barcelona (trampa).",
+   "p": "4"
+  },
+  {
+   "id": "t22-g004",
+   "tema": 22,
+   "of": null,
+   "q": "Com defineix el MAN.COMD.001 el SISCOM?",
+   "o": [
+    "Com el protocol de comunicacions per ràdio entre unitats i la Sala Central",
+    "Com el model organitzatiu dels recursos de resposta integrats en una estructura jeràrquica i comuna",
+    "Com el pla d'actuació que elabora el cap d'intervenció per a cada incident",
+    "Com el conjunt d'instal·lacions fixes i mòbils de suport al comandament i a la Sala Central de Bombers"
+   ],
+   "a": 1,
+   "e": "El SISCOM és el model organitzatiu dels recursos de resposta a una intervenció integrats en una estructura jeràrquica i comuna, que inclou personal, procediments, instal·lacions i equipaments.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g005",
+   "tema": 22,
+   "of": null,
+   "q": "D'acord amb el MAN.COMD.001, què es recomana quan no hi ha establerta una terminologia comuna amb altres agències?",
+   "o": [
+    "Utilitzar les sigles pròpies de Bombers per guanyar rapidesa",
+    "Fugir de l'ús de sigles i treballar amb un vocabulari senzill",
+    "Comunicar-se exclusivament a través de la Sala Central",
+    "Utilitzar la terminologia anglesa de l'ICS"
+   ],
+   "a": 1,
+   "e": "Si no està establerta una terminologia comuna, és important fugir de l'ús de les sigles i treballar amb un vocabulari senzill que defineixi bé els conceptes.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g006",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, a través de què es garanteixen les comunicacions integrades de la intervenció?",
+   "o": [
+    "D'un sistema de telecomunicacions, d'un pla de comunicacions i de criteris d'ús unificats i compartits",
+    "Només de la xarxa RESCAT i la Sala Central",
+    "D'un oficial d'enllaç amb cada agència present, que transmet les ordres del cap d'intervenció a la Sala Central",
+    "Del Centre de Comandament Unificat"
+   ],
+   "a": 0,
+   "e": "Les comunicacions es garanteixen a través d'un sistema de telecomunicacions, d'un pla de comunicacions i de criteris d'ús unificats i compartits.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g007",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, de la mateixa manera que cada incident requereix un Pla d'Acció, també necessita:",
+   "o": [
+    "Un pla d'autoprotecció",
+    "Un pla de comunicacions",
+    "Un pla logístic",
+    "Un pla d'evacuació"
+   ],
+   "a": 1,
+   "e": "El manual diu textualment que cada incident, a més d'un Pla d'Acció, necessita un Pla de comunicacions.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g008",
+   "tema": 22,
+   "of": null,
+   "q": "Quin és el principi essencial del SISCOM segons el MAN.COMD.001?",
+   "o": [
+    "La cadena de comandament",
+    "El comandament únic",
+    "El tram de control",
+    "La planificació per objectius"
+   ],
+   "a": 1,
+   "e": "El comandament únic és el principi essencial del SISCOM, ja que permet orientar tots els esforços cap a un objectiu comú.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g009",
+   "tema": 22,
+   "of": null,
+   "q": "Com es defineix el comandament únic al MAN.COMD.001?",
+   "o": [
+    "La direcció compartida entre les diferents agències que es reparteixen l'autoritat i la responsabilitat de planificar, dirigir i coordinar",
+    "La concentració en un únic comandament de la responsabilitat i autoritat per planificar, dirigir i coordinar una intervenció",
+    "La relació en què cada unitat reporta a un únic superior jeràrquic",
+    "El nombre de línies de supervisió que reporten a un comandament"
+   ],
+   "a": 1,
+   "e": "El comandament únic és la concentració en un únic comandament de la responsabilitat i autoritat per planificar, dirigir i coordinar. Les altres opcions descriuen el comandament unificat, la línia de comandament i el tram de control.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g010",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el text del Decret 276/2016 citat al MAN.COMD.001, qui és el cap d'intervenció?",
+   "o": [
+    "El bomber més antic present al lloc del sinistre",
+    "El màxim comandament de la guàrdia present al lloc del sinistre",
+    "El cap de la Sala Central de Bombers",
+    "El primer comandament que arriba al lloc del sinistre, sigui quina sigui la seva categoria"
+   ],
+   "a": 1,
+   "e": "Tots els serveis han de ser comandats per un cap d'intervenció, que serà el màxim comandament de la guàrdia present al lloc del sinistre.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g011",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, qui defineix el Pla d'Acció de la Intervenció (PAI) i estableix els objectius a assolir?",
+   "o": [
+    "El responsable de l'àrea de planificació",
+    "El responsable de l'àrea d'operacions",
+    "El cap d'intervenció",
+    "La Sala Central de Bombers"
+   ],
+   "a": 2,
+   "e": "A les intervencions cal identificar clarament el cap d'intervenció, que és qui defineix el PAI i estableix els objectius. Planificació el prepara i documenta, però el defineix el CI.",
+   "p": "5 i 7"
+  },
+  {
+   "id": "t22-g012",
+   "tema": 22,
+   "of": null,
+   "q": "Quina de les següents NO és una de les possibilitats que el MAN.COMD.001 atribueix al comandament únic?",
+   "o": [
+    "Compartir l'autoritat entre les diferents agències actuants",
+    "Establir la màxima responsabilitat en una única persona",
+    "Definir un únic Pla d'Acció per a tot l'operatiu",
+    "Establir un comandament directe i visible des de l'inici"
+   ],
+   "a": 0,
+   "e": "Compartir l'autoritat entre agències és propi del comandament unificat; les altres tres són les possibilitats que ofereix el comandament únic.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g013",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, què cal per garantir el comandament únic durant tota la intervenció?",
+   "o": [
+    "Que el cap d'intervenció no sigui mai rellevat",
+    "Que la Sala Central assumeixi temporalment el comandament durant cadascun dels relleus de guàrdia",
+    "Que hi hagi continuïtat de la figura del cap d'intervenció sense buits de comandament",
+    "Que cada agència mantingui el seu propi cap d'intervenció"
+   ],
+   "a": 2,
+   "e": "Cal continuïtat de la figura del cap d'intervenció sense generar buits de comandament; quan hi ha relleu, s'ha de traspassar tota la informació rellevant.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g014",
+   "tema": 22,
+   "of": null,
+   "q": "Quin document estableix el relleu dels nivells de comandament en l'àmbit operatiu, segons el MAN.COMD.001?",
+   "o": [
+    "La GUI.ORGO.001",
+    "La INT.COMD.000",
+    "El MAN.COMD.002",
+    "El MAN.SUPT.001"
+   ],
+   "a": 1,
+   "e": "La INT.COMD.000 estableix el relleu dels nivells de comandament i la GUI.ORGO.001 en defineix les pautes per als Bombers de la Generalitat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g015",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quan s'aplica el comandament integrat?",
+   "o": [
+    "Quan es fa un relleu del comandament entre dues guàrdies",
+    "Quan hi ha afectació important de territoris limítrofs i cal compartir entre les agències la responsabilitat i les decisions estratègiques",
+    "Quan el cap d'intervenció delega totes les funcions en l'àrea d'operacions",
+    "Quan diferents agències operen conjuntament en un mateix incident, sota la direcció del comandament que té assignada la responsabilitat"
+   ],
+   "a": 3,
+   "e": "El comandament integrat s'aplica quan diferents agències operen conjuntament en un mateix incident sota la direcció del comandament que té assignada la responsabilitat. Els territoris limítrofs corresponen al comandament unificat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g016",
+   "tema": 22,
+   "of": null,
+   "q": "Quan s'estableix un comandament integrat, des d'on gestionen la resposta els comandaments de les diferents agències?",
+   "o": [
+    "Des del Centre de Comandament Unificat",
+    "Des de la Sala Central de Bombers",
+    "Des del Centre de Comandament Avançat",
+    "Des del CECAT"
+   ],
+   "a": 2,
+   "e": "En el comandament integrat, els comandaments de les agències gestionen la resposta des d'un únic lloc, el Centre de Comandament Avançat. El Centre de Comandament Unificat és propi del comandament unificat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g017",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, en quins casos es pot instaurar el comandament unificat?",
+   "o": [
+    "En qualsevol incident en què hi participin dues dotacions",
+    "Quan el cap d'intervenció és rellevat per un comandament superior que arriba al lloc i cal compartir amb ell la responsabilitat de la intervenció",
+    "En grans emergències amb afectació important de territoris limítrofs en què calgui compartir la responsabilitat i les decisions estratègiques",
+    "Quan l'incident és de baixa complexitat (SISCOM 1)"
+   ],
+   "a": 2,
+   "e": "El comandament unificat s'instaura en grans emergències amb afectació important de territoris limítrofs en què cal compartir responsabilitat i decisions estratègiques entre agències.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g018",
+   "tema": 22,
+   "of": null,
+   "q": "Quin principi del SISCOM assegura que cada comandament dirigeix únicament els equips, maniobres, grup, sector o zona a càrrec seu?",
+   "o": [
+    "El principi de la línia de comandament",
+    "El principi de la cadena de comandament",
+    "El principi del tram de control",
+    "El principi d'estructura modular"
+   ],
+   "a": 1,
+   "e": "La cadena de comandament crea una línia ordenada d'autoritat i assegura que cada comandament dirigeix únicament el que té a càrrec seu. La línia de comandament estableix que cada unitat respon davant d'un únic comandament.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g019",
+   "tema": 22,
+   "of": null,
+   "q": "Quin principi estableix que cada equip, maniobra, grup, sector o zona respon davant d'un únic comandament, de qui rep les ordres i a qui informa?",
+   "o": [
+    "La cadena de comandament",
+    "El comandament integrat",
+    "La línia de comandament",
+    "La planificació per objectius"
+   ],
+   "a": 2,
+   "e": "El principi de la línia de comandament estableix que cada unitat respon davant d'un únic comandament i crea una dependència jeràrquica entre nivells.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g020",
+   "tema": 22,
+   "of": null,
+   "q": "Com es coneix el concepte que resulta de combinar els principis de cadena i línia de comandament?",
+   "o": [
+    "Concepte «1+1»",
+    "Concepte «360º»",
+    "Concepte «3-5»",
+    "Concepte «+1/-1»"
+   ],
+   "a": 3,
+   "e": "Cadena i línia de comandament aclareixen les relacions de subordinació i les línies de comunicació; és el concepte «+1/-1».",
+   "p": "7"
+  },
+  {
+   "id": "t22-g021",
+   "tema": 22,
+   "of": null,
+   "q": "Quina de les afirmacions següents sobre la cadena de comandament és correcta segons el MAN.COMD.001?",
+   "o": [
+    "Impedeix que el personal es comuniqui directament entre si",
+    "Només permet comunicacions a través del cap d'intervenció",
+    "Obliga totes les unitats a reportar directament al cap d'intervenció, sense passar pels comandaments intermedis",
+    "NO ha d'impedir que el personal es comuniqui directament per demanar o compartir informació"
+   ],
+   "a": 3,
+   "e": "El manual remarca que la cadena de comandament NO ha d'impedir que el personal es pugui comunicar directament per demanar o compartir informació.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g022",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, què és el Pla d'Acció de la Intervenció (PAI)?",
+   "o": [
+    "El pla d'emergència municipal que s'activa en un incident",
+    "El document on la Sala Central registra els recursos mobilitzats",
+    "El pla que elabora el cap d'intervenció per resoldre l'incident, totalment o parcialment, assumint el mínim risc possible",
+    "El pla que elabora l'àrea de logística per proveir els recursos necessaris per resoldre l'incident assumint el mínim risc possible"
+   ],
+   "a": 2,
+   "e": "El PAI és el pla que elabora el CI per resoldre l'incident, en la seva totalitat o parcialment, assumint el mínim risc possible.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g023",
+   "tema": 22,
+   "of": null,
+   "q": "En quin document estan definits el PAI i el procés de planificació?",
+   "o": [
+    "MAN.COMD.001",
+    "MAN.COMD.002",
+    "MAN.COMD.003",
+    "MAN.SUPT.001"
+   ],
+   "a": 2,
+   "e": "El PAI i el procés de planificació estan definits al MAN.COMD.003. El MAN.COMD.002 defineix posicions i estructura i el MAN.SUPT.001 les instal·lacions.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g024",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el principi de planificació per objectius, què ha de fer el comandament quan ja no pot exercir un control immediat sobre totes les accions de la seva àrea?",
+   "o": [
+    "Demanar el relleu del comandament",
+    "Transferir la intervenció al comandament unificat",
+    "Ampliar el tram de control per sobre de cinc línies de supervisió per mantenir el control directe de totes les accions",
+    "Iniciar la delegació d'autoritat als comandaments subordinats a partir de l'assignació d'objectius"
+   ],
+   "a": 3,
+   "e": "Quan el comandament no pot controlar directament totes les accions, ha d'iniciar la delegació d'autoritat als subordinats mitjançant l'assignació d'objectius.",
+   "p": "8"
+  },
+  {
+   "id": "t22-g025",
+   "tema": 22,
+   "of": null,
+   "q": "Quina de les afirmacions següents sobre l'estructura modular i escalable del SISCOM NO és correcta?",
+   "o": [
+    "El cap d'intervenció determina l'estructura a desplegar",
+    "Un mateix comandament no pot assumir mai més d'una funció",
+    "S'expandeix i es contrau segons l'evolució de l'incident",
+    "Només es despleguen les posicions necessàries"
+   ],
+   "a": 1,
+   "e": "El manual diu que cada funció ha de tenir un responsable i que un mateix comandament pot assumir diferents funcions; a més, el CI assumeix les funcions no desplegades.",
+   "p": "8"
+  },
+  {
+   "id": "t22-g026",
+   "tema": 22,
+   "of": null,
+   "q": "Com defineix el MAN.COMD.001 el tram de control?",
+   "o": [
+    "El nombre de línies de comunicació i supervisió que reporten a cada persona amb responsabilitat de gestió",
+    "La distància màxima que hi pot haver entre el lloc de comandament avançat i les unitats d'intervenció que hi reporten",
+    "El temps màxim que un comandament pot mantenir el control abans del relleu",
+    "El nombre d'agències que treballen sota un mateix comandament"
+   ],
+   "a": 0,
+   "e": "El tram de control és el nombre de línies de comunicació i supervisió que reporten a cadascuna de les persones amb responsabilitat de gestió en una emergència.",
+   "p": "8"
+  },
+  {
+   "id": "t22-g027",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, entre quantes línies de comunicació directes es manté el tram de control a la majoria dels casos?",
+   "o": [
+    "Entre tres i cinc",
+    "Entre dues i quatre",
+    "Entre cinc i set",
+    "Entre quatre i vuit"
+   ],
+   "a": 0,
+   "e": "A la majoria dels casos, el tram de control es manté entre tres i cinc línies de comunicació directes.",
+   "p": "9"
+  },
+  {
+   "id": "t22-g028",
+   "tema": 22,
+   "of": null,
+   "q": "En un incident d'evolució ràpida o complex, amb alta càrrega de treball, què cal fer amb el tram de control?",
+   "o": [
+    "Ampliar-lo per abastar més unitats",
+    "Delegar-lo a la Sala Central",
+    "Mantenir-lo sempre en cinc línies",
+    "Reduir-lo al mínim"
+   ],
+   "a": 3,
+   "e": "En incidents d'evolució ràpida o complexos cal reduir el tram de control al mínim; en situacions estables es pot ampliar.",
+   "p": "9"
+  },
+  {
+   "id": "t22-g029",
+   "tema": 22,
+   "of": null,
+   "q": "En quin document estan definides les posicions i l'estructura del SISCOM?",
+   "o": [
+    "GUI.ORGO.001",
+    "MAN.COMD.003",
+    "INT.COMD.000",
+    "MAN.COMD.002"
+   ],
+   "a": 3,
+   "e": "Les posicions i l'estructura del SISCOM estan definides a la MAN.COMD.002.",
+   "p": "9"
+  },
+  {
+   "id": "t22-g030",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina àrea funcional de l'ICS NO s'ha implementat a Bombers de la Generalitat?",
+   "o": [
+    "Logística",
+    "Planificació",
+    "Finances i administració",
+    "Operacions"
+   ],
+   "a": 2,
+   "e": "El SISCOM organitza les funcions en quatre àrees principals; la cinquena àrea de l'ICS, finances i administració, no s'ha implementat a Bombers.",
+   "p": "9"
+  },
+  {
+   "id": "t22-g031",
+   "tema": 22,
+   "of": null,
+   "q": "Quina àrea funcional del SISCOM és la responsable d'executar el PAI?",
+   "o": [
+    "Comandament",
+    "Operacions",
+    "Planificació",
+    "Suport"
+   ],
+   "a": 1,
+   "e": "Operacions dirigeix i supervisa les operacions per establir el control de la situació i és qui executa el PAI. Planificació el prepara i documenta.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g032",
+   "tema": 22,
+   "of": null,
+   "q": "Quina àrea funcional del SISCOM prepara i documenta el PAI i els mapes?",
+   "o": [
+    "Planificació",
+    "Operacions",
+    "Logística",
+    "Comandament"
+   ],
+   "a": 0,
+   "e": "Planificació recopila, avalua i difon la informació operativa, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g033",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina àrea funcional engloba la planificació i la logística?",
+   "o": [
+    "Operacions",
+    "Comandament",
+    "Suport",
+    "Coordinació"
+   ],
+   "a": 2,
+   "e": "L'àrea de Suport assumeix l'anàlisi i el suport tècnic o logístic i engloba la planificació i la logística.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g034",
+   "tema": 22,
+   "of": null,
+   "q": "A quina àrea funcional del SISCOM correspon proporcionar instal·lacions, avituallament, transport, combustible i infraestructura de comunicacions?",
+   "o": [
+    "Logística",
+    "Planificació",
+    "Operacions",
+    "Comandament"
+   ],
+   "a": 0,
+   "e": "Logística dona resposta a les necessitats vinculades a l'incident: instal·lacions, avituallament, transport, subministraments, combustible, manteniment d'equips i comunicacions.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g035",
+   "tema": 22,
+   "of": null,
+   "q": "En incidents quotidians de poca complexitat (SISCOM 1), segons el MAN.COMD.001:",
+   "o": [
+    "Cal nomenar un responsable per a cada àrea funcional",
+    "Cal desplegar com a mínim les àrees d'operacions i logística",
+    "Les funcions les assumeix la Sala Central",
+    "Totes les funcions poden ser assumides per una sola persona, el cap d'intervenció"
+   ],
+   "a": 3,
+   "e": "En incidents de poca complexitat (SISCOM 1), totes les funcions poden ser assumides per una sola persona, el cap d'intervenció.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g036",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina és l'entitat més bàsica de l'organització dels recursos de la intervenció?",
+   "o": [
+    "El grup",
+    "La maniobra",
+    "El sector",
+    "L'equip"
+   ],
+   "a": 3,
+   "e": "L'equip és l'entitat més bàsica i es refereix a un sol recurs (un binomi, un vehicle...).",
+   "p": "11"
+  },
+  {
+   "id": "t22-g037",
+   "tema": 22,
+   "of": null,
+   "q": "Quina entitat organitzativa del SISCOM inclou diversos sectors?",
+   "o": [
+    "La zona",
+    "El grup",
+    "L'àrea funcional",
+    "La maniobra"
+   ],
+   "a": 0,
+   "e": "La zona s'utilitza per gestionar operacions dins d'una àrea funcional més àmplia i inclou diversos sectors.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g038",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina és l'entitat més alta dins l'estructura del SISCOM?",
+   "o": [
+    "El Comandament de la Intervenció",
+    "La zona",
+    "L'àrea funcional d'operacions",
+    "El sector"
+   ],
+   "a": 0,
+   "e": "El Comandament de la Intervenció és l'entitat més alta i és responsable de les decisions estratègiques i la gestió global de l'emergència.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g039",
+   "tema": 22,
+   "of": null,
+   "q": "Quina d'aquestes és un exemple d'instal·lació mòbil del SISCOM segons el MAN.COMD.001?",
+   "o": [
+    "Les unitats de comandament",
+    "Els parcs de bombers",
+    "Les sales de control",
+    "La Sala Central de Bombers"
+   ],
+   "a": 0,
+   "e": "Les instal·lacions mòbils són unitats de comandament, àrees de treball...; sales de control i parcs són instal·lacions fixes.",
+   "p": "12"
+  },
+  {
+   "id": "t22-g040",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, a petició de qui es despleguen sobre el terreny les instal·lacions de suport al comandament?",
+   "o": [
+    "Del cap d'intervenció",
+    "De la Sala Central de Bombers",
+    "Del responsable de logística",
+    "Del cap de la Regió d'Emergències"
+   ],
+   "a": 0,
+   "e": "Les instal·lacions de suport al comandament es despleguen sobre el terreny a petició del cap d'intervenció.",
+   "p": "12"
+  }
+ ]
+}

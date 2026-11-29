@@ -1,0 +1,2155 @@
+{
+ "tema": 9,
+ "titol": "Física",
+ "font": "Tema-09-MAN.GRAL.003.pdf",
+ "preguntes": [
+  {
+   "id": "t09-g001",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el Manual operatiu bàsic de Física, quantes unitats fonamentals té el Sistema Internacional (SI)?",
+   "o": [
+    "7",
+    "5",
+    "3",
+    "10"
+   ],
+   "a": 0,
+   "e": "El SI té 7 unitats fonamentals: metre, quilogram, segon, kelvin, ampere, mol i candela.",
+   "p": "5"
+  },
+  {
+   "id": "t09-g002",
+   "tema": 9,
+   "of": null,
+   "q": "Quines són les tres magnituds fonamentals de la mecànica clàssica?",
+   "o": [
+    "Longitud, força i temps",
+    "Massa, velocitat i temps",
+    "Força, massa i acceleració",
+    "Longitud, massa i temps"
+   ],
+   "a": 3,
+   "e": "De les 7 fonamentals del SI, les 3 primeres (longitud, massa i temps) són les fonamentals de la mecànica clàssica. La força és derivada.",
+   "p": "5-6"
+  },
+  {
+   "id": "t09-g003",
+   "tema": 9,
+   "of": null,
+   "q": "Quina és la unitat del SI de la quantitat de substància?",
+   "o": [
+    "El quilogram",
+    "La candela",
+    "El mol",
+    "El kelvin"
+   ],
+   "a": 2,
+   "e": "Quantitat de substància: mol (mol). La candela és la intensitat lluminosa i el kelvin la temperatura.",
+   "p": "5"
+  },
+  {
+   "id": "t09-g004",
+   "tema": 9,
+   "of": null,
+   "q": "Segons la convenció del SI, com s'escriu el símbol de la unitat que deu el seu nom a un personatge històric?",
+   "o": [
+    "Amb minúscula, igual que el nom de la unitat",
+    "Amb majúscula, però el nom de la unitat en minúscula",
+    "Amb majúscula, igual que el nom de la unitat",
+    "Amb minúscula, però el nom de la unitat en majúscula"
+   ],
+   "a": 1,
+   "e": "El nom de la unitat sempre s'escriu en minúscula (newton, joule) i el símbol en majúscula si ve d'un personatge (N, J).",
+   "p": "6"
+  },
+  {
+   "id": "t09-g005",
+   "tema": 9,
+   "of": null,
+   "q": "Segons la taula d'equivalències del manual, a quants watts equival 1 CV?",
+   "o": [
+    "1.000 W",
+    "735,5 W",
+    "746 W",
+    "9,8 W"
+   ],
+   "a": 1,
+   "e": "1 CV (cavall de vapor) = 735,5 W.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g006",
+   "tema": 9,
+   "of": null,
+   "q": "A quants pascals equival 1 bar?",
+   "o": [
+    "100.000 Pa",
+    "10.000 Pa",
+    "1.000 Pa",
+    "1.000.000 Pa"
+   ],
+   "a": 0,
+   "e": "1 bar = 100.000 Pa. A la pràctica, 1 bar ≈ 1 kg/cm² ≈ 10 mca.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g007",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, a quants metres de columna d'aigua (mca) equival exactament 1 bar?",
+   "o": [
+    "1,02 mca",
+    "9,8 mca",
+    "100 mca",
+    "10,2 mca"
+   ],
+   "a": 3,
+   "e": "10,2 mca = 1 bar i 1,02 kg/cm² = 1 bar; a la pràctica s'aproxima a 10 mca.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g008",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina equivalència aproximada es fa a la pràctica amb el quilogram de força?",
+   "o": [
+    "1 kgf ≈ 1 N",
+    "1 kgf ≈ 100 N",
+    "1 kgf ≈ 10 N",
+    "1 kgf ≈ 0,1 N"
+   ],
+   "a": 2,
+   "e": "1 kgf = 9,8 N, i a la pràctica es fa l'equivalència aproximada 1 kgf ≈ 10 N (≈ 1 daN).",
+   "p": "7-8"
+  },
+  {
+   "id": "t09-g009",
+   "tema": 9,
+   "of": null,
+   "q": "Segons la taula d'equivalències, a quants graus sexagesimals equival 1 radiant?",
+   "o": [
+    "90º",
+    "3,14º",
+    "57,3º",
+    "180º"
+   ],
+   "a": 2,
+   "e": "1 rad = 57,3º.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g010",
+   "tema": 9,
+   "of": null,
+   "q": "Una temperatura de 25 ºC expressada en kelvin és:",
+   "o": [
+    "248 K",
+    "298 K",
+    "273 K",
+    "25 K"
+   ],
+   "a": 1,
+   "e": "T(K) = T(ºC) + 273, per tant 25 + 273 = 298 K.",
+   "p": "6"
+  },
+  {
+   "id": "t09-g011",
+   "tema": 9,
+   "of": null,
+   "q": "A quants metres quadrats equival una hectàrea?",
+   "o": [
+    "10.000 m²",
+    "1.000 m²",
+    "100 m²",
+    "100.000 m²"
+   ],
+   "a": 0,
+   "e": "1 Ha = 10.000 m².",
+   "p": "6"
+  },
+  {
+   "id": "t09-g012",
+   "tema": 9,
+   "of": null,
+   "q": "Quin factor de multiplicació indica el prefix 'micro' (μ)?",
+   "o": [
+    "0,001 (10⁻³)",
+    "0,000000001 (10⁻⁹)",
+    "1.000.000 (10⁶)",
+    "0,000001 (10⁻⁶)"
+   ],
+   "a": 3,
+   "e": "Micro = 10⁻⁶; mili = 10⁻³; nano = 10⁻⁹; mega = 10⁶.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g013",
+   "tema": 9,
+   "of": null,
+   "q": "Quina velocitat en m/s correspon a 108 km/h?",
+   "o": [
+    "36 m/s",
+    "10,8 m/s",
+    "300 m/s",
+    "30 m/s"
+   ],
+   "a": 3,
+   "e": "1 m/s = 3,6 km/h, per tant 108 / 3,6 = 30 m/s.",
+   "p": "6"
+  },
+  {
+   "id": "t09-g014",
+   "tema": 9,
+   "of": null,
+   "q": "Quina de les magnituds següents és vectorial?",
+   "o": [
+    "La massa",
+    "La temperatura",
+    "La velocitat",
+    "El volum"
+   ],
+   "a": 2,
+   "e": "La velocitat té mòdul, direcció i sentit (vectorial). Massa, temperatura i volum es defineixen només amb un número i la unitat (escalars).",
+   "p": "9"
+  },
+  {
+   "id": "t09-g015",
+   "tema": 9,
+   "of": null,
+   "q": "En la representació gràfica d'un vector, què representa la longitud de la fletxa?",
+   "o": [
+    "La direcció",
+    "El mòdul",
+    "El sentit",
+    "El punt d'aplicació"
+   ],
+   "a": 1,
+   "e": "La longitud de la fletxa representa el mòdul; la línia, la direcció; la punta, el sentit, i l'origen, el punt d'aplicació.",
+   "p": "9"
+  },
+  {
+   "id": "t09-g016",
+   "tema": 9,
+   "of": null,
+   "q": "Quin efecte produeix un parell de forces sobre un objecte?",
+   "o": [
+    "Un efecte de rotació, però no de translació",
+    "Un efecte de translació, però no de rotació",
+    "Un efecte de translació i de rotació alhora",
+    "Cap efecte, perquè les forces s'anul·len"
+   ],
+   "a": 0,
+   "e": "Un parell són dues forces iguals en mòdul i direcció i de sentit contrari en punts diferents: produeixen rotació però no translació.",
+   "p": "10"
+  },
+  {
+   "id": "t09-g017",
+   "tema": 9,
+   "of": null,
+   "q": "En quina unitat es mesura el moment d'una força o parell?",
+   "o": [
+    "Newton-metre (Nm)",
+    "Joule per segon (J/s)",
+    "Newton per metre (N/m)",
+    "Quilogram-metre (kg·m)"
+   ],
+   "a": 0,
+   "e": "El parell o moment de força es mesura en newton-metre (Nm) i es representa amb M o T (torque).",
+   "p": "10"
+  },
+  {
+   "id": "t09-g018",
+   "tema": 9,
+   "of": null,
+   "q": "Per arribar a una finestra a 8 m d'alçada amb la base de l'escala a 6 m de la paret, quina longitud mínima ha de tenir l'escala?",
+   "o": [
+    "14 m",
+    "12 m",
+    "9 m",
+    "10 m"
+   ],
+   "a": 3,
+   "e": "Pel teorema de Pitàgores: l² = 8² + 6² = 64 + 36 = 100, l = 10 m.",
+   "p": "12-13"
+  },
+  {
+   "id": "t09-g019",
+   "tema": 9,
+   "of": null,
+   "q": "Per a què serveix la regla del 3-4-5?",
+   "o": [
+    "Per calcular l'àrea d'un triangle",
+    "Per convertir graus en radiants",
+    "Per construir o verificar un angle recte",
+    "Per calcular l'avantatge mecànic d'un polispast"
+   ],
+   "a": 2,
+   "e": "Si un triangle té costats en proporció 3-4-5 (o múltiples), l'angle oposat a la hipotenusa és exactament de 90º.",
+   "p": "13"
+  },
+  {
+   "id": "t09-g020",
+   "tema": 9,
+   "of": null,
+   "q": "Una autoescala amb el braç de 30 m forma un angle de 30º amb el terra. A quina alçada arriba?",
+   "o": [
+    "26 m",
+    "15 m",
+    "21 m",
+    "30 m"
+   ],
+   "a": 1,
+   "e": "Alçada = 30 · sin(30º) = 30 · 0,5 = 15 m. Amb 60º serien uns 26 m.",
+   "p": "13-14"
+  },
+  {
+   "id": "t09-g021",
+   "tema": 9,
+   "of": null,
+   "q": "Quin és el valor de la tangent de 45º?",
+   "o": [
+    "0,5",
+    "1",
+    "0,7",
+    "1,7"
+   ],
+   "a": 1,
+   "e": "tg 45º = 1. sin 30º = 0,5; sin/cos 45º ≈ 0,7; tg 60º ≈ 1,7.",
+   "p": "13"
+  },
+  {
+   "id": "t09-g022",
+   "tema": 9,
+   "of": null,
+   "q": "Quina branca de la mecànica estudia el moviment d'un cos sense tenir en compte les forces que el provoquen?",
+   "o": [
+    "La cinemàtica",
+    "La dinàmica",
+    "L'estàtica",
+    "La termodinàmica"
+   ],
+   "a": 0,
+   "e": "La cinemàtica descriu com es mou un cos sense considerar les causes. La dinàmica estudia les forces que el causen.",
+   "p": "14"
+  },
+  {
+   "id": "t09-g023",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle recorre 100 km a velocitat constant de 80 km/h. Quant de temps triga?",
+   "o": [
+    "1 h 25 min",
+    "1 h 08 min",
+    "1 h 20 min",
+    "1 h 15 min"
+   ],
+   "a": 3,
+   "e": "MRU: t = d/v = 100/80 = 1,25 h = 1 h 15 min.",
+   "p": "15"
+  },
+  {
+   "id": "t09-g024",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle que circula a 36 km/h frena amb una desacceleració constant de 5 m/s². Quina distància recorre fins aturar-se?",
+   "o": [
+    "20 m",
+    "5 m",
+    "10 m",
+    "40 m"
+   ],
+   "a": 2,
+   "e": "vi = 10 m/s; d = (vf² − vi²)/(2a) = (0 − 100)/(−10) = 10 m (triga 2 s).",
+   "p": "16"
+  },
+  {
+   "id": "t09-g025",
+   "tema": 9,
+   "of": null,
+   "q": "Un objecte cau lliurement des de 45 m d'alçada. Amb quina velocitat arriba a terra (g = 10 m/s²)?",
+   "o": [
+    "45 m/s",
+    "90 m/s",
+    "30 m/s",
+    "21 m/s"
+   ],
+   "a": 2,
+   "e": "vf² = 2·g·d = 2·10·45 = 900, vf = 30 m/s.",
+   "p": "16-17"
+  },
+  {
+   "id": "t09-g026",
+   "tema": 9,
+   "of": null,
+   "q": "En un moviment uniformement accelerat que parteix de 10 m/s i arriba a 30 m/s, quina és la velocitat mitjana?",
+   "o": [
+    "40 m/s",
+    "20 m/s",
+    "15 m/s",
+    "10 m/s"
+   ],
+   "a": 1,
+   "e": "vm = (vi + vf)/2 = (10 + 30)/2 = 20 m/s.",
+   "p": "17"
+  },
+  {
+   "id": "t09-g027",
+   "tema": 9,
+   "of": null,
+   "q": "Cap on apunta sempre l'acceleració centrípeta en un moviment circular?",
+   "o": [
+    "Cap al centre de la circumferència",
+    "Cap a l'exterior de la corba",
+    "En la direcció tangent a la trajectòria",
+    "En el sentit del moviment"
+   ],
+   "a": 0,
+   "e": "L'acceleració centrípeta sempre apunta cap al centre i és la responsable del canvi de direcció. La 'força centrífuga' és la reacció que percebem.",
+   "p": "18"
+  },
+  {
+   "id": "t09-g028",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força actua com a força centrípeta quan un vehicle agafa una corba?",
+   "o": [
+    "La força centrífuga del vehicle",
+    "El pes del vehicle",
+    "La resistència aerodinàmica",
+    "El fregament dels pneumàtics amb l'asfalt"
+   ],
+   "a": 3,
+   "e": "Segons el manual, en un vehicle que agafa una corba la força centrípeta és el fregament dels pneumàtics amb l'asfalt.",
+   "p": "18"
+  },
+  {
+   "id": "t09-g029",
+   "tema": 9,
+   "of": null,
+   "q": "Quan un vehicle de bombers frena de cop, les eines mal subjectades continuen endavant. Quina llei de Newton ho explica?",
+   "o": [
+    "La llei fonamental de la dinàmica",
+    "La llei d'acció-reacció",
+    "La llei de conservació de l'energia",
+    "La llei d'inèrcia"
+   ],
+   "a": 3,
+   "e": "Primera llei (inèrcia): un cos en moviment continua en MRU si no hi actua una força externa.",
+   "p": "18"
+  },
+  {
+   "id": "t09-g030",
+   "tema": 9,
+   "of": null,
+   "q": "En quina unitat del SI s'expressa la quantitat de moviment?",
+   "o": [
+    "kg·m/s²",
+    "N·m",
+    "kg·m/s",
+    "J/s"
+   ],
+   "a": 2,
+   "e": "p = m·v, en kg·m/s. És una magnitud vectorial amb la direcció i el sentit de la velocitat.",
+   "p": "19"
+  },
+  {
+   "id": "t09-g031",
+   "tema": 9,
+   "of": null,
+   "q": "Un camió de 8.000 kg a 10 m/s xoca frontalment amb un cotxe de 2.000 kg a 10 m/s en sentit contrari i queden enganxats. Amb quina velocitat es mouen junts (sense forces externes)?",
+   "o": [
+    "10 m/s en el sentit del camió",
+    "6 m/s en el sentit del camió",
+    "8 m/s en el sentit del camió",
+    "6 m/s en el sentit del cotxe"
+   ],
+   "a": 1,
+   "e": "Conservació de p: 8.000·10 − 2.000·10 = 60.000 kg·m/s; vf = 60.000/10.000 = 6 m/s en el sentit del camió.",
+   "p": "19-21"
+  },
+  {
+   "id": "t09-g032",
+   "tema": 9,
+   "of": null,
+   "q": "Quines dues condicions ha de complir un cos perquè estigui en equilibri?",
+   "o": [
+    "Suma de forces nul·la i suma de moments nul·la",
+    "Velocitat constant i acceleració constant",
+    "Suma de forces nul·la i energia cinètica constant",
+    "Moment resultant màxim i força resultant nul·la"
+   ],
+   "a": 0,
+   "e": "L'estàtica exigeix equilibri de forces (resultant nul·la) i equilibri de moments (moment resultant nul).",
+   "p": "21"
+  },
+  {
+   "id": "t09-g033",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes condicions NO garanteix que l'autoescala no bolqui?",
+   "o": [
+    "Que els estabilitzadors del costat contrari a la cistella es descarreguin completament",
+    "Que la vertical del centre de masses caigui dins la base de recolzament",
+    "Que el moment de bolcada no superi el moment d'antibolcada",
+    "Que el terra sigui capaç de suportar la reacció dels estabilitzadors"
+   ],
+   "a": 0,
+   "e": "L'autoescala no bolca mentre els estabilitzadors del costat contrari NO es descarreguin completament (R1 = 0 és el límit), a més de les altres tres condicions.",
+   "p": "22"
+  },
+  {
+   "id": "t09-g034",
+   "tema": 9,
+   "of": null,
+   "q": "Un cotxe es remolca amb una eslinga que forma 60º amb la direcció del moviment i té una tensió de 2.000 N. Quin treball es fa en desplaçar-lo 10 m?",
+   "o": [
+    "20.000 J",
+    "17.320 J",
+    "5.000 J",
+    "10.000 J"
+   ],
+   "a": 3,
+   "e": "Només treballa la component en la direcció del moviment: 2.000 · cos 60º = 1.000 N; W = 1.000 · 10 = 10.000 J.",
+   "p": "23"
+  },
+  {
+   "id": "t09-g035",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quan és negatiu el treball fet per una força?",
+   "o": [
+    "Quan la força és perpendicular al desplaçament",
+    "Quan no hi ha desplaçament",
+    "Quan el sentit de la força és contrari al del moviment",
+    "Quan la força és constant"
+   ],
+   "a": 2,
+   "e": "Si la força té sentit contrari al moviment el treball és negatiu (es treu energia, p. ex. en frenar). Si és perpendicular o no hi ha desplaçament, el treball és nul.",
+   "p": "23"
+  },
+  {
+   "id": "t09-g036",
+   "tema": 9,
+   "of": null,
+   "q": "De què depèn el moment d'inèrcia d'un cos?",
+   "o": [
+    "Només de la velocitat angular del cos",
+    "De la massa i, sobretot, de la seva distribució respecte a l'eix de gir",
+    "De la velocitat lineal i de l'alçada del cos",
+    "Només de la massa total del cos"
+   ],
+   "a": 1,
+   "e": "El moment d'inèrcia és l'anàleg rotacional de la massa i depèn de la massa i, sobretot, de com està distribuïda respecte a l'eix.",
+   "p": "24"
+  },
+  {
+   "id": "t09-g037",
+   "tema": 9,
+   "of": null,
+   "q": "Quina de les forces següents és conservativa?",
+   "o": [
+    "El fregament",
+    "La força elàstica d'una molla",
+    "La resistència aerodinàmica",
+    "La pèrdua de càrrega en una mànega"
+   ],
+   "a": 1,
+   "e": "Són conservatives la gravetat i la força elàstica d'una molla. El fregament, la resistència aerodinàmica i la pèrdua de càrrega són no conservatives.",
+   "p": "26"
+  },
+  {
+   "id": "t09-g038",
+   "tema": 9,
+   "of": null,
+   "q": "Quina relació hi ha normalment entre el coeficient de fregament estàtic (μs) i el dinàmic (μd)?",
+   "o": [
+    "μs > μd",
+    "μs < μd",
+    "μs = μd",
+    "μs = 2·μd"
+   ],
+   "a": 0,
+   "e": "Normalment μs > μd: costa més arrencar que mantenir el moviment.",
+   "p": "26"
+  },
+  {
+   "id": "t09-g039",
+   "tema": 9,
+   "of": null,
+   "q": "En quina unitat s'expressa el coeficient de fregament?",
+   "o": [
+    "En newtons",
+    "En N/m",
+    "En pascals",
+    "És adimensional"
+   ],
+   "a": 3,
+   "e": "El coeficient de fregament és un valor adimensional; la força de fregament és Ff = μ · FN.",
+   "p": "26"
+  },
+  {
+   "id": "t09-g040",
+   "tema": 9,
+   "of": null,
+   "q": "Si un vehicle dobla la seva velocitat, la força de resistència aerodinàmica:",
+   "o": [
+    "Es duplica",
+    "No varia",
+    "Es quadruplica",
+    "Es redueix a la meitat"
+   ],
+   "a": 2,
+   "e": "La resistència aerodinàmica augmenta amb el quadrat de la velocitat: doblar la velocitat quadruplica la força.",
+   "p": "27"
+  },
+  {
+   "id": "t09-g041",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle avança a velocitat constant de 20 m/s vencent una força de resistència total de 3.000 N. Quina potència desenvolupa?",
+   "o": [
+    "150 kW",
+    "6 kW",
+    "60 kW",
+    "600 kW"
+   ],
+   "a": 2,
+   "e": "P = F · v = 3.000 · 20 = 60.000 W = 60 kW.",
+   "p": "27"
+  },
+  {
+   "id": "t09-g042",
+   "tema": 9,
+   "of": null,
+   "q": "Un sistema té dos rendiments parcials del 90% i del 80%. Quin és el rendiment global?",
+   "o": [
+    "85%",
+    "72%",
+    "170%",
+    "10%"
+   ],
+   "a": 1,
+   "e": "El rendiment global és el producte dels rendiments parcials: 0,9 · 0,8 = 0,72 = 72%.",
+   "p": "28"
+  },
+  {
+   "id": "t09-g043",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quin és l'avantatge real de les màquines simples?",
+   "o": [
+    "Permeten intercanviar força per distància, sense reduir el treball",
+    "Permeten fer menys treball per a una mateixa tasca",
+    "Augmenten l'energia total del sistema",
+    "Eliminen les pèrdues per fregament"
+   ],
+   "a": 0,
+   "e": "Per conservació de l'energia, el treball és pràcticament el mateix; l'avantatge és bescanviar força per distància.",
+   "p": "28"
+  },
+  {
+   "id": "t09-g044",
+   "tema": 9,
+   "of": null,
+   "q": "Què indica un avantatge mecànic inferior a 1?",
+   "o": [
+    "Que la màquina multiplica la força aplicada",
+    "Que la màquina no té pèrdues per fregament",
+    "Que la màquina està en equilibri",
+    "Que cal fer més força que la resistència, però s'obté més desplaçament a la sortida"
+   ],
+   "a": 3,
+   "e": "Si AM < 1 cal fer una força més gran que la resistència, però s'obté més recorregut o velocitat a la sortida.",
+   "p": "29"
+  },
+  {
+   "id": "t09-g045",
+   "tema": 9,
+   "of": null,
+   "q": "En una palanca de primer gènere, quan l'avantatge mecànic és superior a 1?",
+   "o": [
+    "Quan el fulcre és més a prop de la força aplicada",
+    "Quan el fulcre és exactament al centre",
+    "Mai: en primer gènere sempre és inferior a 1",
+    "Quan el fulcre és més a prop de la resistència"
+   ],
+   "a": 3,
+   "e": "En primer gènere, si el fulcre és més a prop de la resistència AM > 1; més a prop de la força AM < 1; al centre AM = 1.",
+   "p": "30"
+  },
+  {
+   "id": "t09-g046",
+   "tema": 9,
+   "of": null,
+   "q": "Quin dels exemples següents és una palanca de segon gènere segons el manual?",
+   "o": [
+    "Unes alicates",
+    "Una canya de pescar",
+    "Un carretó de mà",
+    "Una pota de cabra"
+   ],
+   "a": 2,
+   "e": "Segon gènere: perpalina, obreampolles, carretó de mà, trencanous. Alicates i pota de cabra són de primer; la canya de pescar de tercer.",
+   "p": "30"
+  },
+  {
+   "id": "t09-g047",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, què és un vis o cargol des del punt de vista de les màquines simples?",
+   "o": [
+    "Una palanca de tercer gènere",
+    "Un pla inclinat enrotllat al voltant d'un eix",
+    "Un torn amb dos tambors",
+    "Una politja mòbil de radi variable"
+   ],
+   "a": 1,
+   "e": "El vis és un pla inclinat enrotllat al voltant d'un eix, que converteix moviment circular en lineal.",
+   "p": "32"
+  },
+  {
+   "id": "t09-g048",
+   "tema": 9,
+   "of": null,
+   "q": "Quin és l'avantatge mecànic d'un pla inclinat ideal de 10 m de longitud que salva una alçada de 2 m?",
+   "o": [
+    "5",
+    "20",
+    "0,2",
+    "8"
+   ],
+   "a": 0,
+   "e": "AM = L/h = 10/2 = 5.",
+   "p": "32"
+  },
+  {
+   "id": "t09-g049",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, per què en arrossegar per un talús un cotxe amb les rodes bloquejades el pla inclinat pot no aportar cap avantatge?",
+   "o": [
+    "Perquè la força de fregament s'afegeix i el total pot superar el pes",
+    "Perquè el pla inclinat només funciona amb angles inferiors a 30º",
+    "Perquè el fregament redueix la component del pes paral·lela al pla",
+    "Perquè el treball necessari és menor que el pes"
+   ],
+   "a": 0,
+   "e": "Amb fregament (p. ex. μ = 0,8), la força total és la component del pes més el fregament i pot ser superior al pes.",
+   "p": "32-33"
+  },
+  {
+   "id": "t09-g050",
+   "tema": 9,
+   "of": null,
+   "q": "Un torn té una manovella de 40 cm de radi i un tambor de 8 cm de radi. Quin és el seu avantatge mecànic?",
+   "o": [
+    "32",
+    "0,2",
+    "48",
+    "5"
+   ],
+   "a": 3,
+   "e": "En el torn AM = R/r = 40/8 = 5.",
+   "p": "33"
+  },
+  {
+   "id": "t09-g051",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, en quina aplicació s'utilitza la politja mòbil amb avantatge mecànic 0,5 per duplicar el recorregut de sortida?",
+   "o": [
+    "En el tràctel de tracció manual",
+    "En els polispastos de rescat vertical",
+    "En el mecanisme d'extensió telescòpic de l'autoescala",
+    "En el cabestrant elèctric del vehicle"
+   ],
+   "a": 2,
+   "e": "La politja mòbil pot duplicar el recorregut a canvi del doble de força (AM = 0,5): ascensors hidràulics o extensió telescòpica de l'autoescala.",
+   "p": "34"
+  },
+  {
+   "id": "t09-g052",
+   "tema": 9,
+   "of": null,
+   "q": "En un polispast simple, com es pot saber ràpidament la força necessària?",
+   "o": [
+    "Comptant només les politges fixes",
+    "Mirant de quants trams de corda penja la càrrega",
+    "Mesurant el diàmetre de les politges",
+    "Sumant el nombre de politges fixes i mòbils"
+   ],
+   "a": 1,
+   "e": "Com que la tensió és la mateixa a tota la corda, la força es veu mirant de quants trams de corda penja la càrrega.",
+   "p": "35"
+  },
+  {
+   "id": "t09-o001",
+   "tema": 9,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Una persona baixa lliscant per una rampa metàl·lica i llisa des d’una alçada de 5 metres. Es desplaça sense fregament ni pèrdua d’energia. Quina serà la seva velocitat just abans d’arribar a terra si utilitza 10 m/s2 com a acceleració de la gravetat?",
+   "o": [
+    "10 m/s.",
+    "100 m/s.",
+    "7,07 m/s.",
+    "98 m/s."
+   ],
+   "a": 0,
+   "e": "Per conservació de l'energia, m·g·h = ½·m·v²: v = √(2·10·5) = 10 m/s.",
+   "p": "25"
+  },
+  {
+   "id": "t09-o002",
+   "tema": 9,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Una motobomba de rescat fa un treball de 9 kJ en mig minut. Quina potència ha desenvolupat?",
+   "o": [
+    "4,5 W.",
+    "18 W.",
+    "300 W.",
+    "270 W."
+   ],
+   "a": 2,
+   "e": "P = W/t = 9.000 J / 30 s = 300 W.",
+   "p": "27"
+  },
+  {
+   "id": "t09-o003",
+   "tema": 9,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Una persona del Cos de Bombers puja una escala amb tot l’equip d’intervenció. Quin conjunt de factors determina la força que ha d’exercir per desplaçar-se verticalment?",
+   "o": [
+    "La massa corporal i la inclinació del tronc durant la pujada.",
+    "L’alçada de l’escala i la velocitat amb què puja.",
+    "El temps total emprat en pujar i la força muscular disponible.",
+    "La massa total que desplaça i l’acceleració vertical que experimenta."
+   ],
+   "a": 3,
+   "e": "Segons la llei fonamental de la dinàmica, F = m·a: la força depèn de la massa total desplaçada i de l'acceleració.",
+   "p": "18-19"
+  },
+  {
+   "id": "t09-o004",
+   "tema": 9,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quin efecte produïm quan apliquem una força perpendicular a una clau anglesa per girar una vàlvula?",
+   "o": [
+    "Es maximitza l’energia potencial.",
+    "Es maximitza el moment de la força.",
+    "Es minimitza l’energia potencial.",
+    "Es minimitza el moment de la força."
+   ],
+   "a": 1,
+   "e": "El moment és força per distància; aplicant la força perpendicular a la clau s'aprofita tot el braç i el moment és màxim.",
+   "p": "10-11"
+  },
+  {
+   "id": "t09-o005",
+   "tema": 9,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina d’aquestes NO és una magnitud fonamental?",
+   "o": [
+    "La força (N).",
+    "La temperatura termodinàmica (K).",
+    "La longitud (m).",
+    "La quantitat de substància (mol)."
+   ],
+   "a": 0,
+   "e": "La força (N) és una magnitud derivada; temperatura, longitud i quantitat de substància són fonamentals.",
+   "p": "5-6"
+  },
+  {
+   "id": "t09-o006",
+   "tema": 9,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "En física, quin d’aquests NO és un principi de l’estàtica?",
+   "o": [
+    "La resultant de forces concurrents les rectes d'acció de les quals coincideixin serà la suma algebraica dels vectors representatius de les components.",
+    "Perquè dues forces s'equilibrin cal que siguin oposades.",
+    "L'efecte d'un sistema de forces donat sobre un cos rígid no es modifica si a aquest sistema s'agrega o es treu un sistema de forces nul.",
+    "Tota acció implica l'existència d'una reacció d'igual intensitat i en el mateix sentit."
+   ],
+   "a": 3,
+   "e": "La reacció és d'igual intensitat però de sentit contrari (tercera llei de Newton), no del mateix sentit.",
+   "p": "19"
+  },
+  {
+   "id": "t09-o007",
+   "tema": 9,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina d'aquestes NO és una magnitud escalar?",
+   "o": [
+    "La massa.",
+    "La textura.",
+    "La superfície.",
+    "La densitat."
+   ],
+   "a": 1,
+   "e": "Una magnitud és una propietat mesurable; la textura no ho és. Massa, superfície i densitat són escalars.",
+   "p": "5 i 9"
+  },
+  {
+   "id": "t09-o008",
+   "tema": 9,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quan un bomber passa per sobre una escala que està exercint de pont entre dos punts, quina afirmació és INCORRECTA?",
+   "o": [
+    "L’escala exerceix una força N sentit cap amunt en la posició on està el bomber.",
+    "És un exemple d’aplicació de la segona llei de Newton.",
+    "És un exemple d’aplicació de la tercera llei de Newton.",
+    "Sobre el bomber actuen dues forces, P i N, iguals de magnitud i direcció però de sentit contrari, per això no cau."
+   ],
+   "a": 1,
+   "e": "El bomber està en equilibri: el pes i la reacció de l'escala són iguals i oposats (acció-reacció). No és un cas de la segona llei (F = m·a).",
+   "p": "19 i 21"
+  },
+  {
+   "id": "t09-o009",
+   "tema": 9,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quina de les magnituds físiques següents NO és una de les fonamentals del SI (Sistema Internacional)?",
+   "o": [
+    "Longitud.",
+    "Energia.",
+    "Temperatura termodinàmica.",
+    "Intensitat de corrent elèctric."
+   ],
+   "a": 1,
+   "e": "L'energia és una magnitud derivada (joule); longitud, temperatura i intensitat de corrent són fonamentals.",
+   "p": "5-6"
+  },
+  {
+   "id": "t09-o010",
+   "tema": 9,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Un nen vol arrossegar 4 metres una caixa per una superfície horitzontal. Ho fa mitjançant una corda que forma un angle de 30º respecte a la vertical (eix perpendicular a la direcció de desplaçament), i amb una força constant (F) de 25N. Quin és el treball que fa la força F? Considereu nul·la la força de fregament.",
+   "o": [
+    "50 J.",
+    "70,7 J.",
+    "86,6 J.",
+    "100 J."
+   ],
+   "a": 0,
+   "e": "La corda forma 60º amb l'horitzontal: Fx = 25 · cos 60º = 12,5 N; W = 12,5 · 4 = 50 J.",
+   "p": "23"
+  },
+  {
+   "id": "t09-o011",
+   "tema": 9,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quina energia potencial té una roca de 5 kg de massa, situada a 20 metres d'alçada? (considereu g = 9,8 m/s2).",
+   "o": [
+    "980 J.",
+    "980 N.",
+    "980 kg/cm2.",
+    "980 km/s2."
+   ],
+   "a": 0,
+   "e": "Ep = m·g·h = 5 · 9,8 · 20 = 980 J (unitat d'energia: joule).",
+   "p": "24"
+  },
+  {
+   "id": "t09-o012",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quina és la unitat de força en el Sistema Internacional d’Unitats (SI)?",
+   "o": [
+    "Gr·cm/s2.",
+    "Kg·cm/s2.",
+    "El Newton.",
+    "El Pascal."
+   ],
+   "a": 2,
+   "e": "La unitat de força del SI és el newton (N); el pascal és de pressió.",
+   "p": "6"
+  },
+  {
+   "id": "t09-o013",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quina d’aquestes unitats NO és una unitat de pressió:",
+   "o": [
+    "Pascal.",
+    "Bar.",
+    "Atmosfera.",
+    "Newton."
+   ],
+   "a": 3,
+   "e": "El newton és unitat de força. Pascal i bar (i atmosfera) són unitats de pressió.",
+   "p": "6-7"
+  },
+  {
+   "id": "t09-o014",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "La resultant de dues forces de diferent magnitud, igual direcció i mateix sentit.",
+   "o": [
+    "És igual a la resta de les dues forces.",
+    "És igual a la divisió de les dues forces.",
+    "És igual a la suma de les dues forces.",
+    "És igual a la multiplicació de les dues forces."
+   ],
+   "a": 2,
+   "e": "Dues forces de la mateixa direcció i sentit tenen una resultant igual a la seva suma.",
+   "p": "21"
+  },
+  {
+   "id": "t09-o015",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "L’acceleració és una magnitud física que ens indica.",
+   "o": [
+    "Com canvia la massa d’un cos en relació amb el temps.",
+    "Com canvia la velocitat d’un cos en relació amb el temps.",
+    "Com canvia la posició d’un cos en relació amb el temps.",
+    "Com canvia el pes d’un cos en relació amb el temps."
+   ],
+   "a": 1,
+   "e": "L'acceleració indica com canvia la velocitat en el temps.",
+   "p": "15"
+  },
+  {
+   "id": "t09-o016",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "De què depèn l'energia potencial d’un cos?",
+   "o": [
+    "De la seva massa, la seva velocitat i la seva llargada.",
+    "Del seu pes i de l'acceleració de la gravetat.",
+    "Del seu pes, de la seva alçada i la seva velocitat.",
+    "De la seva massa, de l'acceleració de la gravetat i de la seva alçada."
+   ],
+   "a": 3,
+   "e": "Ep = m·g·h: depèn de la massa, la gravetat i l'alçada.",
+   "p": "24"
+  },
+  {
+   "id": "t09-o017",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quina és la massa d'un cos que va a una velocitat de 10 m/s i la seva energia cinètica és de 1000 J?",
+   "o": [
+    "200 kg.",
+    "100 kg.",
+    "20 kg.",
+    "10 kg."
+   ],
+   "a": 2,
+   "e": "Ec = ½·m·v² → 1.000 = ½·m·100 → m = 20 kg.",
+   "p": "23"
+  },
+  {
+   "id": "t09-o018",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Calculeu la massa d'un cos que en rebre una força de 20 N adquireix una acceleració de 5 m/s2.",
+   "o": [
+    "m = 100 kg",
+    "m = 4 kg",
+    "m = 10 kg",
+    "m = 20 kg"
+   ],
+   "a": 1,
+   "e": "m = F/a = 20/5 = 4 kg.",
+   "p": "18-19"
+  },
+  {
+   "id": "t09-o019",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Un ciclista va a 8 km/h en direcció a un fanal que és a 1,5 km i el sobrepassa. A quina distància haurà deixat el fanal quan porti 1,5 h pedalant des de l'inici?",
+   "o": [
+    "12,5 km.",
+    "10,5 km.",
+    "11 km.",
+    "7 km."
+   ],
+   "a": 1,
+   "e": "MRU: d = v·t = 8 · 1,5 = 12 km; com que el fanal era a 1,5 km, l'ha deixat 10,5 km enrere.",
+   "p": "15"
+  },
+  {
+   "id": "t09-o020",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "L'energia mecànica d'un cos és:",
+   "o": [
+    "El sumatori de la seva energia cinètica i la potencial.",
+    "El sumatori de la seva energia potencial i centrífuga.",
+    "El sumatori de la seva energia centrífuga i la cinètica.",
+    "El sumatori de la seva energia centrípeta i la cinètica."
+   ],
+   "a": 0,
+   "e": "L'energia mecànica total és la suma de l'energia cinètica i la potencial.",
+   "p": "25"
+  },
+  {
+   "id": "t09-o021",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "En el moviment rectilini i uniforme quina magnitud és sempre igual a zero?",
+   "o": [
+    "Trajectòria.",
+    "Desplaçament.",
+    "Velocitat.",
+    "Acceleració."
+   ],
+   "a": 3,
+   "e": "En el MRU la velocitat és constant, per tant l'acceleració és zero.",
+   "p": "15"
+  },
+  {
+   "id": "t09-o022",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Segons el Sistema Internacional d’Unitats (SI), per mesurar la intensitat lluminosa utilitzem:",
+   "o": [
+    "La candela.",
+    "El mol.",
+    "El lumen.",
+    "L'amper."
+   ],
+   "a": 0,
+   "e": "La unitat SI d'intensitat lluminosa és la candela (cd).",
+   "p": "5"
+  },
+  {
+   "id": "t09-o023",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Un motor de 1000 W està movent un cos a una velocitat constant de 10 m/s. Considerant que, a part de la força motor, només actua la força de fregament, quina és la força de fregament que està vencent?",
+   "o": [
+    "100 N.",
+    "10 N.",
+    "1000 N.",
+    "1000 J."
+   ],
+   "a": 0,
+   "e": "P = F·v → F = 1.000/10 = 100 N. A velocitat constant, la força motriu iguala el fregament.",
+   "p": "27"
+  },
+  {
+   "id": "t09-o024",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Una pilota de 2 kg es desplaça per un pla horitzontal a 1 m/s, obviant qualsevol fregament. Arriba a un pla inclinat. Respecte del pla horitzontal, quina altura assolirà quan la velocitat sigui 0, just abans d’iniciar el descens?",
+   "o": [
+    "0,50 m.",
+    "1,10 m.",
+    "0,05 m.",
+    "0,10 m."
+   ],
+   "a": 2,
+   "e": "Conservació de l'energia: h = v²/(2g) = 1/(2·9,8) ≈ 0,05 m.",
+   "p": "25"
+  },
+  {
+   "id": "t09-o025",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Un dipòsit d’aigua de 20 m3 de capacitat màxima descansa sobre una llosa de formigó plana. El dipòsit té una superfície de 10 m2, i està a la meitat de capacitat, assolint una alçada d'1 m. Quina és la força que exerceix la llosa de formigó en cada metre quadrat?",
+   "o": [
+    "9,8 kg.",
+    "980 Pa.",
+    "19.600 N.",
+    "9.800 N."
+   ],
+   "a": 3,
+   "e": "10 m³ d'aigua (1.000 kg/m³) pesen uns 10.000 kg → 98.000 N repartits en 10 m²: 9.800 N per m².",
+   "p": "12 i 18-19"
+  },
+  {
+   "id": "t09-o026",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "A un cos de massa 5 kg li apliquem una força vertical i cap amunt de 70N. Amb quina acceleració pujarà? (Considereu negligible la resistència de l'aire i 10m/s2 com a acceleració de la gravetat.)",
+   "o": [
+    "12 m/s2.",
+    "10 m/s 2.",
+    "8 m/s 2.",
+    "4 m/s2."
+   ],
+   "a": 3,
+   "e": "Força neta = 70 − 50 (pes) = 20 N; a = 20/5 = 4 m/s².",
+   "p": "18-19"
+  },
+  {
+   "id": "t09-o027",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Des d'una alçada de 10 m sobre el nivell del terra, es llança verticalment i cap a dalt un objecte de massa 10g amb una velocitat de 10m/s. A quina alçada màxima, respecte el nivell del terra, arribarà l’objecte? (considereu negligible la fricció de l’aire i 10m/s2 l’acceleració de la gravetat).",
+   "o": [
+    "1,5 m.",
+    "5 m.",
+    "10 m.",
+    "15 m."
+   ],
+   "a": 3,
+   "e": "Pujada addicional h = v²/(2g) = 100/20 = 5 m; alçada màxima = 10 + 5 = 15 m.",
+   "p": "25"
+  },
+  {
+   "id": "t09-o028",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Un cos es mourà a velocitat constant sempre que:",
+   "o": [
+    "Hi actuï en ell una força en la mateixa direcció i desplaçament.",
+    "La resultant de les forces que hi actuen sigui nul·la.",
+    "Hi actuï una força constant.",
+    "Hi actuï una força amb acceleració constant"
+   ],
+   "a": 1,
+   "e": "Si la força neta és nul·la, el cos no accelera i manté la velocitat constant.",
+   "p": "19"
+  },
+  {
+   "id": "t09-o029",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Una bomba elèctrica és capaç d’elevar 500kg d’aigua a una alçada vertical de 25 metres en 50 segons. Quina és la potència útil de la bomba? (considereu 10m/s2 l’acceleració de la gravetat).",
+   "o": [
+    "1000 W.",
+    "1500 W.",
+    "2000 W.",
+    "2500 W."
+   ],
+   "a": 3,
+   "e": "P = m·g·h/t = 500 · 10 · 25 / 50 = 2.500 W.",
+   "p": "24 i 27"
+  },
+  {
+   "id": "t09-o030",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": ". La tercera llei de Newton exposa que:",
+   "o": [
+    "Un cos insoluble submergit en un fluix en repòs rep una força de baix cap a dalt igual al pes del volum del fluid que desallotja.",
+    "Quan apliquem una pressió en un punt qualsevol d'un líquid, aquesta pressió es transmet amb la mateixa intensitat i en totes les direccions a tots els punts de liquid.",
+    "Sempre que un cos exerceix una força sobre un altre, aquest segon cos exerceix una fora de la mateixa magnitud i direcció però de sentit contrari sobre el primer.",
+    "En produir-se en un fluid un corrent estacionari, la suma de la pressió estàtica i de la pressió dinàmica es manté constant al llarg d'una línia de"
+   ],
+   "a": 2,
+   "e": "Tercera llei de Newton (acció-reacció): força igual en magnitud i oposada.",
+   "p": "19"
+  },
+  {
+   "id": "t09-o031",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Si deixem caure un objecte en repòs verticalment i cap avall des de la boca d'un pou, quina de les afirmacions següents és certa?",
+   "o": [
+    "L'energia mecànica de l'objecte és la suma de les seves energia cinètica, potencial i interna.",
+    "L'energia potencial de l'objecte és 0,5 vegades la seva massa multiplicat pel quadrat de la velocitat a què es mou.",
+    "L'energia mecànica de l'objecte al fons del pou és igual a la seva energia mecànica a la boca del pou menys l'energia perduda pel fregament amb l'aire.",
+    "Tota l'energia potencial de l'objecte a la boca del pou es transforma en energia cinètica quan l'objecte arriba al fons del pou, encara que hi"
+   ],
+   "a": 2,
+   "e": "Amb fregament (força no conservativa) l'energia mecànica final és la inicial menys l'energia dissipada.",
+   "p": "25-26"
+  },
+  {
+   "id": "t09-o032",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "En aplicar a un cos en repòs una força constant de 100 N adquireix en 10 s, una velocitat de 20 m/s. Quina és la massa del cos? (Considereu negligibles les forces de fricció.)",
+   "o": [
+    "2 kg.",
+    "2N.",
+    "50 kg.",
+    "50 N."
+   ],
+   "a": 2,
+   "e": "a = 20/10 = 2 m/s²; m = F/a = 100/2 = 50 kg.",
+   "p": "16 i 18"
+  },
+  {
+   "id": "t09-o033",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Si un vehicle en moviment redueix la seva velocitat a la meitat, quina de les afirmacions següents és certa?",
+   "o": [
+    "La seva energia cinètica final serà l'energia cinètica inicial dividida per dos.",
+    "La seva energia cinètica final serà l'energia cinètica inicial dividida per quatre.",
+    "La seva energia cinètica final serà igual a la seva energia potencial.",
+    "La seva energia cinètica final serà igual a la inicial."
+   ],
+   "a": 1,
+   "e": "Ec = ½·m·v²: en reduir la velocitat a la meitat, l'energia cinètica es divideix per quatre.",
+   "p": "23"
+  },
+  {
+   "id": "t09-o034",
+   "tema": 9,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Indiqueu l’afirmació correcta pel que fa al principi de conservació de l’energia.",
+   "o": [
+    "Quan actuen forces no conservatives, l’energia mecànica no es conserva, però es conserva l’energia total",
+    "Quan actuen forces no conservatives, l’energia mecànica es conserva, i l’energia total també",
+    "Quan actuen forces no conservatives, l’energia mecànica no es conserva, i l’energia total tampoc",
+    "Quan actuen forces no conservatives, l’energia mecànica es conserva, però no es conserva l’energia total"
+   ],
+   "a": 0,
+   "e": "Les forces no conservatives transformen energia mecànica en calor; l'energia total es conserva (no es crea ni es destrueix).",
+   "p": "25"
+  },
+  {
+   "id": "t09-o035",
+   "tema": 9,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "En el Sistema Internacional la velocitat es mesura en m/s. Tenim un mòbil que viatja a una velocitat constant de 20 m/s. L’expressió correcta d’aquesta velocitat en Km/h és:",
+   "o": [
+    "144 Km/h",
+    "72 Km/h",
+    "40 Km/h",
+    "32 Km/h"
+   ],
+   "a": 1,
+   "e": "1 m/s = 3,6 km/h: 20 · 3,6 = 72 km/h.",
+   "p": "6"
+  },
+  {
+   "id": "t09-o036",
+   "tema": 9,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "La potència:",
+   "o": [
+    "Quan es parla de potència no intervé el temps, solament la massa",
+    "Representa l’acceleració per unitat de temps",
+    "Representa la força per unitat de temps",
+    "Representa el treball efectuat per unitat de temps"
+   ],
+   "a": 3,
+   "e": "La potència és la rapidesa amb què es fa un treball: P = W/t.",
+   "p": "27"
+  },
+  {
+   "id": "t09-o037",
+   "tema": 9,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Els elements bàsica (característics) d’una força són:",
+   "o": [
+    "Pes, superfície, direcció i sentit",
+    "Intensitat, punt d’aplicació, direcció i sentit",
+    "Pes, superfície, punt d’aplicació i sentit",
+    "Intensitat, superfície, punt d’aplicació i direcció"
+   ],
+   "a": 1,
+   "e": "La força es defineix pel seu mòdul (intensitat), direcció, sentit i punt d'aplicació.",
+   "p": "9"
+  },
+  {
+   "id": "t09-o038",
+   "tema": 9,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "En un moviment uniformement accelerat, quina de les següents frases és certa?",
+   "o": [
+    "L’acceleració augmenta uniformement",
+    "L’acceleració disminueix uniformement",
+    "La velocitat és constant",
+    "L’acceleració és constant"
+   ],
+   "a": 3,
+   "e": "En el MUA l'acceleració és constant i la velocitat canvia uniformement.",
+   "p": "16"
+  },
+  {
+   "id": "t09-o039",
+   "tema": 9,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Les unitats del sistema internacional de mesures (SI) són:",
+   "o": [
+    "El centímetre, el gram i el segon",
+    "El metre, el kilogram i el segon",
+    "El metre, el kilopond i el segon",
+    "El metre, el kilogram i l’hora"
+   ],
+   "a": 1,
+   "e": "Les unitats SI de longitud, massa i temps són metre, quilogram i segon.",
+   "p": "5"
+  },
+  {
+   "id": "t09-o040",
+   "tema": 9,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Assenyala l’expressió incorrecta:",
+   "o": [
+    "El quocient entre força i espai és treball",
+    "Potència per temps és igual a treball",
+    "El treball és igual a força per espai",
+    "El quocient entre el treball i el temps és potència"
+   ],
+   "a": 0,
+   "e": "El treball és força per espai (W = F·d), no el seu quocient.",
+   "p": "22 i 27"
+  },
+  {
+   "id": "t09-o041",
+   "tema": 9,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "En el Sistema Internacional la unitat amb què es mesura el treball elèctric realitzat per unitat de temps és:",
+   "o": [
+    "El Joule per segon",
+    "El Volt",
+    "El Newton",
+    "El Watt"
+   ],
+   "a": 3,
+   "e": "El treball per unitat de temps és la potència, que es mesura en watts (W).",
+   "p": "6 i 27"
+  },
+  {
+   "id": "t09-o042",
+   "tema": 9,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina de les següents afirmacions, relatives a les politges, NO és certa?",
+   "o": [
+    "Una politja fixa no té cap avantatge mecànic.",
+    "Una politja fixa només permet canviar la direcció de la força.",
+    "Per dividir la força a la meitat necessitarem com a mínim dues politges.",
+    "La desmultiplicació d’un polipast té relació directa amb el nombre de politges que el componen."
+   ],
+   "a": 2,
+   "e": "Una sola politja mòbil ja duplica la força (AM = 2); no calen dues politges per dividir-la a la meitat.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o043",
+   "tema": 9,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina és la força que evita el desplaçament d’un cos que està situat en un pla inclinat?",
+   "o": [
+    "La força de la gravetat.",
+    "La seva inèrcia.",
+    "La rugositat de la superfície.",
+    "La força de fricció."
+   ],
+   "a": 3,
+   "e": "La força de fregament (adherència) s'oposa al lliscament del cos sobre el pla inclinat.",
+   "p": "26-27"
+  },
+  {
+   "id": "t09-o044",
+   "tema": 9,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quin és el màxim avantatge mecànic que podem obtenir si disposem d’un polispast compost per una politja fixa i una politja mòbil?",
+   "o": [
+    "Obtindrem un avantatge mecànic de 2, però podem aprofitar la politja fixa per oferir-nos comoditat a l’hora d’aixecar la càrrega.",
+    "Obtindrem un avantatge mecànic de 3.",
+    "La força serà el 75% de la resistència però més còmode per l’ajut de la politja mòbil.",
+    "No es podrà muntar el polispast."
+   ],
+   "a": 1,
+   "e": "Amb una fixa i una mòbil, si la corda s'ancora a la politja mòbil la càrrega penja de 3 trams: AM = 3.",
+   "p": "35"
+  },
+  {
+   "id": "t09-o045",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Utilitzem una politja fixada al sostre per on passa una corda. Un operari subjecta un extrem de la corda per aguantar un pes de 700 N que penja de l’altre extrem. Quina força haurà de suportar el suport de la politja al sostre?",
+   "o": [
+    "350 N.",
+    "700 N.",
+    "1.050 N.",
+    "1.400 N."
+   ],
+   "a": 3,
+   "e": "La politja fixa té AM = 1: la corda té 700 N a cada costat i el suport aguanta 700 + 700 = 1.400 N.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o046",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "En un gronxador tipus balancí d’un parc infantil (palanca de primer gènere) hi ha un nen de 32 kg a un dels extrems, que està a 2,5 metres del punt de suport. Puja una nena de 50 kg a l’altre extrem, que també està a 2,5 metres. Quants cm ha d’avançar la nena en direcció al nen per tal que el balancí quedi en equilibri?",
+   "o": [
+    "50 cm.",
+    "80 cm.",
+    "90 cm.",
+    "120 cm."
+   ],
+   "a": 2,
+   "e": "Llei de la palanca: 50 · d = 32 · 2,5 → d = 1,6 m; la nena avança 2,5 − 1,6 = 0,9 m = 90 cm.",
+   "p": "29"
+  },
+  {
+   "id": "t09-o047",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Suposant que la gravetat sigui de 10 m/s2 i que no hi hagi fregament, quina ha de ser la longitud d’un pla inclinat d’altura de 4 metres per tal que amb una força de 1.000 N paral· lela al pla es pugui aguantar un objecte de massa de 400 kg recolzat sobre el pla?",
+   "o": [
+    "16 m.",
+    "24 m.",
+    "32 m.",
+    "64 m."
+   ],
+   "a": 0,
+   "e": "F = P·h/L → L = 4.000 · 4 / 1.000 = 16 m.",
+   "p": "31"
+  },
+  {
+   "id": "t09-o048",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Tenim muntat un polispast amb tres politges mòbils i un avantatge mecànic de 8. Amb una força F a l’extrem de la corda A ens permet aguantar un pes R. Suposant que totes les cordes són estàtiques i prou llargues per tal que les politges no es toquin, quants cm de corda haurem d’estirar per l’extrem de la corda A per aixecar 4 cm el pes R?",
+   "o": [
+    "0,5 cm.",
+    "4 cm.",
+    "8 cm.",
+    "32 cm."
+   ],
+   "a": 3,
+   "e": "Tantes vegades com s'augmenta la força, s'augmenta el recorregut de la corda: 4 cm · 8 = 32 cm.",
+   "p": "35"
+  },
+  {
+   "id": "t09-o049",
+   "tema": 9,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Un torn amb el cilindre de 12 cm de radi l’utilitzem per treure aigua d’un pou amb una galleda. La maneta del torn mesura 60 cm entre l’eix del cilindre i el punt on exercim la força. Suposant que no hi ha fregament i que la corda i la galleda no pesen, quants litres d’aigua podem treure aplicant una força a la maneta de 8 kp?",
+   "o": [
+    "5 l.",
+    "12,5 l.",
+    "24 l.",
+    "40 l."
+   ],
+   "a": 3,
+   "e": "Torn: F·R = W·r → W = 8 · 60 / 12 = 40 kp, és a dir, 40 litres d'aigua.",
+   "p": "33"
+  },
+  {
+   "id": "t09-o050",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "El pla inclinat és una màquina simple que ens estalvia esforç. Consisteix en una porció del pla que té una inclinació respecte a l'horitzontal. Calculeu la longitud de la rampa que hem de fer servir per aixecar una massa de 250 kg, amb una força de 100 N en la direcció del pla inclinat, la volem aixecar a una altura de 4 m (preneu g = 10 m/s2, considereu el fregament menyspreable i que el pla inclinat actua com una màquina ideal)",
+   "o": [
+    "La longitud de la rampa serà de 16 m.",
+    "La longitud de la rampa serà de 160 m.",
+    "La longitud de la rampa serà de 100 m.",
+    "La longitud de la rampa serà de 80 m."
+   ],
+   "a": 2,
+   "e": "F = P·h/L → L = 2.500 · 4 / 100 = 100 m.",
+   "p": "31"
+  },
+  {
+   "id": "t09-o051",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "La palanca de segon gènere:",
+   "o": [
+    "És la palanca que té la resistència (R) entre el fulcre (o) i la força (F).",
+    "És la palanca que té el fulcre (o) entre la força (F) i la resistència (R).",
+    "És la palanca que té la força (F) entre el fulcre (o) i la resistència (R).",
+    "És la palanca que té el fulcre (o) més a prop de la resistència (R) que de la força (F)."
+   ],
+   "a": 0,
+   "e": "En segon gènere la resistència és entre el fulcre i la força aplicada.",
+   "p": "30"
+  },
+  {
+   "id": "t09-o052",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Els cabrestants de rodet consisteixen en un rodet confinat lateralment que permet enrotllar un cable amb diferents capes sobreposades. En quina d'aquestes situacions es pot aconseguir més força?",
+   "o": [
+    "Amb gairebé tot el cable desenrotllat del rodet, el màxim que permeti.",
+    "La llargada del cable enrotllat no té cap rellevància.",
+    "Amb la meitat del cable desenrotllat estirat del rodet.",
+    "Amb gairebé tot el cable enrotllat al rodet i fent servir el mínim per estirar."
+   ],
+   "a": 0,
+   "e": "Amb el cable gairebé tot desenrotllat el radi del tambor és mínim i la força de tracció és màxima.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o053",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Una barra de 3 m de longitud és utilitzada en forma de palanca de segon gènere. Apliquem una força de 7 N en un dels extrems de la barra. L’altre extrem de la barra serà el punt de recolzament. A quina distància del punt de recolzament haurem de col·locar una càrrega de 10 N perquè el sistema estigui en equilibri?",
+   "o": [
+    "2,1 m.",
+    "1,5 m.",
+    "0,5 m.",
+    "2,5 m."
+   ],
+   "a": 0,
+   "e": "Segon gènere: 7 · 3 = 10 · d → d = 2,1 m del punt de recolzament.",
+   "p": "29-30"
+  },
+  {
+   "id": "t09-o054",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "En un balancí (palanca de primer gènere) hi ha una noia i un noi en cadascun dels seus extrems que pesen 40 kg i 60 kg respectivament. La noia està a 3 m del punt de suport. Si el balancí està en equilibri, quina distància separa els joves?",
+   "o": [
+    "2 m.",
+    "3 m.",
+    "4 m.",
+    "5 m."
+   ],
+   "a": 3,
+   "e": "40 · 3 = 60 · d → d = 2 m; separació total = 3 + 2 = 5 m.",
+   "p": "29"
+  },
+  {
+   "id": "t09-o055",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Per tal d’aconseguir el màxim avantatge mecànic en un polispast:",
+   "o": [
+    "Muntarem el màxim nombre de politges mòbils possible.",
+    "Muntarem el màxim nombre de politges fixes possible.",
+    "El nombre de politges mòbils i fixes ha de coincidir.",
+    "La corda o el cable ha de tenir la mínima longitud possible."
+   ],
+   "a": 0,
+   "e": "Cada politja mòbil multiplica la força; el màxim avantatge s'obté amb el màxim nombre de politges mòbils.",
+   "p": "34-35"
+  },
+  {
+   "id": "t09-o056",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Disposem d’una corda i d’una única politja per muntar una instal·lació per aixecar un pes de 50 kg. Amb aquests elements, quina serà la força mínima que haurem de fer per tal d’aconseguir-ho?",
+   "o": [
+    "50 kp si la politja és mòbil.",
+    "25 kp si la politja és fixa.",
+    "25 kp si la politja és mòbil.",
+    "12,5 kp en qualsevol cas."
+   ],
+   "a": 2,
+   "e": "Una politja mòbil duplica la força (AM = 2): 50 kg / 2 = 25 kp. La fixa només canvia la direcció.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o057",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Una palanca de primer gènere té una càrrega de 40 N a 1 m del fulcre. A quina distància del fulcre haurem de col·locar una segona càrrega de 20 N per tal que la palanca romangui en equilibri?",
+   "o": [
+    "1m.",
+    "2m.",
+    "0,5 m.",
+    "Sempre es decantarà cap a l’extrem on la càrrega sigui major."
+   ],
+   "a": 1,
+   "e": "40 · 1 = 20 · d → d = 2 m.",
+   "p": "29"
+  },
+  {
+   "id": "t09-o058",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "En una nau industrial hi ha una politja penjada d’una biga. En un costat hi ha un pes de 50 kg, i a l’altre una persona subjectant-lo. El pes està en equilibri, ni puja ni baixa. Quina és la força que ha de sostenir l’element que subjecta la politja al sostre de la nau?",
+   "o": [
+    "490 N.",
+    "100 kg.",
+    "50 kg.",
+    "980 N."
+   ],
+   "a": 3,
+   "e": "Politja fixa: tensió de 50 kg (490 N) a cada costat; l'ancoratge suporta 980 N.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o059",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Es vol aixecar un cos des d'una alçada determinada. Per fer-ho podem utilitzar dos sistemes: aixecar el cos verticalment amb l’ajuda d’una corda (requerirà una força mínima Fv), o bé fent ús d’un pla inclinat sense fricció que requerirà una força mínima de Fp. Podem assegurar que:",
+   "o": [
+    "Fp>Fv",
+    "Fp<Fv",
+    "Fp=Fv",
+    "Fp=2*Fv"
+   ],
+   "a": 1,
+   "e": "En el pla inclinat F = P·h/L, i com que h/L < 1 la força és menor que el pes que caldria fer verticalment.",
+   "p": "31-32"
+  },
+  {
+   "id": "t09-o060",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Si parlem de l’avantatge mecànic en palanques de tercer gènere, podem assegurar que serà:",
+   "o": [
+    "Superior a 1.",
+    "Igual o inferior a 1.",
+    "Superior a 0,5.",
+    "Igual o inferior a 0,5."
+   ],
+   "a": 1,
+   "e": "En tercer gènere l'avantatge mecànic és sempre inferior a 1 (es guanya distància a costa de força).",
+   "p": "30"
+  },
+  {
+   "id": "t09-o061",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Per aixecar una càrrega concreta, R, disposem d’una corda amb un extrem fix i de 2 politges: una mòbil que subjecta la càrrega i una altra fixa, subjecta al sostre. Referent a la força necessària per aixecar la càrrega podem assegurar que:",
+   "o": [
+    "Dependrà del punt d’ancoratge de l’extrem fix de la corda.",
+    "Serà R.",
+    "Serà R/2.",
+    "Serà R/4."
+   ],
+   "a": 0,
+   "e": "La força depèn de quants trams de corda sostenen la càrrega, i això depèn d'on s'ancora l'extrem fix (2 o 3 trams).",
+   "p": "35"
+  },
+  {
+   "id": "t09-o062",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Una palanca de tercer gènere es manté en equilibri quan la força aplicada és de 2N i la resistència és d'1,5N. Si la distància entre la resistència i el punt de recolzament és de 80cm, quina és la distància entre la força i la resistència?",
+   "o": [
+    "20 cm.",
+    "50 cm.",
+    "60 cm.",
+    "100 cm."
+   ],
+   "a": 0,
+   "e": "2 · dF = 1,5 · 80 → dF = 60 cm del fulcre; distància força-resistència = 80 − 60 = 20 cm.",
+   "p": "29-30"
+  },
+  {
+   "id": "t09-o063",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Una persona que pesa 90 kg es posa un arnés i es lliga un dels extrems d'una corda que passa per una politja fixa. L'altra extrem de la corda l'utilitza per elevar-se. Quina força ha de fer amb els braços?",
+   "o": [
+    "Els 80 kg, ja que les politges fixes no multipliquen la força.",
+    "És impossible pujar, ja que es produiria un cicle tancat amb la corda.",
+    "La meitat del pes de la persona.",
+    "Només podrà pujar si puja per les dues cordes vencent els 80 kg."
+   ],
+   "a": 2,
+   "e": "La persona penja dels dos trams de la corda (el de l'arnès i el que estira): cada tram suporta la meitat del pes.",
+   "p": "34-35"
+  },
+  {
+   "id": "t09-o064",
+   "tema": 9,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "En una palanca de segon gènere, si la càrrega (R) està situada a 20 cm del fulcre, quina força s’ha d’aplicar a 1 m del fulcre per moure la càrrega?",
+   "o": [
+    "Una força igual a R",
+    "Una força igual a R/2",
+    "Una força igual a R/20",
+    "Una força igual a R/5"
+   ],
+   "a": 3,
+   "e": "Segon gènere: F · 1 = R · 0,2 → F = R/5.",
+   "p": "29-30"
+  },
+  {
+   "id": "t09-o065",
+   "tema": 9,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Per aixecar una càrrega de 200 Newtons fem servir una palanca de segon gènere. El braç de resistència és ¼ de la palanca. Quina força ha de suportar el punt de suport quan la palanca està en posició horitzontal (no és té en compte el pes de la mateixa palanca).",
+   "o": [
+    "250 N",
+    "150 N",
+    "100 N",
+    "50 N"
+   ],
+   "a": 1,
+   "e": "F = 200 · 1/4 = 50 N; el suport aguanta la diferència: 200 − 50 = 150 N.",
+   "p": "21 i 30"
+  },
+  {
+   "id": "t09-o066",
+   "tema": 9,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "El torn, com a màquina simple, enrotlla normalment el cable que estira de la resistència en un cilindre, el qual gira sobre el seu eix sota l’acció d’una força F. A la pràctica la força necessària per elevar una càrrega:",
+   "o": [
+    "És sempre constant",
+    "Pot anar disminuint a mesura que s’eleva la càrrega",
+    "Pot anar augmentant a mesura que s’eleva la càrrega",
+    "És sempre la meitat del valor de la càrrega"
+   ],
+   "a": 2,
+   "e": "En enrotllar-se el cable en capes augmenta el radi del tambor i cal més força per al mateix parell resistent.",
+   "p": "33-34"
+  },
+  {
+   "id": "t09-o067",
+   "tema": 9,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Parlant de màquines simples, en una palanca de primer gènere, si la resistència (R) es a 50 centímetres del fulcre (punt de suport), quina força haurem d’aplicar a 2 metres del fulcre per moure la resistència?",
+   "o": [
+    "Una força igual a R",
+    "Una força igual a 2R",
+    "Una força igual a R/2",
+    "Una força igual a R/4"
+   ],
+   "a": 3,
+   "e": "Primer gènere: F · 2 = R · 0,5 → F = R/4.",
+   "p": "29-30"
+  },
+  {
+   "id": "t09-o068",
+   "tema": 9,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Les politges fixes són les que:",
+   "o": [
+    "Fan moviments de rotació i de translació",
+    "No estan sotmeses a cap moviment",
+    "Fan únicament el moviment de rotació",
+    "Fan únicament el moviment de translació"
+   ],
+   "a": 2,
+   "e": "La politja fixa no es desplaça respecte al terra: només gira (rotació).",
+   "p": "34"
+  },
+  {
+   "id": "t09-o069",
+   "tema": 9,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Per què una palanca estigui en equilibri quan gira al voltant d’un punt fix ha de succeir que:",
+   "o": [
+    "Existeixin el moment de la força F i el moment de la força R, encara que no siguin iguals",
+    "Existeixin el moment de la força F i el moment de la força R i que siguin iguals",
+    "Existeixin la força F que produeix el moviment i la força R que s’oposa al moviment, encara que no siguin iguals",
+    "Existeixin la força F que produeix el moviment i la força R que s’oposa al moviment, encara que siguin iguals"
+   ],
+   "a": 1,
+   "e": "Una palanca està en equilibri quan els moments que giren en un sentit igualen els del sentit contrari.",
+   "p": "29"
+  },
+  {
+   "id": "t09-o070",
+   "tema": 9,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "En una palanca de segon gènere, la relació entre la força motriu i la força resistent és:",
+   "o": [
+    "Inferior a la unitat",
+    "Si no hi ha més dades, no es pot concretar",
+    "Superior a la unitat",
+    "Igual a la unitat"
+   ],
+   "a": 0,
+   "e": "En segon gènere AM > 1, per tant la força motriu és inferior a la resistent (relació F/R inferior a la unitat).",
+   "p": "30"
+  },
+  {
+   "id": "t09-o071",
+   "tema": 9,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Volem aixecar un pes de 50 kg amb una palanca. El punt de gir de la palanca està situat entre el pes que volem aixecar i el punt on apliquem la força. La distància del punt de gir de la palanca al pes és de 2 metres, i des del punt de gir al punt on apliquem la força és de 5 metres. Quina força haurem de fer per aixecar els 50 kg?",
+   "o": [
+    "10 kg",
+    "25 kg",
+    "20 kg",
+    "50 kg"
+   ],
+   "a": 2,
+   "e": "Primer gènere: F · 5 = 50 · 2 → F = 20 kg.",
+   "p": "29-30"
+  },
+  {
+   "id": "t09-o072",
+   "tema": 9,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Disposem d’una politja de 20 cm de diàmetre per aixecar un pes. La pengem pel seu centre i passem una corda al voltant de la politja. En una punta de la corda hi posem un pes de 50 kg. Quina força haurem de fer a l’altra punta de la corda per aixecar aquests 50 kg?",
+   "o": [
+    "30 kg",
+    "2’5 kg",
+    "25 kg",
+    "50 kg"
+   ],
+   "a": 3,
+   "e": "Penjada pel centre, és una politja fixa (AM = 1): cal fer 50 kg; el diàmetre no influeix.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o073",
+   "tema": 9,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "L’autoescala hidràulica de bombers, quan actua com a grua, és una palanca de:",
+   "o": [
+    "Tercer gènere",
+    "Cap de les respostes és correcta",
+    "Segon gènere",
+    "Primer gènere"
+   ],
+   "a": 0,
+   "e": "L'autoescala és una palanca de tercer gènere (la força del pistó és entre el fulcre i la càrrega).",
+   "p": "30"
+  },
+  {
+   "id": "t09-o074",
+   "tema": 9,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Les tisores són una palanca de:",
+   "o": [
+    "Quart gènere",
+    "Primer gènere",
+    "Segon gènere",
+    "Tercer gènere"
+   ],
+   "a": 1,
+   "e": "Com les alicates, les tisores tenen el fulcre entre la força aplicada i la resistència: primer gènere.",
+   "p": "30"
+  },
+  {
+   "id": "t09-o075",
+   "tema": 9,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "Si disposem d’una palanca de primer gènere amb la longitud necessària i volem aixecar un pes de 160 kg, quina força haurem de fer tenint en compte que el punt de gir de la palanca és a 1 metre del pes i a 4 metres de l’aplicació de la força?",
+   "o": [
+    "40 kg",
+    "80 kg",
+    "160 kg",
+    "35 kg"
+   ],
+   "a": 0,
+   "e": "Primer gènere: F · 4 = 160 · 1 → F = 40 kg.",
+   "p": "29-30"
+  },
+  {
+   "id": "t09-o076",
+   "tema": 9,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Si fem servir una corda i una politja per aixecar un pes, ens costarà menys i per tant haurem de fer menys força si...",
+   "o": [
+    "La corda que fem servir és dinàmica",
+    "La politja és mòbil",
+    "Agafem una politja d’un diàmetre més gran",
+    "Agafem una politja d’un diàmetre més petit"
+   ],
+   "a": 1,
+   "e": "Una politja mòbil duplica la força (AM = 2); la fixa (AM = 1) només canvia la direcció i el diàmetre no influeix.",
+   "p": "34"
+  }
+ ]
+}

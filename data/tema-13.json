@@ -1,0 +1,2443 @@
+{
+ "tema": 13,
+ "titol": "Hidràulica, bombes i instal·lacions",
+ "font": "Tema-13-MAN.GRAL.009.pdf",
+ "preguntes": [
+  {
+   "id": "t13-o001",
+   "tema": 13,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "En quin principi es fonamenta el funcionament d’una cisalla hidràulica, per tal d’aplicar la força de tall a partir del líquid del sistema?",
+   "o": [
+    "El principi de Pascal.",
+    "L’equació de Bernoulli.",
+    "El teorema de Torricelli.",
+    "El principi d’Arquimedes."
+   ],
+   "a": 0,
+   "e": "Les eines hidràuliques (com el gat hidràulic del manual) es basen en el principi de Pascal: la pressió es transmet a tot el líquid i multiplica la força segons la relació de superfícies.",
+   "p": "11"
+  },
+  {
+   "id": "t13-o002",
+   "tema": 13,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quina de les accions següents augmenta més el rendiment hidràulic d’una instal·lació de 25 mm de diàmetre si la bomba ens ofereix un cabal constant?",
+   "o": [
+    "Afegir una segona instal·lació de 25 mm igual i en paral·lel a la primera.",
+    "Substituir la instal·lació de 25 mm per una de 45 mm.",
+    "Tancar parcialment el maneral augmentant la velocitat de sortida.",
+    "Prolongar la instal·lació amb un tram de mànega de 25 m."
+   ],
+   "a": 1,
+   "e": "Les pèrdues de càrrega són inversament proporcionals a la 5a potència del diàmetre: passar de 25 a 45 mm les redueix molt més que posar una segona línia de 25 en paral·lel. Allargar o escanyar augmenta les pèrdues.",
+   "p": "21 i 24"
+  },
+  {
+   "id": "t13-o003",
+   "tema": 13,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Assenyala quina de les expressions següents descriu millor l’efecte Venturi:",
+   "o": [
+    "En reduir la secció de la canonada augmenta la velocitat del fluid, augmentant la pressió estàtica i reduint la dinàmica, cosa que permet la succió de fluid extern al sistema.",
+    "En reduir la secció de la canonada augmenta la velocitat del fluid, augmentant la pressió estàtica i la dinàmica, cosa que evita la succió de fluid extern al sistema.",
+    "En reduir la secció de la canonada augmenta la velocitat del fluid, augmentant la pressió dinàmica i reduint l’estàtica, cosa que permet la succió de fluid extern al sistema.",
+    "En reduir la secció de la canonada disminueix la velocitat del fluid, augmentant la pressió dinàmica i reduint l’estàtica, cosa que permet la sortida de fluid a l’exterior del sistema."
+   ],
+   "a": 2,
+   "e": "A l'estretament augmenta la velocitat (continuïtat); el que es guanya en pressió dinàmica es perd en pressió estàtica, que pot quedar per sota de l'atmosfèrica i provocar succió (premescladors).",
+   "p": "24-25"
+  },
+  {
+   "id": "t13-o004",
+   "tema": 13,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quina d’aquestes mesures indica una pressió més elevada?",
+   "o": [
+    "6 bar.",
+    "87 psi.",
+    "750 kPa.",
+    "90 m.c.a."
+   ],
+   "a": 3,
+   "e": "1 psi ≈ 6895 Pa (87 psi ≈ 6 bar), 750 kPa = 7,5 bar i 1 m.c.a. ≈ 9,8 kPa, de manera que 90 m.c.a. ≈ 8,8 bar (pràcticament 9 bar, amb 1 bar = 10 m.c.a.).",
+   "p": "8"
+  },
+  {
+   "id": "t13-o005",
+   "tema": 13,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Has de buidar un dipòsit que conté 5 m3 de líquid i que està obert per la part superior. Obres una vàlvula amb sortida ubicada a la base del dipòsit i veus que en 10 minuts s’ha buidat la meitat del contingut. Quin temps trigarà a buidar-se la meitat restant?",
+   "o": [
+    "Es buidarà en menys temps, perquè oferirà menys resistència. .",
+    "Es buidarà en el mateix temps, perquè el volum és el mateix.",
+    "Es buidarà en més temps, perquè es redueix la velocitat de sortida.",
+    "No es podrà buidar completament, perquè la pressió atmosfèrica ho impedeix."
+   ],
+   "a": 2,
+   "e": "Segons Torricelli la velocitat de sortida depèn només de l'alçada de líquid per sobre del forat; en baixar el nivell, la velocitat (i el cabal) disminueix i la segona meitat triga més.",
+   "p": "25-26"
+  },
+  {
+   "id": "t13-o006",
+   "tema": 13,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Les pèrdues de càrrega depenen d'una sèrie de factors. Quin dels següents factors NO influeix en les pèrdues de càrrega d’un líquid que circula per una mànega rígida?",
+   "o": [
+    "La viscositat del líquid.",
+    "El diàmetre de la mànega.",
+    "El cabal que hi circula.",
+    "La pressió a la qual circula."
+   ],
+   "a": 3,
+   "e": "Les pèrdues depenen de la longitud, del cabal (velocitat al quadrat), del diàmetre i del coeficient de fricció, que depèn de la rugositat i la viscositat. La pressió no hi intervé (en mànega rígida).",
+   "p": "20-21"
+  },
+  {
+   "id": "t13-o007",
+   "tema": 13,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "L’enunciat: “la velocitat de l’aigua quan s'escapa per un forat a la part inferior d’un dipòsit omplert a una profunditat h és igual a la velocitat que tindria en caure lliurement a la mateixa altura h”, descriu:",
+   "o": [
+    "El principi de Pascal.",
+    "El principi d’Arquímedes.",
+    "Un fluid Newtonià.",
+    "El teorema de Torricelli."
+   ],
+   "a": 3,
+   "e": "El teorema de Torricelli relaciona la velocitat de sortida per un forat amb l'alçada de líquid que té per sobre (l'energia potencial es transforma en cinètica).",
+   "p": "25-26"
+  },
+  {
+   "id": "t13-o008",
+   "tema": 13,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Depositem en una piscina olímpica plena d’aigua en condicions normals un cos d'1dm3 de volum amb una densitat de 1.500kg/m3. Quin serà el comportament d’aquest cos dins la piscina? (considereu g=10m/s2)",
+   "o": [
+    "Surarà.",
+    "S’enfonsarà.",
+    "Es quedarà en equilibri a la meitat de la profunditat de la piscina.",
+    "No hi ha dades suficients per determinar-ho."
+   ],
+   "a": 1,
+   "e": "La seva densitat relativa és 1,5 (>1): l'empenta (pes de l'aigua desplaçada, 10 N) és menor que el seu pes (15 N) i s'enfonsa.",
+   "p": "5 i 11"
+  },
+  {
+   "id": "t13-o009",
+   "tema": 13,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Una canonada té una secció d’entrada de 0,5m2 d’àrea i la velocitat del fluid és de 0,5 m/s. Si la secció de sortida té una àrea d'1,0m2, quina és la velocitat del fluid i el cabal en aquesta secció? (considereu el fluid incompressible i el flux uniform)",
+   "o": [
+    "v =0,25 m/s i Q=0,25m3/s.",
+    "v=1,0 m/s i Q=1,0 m3/s.",
+    "v =0,25 m3/s i Q=0,25m/s.",
+    "v =1,0 m3/s i Q=0,25m/s."
+   ],
+   "a": 0,
+   "e": "Q = S·v = 0,5·0,5 = 0,25 m³/s, constant (continuïtat); a la sortida v = 0,25/1,0 = 0,25 m/s. Les opcions c i d tenen les unitats canviades.",
+   "p": "13-14"
+  },
+  {
+   "id": "t13-o010",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quina és la pressió hidrostàtica d'un punt de la base d'un dipòsit circular de 10 m d'alçada, el qual està omplert un 60 % de la seva capacitat? (preneu g = 10 m/s2)",
+   "o": [
+    "0,60 mca.",
+    "1,00 Kp/cm2.",
+    "0,06 N.",
+    "0,06 Mpa."
+   ],
+   "a": 3,
+   "e": "La columna és de 6 m: P = ρ·g·h = 1000·10·6 = 60.000 Pa = 0,06 MPa (0,6 bar o 6 m.c.a.).",
+   "p": "10"
+  },
+  {
+   "id": "t13-o011",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Vull minimitzar les pèrdues de càrrega d'una instal·lació d'extinció de foc forestal. Selecciona l'opció correcta:",
+   "o": [
+    "Augmentar la longitud de mànega, disminuir el diàmetre de la mànega i augmentar la rugositat de la mànega.",
+    "Disminuir la longitud de mànega, augmentar el diàmetre de la mànega i disminuir la rugositat de la mànega.",
+    "Disminuir la longitud de mànega, augmentar el diàmetre de la mànega i augmentar la rugositat de la mànega.",
+    "Disminuir la longitud de mànega, disminuir el diàmetre de la mànega i disminuir la rugositat de la mànega"
+   ],
+   "a": 1,
+   "e": "Les pèrdues lineals són proporcionals a la longitud i a la rugositat interior i inversament proporcionals al diàmetre.",
+   "p": "20-21"
+  },
+  {
+   "id": "t13-o012",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Disposem d'un recipient ple d'aigua i tancat per dos èmbols: (A) i (B). La superfície de l'èmbol (A) és el doble de l'èmbol (B). Si exercim una força (F) a l'èmbol (B) superior a 0, obtindrem una força a l'èmbol (A) que compleix que:",
+   "o": [
+    "FA > FB.",
+    "FA < FB.",
+    "FA = FB.",
+    "FA = 0."
+   ],
+   "a": 0,
+   "e": "Pel principi de Pascal la pressió és la mateixa als dos èmbols; com que F = P·S, l'èmbol de doble superfície rep el doble de força.",
+   "p": "11"
+  },
+  {
+   "id": "t13-o013",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Disposem d'una canonada de secció circular amb un tram a l'entremig de menor diàmetre que conté un flux d'aigua constant. Quina de les afirmacions següents és INCORRECTA en relació amb l'efecte Venturi?",
+   "o": [
+    "La velocitat del flux d'aigua en el tram a l'entremig augmentarà.",
+    "La pressió dinàmica en un punt del tram a l'entremig augmentarà.",
+    "La pressió estàtica en un punt del tram a l'entremig augmentarà.",
+    "El cabal d'entrada i sortida es mantindrà."
+   ],
+   "a": 2,
+   "e": "A l'estretament la pressió estàtica DISMINUEIX, perquè es transforma en pressió dinàmica en augmentar la velocitat; el cabal es manté.",
+   "p": "24-25"
+  },
+  {
+   "id": "t13-o014",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Segons el teorema de Torricelli, la velocitat del flux de sortida de l'aigua (fluid ideal) d'un dipòsit amb una obertura a la seva part inferior depèn de:",
+   "o": [
+    "La gravetat, l'alçada de la columna d'aigua i el diàmetre de l'obertura.",
+    "La gravetat i l'alçada de la columna d'aigua.",
+    "L'alçada de la columna d'aigua i el diàmetre de l'obertura.",
+    "La gravetat, l'alçada de la columna d'aigua i la rugositat de les parets del dipòsit."
+   ],
+   "a": 1,
+   "e": "La velocitat de sortida (v = √2gh) no depèn de la mida del forat, només de l'alçada de la columna de líquid (i de g).",
+   "p": "26"
+  },
+  {
+   "id": "t13-o015",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Disposem d'una canonada de secció circular amb una àrea al punt inicial de 200 dm2 i de 100 dm2 al punt final. La velocitat del flux d'aigua al punt inicial és de 2 m/s. Quina és la seva velocitat al punt final?",
+   "o": [
+    "4 m3/s",
+    "1 m3/s",
+    "4 m/s",
+    "1 m/s"
+   ],
+   "a": 2,
+   "e": "Per continuïtat S1·v1 = S2·v2: si la secció es redueix a la meitat la velocitat es duplica, 4 m/s (atenció a les unitats de les opcions a i b).",
+   "p": "14"
+  },
+  {
+   "id": "t13-o016",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Si ens referim a l’equació de continuïtat en hidrodinàmica, quina afirmació és INCORRECTA?",
+   "o": [
+    "Per tal que es compleixi la conducció ha de ser perfectament estanca.",
+    "Estableix que si disminueix la secció d’una conducció augmentarà la velocitat del líquid que hi circula.",
+    "Diu que el cabal es mantindrà constant al llarg de tota una instal·lació.",
+    "Estableix que la suma de les pressions dinàmica i estàtica serà zero."
+   ],
+   "a": 3,
+   "e": "La continuïtat diu que el cabal és constant (Q = S1·v1 = S2·v2) en una conducció sense derivacions; no diu res que la suma de pressions sigui zero (això seria una deformació de Bernoulli).",
+   "p": "14"
+  },
+  {
+   "id": "t13-o017",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Si parlem de pressió dinàmica, quina resposta és CORRECTA?",
+   "o": [
+    "Depèn de la densitat i de la velocitat del líquid.",
+    "Depèn de la densitat i de la quantitat de líquid.",
+    "Depèn de l’alçada i de la quantitat de líquid.",
+    "Depèn de l’alçada i de la densitat del líquid."
+   ],
+   "a": 0,
+   "e": "La pressió dinàmica és ½·ρ·v²: depèn de la densitat i de la velocitat. La que depèn de l'alçada i la densitat és la pressió de columna (ρgh).",
+   "p": "15"
+  },
+  {
+   "id": "t13-o018",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Quina afirmació és INCORRECTA respecte de les pèrdues de càrrega?",
+   "o": [
+    "Augmenten amb la pressió.",
+    "Són directament proporcionals a la longitud de la conducció.",
+    "Són inversament proporcionals al diàmetre de la conducció.",
+    "Augmenten amb el cabal."
+   ],
+   "a": 0,
+   "e": "Les pèrdues augmenten amb la longitud i amb el quadrat del cabal i disminueixen amb el diàmetre; la pressió no figura entre els factors.",
+   "p": "20-21"
+  },
+  {
+   "id": "t13-o019",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Un manòmetre mesura la pressió:",
+   "o": [
+    "Absoluta.",
+    "Relativa.",
+    "Atmosfèrica.",
+    "De referència."
+   ],
+   "a": 1,
+   "e": "El manòmetre Bourdon té el tub envoltat de pressió atmosfèrica i per tant mesura la pressió relativa o manomètrica.",
+   "p": "9"
+  },
+  {
+   "id": "t13-o020",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Si parlem de pressió estàtica, quina resposta és CORRECTA?",
+   "o": [
+    "Depèn de la densitat i de la velocitat del líquid.",
+    "Depèn de la densitat i de la quantitat de líquid.",
+    "Depèn de l’alçada i de la quantitat de líquid.",
+    "Depèn de l’alçada i de la densitat del líquid."
+   ],
+   "a": 3,
+   "e": "En un líquid en repòs P = ρ·g·h: depèn només de l'alçada de la columna i de la densitat, no de la quantitat de líquid.",
+   "p": "10"
+  },
+  {
+   "id": "t13-o021",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "L’alçada màxima efectiva a la qual pot aspirar una bomba hidràulica:",
+   "o": [
+    "És superior a l’alçada màxima teòrica d’aspiració.",
+    "És inferior a l’alçada màxima teòrica d’aspiració.",
+    "És de 10.33 metres.",
+    "És inversament proporcional a la pressió atmosfèrica."
+   ],
+   "a": 1,
+   "e": "Pel buit imperfecte, la pressió de vapor, l'energia cinètica i les pèrdues de càrrega, a la pràctica no s'aspira més de 7-8 m, per sota del màxim teòric (~10 m).",
+   "p": "26-27"
+  },
+  {
+   "id": "t13-o022",
+   "tema": 13,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Les pèrdues de càrrega en una instal·lació:",
+   "o": [
+    "Seran més petites com més llarga sigui la instal·lació.",
+    "Seran més grans com més gran sigui el diàmetre de les mànegues.",
+    "Seran més petites com més gran sigui el diàmetre de les mànegues.",
+    "Serà independent de la llargada de la instal·lació"
+   ],
+   "a": 2,
+   "e": "Són inversament proporcionals a la 5a potència del diàmetre i directament proporcionals a la longitud.",
+   "p": "21"
+  },
+  {
+   "id": "t13-o023",
+   "tema": 13,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "En un fluid en repòs on la pressió total és de 100.000 Pa i la pressió estàtica és de 100.000 Pa, quina és la pressió dinàmica?",
+   "o": [
+    "100.000 Pa",
+    "1 Pa",
+    "200.000 Pa",
+    "0 Pa"
+   ],
+   "a": 3,
+   "e": "La pressió dinàmica (½ρv²) està associada a la velocitat; amb el fluid en repòs és zero i tota la pressió és estàtica.",
+   "p": "15-16"
+  },
+  {
+   "id": "t13-o024",
+   "tema": 13,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Què és el cabal?",
+   "o": [
+    "És la quantitat d'aigua que passa per la secció d'un conducte per unitat de temps.",
+    "És la força que fa l'aigua per unitat de superfície",
+    "És la quantitat d'aigua que passa per una instal·lació per unitat de superfície.",
+    "És la mesura de projecció de l'aigua en brollar per un orifici en funció de la secció de l'orifici."
+   ],
+   "a": 0,
+   "e": "El cabal és el volum que travessa una secció en un temps determinat (Q = V/t = S·v). Força per unitat de superfície és la pressió.",
+   "p": "13"
+  },
+  {
+   "id": "t13-o025",
+   "tema": 13,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Si augmentem la secció d'una instal·lació de mànegues mantenint la velocitat de l'aigua:",
+   "o": [
+    "Augmenta la pressió dinàmica dins de la instal·lació, ja que va relacionada directament amb el cabal.",
+    "Això és impossible, ja que en augmentar la secció augmenta inevitablement la velocitat.",
+    "Augmenta el cabal.",
+    "Augmenta la pressió estàtica, ja que la força que fa l'aigua contra les parets de la instal·lació es més gran."
+   ],
+   "a": 2,
+   "e": "Q = S·v: amb la mateixa velocitat, més secció implica més cabal (per això a igual velocitat la Ø70 dona més l/min que la Ø25).",
+   "p": "13"
+  },
+  {
+   "id": "t13-o026",
+   "tema": 13,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Quina pressió marcaria el manòmetre connectat a l'extrem superior d'un tub de 10 m immers en la seva part inferior dins d'un contenidor d'aigua si aspirem l'aigua fins a fer-la pujar fins a l'alçada de 7 m?",
+   "o": [
+    "7 mca.",
+    "-0,3 bar.",
+    "-0,7 bar.",
+    "1 Atm."
+   ],
+   "a": 2,
+   "e": "Per sostenir 7 m de columna cal una depressió equivalent (1 bar = 10 m.c.a.): el manòmetre, que mesura pressió relativa, marca -0,7 bar.",
+   "p": "9 i 26"
+  },
+  {
+   "id": "t13-o027",
+   "tema": 13,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "El francès Blaise Pascal va investigar sobre el concepte de pressió i el buit, però el principi de Pascal és:",
+   "o": [
+    "La pressió aplicada a un líquid tancat dins un recipient es transmet per igual a tots els punts del líquid i sempre és perpendicular a la superfície",
+    "En un tub tancat on circula aigua, a mesura que anem augmentant la velocitat del líquid que hi circula, tant la pressió estàtica com la dinàmica del sistema augmenten",
+    "La pressió augmenta a mesura que anem baixant la cota",
+    "La mínima pressió absoluta assolible és de -1 bar"
+   ],
+   "a": 0,
+   "e": "Pascal: la pressió en un líquid tancat i en repòs es transmet amb la mateixa intensitat a tots els punts i a les parets del recipient. «La pressió augmenta en baixar la cota» descriu Stevin, i la de -1 bar és falsa (la pressió absoluta mínima és 0).",
+   "p": "11"
+  },
+  {
+   "id": "t13-o028",
+   "tema": 13,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "La diferència de pressió a la base entre una banyera immensa amb 3 m3 d’aigua i un tub prim amb 0’1 m3 d’aigua depèn:",
+   "o": [
+    "De l’altura del líquid de la banyera i del tub, i de la densitat dels líquids",
+    "Serà sempre la mateixa si el líquid és el mateix",
+    "De la superfície i la forma de la banyera i del tub",
+    "De la superfície de la banyera i del tub i de la densitat dels líquids"
+   ],
+   "a": 0,
+   "e": "Segons la llei de Stevin la pressió no depèn del volum ni de la forma del recipient, només de l'altura de la columna i de la densitat.",
+   "p": "10"
+  },
+  {
+   "id": "t13-o029",
+   "tema": 13,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "En una canonada rígida en què està circulant l’aigua, mesurem la pressió estàtica i dinàmica del punt mig de la canonada. Quan tanquem l’aixeta del final de la canonada, al punt que mesurem:",
+   "o": [
+    "No hi ha variació per haver tancat l’aixeta",
+    "La pressió estàtica augmenta i la dinàmica disminueix",
+    "La pressió estàtica i la dinàmica s’igualen",
+    "La pressió estàtica disminueix i la dinàmica augmenta"
+   ],
+   "a": 1,
+   "e": "En tancar l'aixeta la velocitat s'anul·la: desapareix la pressió dinàmica i el nivell dels piezòmetres (pressió estàtica) torna a pujar.",
+   "p": "14-16"
+  },
+  {
+   "id": "t13-o030",
+   "tema": 13,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "La llei fonamental de la hidrostàtica ens diu que:",
+   "o": [
+    "La diferència de pressió entre dos punts d’un líquid depèn tan sols de la profunditat entre si i de la densitat",
+    "Totes les respostes formen part de la llei fonamental de la hidrostàtica",
+    "La pressió atmosfèrica és el que ens permet aspirar",
+    "Els efectes que provoca una força no depenen només de la seva intensitat sinó també de com es reparteix en el cos on l’apliquem"
+   ],
+   "a": 0,
+   "e": "La llei de Stevin: la diferència de pressió entre dos punts d'un líquid en repòs és proporcional a la diferència d'alçada i a la densitat.",
+   "p": "10"
+  },
+  {
+   "id": "t13-o031",
+   "tema": 13,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "El cabal:",
+   "o": [
+    "Totes les respostes són correctes",
+    "Està relacionat amb la velocitat que té l’aigua en el conducte i amb la secció d’aquest conducte",
+    "El litre/minut (l/min), metres cúbics/minut (m3 /min) i metres cúbics hora (m3 /h) són unitats per mesurar el cabal",
+    "És la quantitat d’aigua que passa per la secció d’un conducte en la unitat de temps"
+   ],
+   "a": 0,
+   "e": "Totes són certes: Q = V/t = S·v, i es pot expressar en m³/s, l/min, m³/h o qualsevol volum/temps.",
+   "p": "13"
+  },
+  {
+   "id": "t13-o032",
+   "tema": 13,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Quina d’aquestes condicions és necessària per tal de produir l’efecte Venturi?",
+   "o": [
+    "Totes són condicions necessàries",
+    "Un augment de la pressió estàtica en el punt on es vol obtenir l’efecte Venturi",
+    "Una disminució de la pressió dinàmica en el punt on es vol obtenir l’efecte Venturi",
+    "Un augment de la velocitat de l’aigua que passa pel conducte"
+   ],
+   "a": 3,
+   "e": "L'efecte Venturi es basa en l'augment de velocitat a l'estretament, que fa pujar la pressió dinàmica i baixar l'estàtica (just al revés del que diuen b i c).",
+   "p": "24"
+  },
+  {
+   "id": "t13-o033",
+   "tema": 13,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Per unes mànegues de la mateixa longitud i del mateix material s’hi fa circular aigua a la mateixa velocitat. La mànega A té el doble de diàmetre que la mànega B. El cabal que circularà per la mànega A serà:",
+   "o": [
+    "1’5 vegades el cabal que circula per la mànega B",
+    "2 vegades el cabal que circula per la mànega B",
+    "4 vegades el cabal que circula per la mànega B",
+    "8 vegades el cabal que circula per la mànega B"
+   ],
+   "a": 2,
+   "e": "Q = S·v i la secció és proporcional al quadrat del diàmetre: doble diàmetre, quàdruple secció i quàdruple cabal a igual velocitat.",
+   "p": "13"
+  },
+  {
+   "id": "t13-o034",
+   "tema": 13,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Un punt qualsevol a l’interior d’una massa líquida en repòs està sotmès a una pressió que:",
+   "o": [
+    "És igual a la pressió a què estan sotmesos tots els altres punts de la massa líquida",
+    "És funció únicament de la profunditat a la qual es troba el punt per a cada líquid",
+    "És funció de la profunditat a la qual es troba el punt i de la direcció de la pressió a la qual està sotmès, per a cada líquid",
+    "És funció de la distància a la qual es troba, respecte a les parets del contenidor, per a cada líquid"
+   ],
+   "a": 1,
+   "e": "Per a un líquid donat (densitat fixa), la pressió hidrostàtica només depèn de la profunditat; a igual profunditat és la mateixa en qualsevol punt.",
+   "p": "10"
+  },
+  {
+   "id": "t13-o035",
+   "tema": 13,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Els fluids estan constituïts per mol.lècules, les quals estan unides entre elles per unes forces de cohesió que són relativament petites. Això explica que...",
+   "o": [
+    "Els fluids ofereixin poca resistència a la deformació en sentit tangencial",
+    "Els fluids ofereixin molta resistència a la deformació en sentit tangencial",
+    "Els fluids no s’adaptin a la forma dels recipients que els contenen",
+    "Els fluids no es puguin expansionar malgrat tot"
+   ],
+   "a": 0,
+   "e": "Un fluid flueix i es deforma contínuament sota l'acció d'una força per petita que sigui i s'adapta al recipient que el conté.",
+   "p": "5"
+  },
+  {
+   "id": "t13-o036",
+   "tema": 13,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Les lleis de la hidràulica són generals:",
+   "o": [
+    "Per a tots els gasos",
+    "Per a determinats líquids",
+    "Per a tots els líquids",
+    "Per a tots els fluids (líquids i gasos)"
+   ],
+   "a": 2,
+   "e": "La hidràulica és l'aplicació de la mecànica de fluids als líquids (la mecànica de fluids inclou també els gasos).",
+   "p": "5"
+  },
+  {
+   "id": "t13-o037",
+   "tema": 13,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "En condicions ideals sense frecs, quina és l’alçada màxima aproximada d’aigua que una bomba centrífuga pot aspirar (l’alçada entra com a distància entre l’eix de la bomba i la superfície lliure de l’aigua en un ambient a pressió atmosfèrica normal):",
+   "o": [
+    "5 metres",
+    "Depèn del diàmetre del tub d’aplicació de la bomba",
+    "10 metres",
+    "Depèn de la potència del motor de la bomba"
+   ],
+   "a": 2,
+   "e": "És la pressió atmosfèrica la que empeny l'aigua: amb buit perfecte a nivell del mar arriba a uns 10 m de columna (1 atm ≈ 10 m.c.a.); a la pràctica, 7-8 m.",
+   "p": "26-27"
+  },
+  {
+   "id": "t13-o038",
+   "tema": 13,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "La densitat relativa d’un líquid respecte de l’aigua s’expressa en la unitat següent:",
+   "o": [
+    "Cap de les respostes proposades. És adimensional",
+    "Kp/m3",
+    "Kg/m3",
+    "N/m"
+   ],
+   "a": 0,
+   "e": "La densitat relativa és una relació entre densitats i no té unitats.",
+   "p": "5"
+  },
+  {
+   "id": "t13-o039",
+   "tema": 13,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "Quina de les següents equivalències d’unitats de pressió es pot donar per vàlida a nivell pràctic?",
+   "o": [
+    "10 atmosferes = 10.000 pascals",
+    "1 atmosfera = 100 pascals",
+    "10 metres de columna d’aigua = 1.000 pascals",
+    "1 kg/cm2 = 100.000 pascals"
+   ],
+   "a": 3,
+   "e": "Segons la taula d'unitats, 1 kg/cm² ≈ 100.000 Pa (≈ 1 bar). 1 atm = 101.325 Pa i 10 m.c.a. ≈ 1 bar = 100.000 Pa.",
+   "p": "8"
+  },
+  {
+   "id": "t13-o040",
+   "tema": 13,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "La definició següent: “La pressió exercida en un punt d’un líquid es transmet íntegrament i en totes les direccions a tots els punts del líquid”, correspon:",
+   "o": [
+    "Al principi de Coulomb",
+    "Al principi de Pascal",
+    "Al principi d’Arquímedes",
+    "Al teorema fonamental de la hidrostàtica"
+   ],
+   "a": 1,
+   "e": "És l'enunciat del principi de Pascal; Arquímedes tracta l'empenta i el teorema fonamental (Stevin) la variació de pressió amb la profunditat.",
+   "p": "11"
+  },
+  {
+   "id": "t13-o041",
+   "tema": 13,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "Tres tubs iguals estan plens, l’un d’aigua, l’altre d’oli, i l’altre de mercuri. Quin tub rebrà més pressió a la seva base?",
+   "o": [
+    "El tub amb mercuri",
+    "El tub amb aigua",
+    "El tub amb oli",
+    "Tots tres tubs rebran la mateixa pressió a la base"
+   ],
+   "a": 0,
+   "e": "Amb la mateixa alçada de columna, P = ρ·g·h és més gran per al líquid més dens, el mercuri.",
+   "p": "10"
+  },
+  {
+   "id": "t13-o042",
+   "tema": 13,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Tres provetes cilíndriques que tenen 1 cm2 de secció, estan en posició vertical i contenen: la primera, 1 kg d’aigua. La segona, 1 kg d’oli. La tercera, 1 kg de mercuri. Quina de les tres provetes presenta més pressió en la base?",
+   "o": [
+    "La que conté aigua",
+    "La que conté oli perquè la columna és més alta",
+    "La que conté mercuri",
+    "Les tres provetes presenten la mateixa pressió"
+   ],
+   "a": 3,
+   "e": "P = F/S: el pes (1 kg) i la secció (1 cm²) són iguals a les tres, per tant la pressió a la base és la mateixa (la columna més baixa compensa la densitat més gran).",
+   "p": "7 i 10"
+  },
+  {
+   "id": "t13-o043",
+   "tema": 13,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "A nivell pràctic, quina d’aquestes equivalències en la mesura de la pressió es considera correcta?",
+   "o": [
+    "Totes les respostes proposades són correctes",
+    "1 bar = 1’5 atmosferes",
+    "100 kilopascals = 1 kg/cm2",
+    "1 bar = 15 metres de columna d’aigua"
+   ],
+   "a": 2,
+   "e": "A efectes pràctics 1 bar = 1 kg/cm² = 1 atm = 100.000 Pa = 100 kPa, i 1 bar = 10 m.c.a.",
+   "p": "8"
+  },
+  {
+   "id": "t13-o044",
+   "tema": 13,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "La diferència de pressió entre dos punts, en hidrostàtica, té influència de:",
+   "o": [
+    "La forma del recipient",
+    "La quantitat d’aigua que hi ha",
+    "La diferència de nivell",
+    "La magnitud del recipient"
+   ],
+   "a": 2,
+   "e": "La diferència de pressió entre dos punts d'un líquid en repòs només depèn de la diferència d'alçada i de la densitat.",
+   "p": "10"
+  },
+  {
+   "id": "t13-o045",
+   "tema": 13,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Una matèria, l’anomenem líquid si:",
+   "o": [
+    "No es pot comprimir",
+    "S’adapta a la forma del recipient que la conté i no es pot comprimir",
+    "S’adapta a la forma del recipient que la conté",
+    "No es deforma"
+   ],
+   "a": 1,
+   "e": "Els fluids s'adapten al recipient i, a diferència dels gasos, els líquids es consideren incompressibles.",
+   "p": "5"
+  },
+  {
+   "id": "t13-o046",
+   "tema": 13,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Quina de les afirmacions següents és incorrecta?",
+   "o": [
+    "La pressió a l’interior d’un líquid depèn de la seva densitat",
+    "La pressió creix a mesura que ens enfonsem en el mar",
+    "La pressió creix a mesura que ens elevem en l’atmosfera",
+    "En un líquid en equilibri la pressió es transmet a tots els punts"
+   ],
+   "a": 2,
+   "e": "La pressió atmosfèrica disminueix amb l'altitud perquè queda menys aire per damunt (uns 0,129 m.c.a. cada 100 m).",
+   "p": "9"
+  },
+  {
+   "id": "t13-o047",
+   "tema": 13,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "En un mateix líquid la pressió és:",
+   "o": [
+    "Inversament proporcional a la profunditat",
+    "Igual a la profunditat",
+    "Indiferent a la profunditat",
+    "Directament proporcional a la profunditat"
+   ],
+   "a": 3,
+   "e": "La llei de Stevin estableix que la pressió és directament proporcional a la profunditat (P = ρgh).",
+   "p": "10"
+  },
+  {
+   "id": "t13-o048",
+   "tema": 13,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "1 bar és aproximadament igual a:",
+   "o": [
+    "1 m.c.a.",
+    "0’1 atm",
+    "10 m.c.a.",
+    "0’1 kg/cm2"
+   ],
+   "a": 2,
+   "e": "Regla pràctica de bombers: 1 bar = 10 metres de columna d'aigua (i ≈ 1 atm ≈ 1 kg/cm²).",
+   "p": "8"
+  },
+  {
+   "id": "t13-o049",
+   "tema": 13,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Quina capacitat i quina pressió hi ha en un tub ple d’aigua, de 1 cm2 de secció i 10 m d’alçada, tenint en compte que la mesura de pressió s’ha de calcular a la part més baixa:",
+   "o": [
+    "1 litre i 1 bar",
+    "1 litre i 10 bars",
+    "0’1 litre i 1 bar",
+    "10 litres i 1 bar"
+   ],
+   "a": 0,
+   "e": "Volum = 1 cm² · 1000 cm = 1000 cm³ = 1 litre; 10 m de columna d'aigua equivalen a 1 bar, independentment de la secció.",
+   "p": "8 i 10"
+  },
+  {
+   "id": "t13-o050",
+   "tema": 13,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Dues bombes de les mateixes característiques, estan traient aigua a diferents alçades d’aspiració. Quina de les dues podrà treure més cabal?",
+   "o": [
+    "La que treballi a la meitat de les revolucions, donat que no hi hauran cavitacions",
+    "La bomba que aspira a menys alçada",
+    "La mateixa, donat que l’alçada només influeix en la pressió",
+    "La que treballi forçada"
+   ],
+   "a": 1,
+   "e": "Com més alçada d'aspiració, menys energia disponible per moure l'aigua i menys cabal; les corbes de la bomba ho mostren.",
+   "p": "27 i 36"
+  },
+  {
+   "id": "t13-o051",
+   "tema": 13,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quina força cal aplicar sobre una superfície de 20 m2 per assolir una pressió de 100 pascals?",
+   "o": [
+    "2.000 N.",
+    "200 N.",
+    "5 N.",
+    "1.000 N."
+   ],
+   "a": 0,
+   "e": "P = F/S, per tant F = P·S = 100 Pa · 20 m² = 2.000 N.",
+   "p": "7"
+  },
+  {
+   "id": "t13-o052",
+   "tema": 13,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "En les bombes centrífugues, la direcció del flux a la sortida del rodet és:",
+   "o": [
+    "Perpendicular a l’eix.",
+    "Paral·lela a l’eix.",
+    "Mixta.",
+    "Perpendicular a 20º de l’eix."
+   ],
+   "a": 0,
+   "e": "A la bomba centrífuga l'aigua entra axialment pel centre del rodet i la força centrífuga l'impulsa radialment cap a l'exterior, perpendicular a l'eix, fins a la voluta.",
+   "p": "29"
+  },
+  {
+   "id": "t13-g001",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, la hidroestàtica és la part de la hidràulica que s'ocupa de l'estudi dels fluids:",
+   "o": [
+    "En moviment dins de conduccions.",
+    "En equilibri, és a dir, en repòs.",
+    "En règim turbulent.",
+    "Gasosos sotmesos a pressió."
+   ],
+   "a": 1,
+   "e": "La hidroestàtica estudia els fluids en equilibri (repòs) i la hidrodinàmica, els fluids en moviment.",
+   "p": "5"
+  },
+  {
+   "id": "t13-g002",
+   "tema": 13,
+   "of": null,
+   "q": "Quina és, aproximadament, la densitat de l'aigua de mar segons el manual?",
+   "o": [
+    "1000 kg/m³",
+    "1025 kg/m³",
+    "1100 kg/m³",
+    "985 kg/m³"
+   ],
+   "a": 1,
+   "e": "L'aigua de mar, amb sals dissoltes, és una mica més densa que la dolça (1000 kg/m³): uns 1025 kg/m³.",
+   "p": "5"
+  },
+  {
+   "id": "t13-g003",
+   "tema": 13,
+   "of": null,
+   "q": "En el Sistema Internacional, la viscositat dinàmica es mesura en:",
+   "o": [
+    "kg/m³",
+    "N/m",
+    "bar·m",
+    "Pa·s"
+   ],
+   "a": 3,
+   "e": "La viscositat dinàmica (η) es mesura en Pa·s; l'aigua té 0,001 Pa·s.",
+   "p": "6"
+  },
+  {
+   "id": "t13-g004",
+   "tema": 13,
+   "of": null,
+   "q": "Quina viscositat dinàmica atribueix el manual a l'aigua?",
+   "o": [
+    "0,001 Pa·s",
+    "0,1 Pa·s",
+    "5 Pa·s",
+    "0,065 Pa·s"
+   ],
+   "a": 0,
+   "e": "L'aigua té una viscositat molt baixa, 0,001 Pa·s; un oli vegetal entre 0,065 i 0,1 i la mel pot superar els 5 Pa·s.",
+   "p": "6"
+  },
+  {
+   "id": "t13-g005",
+   "tema": 13,
+   "of": null,
+   "q": "Com varia la viscositat amb la temperatura?",
+   "o": [
+    "En els líquids augmenta en augmentar la temperatura i en els gasos disminueix.",
+    "En líquids i gasos disminueix sempre en augmentar la temperatura.",
+    "No varia amb la temperatura, només amb la densitat.",
+    "En els líquids disminueix en augmentar la temperatura i en els gasos és a l'inrevés."
+   ],
+   "a": 3,
+   "e": "En els líquids la viscositat baixa quan puja la temperatura; en els gasos passa el contrari.",
+   "p": "6"
+  },
+  {
+   "id": "t13-g006",
+   "tema": 13,
+   "of": null,
+   "q": "El punt d'ebullició d'un líquid és la temperatura a la qual:",
+   "o": [
+    "La seva pressió de vapor s'iguala a la pressió de l'ambient que l'envolta.",
+    "La seva densitat s'iguala a la de l'aigua dolça a 4 °C i a pressió normal.",
+    "La seva tensió superficial s'anul·la.",
+    "La seva viscositat dinàmica arriba al mínim."
+   ],
+   "a": 0,
+   "e": "El líquid bull quan la pressió de vapor iguala la pressió ambient; per això a més altitud bull a menys temperatura.",
+   "p": "6"
+  },
+  {
+   "id": "t13-g007",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, a dalt d'una muntanya de 3000 m, l'aigua bull a uns:",
+   "o": [
+    "90 ºC",
+    "100 ºC",
+    "110 ºC",
+    "75 ºC"
+   ],
+   "a": 0,
+   "e": "A 3000 m la pressió atmosfèrica és menor i l'aigua bull a menys temperatura, uns 90 ºC.",
+   "p": "6"
+  },
+  {
+   "id": "t13-g008",
+   "tema": 13,
+   "of": null,
+   "q": "Quina és la pressió de vapor de l'aigua a temperatura ambient que indica el manual?",
+   "o": [
+    "0,316 bar",
+    "1,013 bar",
+    "0,129 bar",
+    "0,0316 bar"
+   ],
+   "a": 3,
+   "e": "A temperatura ambient la pressió de vapor de l'aigua és només de 0,0316 bar; si es fa el buit per sota d'aquest valor, l'aigua bull.",
+   "p": "6"
+  },
+  {
+   "id": "t13-g009",
+   "tema": 13,
+   "of": null,
+   "q": "Amb quina finalitat s'afegeixen additius humectants o tensioactius a l'aigua d'extinció?",
+   "o": [
+    "Reduir la tensió superficial perquè penetri millor en materials porosos o formi bombolles.",
+    "Augmentar la densitat de l'aigua per arribar més lluny.",
+    "Augmentar la viscositat de l'aigua per reduir les pèrdues de càrrega a les mànegues.",
+    "Elevar el punt d'ebullició de l'aigua per refredar més."
+   ],
+   "a": 0,
+   "e": "Els tensioactius redueixen la tensió superficial per facilitar la penetració en sòlids porosos o la formació d'escumes.",
+   "p": "7"
+  },
+  {
+   "id": "t13-g010",
+   "tema": 13,
+   "of": null,
+   "q": "La capil·laritat és la capacitat d'un líquid d'ascendir o descendir per un tub molt estret gràcies a:",
+   "o": [
+    "La diferència de densitat entre el líquid i l'aire que hi ha dins del tub.",
+    "La pressió de vapor del líquid.",
+    "La combinació de la tensió superficial i l'adhesió a les parets.",
+    "L'efecte Venturi que es produeix en el tub."
+   ],
+   "a": 2,
+   "e": "La capil·laritat resulta de la tensió superficial i l'adhesió del líquid a les parets del tub.",
+   "p": "7"
+  },
+  {
+   "id": "t13-g011",
+   "tema": 13,
+   "of": null,
+   "q": "Segons la taula d'unitats del manual, 1 atmosfera equival a:",
+   "o": [
+    "100.000 Pa = 0,98 bar",
+    "101.325 Pa = 1,013 bar",
+    "133,3 Pa = 1 mmHg",
+    "9.806 Pa = 1 m.c.a."
+   ],
+   "a": 1,
+   "e": "1 atm = 101.325 Pa = 1,013 bar; 0,98 bar correspon a 1 kg/cm², i 133,3 Pa a 1 mmHg.",
+   "p": "8"
+  },
+  {
+   "id": "t13-g012",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, en operacions habituals de bombers una pressió de treball estàndard ronda els:",
+   "o": [
+    "1–3 bar",
+    "40–50 bar",
+    "7–15 bar",
+    "20–30 bar"
+   ],
+   "a": 2,
+   "e": "Una pressió estàndard de treball ronda els 7–15 bar (700.000 a 1.500.000 Pa).",
+   "p": "8"
+  },
+  {
+   "id": "t13-g013",
+   "tema": 13,
+   "of": null,
+   "q": "Si l'aigua surt de la bomba a 8 bar, fins a quina alçada podria pujar de forma ideal i sense pèrdues?",
+   "o": [
+    "Uns 8 metres.",
+    "Uns 800 metres.",
+    "Uns 80 metres.",
+    "Uns 18 metres."
+   ],
+   "a": 2,
+   "e": "Aplicant 1 bar = 10 m.c.a., 8 bar permeten pujar fins a uns 80 m (cas ideal, sense pèrdues).",
+   "p": "8"
+  },
+  {
+   "id": "t13-g014",
+   "tema": 13,
+   "of": null,
+   "q": "La pressió atmosfèrica a nivell del mar es pot expressar com:",
+   "o": [
+    "1 atm = 700 mmHg = 1,000 kg/cm²",
+    "1 atm = 1013 mmHg = 1,033 kg/cm²",
+    "1 atm = 760 mmHg = 1,033 kg/cm²",
+    "1 atm = 760 mmHg = 0,98 kg/cm²"
+   ],
+   "a": 2,
+   "e": "El manual indica 1 atm = 760 mmHg = 1,033 kg/cm²; 1013 és el valor en hPa (mbar), no en mmHg.",
+   "p": "8"
+  },
+  {
+   "id": "t13-g015",
+   "tema": 13,
+   "of": null,
+   "q": "Quant disminueix aproximadament la pressió atmosfèrica per cada 100 metres d'ascens, segons el manual?",
+   "o": [
+    "1,29 m.c.a.",
+    "0,129 m.c.a.",
+    "0,0316 m.c.a.",
+    "1 m.c.a."
+   ],
+   "a": 1,
+   "e": "Per cada 100 m d'ascens decreix uns 0,129 m.c.a.; a 1000 m s'han perdut 1,29 m d'alçada d'aspiració.",
+   "p": "9"
+  },
+  {
+   "id": "t13-g016",
+   "tema": 13,
+   "of": null,
+   "q": "Quina de les afirmacions següents sobre la pressió relativa (manomètrica) és correcta?",
+   "o": [
+    "Es mesura des del buit absolut i sempre és positiva.",
+    "Pot ser negativa si es fa el buit per sota de la pressió atmosfèrica.",
+    "Inclou sempre la pressió atmosfèrica.",
+    "És la suma de la pressió absoluta i l'atmosfèrica, i per tant sempre és positiva."
+   ],
+   "a": 1,
+   "e": "La relativa es mesura a partir de l'atmosfèrica i pot ser negativa; l'absoluta es mesura des del buit, inclou l'atmosfèrica i sempre és positiva (P abs = P rel + P atm).",
+   "p": "9"
+  },
+  {
+   "id": "t13-g017",
+   "tema": 13,
+   "of": null,
+   "q": "El manòmetre més habitual és el de tipus Bourdon, que està format per:",
+   "o": [
+    "Una columna de mercuri dins d'un tub capgirat.",
+    "Una membrana elàstica connectada a un transductor digital que mou una agulla.",
+    "Un pistó amb molla calibrada.",
+    "Un tub metàl·lic corbat que s'estira a mesura que augmenta la pressió."
+   ],
+   "a": 3,
+   "e": "El Bourdon és un tub metàl·lic corbat que s'estira amb la pressió i mou una agulla; mesura pressió relativa.",
+   "p": "9"
+  },
+  {
+   "id": "t13-g018",
+   "tema": 13,
+   "of": null,
+   "q": "Quin instrument trobem a l'aspiració de la bomba, capaç de mesurar tant pressió com depressió?",
+   "o": [
+    "El vacuòmetre.",
+    "El manovacuòmetre.",
+    "El transductor de pressió.",
+    "El cabalímetre."
+   ],
+   "a": 1,
+   "e": "A l'aspiració hi ha un manovacuòmetre, que mesura pressió i depressió; el vacuòmetre només mesura el buit.",
+   "p": "10"
+  },
+  {
+   "id": "t13-g019",
+   "tema": 13,
+   "of": null,
+   "q": "Segons la llei de Stevin, la pressió en un punt d'un líquid en repòs:",
+   "o": [
+    "No depèn del volum de líquid ni de la forma del recipient.",
+    "Depèn de la forma del recipient i del volum de líquid.",
+    "És més gran com més ample és el recipient.",
+    "Només depèn de la pressió atmosfèrica exterior."
+   ],
+   "a": 0,
+   "e": "Només depèn de l'altura de la columna i de la densitat; a igual profunditat la pressió és la mateixa en qualsevol punt horitzontal.",
+   "p": "10"
+  },
+  {
+   "id": "t13-g020",
+   "tema": 13,
+   "of": null,
+   "q": "En un gat hidràulic, s'aplica una força de 500 N sobre un èmbol d'1 cm². Si l'altre èmbol té 100 cm², quina força s'obté?",
+   "o": [
+    "50.000 N",
+    "5.000 N",
+    "500 N",
+    "500.000 N"
+   ],
+   "a": 0,
+   "e": "La pressió (500 N/cm²) es transmet íntegrament (Pascal); multiplicada per 100 cm² dona 50.000 N: la força es multiplica per la relació de superfícies.",
+   "p": "11"
+  },
+  {
+   "id": "t13-g021",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el principi d'Arquímedes, l'empenta que rep un cos submergit en un fluid és igual a:",
+   "o": [
+    "El pes del fluid que desplaça.",
+    "El pes del cos submergit.",
+    "La pressió a la profunditat on es troba.",
+    "La densitat del cos multiplicada pel seu volum."
+   ],
+   "a": 0,
+   "e": "L'empenta vertical cap amunt és igual al pes del fluid desplaçat (E = ρ·g·V, amb ρ del líquid).",
+   "p": "11"
+  },
+  {
+   "id": "t13-g022",
+   "tema": 13,
+   "of": null,
+   "q": "En recuperar un vehicle submergit, què cal tenir en compte segons el manual?",
+   "o": [
+    "Pesa més sota l'aigua que fora de l'aigua.",
+    "A mesura que emergeix de la superfície cada vegada «pesarà» més.",
+    "El seu pes aparent no varia en sortir de l'aigua.",
+    "Un cop surt de l'aigua, pesa menys que submergit."
+   ],
+   "a": 1,
+   "e": "Sota l'aigua el pes aparent és menor per l'empenta; en anar emergint aquesta disminueix i l'objecte pesa cada cop més.",
+   "p": "11"
+  },
+  {
+   "id": "t13-g023",
+   "tema": 13,
+   "of": null,
+   "q": "Quin tipus de circulació de fluids és la més comuna en les operacions de bombers?",
+   "o": [
+    "La circulació lliure per gravetat.",
+    "La circulació amb superfície lliure, com en canals.",
+    "La circulació laminar per capil·laritat.",
+    "La circulació forçada, impulsada per una bomba."
+   ],
+   "a": 3,
+   "e": "La circulació forçada (bomba) permet impulsar l'aigua a grans distàncies i superar desnivells; la lliure per gravetat no és habitual.",
+   "p": "12"
+  },
+  {
+   "id": "t13-g024",
+   "tema": 13,
+   "of": null,
+   "q": "Quina característica correspon al flux laminar?",
+   "o": [
+    "Les partícules formen remolins i és el règim més habitual en les instal·lacions d'intervenció.",
+    "Les partícules es desplacen en capes paral·leles a velocitat baixa, i és poc freqüent en sistemes de bombers.",
+    "Es dona a velocitats elevades i dissipa molta energia.",
+    "És el que provoca la cavitació a l'entrada de la bomba."
+   ],
+   "a": 1,
+   "e": "El laminar és ordenat, a velocitat baixa i poc freqüent; el turbulent és el més habitual en intervenció i té més pèrdues.",
+   "p": "12"
+  },
+  {
+   "id": "t13-g025",
+   "tema": 13,
+   "of": null,
+   "q": "Segons l'exemple del manual, amb l'aigua circulant a 2,5 m/s, quin cabal aproximat passa per una mànega de Ø45 mm?",
+   "o": [
+    "73,6 l/min",
+    "238,6 l/min",
+    "577,3 l/min",
+    "450,0 l/min"
+   ],
+   "a": 1,
+   "e": "A 2,5 m/s: Ø25 → 73,6 l/min, Ø45 → 238,6 l/min i Ø70 → 577,3 l/min.",
+   "p": "13"
+  },
+  {
+   "id": "t13-g026",
+   "tema": 13,
+   "of": null,
+   "q": "A la pràctica, quina velocitat de l'aigua indica el manual per a les mànegues de Ø25 mm?",
+   "o": [
+    "Al voltant de 1 m/s.",
+    "Al voltant de 2,5 m/s com a màxim.",
+    "Fins a 6 m/s o més.",
+    "Més de 20 m/s."
+   ],
+   "a": 2,
+   "e": "A les Ø25 l'aigua circula més ràpid (fins a 6 m/s o més) per compensar la poca secció; a les Ø70, al voltant de 4 m/s.",
+   "p": "13"
+  },
+  {
+   "id": "t13-g027",
+   "tema": 13,
+   "of": null,
+   "q": "En quin principi es basa l'equació de continuïtat?",
+   "o": [
+    "En la conservació de l'energia.",
+    "En la conservació de la massa.",
+    "En el principi d'acció i reacció.",
+    "En la transmissió de la pressió en un líquid tancat."
+   ],
+   "a": 1,
+   "e": "La continuïtat es basa en la conservació de la massa; Bernoulli, en la conservació de l'energia.",
+   "p": "14"
+  },
+  {
+   "id": "t13-g028",
+   "tema": 13,
+   "of": null,
+   "q": "Si una conducció es bifurca, segons l'equació de continuïtat:",
+   "o": [
+    "Cada branca rep obligatòriament la meitat del cabal d'entrada, sigui quin sigui el diàmetre de la conducció.",
+    "El cabal de cada branca és igual al cabal d'entrada.",
+    "El cabal total de sortida és sempre menor per les pèrdues de càrrega.",
+    "La suma dels cabals de sortida és igual al cabal d'entrada, encara que el repartiment pot no ser igual."
+   ],
+   "a": 3,
+   "e": "La suma de cabals de sortida iguala l'entrada; el repartiment depèn de com siguin les conduccions de cada branca.",
+   "p": "14"
+  },
+  {
+   "id": "t13-g029",
+   "tema": 13,
+   "of": null,
+   "q": "Quines són les tres formes d'energia d'un fluid incompressible que circula per una conducció, segons Bernoulli?",
+   "o": [
+    "Energia tèrmica, cinètica i elàstica.",
+    "Energia de pressió, tèrmica i química.",
+    "Energia potencial, elàstica i de fricció.",
+    "Energia de pressió, cinètica i potencial."
+   ],
+   "a": 3,
+   "e": "Un fluid en una conducció té energia en forma de pressió, cinètica (velocitat) i potencial (alçada).",
+   "p": "15"
+  },
+  {
+   "id": "t13-g030",
+   "tema": 13,
+   "of": null,
+   "q": "Si dividim l'equació de Bernoulli pel pes específic (ρg), obtenim una expressió amb dimensions de:",
+   "o": [
+    "Pascals (pressió).",
+    "Metres (càrrega o alçada equivalent de columna d'aigua).",
+    "Joules (energia).",
+    "Metres cúbics per segon (cabal)."
+   ],
+   "a": 1,
+   "e": "Dividint per ρg s'obté la càrrega H en metres; dividint l'energia pel volum s'obté l'equació en Pa.",
+   "p": "18-19"
+  },
+  {
+   "id": "t13-g031",
+   "tema": 13,
+   "of": null,
+   "q": "En una canonada horitzontal sense pèrdues, en passar d'una secció estreta a una més ampla:",
+   "o": [
+    "La velocitat augmenta i la pressió estàtica augmenta.",
+    "La velocitat disminueix i la pressió estàtica disminueix.",
+    "La velocitat disminueix i la pressió estàtica augmenta.",
+    "La pressió total augmenta en la mateixa proporció que la secció."
+   ],
+   "a": 2,
+   "e": "En augmentar el diàmetre l'aigua es frena: baixa la pressió dinàmica i puja l'estàtica, mantenint constant la pressió total.",
+   "p": "16"
+  },
+  {
+   "id": "t13-g032",
+   "tema": 13,
+   "of": null,
+   "q": "En una canonada de secció constant que canvia d'alçada (fluid ideal), on tindrem la pressió estàtica màxima?",
+   "o": [
+    "En el punt més alt del circuit.",
+    "En el punt més baix del circuit.",
+    "A la meitat del recorregut.",
+    "Serà igual a tots els punts perquè la secció és constant."
+   ],
+   "a": 1,
+   "e": "Amb secció constant la velocitat no varia; en pujar es bescanvia pressió per energia potencial, per això la màxima pressió estàtica és al punt més baix.",
+   "p": "17"
+  },
+  {
+   "id": "t13-g033",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el càlcul del manual, quina pressió dinàmica té l'aigua circulant a 10 m/s?",
+   "o": [
+    "0,5 bar",
+    "0,18 bar",
+    "1,125 bar",
+    "5 bar"
+   ],
+   "a": 0,
+   "e": "Pd = ½ρv² = 500·10² = 50.000 Pa = 0,5 bar (a 6 m/s, 0,18 bar). Amb velocitats habituals és poc significativa.",
+   "p": "18"
+  },
+  {
+   "id": "t13-g034",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, què fa variar de manera més significativa la pressió en una instal·lació de bombers?",
+   "o": [
+    "La pressió dinàmica a velocitats habituals.",
+    "Els desnivells, a raó d'1 bar per cada 10 m.",
+    "La temperatura de l'aigua.",
+    "La densitat relativa de l'aigua dolça."
+   ],
+   "a": 1,
+   "e": "La pressió dinàmica a velocitats normals és insignificant; els desnivells sí que fan variar molt la pressió (1 bar cada 10 m).",
+   "p": "18"
+  },
+  {
+   "id": "t13-g035",
+   "tema": 13,
+   "of": null,
+   "q": "Una llança es troba a la quarta planta, 30 m per sobre de la bomba. Sense tenir en compte les pèrdues per fregament, quina pressió es perdrà només pel desnivell?",
+   "o": [
+    "0,3 bar",
+    "30 bar",
+    "1,5 bar",
+    "3 bar"
+   ],
+   "a": 3,
+   "e": "Es perd 1 bar per cada 10 m de desnivell: 30 m equivalen a 3 bar.",
+   "p": "18-19"
+  },
+  {
+   "id": "t13-g036",
+   "tema": 13,
+   "of": null,
+   "q": "Les pèrdues de càrrega lineals o primàries es deuen a:",
+   "o": [
+    "Els colzes, vàlvules i bifurcacions de la instal·lació.",
+    "La fricció del fluid amb les parets de la canonada.",
+    "Els canvis bruscos de secció de la conducció.",
+    "La pressió de vapor del líquid."
+   ],
+   "a": 1,
+   "e": "Les lineals es deuen al frec amb les parets i es calculen amb Darcy-Weisbach; les singulars, a colzes, vàlvules, ràcords, etc.",
+   "p": "20"
+  },
+  {
+   "id": "t13-g037",
+   "tema": 13,
+   "of": null,
+   "q": "Quina equació s'acostuma a utilitzar per calcular les pèrdues de càrrega lineals?",
+   "o": [
+    "L'equació de continuïtat.",
+    "L'equació de Darcy-Weisbach.",
+    "El teorema de Torricelli.",
+    "La llei de Stevin."
+   ],
+   "a": 1,
+   "e": "Les pèrdues lineals es calculen habitualment amb l'equació de Darcy-Weisbach.",
+   "p": "20"
+  },
+  {
+   "id": "t13-g038",
+   "tema": 13,
+   "of": null,
+   "q": "Quina afirmació sobre les pèrdues de càrrega singulars o secundàries és correcta?",
+   "o": [
+    "Són proporcionals a la longitud de la canonada i no depenen dels components instal·lats.",
+    "Es calculen amb l'equació de Darcy-Weisbach.",
+    "No depenen de la longitud del tub, sinó de la velocitat i del tipus de component.",
+    "Només es produeixen en mànegues de 25 mm."
+   ],
+   "a": 2,
+   "e": "Les singulars es produeixen per canvis de geometria o components (colzes, vàlvules...) i depenen de la velocitat i d'un coeficient K, no de la longitud.",
+   "p": "20-21"
+  },
+  {
+   "id": "t13-g039",
+   "tema": 13,
+   "of": null,
+   "q": "Si dupliquem el cabal que circula per una mateixa línia de mànegues, les pèrdues de càrrega:",
+   "o": [
+    "Es dupliquen.",
+    "Es redueixen a la meitat.",
+    "Es multipliquen aproximadament per quatre.",
+    "No varien perquè la longitud és la mateixa."
+   ],
+   "a": 2,
+   "e": "Les pèrdues són proporcionals al quadrat del cabal: doble cabal, unes quatre vegades més pèrdues.",
+   "p": "21"
+  },
+  {
+   "id": "t13-g040",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, les pèrdues de càrrega lineals són inversament proporcionals:",
+   "o": [
+    "A la cinquena potència del diàmetre.",
+    "Al quadrat de la longitud.",
+    "Al cub de la velocitat.",
+    "Al diàmetre elevat a la dècima potència."
+   ],
+   "a": 0,
+   "e": "Són inversament proporcionals a D⁵: augmentar una mica el diàmetre redueix notablement les pèrdues.",
+   "p": "21"
+  },
+  {
+   "id": "t13-g041",
+   "tema": 13,
+   "of": null,
+   "q": "Quin d'aquests elements pot produir pèrdues de càrrega singulars molt notables, segons el manual?",
+   "o": [
+    "Un tram recte de mànega de 70 mm.",
+    "Una transició suau de diàmetre ben dissenyada.",
+    "Una vàlvula mig oberta o un escanyament (plec) d'una mànega.",
+    "Una mànega plena a baixa velocitat."
+   ],
+   "a": 2,
+   "e": "Les singulars se solen negligir, però les bifurcacions en T, una vàlvula mig oberta o un plec poden produir pèrdues molt significatives.",
+   "p": "22"
+  },
+  {
+   "id": "t13-g042",
+   "tema": 13,
+   "of": null,
+   "q": "De quins diàmetres de mànega disposa Bombers de gràfiques de pèrdues de càrrega, segons el manual?",
+   "o": [
+    "25, 28, 45 i 70 mm",
+    "25, 45, 70 i 110 mm",
+    "20, 25, 45 i 80 mm",
+    "25, 38, 52 i 70 mm"
+   ],
+   "a": 0,
+   "e": "Hi ha gràfiques de pèrdues per a les mànegues de 25, 28, 45 i 70 mm, expressades en bar per mànega.",
+   "p": "22"
+  },
+  {
+   "id": "t13-g043",
+   "tema": 13,
+   "of": null,
+   "q": "Segons l'exemple del manual, a 8 bar i amb 700 l/min, quina pèrdua de càrrega aproximada hi ha per mànega de 45 mm?",
+   "o": [
+    "Poc més de 0,2 bar",
+    "Gairebé 1,8 bar",
+    "Uns 0,56 bar",
+    "Uns 4 bar"
+   ],
+   "a": 1,
+   "e": "A 700 l/min la Ø45 perd gairebé 1,8 bar per mànega i la Ø70 poc més de 0,2 bar, entre 8 i 9 vegades menys.",
+   "p": "23"
+  },
+  {
+   "id": "t13-g044",
+   "tema": 13,
+   "of": null,
+   "q": "Què passa quan s'estenen dues mànegues en paral·lel entre dos punts (per exemple, de l'hidrant a l'aspiració de la bomba)?",
+   "o": [
+    "Les pèrdues totals es dupliquen.",
+    "El cabal es redueix a la meitat per cada mànega, i les pèrdues totals no varien.",
+    "Les pèrdues són la suma de les de cada mànega.",
+    "Les pèrdues del conjunt baixen dràsticament i el cabal gairebé es duplica."
+   ],
+   "a": 3,
+   "e": "En paral·lel les pèrdues baixen dràsticament: 1200 l/min amb dues Ø70 donen 0,16 bar, mentre que amb una sola serien 0,56 bar. En sèrie, en canvi, les pèrdues se sumen.",
+   "p": "24"
+  },
+  {
+   "id": "t13-g045",
+   "tema": 13,
+   "of": null,
+   "q": "Quina d'aquestes aplicacions de l'efecte Venturi esmenta el manual en l'àmbit de bombers?",
+   "o": [
+    "Els manòmetres Bourdon.",
+    "Les vàlvules de peu o pinyes.",
+    "Els premescladors en línia, que aspiren l'escumogen de l'exterior.",
+    "Les bombes peristàltiques."
+   ],
+   "a": 2,
+   "e": "Els premescladors en línia, com els ejectors, generen una succió que aspira l'escumogen i l'introdueix en el flux d'aigua.",
+   "p": "25"
+  },
+  {
+   "id": "t13-g046",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, en la maniobra d'aspiració, què fa realment pujar l'aigua?",
+   "o": [
+    "El buit que «estira» el líquid.",
+    "La pressió atmosfèrica que empeny el líquid.",
+    "La força centrífuga del rodet sobre la superfície de l'aigua.",
+    "La tensió superficial de l'aigua."
+   ],
+   "a": 1,
+   "e": "No és el buit que estira, sinó la pressió atmosfèrica que empeny l'aigua cap a la depressió creada.",
+   "p": "26"
+  },
+  {
+   "id": "t13-g047",
+   "tema": 13,
+   "of": null,
+   "q": "Amb les bombes que utilitzen els bombers, quina altura d'aspiració pràctica màxima indica el manual?",
+   "o": [
+    "Fins a 10,33 metres.",
+    "No més de 7 o 8 metres.",
+    "Fins a 12 metres.",
+    "No més de 3 o 4 metres."
+   ],
+   "a": 1,
+   "e": "Per diverses limitacions (pressió atmosfèrica, buit imperfecte, velocitat i pèrdues) no es pot pretendre aspirar més de 7 o 8 m.",
+   "p": "27"
+  },
+  {
+   "id": "t13-g048",
+   "tema": 13,
+   "of": null,
+   "q": "A 1000 m d'altitud, quanta alçada d'aspiració s'ha perdut aproximadament respecte al nivell del mar?",
+   "o": [
+    "1,29 m",
+    "0,129 m",
+    "12,9 m",
+    "0,5 m"
+   ],
+   "a": 0,
+   "e": "La pressió disminueix uns 0,129 m.c.a. cada 100 m; a 1000 m es perden 1,29 m d'alçada d'aspiració.",
+   "p": "27"
+  },
+  {
+   "id": "t13-g049",
+   "tema": 13,
+   "of": null,
+   "q": "Quin d'aquests factors NO és una limitació de l'alçada d'aspiració esmentada al manual?",
+   "o": [
+    "La impossibilitat d'obtenir el buit absolut.",
+    "El diàmetre de la llança connectada a la sortida.",
+    "Les pèrdues de càrrega als manegots i la pinya.",
+    "La disminució de la pressió atmosfèrica amb l'altitud."
+   ],
+   "a": 1,
+   "e": "Les limitacions són la variació de pressió atmosfèrica, el buit imperfecte (i la pressió de vapor), la conversió en energia cinètica i les pèrdues de càrrega; també la densitat.",
+   "p": "27"
+  },
+  {
+   "id": "t13-g050",
+   "tema": 13,
+   "of": null,
+   "q": "El cop d'ariet és un fenomen de sobrepressió produït per:",
+   "o": [
+    "La formació i implosió de bombolles de vapor a l'entrada de la bomba centrífuga.",
+    "L'aspiració a alçades superiors a 8 m.",
+    "Les reduccions brusques de cabal, com un tancament sobtat de vàlvula.",
+    "L'augment de temperatura de l'aigua dins la bomba."
+   ],
+   "a": 2,
+   "e": "En tancar de sobte una vàlvula, l'energia cinètica es transforma en pressió i es crea una ona de xoc que pot superar diverses vegades la pressió de treball.",
+   "p": "27"
+  },
+  {
+   "id": "t13-g051",
+   "tema": 13,
+   "of": null,
+   "q": "Quant de temps aproximat recomana el manual per tancar una vàlvula de bola en mànegues de 70 mm per evitar el cop d'ariet?",
+   "o": [
+    "Uns 2 segons",
+    "Uns 8 segons",
+    "Uns 30 segons",
+    "Uns 60 segons"
+   ],
+   "a": 1,
+   "e": "Les vàlvules de bola s'han de tancar lenta i progressivament, uns 8 s en mànegues de 70 mm.",
+   "p": "28"
+  },
+  {
+   "id": "t13-g052",
+   "tema": 13,
+   "of": null,
+   "q": "Amb quin tipus de vàlvules cal tenir especial cura per evitar el cop d'ariet, segons el manual?",
+   "o": [
+    "Les vàlvules de rosca.",
+    "Les vàlvules de peu.",
+    "Les vàlvules antiretorn de la pinya.",
+    "Les vàlvules de bola."
+   ],
+   "a": 3,
+   "e": "Amb les vàlvules de rosca no hi ha problema perquè triguen a tancar; les de bola s'han de tancar lentament.",
+   "p": "28"
+  },
+  {
+   "id": "t13-g053",
+   "tema": 13,
+   "of": null,
+   "q": "Quin d'aquests efectes del cop d'ariet esmenta el manual?",
+   "o": [
+    "Disminució de la pressió de vapor de l'aigua, que provoca l'ebullició dins la mànega.",
+    "Augment del cabal a la sortida de la llança.",
+    "Formació d'escuma a l'interior de la mànega.",
+    "Desplaçament de les mànegues flexibles, que poden fer caure el personal proper."
+   ],
+   "a": 3,
+   "e": "Pot trencar canonades, danyar bombes i vàlvules i desplaçar o aixecar mànegues, amb risc per al personal.",
+   "p": "28"
+  },
+  {
+   "id": "t13-g054",
+   "tema": 13,
+   "of": null,
+   "q": "On és més probable que es produeixi la cavitació en una bomba centrífuga?",
+   "o": [
+    "A la voluta, a la sortida tangencial.",
+    "A la punta de llança.",
+    "A la vàlvula de seguretat de la impulsió.",
+    "A l'entrada axial de la bomba i al dors dels àleps del rodet."
+   ],
+   "a": 3,
+   "e": "Allà s'assoleixen les pressions més baixes del circuit; després la pressió augmenta i les bombolles implosionen danyant el rodet.",
+   "p": "28"
+  },
+  {
+   "id": "t13-g055",
+   "tema": 13,
+   "of": null,
+   "q": "Quina d'aquestes mesures serveix per evitar la cavitació, segons el manual?",
+   "o": [
+    "Evitar alçades d'aspiració elevades.",
+    "Tancar ràpidament les vàlvules de sortida.",
+    "Augmentar les revolucions per sobre de les capacitats de la bomba.",
+    "Utilitzar mànegues flexibles en l'aspiració."
+   ],
+   "a": 0,
+   "e": "Cal assegurar l'estanqueïtat, evitar alçades d'aspiració elevades i no forçar la bomba més enllà de les seves capacitats.",
+   "p": "28"
+  },
+  {
+   "id": "t13-g056",
+   "tema": 13,
+   "of": null,
+   "q": "La funció principal de les bombes hidràuliques és:",
+   "o": [
+    "Transformar energia hidràulica en energia elèctrica.",
+    "Reduir la pressió de la xarxa d'hidrants.",
+    "Transformar energia de pressió en energia mecànica.",
+    "Transformar energia mecànica en energia hidràulica."
+   ],
+   "a": 3,
+   "e": "Les bombes transformen energia mecànica en hidràulica (pressió, velocitat o alçada): el fluid guanya càrrega en passar-hi.",
+   "p": "28-29"
+  },
+  {
+   "id": "t13-g057",
+   "tema": 13,
+   "of": null,
+   "q": "Quina d'aquestes característiques correspon a les bombes centrífugues?",
+   "o": [
+    "Són autocebants i poden donar pressions molt elevades.",
+    "Desplacen un volum fix de líquid a cada cicle.",
+    "Si es tanca la sortida s'aturen o cal una vàlvula de sobrepressió.",
+    "Entre el rodet i la carcassa exterior no hi ha estanqueïtat."
+   ],
+   "a": 3,
+   "e": "La centrífuga té entrada axial, rodet i col·lector de sortida tangencial, sense estanqueïtat entre rodet i carcassa; les altres opcions són pròpies de les volumètriques.",
+   "p": "29-31"
+  },
+  {
+   "id": "t13-g058",
+   "tema": 13,
+   "of": null,
+   "q": "Què passa en una bomba centrífuga si es tanca la sortida i el rodet segueix girant?",
+   "o": [
+    "La pressió augmenta indefinidament fins que rebenta la carcassa de la bomba o la mànega.",
+    "La bomba s'atura automàticament.",
+    "Aporta energia només en forma de pressió i l'agitació del fluid el va escalfant.",
+    "El cabal es manté constant gràcies a la voluta."
+   ],
+   "a": 2,
+   "e": "Sense sortida no hi ha velocitat, només pressió, i l'agitació es converteix en calor; a la llarga l'aigua s'escalfa.",
+   "p": "29"
+  },
+  {
+   "id": "t13-g059",
+   "tema": 13,
+   "of": null,
+   "q": "Com s'obtenen bombes centrífugues de més pressió?",
+   "o": [
+    "Augmentant l'amplada axial del rodet.",
+    "Fent passar l'aigua per diversos rodets successius (bombes multietapa o multicel·lulars).",
+    "Substituint el rodet tancat per un rodet obert.",
+    "Eliminant la voluta del col·lector."
+   ],
+   "a": 1,
+   "e": "Cada etapa torna a impulsar l'aigua i augmenta la pressió. Un rodet amb més amplada axial dona més cabal, no més pressió.",
+   "p": "29-30"
+  },
+  {
+   "id": "t13-g060",
+   "tema": 13,
+   "of": null,
+   "q": "Quina característica té el rodet obert respecte al tancat?",
+   "o": [
+    "És més eficient i amb millor rendiment, però més car.",
+    "És més senzill i econòmic, adequat per a líquids amb sediments.",
+    "Només s'utilitza en bombes volumètriques.",
+    "Dona més pressió a igual diàmetre."
+   ],
+   "a": 1,
+   "e": "El rodet obert és senzill, econòmic i apte per a sediments; el tancat és més eficient però més car.",
+   "p": "30"
+  },
+  {
+   "id": "t13-g061",
+   "tema": 13,
+   "of": null,
+   "q": "Per què la turbobomba no necessita cap mecanisme d'encebament?",
+   "o": [
+    "Perquè és una bomba volumètrica autocebant.",
+    "Perquè funciona amb un motor elèctric de gran potència.",
+    "Perquè disposa d'un depressor de pistons.",
+    "Perquè és submergible i no la condiciona l'alçada d'aspiració."
+   ],
+   "a": 3,
+   "e": "La turbobomba és una centrífuga submergible accionada per un motor hidràulic amb aigua; no li cal encebament.",
+   "p": "30"
+  },
+  {
+   "id": "t13-g062",
+   "tema": 13,
+   "of": null,
+   "q": "Les turbobombes habituals són bombes d'esgotament optimitzades per aconseguir:",
+   "o": [
+    "Petits cabals a pressions molt elevades.",
+    "Cabal constant independent de la pressió.",
+    "Aspiracions de més de 10 m.",
+    "Grans cabals a poca alçada d'impulsió."
+   ],
+   "a": 3,
+   "e": "Estan optimitzades per a grans cabals però poca alçada d'impulsió.",
+   "p": "30"
+  },
+  {
+   "id": "t13-g063",
+   "tema": 13,
+   "of": null,
+   "q": "Quina característica correspon a les bombes volumètriques?",
+   "o": [
+    "Donen grans cabals a pressions moderades i són molt senzilles.",
+    "Són autocebants i poden donar pressions molt elevades.",
+    "El seu cabal disminueix molt en augmentar la pressió.",
+    "No necessiten mai dispositius d'alliberament de pressió."
+   ],
+   "a": 1,
+   "e": "Les volumètriques són més complexes, poden donar pressions molt elevades, són autocebants i algunes reversibles.",
+   "p": "31"
+  },
+  {
+   "id": "t13-g064",
+   "tema": 13,
+   "of": null,
+   "q": "Quina bomba és especialment adequada per a líquids agressius o perillosos perquè el fluid només entra en contacte amb la paret interior del tub?",
+   "o": [
+    "La bomba d'engranatges.",
+    "La bomba centrífuga multietapa.",
+    "La bomba peristàltica.",
+    "La bomba de paletes."
+   ],
+   "a": 2,
+   "e": "La peristàltica «muny» una mànega flexible amb rodets; és precisa i higiènica. Al furgó de risc químic se'n porta una.",
+   "p": "32"
+  },
+  {
+   "id": "t13-g065",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, quina avantatge tenen les bombes de membrana?",
+   "o": [
+    "Permeten cabals il·limitats amb poca pressió.",
+    "No necessiten vàlvules antiretorn.",
+    "Tenen un flux totalment continu sense pulsacions.",
+    "Són tolerants a funcionar en sec."
+   ],
+   "a": 3,
+   "e": "No tenen parts lliscants en contacte amb el fluid, admeten fluids agressius i toleren funcionar en sec. Al furgó de risc químic se'n porten dues.",
+   "p": "32"
+  },
+  {
+   "id": "t13-g066",
+   "tema": 13,
+   "of": null,
+   "q": "Quin tipus de bomba fa servir el depressor de les bombes Godiva, segons el manual?",
+   "o": [
+    "Una bomba de membrana.",
+    "Una bomba de pistons.",
+    "Una bomba peristàltica.",
+    "Una turbobomba."
+   ],
+   "a": 1,
+   "e": "Les bombes de pistó s'usen en hidronetejadores, oleohidràulica o el depressor de pistons de les bombes Godiva.",
+   "p": "32"
+  },
+  {
+   "id": "t13-g067",
+   "tema": 13,
+   "of": null,
+   "q": "En una bomba de pistons axials de desplaçament variable, què passa quan el plat oscil·lant està a 0º?",
+   "o": [
+    "El cabal impulsat a cada volta és zero.",
+    "El cabal és màxim.",
+    "S'inverteix el sentit de circulació del fluid.",
+    "La bomba passa a funcionar com a centrífuga."
+   ],
+   "a": 0,
+   "e": "A 0º els pistons no es desplacen axialment i no s'impulsa fluid; amb angles negatius s'inverteix el sentit.",
+   "p": "33"
+  },
+  {
+   "id": "t13-g068",
+   "tema": 13,
+   "of": null,
+   "q": "Quin vehicle de Bombers de la Generalitat porta una bomba de pistons axials a la transmissió hidrostàtica de la bomba d'extinció?",
+   "o": [
+    "L'autoescala.",
+    "El furgó de risc químic.",
+    "La BRP Scania.",
+    "La motobomba portàtil."
+   ],
+   "a": 2,
+   "e": "El manual esmenta que la transmissió hidrostàtica de la bomba d'extinció de la BRP Scania porta aquest tipus de bomba.",
+   "p": "34"
+  },
+  {
+   "id": "t13-g069",
+   "tema": 13,
+   "of": null,
+   "q": "Com és la corba característica P/Q d'una bomba centrífuga?",
+   "o": [
+    "Gairebé una recta vertical: cabal constant.",
+    "A més cabal, més pressió.",
+    "Una recta horitzontal: pressió constant a qualsevol cabal.",
+    "A més cabal, menys pressió, i viceversa."
+   ],
+   "a": 3,
+   "e": "La corba de la centrífuga baixa: a més cabal menys pressió. La de la volumètrica és gairebé vertical.",
+   "p": "34"
+  },
+  {
+   "id": "t13-g070",
+   "tema": 13,
+   "of": null,
+   "q": "Segons l'exemple de corba característica del manual, a 2400 rpm i amb 300 l/min, quina pressió dona la bomba?",
+   "o": [
+    "10 bar",
+    "30 bar",
+    "40 bar",
+    "20 bar"
+   ],
+   "a": 3,
+   "e": "A 2400 rpm i 300 l/min dona 20 bar; si el cabal puja a 400 l/min la pressió cau a 10 bar.",
+   "p": "35"
+  },
+  {
+   "id": "t13-g071",
+   "tema": 13,
+   "of": null,
+   "q": "D'un hidrant, què ens interessa sobretot segons el manual?",
+   "o": [
+    "La seva pressió estàtica.",
+    "El diàmetre de la columna.",
+    "La seva capacitat de proveir cabal.",
+    "La seva alçada respecte al vehicle."
+   ],
+   "a": 2,
+   "e": "La pressió l'aconseguim amb les nostres bombes; un hidrant amb molta pressió estàtica no és necessàriament bo si no dona cabal.",
+   "p": "36"
+  },
+  {
+   "id": "t13-g072",
+   "tema": 13,
+   "of": null,
+   "q": "Com és la corba P/Q d'una bomba volumètrica?",
+   "o": [
+    "Descendent: a més pressió, molt menys cabal.",
+    "Una recta horitzontal: pressió constant.",
+    "Gairebé una línia recta vertical: cabal gairebé constant independentment de la pressió.",
+    "Diferent per a cada alçada d'aspiració, com la centrífuga."
+   ],
+   "a": 2,
+   "e": "El desplaçament positiu fa el cabal gairebé constant; només baixa una mica a pressions molt altes per fuites internes.",
+   "p": "36"
+  },
+  {
+   "id": "t13-g073",
+   "tema": 13,
+   "of": null,
+   "q": "El punt de funcionament d'una bomba en una instal·lació és:",
+   "o": [
+    "El punt de màxima pressió de la bomba amb totes les sortides tancades, que indica el manòmetre d'impulsió.",
+    "El punt de màxim cabal de la bomba sense instal·lació.",
+    "La pressió estàtica de l'hidrant d'alimentació.",
+    "La intersecció entre la corba característica de la bomba i la corba resistent de la instal·lació."
+   ],
+   "a": 3,
+   "e": "El punt de treball real és on el que dona la bomba s'iguala al que demana la instal·lació (pèrdues més desnivell).",
+   "p": "37"
+  },
+  {
+   "id": "t13-g074",
+   "tema": 13,
+   "of": null,
+   "q": "Si augmentem el règim de gir de la bomba mantenint la mateixa instal·lació, el nou punt de funcionament tindrà:",
+   "o": [
+    "Més pressió però menys cabal.",
+    "La mateixa pressió i més cabal.",
+    "Més pressió i també més cabal.",
+    "Menys pressió i menys cabal."
+   ],
+   "a": 2,
+   "e": "En l'exemple, de 2400 a 2800 rpm el punt passa de 22 bar i 270 l/min a 26 bar i 325 l/min: augmenten pressió i cabal.",
+   "p": "38"
+  },
+  {
+   "id": "t13-g075",
+   "tema": 13,
+   "of": null,
+   "q": "Si la instal·lació ha de superar un desnivell de 100 m, quina pressió estàtica cal sumar a la corba resistent?",
+   "o": [
+    "10 bar",
+    "1 bar",
+    "100 bar",
+    "5 bar"
+   ],
+   "a": 0,
+   "e": "A raó d'1 bar per cada 10 m, 100 m de desnivell suposen 10 bar a sumar a les pèrdues de càrrega.",
+   "p": "38"
+  },
+  {
+   "id": "t13-g076",
+   "tema": 13,
+   "of": null,
+   "q": "Com s'anomena la instal·lació que porta l'aigua des de la bomba cap a un desguàs quan es buida un recinte inundat?",
+   "o": [
+    "Línia d'alimentació.",
+    "Línia d'atac.",
+    "Instal·lació d'esgotament.",
+    "Línia d'extinció."
+   ],
+   "a": 2,
+   "e": "Alimentació: del punt de subministrament a la bomba; atac o extinció: de la bomba al foc; esgotament: de la bomba al desguàs.",
+   "p": "39"
+  },
+  {
+   "id": "t13-g077",
+   "tema": 13,
+   "of": null,
+   "q": "Quina és la longitud normal dels trams de mànega que utilitzen els Bombers?",
+   "o": [
+    "20 metres",
+    "15 metres",
+    "25 metres",
+    "30 metres"
+   ],
+   "a": 0,
+   "e": "Normalment són de 20 m; n'hi ha de 30 o 40 m per a autoescales i de 5 o 10 m per alimentar des de l'hidrant.",
+   "p": "39"
+  },
+  {
+   "id": "t13-g078",
+   "tema": 13,
+   "of": null,
+   "q": "Quina característica del ràcord Barcelona destaca el manual?",
+   "o": [
+    "És simètric: qualsevol ràcord de la mateixa mida es pot connectar amb un altre.",
+    "Necessita dues claus de ganxo per acoblar-lo.",
+    "Garanteix l'estanqueïtat amb pressions relatives negatives, i per això s'usa en aspiració.",
+    "Es pot desconnectar fàcilment sota pressió."
+   ],
+   "a": 0,
+   "e": "És lleuger, simètric, ràpid d'acoblar sense eines, estanc per la junta de goma i no es pot desconnectar sota pressió.",
+   "p": "39"
+  },
+  {
+   "id": "t13-g079",
+   "tema": 13,
+   "of": null,
+   "q": "Quina de les quatre capes de la mànega flexible li dona la resistència per suportar les elevades pressions de treball?",
+   "o": [
+    "La primera, impermeable i llisa.",
+    "La segona, de fibres sintètiques d'alta resistència.",
+    "La tercera, impermeable i flexible.",
+    "La quarta, exterior de color groc."
+   ],
+   "a": 1,
+   "e": "La segona capa (fibres sintètiques) aporta la resistència; la primera i la tercera són impermeables i l'exterior protegeix de talls i abrasió.",
+   "p": "40"
+  },
+  {
+   "id": "t13-g080",
+   "tema": 13,
+   "of": null,
+   "q": "Quina pressió de treball tenen les mànegues de 25 mm segons el manual?",
+   "o": [
+    "20 bar",
+    "18 bar",
+    "10 bar",
+    "40 bar"
+   ],
+   "a": 3,
+   "e": "Les de 25 mm tenen una pressió de treball de 40 bar i es poden usar en bombes d'alta pressió.",
+   "p": "40"
+  },
+  {
+   "id": "t13-g081",
+   "tema": 13,
+   "of": null,
+   "q": "Aproximadament, quants litres d'aigua hi caben en una mànega de 45 mm de 20 metres?",
+   "o": [
+    "10 litres",
+    "30 litres",
+    "77 litres",
+    "45 litres"
+   ],
+   "a": 1,
+   "e": "Hi cap 1,5 l/m: 30 litres per mànega de 20 m (Ø25: 10 l; Ø70: 77 l).",
+   "p": "41"
+  },
+  {
+   "id": "t13-g082",
+   "tema": 13,
+   "of": null,
+   "q": "Quina és la pressió de prova de les mànegues de 70 mm?",
+   "o": [
+    "20 bar",
+    "40 bar",
+    "25 bar",
+    "18 bar"
+   ],
+   "a": 3,
+   "e": "Les de 70 mm tenen 18 bar de pressió de prova; les de 45 mm, 20 bar.",
+   "p": "41"
+  },
+  {
+   "id": "t13-g083",
+   "tema": 13,
+   "of": null,
+   "q": "Per a què s'utilitzen principalment les mànegues de 70 mm?",
+   "o": [
+    "Per alimentar cisternes i monitors.",
+    "Per a línies d'atac amb llança en incendis forestals.",
+    "Per treballar en bombes d'alta pressió.",
+    "Per a aspiració des de basses."
+   ],
+   "a": 0,
+   "e": "Són les més usades per alimentar cisternes i monitors; el pes les fa poc adequades per a línies d'atac amb llança.",
+   "p": "41"
+  },
+  {
+   "id": "t13-g084",
+   "tema": 13,
+   "of": null,
+   "q": "Per què en les maniobres d'aspiració no es poden fer servir mànegues flexibles?",
+   "o": [
+    "Perquè el ràcord Barcelona és massa pesat.",
+    "Perquè no suporten pressions superiors a 10 bar.",
+    "Perquè no admeten la vàlvula de peu.",
+    "Perquè amb pressió relativa negativa col·lapsen."
+   ],
+   "a": 3,
+   "e": "Les mànegues flexibles només treballen amb pressió; per sota de l'atmosfèrica col·lapsen, per això s'usen manegots semirígids.",
+   "p": "42"
+  },
+  {
+   "id": "t13-g085",
+   "tema": 13,
+   "of": null,
+   "q": "Quin tipus de ràcord porten els manegots d'aspiració?",
+   "o": [
+    "Ràcord Barcelona d'alumini.",
+    "Ràcord de rosca simple.",
+    "Ràcord Storz, que requereix 2 claus de ganxo.",
+    "Ràcord ràpid sense eines."
+   ],
+   "a": 2,
+   "e": "El Barcelona no garanteix l'estanqueïtat en depressió; els manegots usen ràcords Storz amb 2 claus de ganxo.",
+   "p": "42"
+  },
+  {
+   "id": "t13-g086",
+   "tema": 13,
+   "of": null,
+   "q": "De quin diàmetre són els manegots de les autobombes?",
+   "o": [
+    "110 mm",
+    "80 mm",
+    "70 mm",
+    "150 mm"
+   ],
+   "a": 0,
+   "e": "Hi ha manegots de 110 mm per a autobombes i de 80 mm per a motobombes.",
+   "p": "42"
+  },
+  {
+   "id": "t13-g087",
+   "tema": 13,
+   "of": null,
+   "q": "Quines funcions fa la vàlvula de peu o «pinya» dels manegots?",
+   "o": [
+    "Reductora de pressió i filtre.",
+    "Vàlvula de seguretat i premesclador.",
+    "Antiretorn i reguladora de cabal.",
+    "Filtre i vàlvula antiretorn."
+   ],
+   "a": 3,
+   "e": "Filtra per evitar l'entrada d'objectes i és antiretorn per no buidar la columna d'aigua i haver de tornar a cebar.",
+   "p": "42"
+  },
+  {
+   "id": "t13-g088",
+   "tema": 13,
+   "of": null,
+   "q": "Quina és la funció fonamental de la llança?",
+   "o": [
+    "Donar velocitat al flux d'aigua per aconseguir major distància de projecció.",
+    "Reduir la pressió de la instal·lació per evitar el cop d'ariet quan es tanca la vàlvula.",
+    "Augmentar el cabal que dona la bomba.",
+    "Filtrar les impureses de l'aigua."
+   ],
+   "a": 0,
+   "e": "La llança dona velocitat a l'aigua per projectar-la més lluny (com el dit a la mànega de jardí).",
+   "p": "43"
+  },
+  {
+   "id": "t13-g089",
+   "tema": 13,
+   "of": null,
+   "q": "Quin tipus de raig aconsegueix la màxima distància de projecció i força d'impacte?",
+   "o": [
+    "El con d'atac.",
+    "La cortina de protecció.",
+    "El raig polvoritzat a 120º.",
+    "El raig tens."
+   ],
+   "a": 3,
+   "e": "El raig tens surt en línia recta i pràcticament no augmenta la secció; abasta poca àrea i pot escampar el combustible.",
+   "p": "43"
+  },
+  {
+   "id": "t13-g090",
+   "tema": 13,
+   "of": null,
+   "q": "Fins a quina obertura aproximada es considera con d'atac?",
+   "o": [
+    "Uns 20º",
+    "Uns 90º",
+    "Uns 130º",
+    "Uns 50º"
+   ],
+   "a": 3,
+   "e": "El con d'atac arriba fins a uns 50º; a partir de 50º i fins a 120-130º es parla de cortina de protecció.",
+   "p": "44"
+  },
+  {
+   "id": "t13-g091",
+   "tema": 13,
+   "of": null,
+   "q": "Per a les mateixes condicions de pressió i cabal, en quin cas és menor la reacció del raig?",
+   "o": [
+    "Amb raig tens.",
+    "És la mateixa en tots els casos.",
+    "Amb el con d'atac a 30º.",
+    "Amb un con molt obert."
+   ],
+   "a": 3,
+   "e": "Amb con obert les components transversals es contraresten i només cal aguantar la longitudinal; amb raig tens la reacció és màxima.",
+   "p": "44"
+  },
+  {
+   "id": "t13-g092",
+   "tema": 13,
+   "of": null,
+   "q": "Si el fabricant no indica el contrari, a quina pressió es refereix habitualment el cabal nominal d'una llança?",
+   "o": [
+    "6 bar",
+    "8 bar",
+    "10 bar",
+    "4 bar"
+   ],
+   "a": 0,
+   "e": "Les llances es classifiquen pel cabal nominal, que habitualment es refereix a 6 bar.",
+   "p": "45"
+  },
+  {
+   "id": "t13-g093",
+   "tema": 13,
+   "of": null,
+   "q": "Quina característica té la llança de cabal variable?",
+   "o": [
+    "Té un únic mecanisme que modifica alhora el cabal i la forma del raig.",
+    "Regula de manera independent el cabal i la forma del raig.",
+    "Manté constant la pressió a la punta de llança.",
+    "Disposa d'un selector d'anell amb cabals nominals."
+   ],
+   "a": 0,
+   "e": "En girar el capçal varien simultàniament cabal i forma del raig; la selectora els regula de forma independent.",
+   "p": "45"
+  },
+  {
+   "id": "t13-g094",
+   "tema": 13,
+   "of": null,
+   "q": "Què és la posició FLUSH de les llances?",
+   "o": [
+    "La posició de màxim cabal de treball a 6 bar, indicada per a l'atac directe a l'incendi.",
+    "Una posició de màxima obertura per expulsar partícules o brutícia de l'interior.",
+    "La posició de cortina de protecció màxima.",
+    "La posició de tancament ràpid de la llança."
+   ],
+   "a": 1,
+   "e": "FLUSH no és una posició de cabal de treball: obre completament el pas per netejar la llança.",
+   "p": "46"
+  },
+  {
+   "id": "t13-g095",
+   "tema": 13,
+   "of": null,
+   "q": "Quin és el gran avantatge de la llança automàtica?",
+   "o": [
+    "Que no genera força de reacció.",
+    "Que no necessita vàlvula de bola.",
+    "L'estabilitat del con d'atac encara que variïn la pressió o el cabal que li arriben.",
+    "Que permet treballar en aspiració."
+   ],
+   "a": 2,
+   "e": "Incorpora un regulador que intenta mantenir constant la pressió a la punta de llança.",
+   "p": "47"
+  },
+  {
+   "id": "t13-g096",
+   "tema": 13,
+   "of": null,
+   "q": "Per què els monitors portàtils han d'estar ancorats a un punt fix o estaca?",
+   "o": [
+    "Per evitar el cop d'ariet en tancar-los.",
+    "Perquè treballen amb mànegues de 25 mm.",
+    "Per les grans forces de reacció que es generen.",
+    "Per evitar la cavitació de la bomba."
+   ],
+   "a": 2,
+   "e": "Amb grans cabals la força de reacció és massa elevada; per això s'ancoren abans de posar-los en servei.",
+   "p": "47-48"
+  },
+  {
+   "id": "t13-g097",
+   "tema": 13,
+   "of": null,
+   "q": "Per sota de quin angle respecte a l'horitzontal no poden treballar habitualment els monitors?",
+   "o": [
+    "Entre 10º i 15º",
+    "Entre 50º i 60º",
+    "Entre 30º i 35º",
+    "Entre 0º i 5º"
+   ],
+   "a": 2,
+   "e": "La limitació (30-35º) fa que la component vertical de la reacció premi el monitor contra el terra i no llisqui enrere.",
+   "p": "48"
+  },
+  {
+   "id": "t13-g098",
+   "tema": 13,
+   "of": null,
+   "q": "En una llança d'escuma, on es fa l'addició d'aire per generar l'escuma?",
+   "o": [
+    "Al premesclador de la bomba.",
+    "Al dipòsit d'escumogen del vehicle.",
+    "A la mateixa llança.",
+    "A la vàlvula de peu."
+   ],
+   "a": 2,
+   "e": "Per la mànega arriba l'escumant (aigua + escumogen) i l'aire s'afegeix a la llança.",
+   "p": "48"
+  },
+  {
+   "id": "t13-g099",
+   "tema": 13,
+   "of": null,
+   "q": "Quina escuma permet major distància de projecció i bona adherència sobre superfícies verticals?",
+   "o": [
+    "La de mitja expansió.",
+    "La d'alta expansió.",
+    "La de baixa expansió.",
+    "Totes tenen la mateixa projecció."
+   ],
+   "a": 2,
+   "e": "La baixa expansió incorpora poc aire: més projecció (menys que l'aigua sola) i bona adherència; la mitja genera més volum però arriba menys lluny.",
+   "p": "48"
+  },
+  {
+   "id": "t13-g100",
+   "tema": 13,
+   "of": null,
+   "q": "Segons el manual, per obtenir una escuma de qualitat és imprescindible:",
+   "o": [
+    "Treballar amb la pressió d'entrada a la llança recomanada pel fabricant.",
+    "Utilitzar sempre mànegues de 70 mm.",
+    "Treballar sempre en raig tens.",
+    "Superar els 15 bar a la punta de llança perquè s'incorpori més quantitat d'aire."
+   ],
+   "a": 0,
+   "e": "La pressió d'entrada condiciona la correcta incorporació d'aire i la qualitat final de l'escuma.",
+   "p": "49"
+  }
+ ]
+}

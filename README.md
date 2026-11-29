@@ -1,1 +1,16 @@
-# test-bombers
+# Test Bombers
+
+Aplicació web per preparar l'examen tipus test de l'oposició de Bomber/a de la Generalitat de Catalunya.
+
+- 34 temes i unes 2.800 preguntes (oficials d'altres convocatòries i generades a partir del temari).
+- Tria temes, nombre de preguntes i tipus (totes, oficials o generades).
+- Correcció amb explicació i referència al temari (tema i pàgina).
+- Nota amb el criteri oficial: Q = (A − E/4) × 8 / N.
+- Apartat d'errors amb repàs espaiat (l'endemà i al cap de 4 dies).
+
+## Estructura
+- `index.html`: l'aplicació.
+- `data/index.json`: llista de temes i versió.
+- `data/tema-XX.json`: preguntes de cada tema.
+
+Per afegir preguntes només cal actualitzar el fitxer del tema i `data/index.json`.

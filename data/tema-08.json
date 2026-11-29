@@ -1,0 +1,2326 @@
+{
+ "tema": 8,
+ "titol": "Teoria del foc i agents extintors",
+ "font": "Tema-08-MAN.GRAL.008.pdf",
+ "preguntes": [
+  {
+   "id": "t08-g001",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el Manual operatiu bàsic de la teoria del foc i agents extintors, quina reacció d'oxidació utilitza habitualment pols d'alumini com a combustible i un òxid metàl·lic com a comburent?",
+   "o": [
+    "La reacció termita",
+    "L'oxidació lenta",
+    "La combustió lenta",
+    "La deflagració"
+   ],
+   "a": 0,
+   "e": "La reacció termita és una oxidació extremadament ràpida i exotèrmica (supera els 2.500 ºC) entre pols d'alumini i un òxid metàl·lic, que aporta l'oxigen. Exemple: soldadura de vies de tren.",
+   "p": "5-6"
+  },
+  {
+   "id": "t08-g002",
+   "tema": 8,
+   "of": null,
+   "q": "Quina temperatura pot superar la reacció termita segons el manual?",
+   "o": [
+    "1.200 ºC",
+    "800 ºC",
+    "5.000 ºC",
+    "2.500 ºC"
+   ],
+   "a": 3,
+   "e": "La reacció de termita genera una temperatura tan elevada (superant els 2.500 ºC) que el material incandescent emet una llum intensa.",
+   "p": "5"
+  },
+  {
+   "id": "t08-g003",
+   "tema": 8,
+   "of": null,
+   "q": "El rovell del ferro és un exemple de:",
+   "o": [
+    "Combustió lenta",
+    "Combustió espontània",
+    "Oxidació lenta",
+    "Reacció termita"
+   ],
+   "a": 2,
+   "e": "L'oxidació lenta té lloc a velocitats molt baixes i temperatures properes a l'ambient, sense augment perceptible de temperatura ni flama. Exemple: el rovell del ferro.",
+   "p": "5"
+  },
+  {
+   "id": "t08-g004",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la velocitat de propagació, la combustió d'una brasa o d'una cigarreta és una:",
+   "o": [
+    "Combustió ràpida",
+    "Combustió lenta",
+    "Deflagració",
+    "Oxidació lenta"
+   ],
+   "a": 1,
+   "e": "La combustió lenta es produeix sense flama visible, amb despreniment de calor molt gradual. És la d'una soca (brasa) o una cigarreta. No s'ha de confondre amb l'oxidació lenta, que no és combustió.",
+   "p": "6"
+  },
+  {
+   "id": "t08-g005",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quin color sol tenir la flama d'una combustió completa?",
+   "o": [
+    "Taronja i fumejant",
+    "Blava i estable",
+    "Groga i intermitent",
+    "Vermella i lluminosa"
+   ],
+   "a": 1,
+   "e": "La combustió completa (calderes, motors) sol tenir flama blava i estable. Les flames taronges o grogues amb fum negre indiquen combustió incompleta.",
+   "p": "7-8"
+  },
+  {
+   "id": "t08-g006",
+   "tema": 8,
+   "of": null,
+   "q": "Quina proporció de combustible i comburent defineix la mescla estequiomètrica?",
+   "o": [
+    "La proporció exacta perquè la combustió sigui completa, sense excés de cap dels dos",
+    "La proporció amb excés d'oxigen que garanteix una flama groga i lluminosa",
+    "La proporció corresponent al límit inferior d'inflamabilitat del combustible",
+    "La proporció amb excés de combustible que maximitza la producció de fum"
+   ],
+   "a": 0,
+   "e": "La mescla estequiomètrica és la proporció exacta de combustible i comburent necessària perquè la combustió sigui completa, sense excés significatiu de cap.",
+   "p": "7"
+  },
+  {
+   "id": "t08-g007",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quin percentatge mínim d'oxigen a l'atmosfera necessiten la majoria de focs per mantenir-se?",
+   "o": [
+    "21%",
+    "10%",
+    "5%",
+    "16%"
+   ],
+   "a": 3,
+   "e": "La majoria de focs necessiten almenys un 16% d'oxigen. L'aire en conté aproximadament un 21%.",
+   "p": "8 i 14"
+  },
+  {
+   "id": "t08-g008",
+   "tema": 8,
+   "of": null,
+   "q": "Quin element afegeix el tetraedre del foc respecte al triangle del foc?",
+   "o": [
+    "L'energia d'activació",
+    "El comburent",
+    "La reacció en cadena",
+    "La piròlisi"
+   ],
+   "a": 2,
+   "e": "El tetraedre afegeix la reacció en cadena, procés autosostingut en què els radicals lliures actuen com a reactius de les reaccions posteriors.",
+   "p": "8"
+  },
+  {
+   "id": "t08-g009",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la classificació bàsica de reacció al foc del manual, la pilota de ping-pong (cel·luloide) i el porexpan són materials:",
+   "o": [
+    "Inflamables",
+    "Combustibles ordinaris",
+    "Molt inflamables",
+    "No combustibles"
+   ],
+   "a": 2,
+   "e": "Entre els materials molt inflamables hi ha gasolina, gas natural, cel·luloide, poliestirè expandit i alguns sòlids en pols. Inflamables: alcohol, acetona. Combustibles: fusta, cartró, gasoil.",
+   "p": "10"
+  },
+  {
+   "id": "t08-g010",
+   "tema": 8,
+   "of": null,
+   "q": "Quina norma estableix les Euroclasses de reacció al foc en el sector de la construcció?",
+   "o": [
+    "UNE-EN 2",
+    "EN 13501-1",
+    "EN 1568",
+    "EN 3-7"
+   ],
+   "a": 1,
+   "e": "Les Euroclasses es recullen a la norma EN 13501-1. La UNE-EN 2 és la de les classes de foc.",
+   "p": "10"
+  },
+  {
+   "id": "t08-g011",
+   "tema": 8,
+   "of": null,
+   "q": "Com es defineix el punt de combustió (fire point)?",
+   "o": [
+    "Temperatura mínima a la qual el combustible emet prou vapors per mantenir la flama de forma continuada després d'encendre's",
+    "Temperatura mínima a la qual els vapors s'encenen momentàniament amb una font d'ignició i la flama s'apaga",
+    "Temperatura a la qual el combustible s'encén espontàniament sense cap font d'ignició externa",
+    "Temperatura a la qual el combustible arriba a la concentració del seu límit superior d'inflamabilitat"
+   ],
+   "a": 0,
+   "e": "Punt de combustió: flama continuada un cop encès. El punt d'inflamació només dona una ignició momentània; l'autoignició no necessita font externa.",
+   "p": "10"
+  },
+  {
+   "id": "t08-g012",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quina relació hi ha entre el punt d'inflamació i el punt de combustió?",
+   "o": [
+    "El punt de combustió és sempre lleugerament inferior al d'inflamació",
+    "Tots dos coincideixen sempre en el mateix valor",
+    "El punt de combustió és molt superior a la temperatura d'autoignició",
+    "El punt de combustió és sempre lleugerament superior al d'inflamació"
+   ],
+   "a": 3,
+   "e": "El punt de combustió és sempre lleugerament superior al punt d'inflamació (normalment pocs graus). La temperatura d'autoignició és molt més elevada que la de combustió.",
+   "p": "10"
+  },
+  {
+   "id": "t08-g013",
+   "tema": 8,
+   "of": null,
+   "q": "A quins estats físics del combustible és aplicable la temperatura d'autoinflamació?",
+   "o": [
+    "Només a sòlids i líquids",
+    "Només a gasos i vapors inflamables",
+    "Només a líquids",
+    "A sòlids, líquids i gasos"
+   ],
+   "a": 3,
+   "e": "Els punts d'inflamació i combustió només s'apliquen a sòlids i líquids; la temperatura d'autoinflamació té aplicació a sòlids, líquids i gasos.",
+   "p": "11"
+  },
+  {
+   "id": "t08-g014",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la taula del manual, quin punt d'inflamació té la gasolina?",
+   "o": [
+    "12 ºC",
+    "35 ºC",
+    "Inferior a -20 ºC",
+    "60 ºC"
+   ],
+   "a": 2,
+   "e": "Gasolina: punt d'inflamació < -20 ºC. 12 ºC és l'alcohol etílic, 35 ºC l'aiguarràs i 60 ºC el gasoil.",
+   "p": "11"
+  },
+  {
+   "id": "t08-g015",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la taula del manual, quin dels gasos següents té la temperatura d'autoinflamació més alta?",
+   "o": [
+    "Metà",
+    "Hidrogen",
+    "Butà",
+    "Acetilè"
+   ],
+   "a": 1,
+   "e": "Hidrogen 560 ºC, metà 540 ºC, propà 465 ºC, etilè 425 ºC, butà 360 ºC i acetilè 350 ºC.",
+   "p": "11"
+  },
+  {
+   "id": "t08-g016",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la taula de rangs d'inflamabilitat del manual, quina substància té el rang més ampli?",
+   "o": [
+    "Hidrogen",
+    "Monòxid de carboni",
+    "Metà",
+    "Gasolina"
+   ],
+   "a": 0,
+   "e": "Hidrogen 4-75% (rang 71%), CO 12,5-74% (61,5%), metà 5-15% (10%), gasolina 1,4-7,6% (6,2%).",
+   "p": "12"
+  },
+  {
+   "id": "t08-g017",
+   "tema": 8,
+   "of": null,
+   "q": "Per sota del límit inferior d'inflamabilitat (LII), la barreja de gas i aire:",
+   "o": [
+    "És massa pobra i no crema ni explota",
+    "És massa rica i no crema ni explota",
+    "Crema però no pot explotar",
+    "Explota però no manté la flama de forma contínua"
+   ],
+   "a": 0,
+   "e": "Per sota de l'LII hi ha massa poc combustible (barreja pobra) i no crema ni explota. Per sobre de l'LSI la barreja és massa rica.",
+   "p": "11-12"
+  },
+  {
+   "id": "t08-g018",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, què són l'LIE i l'LSE?",
+   "o": [
+    "Els límits d'emissió de vapors d'un líquid en relació amb la seva temperatura",
+    "Els valors de concentració d'oxigen entre els quals s'extingeix la flama",
+    "Els límits d'exposició laboral als gasos tòxics de la combustió",
+    "Els valors mínim i màxim de mescla gas-aire que pot arribar a explotar en un lloc tancat"
+   ],
+   "a": 3,
+   "e": "LIE i LSE (límits inferior i superior d'explosió) són els valors mínim i màxim de mescla que pot explotar (deflagració més ràpida d'1 m/s); són molt semblants o idèntics als LII i LSI.",
+   "p": "12"
+  },
+  {
+   "id": "t08-g019",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quina densitat de vapor relativa a l'aire té el propà?",
+   "o": [
+    "Aproximadament 0,55",
+    "Aproximadament 0,97",
+    "Aproximadament 1,55",
+    "Aproximadament 3,1"
+   ],
+   "a": 2,
+   "e": "Propà ≈ 1,55 (més pesat que l'aire). Metà ≈ 0,55, CO ≈ 0,97 i toluè ≈ 3,1.",
+   "p": "13"
+  },
+  {
+   "id": "t08-g020",
+   "tema": 8,
+   "of": null,
+   "q": "Quin perill específic presenten els gasos amb densitat de vapor superior a 1?",
+   "o": [
+    "S'acumulen als sostres i formen capes explosives a la part alta dels recintes",
+    "S'acumulen en zones baixes i poden recórrer distàncies pel terra fins a una font d'ignició",
+    "Es barregen ràpidament amb l'aire per difusió i no s'acumulen enlloc",
+    "Es dispersen ràpidament a l'aire lliure i no representen risc d'ignició"
+   ],
+   "a": 1,
+   "e": "Els vapors més pesats que l'aire baixen i s'acumulen en fosses o soterranis, creen 'llacs' de vapor i poden viatjar fins a una font d'ignició. Els lleugers s'acumulen als sostres.",
+   "p": "13"
+  },
+  {
+   "id": "t08-g021",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la taula del manual, quin és el poder calorífic inferior aproximat de la fusta de pi seca?",
+   "o": [
+    "43 MJ/kg",
+    "18,5 MJ/kg",
+    "50 MJ/kg",
+    "120 MJ/kg"
+   ],
+   "a": 1,
+   "e": "Fusta de pi seca 18,5 MJ/kg; gasoil i polietilè 43; metà 50; hidrogen 120 MJ/kg.",
+   "p": "14"
+  },
+  {
+   "id": "t08-g022",
+   "tema": 8,
+   "of": null,
+   "q": "Quin concepte permet quantificar el poder calorífic aplicat al conjunt d'un espai o edifici?",
+   "o": [
+    "La càrrega de foc",
+    "La reacció al foc",
+    "La resistència al foc",
+    "La taxa d'aplicació"
+   ],
+   "a": 0,
+   "e": "El poder calorífic permet quantificar la càrrega de foc, que representa l'energia tèrmica total que pot alliberar-se en un incendi en aquell lloc.",
+   "p": "13"
+  },
+  {
+   "id": "t08-g023",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, per què una bateria de ió liti en 'thermal runaway' pot mantenir la combustió sense aire exterior?",
+   "o": [
+    "Perquè l'electròlit genera nitrogen comburent",
+    "Perquè l'hidrogen de la bateria actua com a comburent",
+    "Perquè el liti no necessita comburent per cremar",
+    "Perquè els materials del càtode alliberen oxigen"
+   ],
+   "a": 3,
+   "e": "En thermal runaway les bateries poden alliberar oxigen dels materials del càtode (òxids de cobalt, manganès o níquel) i mantenir la combustió.",
+   "p": "14"
+  },
+  {
+   "id": "t08-g024",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, en quina atmosfera poden cremar l'alumini o el magnesi?",
+   "o": [
+    "En una atmosfera d'argó a alta pressió",
+    "En una atmosfera d'heli",
+    "En una atmosfera de nitrogen",
+    "En una atmosfera de neó"
+   ],
+   "a": 2,
+   "e": "Com a exemple d'altres comburents gasosos, el manual indica que l'alumini o el magnesi poden cremar en atmosfera de nitrogen (N2).",
+   "p": "14"
+  },
+  {
+   "id": "t08-g025",
+   "tema": 8,
+   "of": null,
+   "q": "Segons la classificació de fonts d'ignició del manual, la combustió espontània de teles impregnades d'oli o de fenc és una font:",
+   "o": [
+    "Tèrmica",
+    "Mecànica",
+    "Química",
+    "Elèctrica"
+   ],
+   "a": 2,
+   "e": "Les fonts químiques inclouen les reaccions exotèrmiques i la combustió espontània (oxidació o processos bacterians que acumulen calor).",
+   "p": "15"
+  },
+  {
+   "id": "t08-g026",
+   "tema": 8,
+   "of": null,
+   "q": "Les guspires produïdes per una esmoladora o per les rodes d'un tren es classifiquen com a font d'ignició:",
+   "o": [
+    "Tèrmica",
+    "Mecànica",
+    "Elèctrica",
+    "Química"
+   ],
+   "a": 1,
+   "e": "Les guspires mecàniques per impacte (eines, maquinària agrícola, rodes de tren) i la fricció són fonts mecàniques.",
+   "p": "15"
+  },
+  {
+   "id": "t08-g027",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, amb una concentració d'oxigen del 40%, la velocitat de combustió respecte a l'aire normal:",
+   "o": [
+    "Es multiplica per 4",
+    "Es duplica",
+    "Es triplica",
+    "Es multiplica per 10"
+   ],
+   "a": 0,
+   "e": "Amb un 24% d'oxigen la velocitat de combustió es duplica i amb un 40% es multiplica per 4.",
+   "p": "16"
+  },
+  {
+   "id": "t08-g028",
+   "tema": 8,
+   "of": null,
+   "q": "Per sota de quina concentració aproximada d'oxigen s'extingeix la flama en la majoria de combustibles?",
+   "o": [
+    "18%",
+    "10%",
+    "5%",
+    "14%"
+   ],
+   "a": 3,
+   "e": "Per a la majoria de combustibles la flama s'extingeix per sota d'un 14% d'oxigen aproximadament, però pot continuar la combustió sense flama (brases) fins al 5-8%.",
+   "p": "16"
+  },
+  {
+   "id": "t08-g029",
+   "tema": 8,
+   "of": null,
+   "q": "Per què els sòlids en pols dispersats a l'aire són particularment perillosos?",
+   "o": [
+    "Perquè la seva temperatura d'autoignició és sempre inferior a la temperatura ambient del recinte",
+    "Perquè alliberen oxigen en descompondre's i actuen com a comburents",
+    "Perquè la seva densitat de vapor és inferior a la de l'aire i s'acumulen al sostre",
+    "Perquè la superfície de contacte amb l'aire augmenta exponencialment i poden provocar explosions"
+   ],
+   "a": 3,
+   "e": "En reduir la mida de partícula, la superfície de contacte augmenta exponencialment; un núvol de pols pot provocar una explosió violenta (farina, sucre glaç, cereals en sitges).",
+   "p": "17"
+  },
+  {
+   "id": "t08-g030",
+   "tema": 8,
+   "of": null,
+   "q": "Per què la humitat del combustible retarda la ignició?",
+   "o": [
+    "Perquè l'aigua actua com a inhibidor químic de la reacció en cadena de la combustió",
+    "Perquè l'aigua augmenta la superfície de contacte del combustible",
+    "Perquè l'evaporació de l'aigua consumeix calor (calor latent de vaporització)",
+    "Perquè el vapor d'aigua és un comburent que dilueix el combustible"
+   ],
+   "a": 2,
+   "e": "L'aigua s'ha d'evaporar abans que el combustible cremi, i aquest procés consumeix molta energia (calor latent de vaporització).",
+   "p": "17"
+  },
+  {
+   "id": "t08-g031",
+   "tema": 8,
+   "of": null,
+   "q": "En un incendi limitat per la ventilació (ILV), el comportament del foc està governat per:",
+   "o": [
+    "La disponibilitat de combustible",
+    "La disponibilitat d'oxigen",
+    "La temperatura del combustible",
+    "La humitat ambiental"
+   ],
+   "a": 1,
+   "e": "En un ILV el foc està governat per la disponibilitat d'oxigen; en un ILC (limitat pel combustible) per la disponibilitat de combustible.",
+   "p": "18"
+  },
+  {
+   "id": "t08-g032",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quin és el principal mecanisme de transmissió de calor en sòlids?",
+   "o": [
+    "La conducció",
+    "La convecció",
+    "La radiació",
+    "La piròlisi"
+   ],
+   "a": 0,
+   "e": "La conducció és el principal mecanisme en sòlids, tot i que en incendis no és el més important.",
+   "p": "19"
+  },
+  {
+   "id": "t08-g033",
+   "tema": 8,
+   "of": null,
+   "q": "De quin factor depèn sobretot la potència de la radiació tèrmica emesa per un objecte?",
+   "o": [
+    "De la seva temperatura elevada a la quarta potència (T⁴)",
+    "De la seva temperatura elevada al quadrat (T²) i de la seva massa",
+    "De la seva conductivitat tèrmica",
+    "De la densitat del medi que l'envolta"
+   ],
+   "a": 0,
+   "e": "La potència radiada depèn de la superfície i, sobretot, de la temperatura elevada a la quarta potència (T⁴).",
+   "p": "19"
+  },
+  {
+   "id": "t08-g034",
+   "tema": 8,
+   "of": null,
+   "q": "Com varia la intensitat de radiació rebuda en funció de la distància a la font?",
+   "o": [
+    "És inversament proporcional a la distància",
+    "És directament proporcional al quadrat de la distància",
+    "No varia amb la distància, només amb la temperatura",
+    "És inversament proporcional al quadrat de la distància"
+   ],
+   "a": 3,
+   "e": "La intensitat de radiació rebuda és inversament proporcional al quadrat de la distància; per això allunyar-se o resguardar-se protegeix.",
+   "p": "19-20"
+  },
+  {
+   "id": "t08-g035",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, a partir de quina temperatura l'acer comença a perdre ràpidament la capacitat de càrrega?",
+   "o": [
+    "100 ºC",
+    "550 ºC",
+    "300 ºC",
+    "800 ºC"
+   ],
+   "a": 2,
+   "e": "L'acer perd ràpidament capacitat de càrrega a partir dels 300 ºC i és pràcticament inútil per sobre dels 550-600 ºC.",
+   "p": "21"
+  },
+  {
+   "id": "t08-g036",
+   "tema": 8,
+   "of": null,
+   "q": "Com s'anomena el despreniment de la capa superficial del formigó per l'evaporació de l'aigua interna durant un incendi?",
+   "o": [
+    "Flashover",
+    "Spalling",
+    "Boil-over",
+    "Rollover"
+   ],
+   "a": 1,
+   "e": "L'spalling és el despreniment de la capa superficial del formigó, que deixa al descobert el ferro intern.",
+   "p": "22"
+  },
+  {
+   "id": "t08-g037",
+   "tema": 8,
+   "of": null,
+   "q": "Per què les estructures de fusta no protegides es sobredimensionen?",
+   "o": [
+    "Per evitar la dilatació tèrmica que pateixen en escalfar-se",
+    "Per compensar la pèrdua de secció per carbonització durant el temps de resistència exigit",
+    "Per reduir el seu poder calorífic i la càrrega de foc total de l'edifici en cas d'incendi",
+    "Per impedir que la capa carbonitzada actuï com a aïllant tèrmic"
+   ],
+   "a": 1,
+   "e": "La capa carbonitzada protegeix l'interior; el sobredimensionament compensa la pèrdua de secció per carbonització.",
+   "p": "22"
+  },
+  {
+   "id": "t08-g038",
+   "tema": 8,
+   "of": null,
+   "q": "Quins són senyals de la possible presència d'un backdraft?",
+   "o": [
+    "Fum espès, marronós o groguenc, sense moviment, i 'respiracions' a les escletxes",
+    "Flames blaves i estables amb fum blanc que surt amb poca pressió",
+    "Fum negre i turbulent que surt amb pressió per les obertures, amb flames visibles a l'exterior",
+    "Absència de fum i temperatura baixa a les portes del recinte"
+   ],
+   "a": 0,
+   "e": "Fum espès i sense moviment de color marronós o groguenc i fum pulsant a les escletxes són senyals de possible backdraft.",
+   "p": "22"
+  },
+  {
+   "id": "t08-g039",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, el flashover és principalment un fenomen:",
+   "o": [
+    "Químic, causat per l'entrada sobtada d'oxigen",
+    "Mecànic, causat per una sobrepressió dels gasos en el recipient",
+    "Elèctric, provocat per arcs voltaics a la sala",
+    "Tèrmic, resultat de l'acumulació de calor i la radiació"
+   ],
+   "a": 3,
+   "e": "A diferència del backdraft (manca i entrada sobtada d'oxigen), el flashover és principalment tèrmic.",
+   "p": "23"
+  },
+  {
+   "id": "t08-g040",
+   "tema": 8,
+   "of": null,
+   "q": "Quin gas extremadament tòxic es genera en la combustió del poliuretà de sofàs i entapissats?",
+   "o": [
+    "Diòxid de sofre (SO2)",
+    "Clorur d'hidrogen (HCl)",
+    "Cianur d'hidrogen (HCN)",
+    "Amoníac (NH3)"
+   ],
+   "a": 2,
+   "e": "El manual cita el cianur d'hidrogen (HCN), generat en la combustió de materials com el poliuretà.",
+   "p": "24"
+  },
+  {
+   "id": "t08-g041",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quina és la causa principal de mortalitat en la majoria d'incendis?",
+   "o": [
+    "Les cremades per contacte directe amb la flama",
+    "El col·lapse estructural de l'edifici",
+    "La inhalació de fum i gasos tòxics",
+    "Les explosions de recipients a pressió"
+   ],
+   "a": 2,
+   "e": "En la majoria d'incendis la causa principal de mortalitat no és la flama o la calor sinó la inhalació de fum i gasos tòxics.",
+   "p": "25"
+  },
+  {
+   "id": "t08-g042",
+   "tema": 8,
+   "of": null,
+   "q": "Quin risc específic comporta un incendi amb presència de fibrociment?",
+   "o": [
+    "La combustió del fibrociment, que té un poder calorífic molt elevat i crema amb flama viva",
+    "La disgregació de fibres d'amiant que, inhalades, causen asbestosi i càncer",
+    "La generació de cianur d'hidrogen per la descomposició del ciment",
+    "La reacció violenta del fibrociment amb l'aigua d'extinció"
+   ],
+   "a": 1,
+   "e": "El fibrociment no és combustible, però les altes temperatures poden disgregar les fibres d'amiant, causa d'asbestosi i càncer.",
+   "p": "26"
+  },
+  {
+   "id": "t08-g043",
+   "tema": 8,
+   "of": null,
+   "q": "Com s'anomena la tècnica d'extinció que consisteix a retirar o separar el material que crema o que podria cremar?",
+   "o": [
+    "Inanició o separació",
+    "Sufocació",
+    "Refredament",
+    "Inhibició"
+   ],
+   "a": 0,
+   "e": "L'eliminació del combustible s'anomena inanició o separació (tallar el gas, retirar material, cremes d'eixamplament).",
+   "p": "26"
+  },
+  {
+   "id": "t08-g044",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quina és la tècnica d'extinció més comuna i eficaç?",
+   "o": [
+    "La sufocació",
+    "La inhibició",
+    "La inanició",
+    "El refredament"
+   ],
+   "a": 3,
+   "e": "L'eliminació de la calor (refredament) és la tècnica més comuna i eficaç.",
+   "p": "27"
+  },
+  {
+   "id": "t08-g045",
+   "tema": 8,
+   "of": null,
+   "q": "Quin mecanisme d'actuació requereixen els agents per a focs de classe F?",
+   "o": [
+    "Inhibició química",
+    "Dilució",
+    "Encapsulament",
+    "Saponificació"
+   ],
+   "a": 3,
+   "e": "Els greixos de cuina (classe F) tenen un punt d'autoignició molt alt i requereixen agents que actuen per saponificació (transformen el greix en sabó).",
+   "p": "27"
+  },
+  {
+   "id": "t08-g046",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, quants litres de vapor genera aproximadament un litre d'aigua en vaporitzar-se?",
+   "o": [
+    "500 litres",
+    "170 litres",
+    "1.700 litres",
+    "17.000 litres"
+   ],
+   "a": 2,
+   "e": "Cada litre d'aigua genera aproximadament 1.700 litres de vapor, que contribueixen a la sufocació.",
+   "p": "28"
+  },
+  {
+   "id": "t08-g047",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, per a què serveix l'aplicació d'aigua en forma de cortina (ventall de protecció)?",
+   "o": [
+    "Per arribar més lluny i penetrar millor en el combustible sòlid",
+    "Per protegir els equips i elements adjacents de la calor transmesa per radiació",
+    "Per reduir la tensió superficial de l'aigua i millorar-ne l'adherència",
+    "Per formar una capa aïllant sobre la superfície dels líquids inflamables vessats"
+   ],
+   "a": 1,
+   "e": "La cortina d'aigua absorbeix i atura bona part de la calor transmesa per radiació. L'abast i la penetració s'obtenen amb raig compacte.",
+   "p": "28"
+  },
+  {
+   "id": "t08-g048",
+   "tema": 8,
+   "of": null,
+   "q": "Com s'anomena l'ebullició sobtada de l'aigua acumulada al fons d'un recipient d'hidrocarburs en flames, que projecta el combustible fora del recipient?",
+   "o": [
+    "Boil-over",
+    "BLEVE",
+    "Backdraft",
+    "Spalling"
+   ],
+   "a": 0,
+   "e": "El boil-over es produeix quan l'aigua sobreescalfada al fons del recipient bull de cop i projecta el combustible encès.",
+   "p": "29"
+  },
+  {
+   "id": "t08-g049",
+   "tema": 8,
+   "of": null,
+   "q": "Quins additius de l'aigua augmenten-ne la viscositat i la fan més adherent a superfícies verticals?",
+   "o": [
+    "Els espesseïdors",
+    "Els humectants",
+    "Els encapsulants",
+    "Els escumògens"
+   ],
+   "a": 0,
+   "e": "Els espesseïdors augmenten la viscositat i redueixen el drenatge. Els humectants redueixen la tensió superficial.",
+   "p": "29"
+  },
+  {
+   "id": "t08-g050",
+   "tema": 8,
+   "of": null,
+   "q": "A partir de quina data queden prohibides a la UE les escumes amb PFAS com les AFFF, segons el manual?",
+   "o": [
+    "1 de gener de 2024",
+    "4 de juliol de 2023",
+    "1 de gener de 2026",
+    "4 de juliol de 2025"
+   ],
+   "a": 3,
+   "e": "A partir del 4 de juliol de 2025 està prohibida a la UE la comercialització i utilització (amb excepcions temporals) d'escumes amb PFAS.",
+   "p": "30 i 32"
+  },
+  {
+   "id": "t08-g051",
+   "tema": 8,
+   "of": null,
+   "q": "Quin tipus d'escuma es considera l'opció prioritària en l'actualitat segons el manual?",
+   "o": [
+    "Les escumes AFFF",
+    "Les escumes FFFP",
+    "Les escumes lliures de fluor (FFF)",
+    "Les escumes proteíniques (P) d'origen animal"
+   ],
+   "a": 2,
+   "e": "Les escumes lliures de fluor (3F o FFF) són la nova generació i l'opció prioritària; AFFF i FFFP estan prohibides des del 4 de juliol de 2025.",
+   "p": "30"
+  },
+  {
+   "id": "t08-g052",
+   "tema": 8,
+   "of": null,
+   "q": "Quina característica tenen les escumes proteíniques (P)?",
+   "o": [
+    "Gran fluïdesa i capacitat de formar pel·lícula aquosa",
+    "Gran estabilitat i bona resistència a la calor, però fluïdesa més lenta",
+    "Absència de compostos orgànics i alta resistència als alcohols i als dissolvents polars",
+    "Coeficient d'expansió molt elevat i baixa estabilitat"
+   ],
+   "a": 1,
+   "e": "Les proteíniques es basen en proteïnes animals hidrolitzades: gran estabilitat i resistència a la calor, però fluïdesa més lenta.",
+   "p": "30"
+  },
+  {
+   "id": "t08-g053",
+   "tema": 8,
+   "of": null,
+   "q": "Segons el manual, en quina proporció es dosifica habitualment l'escumogen en aigua?",
+   "o": [
+    "10%, 20% o 30%",
+    "1%, 3% o 6%",
+    "0,1%, 0,3% o 0,6%",
+    "2%, 5% o 8%"
+   ],
+   "a": 1,
+   "e": "La proporció d'escumogen sol ser de l'1%, 3% o 6% segons el tipus d'escuma i l'aplicació.",
+   "p": "31"
+  },
+  {
+   "id": "t08-g054",
+   "tema": 8,
+   "of": null,
+   "q": "En els sistemes CAF (Compressed Air Foam), on s'incorpora l'aire?",
+   "o": [
+    "A pressió directament a la línia de mànegues, abans de la llança",
+    "A la llança d'escuma, per efecte Venturi",
+    "Mitjançant ventiladors en generadors d'alta expansió",
+    "Al dipòsit d'escumogen del vehicle"
+   ],
+   "a": 0,
+   "e": "En els CAF l'aire s'injecta a pressió a la línia de mànegues, abans de la llança, juntament amb la barreja aigua/escumogen.",
+   "p": "31"
+  },
+  {
+   "id": "t08-g055",
+   "tema": 8,
+   "of": null,
+   "q": "Què passa si s'aplica escuma per sota de la taxa d'aplicació mínima?",
+   "o": [
+    "L'escuma augmenta el coeficient d'expansió",
+    "L'escuma passa a actuar per inhibició",
+    "La capa d'escuma es fa més estable, duradora i resistent a la calor",
+    "La capa d'escuma es pot trencar i no ser efectiva"
+   ],
+   "a": 3,
+   "e": "Per sota de la taxa mínima (p. ex. L/min·m²), la capa d'escuma es pot trencar i no ser efectiva.",
+   "p": "31"
+  },
+  {
+   "id": "t08-g056",
+   "tema": 8,
+   "of": null,
+   "q": "Quina mida de partícula té la pols química seca segons el manual?",
+   "o": [
+    "Entre 100 i 200 micres",
+    "Entre 1 i 2 mil·límetres",
+    "Entre 10 i 20 micres",
+    "Inferior a 1 micra"
+   ],
+   "a": 2,
+   "e": "La pols química seca està formada per partícules molt fines, d'entre 10 i 20 micres.",
+   "p": "32"
+  },
+  {
+   "id": "t08-g057",
+   "tema": 8,
+   "of": null,
+   "q": "En què sol estar basada la pols química BC (convencional)?",
+   "o": [
+    "En fosfat monoamònic i sulfat amònic",
+    "En clorur de sodi",
+    "En bicarbonat de sodi o de potassi",
+    "En acetat de potassi"
+   ],
+   "a": 2,
+   "e": "La pols BC sol estar basada en bicarbonat de sodi o potassi; la ABC en fosfat monoamònic.",
+   "p": "32"
+  },
+  {
+   "id": "t08-g058",
+   "tema": 8,
+   "of": null,
+   "q": "Quin requisit tenen els sistemes d'inundació total amb agents gasosos per protegir les persones?",
+   "o": [
+    "Ventilació forçada durant la descàrrega",
+    "Alarmes de predescàrrega per garantir l'evacuació",
+    "Descàrrega manual exclusivament per part dels bombers",
+    "Ús d'agents amb residu visible"
+   ],
+   "a": 1,
+   "e": "Els sistemes d'inundació total requereixen alarmes predescàrrega per garantir l'evacuació segura de les persones.",
+   "p": "33"
+  },
+  {
+   "id": "t08-g059",
+   "tema": 8,
+   "of": null,
+   "q": "A quin nivell d'oxigen es dissenyen normalment els sistemes de gasos inerts (IG-55, IG-541)?",
+   "o": [
+    "Entre el 10 i el 12,5%",
+    "Entre el 16 i el 18%",
+    "Entre el 5 i el 8%",
+    "Entre el 2 i el 4%"
+   ],
+   "a": 0,
+   "e": "Els sistemes de gasos inerts extingeixen a nivells d'oxigen normalment d'entre el 10 i el 12,5%, que permeten una exposició humana curta i segura per a l'evacuació.",
+   "p": "34"
+  },
+  {
+   "id": "t08-g060",
+   "tema": 8,
+   "of": null,
+   "q": "Per a quins usos es permeten encara els halons recuperats i reciclats?",
+   "o": [
+    "Sales de servidors, centres de dades i arxius històrics de documentació oficial",
+    "Extintors portàtils de vehicles d'emergència",
+    "Cuines industrials i restaurants",
+    "Usos crítics com l'aviació civil i les instal·lacions militars i nuclears"
+   ],
+   "a": 3,
+   "e": "Els halons es van prohibir el 1994 (Protocol de Montreal); només es permeten recuperats i reciclats en usos crítics (aviació civil, militar, nuclear).",
+   "p": "34"
+  },
+  {
+   "id": "t08-g061",
+   "tema": 8,
+   "of": null,
+   "q": "Com actuen principalment els substituts dels halons (HFCs, FK-5-1-12)?",
+   "o": [
+    "Per sufocació, amb efecte secundari d'inhibició",
+    "Per refredament, amb efecte secundari de sufocació per dilució",
+    "Per dilució del combustible",
+    "Per inhibició química, amb efecte secundari de refredament"
+   ],
+   "a": 3,
+   "e": "Els substituts dels halons actuen principalment per inhibició química, amb un efecte secundari de refredament.",
+   "p": "35"
+  },
+  {
+   "id": "t08-o001",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quins dels següents són els mecanismes de transmissió tèrmica o de la calor?",
+   "o": [
+    "Transmitància, resistivitat i transferència.",
+    "Conducció, convecció i radiació.",
+    "Resistència, conductivitat i conductància.",
+    "Emissivitat, reflectància i conducció."
+   ],
+   "a": 1,
+   "e": "Els tres mecanismes de transmissió de la calor són conducció, convecció i radiació.",
+   "p": "18-19"
+  },
+  {
+   "id": "t08-o002",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Com s’anomena el fenomen que es produeix com a conseqüència de l’aportació sobtada d’aire en un incendi en un espai confinat en el qual, per falta d’oxigen, existeixen productes incomplerts de la combustió?",
+   "o": [
+    "Flashover.",
+    "HRRPUA.",
+    "Backdraft.",
+    "BLEVE."
+   ],
+   "a": 2,
+   "e": "El backdraft és una reignició explosiva per entrada sobtada d'aire en un recinte amb ventilació limitada i gasos de piròlisi acumulats. El flashover és un fenomen tèrmic.",
+   "p": "22-23"
+  },
+  {
+   "id": "t08-o003",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quina de les substàncies següents té un límit inferior d’inflamabilitat més alt?",
+   "o": [
+    "Monòxid de carboni.",
+    "Metà.",
+    "Butà.",
+    "Propà."
+   ],
+   "a": 0,
+   "e": "LII: CO 12,5%, metà 5%, propà 2,1%, butà 1,8%. El més alt és el del monòxid de carboni.",
+   "p": "12"
+  },
+  {
+   "id": "t08-o004",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "D’acord amb la norma UNE-EN 2:1994/A1:2005 sobre les classes de foc, quina de les afirmacions següents és CERTA?",
+   "o": [
+    "Els focs elèctrics són de classe E.",
+    "Els focs d’olis i greixos de cuina són de classe K.",
+    "Els focs que impliquen sòlids liquables són de classe A.",
+    "Els focs que impliquen metalls combustibles són de classe D."
+   ],
+   "a": 3,
+   "e": "Classe D: metalls combustibles. No existeix classe E, la K és d'altres normes (ara F) i els sòlids liquables són classe B.",
+   "p": "27-28"
+  },
+  {
+   "id": "t08-o005",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "En un incendi a la segona planta d’un bloc de 5 plantes, s’obre la porta del replà i surten fums molt calents al forat d’escala. Degut a l’efecte de la convecció, aquest fum tendirà a:",
+   "o": [
+    "Baixar pel forat d’escala, degut a la densitat més gran dels fums.",
+    "Mantenir-se al replà, conservant el mateix pla neutre que a l’interior de l’habitatge.",
+    "Dirigir-se a l’interior del pis, buscant la màxima radiació.",
+    "Pujar pel forat d’escala, degut a la menor densitat dels fums."
+   ],
+   "a": 3,
+   "e": "Per convecció, els fums calents són menys densos i ascendeixen; poden propagar-se per escales i conductes.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o006",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Indica quin dels següents aspectes NO correspon a la deflagració d’un gas o núvol de vapor:",
+   "o": [
+    "Com més gran sigui el confinament del gas, més gran serà la sobrepressió generada.",
+    "La velocitat de l’ona de sobrepressió és superior a 340 m/s.",
+    "La sobrepressió generada és inferior a la d’una detonació.",
+    "Té una velocitat de progressió més gran que una combustió latent."
+   ],
+   "a": 1,
+   "e": "La deflagració es propaga a més d'1 m/s però per sota de la velocitat del so (subsònica); superar els 340 m/s és propi de la detonació.",
+   "p": "6"
+  },
+  {
+   "id": "t08-o007",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "La descomposició química d’una substància per acció de la calor es coneix amb el nom de:",
+   "o": [
+    "Flashover.",
+    "Piròlisi.",
+    "Sublimació.",
+    "Reacció redox."
+   ],
+   "a": 1,
+   "e": "La piròlisi és la descomposició tèrmica en què la calor trenca les molècules i en resulten gasos combustibles.",
+   "p": "9"
+  },
+  {
+   "id": "t08-o008",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Segons la norma UNE-EN 2:1994/A1:2005, els focs que impliquen metalls combustibles són de tipus:",
+   "o": [
+    "K",
+    "Me",
+    "D",
+    "F"
+   ],
+   "a": 2,
+   "e": "Segons la UNE-EN 2, els metalls combustibles (magnesi, alumini, sodi...) són classe D.",
+   "p": "27"
+  },
+  {
+   "id": "t08-o009",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En relació amb el Límit Inferior d’Inflamabilitat (LII) del butà, el propà i el metà, quina de les següents afirmacions és CERTA?",
+   "o": [
+    "El LII del butà és inferior al del propà.",
+    "El LII del propà és superior al del metà.",
+    "El LII del metà és inferior al del butà.",
+    "Totes 3 substàncies tenen el mateix LII."
+   ],
+   "a": 0,
+   "e": "LII del butà 1,8%, propà 2,1% i metà 5%: el del butà és inferior al del propà.",
+   "p": "12"
+  },
+  {
+   "id": "t08-o010",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En relació amb els mecanismes de transferència de calor, quina de les següents afirmacions és CORRECTA?",
+   "o": [
+    "La transmissió de la calor per radiació és transportada per ones electromecàniques des d’un cos fred a un de calent.",
+    "En la transferència de calor per conducció, és necessari el contacte directe entre els materials que s’intercanvien calor.",
+    "En la transmissió de la calor per conducció, el transport de la calor es fa per mitjà dels moviments d’un fluid.",
+    "La transferència d’energia en forma de calor per convecció és un procés de transmissió basat en el contacte directe entre els cossos, sempre amb intercanvi de matèria."
+   ],
+   "a": 1,
+   "e": "La conducció és transferència de calor per contacte directe entre molècules. La radiació va per ones electromagnètiques i la convecció per moviment d'un fluid.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o011",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En relació amb la detonació, quina de les següents afirmacions és CORRECTA?",
+   "o": [
+    "La velocitat de l'ona expansiva és superior a la velocitat del so (340 m/s).",
+    "És una combustió d’oxidació lenta però que afecta tots els elements combustibles implicats en l’incendi.",
+    "La velocitat de l'ona expansiva no supera la velocitat del so (340 m/s).",
+    "En les detonacions no fa falta mai aportació d’energia o focus d’ignició, ja que es produeixen sempre per sobrepressió."
+   ],
+   "a": 0,
+   "e": "La detonació es propaga a velocitat supersònica (superior a la del so) i crea una ona de xoc destructiva.",
+   "p": "6"
+  },
+  {
+   "id": "t08-o012",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En relació amb els fenòmens del flashover i del backdraft, quina de les següents afirmacions és CERTA?",
+   "o": [
+    "El flashover consisteix en un augment de la velocitat de propagació d’un incendi, de manera progressiva, lenta i previsible.",
+    "En el flashover es produeix la ignició de tots els materials combustibles del recinte de manera sobtada.",
+    "El backdraft consisteix en un augment de la velocitat de propagació d’un incendi, de manera progressiva i lenta.",
+    "En el backdraft es produeix la ignició de tots els materials combustibles del recinte de manera sobrevinguda."
+   ],
+   "a": 1,
+   "e": "El flashover és la transició ràpida a incendi totalment desenvolupat en què totes les superfícies combustibles s'encenen gairebé simultàniament.",
+   "p": "23"
+  },
+  {
+   "id": "t08-o013",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Segons la norma UNE-EN 2-1994/A1:2005 s’estableixen cinc classes de foc. Indiqueu la resposta correcta:",
+   "o": [
+    "Classes A, B, C, D, E, F.",
+    "Classes A, B, C, D, F.",
+    "Classes A, B, C, E, F.",
+    "Classes A, B, C, D."
+   ],
+   "a": 1,
+   "e": "Les classes de foc són A, B, C, D i F. No existeix classe E (focs elèctrics).",
+   "p": "27-28"
+  },
+  {
+   "id": "t08-o014",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "En un incendi on el combustible que crema és alumini en pols, quina classe de foc és segons la Norma europea UNE-EN 2?",
+   "o": [
+    "A.",
+    "B.",
+    "D.",
+    "C."
+   ],
+   "a": 2,
+   "e": "L'alumini és un metall combustible: classe D.",
+   "p": "27"
+  },
+  {
+   "id": "t08-o015",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quins són els elements del triangle del foc?",
+   "o": [
+    "Comburent, inflamabilitat i reacció en cadena.",
+    "Comburent, font d’ignició i combustible.",
+    "Combustible, font d’ignició i reacció en cadena.",
+    "Comburent, combustible i reacció en cadena."
+   ],
+   "a": 1,
+   "e": "El triangle del foc el formen combustible, comburent i calor (energia d'activació o font d'ignició). La reacció en cadena és el quart element del tetraedre.",
+   "p": "8"
+  },
+  {
+   "id": "t08-o016",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quina de les següents substàncies NO és comburent?",
+   "o": [
+    "Peròxid d’hidrogen (H2O2).",
+    "Monòxid de carboni (CO).",
+    "Oxigen (O2).",
+    "Ozó (O3)."
+   ],
+   "a": 1,
+   "e": "El CO és un gas combustible (té límits d'inflamabilitat), no un comburent. L'oxigen i els peròxids sí que ho són.",
+   "p": "12 i 14"
+  },
+  {
+   "id": "t08-o017",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "En relació amb els mecanismes de transferència de calor, quina de les afirmacions següents és correcta?",
+   "o": [
+    "La transmissió de la calor per radiació és transportada por ones electromagnètiques, i l’energia radiant es pot transmetre a través del buit.",
+    "En la transferència de calor per convecció, és necessari el contacte directe entre els materials que s’intercanvien calor.",
+    "En la transmissió de la calor per radiació el transport d'aquesta es fa per mitjà dels moviments d’un fluid.",
+    "La transferència d’energia en forma de calor per conducció és un procés de transmissió basat en el contacte directe entre els cossos, sempre amb intercanvi de matèria."
+   ],
+   "a": 0,
+   "e": "La radiació es transmet per ones electromagnètiques i no necessita medi físic: pot viatjar pel buit.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o018",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Segons la norma UNE-EN 2:1994/A1:2005, els focs derivats de la utilització en els aparells de cuina d’ingredients com olis i greixos vegetals o animals són de tipus:",
+   "o": [
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "a": 3,
+   "e": "Els focs d'olis i greixos de cuina són classe F (abans K en altres normes).",
+   "p": "27"
+  },
+  {
+   "id": "t08-o019",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "En relació amb la deflagració, quina de les afirmacions següents és correcta?",
+   "o": [
+    "La velocitat del front de flames és superior a la velocitat del so (340 m/s).",
+    "És una combustió d’oxidació lenta però que afecta tots els elements combustibles implicats en l’incendi.",
+    "La velocitat del front de flames no supera la velocitat del so (340 m/s).",
+    "En les deflagracions no és necessària aportació d’energia o focus d’ignició."
+   ],
+   "a": 2,
+   "e": "La deflagració és subsònica: supera 1 m/s però no la velocitat del so.",
+   "p": "6"
+  },
+  {
+   "id": "t08-o020",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "En la teoria del foc, l’energia d’activació és:",
+   "o": [
+    "L’energia que es guanya o es perd quan té lloc una reacció en cadena.",
+    "L’energia necessària per a l’inici d’una reacció exotèrmica d’oxidació.",
+    "El principal component d’actuació de l’aigua com a agent extintor.",
+    "Cap de les respostes proposades és correcta."
+   ],
+   "a": 1,
+   "e": "L'energia d'activació és l'energia inicial necessària per iniciar la reacció de combustió (espurna, flama, fricció...).",
+   "p": "8"
+  },
+  {
+   "id": "t08-o021",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Quina de les següents tipologies de combustible no necessita energia prèvia a la font d’ignició per a iniciar la combustió?",
+   "o": [
+    "A.",
+    "B.",
+    "C.",
+    "D."
+   ],
+   "a": 2,
+   "e": "Els combustibles gasosos (classe C) no necessiten transformació prèvia per barrejar-se amb l'aire i cremar quan hi ha una font d'ignició.",
+   "p": "9"
+  },
+  {
+   "id": "t08-o022",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Quina de les afirmacions següents és CERTA?",
+   "o": [
+    "Únicament amb la presència d’un combustible i un comburent podem obtenir una reacció de combustió.",
+    "És possible obtenir una reacció de combustió sense la presència d’oxigen.",
+    "És possible obtenir una reacció de combustió sense la presència del comburent.",
+    "La reacció en cadena és l’energia mínima perquè s’iniciï la reacció de combustió."
+   ],
+   "a": 1,
+   "e": "El comburent pot ser una substància diferent de l'oxigen (clor, oxigen en compostos com nitrats o peròxids).",
+   "p": "8 i 14"
+  },
+  {
+   "id": "t08-o023",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Quin paper juguen els radicals lliures en un procés de combustió?",
+   "o": [
+    "Fan baixar l’energia d’activació de les substàncies que formen els gasos de piròlisi.",
+    "Són els productes intermedis de la combustió que constitueixen la reacció en cadena del foc.",
+    "Formen les substàncies resultants de la combustió en forma de cendra un cop s’han refredat.",
+    "Són els principals constituents dels gasos de piròlisi quan encara no han entrat en combustió."
+   ],
+   "a": 1,
+   "e": "Els radicals lliures són els productes de reaccions anteriors que actuen com a reactius de les següents, mantenint la reacció en cadena.",
+   "p": "8"
+  },
+  {
+   "id": "t08-o024",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Poden variar els límits d’inflamabilitat d’una substància si augmentem la concentració d’oxigen en aire?",
+   "o": [
+    "No. Un augment de la concentració d’oxigen en aire només afecta la velocitat amb què es produeix la combustió.",
+    "No. Els límits d’inflamabilitat sempre són constants per a qualsevol concentració d’oxigen.",
+    "Sí. Un excés d’oxigen pot ampliar notablement els límits d’inflamabilitat d’una substància.",
+    "No. Un excés d’oxigen només afectarà la mescla estequiomètrica, però en cap casafectarà els límits d’inflamabilitat."
+   ],
+   "a": 2,
+   "e": "Una concentració d'oxigen superior al 21% amplia el rang d'inflamabilitat, especialment l'LSI.",
+   "p": "16"
+  },
+  {
+   "id": "t08-o025",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Si aproximem el límit inferior d'inflamabilitat del vapor d'acetona al 2,6% (expressat en % en volum), això vol dir que si estem en aquest limit, en 100 volums de la mescla vapor d'acetona i aire, ha d'haver-hi:",
+   "o": [
+    "El 2,6% de vapor d'acetona i el 97,4% d'aire.",
+    "El 2,6% de vapor d'acetona i el 100% d'aire.",
+    "El 2,6% d'aire i el 97,4% de vapor d'acetona.",
+    "El 2,6% d'aire i el 100% de vapor d'acetona."
+   ],
+   "a": 0,
+   "e": "Els límits d'inflamabilitat s'expressen en percentatge en volum de vapor en la mescla amb l'aire: 2,6% de vapor i 97,4% d'aire.",
+   "p": "11"
+  },
+  {
+   "id": "t08-o026",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Els raigs solars els podem classificar com una font de calor del tipus:",
+   "o": [
+    "Tèrmica.",
+    "Química.",
+    "Elèctrica",
+    "Mecànica."
+   ],
+   "a": 0,
+   "e": "La radiació solar concentrada (efecte lupa) és un fenomen natural dins les fonts tèrmiques.",
+   "p": "15"
+  },
+  {
+   "id": "t08-o027",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "La fusta pot emetre vapors inflamables?",
+   "o": [
+    "No. Els vapors inflamables només es desprenen en la combustió dels gasos.",
+    "No. Els vapors inflamables només els poden despendre els líquids inflamables.",
+    "Sí. La fusta després vapors inflamables quan està sotmesa a una determinada temperatura.",
+    "Si. La fusta sempre desprèn vapors inflamables sotmesa a qualsevol temperatura."
+   ],
+   "a": 2,
+   "e": "La fusta, per piròlisi en escalfar-se, desprèn gasos combustibles que són els que realment cremen.",
+   "p": "9"
+  },
+  {
+   "id": "t08-o028",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Quan escalfem un recipient amb aigua podem observar la propagació de la calor per convecció, que consisteix en el següent:",
+   "o": [
+    "Les zones de més temperatura augmenten de volum, la seva densitat disminueix i, per tant, pugen a la part alta del recipient.",
+    "Les zones de més temperatura augmenten de volum, la seva densitat disminueix i, per tant, es queden a la part baixa del recipient.",
+    "La calor es transmet en forma d'ones electromagnétiques entre les diferents molècules d'aigua.",
+    "La calor es transmet de forma homogènia per tot el líquid i no es produeix moviment en les molècules d'aigua."
+   ],
+   "a": 0,
+   "e": "Els fluids calents es tornen menys densos i ascendeixen, i els freds baixen, creant corrents de convecció.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o029",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "En una combustió, l’agent oxidant és el:",
+   "o": [
+    "Agent extintor, com pot ser l’aigua",
+    "Inhibidor de radicals lliures, com poden ser halons",
+    "Combustible, com pot ser líquid inflamable",
+    "Comburent, com pot ser l’oxigen"
+   ],
+   "a": 3,
+   "e": "El comburent és l'oxidant necessari per a la combustió, generalment l'oxigen de l'aire.",
+   "p": "8"
+  },
+  {
+   "id": "t08-o030",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "El límit superior d’inflamabilitat del gas natural és del 15%. Quina de les afirmacions següents és correcta?",
+   "o": [
+    "El gas natural sempre es presenta en concentracions inferiors al 15% en aire",
+    "El gas natural només pot ser emmagatzemat amb una proporció màxima del 15%, ja que per sobre pot inflamar-se",
+    "Ambients amb una concentració amb presència de gas natural per sobre del 15% no són susceptibles d’inflamar-se en condicions normals",
+    "Qualsevol barreja de gas natural i aire per sobre del 15% és susceptible d’inflamar-se amb la presència d’una font de calor"
+   ],
+   "a": 2,
+   "e": "Per sobre de l'LSI (15% en el metà/gas natural) la barreja és massa rica i no crema ni explota.",
+   "p": "12"
+  },
+  {
+   "id": "t08-o031",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quin producte residual es dóna en aquelles combustions que es produeixen amb dèficit d’oxigen?",
+   "o": [
+    "Es produeix molta més temperatura i flama",
+    "Les combustions amb dèficit d’oxigen no generen cap tipus de producte residual",
+    "Es produeix principalment CO",
+    "Es produeix principalment CO2"
+   ],
+   "a": 2,
+   "e": "Amb dèficit d'oxigen la combustió és incompleta i genera principalment monòxid de carboni (CO) i sutge.",
+   "p": "7"
+  },
+  {
+   "id": "t08-o032",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Com s’anomena el calor necessari per passar aigua en estat líquid a 100 graus, a aigua a 100 graus en estat gasós?",
+   "o": [
+    "Calor latent de sublimació",
+    "Calor latent de vaporització",
+    "Calor latent d’ebullició",
+    "Calor latent d’evaporació"
+   ],
+   "a": 1,
+   "e": "És la calor latent de vaporització, absorbida en el canvi de fase de líquid a vapor a 100 ºC.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o033",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Si posem la mà al costat d’un radiador, lateralment, sense tocar-lo, notarem que la mà se’ns escalfa. Aquest mecanisme de transmissió d’energia calorífica s’anomena:",
+   "o": [
+    "Radiació",
+    "Conducció",
+    "Irradiació",
+    "Convecció"
+   ],
+   "a": 0,
+   "e": "La mà s'escalfa sense contacte ni corrent de fluid ascendent: és radiació (ones electromagnètiques en línia recta i en totes direccions).",
+   "p": "19"
+  },
+  {
+   "id": "t08-o034",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Quin d’aquests gasos és inflamable?",
+   "o": [
+    "Argó",
+    "Nitrogen",
+    "Diòxid de carboni",
+    "Monòxid de carbono"
+   ],
+   "a": 3,
+   "e": "El monòxid de carboni és inflamable (LII 12,5%, LSI 74%). Argó, nitrogen i CO2 són agents extintors.",
+   "p": "12"
+  },
+  {
+   "id": "t08-o035",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Respecte el rang d’inflamabilitat, en disminuir la concentració d’oxigen:",
+   "o": [
+    "Augmenta el límit inferior d’inflamabilitat",
+    "Augmenta el límit superior d’inflamabilitat",
+    "Disminueix el límit inferior d’inflamabilitat",
+    "Disminueix el límit superior d’inflamabilitat"
+   ],
+   "a": 3,
+   "e": "Més oxigen amplia el rang augmentant sobretot l'LSI; en disminuir l'oxigen l'efecte és l'invers i l'LSI disminueix.",
+   "p": "16"
+  },
+  {
+   "id": "t08-o036",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Si durant un incendi en un compartiment no ventilat la concentració d’oxigen en aire disminueix fins arribar al 6%:",
+   "o": [
+    "Es pot produir l’extinció de tots els materials",
+    "Pot mantenir-se la combustió de líquids",
+    "Pot mantenir-se la combustió amb flama",
+    "Pot mantenir-se la combustió incandescent"
+   ],
+   "a": 3,
+   "e": "Per sota del 14% la flama s'extingeix, però la combustió sense flama (brases) pot continuar amb un 5-8% d'oxigen.",
+   "p": "16"
+  },
+  {
+   "id": "t08-o037",
+   "tema": 8,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Podem definir punt d’inflamació com:",
+   "o": [
+    "La temperatura mínima a la qual el combustible pot cremar, en presència d’un focus de calor",
+    "La temperatura mínima a la qual el combustible es manté cremant, encara que se li retiri el focus de calor",
+    "La temperatura mínima a la qual el combustible crema, sense necessitat d’un focus de calor",
+    "La temperatura mínima a la qual el combustible fa flama, sense necessitat d’un punt d’ignició"
+   ],
+   "a": 0,
+   "e": "El punt d'inflamació és la temperatura mínima a la qual el combustible emet prou vapors per encendre's en presència d'una font d'ignició.",
+   "p": "10"
+  },
+  {
+   "id": "t08-o038",
+   "tema": 8,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Des del punt de vista de la classificació del tipus de foc en funció del combustible, un foc d’acetilè direm que:",
+   "o": [
+    "És de classe E",
+    "És de classe B",
+    "És de classe C",
+    "Pot ser de classe A, B o C"
+   ],
+   "a": 2,
+   "e": "L'acetilè és un gas inflamable: classe C.",
+   "p": "27"
+  },
+  {
+   "id": "t08-o039",
+   "tema": 8,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Quina d’aquestes expressions és correcta?",
+   "o": [
+    "El foc és una reacció física endotèrmica",
+    "El foc és una reacció química de carbonització",
+    "El foc és una reacció física tèrmica",
+    "El foc és una reacció química d’oxidació"
+   ],
+   "a": 3,
+   "e": "A nivell químic, la combustió és una reacció d'oxidació molt ràpida i exotèrmica; el foc n'és la manifestació perceptible.",
+   "p": "6"
+  },
+  {
+   "id": "t08-o040",
+   "tema": 8,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "El punt d’inflamació del gasoil és de 67ºC, cosa que vol dir que a 25ºC:",
+   "o": [
+    "Emet vapors inflamables, però no explosius",
+    "No emet vapors inflamables en concentració suficient per inflamar-se amb una espurna",
+    "No permet vapors combustibles ni inflamables",
+    "Emet vapors inflamables en concentració suficient per mantenir una flama d’acord amb la norma UNE"
+   ],
+   "a": 1,
+   "e": "Per sota del seu punt d'inflamació, el gasoil no emet prou vapors per formar una barreja inflamable amb l'aire.",
+   "p": "10"
+  },
+  {
+   "id": "t08-o041",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Si fem servir un extintor de pols química en un foc de classe A, i ha generat com a residu àcid metafosfòric, quin tipus d’agent extintor hem utilitzat?",
+   "o": [
+    "Pols química seca ABC.",
+    "Pols química seca BC.",
+    "Pols química humida d’acetat de potassi.",
+    "Pols especial per metall, com Metal Guard."
+   ],
+   "a": 0,
+   "e": "Dels agents proposats, només la pols ABC (fosfat monoamònic) és efectiva en focs de classe A; la BC només ho és en B i C.",
+   "p": "32"
+  },
+  {
+   "id": "t08-o042",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "En una sala tècnica, s’inicia un incendi amb flama, i gràcies a la detecció automàtica, es dispara l’extinció automàtica per gas halogenat FM200 (heptafluoropropà). Quin és el mètode d’extinció principal utilitzat per aquest agent extintor?",
+   "o": [
+    "Inhibició.",
+    "Refredament.",
+    "Sufocació.",
+    "Inanició."
+   ],
+   "a": 0,
+   "e": "Els substituts dels halons (agents nets halogenats com els HFC) actuen principalment per inhibició química.",
+   "p": "34-35"
+  },
+  {
+   "id": "t08-o043",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Si en un incendi de vegetació utilitzem l’aigua com a agent extintor, quina afirmació és CERTA en relació amb el seu mètode d’extinció principal i secundari?",
+   "o": [
+    "El principal és el de refredament, gràcies a la seva diferència de temperatura amb el foc, i el secundari és el de la inhibició de la flama.",
+    "El principal és el de refredament, gràcies a la seva elevada calor específica, i el secundari és el de sufocació.",
+    "El principal és el de refredament, gràcies a la seva elevada tensió superficial, i el secundari és el de sufocació.",
+    "El principal és el de refredament, gràcies a la seva elevada calor específica, i el secundari és el de"
+   ],
+   "a": 1,
+   "e": "L'aigua actua principalment per refredament (elevada calor específica i calor latent de vaporització) i secundàriament per sufocació pel vapor generat.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o044",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "D'acord amb la norma UNE-EN 1568:19, si trobem un escumogen amb la denominació FFFP-AR, podem afirmar que:",
+   "o": [
+    "És un escumogen amb base proteica i no resistent a líquids polars.",
+    "És un escumogen amb base sintètica i no resistent a líquids polars.",
+    "És un escumogen formador de pel·lícula amb base proteica i resistent a líquids polars.",
+    "És un escumogen formador de pel·lícula amb base sintètica i resistent a líquids polars."
+   ],
+   "a": 2,
+   "e": "FFFP: escumogen fluoroproteínic (base proteica) formador de pel·lícula; AR: resistent a alcohols (líquids polars).",
+   "p": "30"
+  },
+  {
+   "id": "t08-o045",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Indica quina de les següents afirmacions NO correspon a les limitacions o inconvenients que té l’ús d’un extintor de CO2:",
+   "o": [
+    "Pot provocar congelacions degut a la baixa temperatura a la qual surt el gas.",
+    "Pot provocar asfíxia al desplaçar l’oxigen disponible.",
+    "Pot produir corrosió en elements electrònics.",
+    "Pot no ser gaire efectiu si s’utilitza a l’exterior i amb vent."
+   ],
+   "a": 2,
+   "e": "Els agents gasosos com el CO2 no deixen residus i són idonis per a equips electrònics; asfíxia i pèrdua d'eficàcia a l'exterior sí que són limitacions.",
+   "p": "33-34"
+  },
+  {
+   "id": "t08-o046",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "L’escuma formadora de pel·lícula aquosa (AFFF) està especialment indicada per extingir incendis:",
+   "o": [
+    "De líquids inflamables.",
+    "De gasos a baixa pressió.",
+    "De matolls i vegetació densa.",
+    "De tipus E pel baix contingut en aire."
+   ],
+   "a": 0,
+   "e": "Les AFFF formen una pel·lícula aquosa sobre el combustible i s'empren principalment en focs de classe B (líquids inflamables).",
+   "p": "30-31"
+  },
+  {
+   "id": "t08-o047",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Amb relació al tetraedre del foc, indica l’afirmació CORRECTA en relació amb el mètode d’extinció i el seu àmbit d’actuació principal:",
+   "o": [
+    "La inhibició actua sobre la temperatura.",
+    "El refredament actua sobre el comburent.",
+    "La sufocació actua sobre la reacció en cadena.",
+    "L’eliminació actua sobre el combustible."
+   ],
+   "a": 3,
+   "e": "L'eliminació (inanició) actua sobre el combustible; la sufocació sobre el comburent, el refredament sobre la calor i la inhibició sobre la reacció en cadena.",
+   "p": "26-27"
+  },
+  {
+   "id": "t08-o048",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Al camió hi portem un dipòsit de 200 litres d’escumogen i volem llançar escuma al 2%. Si sabem que la bomba impulsa aigua cap al dosificador a 1.000 litres per minut, quant temps trigarem a esgotar tot l’escumogen del dipòsit?",
+   "o": [
+    "4 minuts.",
+    "5 minuts.",
+    "10 minuts.",
+    "40 minuts."
+   ],
+   "a": 2,
+   "e": "Al 2% s'injecten uns 20 L/min d'escumogen per a 1.000 L/min d'aigua: 200 L / 20 L/min = 10 minuts.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o049",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Disposem d’un premesclador Z2 que dosifica un 2,5% d’escumogen per generar escuma de mitjana expansió (coeficient d’expansió 1:100) i d’un bidó de 25 litres d’escumogen. Quants litres d’aigua necessito aproximadament per generar tota l’escuma possible?",
+   "o": [
+    "100 litres d’aigua.",
+    "1.000 litres d’aigua.",
+    "10.000 litres d’aigua.",
+    "100.000 litres d’aigua."
+   ],
+   "a": 1,
+   "e": "25 L d'escumogen al 2,5% donen 1.000 L de solució escumant, dels quals uns 975 L (≈1.000 L) són aigua.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o050",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quina de les següents és una característica del diòxid de carboni (CO2) com a agent extintor?",
+   "o": [
+    "És combustible.",
+    "És més dens que l’aire.",
+    "És un gas amb olor.",
+    "Sublima lentament."
+   ],
+   "a": 1,
+   "e": "El CO2 és un gas incolor, inodor i més dens que l'aire.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o051",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En un incendi forestal, hi ha un binomi de bombers que està treballant amb una línia d’aigua realitzant extinció de vegetació que està cremant. Quin és el mètode principal d’extinció que estan utilitzant?",
+   "o": [
+    "Sufocació.",
+    "Inhibició.",
+    "Refredament.",
+    "Inanició."
+   ],
+   "a": 2,
+   "e": "L'aigua actua principalment per refredament, sobretot en focs de classe A com la vegetació.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o052",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Per fer front a un incendi, es determina que es realitzarà l’extinció aplicant escuma. Concretament, es vol omplir amb escuma un gran espai amb el menor temps possible. Davant aquesta situació, quina de les següents afirmacions és CERTA?",
+   "o": [
+    "Utilitzarem una escuma de baixa expansió, que són escumes poc denses.",
+    "Utilitzarem una escuma de baixa expansió, que el seu coeficient d’expansió és molt gran.",
+    "Utilitzarem una escuma d’alta expansió, que són escumes molt lleugeres.",
+    "Utilitzarem una escuma d’alta expansió, que el seu coeficient d’expansió és molt petit."
+   ],
+   "a": 2,
+   "e": "Per omplir grans espais tancats s'utilitza escuma d'alta expansió (més de 200:1), molt lleugera pel gran volum de bombolles.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o053",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Volem obtenir escuma i sabem que la concentració d’escumogen és del 3% i el coeficient d’expansió és de 10. Si tenim una garrafa amb 6 litres d’escumogen i els gastem tots, quants litres d’escuma obtindrem?",
+   "o": [
+    "2.000 litres d’escuma.",
+    "6.000 litres d’escuma.",
+    "4.000 litres d’escuma.",
+    "5.000 litres d’escuma."
+   ],
+   "a": 0,
+   "e": "6 L d'escumogen al 3% donen 200 L d'escumant; amb coeficient d'expansió 10 s'obtenen 2.000 L d'escuma.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o054",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quin dels següents productes que s’apliquen a l’aigua per millorar-ne les propietats extintores es caracteritza per reduir la tensió superficial de l’aigua i facilitar-ne la penetració als combustibles?",
+   "o": [
+    "Espassidor.",
+    "Escumant.",
+    "Retardant.",
+    "Humectant."
+   ],
+   "a": 3,
+   "e": "Els agents humectants o tensioactius redueixen la tensió superficial de l'aigua i milloren la penetració en materials porosos.",
+   "p": "29"
+  },
+  {
+   "id": "t08-o055",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Com es classifiquen les escumes segons el seu coeficient d’expansió?",
+   "o": [
+    "Baixa i alta expansió.",
+    "Baixa, mitjana i alta expansió.",
+    "Expansió química i expansió física.",
+    "Expansió fluida i expansió viscosa."
+   ],
+   "a": 1,
+   "e": "Segons el coeficient d'expansió: baixa (fins a 20:1), mitjana (20:1 a 200:1) i alta (més de 200:1).",
+   "p": "31"
+  },
+  {
+   "id": "t08-o056",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quines de les següents afirmacions relatives a la utilització de la pols química com a agent extintor és FALSA?",
+   "o": [
+    "En llocs tancats, a causa de l’alta concentració de pols i desplaçament de l’oxigen, poden causar asfíxia.",
+    "Poden danyar els equips elèctrics o electrònics.",
+    "Produeixen una atmosfera de pols que provoca una pèrdua de visió.",
+    "Es mesclen amb aigua per potenciar el refredament."
+   ],
+   "a": 3,
+   "e": "La pols no es barreja amb aigua; les seves limitacions són els danys a equips sensibles, la pèrdua de visibilitat i el risc respiratori en espais tancats.",
+   "p": "33"
+  },
+  {
+   "id": "t08-o057",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Les escumes, com a agent extintor, són indicades per a focs de tipus:",
+   "o": [
+    "A i B.",
+    "A, B i D.",
+    "B i D.",
+    "A, B i E."
+   ],
+   "a": 0,
+   "e": "Les escumes s'utilitzen principalment en focs de classe B i també són efectives en classe A. No són aptes per a metalls (D).",
+   "p": "31-32"
+  },
+  {
+   "id": "t08-o058",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "En relació amb els extintors de pols ABC, el seu principal mètode d’extinció és:",
+   "o": [
+    "El refredament.",
+    "El trencament de la reacció en cadena.",
+    "La sufocació.",
+    "L'eliminació del combustible."
+   ],
+   "a": 1,
+   "e": "La pols química actua principalment per inhibició (interrupció de la reacció en cadena) i secundàriament per sufocació.",
+   "p": "32"
+  },
+  {
+   "id": "t08-o059",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "L’índex o coeficient d’expansió de les escumes de mitjana expansió és:",
+   "o": [
+    "D 'entre 0,2 i 20",
+    "D'entre 20 i 200",
+    "D'entre 200 i 500",
+    "D'entre 500 i 1000"
+   ],
+   "a": 1,
+   "e": "L'escuma de mitjana expansió té un coeficient d'entre 20:1 i 200:1.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o060",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Respecte a l’escuma AFFF com a agent extintor, quin és el seu principal efecte extintor i quin és el secundari?",
+   "o": [
+    "El seu principal efecte extintor és el refredament, i el secundari, la sufocació.",
+    "El seu principal efecte extintor és la sufocació, i el secundari, el refredament.",
+    "El seu principal efecte extintor és el refredament i el secundari és la inanició",
+    "El seu principal efecte extintor és la sufocació, i el secundari, el trencament de la reacció en cadena"
+   ],
+   "a": 1,
+   "e": "Les escumes actuen principalment per sufocació (capa aïllant) i secundàriament per refredament per l'aigua que contenen.",
+   "p": "30"
+  },
+  {
+   "id": "t08-o061",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Una de les limitacions o inconvenients de la utilització dels halons com a agents extintors és:",
+   "o": [
+    "Que fan malbé els equips electrònics.",
+    "Que no es poden utilitzar en situacions de risc elèctric.",
+    "Que destrueixen la capa d’ozó.",
+    "Que no són aptes per a focs de classe A."
+   ],
+   "a": 2,
+   "e": "Els halons es van prohibir el 1994 (Protocol de Montreal) pel seu alt potencial de destrucció de la capa d'ozó.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o062",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "En una instal·lació fixa d’extinció per inundació en un lloc amb presència d’equips elèctrics i electrònics delicats s’utilitza:",
+   "o": [
+    "Aigua.",
+    "Pols química.",
+    "Gas inert.",
+    "Escuma."
+   ],
+   "a": 2,
+   "e": "Els gasos inerts no deixen residus ni condueixen l'electricitat i són preferits en espais amb equips sensibles en sistemes fixos d'inundació total.",
+   "p": "33-34"
+  },
+  {
+   "id": "t08-o063",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Les escumes d’alta expansió, amb coeficients d’expansió superior a 200, davant d’un incendi actuen principalment per:",
+   "o": [
+    "Sufocació.",
+    "Dilució.",
+    "Refredament.",
+    "Trencament de la cadena."
+   ],
+   "a": 0,
+   "e": "Les escumes actuen principalment per sufocació; les d'alta expansió omplen grans espais tancats.",
+   "p": "30-31"
+  },
+  {
+   "id": "t08-o064",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Una de les limitacions de l'ús del CO2 com agent extintor és que:",
+   "o": [
+    "Pot crear atmosferes asfixiants i risc de cremades per congelació.",
+    "Destrueix la capa d’ozó.",
+    "Presenta una densitat inferior a la de l’aire.",
+    "En sortir del recipient, se sublima lentament."
+   ],
+   "a": 0,
+   "e": "El CO2 a concentracions extintores és perillós per toxicitat i desplaçament d'oxigen; és més dens que l'aire i qui destrueix l'ozó són els halons.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o065",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Des del punt de vista de l’aprofitament calòric de l’aigua en l’extinció d’incendis, quina és la propietat que més ho afavoreix?",
+   "o": [
+    "La calor específica.",
+    "La calor latent de vaporització.",
+    "La calor latent de fusió.",
+    "La densitat relativa del vapor d’aigua."
+   ],
+   "a": 1,
+   "e": "L'aigua absorbeix sobretot calor en el canvi de fase de líquid a vapor (calor latent de vaporització).",
+   "p": "28"
+  },
+  {
+   "id": "t08-o066",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Quin agent extintor apliquem preferiblement en un foc de brases?",
+   "o": [
+    "Pols química polivalent (ABC).",
+    "Pols química seca (BC).",
+    "Pols química especial (D).",
+    "Diòxid de carboni."
+   ],
+   "a": 0,
+   "e": "En focs de brases (classe A), de les pols proposades només la polivalent ABC és eficaç.",
+   "p": "32"
+  },
+  {
+   "id": "t08-o067",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "L'aigua com a agent extintor actua per sufocació:",
+   "o": [
+    "Pel refredament de la superfície.",
+    "Per la dilució del combustible.",
+    "Per emulsió del combustible.",
+    "Per generació de vapor."
+   ],
+   "a": 3,
+   "e": "L'aigua actua secundàriament per sufocació perquè en vaporitzar-se genera un gran volum de vapor (≈1.700 L per litre) que desplaça l'oxigen.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o068",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Els extintors portàtils d'aigua a raig tenen principalment aquesta aplicació:",
+   "o": [
+    "Focs amb brasa i amb presència de tensió elèctrica continua.",
+    "Focs de metalls.",
+    "Focs de líquids inflamables.",
+    "Focs de brasa."
+   ],
+   "a": 3,
+   "e": "L'aigua és principalment eficaç en focs de classe A (sòlids amb brases); no s'ha d'usar amb tensió, ni en metalls, i no és l'adequada per a líquids.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o069",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "El CO2, com a agent extintor, té les propietats extintores següents:",
+   "o": [
+    "Sufocació i secundàriament inhibició de la reacció en cadena",
+    "Sufocació i secundàriament refredament",
+    "Inhibició i secundàriament refredament",
+    "Refredament i secundàriament sufocació"
+   ],
+   "a": 1,
+   "e": "El CO2 actua per sufocació (principal) i refredament (secundari, pel canvi de fase de líquid a gas).",
+   "p": "34"
+  },
+  {
+   "id": "t08-o070",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quin és el principal perill per a l’ésser humà del nitrogen com a agent extintor?",
+   "o": [
+    "La seva alta volatibilitat",
+    "El perill d’intoxicació per CO",
+    "El perill d’asfíxia per manca d’oxigen",
+    "La baixa temperatura amb què s’aplica que pot produir greus cremades"
+   ],
+   "a": 2,
+   "e": "El nitrogen és un gas inert que actua per sufocació: el seu perill és l'asfíxia per reducció d'oxigen.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o071",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quan és més eficaç l’aigua com a agent extintor?",
+   "o": [
+    "Quan l’apliquem amb un tamany de gota més gran, ja que augmenta la capacitat de refredament",
+    "Quan s’aplica sobre incendis en què hi ha implicat risc elèctric",
+    "Quan passa de líquid a vapor, a causa de l’alta calor latent de vaporització",
+    "Sempre que la fem servir amb cabals baixos, per tal d’estalviar el consum"
+   ],
+   "a": 2,
+   "e": "La major part de la capacitat de refredament de l'aigua s'obté en vaporitzar-se, per l'elevada calor latent de vaporització.",
+   "p": "28-29"
+  },
+  {
+   "id": "t08-o072",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "D’acord amb el Reial Decret 1942/1993, taula 1.1, els extintors amb agent extintor BC (convencional) són molt adequats o adequats per a les classes següents:",
+   "o": [
+    "Classes de foc C (gasos) i D (metalls especials)",
+    "Classes de foc A (sòlids) i B (líquids)",
+    "Classes de foc B (líquids) i C (gasos)",
+    "Classes de foc A (sòlids) i C (gasos)"
+   ],
+   "a": 2,
+   "e": "La pols BC (convencional) és efectiva en focs de classe B (líquids) i C (gasos).",
+   "p": "32"
+  },
+  {
+   "id": "t08-o073",
+   "tema": 8,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "En el cas d’un foc de classe A en què s’ha de projectar l’agent extintor des d’una llarga distància, quin dels següents agents extintors utilitzaríem?",
+   "o": [
+    "Aigua polvoritzada",
+    "Aigua a raig",
+    "Pols polivalent (ABC)",
+    "CO2 (Diòxid de carboni)"
+   ],
+   "a": 1,
+   "e": "L'aigua a raig compacte s'utilitza per abast i penetració.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o074",
+   "tema": 8,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Quin dels següents components és bàsic en la pols química polivalent (ABC) com agent extintor?",
+   "o": [
+    "Clorur potàssic",
+    "Bicarbonat d’urea-potassi",
+    "Fosfat monoamònic",
+    "Bicarbonat potàssic"
+   ],
+   "a": 2,
+   "e": "La pols ABC està composta principalment per fosfat monoamònic.",
+   "p": "32"
+  },
+  {
+   "id": "t08-o075",
+   "tema": 8,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "L’aigua és en general un agent extintor adequat perquè:",
+   "o": [
+    "La calor de vaporització és relativament elevada",
+    "És més densa que la majoria de combustibles líquids i això li dóna més efectivitat en l’extinció d’aquests",
+    "Actua trencant la reacció en cadena de la combustió",
+    "Quan es vaporitza el seu volum augmenta 500 vegades i el vapor produït desplaça l’aire"
+   ],
+   "a": 0,
+   "e": "L'eficàcia de l'aigua rau en la seva gran capacitat d'absorció de calor, sobretot per l'elevada calor latent de vaporització. El vapor ocupa ≈1.700 vegades el volum, no 500.",
+   "p": "28"
+  },
+  {
+   "id": "t08-o076",
+   "tema": 8,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "En quin dels següents tipus d’incendi és més contraproduent i inadequat, considerant la substància combustible, utilitzar l’aigua com a agent extintor:",
+   "o": [
+    "En un foc de carbó",
+    "En un foc de fusta",
+    "En un foc de material tèxtil",
+    "En un foc de sodiç"
+   ],
+   "a": 3,
+   "e": "L'aigua reacciona violentament amb molts metalls combustibles (classe D), com el sodi.",
+   "p": "27 i 29"
+  },
+  {
+   "id": "t08-o077",
+   "tema": 8,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Per extingir focs de metalls hi ha:",
+   "o": [
+    "Pols ABC",
+    "Pols especials",
+    "Pols CO2",
+    "Pols química seca"
+   ],
+   "a": 1,
+   "e": "Per als focs de metalls (classe D) hi ha pols químiques especials, formulades per a cada metall o grup de metalls.",
+   "p": "32-33"
+  },
+  {
+   "id": "t08-o078",
+   "tema": 8,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Quan extingim un incendi operant sobre el comburent, treballem per:",
+   "o": [
+    "Refredament",
+    "Dilució",
+    "Trencament de cadena",
+    "Sufocació"
+   ],
+   "a": 3,
+   "e": "Eliminar o reduir el comburent és la tècnica de sufocació.",
+   "p": "26"
+  }
+ ]
+}

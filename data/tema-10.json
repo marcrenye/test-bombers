@@ -1,0 +1,1633 @@
+{
+ "tema": 10,
+ "titol": "Química",
+ "font": "Tema-10-MAN.GRAL.004.pdf",
+ "preguntes": [
+  {
+   "id": "t10-o001",
+   "tema": 10,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Els elements s'identifiquen entre si pel seu nombre atòmic. Quina de les afirmacions següents és CORRECTA?",
+   "o": [
+    "Nombre atòmic (A) és el nombre de protons que té.",
+    "Nombre màssic (Z) és el nombre d'electrons que té.",
+    "Nombre atòmic (Z), és el nombre de neutrons que té.",
+    "Nombre atòmic (Z) és el nombre de protons que té."
+   ],
+   "a": 3,
+   "e": "El nombre atòmic (Z) és el nombre de protons del nucli; el nombre màssic és A (protons + neutrons). Les altres opcions intercanvien les lletres o les partícules.",
+   "p": "7"
+  },
+  {
+   "id": "t10-o002",
+   "tema": 10,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Indica quin d’aquests tipus de reacció química absorbeix energia durant el pas de reactius a productes?",
+   "o": [
+    "Una reacció exotèrmica.",
+    "Una reacció endotèrmica.",
+    "Una reacció de combustió.",
+    "Una reacció de neutralització."
+   ],
+   "a": 1,
+   "e": "La reacció endotèrmica absorbeix energia (generalment calor) de l'entorn; l'exotèrmica, com la combustió, l'allibera.",
+   "p": "21"
+  },
+  {
+   "id": "t10-o003",
+   "tema": 10,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Respecte a la pressió de vapor, quina de les afirmacions següents és INCORRECTA?",
+   "o": [
+    "La pressió de vapor de qualsevol substància augmenta amb la temperatura.",
+    "La pressió de vapor donada una substància varia amb l’alçada.",
+    "La pressió de vapor és la mateixa per a qualsevol substància.",
+    "La pressió que exerceix una substància en estat d’equilibri és constant."
+   ],
+   "a": 2,
+   "e": "Segons el manual, cada substància té la seva pròpia pressió de vapor, que augmenta amb la temperatura; per tant no és la mateixa per a totes.",
+   "p": "17"
+  },
+  {
+   "id": "t10-o004",
+   "tema": 10,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "En la reacció següent, quin és l’agent oxidant Zn (s) + Cu2+ (aq) → Zn2+ (aq) + Cu (s):",
+   "o": [
+    "Zn (s).",
+    "Cu2+ (aq).",
+    "Zn2+ (aq).",
+    "Cu (s)."
+   ],
+   "a": 1,
+   "e": "En una redox una substància s'oxida (perd electrons) i l'altra es redueix (en guanya). El Cu2+ guanya electrons i passa a Cu: és el que provoca l'oxidació del Zn, és a dir, l'agent oxidant.",
+   "p": "12-13"
+  },
+  {
+   "id": "t10-o005",
+   "tema": 10,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina d’aquestes afirmacions és INCORRECTA?",
+   "o": [
+    "L’ebullició és una vaporització que té lloc a tot el volum d’un líquid.",
+    "L’evaporació és una vaporització que té lloc a la superfície d’un líquid.",
+    "La condensació és el procés pel qual els gasos passen a líquids.",
+    "La fusió és un procés pel qual els sòlids passen a gas."
+   ],
+   "a": 3,
+   "e": "La fusió és el pas de sòlid a líquid; el pas directe de sòlid a gas és la sublimació.",
+   "p": "16-17"
+  },
+  {
+   "id": "t10-o006",
+   "tema": 10,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Pel que fa a l’absorció de calor de l’aigua, en condicions normals podem dir que:",
+   "o": [
+    "La calor latent de vaporització és d’aproximadament 540 cal/g.",
+    "La calor específica de l’aigua en estat gasós és més gran que en estat líquid.",
+    "La calor latent de vaporització té el mateix valor que la calor latent de fusió.",
+    "La calor específica de l’aigua en estat sòlid té el mateix valor que en estat líquid."
+   ],
+   "a": 0,
+   "e": "La calor latent de vaporització de l'aigua és 539 cal/g (≈540). La calor específica del gel i del vapor és 0,5 cal/g°C, la meitat que la de l'aigua líquida, i la de fusió és 79,7 cal/g.",
+   "p": "23-24"
+  },
+  {
+   "id": "t10-o007",
+   "tema": 10,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Si volem igualar la reacció de combustió del butà, quina d’aquestes opcions és la CORRECTA?",
+   "o": [
+    "C2H6 + O2 → CO2 + H2O.",
+    "C4H10 + O2 → CO2 + H2O.",
+    "2C2H6 + 7O2 → 4CO2 + 6H2O.",
+    "2C4H10 + 13O2 → 8CO2 + 10H2O."
+   ],
+   "a": 3,
+   "e": "El butà és C4H10; ajustada, hi ha 8 C, 20 H i 26 O a cada banda. L'opció de l'età (C2H6) està ajustada però no és el butà.",
+   "p": "11 i 13"
+  },
+  {
+   "id": "t10-o008",
+   "tema": 10,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "En química, quan parlem de mols, quina d’aquestes afirmacions és INCORRECTA?",
+   "o": [
+    "Un mol equival a 6,02214076·10^23 unitats elementals.",
+    "És la unitat del Sistema Internacional que es fa servir per mesurar quantitat de substància.",
+    "Un mol d’aigua (H2O) pesa 12 grams.",
+    "És una de les set magnituds fonamentals del Sistema Internacional."
+   ],
+   "a": 2,
+   "e": "La massa molar de l'aigua és 2·1,008 + 16,00 ≈ 18 g/mol, no 12 g (12 g correspon al carboni).",
+   "p": "14"
+  },
+  {
+   "id": "t10-o009",
+   "tema": 10,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Segons la IUPAC (Unió Internacional de Química Pura i Aplicada), en química es referencien les condicions normals de pressió i temperatura (SPT) per als gasos com:",
+   "o": [
+    "Temperatura 273,15 K i pressió 10^5 pascals.",
+    "Temperatura 25ºC i pressió 1 atm.",
+    "Temperatura 298,15 K i pressió 10^5 pascals.",
+    "Temperatura 0 K i pressió 1 atm."
+   ],
+   "a": 0,
+   "e": "Les condicions normals corresponen a 0 °C (273,15 K) i aproximadament 1 atm (10^5 Pa). 298,15 K són 25 °C, i 0 K és el zero absolut.",
+   "p": "14 i 22"
+  },
+  {
+   "id": "t10-o010",
+   "tema": 10,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "L'estat d'agregació que presenta un material es pot modificar variant la temperatura o la pressió. Quin nom rep el canvi d'estat d'un material de sòlid a gas?",
+   "o": [
+    "Vaporització.",
+    "Sublimació.",
+    "Fusió.",
+    "Condensació."
+   ],
+   "a": 1,
+   "e": "Sublimació: sòlid → gas sense passar per líquid. La vaporització és líquid → gas i la fusió sòlid → líquid.",
+   "p": "16"
+  },
+  {
+   "id": "t10-o011",
+   "tema": 10,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "De forma general, un vapor és:",
+   "o": [
+    "La forma per descriure l’aigua en la seva fase gasosa, que rep el nom de “vapor d’aigua”.",
+    "El concepte per descriure qualsevol gas.",
+    "La fase gasosa d’una substància que és a una temperatura inferior a temperatura crítica.",
+    "L'estat d’agregació de la matèria en què les molècules interaccionen fortament entre elles, formant enllaços moleculars i adoptant la forma i el volum del recipient que el conté."
+   ],
+   "a": 2,
+   "e": "Per sobre de la temperatura crítica la substància és gas i no es pot liquar; per sota, la fase gasosa (vapor) es pot liquar augmentant la pressió. No és exclusiu de l'aigua.",
+   "p": "18"
+  },
+  {
+   "id": "t10-o012",
+   "tema": 10,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quina de les següents opcions correspon a la reacció de combustió completa i ajustada estequiomètricament de l’etí (acetilè):",
+   "o": [
+    "2C2H2(g) + 5O2(g) → 4CO2(g) + 2H2O(l)",
+    "C2H4(g) + 3O2(g) → 2CO2(g) + 2H2O(l)",
+    "2C2H6(g) + 6O2(g) → 4CO2(g) + 6H2O(l)",
+    "C2H8(g) + 4O2(g) → 2CO2(g) + 4H2O(l)"
+   ],
+   "a": 0,
+   "e": "L'acetilè és C2H2; amb 2C2H2 + 5O2 → 4CO2 + 2H2O hi ha 4 C, 4 H i 10 O a cada banda. Les altres fórmules no són l'etí (o no estan ajustades).",
+   "p": "11 i 13"
+  },
+  {
+   "id": "t10-o013",
+   "tema": 10,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Els punts dels canvis d’estat d’una matèria... (assenyaleu la resposta CORRECTA)",
+   "o": [
+    "Varien segons la temperatura i la pressió a la què està sotmesa aquesta.",
+    "No varien amb la temperatura.",
+    "Són independents de la pressió a què està sotmesa.",
+    "Són independents de la temperatura i de la pressió a què està sotmesa."
+   ],
+   "a": 0,
+   "e": "Les temperatures de canvi d'estat varien en funció de la pressió (i de substàncies dissoltes); l'estat es modifica variant temperatura o pressió.",
+   "p": "16"
+  },
+  {
+   "id": "t10-o014",
+   "tema": 10,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quan un gram de gel canvia d'estat a un gram d'aigua, quina de les afirmacions següents és CORRECTA:",
+   "o": [
+    "Cedeix 54 calories.",
+    "Absorbeix 54 calories.",
+    "Cedeix 80 calories.",
+    "Absorbeix 80 calories."
+   ],
+   "a": 3,
+   "e": "La fusió és endotèrmica: 1 g de gel a 0 °C absorbeix 79,7 cal (≈80) per passar a aigua líquida.",
+   "p": "24"
+  },
+  {
+   "id": "t10-o015",
+   "tema": 10,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "En el fons d'una cubeta plena d’aigua, deixem anar un mol d’hidrogen i simultàniament a la mateixa profunditat deixem anar un mol d’oxigen. Quina de les dues arribarà abans a la superfície?",
+   "o": [
+    "La d’oxigen.",
+    "La d’hidrogen.",
+    "Les dues al mateix moment.",
+    "Cap de les dues arribarà a la superfície"
+   ],
+   "a": 1,
+   "e": "Un mol de cada gas ocupa el mateix volum, però l'hidrogen té molta menys massa (és el gas més lleuger), de manera que la seva bombolla té menys densitat i puja més de pressa.",
+   "p": "14 i 27"
+  },
+  {
+   "id": "t10-o016",
+   "tema": 10,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Prenent com a referència que l’aire en condicions normals i a nivell del mar té una massa d'1,29 grams, quina de les següents respostes és CERTA?",
+   "o": [
+    "El propà té menys densitat que l’aire.",
+    "L ’heli té més densitat que l’aire.",
+    "El butà té menys densitat que l’aire.",
+    "El metà té menys densitat que l’aire."
+   ],
+   "a": 3,
+   "e": "El gas natural (metà) té densitat relativa inferior a 1 i puja; el butà i els GLP són més pesants que l'aire.",
+   "p": "27"
+  },
+  {
+   "id": "t10-o017",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quina de les afirmacions següents és INCORRECTA?",
+   "o": [
+    "La calor latent és la necessària per produir un canvi d’estat d'una unitat de massa a pressió normal.",
+    "El punt triple d’una matèria esdevé a una pressió de vapor i una temperatura determinada.",
+    "La sublimació inversa és un procés endotèrmic.",
+    "Un líquid volàtil té una pressió de vapor alta a temperatura ambient."
+   ],
+   "a": 2,
+   "e": "Els canvis GAS → LÍQUID → SÒLID són exotèrmics; la sublimació inversa (gas → sòlid) allibera calor.",
+   "p": "16 i 24"
+  },
+  {
+   "id": "t10-o018",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quina de les afirmacions següents és correcta, en relació amb la calor latent de fusió, a 0 ºC, i la calor latent de vaporització, a 100 ºC, en el cas d’1 gram d’aigua?",
+   "o": [
+    "La calor latent de vaporització és aproximadament 460 calories més gran que la calor latent de fusió.",
+    "La calor latent de fusió és la meitat que la calor latent de vaporització.",
+    "Els dos valors són exactament iguals.",
+    "La calor latent de vaporització és 10 vegades més gran que la calor latent de fusió."
+   ],
+   "a": 0,
+   "e": "539 cal/g − 79,7 cal/g ≈ 459 cal, és a dir, unes 460 calories de diferència (la proporció és d'unes 6,8 vegades, no 10 ni 2).",
+   "p": "24"
+  },
+  {
+   "id": "t10-o019",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Quina de les lleis següents té en compte el nombre de mols:",
+   "o": [
+    "La llei Gay-Lussac.",
+    "La llei del gas ideal.",
+    "La llei de Dalton.",
+    "La llei de Boyle."
+   ],
+   "a": 1,
+   "e": "La llei dels gasos ideals P·V = n·R·T inclou n, el nombre de mols; Boyle i Gay-Lussac es refereixen a una mateixa massa de gas.",
+   "p": "19-20"
+  },
+  {
+   "id": "t10-o020",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "En el procés de canvi d’estat de sòlid a gas:",
+   "o": [
+    "No es produeix transmissió d’energia tèrmica.",
+    "Se cedeix energia tèrmica.",
+    "S’absorbeix energia tèrmica.",
+    "S’absorbeix energia tèrmica quan passa a estat líquid i en cedeix quan passa a estat gasós."
+   ],
+   "a": 2,
+   "e": "Els canvis SÒLID → LÍQUID → GAS són endotèrmics: necessiten calor. També la sublimació absorbeix energia.",
+   "p": "24"
+  },
+  {
+   "id": "t10-o021",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Disposem d'un recipient de volum variable en el qual tenim 25 litres ple d’un gas perfecte a 10 bar de pressió. Si escalfem tot el gas fins al doble de la temperatura i volem que la pressió disminueixi fins a 5 bar, quin serà el volum que haurem de donar al recipient?",
+   "o": [
+    "25 litres.",
+    "100 litres.",
+    "250 litres.",
+    "500 litres."
+   ],
+   "a": 1,
+   "e": "P1·V1/T1 = P2·V2/T2 → 10·25/T = 5·V2/(2T) → V2 = 100 L. Doblar T dobla el volum i reduir P a la meitat el torna a doblar.",
+   "p": "19-20"
+  },
+  {
+   "id": "t10-o022",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Quan una substància canvia d’estat i passa directament de gas a sòlid. Aquest procés s’anomena:",
+   "o": [
+    "Sublimació regressiva.",
+    "Solidificació.",
+    "Liqüefacció.",
+    "Vaporització."
+   ],
+   "a": 0,
+   "e": "El pas gas → sòlid sense passar per líquid és la condensació a sòlid o sublimació inversa (regressiva). La solidificació és líquid → sòlid.",
+   "p": "16"
+  },
+  {
+   "id": "t10-o023",
+   "tema": 10,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "La calor latent de vaporització és la quantitat d'energia per unitat de massa absorbida per un líquid per tal d'aconseguir el canvi a estat gasós sense que en variï la temperatura. En el cas de l’aigua...",
+   "o": [
+    "És inferior a la calor latent de fusió.",
+    "És de 79,7 cal/g.",
+    "És de 100 ºC.",
+    "És de 539,4 cal/g."
+   ],
+   "a": 3,
+   "e": "La calor latent de vaporització de l'aigua és d'uns 539 cal/g; 79,7 cal/g és la de fusió i 100 °C és la temperatura d'ebullició, no una calor.",
+   "p": "24"
+  },
+  {
+   "id": "t10-o024",
+   "tema": 10,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Respecte del canvi d’estat:",
+   "o": [
+    "La fusió d’1 gram d’aigua en estat sòlid requereix més calor que l’ebullició d’1 gram d’aigua en estat líquid.",
+    "La fusió d’1 gram d’aigua en estat sòlid requereix menys calor que l’ebullició d’1 gram d’aigua en estat líquid.",
+    "La fusió d’1 gram d’aigua en estat sòlid requereix la mateixa calor que l’ebullició d’1 gram d’aigua en estat líquid.",
+    "La fusió d’1 gram d’aigua en estat sòlid no és possible"
+   ],
+   "a": 1,
+   "e": "Fusió: 79,7 cal/g; vaporització: 539 cal/g. La fusió requereix molta menys calor.",
+   "p": "24"
+  },
+  {
+   "id": "t10-o025",
+   "tema": 10,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "En augmentar la temperatura d’un gas:",
+   "o": [
+    "Es produirà un increment en l’energia potencial mitjana de les seves molècules.",
+    "Es produirà un increment en l’energia cinètica mitjana de les seves molècules.",
+    "Es produirà un decrement en l’energia potencial mitjana de les seves molècules.",
+    "Es produirà un decrement en l’energia cinètica mitjana de les seves molècules"
+   ],
+   "a": 1,
+   "e": "Segons la teoria cinètico-molecular, la temperatura d'un gas és proporcional a l'energia cinètica mitjana de les partícules.",
+   "p": "19"
+  },
+  {
+   "id": "t10-o026",
+   "tema": 10,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "En la reacció de combustió del propà: C3H8 + n O2 ---> 3 CO2 + 4 H2O, el valor del coeficient \"n\" és:",
+   "o": [
+    "2.",
+    "3.",
+    "5.",
+    "10."
+   ],
+   "a": 2,
+   "e": "A la dreta hi ha 3·2 + 4·1 = 10 àtoms d'O, per tant calen 5 O2. És l'equació que el manual fa servir per al reactiu limitant.",
+   "p": "15"
+  },
+  {
+   "id": "t10-o027",
+   "tema": 10,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "En un gas, l'efecte de la pressió:",
+   "o": [
+    "Disminueix les forces intermoleculars.",
+    "És inversament proporcional al volum.",
+    "Produeix la seva fusió.",
+    "Genera un procés endotèrmic."
+   ],
+   "a": 1,
+   "e": "Llei de Boyle-Mariotte: a temperatura constant, pressió i volum són inversament proporcionals (P·V = constant).",
+   "p": "19-20"
+  },
+  {
+   "id": "t10-o028",
+   "tema": 10,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Com aconseguirem que una certa quantitat de gas ocupi un major volum a una pressió donada?",
+   "o": [
+    "Disminuint l'energia cinètica de les seves molècules.",
+    "Sotmetent-lo a un canvi d'estat, de gas a líquid.",
+    "incrementant la velocitat de les molècules i augmentant-ne la temperatura.",
+    "Ubicant el gas en un altre recipient."
+   ],
+   "a": 2,
+   "e": "Llei de Charles: a pressió constant, V/T = constant; augmentar la temperatura (més energia cinètica de les molècules) fa augmentar el volum.",
+   "p": "19-20"
+  },
+  {
+   "id": "t10-o029",
+   "tema": 10,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Ordena, de menys a més, els diferents estats de la matèria respecte les forces d'atracció molecular que els afecten. De menys força d'atracció a més.",
+   "o": [
+    "Gasos, líquids i sòlids.",
+    "Liquids, sòlids i gasos.",
+    "Sòlids, líquids i gasos.",
+    "Gasos, sòlids i líquids."
+   ],
+   "a": 0,
+   "e": "En els gasos les forces de cohesió són molt febles, en els líquids no tan grans i en els sòlids prou intenses per impedir el moviment lliure.",
+   "p": "15"
+  },
+  {
+   "id": "t10-o030",
+   "tema": 10,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Quantes calories s'han de subministrar per tal de transformar 20 ml d'aigua a 30 graus centígrads, en vapor?",
+   "o": [
+    "1.400 cal",
+    "3.800 cal.",
+    "12.200 cal.",
+    "16.000 cal"
+   ],
+   "a": 2,
+   "e": "Q1 = 20 g·1 cal/g°C·70 °C = 1.400 cal; Q2 = 20 g·539 cal/g = 10.780 cal; total ≈ 12.200 cal. L'opció de 1.400 cal només compta l'escalfament.",
+   "p": "24"
+  },
+  {
+   "id": "t10-o031",
+   "tema": 10,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quina és l’expressió de la Llei de Boyle-Mariotte?",
+   "o": [
+    "A volum constant, la pressió d’un gas varia de forma directament proporcional al canvi de la temperatura absoluta",
+    "A pressió constant, la temperatura varia de forma directament proporcional a la pressió atmosfèrica",
+    "A temperatura constant, el volum d’un gas varia de forma inversament proporcional a la pressió",
+    "A la pressió constant, el volum d’un gas varia de forma directament proporcional al canvi de la temperatura absoluta"
+   ],
+   "a": 2,
+   "e": "Boyle-Mariotte: a T constant, P i V són inversament proporcionals. «A volum constant, P proporcional a T» és Gay-Lussac i «a pressió constant, V proporcional a T» és Charles.",
+   "p": "19-20"
+  },
+  {
+   "id": "t10-o032",
+   "tema": 10,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quina de les afirmacions següents NO és correcta en relació amb la pressió de vapor?",
+   "o": [
+    "És sempre constant per a una mateixa temperatura",
+    "En escalfar un líquid, la pressió de vapor disminueix per la disminució de la seva viscositat",
+    "És la pressió característica d’un vapor en equilibri amb la seva fase líquida",
+    "Determina la capacitat o tendència de les substàncies a evaporar-se"
+   ],
+   "a": 1,
+   "e": "La pressió de vapor de cada substància augmenta amb la temperatura; no disminueix en escalfar.",
+   "p": "17"
+  },
+  {
+   "id": "t10-o033",
+   "tema": 10,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Quina d’aquestes afirmacions és correcta:",
+   "o": [
+    "Els gasos tendeixen a ocupar tot el volum del recipient que els conté",
+    "Els líquids són fluids i els gasos no",
+    "Els gasos són pràcticament incompressibles i els líquids no",
+    "Els líquids estan constituïts per molècules i els gasos no"
+   ],
+   "a": 0,
+   "e": "Un gas no té forma ni volum propis i ocupa sempre tot el volum possible.",
+   "p": "15"
+  },
+  {
+   "id": "t10-o034",
+   "tema": 10,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "En quin cas la temperatura d’ebullició de l’aigua pot ser superior a 100ºC:",
+   "o": [
+    "A pressió atmosfèrica",
+    "A una pressió superior a 5 atm",
+    "A una pressió inferior a l’atmosfèrica",
+    "A una pressió inferior a 5 mca (metres columna d’aigua)"
+   ],
+   "a": 1,
+   "e": "A pressions més altes la temperatura d'ebullició augmenta; a pressions més baixes disminueix. A 1 atm bull a 100 °C.",
+   "p": "17"
+  },
+  {
+   "id": "t10-o035",
+   "tema": 10,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Un ió és un àtom que ha guanyat o perdut:",
+   "o": [
+    "Neutrins",
+    "Electrons",
+    "Protons",
+    "Neutrons"
+   ],
+   "a": 1,
+   "e": "Quan hi ha més o menys electrons del normal parlem d'ions; si varien els neutrons parlem d'isòtops.",
+   "p": "6"
+  },
+  {
+   "id": "t10-o036",
+   "tema": 10,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "El número atòmic del ferro és Z = 26. Això significa que un àtom de ferro té un total de 26...",
+   "o": [
+    "Neutrons",
+    "Protons",
+    "Neutrons més protons",
+    "Neutrons més protons més electrons"
+   ],
+   "a": 1,
+   "e": "Z és el nombre de protons del nucli; protons + neutrons és el nombre màssic A.",
+   "p": "7"
+  },
+  {
+   "id": "t10-o037",
+   "tema": 10,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Cadascun dels canvis d’estat de la matèria rep un nom. El pas de l’estat gasós a l’estat líquid rep el nom de:",
+   "o": [
+    "Condensació",
+    "Solidificació",
+    "Vaporització",
+    "Sublimació"
+   ],
+   "a": 0,
+   "e": "Condensació: gas → líquid. La vaporització és el canvi contrari.",
+   "p": "16"
+  },
+  {
+   "id": "t10-o038",
+   "tema": 10,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "S’ha recollit en un got 150 ml d’aigua de mar. La densitat és de 1,2 g/cm3. Quina és la massa d’aigua de mar continguda en el got?",
+   "o": [
+    "180 g",
+    "1’8 kg",
+    "180 mg",
+    "18 g"
+   ],
+   "a": 0,
+   "e": "Densitat = massa/volum → m = 1,2 g/cm3 · 150 cm3 = 180 g.",
+   "p": "26"
+  },
+  {
+   "id": "t10-o039",
+   "tema": 10,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "L’ampolla d’un equip de respiració té un volum de 6 litres i està a una pressió de 300 bars i a una temperatura de 30º C. Si surt el gas a l’atmosfera sense variar la temperatura, ocuparà un volum de:",
+   "o": [
+    "900 litres",
+    "1800 litres",
+    "6 litres",
+    "180 litres"
+   ],
+   "a": 1,
+   "e": "Boyle-Mariotte: P1·V1 = P2·V2 → 300·6 = 1·V2 → V2 = 1.800 L (com l'exemple del manual de l'ampolla de 70 L).",
+   "p": "20"
+  },
+  {
+   "id": "t10-o040",
+   "tema": 10,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "L’aigua està composta per hidrogen i oxigen en la proporció:",
+   "o": [
+    "1 gram d’hidrogen per cada gram d’oxigen",
+    "2 grams d’hidrogen per cada gram d’oxigen",
+    "1 gram d’hidrogen per cada 8 grams d’oxigen",
+    "8 grams d’hidrogen per cada gram d’oxigen"
+   ],
+   "a": 2,
+   "e": "En H2O hi ha 2·1 g d'H per 16 g d'O, és a dir 1:8. És la proporció constant de la llei de Proust.",
+   "p": "11 i 14"
+  },
+  {
+   "id": "t10-o041",
+   "tema": 10,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Una matèria, l’anomenem líquid si:",
+   "o": [
+    "No es pot comprimir",
+    "S’adapta a la forma del recipient que la conté i no es pot comprimir",
+    "S’adapta a la forma del recipient que la conté",
+    "No es deforma"
+   ],
+   "a": 2,
+   "e": "Els líquids tenen volum propi però no forma pròpia: agafen la forma del recipient que els conté.",
+   "p": "15"
+  },
+  {
+   "id": "t10-o042",
+   "tema": 10,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "De les partícules que componen l’àtom, assenyala la més important per tenir càrrega elèctrica i mobilitat.",
+   "o": [
+    "El protó",
+    "El neutró",
+    "L’electró",
+    "L’isòtop"
+   ],
+   "a": 2,
+   "e": "Els electrons tenen càrrega negativa i giren al voltant del nucli; protons i neutrons estan fixos al nucli i el neutró no té càrrega.",
+   "p": "6"
+  },
+  {
+   "id": "t10-g001",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual de Química, quina branca de la química s'ocupa dels compostos de carboni i les seves reaccions?",
+   "o": [
+    "La química inorgànica",
+    "La química analítica",
+    "La química física",
+    "La química orgànica"
+   ],
+   "a": 3,
+   "e": "La química orgànica estudia els compostos de carboni; la inorgànica, els que no es basen principalment en carboni.",
+   "p": "5"
+  },
+  {
+   "id": "t10-g002",
+   "tema": 10,
+   "of": null,
+   "q": "Quan el nombre de neutrons d'un àtom no és el normal, parlem de:",
+   "o": [
+    "Ions",
+    "Cations",
+    "Molècules polars",
+    "Isòtops"
+   ],
+   "a": 3,
+   "e": "Variar els neutrons dona isòtops; variar els electrons dona ions (trampa habitual).",
+   "p": "6"
+  },
+  {
+   "id": "t10-g003",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, per què l'oli no es barreja amb l'aigua?",
+   "o": [
+    "Perquè l'oli és més dens que l'aigua i s'hi enfonsa",
+    "Perquè l'oli és una substància polar que repel·leix les molècules d'aigua per càrrega",
+    "Perquè les molècules polars d'aigua s'atreuen entre elles i no deixen espai a l'oli",
+    "Perquè l'aigua és una substància no polar com l'oli"
+   ],
+   "a": 2,
+   "e": "El manual remarca que no és l'oli que no es vol barrejar, sinó l'aigua (polar) que no el deixa barrejar-s'hi.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g004",
+   "tema": 10,
+   "of": null,
+   "q": "Quina d'aquestes substàncies és, segons el manual, un exemple de substància no polar?",
+   "o": [
+    "L'aigua",
+    "La sal",
+    "L'alcohol",
+    "Els hidrocarburs"
+   ],
+   "a": 3,
+   "e": "L'aigua és polar i els hidrocarburs són no polars; la sal i l'alcohol són polars i es dissolen en aigua.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g005",
+   "tema": 10,
+   "of": null,
+   "q": "Un àtom té 17 protons i 18 neutrons. Quin és el seu nombre màssic (A)?",
+   "o": [
+    "35",
+    "17",
+    "18",
+    "1"
+   ],
+   "a": 0,
+   "e": "A = Z + N = 17 + 18 = 35. 17 seria el nombre atòmic.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g006",
+   "tema": 10,
+   "of": null,
+   "q": "Segons les recomanacions de la IUPAC, on s'escriu el nombre màssic (A) en la representació d'un nucli atòmic?",
+   "o": [
+    "A l'esquerra del símbol, en posició inferior",
+    "A la dreta del símbol, en posició superior",
+    "A l'esquerra del símbol, en posició superior",
+    "A la dreta del símbol, en posició inferior"
+   ],
+   "a": 2,
+   "e": "Tots dos nombres van a l'esquerra: Z a baix i A a dalt.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g007",
+   "tema": 10,
+   "of": null,
+   "q": "L'isòtop H-2 de l'hidrogen, conegut com a hidrogen pesant, rep el nom de:",
+   "o": [
+    "Proti",
+    "Triti",
+    "Heli",
+    "Deuteri"
+   ],
+   "a": 3,
+   "e": "H-1 és el proti (el més abundant), H-2 el deuteri (D) i H-3 el triti (T).",
+   "p": "8"
+  },
+  {
+   "id": "t10-g008",
+   "tema": 10,
+   "of": null,
+   "q": "La massa atòmica d'un element que apareix a la taula periòdica és:",
+   "o": [
+    "La mitjana ponderada de les masses dels seus isòtops segons la seva abundància",
+    "La massa de l'isòtop més abundant de l'element",
+    "La suma del nombre de protons i d'electrons",
+    "La massa de l'isòtop més pesant de l'element"
+   ],
+   "a": 0,
+   "e": "La massa atòmica és la mitjana ponderada segons l'abundància de cada isòtop.",
+   "p": "8"
+  },
+  {
+   "id": "t10-g009",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, dos àtoms s'enllacen quan:",
+   "o": [
+    "L'energia del sistema resultant és inferior a la que tenien per separat",
+    "L'energia del sistema resultant és superior a la que tenien per separat",
+    "Tenen el mateix nombre de protons al nucli",
+    "Tenen càrregues elèctriques del mateix signe"
+   ],
+   "a": 0,
+   "e": "L'enllaç es forma per assolir més estabilitat, és a dir, menys energia que per separat.",
+   "p": "8"
+  },
+  {
+   "id": "t10-g010",
+   "tema": 10,
+   "of": null,
+   "q": "L'enllaç iònic es forma entre:",
+   "o": [
+    "Dos no metalls que comparteixen parells d'electrons de valència",
+    "Dos metalls que formen un núvol electrònic",
+    "Dues molècules polars per atracció de dipols",
+    "Un metall que cedeix electrons i un no metall que en capta"
+   ],
+   "a": 3,
+   "e": "En l'enllaç iònic el metall passa a catió i el no metall a anió; la compartició entre no metalls és covalent.",
+   "p": "8-9"
+  },
+  {
+   "id": "t10-g011",
+   "tema": 10,
+   "of": null,
+   "q": "Quin tipus d'enllaç confereix als materials ductilitat, mal·leabilitat i conductivitat elèctrica i tèrmica?",
+   "o": [
+    "L'enllaç iònic",
+    "L'enllaç covalent",
+    "El pont d'hidrogen",
+    "L'enllaç metàl·lic"
+   ],
+   "a": 3,
+   "e": "El núvol d'electrons lliures de l'enllaç metàl·lic explica aquestes propietats.",
+   "p": "9"
+  },
+  {
+   "id": "t10-g012",
+   "tema": 10,
+   "of": null,
+   "q": "Quina afirmació sobre les forces intermoleculars és correcta?",
+   "o": [
+    "Són considerablement més febles que els enllaços interatòmics",
+    "Són més fortes que els enllaços covalents",
+    "Es produeixen a l'interior de cada molècula",
+    "Només existeixen en les substàncies iòniques i en els metalls sòlids"
+   ],
+   "a": 0,
+   "e": "Les forces intermoleculars actuen entre molècules (no a dins) i són molt més febles que els enllaços iònics, covalents i metàl·lics.",
+   "p": "10"
+  },
+  {
+   "id": "t10-g013",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, els ponts d'hidrogen expliquen, entre altres fenòmens, que:",
+   "o": [
+    "Els metalls condueixin l'electricitat",
+    "Els gasos nobles tinguin cohesió",
+    "Els hidrocarburs siguin insolubles en aigua",
+    "El gel suri sobre l'aigua"
+   ],
+   "a": 3,
+   "e": "Els ponts d'hidrogen expliquen l'alt punt d'ebullició de l'aigua, que el gel suri i el seu poder dissolvent. La cohesió dels gasos nobles es deu a les forces de Van der Waals.",
+   "p": "10"
+  },
+  {
+   "id": "t10-g014",
+   "tema": 10,
+   "of": null,
+   "q": "La llei que estableix que hi ha una relació constant entre les masses de les substàncies que intervenen en una reacció determinada és la llei de:",
+   "o": [
+    "Lavoisier",
+    "Boyle",
+    "Charles",
+    "Proust"
+   ],
+   "a": 3,
+   "e": "Lavoisier: conservació de la massa; Proust: relació constant entre masses.",
+   "p": "11"
+  },
+  {
+   "id": "t10-g015",
+   "tema": 10,
+   "of": null,
+   "q": "La formació d'hidròxid de calci quan la calç viva reacciona amb aigua és, segons el manual, un exemple de reacció de:",
+   "o": [
+    "Descomposició",
+    "Substitució simple",
+    "Substitució doble",
+    "Síntesi"
+   ],
+   "a": 3,
+   "e": "És la unió de substàncies per formar un compost més complex (A + B → AB).",
+   "p": "11"
+  },
+  {
+   "id": "t10-g016",
+   "tema": 10,
+   "of": null,
+   "q": "La degradació tèrmica de la cel·lulosa en un incendi, que genera gasos inflamables i fum tòxic, és una reacció de:",
+   "o": [
+    "Síntesi",
+    "Neutralització",
+    "Substitució doble",
+    "Descomposició (piròlisi)"
+   ],
+   "a": 3,
+   "e": "Un compost es divideix en substàncies més simples per acció de la calor: piròlisi.",
+   "p": "12"
+  },
+  {
+   "id": "t10-g017",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, les sals insolubles que precipiten quan es barreja aigua dura amb concentrat escumogen són un exemple de reacció de:",
+   "o": [
+    "Substitució simple",
+    "Combustió",
+    "Oxidació-reducció",
+    "Substitució doble"
+   ],
+   "a": 3,
+   "e": "És un intercanvi d'ions entre dos compostos (AB + CD → AD + CB) que redueix la qualitat de l'escuma i pot obstruir canonades.",
+   "p": "12"
+  },
+  {
+   "id": "t10-g018",
+   "tema": 10,
+   "of": null,
+   "q": "En una reacció àcid-base (neutralització), els productes que es formen són:",
+   "o": [
+    "Una sal i aigua",
+    "Un òxid i hidrogen",
+    "Diòxid de carboni i aigua",
+    "Un metall i una sal"
+   ],
+   "a": 0,
+   "e": "HA + BOH → BA + H2O, per exemple HCl + NaOH → NaCl + H2O. CO2 i aigua són productes de la combustió.",
+   "p": "12-13"
+  },
+  {
+   "id": "t10-g019",
+   "tema": 10,
+   "of": null,
+   "q": "En una reacció d'oxidació-reducció (redox), la substància que s'oxida:",
+   "o": [
+    "Guanya electrons",
+    "Guanya protons",
+    "Perd electrons",
+    "Perd neutrons"
+   ],
+   "a": 2,
+   "e": "S'oxida qui perd electrons i es redueix qui en guanya.",
+   "p": "13"
+  },
+  {
+   "id": "t10-g020",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, la llei de conservació de la massa la va formular Antoine Lavoisier l'any:",
+   "o": [
+    "1789",
+    "1879",
+    "1689",
+    "1798"
+   ],
+   "a": 0,
+   "e": "Lavoisier la va formular el 1789.",
+   "p": "13"
+  },
+  {
+   "id": "t10-g021",
+   "tema": 10,
+   "of": null,
+   "q": "Segons l'exemple del manual, en la combustió completa del metà 16 g de CH4 reaccionen amb 64 g d'O2. Quina massa total de productes (CO2 + H2O) s'obté?",
+   "o": [
+    "44 g",
+    "64 g",
+    "80 g",
+    "36 g"
+   ],
+   "a": 2,
+   "e": "Per la conservació de la massa, 16 + 64 = 80 g (44 g de CO2 + 36 g d'H2O).",
+   "p": "13"
+  },
+  {
+   "id": "t10-g022",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, 1 mol de substància correspon a:",
+   "o": [
+    "6,022·10²² entitats",
+    "22,4·10²³ entitats",
+    "0,0821·10²³ entitats",
+    "6,022·10²³ entitats"
+   ],
+   "a": 3,
+   "e": "1 mol = nombre d'Avogadro, 6,022·10²³ entitats. 22,4 és el volum molar en litres i 0,0821 la constant R.",
+   "p": "14"
+  },
+  {
+   "id": "t10-g023",
+   "tema": 10,
+   "of": null,
+   "q": "Quants mols hi ha en 36 g d'aigua, sabent que la seva massa molar és d'uns 18 g/mol?",
+   "o": [
+    "0,5 mol",
+    "18 mol",
+    "2 mol",
+    "648 mol"
+   ],
+   "a": 2,
+   "e": "n = m/M = 36/18 = 2 mol.",
+   "p": "14"
+  },
+  {
+   "id": "t10-g024",
+   "tema": 10,
+   "of": null,
+   "q": "En condicions normals de temperatura i pressió (0 °C i 1 atm), 1 mol de qualsevol gas ocupa aproximadament:",
+   "o": [
+    "22,4 L",
+    "18 L",
+    "24,4 L",
+    "6,02 L"
+   ],
+   "a": 0,
+   "e": "És el volum molar, Vm ≈ 22,4 L.",
+   "p": "14"
+  },
+  {
+   "id": "t10-g025",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, el reactiu limitant d'una reacció és aquell que:",
+   "o": [
+    "S'esgota primer i determina la quantitat màxima de producte",
+    "Resta sense reaccionar en més quantitat quan acaba la reacció",
+    "Té el coeficient estequiomètric més gran",
+    "Té la massa molar més elevada"
+   ],
+   "a": 0,
+   "e": "El que resta després de la reacció és el reactiu en excés.",
+   "p": "15"
+  },
+  {
+   "id": "t10-g026",
+   "tema": 10,
+   "of": null,
+   "q": "En la combustió del propà (C3H8 + 5 O2 → 3 CO2 + 4 H2O), si es disposa de 2 mol de propà i 8 mol d'O2, quin és el reactiu limitant?",
+   "o": [
+    "El propà",
+    "L'oxigen",
+    "Cap, perquè estan en proporció exacta",
+    "El diòxid de carboni"
+   ],
+   "a": 1,
+   "e": "Propà: 2/1 = 2; oxigen: 8/5 = 1,6. El valor més petit (O2) és el limitant i el propà queda en excés.",
+   "p": "15"
+  },
+  {
+   "id": "t10-g027",
+   "tema": 10,
+   "of": null,
+   "q": "Quina diferència hi ha entre l'evaporació i l'ebullició?",
+   "o": [
+    "L'evaporació només es produeix a la temperatura d'ebullició",
+    "L'ebullició només afecta la superfície del líquid",
+    "L'evaporació es produeix a qualsevol temperatura i l'ebullició a la temperatura d'ebullició",
+    "L'evaporació és el pas de gas a líquid"
+   ],
+   "a": 2,
+   "e": "L'evaporació és progressiva, a la superfície i a qualsevol temperatura; l'ebullició és ràpida, a tota la massa i a la temperatura d'ebullició.",
+   "p": "16-17"
+  },
+  {
+   "id": "t10-g028",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, l'ebullició té lloc quan:",
+   "o": [
+    "El líquid arriba a la seva temperatura crítica",
+    "La pressió externa supera la pressió de vapor del líquid a la seva superfície",
+    "La pressió de vapor del líquid s'iguala a la pressió externa",
+    "La temperatura del líquid arriba a 0 °C"
+   ],
+   "a": 2,
+   "e": "El líquid bull quan la seva pressió de vapor iguala la pressió externa (habitualment l'atmosfèrica).",
+   "p": "17"
+  },
+  {
+   "id": "t10-g029",
+   "tema": 10,
+   "of": null,
+   "q": "Quin d'aquests factors NO afavoreix l'evaporació d'un líquid, segons el manual?",
+   "o": [
+    "Una gran superfície de líquid",
+    "Les temperatures altes",
+    "La ventilació",
+    "Una humitat ambiental elevada"
+   ],
+   "a": 3,
+   "e": "Afavoreixen l'evaporació la gran superfície, la temperatura alta, la ventilació i la BAIXA humitat ambiental.",
+   "p": "17"
+  },
+  {
+   "id": "t10-g030",
+   "tema": 10,
+   "of": null,
+   "q": "Per què és útil als bombers conèixer la pressió de vapor d'un líquid?",
+   "o": [
+    "Indica la densitat del líquid respecte de l'aigua",
+    "Indica si un líquid inflamable emetrà prou vapors per cremar o si un tòxic pot formar un núvol",
+    "Permet saber si el líquid conduirà l'electricitat",
+    "Indica la viscositat del líquid a 20 °C"
+   ],
+   "a": 1,
+   "e": "La pressió de vapor és indicativa de la facilitat amb què s'evapora un líquid.",
+   "p": "17"
+  },
+  {
+   "id": "t10-g031",
+   "tema": 10,
+   "of": null,
+   "q": "En un gas liquat, segons el manual, què pot provocar la vaporització del líquid i augmentar la possibilitat d'una explosió?",
+   "o": [
+    "Una disminució de la temperatura",
+    "Un augment de la pressió del recipient o una baixada de temperatura",
+    "Un augment de la temperatura o una pèrdua de pressió",
+    "Mantenir-lo per sota del punt crític"
+   ],
+   "a": 2,
+   "e": "A més temperatura cal més pressió per evitar la vaporització; qualsevol augment de temperatura o pèrdua de pressió la pot provocar.",
+   "p": "18"
+  },
+  {
+   "id": "t10-g032",
+   "tema": 10,
+   "of": null,
+   "q": "El punt crític d'una substància és la temperatura:",
+   "o": [
+    "Per sobre de la qual no es pot liquar encara que se n'augmenti molt la pressió",
+    "Per sota de la qual la substància no es pot liquar",
+    "A la qual el líquid bull a pressió atmosfèrica",
+    "A la qual coexisteixen sòlid, líquid i gas"
+   ],
+   "a": 0,
+   "e": "Per sobre de la temperatura crítica la substància és gas i no es pot liquar per pressió.",
+   "p": "18"
+  },
+  {
+   "id": "t10-g033",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la taula del manual, quina és la temperatura crítica del diòxid de carboni?",
+   "o": [
+    "30,1 °C",
+    "-82,1 °C",
+    "152,0 °C",
+    "374,4 °C"
+   ],
+   "a": 0,
+   "e": "CO2: Tc = 30,1 °C (Pc 72,9 atm). -82,1 °C és el metà, 152 °C el butà i 374,4 °C l'aigua.",
+   "p": "18"
+  },
+  {
+   "id": "t10-g034",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la classificació física dels gasos a partir del punt crític, un gas amb una temperatura crítica entre -10 °C i 70 °C és un:",
+   "o": [
+    "Gas comprimit",
+    "Gas dissolt",
+    "Gas liquat",
+    "Gas criogènic"
+   ],
+   "a": 2,
+   "e": "Gasos comprimits: Tc inferior a -10 °C; gasos liquats: Tc entre -10 i 70 °C.",
+   "p": "19"
+  },
+  {
+   "id": "t10-g035",
+   "tema": 10,
+   "of": null,
+   "q": "Per tenir el nitrogen en estat líquid, la seva temperatura ha de ser inferior a:",
+   "o": [
+    "-146,8 °C",
+    "-118,4 °C",
+    "-239,9 °C",
+    "-82,1 °C"
+   ],
+   "a": 0,
+   "e": "La Tc del nitrogen és -146,8 °C. -118,4 °C és l'oxigen, -239,9 °C l'hidrogen i -82,1 °C el metà.",
+   "p": "18-19"
+  },
+  {
+   "id": "t10-g036",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la teoria cinètico-molecular, les col·lisions entre les partícules d'un gas ideal són:",
+   "o": [
+    "Perfectament elàstiques, sense pèrdua neta d'energia cinètica",
+    "Inelàstiques, amb pèrdua d'energia cinètica a cada impacte amb les parets",
+    "Inexistents, perquè les partícules no es mouen",
+    "Possibles només amb les parets del recipient"
+   ],
+   "a": 0,
+   "e": "És un dels postulats: col·lisions perfectament elàstiques, entre partícules i amb les parets.",
+   "p": "19"
+  },
+  {
+   "id": "t10-g037",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la llei de Gay-Lussac, per a una mateixa massa de gas a volum constant:",
+   "o": [
+    "La pressió és inversament proporcional a la temperatura absoluta del gas",
+    "La pressió és directament proporcional a la temperatura absoluta",
+    "El volum és directament proporcional a la temperatura",
+    "El producte de pressió i volum es manté constant"
+   ],
+   "a": 1,
+   "e": "Gay-Lussac: P/T = constant (V constant), amb T en kelvin. P·V constant és Boyle i V/T, Charles.",
+   "p": "20"
+  },
+  {
+   "id": "t10-g038",
+   "tema": 10,
+   "of": null,
+   "q": "Una ampolla de gas de 70 L a 200 bar i 25 °C se sotmet a 300 °C. Segons el càlcul del manual, quina pressió assolirà?",
+   "o": [
+    "2.400 bar",
+    "384,6 bar",
+    "104 bar",
+    "200 bar"
+   ],
+   "a": 1,
+   "e": "P1/T1 = P2/T2 amb temperatures en K: 200/298 = P2/573 → P2 ≈ 384,6 bar. Fer el càlcul en °C és la trampa.",
+   "p": "20"
+  },
+  {
+   "id": "t10-g039",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la convenció de signes del manual, quan un sistema cedeix calor a l'entorn:",
+   "o": [
+    "q > 0 i el procés és exotèrmic",
+    "q < 0 i el procés és endotèrmic",
+    "q < 0 i el procés és exotèrmic",
+    "q = 0 perquè no hi ha treball"
+   ],
+   "a": 2,
+   "e": "q > 0: el sistema absorbeix calor (endotèrmic); q < 0: el cedeix (exotèrmic).",
+   "p": "21"
+  },
+  {
+   "id": "t10-g040",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la Primera Llei de la Termodinàmica, la variació de l'energia interna d'un sistema és:",
+   "o": [
+    "ΔU = q − P·T",
+    "ΔU = q + w",
+    "ΔU = P·ΔV",
+    "ΔU = H + q"
+   ],
+   "a": 1,
+   "e": "L'energia interna varia amb la calor i el treball intercanviats: ΔU = q + w.",
+   "p": "21"
+  },
+  {
+   "id": "t10-g041",
+   "tema": 10,
+   "of": null,
+   "q": "A pressió constant, la variació d'entalpia (ΔH) d'un sistema coincideix amb:",
+   "o": [
+    "El treball d'expansió realitzat",
+    "L'energia cinètica de les molècules",
+    "La variació de massa molar",
+    "La calor absorbida o cedida pel sistema"
+   ],
+   "a": 3,
+   "e": "ΔH = qp: a pressió constant la variació d'entalpia és la calor intercanviada.",
+   "p": "22"
+  },
+  {
+   "id": "t10-g042",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, la relació entre calories i joules és:",
+   "o": [
+    "1 J = 4,18 cal",
+    "1 cal = 4,18 J",
+    "1 cal = 41,8 J",
+    "1 kcal = 4,18 J"
+   ],
+   "a": 1,
+   "e": "1 cal = 4,18 J.",
+   "p": "22"
+  },
+  {
+   "id": "t10-g043",
+   "tema": 10,
+   "of": null,
+   "q": "La calor específica de l'aigua en estat líquid és de:",
+   "o": [
+    "2.100 J/kg°C",
+    "4.180 J/kg°C",
+    "460 J/kg°C",
+    "840 J/kg°C"
+   ],
+   "a": 1,
+   "e": "4.180 J/kg°C (1 cal/g°C). 2.100 és el gel, 460 el ferro i 840 la sorra.",
+   "p": "23"
+  },
+  {
+   "id": "t10-g044",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quina és la calor específica del gel i del vapor d'aigua?",
+   "o": [
+    "0,5 cal/g°C",
+    "1 cal/g°C",
+    "2 cal/g°C",
+    "0,1 cal/g°C"
+   ],
+   "a": 0,
+   "e": "L'aigua líquida té 1 cal/g°C i el gel i el vapor, 0,5 cal/g°C.",
+   "p": "23"
+  },
+  {
+   "id": "t10-g045",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quin és el motiu principal de l'eficàcia de l'aigua com a agent extintor?",
+   "o": [
+    "La seva elevada calor latent de vaporització",
+    "La seva elevada calor específica",
+    "La seva baixa tensió superficial",
+    "La seva densitat d'1 g/cm3"
+   ],
+   "a": 0,
+   "e": "L'elevada calor específica hi contribueix, però el motiu principal és la calor latent de vaporització.",
+   "p": "23-24"
+  },
+  {
+   "id": "t10-g046",
+   "tema": 10,
+   "of": null,
+   "q": "Per què, segons el manual, és més útil l'aigua polvoritzada que l'aigua a raig per refredar?",
+   "o": [
+    "Perquè l'aigua polvoritzada té més calor específica",
+    "Perquè les gotes petites es vaporitzen i absorbeixen molta més calor",
+    "Perquè l'aigua polvoritzada arriba més lluny que el raig",
+    "Perquè l'aigua polvoritzada augmenta la tensió superficial"
+   ],
+   "a": 1,
+   "e": "L'aigua absorbeix molta més calor en vaporitzar-se que en escalfar-se, i les gotes petites es vaporitzen més fàcilment.",
+   "p": "24"
+  },
+  {
+   "id": "t10-g047",
+   "tema": 10,
+   "of": null,
+   "q": "Segons l'exemple del manual, quanta calor cal perquè 1 kg d'aigua a 20 °C es converteixi totalment en vapor?",
+   "o": [
+    "539 kcal",
+    "80 kcal",
+    "459 kcal",
+    "619 kcal"
+   ],
+   "a": 3,
+   "e": "80 kcal per escalfar fins a 100 °C més 539 kcal per vaporitzar: 619 kcal.",
+   "p": "24"
+  },
+  {
+   "id": "t10-g048",
+   "tema": 10,
+   "of": null,
+   "q": "La fórmula general dels alcans és:",
+   "o": [
+    "CnH2n",
+    "CnH2n-2",
+    "CnH2n+2",
+    "CnHn"
+   ],
+   "a": 2,
+   "e": "Els alcans són saturats (CnH2n+2); els alquens, amb un doble enllaç, són CnH2n.",
+   "p": "25"
+  },
+  {
+   "id": "t10-g049",
+   "tema": 10,
+   "of": null,
+   "q": "Quina afirmació sobre els alquens és correcta segons el manual?",
+   "o": [
+    "Són hidrocarburs saturats amb enllaços senzills",
+    "Acaben en –à, com el metà o el propà",
+    "Són menys polars i menys densos que els alcans equivalents",
+    "Tenen un doble enllaç C=C i són altament reactius"
+   ],
+   "a": 3,
+   "e": "Els alquens són insaturats, acaben en –è i són lleugerament més polars i densos que els alcans.",
+   "p": "25"
+  },
+  {
+   "id": "t10-g050",
+   "tema": 10,
+   "of": null,
+   "q": "Quina d'aquestes és una propietat química d'un material?",
+   "o": [
+    "La densitat",
+    "El punt de fusió",
+    "La conductivitat",
+    "La reactivitat amb àcids i bases"
+   ],
+   "a": 3,
+   "e": "Les propietats químiques es manifesten mitjançant reaccions (combustió, oxidació, corrosió, reactivitat); les altres es mesuren sense alterar la composició.",
+   "p": "26"
+  },
+  {
+   "id": "t10-g051",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la taula del manual, quina és la densitat relativa de la gasolina respecte de l'aigua?",
+   "o": [
+    "0,79",
+    "0,92",
+    "1",
+    "0,72"
+   ],
+   "a": 3,
+   "e": "Gasolina 0,72; alcohol 0,79; oli 0,92; aigua 1.",
+   "p": "26"
+  },
+  {
+   "id": "t10-g052",
+   "tema": 10,
+   "of": null,
+   "q": "Un líquid inflamable insoluble amb densitat relativa inferior a 1 que s'aboca sobre aigua:",
+   "o": [
+    "Surarà sobre l'aigua",
+    "S'enfonsarà sota l'aigua",
+    "S'acabarà dissolent en l'aigua",
+    "Es repartirà a mitja altura"
+   ],
+   "a": 0,
+   "e": "Si és menys dens que l'aigua sura, i com que és insoluble manté la posició.",
+   "p": "26"
+  },
+  {
+   "id": "t10-g053",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, d'on prové la protecció tèrmica més important del nostre EPI?",
+   "o": [
+    "Del gruix i la densitat del teixit exterior del jaquetó i del pantaló",
+    "De les capes d'aire atrapades entre les diferents peces",
+    "De la humitat absorbida per les peces",
+    "De les capes reflectants metàl·liques"
+   ],
+   "a": 1,
+   "e": "L'aire sec és un excel·lent aïllant; si té humitat passa a ser bon conductor.",
+   "p": "27"
+  },
+  {
+   "id": "t10-g054",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quantes vegades més conductora tèrmica és l'aigua que l'aire?",
+   "o": [
+    "2 vegades",
+    "20 vegades",
+    "200 vegades",
+    "5 vegades"
+   ],
+   "a": 1,
+   "e": "L'aigua és 20 vegades més conductora tèrmica que l'aire; per això el vapor pot causar cremades tot i l'EPI.",
+   "p": "27"
+  },
+  {
+   "id": "t10-g055",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, l'aigua destil·lada és:",
+   "o": [
+    "Un bon conductor, perquè té electrons lliures",
+    "Un bon aïllant elèctric, perquè no té ions lliures",
+    "Més conductora que l'aigua de mar",
+    "Un conductor semblant als metalls"
+   ],
+   "a": 1,
+   "e": "El que fa conductora l'aigua són les sals dissoltes (aigua potable, de mar, suor).",
+   "p": "28"
+  },
+  {
+   "id": "t10-g056",
+   "tema": 10,
+   "of": null,
+   "q": "Què indica un oli de motor SAE 10W 50?",
+   "o": [
+    "Que a -18 °C es comporta com un SAE 50 i a 99 °C com un SAE 10",
+    "Que té una viscositat entre 10 i 50 centipoises",
+    "Que té una densitat entre 0,10 i 0,50 g/cm3",
+    "Que a -18 °C es comporta com un SAE 10 i a 99 °C com un SAE 50"
+   ],
+   "a": 3,
+   "e": "L'índex SAE no és una unitat de viscositat sinó un indicatiu del comportament en fred i en calent.",
+   "p": "29"
+  },
+  {
+   "id": "t10-g057",
+   "tema": 10,
+   "of": null,
+   "q": "L'addició de tensioactius o humectants a l'aigua:",
+   "o": [
+    "Augmenta la tensió superficial i fa que l'aigua mulli més les superfícies",
+    "Augmenta la viscositat de l'aigua",
+    "Disminueix la tensió superficial i fa que l'aigua mulli més",
+    "Augmenta la densitat de l'aigua"
+   ],
+   "a": 2,
+   "e": "L'aigua té una tensió superficial molt elevada; els tensioactius (com els detergents) la redueixen.",
+   "p": "29"
+  },
+  {
+   "id": "t10-g058",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, la viscositat d'un líquid en augmentar la temperatura:",
+   "o": [
+    "Augmenta",
+    "No varia",
+    "Disminueix",
+    "Primer augmenta i després disminueix"
+   ],
+   "a": 2,
+   "e": "La viscositat disminueix en augmentar la temperatura (l'oli calent és menys viscós).",
+   "p": "29"
+  }
+ ]
+}

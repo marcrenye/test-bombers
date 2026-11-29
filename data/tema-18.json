@@ -1,0 +1,832 @@
+{
+ "tema": 18,
+ "titol": "Vehicles d'intervenció",
+ "font": "Tema-18-MAN.EQIP.000.pdf",
+ "preguntes": [
+  {
+   "id": "t18-g001",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el MAN.EQIP.000, en funció del tipus, els vehicles d'emergència s'agrupen en tres grans categories:",
+   "o": [
+    "Vehicles lleugers, mitjans i pesats",
+    "Mitjans terrestres, aeris i aquàtics",
+    "Vehicles urbans, rurals i forestals",
+    "Vehicles d'extinció, de salvament i de comandament"
+   ],
+   "a": 1,
+   "e": "En funció del tipus (medi), es distingeixen mitjans terrestres, aeris i aquàtics.",
+   "p": "4"
+  },
+  {
+   "id": "t18-g002",
+   "tema": 18,
+   "of": null,
+   "q": "Quina classificació dels vehicles adopta el manual al llarg del text per facilitar l'aprenentatge?",
+   "o": [
+    "La classificació per pes",
+    "La classificació funcional",
+    "La classificació per regió",
+    "La classificació per medi"
+   ],
+   "a": 1,
+   "e": "El manual indica que adoptarà la classificació per funció operativa.",
+   "p": "4"
+  },
+  {
+   "id": "t18-g003",
+   "tema": 18,
+   "of": null,
+   "q": "Els vehicles de la DGPEIS s'identifiquen amb un codi numèric de:",
+   "o": [
+    "7 dígits",
+    "4 dígits",
+    "5 dígits",
+    "6 dígits"
+   ],
+   "a": 2,
+   "e": "Els vehicles de la DGPEIS s'identifiquen amb un codi numèric de 5 dígits.",
+   "p": "4"
+  },
+  {
+   "id": "t18-g004",
+   "tema": 18,
+   "of": null,
+   "q": "En el codi X.YY.ZZ dels vehicles de Bombers de la Generalitat, els dos darrers dígits (ZZ) indiquen:",
+   "o": [
+    "La regió o divisió",
+    "L'any d'adquisició",
+    "El tipus de vehicle",
+    "El parc o unitat"
+   ],
+   "a": 2,
+   "e": "X = Regió/Divisió; YY = unitat o parc; ZZ = tipus de vehicle.",
+   "p": "4-5"
+  },
+  {
+   "id": "t18-g005",
+   "tema": 18,
+   "of": null,
+   "q": "En el codi dels vehicles de la DGPEIS, el primer número correspon a:",
+   "o": [
+    "La Subdirecció o Regió d'adscripció",
+    "El parc al qual pertany",
+    "La tipologia del vehicle",
+    "El nombre de places homologades del vehicle"
+   ],
+   "a": 0,
+   "e": "El primer dígit correspon a la Subdirecció o Regió; el segon i el tercer, al parc; els dos darrers, a la tipologia.",
+   "p": "4"
+  },
+  {
+   "id": "t18-g006",
+   "tema": 18,
+   "of": null,
+   "q": "Quin és el personal transportat habitualment pels mitjans terrestres, segons el manual?",
+   "o": [
+    "De 6 a 9 efectius",
+    "De 2 a 6 efectius",
+    "D'1 a 3 efectius",
+    "De 8 a 12 efectius"
+   ],
+   "a": 1,
+   "e": "Característica comuna dels mitjans terrestres: personal transportat habitualment de 2 a 6 efectius.",
+   "p": "5"
+  },
+  {
+   "id": "t18-g007",
+   "tema": 18,
+   "of": null,
+   "q": "Segons la taula resum dels vehicles terrestres, quin acrònim correspon al furgó de risc químic?",
+   "o": [
+    "FRQ",
+    "NRBQ",
+    "FSV",
+    "UPC"
+   ],
+   "a": 0,
+   "e": "FRQ = furgó risc químic (NRBQ); FSV = furgó salvaments varis.",
+   "p": "6"
+  },
+  {
+   "id": "t18-g008",
+   "tema": 18,
+   "of": null,
+   "q": "Quins helicòpters estan dotats de grua de rescat i cabina adaptada per evacuar ferits?",
+   "o": [
+    "Els helicòpters de coordinació",
+    "Els helicòpters bombarders",
+    "Els helicòpters de salvament",
+    "Els helicòpters de transport i intervenció"
+   ],
+   "a": 2,
+   "e": "Els helicòpters de salvament disposen de grua de rescat i cabina adaptada per evacuar persones ferides.",
+   "p": "6"
+  },
+  {
+   "id": "t18-g009",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el manual, la comunicació amb el pilot d'un mitjà aeri es fa:",
+   "o": [
+    "Per missatges SDS de la xarxa RESCAT enviats des de la sala de control de Bombers",
+    "Per freqüències de ràdio específiques, sovint amb l'ajuda d'un operador aeronàutic",
+    "Exclusivament per telèfon mòbil",
+    "Pel canal de treball de l'agrupació"
+   ],
+   "a": 1,
+   "e": "La comunicació amb el pilot es fa per freqüències específiques i sovint amb ajuda d'un operador aeronàutic.",
+   "p": "7"
+  },
+  {
+   "id": "t18-g010",
+   "tema": 18,
+   "of": null,
+   "q": "Pel que fa als mitjans aquàtics, el manual indica que les motos d'aigua:",
+   "o": [
+    "Són el mitjà aquàtic principal del Cos",
+    "Estan descartades per motius de seguretat",
+    "Estan en adquisició",
+    "Només les usa Salvament Marítim"
+   ],
+   "a": 2,
+   "e": "El manual esmenta llanxes ràpides de rescat i motos d'aigua (en adquisició).",
+   "p": "7"
+  },
+  {
+   "id": "t18-g011",
+   "tema": 18,
+   "of": null,
+   "q": "Quin tipus de bomba equipa totes les autobombes del Cos de Bombers de la Generalitat?",
+   "o": [
+    "Bomba volumètrica de pistons",
+    "Bomba centrífuga només de baixa pressió",
+    "Bomba de membrana d'alta pressió",
+    "Bomba centrífuga d'alta i baixa pressió"
+   ],
+   "a": 3,
+   "e": "Totes les autobombes estan equipades amb bombes centrífugues d'alta i baixa pressió.",
+   "p": "8"
+  },
+  {
+   "id": "t18-g012",
+   "tema": 18,
+   "of": null,
+   "q": "Quin és el personal que porten normalment les autobombes, segons les característiques comunes?",
+   "o": [
+    "Entre 8 i 10 bombers",
+    "Entre 3 i 6 bombers",
+    "Entre 6 i 8 bombers",
+    "Entre 1 i 2 bombers"
+   ],
+   "a": 1,
+   "e": "Característica comuna de les autobombes: personal normalment entre 3 i 6 bombers.",
+   "p": "8"
+  },
+  {
+   "id": "t18-g013",
+   "tema": 18,
+   "of": null,
+   "q": "Quina capacitat d'aigua té la Bomba Urbana Lleugera (BUL), segons la seva fitxa?",
+   "o": [
+    "Entre 2.000 i 2.500 litres",
+    "Entre 500 i 800 litres",
+    "Entre 1.000 i 1.650 litres",
+    "Entre 3.000 i 4.000 litres"
+   ],
+   "a": 2,
+   "e": "La BUL té una capacitat d'aigua d'entre 1.000 i 1.650 litres.",
+   "p": "8-9"
+  },
+  {
+   "id": "t18-g014",
+   "tema": 18,
+   "of": null,
+   "q": "Quina és la funció de la BUL segons el manual?",
+   "o": [
+    "Reforç logístic d'aigua en incendis industrials",
+    "Intervencions en incendis forestals de gran abast i en zones de difícil accés",
+    "Primers atacs i actuació en serveis de baixa intensitat",
+    "Salvaments en alçada en focs urbans"
+   ],
+   "a": 2,
+   "e": "La BUL està pensada per a primers atacs i serveis de baixa intensitat en entorns urbans densos.",
+   "p": "8"
+  },
+  {
+   "id": "t18-g015",
+   "tema": 18,
+   "of": null,
+   "q": "Quina limitació assenyala la fitxa de la BUL?",
+   "o": [
+    "No pot transportar ERA",
+    "Necessita molt espai per estacionar",
+    "Poca maniobrabilitat en carrers estrets",
+    "Capacitat d'extinció limitada"
+   ],
+   "a": 3,
+   "e": "La BUL és compacta i maniobrable, però la seva limitació és la capacitat d'extinció limitada.",
+   "p": "9"
+  },
+  {
+   "id": "t18-g016",
+   "tema": 18,
+   "of": null,
+   "q": "Quina funció especial pot fer la Bomba Urbana Pesada (BUP) en cadenes de reompliment?",
+   "o": [
+    "Fer de grua pesada",
+    "Actuar com a unitat de comandament",
+    "Funcionar com a «camió llançadora»",
+    "Fer de bomba nodrissa de 10.000 litres"
+   ],
+   "a": 2,
+   "e": "La BUP pot funcionar com a «camió llançadora» en cadenes de reompliment.",
+   "p": "9"
+  },
+  {
+   "id": "t18-g017",
+   "tema": 18,
+   "of": null,
+   "q": "Quina limitació assenyala la fitxa de la BUP?",
+   "o": [
+    "No pot treballar amb escumogen",
+    "Té poca potència de bomba",
+    "És menys maniobrable en entorns molt estrets o d'accés difícil",
+    "Té poca capacitat de transport de material i d'aigua per a l'atac inicial"
+   ],
+   "a": 2,
+   "e": "La BUP té gran capacitat de càrrega i potència de bomba, però és menys maniobrable en entorns estrets o d'accés difícil.",
+   "p": "10"
+  },
+  {
+   "id": "t18-g018",
+   "tema": 18,
+   "of": null,
+   "q": "Quina és l'autobomba estàndard de la majoria de parcs de Bombers de la Generalitat?",
+   "o": [
+    "La Bomba Nodrissa Pesada (BNP)",
+    "La Bomba Urbana Pesada (BUP)",
+    "La Bomba Urbana Lleugera (BUL)",
+    "La Bomba Rural Pesada (BRP)"
+   ],
+   "a": 3,
+   "e": "La BRP és l'autobomba estàndard de la majoria de parcs.",
+   "p": "10"
+  },
+  {
+   "id": "t18-g019",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el manual, la BRP disposa de mànegues variades, però especialment de:",
+   "o": [
+    "70 mm",
+    "110 mm",
+    "45 mm",
+    "25 mm"
+   ],
+   "a": 3,
+   "e": "La BRP té bomba d'alta i baixa pressió i mànegues variades, especialment de 25 mm.",
+   "p": "10"
+  },
+  {
+   "id": "t18-g020",
+   "tema": 18,
+   "of": null,
+   "q": "Quins sistemes de seguretat destacats incorpora la BRP?",
+   "o": [
+    "Estabilitzadors extensibles i cistella",
+    "Ruixadors d'autoprotecció i barres de protecció per bolcada",
+    "Sistema de descontaminació ràpida",
+    "Monitors d'alt cabal al sostre i presa inferior de càrrega ràpida d'aigua"
+   ],
+   "a": 1,
+   "e": "La BRP té com a sistemes destacats ruixadors d'autoprotecció i barres de protecció per bolcada.",
+   "p": "10"
+  },
+  {
+   "id": "t18-g021",
+   "tema": 18,
+   "of": null,
+   "q": "Quina tracció té la BRP?",
+   "o": [
+    "4x4 reforçada, amb suspensió elevada",
+    "4x2 o 6x4",
+    "6x6 permanent",
+    "4x2, alguns models amb 4x4"
+   ],
+   "a": 0,
+   "e": "La BRP té tracció 4x4 reforçada i suspensió elevada. 4x2 (alguns 4x4) és BUL/BUP; 4x2 o 6x4 és BNP.",
+   "p": "10-11"
+  },
+  {
+   "id": "t18-g022",
+   "tema": 18,
+   "of": null,
+   "q": "Quina capacitat d'aigua té la Bomba Nodrissa Pesada (BNP)?",
+   "o": [
+    "Entre 12.000 i 15.000 litres",
+    "Entre 7.000 i 10.000 litres",
+    "Entre 3.000 i 4.000 litres",
+    "Entre 4.000 i 6.000 litres"
+   ],
+   "a": 1,
+   "e": "La BNP té una capacitat d'aigua entre 7.000 i 10.000 litres.",
+   "p": "11-12"
+  },
+  {
+   "id": "t18-g023",
+   "tema": 18,
+   "of": null,
+   "q": "Quines prestacions té la bomba d'alta capacitat de la BNP?",
+   "o": [
+    "Fins a 10.000 l/min a 5 bars",
+    "Fins a 2.000 l/min a 15 bars",
+    "Fins a 1.000 l/min a 40 bars",
+    "Fins a 5.000 l/min a 10 bars"
+   ],
+   "a": 3,
+   "e": "La BNP té una bomba d'alta capacitat de fins a 5.000 l/min de cabal a 10 bars.",
+   "p": "11"
+  },
+  {
+   "id": "t18-g024",
+   "tema": 18,
+   "of": null,
+   "q": "Quant d'escumogen transporta la BNP i de quin tipus?",
+   "o": [
+    "Entre 100 i 200 l, només AFFF",
+    "No transporta escumogen",
+    "Entre 2.000 i 3.000 l, només d'alta expansió",
+    "Entre 500 i 1.000 l, multiexpansió i AR"
+   ],
+   "a": 3,
+   "e": "La BNP transporta entre 500 i 1.000 l d'escumogen multiexpansió i AR (resistent als alcohols).",
+   "p": "11-12"
+  },
+  {
+   "id": "t18-g025",
+   "tema": 18,
+   "of": null,
+   "q": "Quin personal transporta la BNP?",
+   "o": [
+    "5 a 7 bombers",
+    "1 bomber",
+    "3 a 6 bombers",
+    "2 a 3 bombers"
+   ],
+   "a": 3,
+   "e": "La fitxa de la BNP indica 2 a 3 bombers, a diferència de les altres autobombes (3 a 6).",
+   "p": "12"
+  },
+  {
+   "id": "t18-g026",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el manual, es consideren vehicles especials aquells que:",
+   "o": [
+    "No tenen com a funció principal l'extinció directa d'incendis",
+    "Tenen una capacitat d'aigua superior a 7.000 litres i tracció a totes les rodes",
+    "Només poden circular per vies urbanes",
+    "Són conduïts exclusivament per comandaments"
+   ],
+   "a": 0,
+   "e": "Els vehicles especials no tenen com a funció principal l'extinció directa sinó rescat, productes perillosos, suport o treball en alçada.",
+   "p": "13"
+  },
+  {
+   "id": "t18-g027",
+   "tema": 18,
+   "of": null,
+   "q": "Quina alçada útil tenen les autoescales (AEA) segons el manual?",
+   "o": [
+    "Entre 20 i 42 metres",
+    "Entre 10 i 20 metres",
+    "Entre 15 i 30 metres",
+    "Entre 42 i 60 metres"
+   ],
+   "a": 0,
+   "e": "Les AEA tenen una alçada útil entre 20 i 42 metres.",
+   "p": "13"
+  },
+  {
+   "id": "t18-g028",
+   "tema": 18,
+   "of": null,
+   "q": "Quines tipologies d'autoescala distingeix el manual?",
+   "o": [
+    "Urbana i forestal",
+    "Sense braç articulat i amb braç articulat",
+    "Lleugera i pesada",
+    "Hidràulica i manual"
+   ],
+   "a": 1,
+   "e": "Es distingeixen AEA sense braç articulat (trams rígids) i amb braç articulat (trams rígids i articulats).",
+   "p": "13"
+  },
+  {
+   "id": "t18-g029",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el manual, les autoescales estan destinades principalment a:",
+   "o": [
+    "Fer de grua en accidents de trànsit",
+    "Fer salvaments en alçada en focs urbans",
+    "Establir un centre de comandament avançat",
+    "Transportar aigua a zones sense hidrants"
+   ],
+   "a": 1,
+   "e": "Les AEA estan destinades principalment a fer salvaments en alçada en focs urbans, tot i que avui són útils per a molts serveis.",
+   "p": "14"
+  },
+  {
+   "id": "t18-g030",
+   "tema": 18,
+   "of": null,
+   "q": "En l'emplaçament d'una autoescala, el manual indica que:",
+   "o": [
+    "Es pot emplaçar en qualsevol pendent si s'usen estabilitzadors",
+    "S'ha d'emplaçar preferentment sobre voreres per no tallar el trànsit de la via principal",
+    "S'ha de situar tan a prop de la façana com sigui possible",
+    "No s'ha d'emplaçar sobre tapes de clavegueram, voreres ni pendents pronunciats"
+   ],
+   "a": 3,
+   "e": "L'AEA requereix base sòlida i plana o inclinada dins de límits, distància òptima a façana i no situar-se sobre tapes, voreres, rampes inestables o pendents pronunciats.",
+   "p": "14"
+  },
+  {
+   "id": "t18-g031",
+   "tema": 18,
+   "of": null,
+   "q": "Quina maniobra habitual amb autoescala consisteix a establir pas entre dues zones, com entre terrasses?",
+   "o": [
+    "Grua lleugera",
+    "Rescat amb llitera",
+    "Pont",
+    "Salvament amb cistella"
+   ],
+   "a": 2,
+   "e": "La maniobra de pont estableix pas entre dues zones (ex. entre terrasses).",
+   "p": "14"
+  },
+  {
+   "id": "t18-g032",
+   "tema": 18,
+   "of": null,
+   "q": "En la maniobra de grua pesada amb autoescala:",
+   "o": [
+    "Es fa exclusivament amb la cistella desmuntada",
+    "S'utilitza tot el braç amb la càrrega a l'extrem de l'últim tram desplegat",
+    "Es pot usar de manera habitual per moure qualsevol càrrega",
+    "S'utilitza el primer tram d'escala amb la resta de trams recollits"
+   ],
+   "a": 3,
+   "e": "La grua pesada es fa amb el primer tram (els altres recollits) i només en emergència; la grua lleugera usa tot el braç amb la càrrega a l'extrem.",
+   "p": "15"
+  },
+  {
+   "id": "t18-g033",
+   "tema": 18,
+   "of": null,
+   "q": "Quina característica de les AEA en dificulta la conducció, segons el manual?",
+   "o": [
+    "Una amplada inferior a la d'un turisme",
+    "Una tracció exclusivament posterior",
+    "Un centre de gravetat molt alt i voladissos destacats",
+    "Un centre de gravetat molt baix"
+   ],
+   "a": 2,
+   "e": "Les AEA tenen centre de gravetat molt alt (risc de balanceig) i llargada amb voladís davanter i posterior.",
+   "p": "15"
+  },
+  {
+   "id": "t18-g034",
+   "tema": 18,
+   "of": null,
+   "q": "Davant de vent fort treballant amb una AEA, el manual recomana:",
+   "o": [
+    "Utilitzar tensors i el màxim nombre de punts de recolzament",
+    "Treballar amb la cistella buida i ràpidament",
+    "Replegar els estabilitzadors per reduir la superfície",
+    "Situar l'escala perpendicular al vent i treballar sense punts de recolzament addicionals"
+   ],
+   "a": 0,
+   "e": "El vent pot causar oscil·lacions; es recomana tensors i el màxim nombre de punts de recolzament.",
+   "p": "16"
+  },
+  {
+   "id": "t18-g035",
+   "tema": 18,
+   "of": null,
+   "q": "Quina mesura indica el manual davant del risc elèctric amb una AEA?",
+   "o": [
+    "Aïllar els estabilitzadors amb fustes",
+    "Treballar només amb l'escala completament estesa i lluny dels estabilitzadors",
+    "Assegurar l'autoescala amb una connexió correcta a terra",
+    "Desconnectar el tauler de control electrònic"
+   ],
+   "a": 2,
+   "e": "Cal mantenir distàncies segures al cablejat, connectar correctament l'AEA a terra i evitar contactes amb cables en tensió.",
+   "p": "16"
+  },
+  {
+   "id": "t18-g036",
+   "tema": 18,
+   "of": null,
+   "q": "Quin d'aquests equips forma part de l'equipament habitual del Furgó de Salvament (FSV)?",
+   "o": [
+    "Cisterna de 4.000 litres i monitor",
+    "Sistemes de pantalles, mapes digitals i connexió per satèl·lit",
+    "Vestits de protecció química tipus 1",
+    "Eines hidràuliques d'excarceració i elevadors pneumàtics"
+   ],
+   "a": 3,
+   "e": "L'FSV porta eines hidràuliques d'excarceració, elevadors pneumàtics, eines manuals i elèctriques, trípodes, llums i cordes.",
+   "p": "16"
+  },
+  {
+   "id": "t18-g037",
+   "tema": 18,
+   "of": null,
+   "q": "Quina de les següents NO és una funció principal de l'FSV segons el manual?",
+   "o": [
+    "Subministrament d'aigua a zones sense hidrants",
+    "Rescat en estructures col·lapsades",
+    "Salvament de persones atrapades",
+    "Excarceració en accidents de mitjans de transport"
+   ],
+   "a": 0,
+   "e": "Les funcions principals de l'FSV són salvament de persones atrapades, excarceració i rescat en estructures col·lapsades. El subministrament d'aigua és de la BNP.",
+   "p": "16"
+  },
+  {
+   "id": "t18-g038",
+   "tema": 18,
+   "of": null,
+   "q": "Quin nivell d'EPI transporten els vehicles NRBQ, segons el manual?",
+   "o": [
+    "Vestits de protecció tipus 1",
+    "Vestits de protecció tipus 5",
+    "Vestits de protecció tipus 3",
+    "Només roba d'intervenció estàndard"
+   ],
+   "a": 0,
+   "e": "Els vehicles NRBQ transporten EPI d'alt nivell: vestits de protecció tipus 1.",
+   "p": "17"
+  },
+  {
+   "id": "t18-g039",
+   "tema": 18,
+   "of": null,
+   "q": "Quina d'aquestes funcions correspon als vehicles NRBQ?",
+   "o": [
+    "Establir un CCA complet",
+    "Fer salvaments en alçada",
+    "Donar suport a l'establiment del zonatge",
+    "Fer l'excarceració de víctimes"
+   ],
+   "a": 2,
+   "e": "Funcions dels vehicles NRBQ: avaluar la zona, donar suport al zonatge, protegir intervinents i iniciar detecció, contenció o mitigació.",
+   "p": "17"
+  },
+  {
+   "id": "t18-g040",
+   "tema": 18,
+   "of": null,
+   "q": "Quina normativa regula els vehicles de transport sanitari segons el manual?",
+   "o": [
+    "La Llei 5/1994 i el Decret 216/2023",
+    "El Reial decret 393/2007 i la Llei 4/1997",
+    "El Reial decret 836/2012 i l'Ordre PRE/1435/2013",
+    "La Llei 17/2015 i el Reial decret 524/2023"
+   ],
+   "a": 2,
+   "e": "Els vehicles de transport sanitari estan regulats pel RD 836/2012 i l'Ordre PRE/1435/2013.",
+   "p": "17"
+  },
+  {
+   "id": "t18-g041",
+   "tema": 18,
+   "of": null,
+   "q": "Quin personal correspon a una ambulància de tipus B (suport vital bàsic)?",
+   "o": [
+    "1 TES i 1 metge/ssa",
+    "1 TES i 1 infermer/a",
+    "1 tècnic en emergències sanitàries",
+    "2 tècnics en emergències sanitàries"
+   ],
+   "a": 3,
+   "e": "Tipus B (SVB): 2 TES. A1 i A2: 1 TES. C: 1 TES + 1 infermer/a (+1 metge). VIR: 1 TES + 1 metge.",
+   "p": "18"
+  },
+  {
+   "id": "t18-g042",
+   "tema": 18,
+   "of": null,
+   "q": "Quin tipus de vehicle sanitari ofereix atenció sanitària però sense transport de pacients?",
+   "o": [
+    "El vehicle d'intervenció ràpida (VIR)",
+    "L'ambulància A2 de transport col·lectiu",
+    "L'ambulància de tipus B",
+    "L'ambulància de tipus C"
+   ],
+   "a": 0,
+   "e": "Les VIR ofereixen assistència sanitària in situ però sense transport, amb 1 TES i 1 metge.",
+   "p": "17-18"
+  },
+  {
+   "id": "t18-g043",
+   "tema": 18,
+   "of": null,
+   "q": "Quin vehicle de comandament és un tot terreny 4x4 lleuger que permet al primer comandament establir un punt de comandament provisional?",
+   "o": [
+    "La Unitat de Personal i Càrrega (UPC)",
+    "La Unitat de Comandament Lleugera (UCL)",
+    "La Unitat de Comandament Pesada (UCP)",
+    "La Unitat de Comandament Mitjana (UCM)"
+   ],
+   "a": 1,
+   "e": "La UCL és un 4x4 lleuger que permet al cap o sotscap territorial establir un primer punt de comandament provisional.",
+   "p": "18"
+  },
+  {
+   "id": "t18-g044",
+   "tema": 18,
+   "of": null,
+   "q": "Quin vehicle tipus furgó permet establir un CCA en emergències de mitjana complexitat i fer la funció de recepció de recursos?",
+   "o": [
+    "La UCL",
+    "La UCM",
+    "L'FSV",
+    "La UCP"
+   ],
+   "a": 1,
+   "e": "La UCM és un furgó per establir un CCA en emergències de mitjana complexitat i desplegar la recepció de recursos.",
+   "p": "19"
+  },
+  {
+   "id": "t18-g045",
+   "tema": 18,
+   "of": null,
+   "q": "Quina capacitat destacada té la Unitat de Comandament Pesada (UCP)?",
+   "o": [
+    "Espais diferenciats, pantalles, mapes digitals i connexió per satèl·lit",
+    "Una cisterna per abastir altres vehicles",
+    "Tracció 4x4 lleugera per accedir ràpidament",
+    "Una grua de gran capacitat d'elevació"
+   ],
+   "a": 0,
+   "e": "La UCP és un camió gran per a un CCA complet, amb espais diferenciats, pantalles, mapes digitals i connexió per satèl·lit.",
+   "p": "19"
+  },
+  {
+   "id": "t18-g046",
+   "tema": 18,
+   "of": null,
+   "q": "D'acord amb la correcció de la guia orientativa, els vehicles de transport de personal i càrrega s'identifiquen amb l'acrònim:",
+   "o": [
+    "UCM",
+    "UPC",
+    "UTP",
+    "UCP"
+   ],
+   "a": 1,
+   "e": "La guia corregeix el punt 5.3.1: on deia UCP ha de dir UPC (unitat personal i càrrega). UCP és la Unitat de Comandament Pesada.",
+   "p": "19"
+  },
+  {
+   "id": "t18-g047",
+   "tema": 18,
+   "of": null,
+   "q": "Quina funció tenen els vehicles de gran càrrega descrits al manual?",
+   "o": [
+    "Donar suport en l'elevació de vehicles accidentats o elements pesants",
+    "Oferir aigua potable i avituallament",
+    "Generar escuma d'alta expansió",
+    "Transportar relleus de personal"
+   ],
+   "a": 0,
+   "e": "Els vehicles de gran càrrega són camions amb grua per elevar vehicles accidentats o elements pesants caiguts.",
+   "p": "20"
+  },
+  {
+   "id": "t18-g048",
+   "tema": 18,
+   "of": null,
+   "q": "Quina capacitat de càrrega tenen els helicòpters d'extinció segons el manual?",
+   "o": [
+    "Entre 500 i 1.500 litres",
+    "Entre 100 i 300 litres",
+    "Entre 7.000 i 10.000 litres",
+    "Entre 3.000 i 6.000 litres"
+   ],
+   "a": 0,
+   "e": "Helicòpters d'extinció: 500-1.500 l. Avions d'extinció: 3.000-6.000 l.",
+   "p": "20"
+  },
+  {
+   "id": "t18-g049",
+   "tema": 18,
+   "of": null,
+   "q": "Quina capacitat de càrrega tenen els avions d'extinció segons el manual?",
+   "o": [
+    "Entre 500 i 1.500 litres",
+    "Entre 3.000 i 6.000 litres",
+    "Entre 10.000 i 15.000 litres",
+    "Entre 1.500 i 2.500 litres"
+   ],
+   "a": 1,
+   "e": "Els avions d'extinció tenen una capacitat entre 3.000 i 6.000 litres i s'usen en grans incendis forestals.",
+   "p": "21"
+  },
+  {
+   "id": "t18-g050",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el manual, els mitjans aeris:",
+   "o": [
+    "Són tots propietat directa del Cos de Bombers i formen part de la flota habitual de cada regió d'emergències",
+    "Només els pot activar el cap d'intervenció",
+    "Només s'utilitzen en salvaments marítims",
+    "No són vehicles habituals de la flota directa dels bombers, però formen part dels dispositius coordinats"
+   ],
+   "a": 3,
+   "e": "Tot i que no són vehicles habituals de la flota directa, formen part dels dispositius coordinats i són activats per la Generalitat, el Ministeri de l'Interior o altres serveis.",
+   "p": "20"
+  },
+  {
+   "id": "t18-g051",
+   "tema": 18,
+   "of": null,
+   "q": "Quina norma de seguretat amb helicòpters estableix el manual?",
+   "o": [
+    "No acostar-se a l'helicòpter sense autorització",
+    "Acostar-se sempre per la part posterior",
+    "Mantenir la zona d'aterratge sense senyalitzar",
+    "Embarcar mentre l'aparell s'enlaira"
+   ],
+   "a": 0,
+   "e": "Normes: mantenir la zona d'aterratge clara i senyalitzada, no acostar-se sense autorització i conèixer els senyals visuals.",
+   "p": "21"
+  },
+  {
+   "id": "t18-g052",
+   "tema": 18,
+   "of": null,
+   "q": "Quin d'aquests NO és un factor a tenir en compte en l'assignació de vehicles segons la tipologia d'emergència?",
+   "o": [
+    "L'accés al lloc",
+    "La durada del servei",
+    "L'antiguitat del vehicle",
+    "Els recursos hídrics disponibles"
+   ],
+   "a": 2,
+   "e": "Els factors són tipologia del risc, accés, recursos hídrics, durada del servei i tipus d'actuants.",
+   "p": "22"
+  },
+  {
+   "id": "t18-g053",
+   "tema": 18,
+   "of": null,
+   "q": "Quan s'ha de fer la revisió diària dels vehicles?",
+   "o": [
+    "A l'inici de la jornada, segons l'horari d'activitat del parc",
+    "Només després de cada servei",
+    "Un cop per setmana",
+    "Al final de la guàrdia"
+   ],
+   "a": 0,
+   "e": "La revisió diària s'ha de fer a l'inici de la jornada, segons l'horari establert d'activitat al parc.",
+   "p": "22"
+  },
+  {
+   "id": "t18-g054",
+   "tema": 18,
+   "of": null,
+   "q": "En les comprovacions bàsiques de funcionament mecànic de la revisió diària, cal:",
+   "o": [
+    "Accelerar a fons per escalfar ràpidament el motor",
+    "Engegar el vehicle i accelerar-lo abans de fer la inspecció visual del motor",
+    "Evitar engegar el sistema de bomba d'aigua",
+    "Deixar el vehicle uns minuts al ralentí, sense accelerar en fred"
+   ],
+   "a": 3,
+   "e": "Amb el vehicle en marxa i sense accelerar en fred, es deixa uns minuts al ralentí i es prova la bomba d'aigua.",
+   "p": "22"
+  },
+  {
+   "id": "t18-g055",
+   "tema": 18,
+   "of": null,
+   "q": "Segons el manual, el manteniment periòdic de cada vehicle s'estableix segons:",
+   "o": [
+    "L'antiguitat del conductor",
+    "El quilometratge o el temps d'ús",
+    "El nombre de serveis realitzats",
+    "La regió d'adscripció"
+   ],
+   "a": 1,
+   "e": "Cada vehicle segueix un pla de manteniment periòdic segons el quilometratge o el temps d'ús.",
+   "p": "23"
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "tema": 20,
+ "titol": "EPI d'intervenció en emergències",
+ "font": "Tema-20-MAN.SEGU.000.pdf",
+ "preguntes": [
+  {
+   "id": "t20-o001",
+   "tema": 20,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Quan ha de fer servir el treballador un equip de protecció individual proporcionat per l’empresari?",
+   "o": [
+    "Sempre i en qualsevol circumstància.",
+    "Quan els riscos no es puguin evitar.",
+    "Només quan ho indiqui l’empresari.",
+    "A criteri del treballador."
+   ],
+   "a": 1,
+   "e": "Segons la Llei 31/1995 i el RD 773/1997, els EPI s'utilitzen quan no és possible eliminar o reduir suficientment els perills mitjançant protecció col·lectiva o mesures organitzatives.",
+   "p": "3"
+  },
+  {
+   "id": "t20-g001",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual MAN.SEGU.000, quines normes estableixen el marc legal i tècnic de l’ús adequat dels EPI?",
+   "o": [
+    "La Llei 31/1995 de prevenció de riscos laborals i el Reial decret 773/1997",
+    "La Llei 4/1997 de protecció civil de Catalunya i el Reial decret 393/2007 d'autoprotecció",
+    "La Llei 5/1994 de bombers i el Decret 216/2000",
+    "La Llei 17/2015 i el Reial decret 1215/1997"
+   ],
+   "a": 0,
+   "e": "La Llei 31/1995 de PRL i el RD 773/1997 estableixen el marc legal i tècnic de l'ús dels EPI.",
+   "p": "3"
+  },
+  {
+   "id": "t20-g002",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, el nivell mínim de protecció dels EPI es regula mitjançant el procediment corresponent i:",
+   "o": [
+    "No pot ser modificat en cap cas durant la intervenció",
+    "Només pot ser modificat per la Sala Central de Bombers, amb autorització prèvia del cap de guàrdia",
+    "Cada bomber el pot rebaixar segons el seu criteri",
+    "Pot ser adaptat pel cap d'intervenció segons l'avaluació de riscos"
+   ],
+   "a": 3,
+   "e": "El nivell mínim es regula per procediment i pot ser adaptat pel cap d'intervenció d'acord amb l'avaluació dels riscos; la seguretat és corresponsabilitat de tots.",
+   "p": "3"
+  },
+  {
+   "id": "t20-g003",
+   "tema": 20,
+   "of": null,
+   "q": "Quants nivells de categoria d’EPI estableix el manual segons el nivell de risc davant el qual protegeixen?",
+   "o": [
+    "Dues categories (A i B)",
+    "Quatre categories (I a IV)",
+    "Tres categories (I, II i III)",
+    "Cinc categories (1 a 5)"
+   ],
+   "a": 2,
+   "e": "Els EPI es classifiquen en tres categories segons el nivell de risc: I, II i III.",
+   "p": "4"
+  },
+  {
+   "id": "t20-g004",
+   "tema": 20,
+   "of": null,
+   "q": "Unes ulleres de sol o uns guants de jardineria són, segons el manual, EPI de categoria:",
+   "o": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "a": 1,
+   "e": "La categoria I protegeix de riscos mínims: agressions mecàniques superficials (guants de jardineria), radiació solar (ulleres de sol)...",
+   "p": "4"
+  },
+  {
+   "id": "t20-g005",
+   "tema": 20,
+   "of": null,
+   "q": "La protecció auditiva, el calçat de seguretat o les jaquetes d’alta visibilitat són EPI de categoria:",
+   "o": [
+    "II",
+    "I",
+    "III",
+    "I o III segons el fabricant"
+   ],
+   "a": 0,
+   "e": "La categoria II inclou riscos que no són ni mínims ni mortals: protecció auditiva, calçat de seguretat o jaquetes d'alta visibilitat.",
+   "p": "4"
+  },
+  {
+   "id": "t20-g006",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, l’exposició a temperatures extremes que justifica un EPI de categoria III és la superior a:",
+   "o": [
+    "60 °C o inferior a –20 °C",
+    "200 °C o inferior a –100 °C",
+    "100 °C o inferior a –50 °C",
+    "80 °C o inferior a –30 °C"
+   ],
+   "a": 2,
+   "e": "La categoria III inclou l'exposició a temperatures extremes, superiors a 100 °C o inferiors a –50 °C.",
+   "p": "4"
+  },
+  {
+   "id": "t20-g007",
+   "tema": 20,
+   "of": null,
+   "q": "Quin dels següents EPI NO és de categoria III segons els exemples del manual?",
+   "o": [
+    "Guants dielèctrics",
+    "Folre polar",
+    "Arnès anticaigudes",
+    "Equip de respiració autònoma"
+   ],
+   "a": 1,
+   "e": "El folre polar és un exemple de categoria I (agents atmosfèrics moderats). Guants dielèctrics, arnesos i ERA són de categoria III.",
+   "p": "4"
+  },
+  {
+   "id": "t20-g008",
+   "tema": 20,
+   "of": null,
+   "q": "Respecte als pictogrames dels EPI, el manual indica que:",
+   "o": [
+    "Substitueixen la categoria de l'EPI i defineixen per si sols la gravetat del risc",
+    "Només apareixen en EPI de categoria I",
+    "Indiquen la data de caducitat de l'equip",
+    "Especifiquen la funció concreta de protecció i complementen la categoria"
+   ],
+   "a": 3,
+   "e": "La categoria defineix el nivell de gravetat del risc i el pictograma especifica la funció concreta (tèrmica, química, impactes, elèctrica...).",
+   "p": "4-5"
+  },
+  {
+   "id": "t20-g009",
+   "tema": 20,
+   "of": null,
+   "q": "Quina és la norma de referència per al vestuari de protecció per a l’extinció d’incendis urbans i industrials?",
+   "o": [
+    "EN 469",
+    "EN 443",
+    "EN 659",
+    "EN 15090"
+   ],
+   "a": 0,
+   "e": "L'EN 469 és la norma de referència del vestuari per a l'extinció d'incendis urbans i industrials, amb estructura multicapa.",
+   "p": "5"
+  },
+  {
+   "id": "t20-g010",
+   "tema": 20,
+   "of": null,
+   "q": "Segons la norma EN 469, l’estructura multicapa del vestit d’intervenció comprèn:",
+   "o": [
+    "Capa exterior, capa reflectant aluminitzada, barrera química i folre interior",
+    "Capa exterior, barrera impermeable, barrera tèrmica i folre interior",
+    "Una sola capa de teixit ignífug tipus Nomex",
+    "Capa exterior aluminitzada i barrera química"
+   ],
+   "a": 1,
+   "e": "L'EN 469 defineix el concepte de multicapa: capa exterior, barrera impermeable, barrera tèrmica i folre interior.",
+   "p": "5"
+  },
+  {
+   "id": "t20-g011",
+   "tema": 20,
+   "of": null,
+   "q": "D’acord amb la Guia corregida, quina és la norma del vestuari de protecció per a incendis forestals?",
+   "o": [
+    "EN 15614",
+    "EN 469",
+    "EN ISO 15384",
+    "EN 16471"
+   ],
+   "a": 2,
+   "e": "Les correccions de la Guia substitueixen EN 15614 per EN ISO 15384 com a norma del vestuari per a incendis forestals.",
+   "p": "5-6"
+  },
+  {
+   "id": "t20-g012",
+   "tema": 20,
+   "of": null,
+   "q": "El vestit forestal regulat per la norma de vestuari per a incendis forestals té normalment:",
+   "o": [
+    "Tres capes amb barrera tèrmica i impermeable",
+    "Dues capes amb membrana aluminitzada",
+    "Una capa exterior impermeable i un folre interior de neoprè que fa de barrera tèrmica",
+    "Una sola capa de teixit ignífug, molt més lleuger que el vestit estructural"
+   ],
+   "a": 3,
+   "e": "És normalment d'una sola capa de teixit ignífug (Nomex o equivalent), molt més lleuger que el vestit estructural.",
+   "p": "6"
+  },
+  {
+   "id": "t20-g013",
+   "tema": 20,
+   "of": null,
+   "q": "Quina norma estableix els requisits dels cascos de bombers per a incendis estructurals?",
+   "o": [
+    "EN 443",
+    "EN 16471",
+    "EN 16473",
+    "EN 659"
+   ],
+   "a": 0,
+   "e": "L'EN 443 defineix els requisits del casc d'intervenció pesant (incendis estructurals); l'EN 16471 és per a forestals i l'EN 16473 per a rescat tècnic.",
+   "p": "6"
+  },
+  {
+   "id": "t20-g014",
+   "tema": 20,
+   "of": null,
+   "q": "La norma EN 16473 s’aplica al:",
+   "o": [
+    "Casc pesant per a incendis estructurals amb pantalla facial i clatellera",
+    "Casc lleuger quan s'utilitza en rescats i assistències tècniques",
+    "Calçat de protecció per a bombers",
+    "Guants de protecció per a bombers"
+   ],
+   "a": 1,
+   "e": "L'EN 16473 (cascos per a rescat tècnic) aplica al casc lleuger en rescats i assistències tècniques.",
+   "p": "6"
+  },
+  {
+   "id": "t20-g015",
+   "tema": 20,
+   "of": null,
+   "q": "Quina norma regula el calçat de protecció per a bombers?",
+   "o": [
+    "EN 659",
+    "EN 443",
+    "EN 15090",
+    "EN 469"
+   ],
+   "a": 2,
+   "e": "L'EN 15090 regula les botes de bombers segons el tipus de risc; l'EN 659 és per als guants.",
+   "p": "6"
+  },
+  {
+   "id": "t20-g016",
+   "tema": 20,
+   "of": null,
+   "q": "La norma EN 659 defineix els requisits mínims de:",
+   "o": [
+    "Els cascos per a incendis forestals",
+    "El calçat de protecció per a bombers",
+    "El vestuari per a l'extinció d'incendis",
+    "Els guants de protecció per a bombers"
+   ],
+   "a": 3,
+   "e": "L'EN 659 defineix els requisits mínims dels guants de protecció per a bombers contra flama, calor, tall i perforació.",
+   "p": "6"
+  },
+  {
+   "id": "t20-g017",
+   "tema": 20,
+   "of": null,
+   "q": "Quina característica correspon al casc d’intervenció pesant (estructural)?",
+   "o": [
+    "Construcció ventilada de poliamida reforçada amb fibra de vidre",
+    "Pantalla facial ampla i clatellera ignífuga, i compatibilitat amb ERA",
+    "Visera clara i preparació per a frontals de llum com a únic ús",
+    "Disseny obert per a ús prolongat en treballs a l'exterior"
+   ],
+   "a": 1,
+   "e": "El casc pesant incorpora pantalla facial ampla i clatellera ignífuga, és compatible amb ERA i més pesat que el lleuger.",
+   "p": "7"
+  },
+  {
+   "id": "t20-g018",
+   "tema": 20,
+   "of": null,
+   "q": "El casc lleuger (forestal i tècnic) és fabricat, segons el manual, amb:",
+   "o": [
+    "Alumini amb recobriment ignífug de Nomex i pantalla facial integrada",
+    "Policarbonat amb clatellera aluminitzada",
+    "Fibra de carboni amb barrera tèrmica",
+    "Termoplàstics de poliamida reforçada amb fibra de vidre"
+   ],
+   "a": 3,
+   "e": "El casc lleuger és lleuger i ventilat, de termoplàstics de poliamida reforçada amb fibra de vidre.",
+   "p": "7"
+  },
+  {
+   "id": "t20-g019",
+   "tema": 20,
+   "of": null,
+   "q": "El vestit d’intervenció pesant consisteix en:",
+   "o": [
+    "Jaqueta i pantaló d'una capa, EPI de categoria II",
+    "Granota d'una peça de neoprè, EPI de categoria II",
+    "Jaquetó i sobrepantaló de 3 capes, EPI de categoria III",
+    "Jaquetó i sobrepantaló de 2 capes, EPI de categoria I"
+   ],
+   "a": 2,
+   "e": "El vestit pesant és un conjunt jaquetó + sobrepantaló de 3 capes amb barreres tèrmica i impermeable, EPI categoria III.",
+   "p": "7"
+  },
+  {
+   "id": "t20-g020",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, el vestit d’intervenció lleuger és un EPI de categoria:",
+   "o": [
+    "II",
+    "I",
+    "III",
+    "III només si és de PBI"
+   ],
+   "a": 0,
+   "e": "El vestit d'intervenció lleuger (teixit ignífug lleuger: PBI, Nomex...) és EPI de categoria II.",
+   "p": "8"
+  },
+  {
+   "id": "t20-g021",
+   "tema": 20,
+   "of": null,
+   "q": "Els guants d’intervenció pesants són de:",
+   "o": [
+    "Teixit ignífug lleuger, categoria II, amb reforç de cuir al palmell",
+    "Nitril d'un sol ús, categoria I",
+    "Neoprè, categoria II",
+    "Cuir, categoria III, amb fibra de membrana d'aramida i Kevlar"
+   ],
+   "a": 3,
+   "e": "El guant pesant és de cuir categoria III, amb fibra de membrana d'aramida i Kevlar. El guant de vegetació és de teixit ignífug, categoria II.",
+   "p": "8"
+  },
+  {
+   "id": "t20-g022",
+   "tema": 20,
+   "of": null,
+   "q": "Quin manteniment indica el manual per als guants d’intervenció pesants?",
+   "o": [
+    "Rentat a màquina a 60 °C després de cada servei i assecat a l'assecadora",
+    "Neteja amb drap humit, assecat complet i no rentar a màquina",
+    "Immersió en dissolvent i assecat al sol",
+    "Rentat a màquina amb programa delicat"
+   ],
+   "a": 1,
+   "e": "Manteniment del guant pesant: neteja regular amb drap humit, assecat complet, no s'ha de rentar a màquina.",
+   "p": "8"
+  },
+  {
+   "id": "t20-g023",
+   "tema": 20,
+   "of": null,
+   "q": "A les botes d’intervenció de cuir, el pictograma «P» indica:",
+   "o": [
+    "Plantilla anti-perforació",
+    "Protecció tèrmica elevada",
+    "Propietat antiestàtica",
+    "Resistència al foc"
+   ],
+   "a": 0,
+   "e": "Pictogrames de les botes: «F» resistència al foc, «P» plantilla anti-perforació, «A» propietat antiestàtica.",
+   "p": "9"
+  },
+  {
+   "id": "t20-g024",
+   "tema": 20,
+   "of": null,
+   "q": "A les botes d’intervenció de cuir, el pictograma «A» indica:",
+   "o": [
+    "Resistència a l'abrasió",
+    "Aïllament elèctric",
+    "Propietat antiestàtica",
+    "Antilliscant"
+   ],
+   "a": 2,
+   "e": "El pictograma «A» indica propietat antiestàtica.",
+   "p": "9"
+  },
+  {
+   "id": "t20-g025",
+   "tema": 20,
+   "of": null,
+   "q": "Quina afirmació sobre les botes forestals és correcta segons el manual?",
+   "o": [
+    "No ofereixen cap protecció davant brases ni calor radiant, perquè són de teixit lleuger",
+    "Són més rígides i pesants que les estructurals",
+    "Estan fabricades exclusivament amb cautxú",
+    "Poden portar puntera i plantilla anti-perforació, però de menor robustesa"
+   ],
+   "a": 3,
+   "e": "Les botes forestals són més lleugeres i flexibles, i poden portar puntera i plantilla anti-perforació però de menor robustesa per afavorir el confort.",
+   "p": "9"
+  },
+  {
+   "id": "t20-g026",
+   "tema": 20,
+   "of": null,
+   "q": "Quins són els tres tipus principals d’EPI al Cos de Bombers de la Generalitat?",
+   "o": [
+    "Bàsic, intermedi i avançat",
+    "Forestal, estructural i químic",
+    "Lleuger, pesant i aquàtic",
+    "Categoria I, II i III"
+   ],
+   "a": 2,
+   "e": "Al Cos de Bombers es distingeixen tres tipus principals d'EPI: lleuger, pesant i aquàtic.",
+   "p": "10"
+  },
+  {
+   "id": "t20-g027",
+   "tema": 20,
+   "of": null,
+   "q": "D’acord amb la Guia corregida, l’EPI lleuger està dissenyat per a intervencions com ara:",
+   "o": [
+    "Incendis estructurals, industrials, en interiors d'edificis i en espais confinats",
+    "Incendis forestals, assistències tècniques o rescats en entorns urbans",
+    "Rescats en rius, llacs i zones marítimes",
+    "Fuites químiques amb atmosferes tòxiques"
+   ],
+   "a": 1,
+   "e": "Segons la correcció, l'EPI lleuger és per a incendis forestals, assistències tècniques o rescats en entorns urbans (s'ha suprimit «accidents de trànsit»).",
+   "p": "10"
+  },
+  {
+   "id": "t20-g028",
+   "tema": 20,
+   "of": null,
+   "q": "Quin casc forma part dels elements obligatoris de l’EPI lleuger?",
+   "o": [
+    "Casc d'intervenció lleuger (F2)",
+    "Casc d'intervenció pesant (F1)",
+    "Casc de rescat aquàtic",
+    "Casc integral amb ERA"
+   ],
+   "a": 0,
+   "e": "Entre els elements obligatoris de l'EPI lleuger hi ha el casc d'intervenció lleuger (F2); el pesant (F1) és propi de l'EPI pesant.",
+   "p": "10"
+  },
+  {
+   "id": "t20-g029",
+   "tema": 20,
+   "of": null,
+   "q": "Quins són els elements obligatoris de l’EPI aquàtic segons el manual?",
+   "o": [
+    "Vestit sec, armilla salvavides i casc lleuger",
+    "Vestit de neoprè, escarpins de neoprè i guants de neoprè",
+    "Vestit de neoprè, aletes i ulleres",
+    "Vestit lleuger, botes forestals i armilla"
+   ],
+   "a": 1,
+   "e": "L'EPI aquàtic té com a elements obligatoris vestit de neoprè, escarpins de neoprè i guants de neoprè.",
+   "p": "11"
+  },
+  {
+   "id": "t20-g030",
+   "tema": 20,
+   "of": null,
+   "q": "L’EPI aquàtic està pensat per protegir davant de:",
+   "o": [
+    "Riscos d'ofegament, hipotèrmia i cops pel moviment de l'aigua",
+    "Riscos tèrmics intensos i caiguda de materials durant els rescats en riuades",
+    "Riscos químics per contacte cutani",
+    "Riscos elèctrics en zones inundades"
+   ],
+   "a": 0,
+   "e": "L'EPI aquàtic protegeix davant riscos d'ofegament, hipotèrmia i cops derivats del moviment de l'aigua o obstacles submergits.",
+   "p": "11"
+  },
+  {
+   "id": "t20-g031",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, la permeabilitat dels vestits de protecció química s’estableix en base a:",
+   "o": [
+    "La temperatura del producte, la seva toxicitat i el temps d'exposició del bomber",
+    "El temps d'exposició i la concentració",
+    "El número ONU i el número de perill",
+    "L'estat d'agregació del producte i la forma en què s'aplica"
+   ],
+   "a": 3,
+   "e": "La permeabilitat s'estableix en base a 2 factors: estat d'agregació (sòlid, líquid, gas) i forma d'aplicació (esquitx, esprai, a pressió).",
+   "p": "13"
+  },
+  {
+   "id": "t20-g032",
+   "tema": 20,
+   "of": null,
+   "q": "Quin tipus de vestit de protecció química és hermètic a gasos o vapors i reutilitzable?",
+   "o": [
+    "Tipus 3",
+    "Tipus 4",
+    "Tipus 1",
+    "Tipus 5"
+   ],
+   "a": 2,
+   "e": "El tipus 1 és hermètic a gasos o vapors i reutilitzable; el tipus 2 té aspecte similar però amb punts penetrables.",
+   "p": "14"
+  },
+  {
+   "id": "t20-g033",
+   "tema": 20,
+   "of": null,
+   "q": "Un vestit de protecció química hermètic a líquids aplicats a pressió i no reutilitzable és de tipus:",
+   "o": [
+    "2",
+    "4",
+    "6",
+    "3"
+   ],
+   "a": 3,
+   "e": "Tipus 3: hermètic a líquids aplicats a pressió; tipus 4: líquids en esprai; tipus 6: líquids en esquitxades.",
+   "p": "14"
+  },
+  {
+   "id": "t20-g034",
+   "tema": 20,
+   "of": null,
+   "q": "El vestit de protecció química de tipus 5 és hermètic a:",
+   "o": [
+    "Líquids en forma d'esprai",
+    "Sòlids pulverulents",
+    "Gasos i vapors",
+    "Líquids en forma d'esquitxades"
+   ],
+   "a": 1,
+   "e": "El tipus 5 és hermètic a sòlids pulverulents i no reutilitzable.",
+   "p": "14"
+  },
+  {
+   "id": "t20-g035",
+   "tema": 20,
+   "of": null,
+   "q": "Quin tipus de mascareta autofiltrant apareix als complements per a risc biològic?",
+   "o": [
+    "FFP3",
+    "FFP1",
+    "FFP2",
+    "Màscara amb filtre ABEK"
+   ],
+   "a": 0,
+   "e": "Els complements de risc biològic inclouen guants de nitril, ulleres i mascareta autofiltrant FFP3.",
+   "p": "14"
+  },
+  {
+   "id": "t20-g036",
+   "tema": 20,
+   "of": null,
+   "q": "Entre els complements per a risc elèctric, el manual destaca:",
+   "o": [
+    "Guants de cuir de categoria III, casc F1 i botes estructurals amb plantilla anti-perforació",
+    "Vestit de protecció química de tipus 1",
+    "Guants dielèctrics i botes, catifes aïllants i eines amb aïllament homologat",
+    "Roba d'alta visibilitat i protecció auditiva"
+   ],
+   "a": 2,
+   "e": "Per a risc elèctric destaquen els guants dielèctrics i botes, catifes aïllants i eines amb aïllament homologat.",
+   "p": "15"
+  },
+  {
+   "id": "t20-g037",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, l’ús de l’ERA és obligatori en moltes intervencions, especialment en:",
+   "o": [
+    "Rescats aquàtics i assistències tècniques",
+    "Incendis forestals en espais oberts",
+    "Incendis, fuites químiques, atmosferes explosives o espais confinats",
+    "Qualsevol servei amb vehicle prioritari"
+   ],
+   "a": 2,
+   "e": "En incendis, fuites de productes químics, atmosferes explosives o espais confinats l'ús de l'ERA és obligatori.",
+   "p": "17"
+  },
+  {
+   "id": "t20-g038",
+   "tema": 20,
+   "of": null,
+   "q": "L’ampolla d’aire comprimit de l’ERA conté aire respirable habitualment a:",
+   "o": [
+    "300 bars",
+    "200 bars",
+    "170 bars",
+    "450 bars"
+   ],
+   "a": 0,
+   "e": "L'ampolla conté aire respirable a alta pressió, habitualment 300 bars, i és de compost lleuger (composite).",
+   "p": "18"
+  },
+  {
+   "id": "t20-g039",
+   "tema": 20,
+   "of": null,
+   "q": "Quin component de l’ERA converteix l’alta pressió de l’ampolla en una pressió de treball segura (baixa pressió)?",
+   "o": [
+    "El regulador de pressió",
+    "El reductor de pressió (manoreductor)",
+    "El manòmetre",
+    "La vàlvula de l'ampolla"
+   ],
+   "a": 1,
+   "e": "El reductor de pressió converteix l'alta pressió de l'ampolla en baixa pressió i inclou vàlvules de seguretat. El regulador subministra aire a demanda a la màscara.",
+   "p": "18"
+  },
+  {
+   "id": "t20-g040",
+   "tema": 20,
+   "of": null,
+   "q": "El regulador de pressió de l’ERA és el mecanisme que:",
+   "o": [
+    "Mostra la pressió restant de l'ampolla",
+    "Converteix l'alta pressió de l'ampolla en baixa pressió i inclou les vàlvules de seguretat",
+    "Detecta la manca de moviment del bomber",
+    "Subministra aire a demanda quan el bomber inspira i va connectat a la màscara"
+   ],
+   "a": 3,
+   "e": "El regulador de pressió subministra aire a demanda quan el bomber inspira i està connectat directament a la màscara.",
+   "p": "18"
+  },
+  {
+   "id": "t20-g041",
+   "tema": 20,
+   "of": null,
+   "q": "A quina pressió emet l’ERA el primer avís «bip-bip» que indica l’arribada a la meitat del temps de treball?",
+   "o": [
+    "110 bars",
+    "200 bars",
+    "150 bars",
+    "170 bars"
+   ],
+   "a": 3,
+   "e": "Avisos: 170 bars meitat del temps de treball; 110 bars iniciar la sortida; 60 bars reserva amb so continu.",
+   "p": "19"
+  },
+  {
+   "id": "t20-g042",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, l’avís de l’ERA a 110 bars indica que cal:",
+   "o": [
+    "Arribar a la meitat del temps de treball",
+    "Entrar en reserva d'aire",
+    "Iniciar la sortida de la zona calenta",
+    "Canviar immediatament l'ampolla"
+   ],
+   "a": 2,
+   "e": "A 110 bars el doble «bip-bip» indica iniciar la sortida de la zona calenta.",
+   "p": "19"
+  },
+  {
+   "id": "t20-g043",
+   "tema": 20,
+   "of": null,
+   "q": "L’alarma de reserva d’aire de l’ERA, amb so continu, s’activa a:",
+   "o": [
+    "60 bars, aproximadament el 25% de la capacitat",
+    "110 bars, aproximadament el 35% de la capacitat",
+    "30 bars, aproximadament el 10% de la capacitat",
+    "75 bars, aproximadament el 25% de la capacitat"
+   ],
+   "a": 0,
+   "e": "L'alarma de baixa pressió s'activa al voltant del 25% de la capacitat (60 bars en ampolles de 300 bars) amb so continu fins als 0 bars.",
+   "p": "19"
+  },
+  {
+   "id": "t20-g044",
+   "tema": 20,
+   "of": null,
+   "q": "L’alarma d’immobilitat («home mort») s’activa quan el dispositiu de control no detecta moviment de l’usuari durant:",
+   "o": [
+    "10 segons",
+    "30 segons",
+    "60 segons",
+    "20 segons"
+   ],
+   "a": 1,
+   "e": "S'activa després de 30\" sense moviment; si en els 10\" següents no hi ha moviment, l'alarma queda fixada i només es desactiva manualment.",
+   "p": "20"
+  },
+  {
+   "id": "t20-g045",
+   "tema": 20,
+   "of": null,
+   "q": "Un cop activada l’alarma d’immobilitat, si en els 10 segons següents no es detecta moviment:",
+   "o": [
+    "L'alarma s'atura automàticament per estalviar bateria fins que torni a detectar immobilitat",
+    "Es tanca l'aixeta de l'ampolla per seguretat",
+    "L'alarma queda fixada i només es pot desactivar manualment des del dispositiu",
+    "S'envia un avís automàtic al 112 per eCall"
+   ],
+   "a": 2,
+   "e": "Si en els 10\" següents no detecta moviment, l'alarma queda fixada i només es pot desactivar manualment des dels botons del dispositiu de control electrònic.",
+   "p": "20"
+  },
+  {
+   "id": "t20-g046",
+   "tema": 20,
+   "of": null,
+   "q": "En el procediment bàsic per determinar el consum personal d’aire, el consum (l/min) es calcula com:",
+   "o": [
+    "Pressió inicial × capacitat de l'ampolla / temps",
+    "(Pressió inicial + pressió final) × temps / capacitat",
+    "Capacitat de l'ampolla / (pressió final × temps)",
+    "(Pressió inicial − pressió final) × capacitat de l'ampolla / temps"
+   ],
+   "a": 3,
+   "e": "Consum (l/min) = (Pressió inicial − Pressió final) × Capacitat ampolla (l) / Temps (min).",
+   "p": "21"
+  },
+  {
+   "id": "t20-g047",
+   "tema": 20,
+   "of": null,
+   "q": "Quina és la capacitat total d’aire d’una ampolla de 6,8 litres carregada a 300 bars?",
+   "o": [
+    "2.040 litres",
+    "1.530 litres",
+    "2.400 litres",
+    "1.800 litres"
+   ],
+   "a": 0,
+   "e": "La capacitat total es calcula multiplicant pressió per capacitat volumètrica: 6,8 l × 300 bars = 2.040 l.",
+   "p": "21"
+  },
+  {
+   "id": "t20-g048",
+   "tema": 20,
+   "of": null,
+   "q": "Segons l’exemple del manual, amb una ampolla de 6,8 l a 300 bars, una reserva del 25% i un consum de 50 l/min, l’autonomia és d’uns:",
+   "o": [
+    "40,8 minuts",
+    "30,6 minuts",
+    "25,5 minuts",
+    "36,0 minuts"
+   ],
+   "a": 1,
+   "e": "2.040 l − 510 l de reserva = 1.530 l per al treball; 1.530 / 50 = 30,6 minuts.",
+   "p": "21"
+  },
+  {
+   "id": "t20-g049",
+   "tema": 20,
+   "of": null,
+   "q": "L’autonomia operativa de l’ERA es calcula dividint:",
+   "o": [
+    "L'aire disponible per al treball entre el consum personal",
+    "La capacitat total de l'ampolla entre la pressió de càrrega",
+    "La reserva d'aire entre el temps de recorregut",
+    "El consum personal entre l'aire de reserva"
+   ],
+   "a": 0,
+   "e": "Autonomia (min) = Aire disponible per al treball (l) / Consum personal (l/min).",
+   "p": "21"
+  },
+  {
+   "id": "t20-g050",
+   "tema": 20,
+   "of": null,
+   "q": "La caputxa de rescat és un element de protecció respiratòria que:",
+   "o": [
+    "Té ampolla pròpia i permet un ús operatiu prolongat",
+    "Proporciona aire a una víctima connectant-se a l'ERA d'un bomber",
+    "Filtra l'aire ambient amb un filtre FFP3",
+    "Substitueix la màscara facial del bomber"
+   ],
+   "a": 1,
+   "e": "La caputxa de rescat proporciona aire segur a través de la connexió a l'ERA d'un bomber; no està pensada per a ús prolongat.",
+   "p": "22"
+  },
+  {
+   "id": "t20-g051",
+   "tema": 20,
+   "of": null,
+   "q": "Quina conseqüència operativa té l’ús de la caputxa de rescat per al bomber?",
+   "o": [
+    "Augmenta l'autonomia perquè la víctima aporta aire",
+    "No afecta l'autonomia del bomber, perquè la caputxa disposa de subministrament d'aire propi",
+    "Es redueix el temps disponible, perquè l'aire es comparteix amb la víctima",
+    "Obliga a desactivar l'alarma de reserva"
+   ],
+   "a": 2,
+   "e": "El subministrament es comparteix amb la víctima, de manera que el temps disponible es redueix i cal planificar amb rigor l'entrada i la sortida.",
+   "p": "22"
+  },
+  {
+   "id": "t20-g052",
+   "tema": 20,
+   "of": null,
+   "q": "Segons els principis bàsics de la revisió diària dels EPI, la supervisió correspon:",
+   "o": [
+    "Exclusivament a cada bomber, sense cap supervisió per part dels comandaments del parc",
+    "Al cap de sortida de cada vehicle",
+    "Al servei de manteniment extern",
+    "Al cap de torn, tot i que cada bomber és responsable del seu equip"
+   ],
+   "a": 3,
+   "e": "Responsabilitat compartida: la supervisió correspon al cap de torn, però cada bomber és responsable de l'equip que utilitza i de comunicar incidències.",
+   "p": "23"
+  },
+  {
+   "id": "t20-g053",
+   "tema": 20,
+   "of": null,
+   "q": "Les proves funcionals, com a criteri de manteniment dels EPI, s’apliquen a:",
+   "o": [
+    "Equips passius com guants, botes i jaquetes",
+    "Equips actius com ERA, detectors, emissores o llanternes",
+    "Només als vestits de protecció química",
+    "Només als cascos i les pantalles facials"
+   ],
+   "a": 1,
+   "e": "En equips actius (ERA, detectors, emissores, llanternes) cal comprovar funcionament, bateries i absència de fuites.",
+   "p": "23"
+  },
+  {
+   "id": "t20-g054",
+   "tema": 20,
+   "of": null,
+   "q": "Segons el manual, els contaminants que impregnen els EPI després d’una intervenció:",
+   "o": [
+    "Desapareixen sempre en poques hores per evaporació, si l'equip s'aireja bé",
+    "Només són presents si hi ha sutge visible",
+    "Poden ser invisibles i mantenir-se actius durant dies o setmanes",
+    "Només afecten els equips de protecció respiratòria"
+   ],
+   "a": 2,
+   "e": "Els EPI poden quedar impregnats de contaminants invisibles a simple vista que es poden mantenir actius durant dies o setmanes.",
+   "p": "24"
+  },
+  {
+   "id": "t20-g055",
+   "tema": 20,
+   "of": null,
+   "q": "El tipus de gestió de contaminants d’un equip després d’una intervenció es determina per:",
+   "o": [
+    "Només per l'estat aparent de l'equip",
+    "Només per la durada de la intervenció",
+    "El criteri del fabricant exclusivament",
+    "Indicadors sensorials (estat aparent) i indicadors tècnics (perfil toxicològic i escenari)"
+   ],
+   "a": 3,
+   "e": "La gestió depèn de l'estat aparent (indicadors sensorials) i del perfil toxicològic i l'escenari d'exposició (indicadors tècnics).",
+   "p": "26"
+  },
+  {
+   "id": "t20-g056",
+   "tema": 20,
+   "of": null,
+   "q": "Si la inspecció in situ conclou que l’equip requereix gestió al parc o gestió avançada, cal:",
+   "o": [
+    "Encapsular-lo i transportar-lo separat i de manera segura",
+    "Rentar-lo immediatament amb aigua a pressió al lloc",
+    "Seguir-lo utilitzant fins a final de torn",
+    "Deixar-lo assecar a l'interior de la cabina"
+   ],
+   "a": 0,
+   "e": "Si requereix gestió al parc o avançada, caldrà encapsular i transportar l'equip com més separat millor i de manera segura.",
+   "p": "26"
+  },
+  {
+   "id": "t20-g057",
+   "tema": 20,
+   "of": null,
+   "q": "La gestió dels equips al parc s’ha de fer:",
+   "o": [
+    "A la zona neta del parc, al costat dels vestidors",
+    "En un lloc adequat de la zona bruta del parc",
+    "A la cotxera, dins el vehicle",
+    "Al domicili de cada bomber"
+   ],
+   "a": 1,
+   "e": "La gestió a parc s'ha de fer en un lloc adequat de la zona bruta del parc o en instal·lacions amb mitjans adequats.",
+   "p": "26"
+  },
+  {
+   "id": "t20-g058",
+   "tema": 20,
+   "of": null,
+   "q": "Quin dels següents NO és un dels quatre factors que poden motivar una gestió avançada o especialitzada?",
+   "o": [
+    "L'estat de l'equip segons la inspecció bàsica o assistida",
+    "La manca de mitjans necessaris",
+    "L'antiguitat del bomber que ha utilitzat l'equip",
+    "Les instruccions del fabricant"
+   ],
+   "a": 2,
+   "e": "Els quatre factors són: estat de l'equip, manca de mitjans, instruccions del fabricant i riscos de la manipulació durant el manteniment.",
+   "p": "26"
+  }
+ ]
+}
