@@ -94,6 +94,7 @@ main{max-width:760px;margin:auto;padding:20px max(4vw,14px) 120px}
 @media(max-width:520px){.score{grid-template-columns:1fr;justify-items:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){.track i{transition:none}}
 </style>
+<script src="https://accounts.google.com/gsi/client" async></script>
 </head>
 <body>
 <header>
@@ -126,9 +127,10 @@ async function loadData(){
 
 /* ---------- ESTAT I DESAT ---------- */
 const KEY="bombers_test_v1";
-let store={errors:{}};
+let store={errors:{},gone:{}};
 try{const s=localStorage.getItem(KEY);if(s)store=Object.assign(store,JSON.parse(s))}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}};
+if(!store.gone)store.gone={};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}if(sync.linked){clearTimeout(pushT);pushT=setTimeout(()=>{if(tokenOk())syncNow()},1500)}};
 const DAY=864e5;
 const today0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -136,14 +138,89 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const L="ABCD";
 
 /* Repàs d'errors: nivell 0 = pendent ara; 1 = toca l'endemà; 2 = toca al cap de 4 dies; encert al nivell 2 = surt */
-function markWrong(id){store.errors[id]={lvl:0,due:Date.now()};save()}
+function markWrong(id){store.errors[id]={lvl:0,due:Date.now(),t:Date.now()};delete store.gone[id];save()}
 function markRightInReview(id){
-  const e=store.errors[id];if(!e)return null;
-  if(e.lvl===0){e.lvl=1;e.due=today0()+DAY}
-  else if(e.lvl===1){e.lvl=2;e.due=today0()+4*DAY}
-  else{delete store.errors[id];save();return "fora"}
+  const e=store.errors[id];if(!e)return null;const now=Date.now();
+  if(e.lvl===0){e.lvl=1;e.due=today0()+DAY;e.t=now}
+  else if(e.lvl===1){e.lvl=2;e.due=today0()+4*DAY;e.t=now}
+  else{delete store.errors[id];store.gone[id]=now;save();return "fora"}
   save();return e.lvl;
 }
+
+/* ---------- SINCRONITZACIÓ AMB GOOGLE DRIVE (carpeta oculta appDataFolder) ---------- */
+const CLIENT_ID="351666353815-u6rpkdh4glnajjkt2bhn58joq76dkcs1.apps.googleusercontent.com";
+const SCOPE="https://www.googleapis.com/auth/drive.appdata";
+const SK="bombers_sync_v1",FNAME="progres.json",DRV="https://www.googleapis.com/drive/v3/files",UPL="https://www.googleapis.com/upload/drive/v3/files";
+let sync={linked:false,last:0};
+try{const s=localStorage.getItem(SK);if(s)sync=Object.assign(sync,JSON.parse(s))}catch(e){}
+let tok=null,tokExp=0,tokenClient=null,fileId=null,busy=false,pushT=null,syncMsg=sync.linked?"Toca «Sincronitzar ara» o comença un test per sincronitzar.":"";
+const saveSync=()=>{try{localStorage.setItem(SK,JSON.stringify(sync))}catch(e){}};
+const tokenOk=()=>!!tok&&Date.now()<tokExp-60000;
+function merge(a,b){
+  const out={errors:{},gone:{}},ids=new Set();
+  for(const x of [a,b])for(const k of ["errors","gone"])Object.keys(x[k]||{}).forEach(i=>ids.add(i));
+  for(const id of ids){let bt=-1,best=null,kind=null;
+    for(const x of [a,b]){const e=(x.errors||{})[id];if(e&&(e.t||0)>bt){bt=e.t||0;best=e;kind="e"}
+      const g=(x.gone||{})[id];if(g!=null&&g>bt){bt=g;best=g;kind="g"}}
+    if(kind==="e")out.errors[id]=best;else if(kind==="g")out.gone[id]=best;}
+  return out;
+}
+function getToken(prompt){return new Promise((res,rej)=>{
+  if(!(window.google&&google.accounts&&google.accounts.oauth2))return rej(new Error("gis"));
+  if(!tokenClient)tokenClient=google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPE,callback:()=>{}});
+  tokenClient.callback=r=>{if(r.error)return rej(r);tok=r.access_token;tokExp=Date.now()+(r.expires_in||3600)*1000;res()};
+  tokenClient.error_callback=e=>rej(e);
+  tokenClient.requestAccessToken({prompt});
+})}
+async function api(url,opt={}){
+  opt.headers=Object.assign({Authorization:"Bearer "+tok},opt.headers||{});
+  const r=await fetch(url,opt);
+  if(r.status===401){tok=null;throw new Error("401")}
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  return r;
+}
+async function findFile(){
+  if(fileId)return fileId;
+  const r=await api(DRV+"?spaces=appDataFolder&fields=files(id,name)&q="+encodeURIComponent("name='"+FNAME+"'"));
+  const j=await r.json();fileId=j.files&&j.files[0]?j.files[0].id:null;return fileId;
+}
+async function pull(){const id=await findFile();if(!id)return null;return (await api(DRV+"/"+id+"?alt=media")).json()}
+async function push(){
+  const body=JSON.stringify({errors:store.errors,gone:store.gone,t:Date.now()});
+  const id=await findFile();
+  if(id){await api(UPL+"/"+id+"?uploadType=media",{method:"PATCH",headers:{"Content-Type":"application/json"},body});return}
+  const b="b"+Math.random().toString(36).slice(2),meta=JSON.stringify({name:FNAME,parents:["appDataFolder"]});
+  const mp=`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${b}\r\nContent-Type: application/json\r\n\r\n${body}\r\n--${b}--`;
+  const r=await api(UPL+"?uploadType=multipart&fields=id",{method:"POST",headers:{"Content-Type":"multipart/related; boundary="+b},body:mp});
+  fileId=(await r.json()).id;
+}
+async function syncNow(){
+  if(busy||!tokenOk())return;busy=true;setSync("Sincronitzant…");
+  try{
+    const remote=await pull();
+    if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+    await push();sync.last=Date.now();saveSync();setSync("");
+    if(!run&&document.getElementById("tab-err").getAttribute("aria-selected")==="true")viewErrors();else{updBadge();refreshSyncCard()}
+  }catch(e){setSync(e&&e.message==="401"?"La sessió de Google ha caducat: toca «Sincronitzar ara».":"No s'ha pogut sincronitzar. Ho tornarem a provar.")}
+  finally{busy=false}
+}
+function connect(){
+  getToken(sync.linked?"":"consent").then(()=>{sync.linked=true;saveSync();return syncNow()})
+    .catch(()=>setSync("No s'ha pogut connectar amb Google. Torna-ho a provar d'aquí a una estona."));
+}
+function touchSync(){if(sync.linked&&!tokenOk()&&!busy)getToken("").then(syncNow).catch(()=>{})}
+function syncHtml(){
+  const st=!sync.linked
+    ?`<p style="margin:0 0 10px">Connecta't amb Google per tenir els mateixos errors al mòbil i a l'ordinador. Es guarden en una carpeta oculta del teu Drive que només fa servir aquesta aplicació.</p><button class="btn s" id="syncBtn">Connectar amb Google Drive</button>`
+    :`<p style="margin:0 0 10px">Connectat amb Google Drive. ${sync.last?"Última sincronització: "+esc(new Date(sync.last).toLocaleString("ca-ES",{dateStyle:"short",timeStyle:"short"})):"Encara no s'ha sincronitzat."}</p><div class="row"><button class="btn s" id="syncBtn">Sincronitzar ara</button><button class="pill" id="syncOff">Desconnectar</button></div>`;
+  return `<div class="card sec" id="syncCard"><h2 style="font-size:22px;margin-bottom:8px">Sincronització</h2>${st}<p class="hint" id="syncMsg" style="margin:8px 0 0">${esc(syncMsg)}</p></div>`;
+}
+function bindSync(){
+  const b=document.getElementById("syncBtn");if(b)b.onclick=()=>tokenOk()?syncNow():connect();
+  const o=document.getElementById("syncOff");if(o)o.onclick=()=>{try{if(tok)google.accounts.oauth2.revoke(tok,()=>{})}catch(e){}tok=null;fileId=null;sync={linked:false,last:0};saveSync();syncMsg="";refreshSyncCard()};
+}
+function refreshSyncCard(){const c=document.getElementById("syncCard");if(c){c.outerHTML=syncHtml();bindSync()}}
+function setSync(m){syncMsg=m;const e=document.getElementById("syncMsg");if(e)e.textContent=m}
 const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<=Date.now()).map(([id])=>id);
 function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
 
@@ -179,7 +256,8 @@ function viewSetup(){
       <span class="hint">de ${max} disponibles</span></div>
     <div class="row" style="margin-top:10px">${[5,10,20,40,70].map(v=>`<button class="pill" data-n="${v}" ${v>max?"disabled style='opacity:.4'":""}>${v}</button>`).join("")}</div>
     <p class="hint">L'examen oficial té 70 preguntes. Nota sobre 8; cada error resta 1/4 d'encert.</p>
-  </div>`;
+  </div>${syncHtml()}`;
+  bindSync();
   app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
   document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
   app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
@@ -187,7 +265,7 @@ function viewSetup(){
   const nq=document.getElementById("nq");
   nq.oninput=()=>{let v=parseInt(nq.value,10)||0;cfg.n=Math.max(0,Math.min(max,v));sb()};
   nq.onblur=()=>{nq.value=cfg.n};
-  const sb=()=>{barIn.innerHTML=`<button class="btn p" id="go" ${(!max||cfg.n<1)?"disabled":""}>Començar test (${cfg.n})</button>`;document.getElementById("go").onclick=()=>start(shuffle(pool()).slice(0,cfg.n).map(q=>q.id),"test")};
+  const sb=()=>{barIn.innerHTML=`<button class="btn p" id="go" ${(!max||cfg.n<1)?"disabled":""}>Començar test (${cfg.n})</button>`;document.getElementById("go").onclick=()=>touchSync()||start(shuffle(pool()).slice(0,cfg.n).map(q=>q.id),"test")};
   bar.hidden=false;sb();
 }
 
@@ -287,15 +365,16 @@ function viewErrors(){
   </div>
   ${filt}
   <div class="card">${ent.length?ent.map(([id,e])=>{const q=byId[id];return `<div class="err"><div class="steps" title="Pas ${e.lvl} de 3">${[0,1,2].map(k=>`<i class="${k<e.lvl?"f":""}"></i>`).join("")}</div>
-    <div><div class="tags">${tagHtml(q)}<span class="tag">${when(e)}</span></div><p style="margin:0">${esc(q.q)}</p></div></div>`}).join(""):`<div class="empty">Quan fallis o deixis en blanc una pregunta, apareixerà aquí.</div>`}</div>`;
+    <div><div class="tags">${tagHtml(q)}<span class="tag">${when(e)}</span></div><p style="margin:0">${esc(q.q)}</p></div></div>`}).join(""):`<div class="empty">Quan fallis o deixis en blanc una pregunta, apareixerà aquí.</div>`}</div>${syncHtml()}`;
+  bindSync();
   barIn.innerHTML=`<button class="btn p" id="rv" ${due.length?"":"disabled"}>Repassar pendents (${due.length})</button>`;
   bar.hidden=false;
-  document.getElementById("rv").onclick=()=>due.length&&start(shuffle(due),"errors");
+  document.getElementById("rv").onclick=()=>{touchSync();if(due.length)start(shuffle(due),"errors")};
   app.querySelectorAll("[data-et]").forEach(b=>b.onclick=()=>{errTema=b.dataset.et==="tots"?"tots":+b.dataset.et;viewErrors()});
 }
 
 document.getElementById("tab-new").onclick=()=>{if(!run||confirmLeave())viewSetup()};
-document.getElementById("tab-err").onclick=()=>{if(!run||confirmLeave())viewErrors()};
+document.getElementById("tab-err").onclick=()=>{touchSync();if(!run||confirmLeave())viewErrors()};
 let leaveArmed=false;
 function confirmLeave(){
   if(run.items.every(x=>x.state!==null)||leaveArmed){leaveArmed=false;return true}
