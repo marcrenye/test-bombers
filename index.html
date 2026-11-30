@@ -63,7 +63,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .btn.s{background:transparent;border:1.5px solid var(--line)}
 .bar{position:fixed;inset:auto 0 0 0;background:var(--card);border-top:1px solid var(--line);padding:12px max(4vw,14px) calc(12px + env(safe-area-inset-bottom))}
 .bar .in{max-width:760px;margin:auto;display:flex;gap:10px}
-.bar .btn{flex:1}
+.bar .btn{flex:1}.bar .btn.nav{flex:none;width:56px;padding:0;font-size:28px;line-height:1}.btn.s:disabled{opacity:.35;cursor:not-allowed}
 .prog{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .count{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:28px;white-space:nowrap}
 .count span{color:var(--mute);font-size:20px}
@@ -317,9 +317,16 @@ function viewQ(){
   </div>`;
   if(!done)app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{it.pick=+b.dataset.o;viewQ()});
   const last=run.i===N-1;
-  barIn.innerHTML=done
-    ?`<button class="btn p" id="nx">${last?"Veure resultat":"Següent"}</button>`
-    :`<button class="btn s" id="bl">En blanc</button><button class="btn p" id="va" ${it.pick===null?"disabled":""}>Validar</button>`;
+  const pv=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior" title="Pregunta anterior">‹</button>`;
+  barIn.innerHTML=pv+(done
+    ?`<button class="btn p" id="nx">${last?"Veure resultat":"Següent ›"}</button>`
+    :`<button class="btn s" id="bl">En blanc</button><button class="btn p" id="va" ${it.pick===null?"disabled":""}>Validar</button>`);
+  const cur=curIdx();
+  if(run.i<cur){const r=document.createElement("p");r.className="hint";r.style.margin="0 0 12px";
+    r.innerHTML=`Estàs revisant una pregunta ja validada. <button class="lnk" id="goCur" style="font-size:14px">Anar a la pregunta ${cur+1}</button>`;
+    app.querySelector(".prog").after(r);
+    document.getElementById("goCur").onclick=()=>{run.i=cur;viewQ();scrollTo(0,0)};}
+  document.getElementById("pv").onclick=()=>{if(run.i>0){run.i--;viewQ();scrollTo(0,0)}};
   bar.hidden=false;
   document.getElementById("fin").onclick=()=>{
     const box=document.getElementById("finBox"),n=run.items.filter(x=>x.state!==null).length;
@@ -335,6 +342,12 @@ function viewQ(){
     document.getElementById("bl").onclick=()=>{it.pick=null;validate("bl")};
   }
 }
+const curIdx=()=>{const k=run.items.findIndex(x=>x.state===null);return k<0?run.items.length-1:k};
+document.addEventListener("keydown",e=>{
+  if(!run||run.done||/INPUT|TEXTAREA/.test(e.target.tagName))return;
+  const b=document.getElementById(e.key==="ArrowLeft"?"pv":e.key==="ArrowRight"?"nx":"");
+  if(b&&!b.disabled){e.preventDefault();b.click()}
+});
 function validate(st){
   const it=run.items[run.i];it.state=st;
   store.hist.push([Date.now(),it.id,st==="ok"?1:st==="ko"?0:2,run.mode==="errors"?1:0]);
