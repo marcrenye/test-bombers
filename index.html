@@ -256,7 +256,15 @@ function setSync(m){syncMsg=m;refreshSyncCard()}
 const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<=Date.now()).map(([id])=>id);
 function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
 
-let cfg={temes:new Set(),tipus:"totes",n:20};
+let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves"};
+try{const v=localStorage.getItem("bombers_sel");if(v==="aleatori"||v==="noves")cfg.sel=v}catch(e){}
+/* Selecció: "noves" = primer les mai vistes, després les menys vistes; "aleatori" = totalment a l'atzar */
+function seenCount(){const c={};for(const h of store.hist)c[h[1]]=(c[h[1]]||0)+1;return c}
+function pickIds(P,n){
+  if(cfg.sel==="aleatori")return shuffle(P).slice(0,n).map(q=>q.id);
+  const c=seenCount();
+  return shuffle(P).sort((a,b)=>(c[a.id]||0)-(c[b.id]||0)).slice(0,n).map(q=>q.id);
+}
 let run=null,errTema="tots";
 const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
 
@@ -273,7 +281,7 @@ function setTab(t){
 function viewSetup(){
   run=null;setTab("new");updBadge();
   const temaCount=t=>BANC.filter(q=>q.tema==t&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of))).length;
-  const max=pool().length;if(cfg.n>max)cfg.n=max;if(cfg.n<1&&max)cfg.n=Math.min(10,max);
+  const max=pool().length;if(cfg.n>max)cfg.n=max;if(cfg.n<1&&max)cfg.n=Math.min(20,max);
   const all=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
   app.innerHTML=`
   <div class="sec"><h2>Temes</h2>
@@ -283,6 +291,12 @@ function viewSetup(){
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
     <div class="seg">${[["totes","Totes"],["oficials","Només oficials"],["generades","Només generades"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
+  </div>
+  <div class="sec"><h2>Selecció de preguntes</h2>
+    <div class="seg">${[["noves","Primer les no vistes"],["aleatori","Totalment aleatori"]].map(([k,l])=>`<button data-s="${k}" aria-pressed="${cfg.sel===k}">${l}</button>`).join("")}</div>
+    <p class="hint">${(()=>{const c=seenCount(),P=pool(),nv=P.filter(q=>!c[q.id]).length;
+      return cfg.sel==="noves"?`Surten primer les que no han sortit mai (${nv} de ${P.length} amb els temes triats). Quan les hagis vist totes, surten primer les que has vist menys vegades.`
+        :`Qualsevol pregunta pot sortir, encara que ja l'hagis vista. Amb els temes triats, encara n'hi ha ${nv} de ${P.length} que no t'han sortit mai.`})()}</p>
   </div>
   <div class="sec"><h2>Nombre de preguntes</h2>
     <div class="num"><input id="nq" type="number" inputmode="numeric" min="1" max="${max}" value="${cfg.n}" aria-label="Nombre de preguntes">
@@ -295,11 +309,12 @@ function viewSetup(){
   app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
   document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
   app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
+  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{cfg.sel=b.dataset.s;try{localStorage.setItem("bombers_sel",cfg.sel)}catch(e){}viewSetup()});
   app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{if(+b.dataset.n<=max){cfg.n=+b.dataset.n;viewSetup()}});
   const nq=document.getElementById("nq");
   nq.oninput=()=>{let v=parseInt(nq.value,10)||0;cfg.n=Math.max(0,Math.min(max,v));sb()};
   nq.onblur=()=>{nq.value=cfg.n};
-  const sb=()=>{barIn.innerHTML=`<button class="btn p" id="go" ${(!max||cfg.n<1)?"disabled":""}>Començar test (${cfg.n})</button>`;document.getElementById("go").onclick=()=>touchSync()||start(shuffle(pool()).slice(0,cfg.n).map(q=>q.id),"test")};
+  const sb=()=>{barIn.innerHTML=`<button class="btn p" id="go" ${(!max||cfg.n<1)?"disabled":""}>Començar test (${cfg.n})</button>`;document.getElementById("go").onclick=()=>touchSync()||start(shuffle(pickIds(pool(),cfg.n)),"test")};
   bar.hidden=false;sb();
 }
 
