@@ -1628,6 +1628,756 @@
    "a": 2,
    "e": "La viscositat disminueix en augmentar la temperatura (l'oli calent és menys viscós).",
    "p": "29"
+  },
+  {
+   "id": "t10-g059",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el Manual operatiu bàsic de Química, quina branca de la química desenvolupa tècniques per identificar i quantificar components de la matèria?",
+   "o": [
+    "La química física",
+    "La química general",
+    "La química inorgànica",
+    "La química analítica"
+   ],
+   "a": 3,
+   "e": "El manual defineix la química analítica com la que desenvolupa tècniques per identificar i quantificar components; la química física analitza els principis teòrics del comportament de les substàncies.",
+   "p": "5"
+  },
+  {
+   "id": "t10-g060",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, aproximadament quants tipus d'àtoms diferents existeixen?",
+   "o": [
+    "Uns vint",
+    "Uns mil",
+    "Uns cent",
+    "Uns deu mil"
+   ],
+   "a": 2,
+   "e": "El manual indica que existeixen uns cent tipus d'àtoms diferents, cadascun simbolitzat amb una o dues lletres (símbol químic).",
+   "p": "6"
+  },
+  {
+   "id": "t10-g061",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, en quins dissolvents es dissoldran les substàncies no polars?",
+   "o": [
+    "En aigua i altres dissolvents polars",
+    "En qualsevol dissolvent, polar o no",
+    "En cap dissolvent, perquè no tenen càrrega",
+    "Només en dissolvents no polars"
+   ],
+   "a": 3,
+   "e": "Les substàncies polars (sal, alcohol...) es dissolen en aigua i altres dissolvents polars, mentre que les no polars només es dissolen en dissolvents no polars.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g062",
+   "tema": 10,
+   "of": null,
+   "q": "Com s'anomenen conjuntament els protons i els neutrons del nucli d'un àtom?",
+   "o": [
+    "Electrons de valència",
+    "Isòtops",
+    "Anions",
+    "Nucleons"
+   ],
+   "a": 3,
+   "e": "El nucli està format per protons i neutrons, coneguts conjuntament com a nucleons.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g063",
+   "tema": 10,
+   "of": null,
+   "q": "Un àtom de ferro té nombre atòmic Z = 26 i nombre màssic A = 56. Quants neutrons té al nucli?",
+   "o": [
+    "26",
+    "30",
+    "56",
+    "82"
+   ],
+   "a": 1,
+   "e": "El nombre màssic és A = Z + N, per tant N = A − Z = 56 − 26 = 30 neutrons.",
+   "p": "7"
+  },
+  {
+   "id": "t10-g064",
+   "tema": 10,
+   "of": null,
+   "q": "En la notació abreujada d'isòtops com U-235 o O-18, què indica el nombre que acompanya el símbol?",
+   "o": [
+    "El nombre màssic",
+    "El nombre atòmic",
+    "El nombre de neutrons",
+    "La massa atòmica mitjana"
+   ],
+   "a": 0,
+   "e": "Els isòtops s'identifiquen habitualment amb una notació abreujada que indica únicament el nombre màssic a continuació del símbol (O-16, U-235...).",
+   "p": "8"
+  },
+  {
+   "id": "t10-g065",
+   "tema": 10,
+   "of": null,
+   "q": "Quin és el nom i el símbol de l'isòtop H-3 de l'hidrogen?",
+   "o": [
+    "Deuteri, de símbol D",
+    "Proti, de símbol P",
+    "Triti, de símbol T",
+    "Triti, de símbol H₃"
+   ],
+   "a": 2,
+   "e": "L'isòtop H-3 és el triti (la guia de correccions esmena 'trici' per 'triti') i es representa amb el símbol T; el deuteri (H-2) és D i el proti (H-1) és el més abundant.",
+   "p": "8"
+  },
+  {
+   "id": "t10-g066",
+   "tema": 10,
+   "of": null,
+   "q": "Quins electrons intervenen en la formació dels enllaços interatòmics?",
+   "o": [
+    "Els electrons de la capa més interna de l'àtom",
+    "Els electrons que es troben dins del nucli",
+    "Els electrons de valència, de la capa més externa",
+    "Tots els electrons de l'àtom per igual"
+   ],
+   "a": 2,
+   "e": "Els enllaços interatòmics es formen quan els àtoms intercanvien o comparteixen electrons de valència, és a dir, els situats a la capa més externa.",
+   "p": "8"
+  },
+  {
+   "id": "t10-g067",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, entre quins àtoms es produeix l'enllaç covalent?",
+   "o": [
+    "Entre un metall i un no metall que es transfereixen electrons",
+    "Entre dos àtoms no metàl·lics que comparteixen electrons",
+    "Entre àtoms metàl·lics que formen un núvol electrònic",
+    "Entre ions de càrrega oposada de molècules diferents"
+   ],
+   "a": 1,
+   "e": "L'enllaç covalent es produeix quan dos àtoms no metàl·lics comparteixen un o més electrons de valència; la transferència metall-no metall és l'iònic i el núvol electrònic, el metàl·lic.",
+   "p": "9"
+  },
+  {
+   "id": "t10-g068",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quin tipus d'interacció intermolecular fa que moltes substàncies siguin sòlides i tinguin punts de fusió alts?",
+   "o": [
+    "Les forces de Van der Waals",
+    "Les forces de dispersió",
+    "Les interaccions iòniques",
+    "Les forces de London"
+   ],
+   "a": 2,
+   "e": "Les interaccions iòniques (atracció entre cations i anions de molècules diferents) fan que moltes substàncies iòniques siguin sòlides i tinguin punts de fusió alts. Van der Waals, dispersió i London són la mateixa força, més dèbil.",
+   "p": "10"
+  },
+  {
+   "id": "t10-g069",
+   "tema": 10,
+   "of": null,
+   "q": "Perquè es formi un pont d'hidrogen, a quin tipus d'àtom ha d'estar unit l'hidrogen?",
+   "o": [
+    "A un àtom molt electronegatiu, com O, N o F",
+    "A un àtom metàl·lic, com el ferro o el coure",
+    "A un àtom de carboni d'una cadena saturada",
+    "A un àtom d'un gas noble, com l'heli o l'argó"
+   ],
+   "a": 0,
+   "e": "El pont d'hidrogen apareix quan un hidrogen està unit a un àtom molt electronegatiu (O, N o F) i es troba a prop d'un altre àtom electronegatiu d'una altra molècula.",
+   "p": "10"
+  },
+  {
+   "id": "t10-g070",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, com s'anomena la col·locació de coeficients en una equació química perquè es conservin els àtoms?",
+   "o": [
+    "Reactiu limitant",
+    "Relació molar",
+    "Volum molar",
+    "Ajustament de l'equació"
+   ],
+   "a": 3,
+   "e": "Amb els coeficients s'indica la quantitat relativa de molècules perquè es compleixi la conservació dels àtoms; la col·locació de coeficients és l'ajustament de l'equació.",
+   "p": "11"
+  },
+  {
+   "id": "t10-g071",
+   "tema": 10,
+   "of": null,
+   "q": "Quin tipus de reacció respon a l'esquema A + BC → AC + B?",
+   "o": [
+    "Substitució simple",
+    "Substitució doble",
+    "Síntesi",
+    "Descomposició"
+   ],
+   "a": 0,
+   "e": "En la substitució simple un element reemplaça un altre en un compost (A + BC → AC + B); la doble és AB + CD → AD + CB, la síntesi A + B → AB i la descomposició AB → A + B.",
+   "p": "12"
+  },
+  {
+   "id": "t10-g072",
+   "tema": 10,
+   "of": null,
+   "q": "En la neutralització de l'àcid clorhídric amb sosa càustica (HCl + NaOH), quina sal es forma?",
+   "o": [
+    "Hidròxid de sodi (NaOH)",
+    "Clorur de sodi (NaCl)",
+    "Sulfat de zinc (ZnSO₄)",
+    "Hidròxid de calci (Ca(OH)₂)"
+   ],
+   "a": 1,
+   "e": "L'equació del manual és HCl + NaOH → NaCl + H₂O: es forma una sal (clorur de sodi) i aigua.",
+   "p": "13"
+  },
+  {
+   "id": "t10-g073",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, per què és clau conèixer la reacció d'oxidació del ferro (4Fe + 3O₂ → 2Fe₂O₃) durant un incendi intens?",
+   "o": [
+    "Per calcular la dosi d'escuma sobre el combustible",
+    "Per triar l'agent neutralitzant d'un vessament",
+    "Per planificar l'estabilització d'estructures calentes",
+    "Per preveure la ventilació de fums en espais tancats"
+   ],
+   "a": 2,
+   "e": "El manual presenta l'oxidació del ferro en estructures metàl·liques febles durant un incendi intens com a clau per planificar accions tècniques d'estabilització d'estructures calentes.",
+   "p": "13"
+  },
+  {
+   "id": "t10-g074",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la llei de Lavoisier, en quin tipus de sistema la massa total dels reactius és igual a la massa total dels productes?",
+   "o": [
+    "Només en sistemes oberts on els gasos poden sortir lliurement",
+    "Només en reaccions endotèrmiques que absorbeixen calor",
+    "En un sistema tancat, sense pèrdues ni aportacions externes",
+    "En qualsevol sistema, encara que hi hagi pèrdues de gasos"
+   ],
+   "a": 2,
+   "e": "La llei de conservació de la massa s'aplica a una reacció realitzada dins d'un sistema tancat; la suma de masses es manté constant sempre que no hi hagi pèrdues ni aportacions externes.",
+   "p": "13"
+  },
+  {
+   "id": "t10-g075",
+   "tema": 10,
+   "of": null,
+   "q": "D'on prové la paraula 'estequiometria' segons el manual?",
+   "o": [
+    "Dels mots llatins 'stoica' (reacció) i 'metrum' (mesura)",
+    "Dels mots grecs 'stoicheion' (mesura) i 'metron' (element)",
+    "Dels mots grecs 'stoicheion' (element) i 'metron' (mesura)",
+    "Del nom del químic que va formular la llei de les proporcions"
+   ],
+   "a": 2,
+   "e": "La paraula estequiometria prové de les paraules gregues 'stoicheion' (element) i 'metron' (mesura).",
+   "p": "14"
+  },
+  {
+   "id": "t10-g076",
+   "tema": 10,
+   "of": null,
+   "q": "Quin valor té la constant dels gasos R a l'equació PV = nRT segons el manual?",
+   "o": [
+    "22,4 L·atm/mol·K",
+    "0,0821 L·atm/mol·K",
+    "8,21 L·atm/mol·K",
+    "6,022 L·atm/mol·K"
+   ],
+   "a": 1,
+   "e": "El manual dona R = 0,0821 L·atm/mol·K; 22,4 L és el volum molar en condicions normals i 6,022·10²³ el nombre d'Avogadro.",
+   "p": "14"
+  },
+  {
+   "id": "t10-g077",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, què passa amb la temperatura d'ebullició d'un líquid quan disminueix la pressió externa?",
+   "o": [
+    "Augmenta: cal més temperatura per fer-lo bullir",
+    "No varia, perquè només depèn del tipus de líquid",
+    "Disminueix: el líquid bull a una temperatura inferior",
+    "Desapareix: el líquid ja no pot arribar a bullir"
+   ],
+   "a": 2,
+   "e": "Segons la corba líquid-gas del diagrama de fases, a pressions més baixes l'ebullició té lloc a temperatures inferiors, i a pressions més altes la temperatura necessària augmenta.",
+   "p": "17"
+  },
+  {
+   "id": "t10-g078",
+   "tema": 10,
+   "of": null,
+   "q": "Amb quin altre nom es coneix la pressió de vapor segons el manual?",
+   "o": [
+    "Tensió de vapor",
+    "Tensió superficial",
+    "Pressió crítica",
+    "Pressió parcial"
+   ],
+   "a": 0,
+   "e": "La pressió exercida pel vapor en equilibri dinàmic sobre el líquid rep el nom de pressió de vapor o tensió de vapor.",
+   "p": "17"
+  },
+  {
+   "id": "t10-g079",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quin diagrama representa la doble dependència dels canvis d'estat respecte de la temperatura i la pressió?",
+   "o": [
+    "El diagrama de Venn",
+    "La taula periòdica",
+    "El diagrama de fases",
+    "El diagrama de Pareto"
+   ],
+   "a": 2,
+   "e": "Els canvis d'estat depenen de la temperatura i de la pressió, i aquesta doble variació es representa amb el diagrama de fases (el manual mostra els de l'aigua i el CO₂).",
+   "p": "17"
+  },
+  {
+   "id": "t10-g080",
+   "tema": 10,
+   "of": null,
+   "q": "D'acord amb la taula de pressions i temperatures crítiques del manual, quina d'aquestes substàncies té la temperatura crítica més alta?",
+   "o": [
+    "El metà",
+    "L'acetilè",
+    "El butà",
+    "L'aigua"
+   ],
+   "a": 3,
+   "e": "La taula dona Tc: aigua 374,4 °C, butà 152,0 °C, acetilè 35,2 °C i metà -82,1 °C; la més alta és la de l'aigua.",
+   "p": "18"
+  },
+  {
+   "id": "t10-g081",
+   "tema": 10,
+   "of": null,
+   "q": "D'acord amb la taula de temperatures crítiques, quina d'aquestes substàncies es pot liquar només augmentant la pressió a temperatura ambient (20 °C)?",
+   "o": [
+    "El butà",
+    "El metà",
+    "L'oxigen",
+    "L'hidrogen"
+   ],
+   "a": 0,
+   "e": "Per sobre de la temperatura crítica no es pot liquar per molt que augmenti la pressió. El butà (Tc 152 °C) està per sota a 20 °C; el metà (-82,1), l'oxigen (-118,4) i l'hidrogen (-239,9) no.",
+   "p": "18"
+  },
+  {
+   "id": "t10-g082",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la classificació física dels gasos a partir del punt crític, com es classifica l'oxigen (Tc = -118,4 °C)?",
+   "o": [
+    "Com a gas liquat",
+    "Com a gas comprimit",
+    "Com a gas dissolt",
+    "Com a gas refrigerat"
+   ],
+   "a": 1,
+   "e": "Els gasos amb temperatura crítica inferior a -10 °C es classifiquen com a gasos comprimits; l'oxigen té Tc = -118,4 °C.",
+   "p": "18-19"
+  },
+  {
+   "id": "t10-g083",
+   "tema": 10,
+   "of": null,
+   "q": "Segons els postulats de la teoria cinètico-molecular, com és la grandària de les partícules d'un gas?",
+   "o": [
+    "Igual a la del volum del recipient que les conté",
+    "Més gran com més alta és la temperatura del gas",
+    "Negligible respecte al volum que ocupen",
+    "Comparable a la distància mitjana entre partícules"
+   ],
+   "a": 2,
+   "e": "El primer postulat diu que les partícules d'un gas són molt petites respecte al volum que ocupen i la seva grandària es pot considerar negligible.",
+   "p": "19"
+  },
+  {
+   "id": "t10-g084",
+   "tema": 10,
+   "of": null,
+   "q": "D'acord amb els postulats que descriuen el gas ideal, què passa amb l'atracció i la repulsió entre partícules?",
+   "o": [
+    "Forces d'atracció intenses que les mantenen unides",
+    "Forces de repulsió constants que les separen sempre",
+    "Ponts d'hidrogen entre les partícules més properes",
+    "No n'hi ha de significatives, excepte en la col·lisió"
+   ],
+   "a": 3,
+   "e": "Un dels postulats és que no existeixen forces d'atracció ni repulsió significatives entre les partícules excepte durant la col·lisió instantània.",
+   "p": "19"
+  },
+  {
+   "id": "t10-g085",
+   "tema": 10,
+   "of": null,
+   "q": "Un gas ocupa 10 L a 300 K. Si s'escalfa fins a 600 K mantenint la pressió constant, quin volum ocuparà?",
+   "o": [
+    "5 L",
+    "10 L",
+    "20 L",
+    "40 L"
+   ],
+   "a": 2,
+   "e": "Per la llei de Charles, V/T = constant: 10/300 = V₂/600, i V₂ = 20 L. La temperatura s'ha d'expressar en kelvin.",
+   "p": "20"
+  },
+  {
+   "id": "t10-g086",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, en quines condicions modelitza bé el comportament dels gasos la llei general dels gasos (PV = nRT)?",
+   "o": [
+    "Només a pressions superiors a 200 bar i temperatures elevades",
+    "Només per a gasos liquats per sota de la seva temperatura crítica",
+    "En qualsevol condició, incloses pressions i temperatures extremes",
+    "En condicions no extremadament altes de pressió o temperatura"
+   ],
+   "a": 3,
+   "e": "El manual indica que aquesta llei modelitza el comportament dels gasos en condicions no extremadament altes de pressió o temperatura.",
+   "p": "20"
+  },
+  {
+   "id": "t10-g087",
+   "tema": 10,
+   "of": null,
+   "q": "Segons l'expressió W = −Pext·ΔV, quin signe té el treball quan un sistema s'expandeix?",
+   "o": [
+    "Positiu, perquè el sistema rep treball de l'entorn",
+    "Negatiu, perquè el sistema fa treball sobre l'entorn",
+    "Nul, perquè la pressió externa es manté constant",
+    "Positiu, perquè augmenta el volum del sistema"
+   ],
+   "a": 1,
+   "e": "El signe negatiu indica que, si el sistema s'expandeix (ΔV > 0), realitza treball sobre l'entorn i w < 0; si es comprimeix, rep treball (w > 0).",
+   "p": "21"
+  },
+  {
+   "id": "t10-g088",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, l'entalpia (H) descriu el contingut energètic total d'un sistema quan:",
+   "o": [
+    "Es troba a volum constant",
+    "Es troba a pressió constant",
+    "Es troba a temperatura constant",
+    "Es troba al zero absolut"
+   ],
+   "a": 1,
+   "e": "L'entalpia és una magnitud termodinàmica que descriu el contingut energètic total d'un sistema quan aquest es troba a pressió constant; inclou l'energia interna i el treball per desplaçar el seu volum.",
+   "p": "21"
+  },
+  {
+   "id": "t10-g089",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, en quin sentit es transfereix sempre la calor entre dos cossos?",
+   "o": [
+    "Del cos fred al cos calent",
+    "Del cos de més massa al de menys",
+    "Del cos més dens al menys dens",
+    "Del cos calent al cos fred"
+   ],
+   "a": 3,
+   "e": "La calor és un intercanvi d'energia que es produeix sempre entre dos cossos a temperatura diferent i sempre va del cos calent al fred.",
+   "p": "22"
+  },
+  {
+   "id": "t10-g090",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, a quina temperatura correspon el zero absolut?",
+   "o": [
+    "-273 ºC",
+    "0 ºC",
+    "-100 ºC",
+    "-373 ºC"
+   ],
+   "a": 0,
+   "e": "El zero absolut (-273 ºC) és la temperatura més baixa a què es pot arribar; un cos està completament quiet i no té energia cinètica.",
+   "p": "22"
+  },
+  {
+   "id": "t10-g091",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, la quantitat de calor que es transfereix en barrejar dos cossos a diferent temperatura depèn de:",
+   "o": [
+    "Només de la diferència de temperatures entre els dos cossos",
+    "La diferència de temperatures, el tipus de material i la quantitat",
+    "Només del volum que ocupa cadascun dels dos cossos barrejats",
+    "Només de la temperatura final a què arriba la barreja"
+   ],
+   "a": 1,
+   "e": "Comparant les tres mescles de l'exemple (ferro i aigua), el manual conclou que la calor transferida depèn de la diferència de temperatures, del tipus de material i de la quantitat que hi intervé.",
+   "p": "23"
+  },
+  {
+   "id": "t10-g092",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes afirmacions sobre temperatura i energia és correcta?",
+   "o": [
+    "La temperatura indica la quantitat d'energia que emmagatzema el cos",
+    "Dos cossos a la mateixa temperatura emmagatzemen la mateixa energia",
+    "Un cos més calent sempre emmagatzema més energia que un de més fred",
+    "Un cos amb més temperatura pot tenir menys energia que un de més fred"
+   ],
+   "a": 3,
+   "e": "La temperatura marca si hi haurà transmissió d'energia, però no la quantitat que emmagatzema un cos: un cos més calent pot tenir menys energia que un de més fred, segons la calor específica.",
+   "p": "23"
+  },
+  {
+   "id": "t10-g093",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la taula de calors específiques del manual, quina és la del ferro?",
+   "o": [
+    "840 J/kg°C",
+    "460 J/kg°C",
+    "2.100 J/kg°C",
+    "4.180 J/kg°C"
+   ],
+   "a": 1,
+   "e": "La taula dona: aigua 4180, ferro 460, coure 400, sorra 840 i gel 2100 J/kg°C.",
+   "p": "23"
+  },
+  {
+   "id": "t10-g094",
+   "tema": 10,
+   "of": null,
+   "q": "Quanta calor cal per escalfar 2 kg d'aigua líquida de 20 °C a 70 °C (calor específica 1 cal/g°C)?",
+   "o": [
+    "140 kcal",
+    "100 kcal",
+    "50 kcal",
+    "1.078 kcal"
+   ],
+   "a": 1,
+   "e": "Q = m · Ce · ΔT = 2000 g · 1 cal/g°C · (70 − 20) °C = 100.000 cal = 100 kcal. No hi ha canvi d'estat, per tant no intervé la calor latent.",
+   "p": "23-24"
+  },
+  {
+   "id": "t10-g095",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quina és la terminació de la nomenclatura dels alcans?",
+   "o": [
+    "-è (etè, propè...)",
+    "-í (etí, propí...)",
+    "-ol (metanol, etanol...)",
+    "-à (metà, età, propà...)"
+   ],
+   "a": 3,
+   "e": "Els alcans acaben en -à (metà, età, propà, butà...), mentre que els alquens acaben en -è (etè, propè, butè...).",
+   "p": "25"
+  },
+  {
+   "id": "t10-g096",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, en quin estat es troben a temperatura ambient els alcans de 5 a 17 àtoms de carboni (C₅–C₁₇)?",
+   "o": [
+    "Líquid",
+    "Gasós",
+    "Sòlid",
+    "Plasma"
+   ],
+   "a": 0,
+   "e": "Els alcans són gasos de C₁ a C₄, líquids de C₅ a C₁₇ i sòlids a partir de C₁₈ a temperatura ambient.",
+   "p": "25"
+  },
+  {
+   "id": "t10-g097",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quina és la fórmula general dels alquens?",
+   "o": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ"
+   ],
+   "a": 3,
+   "e": "Segons la guia de correccions, la fórmula general dels alquens és CₙH₂ₙ (al manual hi havia la errata CnH2). CₙH₂ₙ₊₂ correspon als alcans.",
+   "p": "25"
+  },
+  {
+   "id": "t10-g098",
+   "tema": 10,
+   "of": null,
+   "q": "Com s'anomena la reacció d'addició d'hidrogen al doble enllaç d'un alquè?",
+   "o": [
+    "Hidrogenació",
+    "Halogenació",
+    "Hidròlisi",
+    "Piròlisi"
+   ],
+   "a": 0,
+   "e": "Els alquens són altament reactius al doble enllaç: addició d'hidrogen (hidrogenació), d'halògens o de vapor d'aigua (hidròlisi). La piròlisi és la descomposició per calor.",
+   "p": "25"
+  },
+  {
+   "id": "t10-g099",
+   "tema": 10,
+   "of": null,
+   "q": "Què passa, segons el manual, si un líquid soluble i menys dens que l'aigua es barreja amb aigua?",
+   "o": [
+    "Surarà indefinidament sobre l'aigua",
+    "S'enfonsarà fins al fons del recipient",
+    "Formarà una capa estable sota l'aigua",
+    "Acabarà dissolent-se en l'aigua"
+   ],
+   "a": 3,
+   "e": "Un líquid insoluble mantindrà la seva posició respecte l'aigua (sura si és menys dens); en canvi, si és soluble, s'acabarà dissolent.",
+   "p": "26"
+  },
+  {
+   "id": "t10-g100",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, en quines unitats es dona normalment la densitat dels gasos?",
+   "o": [
+    "En g/cm³",
+    "En kg/m³",
+    "En centipoises (cp)",
+    "En atm"
+   ],
+   "a": 1,
+   "e": "Les unitats de densitat són normalment g/cm³ per a líquids i sòlids i kg/m³ per a gasos.",
+   "p": "26"
+  },
+  {
+   "id": "t10-g101",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, què passa amb la densitat d'un gas quan està molt calent respecte de l'aire amb què es barreja?",
+   "o": [
+    "Augmenta, i tendeix a acumular-se a les zones baixes",
+    "Disminueix, i el seu comportament pot variar molt",
+    "No varia, perquè només depèn del tipus de gas",
+    "Augmenta, fins a igualar-se amb la de l'aire"
+   ],
+   "a": 1,
+   "e": "Si la temperatura del gas és molt diferent de la de l'aire, el comportament pot variar molt: en els gasos calents la densitat disminueix i en els molt freds augmenta.",
+   "p": "27"
+  },
+  {
+   "id": "t10-g102",
+   "tema": 10,
+   "of": null,
+   "q": "En una fuita de butà en un local tancat, on s'acumularà preferentment el gas segons el manual?",
+   "o": [
+    "A les zones baixes, perquè és més pesat que l'aire",
+    "A les zones altes, perquè és més lleuger que l'aire",
+    "De manera uniforme a tot el local des de l'inici",
+    "Al voltant de les fonts de calor del local"
+   ],
+   "a": 0,
+   "e": "Els gasos amb densitat relativa superior a 1, com el butà o el CO₂, són més pesats que l'aire i es mouen cap al terra; per això cal conèixer la densitat relativa en fuites en llocs tancats.",
+   "p": "27"
+  },
+  {
+   "id": "t10-g103",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, per què cal tenir en compte la conductivitat tèrmica dels elements estructurals d'acer en un incendi?",
+   "o": [
+    "Actuen com a aïllants i frenen la propagació del foc",
+    "Poden transmetre la temperatura a llocs aparentment aïllats",
+    "Absorbeixen la calor gràcies a la seva gran calor latent",
+    "Redueixen la temperatura dels espais propers a l'incendi"
+   ],
+   "a": 1,
+   "e": "Els metalls són bons conductors tèrmics: el foc pot passar d'una habitació a una altra a través d'elements estructurals d'acer que transmeten la temperatura a llocs aparentment aïllats.",
+   "p": "27"
+  },
+  {
+   "id": "t10-g104",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, què li passa a l'aire com a aïllant tèrmic quan té humitat?",
+   "o": [
+    "Passa de ser un bon aïllant a un bon conductor",
+    "Esdevé un aïllant encara més eficaç",
+    "Es manté igual, la humitat no l'afecta",
+    "Passa a ser un bon aïllant elèctric"
+   ],
+   "a": 0,
+   "e": "El manual adverteix que l'aire passa de ser un bon aïllant a un bon conductor quan té humitat; per això en un foc confinat el vapor d'aigua pot causar cremades greus tot i l'EPI.",
+   "p": "27"
+  },
+  {
+   "id": "t10-g105",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quin dels materials següents actua com a bon aïllant elèctric?",
+   "o": [
+    "La fusta seca",
+    "L'aigua de mar",
+    "L'acer",
+    "La suor humana"
+   ],
+   "a": 0,
+   "e": "Els plàstics, el vidre, les ceràmiques o la fusta seca són bons aïllants; els metalls i l'aigua amb sals dissoltes (de mar, suor) són conductors.",
+   "p": "28"
+  },
+  {
+   "id": "t10-g106",
+   "tema": 10,
+   "of": null,
+   "q": "En quina unitat s'expressa la viscositat segons el manual?",
+   "o": [
+    "En kg/m³",
+    "En J/kg°C",
+    "En graus SAE",
+    "En centipoises (cp)"
+   ],
+   "a": 3,
+   "e": "Les unitats de la viscositat s'anomenen centipoises (cp). L'índex SAE no és una unitat de mesura de la viscositat, sinó un indicatiu.",
+   "p": "29"
+  },
+  {
+   "id": "t10-g107",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, quina és la viscositat de l'aigua a 20 °C?",
+   "o": [
+    "1 cp",
+    "84 cp",
+    "20 cp",
+    "2.000 cp"
+   ],
+   "a": 0,
+   "e": "La viscositat de l'aigua a 20 °C és baixa, d'1 cp; la de l'oli d'oliva és de 84 cp i hi ha olis de més de 2000 cp.",
+   "p": "29"
+  },
+  {
+   "id": "t10-g108",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el manual, com es comporta un líquid amb una gran tensió superficial, com el mercuri, en abocar-lo sobre una superfície?",
+   "o": [
+    "No s'escampa sobre la superfície, no la mulla",
+    "S'escampa bé i mulla tota la superfície",
+    "S'evapora ràpidament a temperatura ambient",
+    "Es dissol en la capa superficial del material"
+   ],
+   "a": 0,
+   "e": "Els líquids amb gran tensió superficial, com el mercuri, no s'escampen ni mullen; els de baixa tensió superficial s'escampen bé i mullen.",
+   "p": "29"
   }
  ]
 }

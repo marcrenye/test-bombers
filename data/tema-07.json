@@ -781,7 +781,7 @@
    ],
    "a": 1,
    "e": "La Unitat de Suport Operatiu (art. 55) dona suport logístic, desplega centres de comandament avançat i manté operatiu el Comandament Central.",
-   "p": "141"
+   "p": "140"
   },
   {
    "id": "t07-g053",
@@ -1049,6 +1049,756 @@
    "a": 2,
    "e": "L'esquema del Departament d'Interior hi inclou el Centre d'atenció i gestió de trucades 112, juntament amb el Servei Català del Trànsit i l'ISPC.",
    "p": "137"
+  },
+  {
+   "id": "t07-g060",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el marc jurídic del Decret de guàrdia recollit al temari, quin article de l'Estatut d'autonomia de Catalunya atribueix a la Generalitat la competència exclusiva en protecció civil?",
+   "o": [
+    "L'article 164",
+    "L'article 116",
+    "L'article 132",
+    "L'article 144"
+   ],
+   "a": 2,
+   "e": "El marc jurídic del temari cita l'EAC, article 132, com a competència exclusiva de la Generalitat en protecció civil, juntament amb la Llei 5/1994 de bombers.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g061",
+   "tema": 7,
+   "of": null,
+   "q": "Com defineix el temari del Decret de guàrdia la 'posició de guàrdia'?",
+   "o": [
+    "L'espai físic on els comandaments fan la guàrdia",
+    "La continuïtat del servei amb transmissió de responsabilitat",
+    "La disponibilitat de localització permanent",
+    "L'exercici de les funcions de guàrdia"
+   ],
+   "a": 3,
+   "e": "La posició de guàrdia és l'exercici de funcions de guàrdia. L'espai físic és el centre de guàrdia i la continuïtat del servei amb transmissió de la responsabilitat és el relleu.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g062",
+   "tema": 7,
+   "of": null,
+   "q": "Quin dels següents NO és un dels objectius de la gestió de guàrdia segons el temari?",
+   "o": [
+    "Fer una mobilització selectiva i estratègica dels recursos",
+    "Donar suport logístic o operatiu als equips actuants",
+    "Elaborar la normativa de prevenció d'incendis",
+    "Garantir el nivell de comandament adequat"
+   ],
+   "a": 2,
+   "e": "Els objectius de la gestió de guàrdia són mobilitzar recursos i protegir persones i béns, la mobilització selectiva i estratègica, el suport logístic o operatiu i garantir el nivell de comandament. La normativa de prevenció no hi figura.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g063",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el temari, la modalitat de disponibilitat immediata (DI) implica:",
+   "o": [
+    "Estar localitzable de forma permanent i incorporar-se en el temps i el lloc que es determinin",
+    "Presència física només durant els brífings diaris de la Sala Central de Bombers",
+    "Disponibilitat telefònica sense cap obligació d'incorporar-se al lloc del sinistre",
+    "Presència física en el lloc de treball, amb el règim horari o la freqüència establerts"
+   ],
+   "a": 3,
+   "e": "La DI comporta presència física en el lloc de treball amb el règim horari o la freqüència establerts. Estar localitzable i incorporar-se on i quan es determini és la DLMI.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g064",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el temari, quina és la funció general de l'àmbit de suport de la guàrdia?",
+   "o": [
+    "El comandament en el territori amb els mitjans adequats",
+    "La planificació i gestió dels recursos desplegats al territori",
+    "L'anàlisi i el suport tècnic i logístic als altres dos àmbits",
+    "La direcció superior i la inspecció de tots els serveis"
+   ],
+   "a": 2,
+   "e": "L'àmbit de suport fa anàlisi i suport tècnic i logístic als altres 2 àmbits. El comandament en el territori és l'àmbit operatiu i la planificació i gestió dels recursos és el de coordinació.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g065",
+   "tema": 7,
+   "of": null,
+   "q": "Quin rang de comandament correspon al cap territorial dins l'àmbit operatiu de la guàrdia?",
+   "o": [
+    "Alt comandament operatiu",
+    "Màxim comandament operatiu",
+    "Comandament operatiu intermedi",
+    "Comandament operatiu bàsic"
+   ],
+   "a": 0,
+   "e": "Segons el quadre de l'àmbit operatiu, el cap territorial és alt comandament operatiu. El cap operatiu és el màxim, el sotscap l'intermedi i el cap de sortida el bàsic.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g066",
+   "tema": 7,
+   "of": null,
+   "q": "Entre quines categories s'organitza el torn rotatori del cap de sortida, segons el quadre de l'àmbit operatiu?",
+   "o": [
+    "Sergent, caporal i bomber de primera (S-C-B1)",
+    "Inspector i sotsinspector (I-SI)",
+    "Sotsinspector, oficial i sergent (SI-O-S)",
+    "Inspector exclusivament, en un torn rotatori (I)"
+   ],
+   "a": 0,
+   "e": "El torn rotatori del cap de sortida és S-C-B1. I-SI correspon al cap territorial, SI-O-S al sotscap territorial i I al cap operatiu.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g067",
+   "tema": 7,
+   "of": null,
+   "q": "Quin és el lloc de disponibilitat del cap de sortida segons el quadre de l'àmbit operatiu?",
+   "o": [
+    "El que fixi una ordre interna del SGO",
+    "La Sala Central de Bombers",
+    "La sala de control territorial de la regió",
+    "Els parcs o altres dependències"
+   ],
+   "a": 3,
+   "e": "El cap de sortida té com a lloc de disponibilitat els parcs o altres dependències. 'Segons ordre interna del SGO' és el lloc del cap operatiu.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g068",
+   "tema": 7,
+   "of": null,
+   "q": "Quines posicions de l'àmbit operatiu tenen la modalitat de guàrdia DLMI-DI?",
+   "o": [
+    "El cap operatiu i el cap territorial",
+    "El sotscap territorial i el cap de sortida",
+    "Només el cap de sortida",
+    "Les quatre posicions de l'àmbit operatiu"
+   ],
+   "a": 0,
+   "e": "Al quadre de l'àmbit operatiu, el cap operatiu i el cap territorial tenen modalitat DLMI-DI, mentre que el sotscap territorial i el cap de sortida fan DI.",
+   "p": "130"
+  },
+  {
+   "id": "t07-g069",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el quadre de funcions de l'àmbit operatiu, quines posicions han de garantir l'aplicació del Pla d'actuació del grup d'intervenció (PAGI)?",
+   "o": [
+    "El sotscap territorial i el cap de sortida",
+    "El cap operatiu i el cap territorial",
+    "Només el cap de sortida",
+    "El cap territorial i el sotscap territorial"
+   ],
+   "a": 1,
+   "e": "Garantir l'aplicació del PAGI està marcat com a funció del cap operatiu i del cap territorial, no del sotscap ni del cap de sortida.",
+   "p": "131"
+  },
+  {
+   "id": "t07-g070",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el quadre de funcions de l'àmbit operatiu, quina posició NO té assignada la participació en activitats d'avaluació, simulacres i formació?",
+   "o": [
+    "El cap territorial",
+    "El sotscap territorial",
+    "El cap operatiu",
+    "El cap de sortida"
+   ],
+   "a": 2,
+   "e": "La participació en activitats d'avaluació, simulacres i formació està marcada per al cap territorial, el sotscap territorial i el cap de sortida, però no per al cap operatiu.",
+   "p": "131"
+  },
+  {
+   "id": "t07-g071",
+   "tema": 7,
+   "of": null,
+   "q": "Quin rang té la Sala Central de Bombers (SCB) dins l'àmbit de coordinació de la guàrdia?",
+   "o": [
+    "Centre superior de coordinació",
+    "Centre de la guàrdia",
+    "Unitat territorial bàsica",
+    "Centre de comandament avançat de regió"
+   ],
+   "a": 0,
+   "e": "La SCB té rang de centre superior de coordinació. Les SCT són centres de la guàrdia i els parcs, unitats territorials bàsiques.",
+   "p": "131"
+  },
+  {
+   "id": "t07-g072",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el quadre de l'àmbit de coordinació, el cap de torn és:",
+   "o": [
+    "El responsable de la guàrdia de la seva sala de control territorial",
+    "El màxim responsable de la guàrdia del parc i dels seus recursos",
+    "El responsable de la guàrdia de tot Catalunya",
+    "El màxim comandament operatiu en l'àmbit territorial"
+   ],
+   "a": 1,
+   "e": "El cap de torn és el màxim responsable de la guàrdia del parc i dels recursos humans i materials. La SCT correspon als caps de coordinació territorial i Catalunya, al cap de coordinació de la SCB.",
+   "p": "131"
+  },
+  {
+   "id": "t07-g073",
+   "tema": 7,
+   "of": null,
+   "q": "D'acord amb les funcions comunes de les sales, quina d'aquestes funcions té la SCB però no les sales de control territorial?",
+   "o": [
+    "Gestionar les incidències relatives als recursos humans i materials",
+    "Sol·licitar els recursos aliens a la DGPEIS que calguin",
+    "Activar i mobilitzar els recursos que la sala té assignats",
+    "Donar suport a les SCT i gestionar les peticions que en provenen"
+   ],
+   "a": 3,
+   "e": "Donar suport a les sales de control territorial i atendre'n les peticions és una funció de la SCB. Les altres funcions figuren tant per a la SCB com per a les SCT.",
+   "p": "132"
+  },
+  {
+   "id": "t07-g074",
+   "tema": 7,
+   "of": null,
+   "q": "Segons les funcions de les sales de control territorial (SCT), a qui han d'informar dels serveis i incidències rellevants?",
+   "o": [
+    "Directament al CECAT",
+    "Al cap territorial i a la SCB",
+    "Al conseller o consellera d'Interior",
+    "Als caps de torn de tots els parcs"
+   ],
+   "a": 1,
+   "e": "Les SCT informen dels serveis i incidències rellevants el cap territorial i la SCB. Informar directament el CECAT és una funció de la SCB.",
+   "p": "132"
+  },
+  {
+   "id": "t07-g075",
+   "tema": 7,
+   "of": null,
+   "q": "Quina de les següents és una funció pròpia de la Sala Central de Bombers?",
+   "o": [
+    "Encomanar activitats complementàries de la guàrdia als caps territorials",
+    "Dirigir la reunió informativa a l'inici de la guàrdia al parc",
+    "Assumir el comandament del torn de sortida encarregat pel cap de torn",
+    "Facilitar la informació pública adient a través dels mitjans"
+   ],
+   "a": 3,
+   "e": "Entre les funcions pròpies de la SCB hi ha facilitar la informació pública a través dels mitjans. Encomanar activitats és del cap de coordinació de la SCT i la reunió informativa, del cap de torn.",
+   "p": "132"
+  },
+  {
+   "id": "t07-g076",
+   "tema": 7,
+   "of": null,
+   "q": "A qui ha d'informar el cap de coordinació de la SCB de les incidències i actuacions rellevants que condicionin la resposta operativa de la guàrdia?",
+   "o": [
+    "Al CECAT i al conseller o consellera d'Interior, de manera immediata",
+    "Només als caps de torn i als caps de sortida dels parcs afectats per l'actuació",
+    "Al SGO, al cap operatiu corresponent i, si escau, als efectius dels SPEIS",
+    "Al director general i a l'Àrea de Comunicació i Premsa"
+   ],
+   "a": 2,
+   "e": "La funció 12 del cap de coordinació de la SCB és informar el SGO, el cap operatiu corresponent i, si escau, els efectius dels SPEIS de les incidències rellevants.",
+   "p": "133"
+  },
+  {
+   "id": "t07-g077",
+   "tema": 7,
+   "of": null,
+   "q": "Qui ha d'informar els comandaments de la guàrdia territorial de la situació diària de risc i dels recursos disponibles?",
+   "o": [
+    "El cap de coordinació territorial",
+    "El cap de torn de cada parc",
+    "El cap de sortida",
+    "Les posicions de l'àmbit de suport"
+   ],
+   "a": 0,
+   "e": "Una de les funcions del cap de coordinació territorial és informar els comandaments de la guàrdia territorial de la situació diària de risc i dels recursos disponibles.",
+   "p": "133"
+  },
+  {
+   "id": "t07-g078",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el Decret 276/2016, a qui correspon determinar, si escau, l'activació dels recursos humans lliures de servei amb motiu d'una crida de reforç?",
+   "o": [
+    "Només al cap de torn de cada parc",
+    "Als caps de coordinació de la SCB i territorial",
+    "Al conseller o consellera, per ordre",
+    "En exclusiva al subdirector general operatiu (SGO)"
+   ],
+   "a": 1,
+   "e": "Tant el cap de coordinació de la SCB com el cap de coordinació territorial tenen la funció de determinar l'activació dels recursos lliures de servei en una crida de reforç.",
+   "p": "133"
+  },
+  {
+   "id": "t07-g079",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el temari, qui dirigeix la reunió informativa a l'inici de la guàrdia?",
+   "o": [
+    "El cap de sortida",
+    "El sotscap territorial",
+    "El cap de torn",
+    "El cap de coordinació territorial"
+   ],
+   "a": 2,
+   "e": "Dirigir a l'inici de la guàrdia la reunió informativa és una funció pròpia del cap de torn.",
+   "p": "134"
+  },
+  {
+   "id": "t07-g080",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el temari, quina funció de l'àmbit de suport s'exerceix segons el que estableixi el cap de la intervenció?",
+   "o": [
+    "Garantir el comandament del sector funcional propi de l'especialitat",
+    "Determinar el nivell de comandament de la intervenció en curs",
+    "Elaborar i difondre la Taula de Recursos d'Intervenció",
+    "Activar el Centre de Comandament de Bombers"
+   ],
+   "a": 0,
+   "e": "L'àmbit de suport ha de garantir el comandament del sector funcional propi de l'especialitat segons el que estableixi el cap de la intervenció. El nivell el determina el cap de coordinació territorial.",
+   "p": "134"
+  },
+  {
+   "id": "t07-g081",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el temari, el SISCOM és un model organitzatiu de:",
+   "o": [
+    "Vehicles, mitjans aeris, sales de control i parcs",
+    "Normes, sancions i inspeccions de prevenció",
+    "Plans d'emergència municipals i autoprotecció",
+    "Persones, procediments, instal·lacions i equipaments"
+   ],
+   "a": 3,
+   "e": "El SISCOM és un model organitzatiu de persones, procediments, instal·lacions i equipaments de l'estructura jeràrquica comuna per a tots els agents intervinents.",
+   "p": "135"
+  },
+  {
+   "id": "t07-g082",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el SISCOM, quants caps d'intervenció hi ha en cada emergència?",
+   "o": [
+    "Un per cada sector funcional que s'hagi activat",
+    "Dos: un de l'àmbit operatiu i un altre de l'àmbit de coordinació",
+    "Tants com dotacions hi intervinguin alhora",
+    "Un, el màxim comandament de la guàrdia present al lloc"
+   ],
+   "a": 3,
+   "e": "El SISCOM estableix un cap d'intervenció per cada emergència, que és el màxim comandament de la guàrdia present al lloc del sinistre.",
+   "p": "135"
+  },
+  {
+   "id": "t07-g083",
+   "tema": 7,
+   "of": null,
+   "q": "Quants nivells de comandament estableix el SISCOM?",
+   "o": [
+    "Cinc",
+    "Tres",
+    "Quatre",
+    "Sis"
+   ],
+   "a": 0,
+   "e": "El SISCOM té 5 nivells de menys a més gravetat: 1 cap de sortida, 2 sotscap territorial, 3 cap territorial, 4 cap operatiu i 5 SGO.",
+   "p": "135"
+  },
+  {
+   "id": "t07-g084",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el SISCOM, a qui correspon el nivell de comandament 5, el de més gravetat?",
+   "o": [
+    "Al cap operatiu",
+    "Al cap de coordinació de la SCB",
+    "Al conseller o consellera d'Interior",
+    "Al subdirector general operatiu"
+   ],
+   "a": 3,
+   "e": "El nivell 5 del SISCOM correspon al SGO (subdirector general operatiu). El cap operatiu és el nivell 4.",
+   "p": "135"
+  },
+  {
+   "id": "t07-g085",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el quadre de comandaments, a qui correspon el comandament del cos de Bombers i la direcció, coordinació i inspecció dels serveis de prevenció, extinció d'incendis i salvaments?",
+   "o": [
+    "Al conseller o consellera d'Interior",
+    "Al director o directora general",
+    "Al subdirector general operatiu",
+    "Al cap de coordinació de la SCB"
+   ],
+   "a": 1,
+   "e": "El quadre atribueix al director/a general el comandament del cos i la direcció, coordinació i inspecció dels SPEIS. Al conseller/a li correspon el comandament i la direcció superior.",
+   "p": "135"
+  },
+  {
+   "id": "t07-g086",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el quadre de comandaments del temari, el cap operatiu és:",
+   "o": [
+    "El màxim comandament operatiu en l'àmbit territorial",
+    "El cap de bombers i màxim responsable dels tres àmbits",
+    "El màxim comandament de la guàrdia present al lloc",
+    "El responsable de la guàrdia de tot Catalunya"
+   ],
+   "a": 0,
+   "e": "El cap operatiu és el màxim comandament operatiu en l'àmbit territorial. El SGO és el responsable dels 3 àmbits, el cap d'intervenció és el màxim comandament al lloc i el cap de coordinació de la SCB respon de la guàrdia de Catalunya.",
+   "p": "135"
+  },
+  {
+   "id": "t07-g087",
+   "tema": 7,
+   "of": null,
+   "q": "D'acord amb el Decret 12/2023, de qui té el comandament operatiu la Subdirecció General Operativa (SGO)?",
+   "o": [
+    "Només dels bombers voluntaris i del personal d'incendis de vegetació",
+    "Dels Bombers de la Generalitat, dels tècnics especialitzats i dels bombers voluntaris",
+    "Dels agents rurals, dels serveis municipals de bombers i dels bombers d'empresa",
+    "Dels bombers d'empresa i dels voluntaris de protecció civil"
+   ],
+   "a": 1,
+   "e": "La SGO s'encarrega del comandament operatiu dels Bombers de la Generalitat, dels tècnics especialitzats i dels bombers voluntaris.",
+   "p": "138"
+  },
+  {
+   "id": "t07-g088",
+   "tema": 7,
+   "of": null,
+   "q": "Segons l'article 37 del Decret 12/2023, quin tipus de direcció exerceixen les divisions i les regions?",
+   "o": [
+    "Direcció tàctica: decidir com fer-ho",
+    "Direcció operativa: fer-ho a la pràctica",
+    "Direcció estratègica: decidir què fer",
+    "Supervisió i execució directa de tasques"
+   ],
+   "a": 2,
+   "e": "Segons l'article 37, divisions i regions fan la direcció estratègica (decidir què fer), les àrees la tàctica (com fer-ho) i les unitats la operativa (fer-ho a la pràctica).",
+   "p": "138"
+  },
+  {
+   "id": "t07-g089",
+   "tema": 7,
+   "of": null,
+   "q": "Segons l'article 38 del Decret 12/2023, quina d'aquestes funcions correspon a la Subdirecció General Operativa?",
+   "o": [
+    "Dirigir el manteniment de les infraestructures i dels vehicles",
+    "Detectar la formació necessària del cos i dels bombers voluntaris",
+    "Dirigir l'elaboració de l'avantprojecte de pressupost",
+    "Dirigir la inspecció i el règim disciplinari de tot el personal"
+   ],
+   "a": 1,
+   "e": "La SGO detecta i identifica la formació necessària del cos, dels bombers voluntaris i d'altre personal operatiu. El manteniment és de la SGT, el pressupost de la SGCP i el disciplinari de la SGAJI.",
+   "p": "138"
+  },
+  {
+   "id": "t07-g090",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan organitza el desplegament i la gestió de personal, vehicles i material i es coordina amb Operacions i amb la Subdirecció Tècnica?",
+   "o": [
+    "L'Àrea de Logística",
+    "L'Àrea de planificació de recursos",
+    "La Unitat de Suport Operatiu",
+    "L'Àrea d'Equipaments Operatius de la SGT"
+   ],
+   "a": 1,
+   "e": "L'Àrea de planificació de recursos (art. 40) organitza el desplegament i la gestió de personal, vehicles i material i es coordina amb Operacions i la Subdirecció Tècnica.",
+   "p": "139"
+  },
+  {
+   "id": "t07-g091",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan impulsa i actualitza la normativa dels bombers voluntaris i en coordina la participació i la captació?",
+   "o": [
+    "L'Àrea Bombers Voluntaris",
+    "La Unitat de Desenvolupament Operatiu",
+    "L'Àrea de planificació de recursos",
+    "El Servei d'Organització i Dades"
+   ],
+   "a": 0,
+   "e": "L'Àrea Bombers Voluntaris (art. 41) impulsa i actualitza la normativa dels bombers voluntaris, coordina la participació i captació i supervisa formació i recursos.",
+   "p": "139"
+  },
+  {
+   "id": "t07-g092",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el Decret 12/2023, quin òrgan marca l'estratègia en incendis de vegetació?",
+   "o": [
+    "L'Àrea d'Operacions de cada regió",
+    "L'Àrea del Grup d'Actuació Forestal",
+    "La Unitat de Prevenció Operativa",
+    "L'Àrea de Mitjans Aeris de la DCE"
+   ],
+   "a": 1,
+   "e": "L'Àrea del Grup d'Actuació Forestal (art. 43) marca l'estratègia en incendis de vegetació, dona suport tècnic i proposa procediments i equipament.",
+   "p": "139"
+  },
+  {
+   "id": "t07-g093",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan dona assistència sanitària i suport psicològic al personal operatiu i assessora sanitàriament el comandament?",
+   "o": [
+    "La Unitat de Suport Operatiu",
+    "L'Àrea del Grup d'Actuacions Especials",
+    "La Unitat del Grup d'Emergències Mèdiques",
+    "L'Àrea Tècnica d'Emergències"
+   ],
+   "a": 2,
+   "e": "La Unitat del Grup d'Emergències Mèdiques (art. 45) dona assistència sanitària, proporciona suport psicològic al personal operatiu i assessora el comandament.",
+   "p": "139"
+  },
+  {
+   "id": "t07-g094",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan coordina els rescats i salvaments especials i assessora els comandaments?",
+   "o": [
+    "L'Àrea del Grup d'Actuacions Especials",
+    "La Unitat de Desenvolupament Operatiu",
+    "La Divisió de Planificació i Gestió",
+    "L'Àrea de la Sala Central de Coordinació"
+   ],
+   "a": 0,
+   "e": "L'Àrea del Grup d'Actuacions Especials (art. 44) coordina rescats i salvaments especials, assessora comandaments i controla recerques i rescats de muntanya i aquàtics.",
+   "p": "139"
+  },
+  {
+   "id": "t07-g095",
+   "tema": 7,
+   "of": null,
+   "q": "Quina divisió de l'SGO elabora protocols, desenvolupa el sistema de comandament i defineix i coordina la guàrdia, inclosa la de suport?",
+   "o": [
+    "La Divisió de Planificació i Gestió",
+    "La Divisió de Coordinació d'Emergències",
+    "La Divisió d'Emergències Climàtiques i GOE",
+    "La Divisió d'Operacions"
+   ],
+   "a": 3,
+   "e": "La Divisió d'Operacions (art. 46) elabora protocols, desenvolupa el sistema de comandament, defineix i coordina la guàrdia i planifica la resposta a grans emergències.",
+   "p": "140"
+  },
+  {
+   "id": "t07-g096",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan coordina i supervisa les actuacions tècniques en riscos tecnològics, col·lapses, incendis estructurals i rescats en mobilitat?",
+   "o": [
+    "L'Àrea Tècnica d'Emergències",
+    "L'Àrea del Grup d'Actuacions Especials",
+    "La Divisió d'Emergències Climàtiques i GOE",
+    "L'Àrea d'Innovació i Desenvolupament Operatiu"
+   ],
+   "a": 0,
+   "e": "L'Àrea Tècnica d'Emergències (art. 47 ter) coordina i supervisa les actuacions tècniques en riscos tecnològics, col·lapses, incendis estructurals i rescats en mobilitat.",
+   "p": "140"
+  },
+  {
+   "id": "t07-g097",
+   "tema": 7,
+   "of": null,
+   "q": "Quina unitat defineix criteris de rereguarda en esdeveniments de risc i fixa criteris per elaborar fitxes operatives d'elements de risc?",
+   "o": [
+    "La Unitat de Prevenció Tècnica",
+    "La Unitat de Prevenció Operativa",
+    "Les unitats territorials de prevenció",
+    "L'Àrea de Prevenció i Inspecció d'Incendis"
+   ],
+   "a": 1,
+   "e": "La Unitat de Prevenció Operativa (art. 51), dins la SGO, fixa criteris de rereguarda, de simulacres i de fitxes operatives. La Unitat de Prevenció Tècnica és de la SGT i treballa la normativa de prevenció.",
+   "p": "140"
+  },
+  {
+   "id": "t07-g098",
+   "tema": 7,
+   "of": null,
+   "q": "Quina divisió gestiona la mobilització de recursos i el muntatge de centres de comandament i defineix criteris de les sales territorials?",
+   "o": [
+    "La Divisió d'Operacions",
+    "La Divisió de Coordinació d'Emergències",
+    "La Divisió de Planificació i Gestió",
+    "La Divisió d'Emergències Climàtiques i GOE"
+   ],
+   "a": 1,
+   "e": "La Divisió de Coordinació d'Emergències (art. 52) gestiona la mobilització de recursos i el muntatge de centres de comandament i defineix criteris de les sales territorials.",
+   "p": "140"
+  },
+  {
+   "id": "t07-g099",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el Decret 12/2023, quin òrgan supervisa la gestió de les bases dels mitjans aeris?",
+   "o": [
+    "L'Àrea de Mobilitat Operativa",
+    "La Unitat de Suport Operatiu",
+    "L'Àrea de Mitjans Aeris",
+    "L'Àrea del Grup d'Actuació Forestal"
+   ],
+   "a": 2,
+   "e": "L'Àrea de Mitjans Aeris (art. 53) coordina la gestió operativa dels mitjans aeris i supervisa la gestió de les seves bases. Mobilitat Operativa defineix vehicles, embarcacions i aeronaus.",
+   "p": "140"
+  },
+  {
+   "id": "t07-g100",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan estableix els criteris de funcionament de les sales territorials de coordinació d'emergències i dirigeix els recursos de la Sala Central?",
+   "o": [
+    "L'Àrea de la Sala Central de Coordinació d'Emergències",
+    "La Unitat de Sala Territorial de cada regió",
+    "L'Àrea d'Operacions de cada regió",
+    "La Subdirecció General de Persones i Organització"
+   ],
+   "a": 0,
+   "e": "L'Àrea de la Sala Central de Coordinació d'Emergències (art. 54) dirigeix els recursos de la Sala Central i estableix els criteris de funcionament de les sales territorials.",
+   "p": "140"
+  },
+  {
+   "id": "t07-g101",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el Decret 12/2023, de quin personal gestiona la PRL l'Àrea de Gestió de cada regió d'emergències?",
+   "o": [
+    "Del personal regional, però no del dels parcs",
+    "Només del personal destinat als parcs",
+    "De tot el personal de la DGPEIS",
+    "Només dels bombers voluntaris de la regió"
+   ],
+   "a": 0,
+   "e": "L'Àrea de Gestió (art. 61) gestiona la PRL donant directrius als caps de parc i s'ocupa de la PRL del personal regional, no del dels parcs.",
+   "p": "141"
+  },
+  {
+   "id": "t07-g102",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el Decret 12/2023, quina d'aquestes regions d'emergències té adscrites només dues unitats territorials?",
+   "o": [
+    "La RE Girona",
+    "La RE Tarragona",
+    "La RE Metropolitana Nord",
+    "La RE Metropolitana Sud"
+   ],
+   "a": 1,
+   "e": "S'adscriuen 2 unitats territorials a Centre, Tarragona, Lleida, Pirineus i Terres de l'Ebre, i 3 a Metropolitana Nord, Metropolitana Sud i Girona.",
+   "p": "141"
+  },
+  {
+   "id": "t07-g103",
+   "tema": 7,
+   "of": null,
+   "q": "Segons el Decret 12/2023, quina funció té la Unitat de Sala Territorial de Coordinació d'Emergències?",
+   "o": [
+    "Fer sortides al territori i gestionar el personal i els recursos del parc de bombers, inclòs el manteniment de vehicles",
+    "Inspeccionar i coordinar els parcs que té assignats i la relació amb els ajuntaments",
+    "Implantar a les sales territorials els procediments de coordinació de guàrdia i els criteris de la Divisió",
+    "Marcar l'estratègia operativa en els incendis de vegetació de la regió"
+   ],
+   "a": 2,
+   "e": "La Unitat de Sala Territorial (art. 59) dirigeix i inspecciona els recursos de la sala i implanta els procediments de coordinació de guàrdia i els criteris de la Divisió. Les sortides són dels parcs i la inspecció de parcs, de les unitats territorials.",
+   "p": "141"
+  },
+  {
+   "id": "t07-g104",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan de la Subdirecció General Tècnica incorpora l'eficiència energètica i la sostenibilitat, la garantia de subministraments i les zones de pràctiques?",
+   "o": [
+    "L'Àrea d'Equipaments Operatius",
+    "L'Àrea d'Infraestructures i Sostenibilitat",
+    "L'Àrea de Logística",
+    "L'Àrea de Mobilitat Operativa de la SGT"
+   ],
+   "a": 1,
+   "e": "L'Àrea d'Infraestructures i Sostenibilitat (art. 66) analitza necessitats d'infraestructures i incorpora l'eficiència energètica, la sostenibilitat, els subministraments i les zones de pràctiques.",
+   "p": "143"
+  },
+  {
+   "id": "t07-g105",
+   "tema": 7,
+   "of": null,
+   "q": "Quina unitat estableix criteris d'interpretació de la normativa de prevenció i impulsa la sensibilització?",
+   "o": [
+    "La Unitat de Prevenció Operativa",
+    "L'Àrea de Comunicació i Premsa",
+    "La Unitat de Prevenció Tècnica",
+    "El Servei d'Organització i Dades"
+   ],
+   "a": 2,
+   "e": "La Unitat de Prevenció Tècnica (art. 68) dona suport a la normativa de prevenció, controla projectes i estableix criteris d'interpretació. La de Prevenció Operativa és de la SGO i tracta criteris operatius.",
+   "p": "143"
+  },
+  {
+   "id": "t07-g106",
+   "tema": 7,
+   "of": null,
+   "q": "Quina subdirecció general dirigeix l'elaboració de l'avantprojecte i el seguiment del pressupost de la Direcció General?",
+   "o": [
+    "La Subdirecció General Tècnica",
+    "La Subdirecció General de Persones i Organització",
+    "La Subdirecció General d'Assumptes Jurídics",
+    "La Subdirecció General de Contractació i Pressupost"
+   ],
+   "a": 3,
+   "e": "La SGCP (art. 71) dirigeix l'elaboració de l'avantprojecte i el seguiment del pressupost, controla la gestió econòmica i supervisa tota la contractació.",
+   "p": "143"
+  },
+  {
+   "id": "t07-g107",
+   "tema": 7,
+   "of": null,
+   "q": "Quina subdirecció general planifica les jubilacions i el relleu generacional i proposa canvis de la RLT?",
+   "o": [
+    "La Subdirecció General Tècnica",
+    "La Subdirecció General de Contractació i Pressupost",
+    "La Subdirecció General Operativa",
+    "La Subdirecció General de Persones i Organització"
+   ],
+   "a": 3,
+   "e": "La SGPO proposa canvis de RLT, valoració i perfils i planifica jubilacions, relleu generacional i programes de talent.",
+   "p": "143"
+  },
+  {
+   "id": "t07-g108",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan gestiona la responsabilitat patrimonial i el seguiment dels procediments judicials, inclosa l'assistència jurídica als bombers?",
+   "o": [
+    "La Subdirecció General de Persones i Organització",
+    "La Subdirecció General de Contractació i Pressupost",
+    "L'Àrea de Comunicació i Premsa de la Direcció General de la DGPEIS",
+    "La Subdirecció General d'Assumptes Jurídics i Institucionals"
+   ],
+   "a": 3,
+   "e": "La SGAJI (art. 80) gestiona recursos, responsabilitat patrimonial i seguiment de procediments judicials, incloses les citacions i l'assistència jurídica a bombers.",
+   "p": "144"
+  },
+  {
+   "id": "t07-g109",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan redacta les notes de premsa i analitza l'impacte mediàtic i la imatge del servei?",
+   "o": [
+    "El Servei d'Organització i Dades",
+    "La Subdirecció General d'Assumptes Jurídics",
+    "L'Àrea de Comunicació i Premsa",
+    "La Divisió de Planificació i Gestió"
+   ],
+   "a": 2,
+   "e": "L'Àrea de Comunicació i Premsa (art. 81) supervisa la informació, redacta notes de premsa i comunicats i analitza l'impacte mediàtic als mitjans i a les xarxes.",
+   "p": "144"
   }
  ]
 }

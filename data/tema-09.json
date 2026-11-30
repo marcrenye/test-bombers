@@ -2150,6 +2150,756 @@
    "a": 1,
    "e": "Una politja mòbil duplica la força (AM = 2); la fixa (AM = 1) només canvia la direcció i el diàmetre no influeix.",
    "p": "34"
+  },
+  {
+   "id": "t09-g053",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el Manual operatiu bàsic de Física, quina branca de la física estudia la calor i els seus efectes?",
+   "o": [
+    "L'electromagnetisme",
+    "La mecànica clàssica",
+    "La física nuclear",
+    "La termodinàmica"
+   ],
+   "a": 3,
+   "e": "El manual defineix la termodinàmica com la branca que estudia la calor i els seus efectes; l'electromagnetisme descriu la interacció entre camps elèctrics i magnètics i la mecànica analitza moviment, forces i energia.",
+   "p": "5"
+  },
+  {
+   "id": "t09-g054",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, com es defineix una magnitud?",
+   "o": [
+    "Qualsevol propietat d'un cos o fenomen que es pot mesurar",
+    "La mesura concreta que utilitzem per expressar una propietat",
+    "El valor numèric que resulta de fer una conversió d'unitats",
+    "La relació constant entre dues unitats d'una mateixa propietat"
+   ],
+   "a": 0,
+   "e": "Una magnitud és qualsevol propietat d'un cos o fenomen que es pot mesurar (massa, distància...); la unitat és la mesura que utilitzem per a aquesta magnitud.",
+   "p": "5"
+  },
+  {
+   "id": "t09-g055",
+   "tema": 9,
+   "of": null,
+   "q": "Quina és la unitat del SI de la intensitat de corrent i el seu símbol?",
+   "o": [
+    "El volt (V)",
+    "El coulomb (C)",
+    "L'ampere (A)",
+    "L'ohm (Ω)"
+   ],
+   "a": 2,
+   "e": "A la taula de magnituds fonamentals del SI, la intensitat de corrent (I) es mesura en ampere, de símbol A. Els altres no figuren entre les 7 unitats fonamentals.",
+   "p": "5"
+  },
+  {
+   "id": "t09-g056",
+   "tema": 9,
+   "of": null,
+   "q": "Segons la taula de magnituds derivades del manual, en quina unitat del SI es mesuren els angles?",
+   "o": [
+    "En graus sexagesimals (º)",
+    "En radiants (rad)",
+    "En graus centesimals (g)",
+    "En revolucions (rev)"
+   ],
+   "a": 1,
+   "e": "La taula de magnituds derivades indica que els angles (α, β) es mesuren en radiants (rad); el grau sexagesimal és una unitat comuna però no del SI (1 rad = 57,3º).",
+   "p": "6"
+  },
+  {
+   "id": "t09-g057",
+   "tema": 9,
+   "of": null,
+   "q": "A quants centímetres cúbics equival 1 litre segons la taula d'equivalències del manual?",
+   "o": [
+    "1.000 cm³",
+    "100 cm³",
+    "10.000 cm³",
+    "10 cm³"
+   ],
+   "a": 0,
+   "e": "La taula d'altres unitats comunes indica 1 L = 0,001 m³ = 1000 cm³.",
+   "p": "6"
+  },
+  {
+   "id": "t09-g058",
+   "tema": 9,
+   "of": null,
+   "q": "Segons la taula d'equivalències, a quantes revolucions per minut equival 1 rad/s?",
+   "o": [
+    "57,3 rpm",
+    "6,28 rpm",
+    "9,55 rpm",
+    "60 rpm"
+   ],
+   "a": 2,
+   "e": "Per a la velocitat angular, la taula del manual indica 1 rad/s = 9,55 rpm. El valor 57,3 correspon als graus d'1 radiant.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g059",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina unitat anglosaxona de pressió ens podem trobar en catàlegs i documentació tècnica?",
+   "o": [
+    "La lliura per polzada quadrada (psi)",
+    "El galó per minut (gpm)",
+    "El peu (feet)",
+    "La milla (mi)"
+   ],
+   "a": 0,
+   "e": "Entre les unitats anglosaxones citades, el psi (lliures per polzada quadrada) és l'única de pressió; el gpm és de cabal, i el peu i la milla són de longitud.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g060",
+   "tema": 9,
+   "of": null,
+   "q": "Quin prefix del SI indica que la unitat s'ha de multiplicar per 100?",
+   "o": [
+    "Hecto (h)",
+    "Deca (da)",
+    "Kilo (k)",
+    "Centi (c)"
+   ],
+   "a": 0,
+   "e": "A la taula de prefixos del SI, hecto (h) multiplica per 100; deca (da) per 10, kilo (k) per 1.000 i centi (c) divideix per 100.",
+   "p": "7"
+  },
+  {
+   "id": "t09-g061",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, què és un factor de conversió?",
+   "o": [
+    "Un nombre fix que permet passar qualsevol unitat a l'equivalent del SI",
+    "La potència de 10 que s'afegeix al principi d'una unitat del SI",
+    "La relació entre una magnitud fonamental i una de les derivades",
+    "Un quocient que equival a 1, amb la mateixa quantitat en unitats diferents"
+   ],
+   "a": 3,
+   "e": "El factor de conversió és un quocient o fracció que equival a 1: el numerador és igual al denominador però expressat en una altra unitat o múltiple (p. ex. 100 cm / 1 m). Els prefixos són una altra cosa.",
+   "p": "8"
+  },
+  {
+   "id": "t09-g062",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, com es defineix completament una magnitud escalar?",
+   "o": [
+    "Amb el mòdul, la direcció i el sentit",
+    "Amb un número i la unitat corresponent",
+    "Amb les seves components x, y i z",
+    "Amb el mòdul i el punt d'aplicació"
+   ],
+   "a": 1,
+   "e": "Una magnitud escalar es defineix completament amb un número i la unitat; només té valor o mòdul, sense direcció ni sentit (massa, temperatura, temps, volum).",
+   "p": "9"
+  },
+  {
+   "id": "t09-g063",
+   "tema": 9,
+   "of": null,
+   "q": "En la representació gràfica d'un vector, què indica l'origen de la fletxa?",
+   "o": [
+    "El sentit cap on es dirigeix",
+    "La direcció sobre la qual actua",
+    "El valor numèric de la magnitud",
+    "El punt d'aplicació de la magnitud"
+   ],
+   "a": 3,
+   "e": "Segons el manual, l'origen de la fletxa indica el punt d'aplicació; la punta indica el sentit, la línia la direcció i la longitud el mòdul.",
+   "p": "9"
+  },
+  {
+   "id": "t09-g064",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina de les afirmacions següents sobre la força és correcta?",
+   "o": [
+    "Només es pot exercir per contacte directe entre dos cossos",
+    "No pot provocar deformacions, només canvis de moviment",
+    "És una magnitud escalar que es mesura en joules (J)",
+    "Es pot exercir per contacte o a distància, com la gravetat"
+   ],
+   "a": 3,
+   "e": "La força es mesura en newtons, és vectorial, pot posar en moviment, aturar o desviar un objecte i també deformar-lo, i es pot exercir per contacte o a distància (gravetat, magnetisme).",
+   "p": "10"
+  },
+  {
+   "id": "t09-g065",
+   "tema": 9,
+   "of": null,
+   "q": "Què són les components Fx i Fy d'una força F segons el manual?",
+   "o": [
+    "Dues forces perpendiculars que produeixen el mateix efecte que F",
+    "Dues forces paral·leles i de sentit contrari que formen un parell",
+    "La força d'acció i la de reacció que apareixen sobre dos cossos",
+    "El mòdul de la força i l'angle que forma amb l'eix horitzontal"
+   ],
+   "a": 0,
+   "e": "Descompondre la força en Fx i Fy sobre uns eixos cartesians dona dues forces perpendiculars que produeixen el mateix efecte que la força F. Dues forces iguals i de sentit contrari en punts diferents formen un parell.",
+   "p": "10"
+  },
+  {
+   "id": "t09-g066",
+   "tema": 9,
+   "of": null,
+   "q": "Dues forces de 40 N, iguals en mòdul i direcció però de sentit contrari, actuen sobre un volant en punts separats 0,5 m. Quin és el valor del parell?",
+   "o": [
+    "80 Nm",
+    "40 Nm",
+    "0 Nm",
+    "20 Nm"
+   ],
+   "a": 3,
+   "e": "El parell es calcula multiplicant el valor d'una de les forces per la distància entre els punts d'aplicació: 40 N · 0,5 m = 20 Nm. No és nul: les forces s'anul·len en translació però produeixen rotació.",
+   "p": "10"
+  },
+  {
+   "id": "t09-g067",
+   "tema": 9,
+   "of": null,
+   "q": "Quina quantitat d'aigua (en kg) conté un dipòsit ple de base rectangular de 2 m per 2 m i 1 m d'alçada?",
+   "o": [
+    "400 kg",
+    "40.000 kg",
+    "4.000 kg",
+    "8.000 kg"
+   ],
+   "a": 2,
+   "e": "V = 2 · 2 · 1 = 4 m³; amb una densitat de l'aigua de 1000 kg/m³, la massa és 4 · 1000 = 4.000 kg, com a l'exemple pràctic del manual.",
+   "p": "12"
+  },
+  {
+   "id": "t09-g068",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, a quin tipus de triangles s'aplica el teorema de Pitàgores?",
+   "o": [
+    "A qualsevol triangle amb costats enters",
+    "Només als triangles equilàters",
+    "Només als triangles rectangles",
+    "A tots els triangles, siguin com siguin"
+   ],
+   "a": 2,
+   "e": "El manual indica que el teorema de Pitàgores s'aplica només a triangles rectangles (amb un angle de 90°).",
+   "p": "12"
+  },
+  {
+   "id": "t09-g069",
+   "tema": 9,
+   "of": null,
+   "q": "Quin dels triangles següents, segons la regla del 3-4-5, té segur un angle recte?",
+   "o": [
+    "El de costats 4, 5 i 6",
+    "El de costats 6, 8 i 12",
+    "El de costats 3, 5 i 7",
+    "El de costats 9, 12 i 15"
+   ],
+   "a": 3,
+   "e": "Qualsevol múltiple de 3-4-5 (6-8-10, 9-12-15...) és un triangle semblant amb un angle de 90° oposat al costat més llarg; 9-12-15 és 3-4-5 multiplicat per 3.",
+   "p": "13"
+  },
+  {
+   "id": "t09-g070",
+   "tema": 9,
+   "of": null,
+   "q": "Segons la taula de trigonometria bàsica del manual, quin és el valor aproximat del cosinus de 30º?",
+   "o": [
+    "0,5",
+    "0,7",
+    "0,57",
+    "0,866"
+   ],
+   "a": 3,
+   "e": "La taula dona cos 30º = √3/2 = 0,866; 0,5 és el cos de 60º, 0,7 el de 45º i 0,57 la tangent de 30º.",
+   "p": "13"
+  },
+  {
+   "id": "t09-g071",
+   "tema": 9,
+   "of": null,
+   "q": "Per calcular a quina distància de la façana s'ha de situar una autoescala coneixent la llargada del braç i l'angle amb el terra, quina funció trigonomètrica s'utilitza?",
+   "o": [
+    "El sinus",
+    "La tangent",
+    "El cosinus",
+    "El teorema de Pitàgores sol"
+   ],
+   "a": 2,
+   "e": "A l'exemple de l'autoescala, la distància a la façana és el costat adjacent i s'obté amb el cosinus (cos = adjacent/hipotenusa); l'alçada (costat oposat) s'obté amb el sinus.",
+   "p": "14"
+  },
+  {
+   "id": "t09-g072",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle surt del punt quilomètric 10 d'una carretera i circula a velocitat constant de 60 km/h durant 1,5 h. A quin punt quilomètric arriba?",
+   "o": [
+    "Al km 90",
+    "Al km 70",
+    "Al km 160",
+    "Al km 100"
+   ],
+   "a": 3,
+   "e": "En el MRU, xf = xi + v · t = 10 + 60 · 1,5 = 10 + 90 = 100 km. 90 km és la distància recorreguda, no la posició final.",
+   "p": "15"
+  },
+  {
+   "id": "t09-g073",
+   "tema": 9,
+   "of": null,
+   "q": "Quant de temps triga a aturar-se un vehicle a 90 km/h si frena amb una desacceleració constant de 5 m/s²?",
+   "o": [
+    "5 s",
+    "18 s",
+    "2,5 s",
+    "10 s"
+   ],
+   "a": 0,
+   "e": "Cal passar a m/s: 90 km/h = 25 m/s. t = (vf − vi)/a = (0 − 25)/(−5) = 5 s (mateix procediment que l'exemple 1 del manual). 18 s surt de no convertir els km/h a m/s.",
+   "p": "16"
+  },
+  {
+   "id": "t09-g074",
+   "tema": 9,
+   "of": null,
+   "q": "Un cos que es mou a 5 m/s experimenta una acceleració constant de 2 m/s² durant 10 s. Quina velocitat final assoleix?",
+   "o": [
+    "25 m/s",
+    "20 m/s",
+    "15 m/s",
+    "105 m/s"
+   ],
+   "a": 0,
+   "e": "En el MUA, vf = vi + a · t = 5 + 2 · 10 = 25 m/s.",
+   "p": "16"
+  },
+  {
+   "id": "t09-g075",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, com es defineix la velocitat mitjana?",
+   "o": [
+    "La velocitat constant que faria la mateixa distància en el mateix temps",
+    "La velocitat màxima assolida dividida entre el temps total del trajecte",
+    "La meitat de la velocitat final d'un cos que parteix del repòs total",
+    "La diferència entre la velocitat final i la inicial dividida pel temps"
+   ],
+   "a": 0,
+   "e": "La velocitat mitjana és aquella que, si fos constant, faria que el cos recorregués la mateixa distància en el mateix temps (vm = d/t). La diferència de velocitats dividida pel temps és l'acceleració.",
+   "p": "17"
+  },
+  {
+   "id": "t09-g076",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle pren una rotonda de 50 m de radi a una velocitat constant de 10 m/s. Quina és la seva acceleració centrípeta?",
+   "o": [
+    "5 m/s²",
+    "2 m/s²",
+    "0,2 m/s²",
+    "0 m/s²"
+   ],
+   "a": 1,
+   "e": "ac = v²/r = 10²/50 = 100/50 = 2 m/s². Encara que la velocitat sigui constant en mòdul, en canviar de direcció hi ha acceleració centrípeta.",
+   "p": "18"
+  },
+  {
+   "id": "t09-g077",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, què és la que s'anomena col·loquialment 'força centrífuga'?",
+   "o": [
+    "Una força real que empeny el vehicle cap a l'exterior de la corba",
+    "La força de fregament que fan els pneumàtics contra l'asfalt",
+    "La reacció que percebem, quan en realitat la força és cap al centre",
+    "L'acceleració tangencial que apareix quan el vehicle accelera"
+   ],
+   "a": 2,
+   "e": "El manual diu que és la mal anomenada força centrífuga: la percebem com si ens empenyés cap a fora, però la força real (centrípeta) és cap al centre i nosaltres percebem la reacció.",
+   "p": "18"
+  },
+  {
+   "id": "t09-g078",
+   "tema": 9,
+   "of": null,
+   "q": "Quan un vehicle de bombers agafa una corba, cap a on segueixen les eines que es deixen anar a l'interior?",
+   "o": [
+    "Cap al centre de la corba, seguint l'acceleració centrípeta",
+    "Cap enrere, en sentit contrari al del moviment del vehicle",
+    "Seguint la mateixa trajectòria circular que fa el vehicle",
+    "En línia recta, en la direcció tangencial a la trajectòria"
+   ],
+   "a": 3,
+   "e": "Per la llei d'inèrcia, les eines que es deixen anar en una corba segueixen en línia recta en la direcció tangencial a la trajectòria.",
+   "p": "18"
+  },
+  {
+   "id": "t09-g079",
+   "tema": 9,
+   "of": null,
+   "q": "Segons l'exemple del manual sobre la llei d'acció-reacció, quina és la força que fa avançar un vehicle?",
+   "o": [
+    "La reacció del terra, que empeny les rodes cap endavant",
+    "La força del motor, que empeny el terra cap endavant",
+    "La fricció de les rodes, que empeny el vehicle enrere",
+    "La inèrcia del vehicle, que el manté sempre en moviment"
+   ],
+   "a": 0,
+   "e": "Les rodes empenyen el terra cap enrere amb la força de fricció (acció) i el terra reacciona empenyent les rodes cap endavant, que és la força que fa avançar el vehicle.",
+   "p": "19"
+  },
+  {
+   "id": "t09-g080",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina de les afirmacions sobre la quantitat de moviment és correcta?",
+   "o": [
+    "És escalar, perquè només depèn de la massa i del mòdul de la velocitat",
+    "És vectorial i té sempre el sentit contrari al de la velocitat",
+    "És vectorial i té la mateixa direcció i sentit que la velocitat",
+    "És escalar i es mesura en joules, igual que l'energia cinètica"
+   ],
+   "a": 2,
+   "e": "La quantitat de moviment (p = m·v) és una magnitud vectorial amb la mateixa direcció i sentit que la velocitat; es mesura en kg·m/s.",
+   "p": "19"
+  },
+  {
+   "id": "t09-g081",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, en quines condicions es conserva la quantitat de moviment total d'un sistema?",
+   "o": [
+    "En un sistema aïllat, sense forces externes que hi actuïn",
+    "Només quan els cossos que xoquen tenen la mateixa massa",
+    "Només quan no hi ha cap deformació ni cap xoc entre cossos",
+    "En qualsevol sistema, encara que hi actuïn forces externes"
+   ],
+   "a": 0,
+   "e": "El principi de conservació estableix que en un sistema aïllat (sense forces externes) la quantitat de moviment total es manté constant abans i després d'un esdeveniment com un xoc.",
+   "p": "19"
+  },
+  {
+   "id": "t09-g082",
+   "tema": 9,
+   "of": null,
+   "q": "En el pèndol de Newton, què passa quan s'aixequen i es deixen caure dues boles d'un extrem?",
+   "o": [
+    "Surt disparada una sola bola amb el doble de velocitat per l'altre extrem",
+    "Surten disparades dues boles per l'altre extrem amb la mateixa velocitat",
+    "Es mouen totes les boles del centre a la meitat de la velocitat d'impacte",
+    "Surten quatre boles amb la meitat de velocitat que les que han impactat"
+   ],
+   "a": 1,
+   "e": "Amb dues boles, la quantitat de moviment és el doble i es transmet de bola a bola: surten dues boles per l'altre extrem amb la mateixa velocitat inicial.",
+   "p": "20"
+  },
+  {
+   "id": "t09-g083",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, què és el centre de masses d'un cos?",
+   "o": [
+    "El punt geomètric central de la base de recolzament del cos",
+    "El punt on es pot considerar concentrada tota la massa del cos",
+    "El punt on la suma de moments de les forces externes és màxima",
+    "El punt del cos que suporta la major part de la força del terra"
+   ],
+   "a": 1,
+   "e": "El centre de masses (o de gravetat) és el punt on es pot considerar concentrada tota la massa del cos, de manera que l'efecte de les forces externes és el mateix que en el cos real.",
+   "p": "21"
+  },
+  {
+   "id": "t09-g084",
+   "tema": 9,
+   "of": null,
+   "q": "En desplegar l'escala d'una autoescala i allunyar la cistella, què passa amb els estabilitzadors?",
+   "o": [
+    "Tots els estabilitzadors es descarreguen per igual a mesura que s'allunya",
+    "Els del costat de treball fan més força i els del costat contrari es descarreguen",
+    "Els del costat contrari fan més força i els del costat de treball es descarreguen",
+    "Tots fan la mateixa força, ja que el pes total del vehicle no canvia"
+   ],
+   "a": 1,
+   "e": "En allunyar o carregar la cistella el centre de masses es desplaça: els estabilitzadors del costat de treball fan més força i els del costat contrari es descarreguen, cosa que pot comprometre l'estabilitat.",
+   "p": "21"
+  },
+  {
+   "id": "t09-g085",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quan NO es fa treball?",
+   "o": [
+    "Quan la força i el desplaçament tenen el mateix sentit",
+    "Quan hi ha força però no hi ha desplaçament",
+    "Quan la força forma 60º amb la direcció del desplaçament",
+    "Quan la força té sentit contrari al del moviment"
+   ],
+   "a": 1,
+   "e": "Si no hi ha força però hi ha desplaçament, o hi ha força però no hi ha desplaçament, no hi ha treball. Si la força és contrària al moviment, el treball és negatiu, però existeix.",
+   "p": "23"
+  },
+  {
+   "id": "t09-g086",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes afirmacions sobre l'energia és correcta?",
+   "o": [
+    "És una magnitud vectorial que es mesura en watts",
+    "És una magnitud vectorial que es mesura en joules",
+    "És una magnitud escalar que es mesura en joules",
+    "És una magnitud escalar que es mesura en newtons"
+   ],
+   "a": 2,
+   "e": "L'energia és la capacitat de fer treball; és una magnitud escalar (només té valor, sense direcció ni sentit) i la seva unitat del SI és el joule (J). El watt és unitat de potència.",
+   "p": "23"
+  },
+  {
+   "id": "t09-g087",
+   "tema": 9,
+   "of": null,
+   "q": "En quina unitat s'expressa el moment d'inèrcia segons el manual?",
+   "o": [
+    "kg·m/s",
+    "N·m",
+    "kg·m²",
+    "kg/m²"
+   ],
+   "a": 2,
+   "e": "En la fórmula de l'energia cinètica de rotació (Er = ½·I·ω²), el moment d'inèrcia I es mesura en kg·m². kg·m/s és la quantitat de moviment i N·m el moment d'una força.",
+   "p": "24"
+  },
+  {
+   "id": "t09-g088",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, respecte a què es mesura l'alçada (h) en el càlcul de l'energia potencial gravitatòria?",
+   "o": [
+    "Respecte a un nivell de referència que escollim nosaltres",
+    "Sempre respecte al nivell del mar",
+    "Sempre respecte al centre de la Terra",
+    "Respecte al punt més alt del recorregut"
+   ],
+   "a": 0,
+   "e": "L'alçada es mesura respecte a un nivell de referència que nosaltres mateixos escollim; el que importa és la diferència d'energia potencial respecte a la referència triada (exemple del martell a la cistella).",
+   "p": "24"
+  },
+  {
+   "id": "t09-g089",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, en què es transforma majoritàriament l'energia que treuen del sistema les forces no conservatives?",
+   "o": [
+    "En energia potencial",
+    "En energia elàstica",
+    "En calor",
+    "En quantitat de moviment"
+   ],
+   "a": 2,
+   "e": "Forces com el fregament o la resistència aerodinàmica fan treball negatiu, i aquesta energia es transforma en altres formes, majoritàriament en calor.",
+   "p": "25"
+  },
+  {
+   "id": "t09-g090",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quin signe té sempre el treball realitzat per les forces no conservatives (Wnc)?",
+   "o": [
+    "Positiu, perquè aporten energia mecànica al sistema",
+    "Negatiu, perquè actuen en sentit contrari al moviment",
+    "Nul, perquè no modifiquen l'energia total del sistema",
+    "Depèn de si el cos puja o baixa per la trajectòria"
+   ],
+   "a": 1,
+   "e": "A l'equació Einicial + Wnc = Efinal, Wnc és el treball de les forces no conservatives, que sempre serà negatiu ja que són en sentit contrari al moviment.",
+   "p": "25-26"
+  },
+  {
+   "id": "t09-g091",
+   "tema": 9,
+   "of": null,
+   "q": "Una caixa recolzada en un terra horitzontal exerceix una força normal de 5.000 N. Si el coeficient de fregament és 0,4, quina és la força de fregament?",
+   "o": [
+    "12.500 N",
+    "2.000 N",
+    "5.000 N",
+    "200 N"
+   ],
+   "a": 1,
+   "e": "Ff = μ · FN = 0,4 · 5.000 N = 2.000 N. Dividir en lloc de multiplicar donaria 12.500 N.",
+   "p": "26"
+  },
+  {
+   "id": "t09-g092",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, què és l'adherència?",
+   "o": [
+    "La capacitat de dues superfícies de resistir el lliscament per la fricció",
+    "La força que oposa l'aire a l'avanç d'un objecte que el travessa",
+    "La pèrdua d'energia en forma de calor en els engranatges i coixinets",
+    "La força que fa una superfície perpendicularment sobre un objecte"
+   ],
+   "a": 0,
+   "e": "L'adherència és la capacitat de dues superfícies en contacte de resistir el lliscament relatiu gràcies a la fricció; mentre la força aplicada sigui inferior al fregament estàtic, hi ha adherència.",
+   "p": "27"
+  },
+  {
+   "id": "t09-g093",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quin d'aquests elements funciona gràcies a l'existència de la fricció?",
+   "o": [
+    "Els lubricants de la maquinària",
+    "Els nusos de les cordes",
+    "Els coixinets de les rodes",
+    "Els amortidors hidràulics"
+   ],
+   "a": 1,
+   "e": "El manual cita els frens, els pneumàtics i els nusos de les cordes com a aparells que funcionen gràcies a la fricció; els lubricants s'usen justament per minimitzar-la.",
+   "p": "27"
+  },
+  {
+   "id": "t09-g094",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, de quin d'aquests factors NO depèn la resistència aerodinàmica?",
+   "o": [
+    "Del coeficient aerodinàmic Cx",
+    "De la massa de l'objecte",
+    "De la superfície frontal",
+    "De la densitat de l'aire"
+   ],
+   "a": 1,
+   "e": "La resistència aerodinàmica depèn de la forma (Cx), de la superfície frontal, de la densitat de l'aire i sobretot de la velocitat; el manual no hi inclou la massa.",
+   "p": "27"
+  },
+  {
+   "id": "t09-g095",
+   "tema": 9,
+   "of": null,
+   "q": "Segons l'exemple del manual, quina diferència hi ha entre treure un cotxe d'un talús amb un tràctel manual o amb un cabestrant elèctric?",
+   "o": [
+    "El cabestrant fa menys treball perquè és una màquina més potent",
+    "Es fa el mateix treball, però el cabestrant ho fa en menys temps",
+    "El tràctel fa menys treball perquè s'hi aplica menys força a mà",
+    "El cabestrant fa més treball però en el mateix temps que el tràctel"
+   ],
+   "a": 1,
+   "e": "La potència és la rapidesa amb què es fa un treball: amb el cabestrant elèctric, més potent, es fa el mateix treball (pujar el cotxe) en poc temps.",
+   "p": "27"
+  },
+  {
+   "id": "t09-g096",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, per què la potència que arriba a les rodes d'un vehicle és sempre inferior a la que produeix el motor?",
+   "o": [
+    "Perquè les rodes tenen més massa que el motor del vehicle",
+    "Perquè la potència es divideix entre les quatre rodes",
+    "Perquè el moment d'inèrcia de les rodes acumula potència",
+    "Perquè una part es perd en els engranatges i coixinets"
+   ],
+   "a": 3,
+   "e": "El manual explica que la potència a les rodes és inferior a la del motor perquè una part es perd en els engranatges i coixinets (pèrdues per fregament).",
+   "p": "28"
+  },
+  {
+   "id": "t09-g097",
+   "tema": 9,
+   "of": null,
+   "q": "En una màquina simple ideal, la força d'entrada es desplaça 3 m mentre la de sortida es desplaça 0,5 m. Quin és l'avantatge mecànic?",
+   "o": [
+    "1,5",
+    "0,17",
+    "6",
+    "3,5"
+   ],
+   "a": 2,
+   "e": "Si es negligeix el fregament, AM = recorregut de la força d'entrada / recorregut de la de sortida = 3 / 0,5 = 6.",
+   "p": "29"
+  },
+  {
+   "id": "t09-g098",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quin és l'avantatge mecànic d'una palanca de primer gènere amb el fulcre exactament al centre?",
+   "o": [
+    "Més gran que 1",
+    "Igual a 1",
+    "Més petit que 1",
+    "Igual a 2"
+   ],
+   "a": 1,
+   "e": "En les palanques de primer gènere, si el fulcre es troba exactament al centre l'avantatge mecànic és igual a 1.",
+   "p": "30"
+  },
+  {
+   "id": "t09-g099",
+   "tema": 9,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes eines o màquines funciona com una palanca de tercer gènere?",
+   "o": [
+    "Una pota de cabra",
+    "Un trencanous",
+    "Unes alicates",
+    "Una canya de pescar"
+   ],
+   "a": 3,
+   "e": "El manual posa com a palanques de tercer gènere l'autoescala, el braç de la retroexcavadora, la canya de pescar i la pala del kayak; alicates i pota de cabra són de primer gènere i el trencanous de segon.",
+   "p": "30"
+  },
+  {
+   "id": "t09-g100",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força cal fer, sense fricció, per pujar un objecte de 2.000 N de pes per un pla inclinat de 30º?",
+   "o": [
+    "1.000 N",
+    "1.732 N",
+    "2.000 N",
+    "4.000 N"
+   ],
+   "a": 0,
+   "e": "F = P · sin α = 2.000 · sin 30º = 2.000 · 0,5 = 1.000 N.",
+   "p": "31"
+  },
+  {
+   "id": "t09-g101",
+   "tema": 9,
+   "of": null,
+   "q": "En l'exemple del manual, un cotxe de 2.000 kg estimbat en un talús de 45º es pot desfrenar i puja rodolant. Quina força de tracció cal fer amb el tràctel?",
+   "o": [
+    "Uns 25.200 N",
+    "Uns 20.000 N",
+    "Uns 11.200 N",
+    "Uns 14.000 N"
+   ],
+   "a": 3,
+   "e": "Si puja rodolant, la resistència al rodolament és negligible i només cal vèncer la component del pes: F = 20.000 · sin 45º ≈ 20.000 · 0,7 = 14.000 N, que no supera els 15.000 N del tràctel.",
+   "p": "32-33"
+  },
+  {
+   "id": "t09-g102",
+   "tema": 9,
+   "of": null,
+   "q": "En un cabestrant, què passa amb la velocitat de recollida del cable a mesura que s'hi van enrotllant capes?",
+   "o": [
+    "Disminueix, igual que la força de tracció disponible",
+    "Es manté constant, perquè el motor gira igual",
+    "Augmenta, a canvi de disminuir la força de tracció",
+    "Disminueix, a canvi d'augmentar la força de tracció"
+   ],
+   "a": 2,
+   "e": "En enrotllar-se capes augmenta el radi del tambor: la força de tracció disminueix molt i, a canvi, augmenta la velocitat.",
+   "p": "34"
   }
  ]
 }
