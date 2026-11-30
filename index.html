@@ -34,12 +34,17 @@ header{background:var(--red);color:#fff;padding:14px max(5vw,16px) 0}
 .badge[hidden]{display:none}.badge{display:inline-block;min-width:22px;padding:0 6px;border-radius:11px;background:var(--yel);color:#1b1617;font-size:13px;line-height:22px;margin-inline-start:6px}
 main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .syncwrap{max-width:760px;margin:14px auto 0;padding:0 max(4vw,14px)}
-.synctop{display:flex;align-items:center;gap:12px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px}
+.synctop{display:flex;align-items:center;gap:10px;height:66px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:0 10px 0 12px;overflow:hidden}
 .synctop.on{border-color:var(--ok)}
 .synctop .dot{flex:none;width:12px;height:12px;border-radius:50%;background:var(--mute)}.synctop.on .dot{background:var(--ok)}
-.synctop .st{flex:1;display:flex;flex-direction:column;line-height:1.35}.synctop .st b{font-weight:600}
-.synctop .st .hint{font-size:13px}#syncMsg:empty{display:none}
-.synctop .sb{flex:none;min-height:44px;padding:10px 16px;font-size:16px}
+.synctop.busy .dot{animation:pls 1s ease-in-out infinite}@keyframes pls{50%{opacity:.25}}
+.synctop .st{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.synctop .l1,.synctop .l2{display:flex;align-items:baseline;gap:8px;height:21px;min-width:0}
+.synctop .l1 b{font-weight:600}.synctop .l2{font-size:13px;color:var(--mute)}.synctop .msg{color:var(--redd)}
+.el{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.synctop .lnk{flex:none}
+.synctop .sb{flex:none;width:126px;min-height:44px;padding:0 6px;font-size:15px;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.synctop.busy .dot{animation:none}}
 .lnk{border:0;background:none;padding:0;color:var(--redd);text-decoration:underline;font-size:13px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .sec{margin-bottom:22px}
@@ -173,7 +178,7 @@ const SCOPE="https://www.googleapis.com/auth/drive.appdata";
 const SK="bombers_sync_v1",FNAME="progres.json",DRV="https://www.googleapis.com/drive/v3/files",UPL="https://www.googleapis.com/upload/drive/v3/files";
 let sync={linked:false,last:0};
 try{const s=localStorage.getItem(SK);if(s)sync=Object.assign(sync,JSON.parse(s))}catch(e){}
-let tok=null,tokExp=0,tokenClient=null,fileId=null,busy=false,pushT=null,syncMsg=sync.linked?"Toca «Sincronitzar» per carregar el que hagis fet en altres dispositius.":"";
+let tok=null,tokExp=0,tokenClient=null,fileId=null,busy=false,pushT=null,syncMsg=sync.linked?"Pendent de sincronitzar":"";
 const saveSync=()=>{try{localStorage.setItem(SK,JSON.stringify(sync))}catch(e){}};
 const tokenOk=()=>!!tok&&Date.now()<tokExp-60000;
 function merge(a,b){
@@ -218,32 +223,33 @@ async function push(){
   fileId=(await r.json()).id;
 }
 async function syncNow(){
-  if(busy||!tokenOk())return;busy=true;setSync("Sincronitzant…");
+  if(busy||!tokenOk())return;busy=true;setSync("");
   try{
     const remote=await pull();
     if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;store.hist=m.hist;store.tests=m.tests;try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
     await push();sync.last=Date.now();saveSync();setSync("");
     const sel=id=>document.getElementById(id).getAttribute("aria-selected")==="true";
     if(!run&&sel("tab-err"))viewErrors();else if(!run&&sel("tab-st"))viewStats();else{updBadge();refreshSyncCard()}
-  }catch(e){setSync(e&&e.message==="401"?"La sessió de Google ha caducat: toca «Sincronitzar».":"No s'ha pogut sincronitzar. Ho tornarem a provar.")}
+  }catch(e){setSync(e&&e.message==="401"?"Sessió caducada: torna a sincronitzar":"Error en sincronitzar")}
   finally{busy=false;refreshSyncCard()}
 }
 function connect(){
   getToken(sync.linked?"":"consent").then(()=>{sync.linked=true;saveSync();return syncNow()})
-    .catch(()=>setSync("No s'ha pogut connectar amb Google. Torna-ho a provar d'aquí a una estona."));
+    .catch(()=>setSync("No s'ha pogut connectar"));
 }
 function touchSync(){if(sync.linked&&!tokenOk()&&!busy)getToken("").then(syncNow).catch(()=>{})}
 function syncHtml(){
-  const when=sync.last?new Date(sync.last).toLocaleString("ca-ES",{dateStyle:"short",timeStyle:"short"}):"";
-  const txt=!sync.linked
-    ?`<b>Google Drive no connectat</b><span class="hint">Connecta'l per tenir els mateixos errors i estadístiques al mòbil i a l'ordinador.</span>`
-    :`<b>Google Drive connectat</b><span class="hint">${sync.last?"Última sincronització: "+esc(when):"Encara no s'ha sincronitzat."} · <button class="lnk" id="syncOff">Desconnectar</button></span>`;
-  return `<div class="synctop ${sync.linked?"on":""}"><i class="dot"></i><div class="st">${txt}<span class="hint" id="syncMsg">${esc(syncMsg)}</span></div>
+  const when=sync.last?new Date(sync.last).toLocaleString("ca-ES",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"";
+  const sub=syncMsg?`<span class="el msg">${esc(syncMsg)}</span>`
+    :!sync.linked?`<span class="el">Per tenir-ho a tots els dispositius</span>`
+    :`<span class="el">${sync.last?"Sincronitzat: "+esc(when):"Sense sincronitzar"}</span>`;
+  return `<div class="synctop ${sync.linked?"on":""} ${busy?"busy":""}"><i class="dot"></i>
+    <div class="st"><div class="l1"><b class="el">${sync.linked?"Drive connectat":"Drive no connectat"}</b></div><div class="l2">${sub}</div></div>
     <button class="btn ${sync.linked?"p":"s"} sb" id="syncBtn" ${busy?"disabled":""}>${busy?"Sincronitzant…":sync.linked?"Sincronitzar":"Connectar"}</button></div>`;
 }
 function bindSync(){
   const b=document.getElementById("syncBtn");if(b)b.onclick=()=>tokenOk()?syncNow():connect();
-  const o=document.getElementById("syncOff");if(o)o.onclick=()=>{try{if(tok)google.accounts.oauth2.revoke(tok,()=>{})}catch(e){}tok=null;fileId=null;sync={linked:false,last:0};saveSync();syncMsg="";refreshSyncCard()};
+  const o=document.getElementById("syncOff");if(o)o.onclick=()=>{try{if(tok)google.accounts.oauth2.revoke(tok,()=>{})}catch(e){}tok=null;fileId=null;sync={linked:false,last:0};saveSync();syncMsg="";refreshSyncCard();if(!run)viewSetup()};
 }
 function refreshSyncCard(){const c=document.getElementById("syncTop");if(c){c.innerHTML=syncHtml();bindSync()}}
 function setSync(m){syncMsg=m;refreshSyncCard()}
@@ -283,7 +289,9 @@ function viewSetup(){
       <span class="hint">de ${max} disponibles</span></div>
     <div class="row" style="margin-top:10px">${[5,10,20,40,70].map(v=>`<button class="pill" data-n="${v}" ${v>max?"disabled style='opacity:.4'":""}>${v}</button>`).join("")}</div>
     <p class="hint">L'examen oficial té 70 preguntes. Nota sobre 8; cada error resta 1/4 d'encert. Un test de 70 preguntes, amb tots els temes i tipus «Totes», compta com a simulacre d'examen a les estadístiques.</p>
-  </div>`;
+  </div>
+  ${sync.linked?`<p class="hint" style="text-align:center">Google Drive connectat. <button class="lnk" id="syncOff">Desconnectar</button></p>`:""}`;
+  bindSync();
   app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
   document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
   app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
