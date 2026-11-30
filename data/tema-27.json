@@ -2177,6 +2177,351 @@
    "a": 1,
    "e": "El Tipus 1c porta una línia d'aire externa i disposa d'una vàlvula automàtica que canvia a l'ERA si la pressió externa cau.",
    "p": "34"
+  },
+  {
+   "id": "t27-g122",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual d'intervenció bàsica en riscos NRBQ, amb quins factors han pres rellevància els riscos biològics?",
+   "o": [
+    "Amb la Guerra Freda i la carrera armamentística",
+    "Amb la globalització i la biotecnologia",
+    "Amb la concentració de plantes SEVESO",
+    "Amb l'increment del transport de mercaderies perilloses"
+   ],
+   "a": 1,
+   "e": "El manual diu que, amb la globalització i la biotecnologia, els riscos biològics han pres rellevància, especialment amb pandèmies com la grip A o la COVID-19. Les plantes SEVESO i el transport de MP expliquen l'augment del risc químic.",
+   "p": "4"
+  },
+  {
+   "id": "t27-g123",
+   "tema": 27,
+   "of": null,
+   "q": "Quin accident, juntament amb Txernòbil (1986), cita el manual com a exemple de risc nuclear amb milers de persones evacuades i zones d'exclusió de desenes de quilòmetres?",
+   "o": [
+    "Goiânia (1987)",
+    "Tokaimura (1999)",
+    "IQOXE (2020)",
+    "Fukushima (2011)"
+   ],
+   "a": 3,
+   "e": "L'exemple de risc nuclear són Txernòbil (1986) i Fukushima (2011). Goiânia és l'exemple de risc radiològic, IQOXE de risc químic i Tokaimura s'esmenta en l'evolució històrica dels riscos.",
+   "p": "5"
+  },
+  {
+   "id": "t27-g124",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, on es concentren més de la meitat de les instal·lacions radioactives de Catalunya?",
+   "o": [
+    "A la província de Tarragona",
+    "A Barcelona i la seva rodalia",
+    "A les comarques de Lleida",
+    "Al Camp de Tarragona i les Terres de l'Ebre"
+   ],
+   "a": 1,
+   "e": "Catalunya té 234 instal·lacions radioactives, més de la meitat de les quals són a Barcelona i la seva rodalia. A Tarragona hi ha els reactors nuclears (Vandellós II, Ascó I i Ascó II).",
+   "p": "5"
+  },
+  {
+   "id": "t27-g125",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, a més de la indústria química i el transport de matèries perilloses, quines xarxes són fonts de risc químic?",
+   "o": [
+    "Les xarxes de clavegueram i les depuradores",
+    "Les línies elèctriques d'alta tensió",
+    "Els oleoductes, gasoductes i etilenoductes",
+    "Les xarxes de reg i els canals de navegació"
+   ],
+   "a": 2,
+   "e": "El manual indica que les fonts de risc químic són la indústria química, les xarxes d'oleoductes, gasoductes i etilenoductes, i el transport de matèries perilloses per carretera i ferrocarril.",
+   "p": "6"
+  },
+  {
+   "id": "t27-g126",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quina base científica comparteixen els accidents per risc nuclear i per risc radiològic?",
+   "o": [
+    "La radiació ionitzant",
+    "La fissió nuclear",
+    "La contaminació biològica",
+    "La reacció química en cadena"
+   ],
+   "a": 0,
+   "e": "Tot i tenir orígens diferents, els accidents nuclears i radiològics comparteixen base científica: la radiació ionitzant. La fissió és pròpia del risc nuclear, però no del radiològic.",
+   "p": "8"
+  },
+  {
+   "id": "t27-g127",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quines són les causes principals de les explosions en els accidents per risc químic?",
+   "o": [
+    "L'acumulació de gasos inflamables o la ruptura de contenidors a pressió",
+    "Les barreges de netejadors domèstics amb lleixiu o amb àcids en entorns quotidians",
+    "La caiguda de materials combustibles en zones amb vapors tòxics",
+    "Els errors de comunicació entre l'expedidor i el transportista"
+   ],
+   "a": 0,
+   "e": "Les explosions generen ones de xoc i projecció de fragments; les causes principals són l'acumulació de gasos inflamables o la ruptura de contenidors a pressió per sobreescalfament o reaccions violentes.",
+   "p": "9"
+  },
+  {
+   "id": "t27-g128",
+   "tema": 27,
+   "of": null,
+   "q": "En els accidents de transport de matèries perilloses, quin d'aquests és un exemple d'accident SENSE afectació de la càrrega segons el manual?",
+   "o": [
+    "La fuita per una vàlvula trencada",
+    "L'explosió de la cisterna del vehicle",
+    "L'incendi del producte transportat",
+    "L'incendi en els frens del vehicle"
+   ],
+   "a": 3,
+   "e": "El manual distingeix els accidents sense afectació de la càrrega (incendis en frens, xocs, sortides de via...) dels que sí que l'afecten (fuites, incendis, explosions, trencament de vàlvules...).",
+   "p": "9"
+  },
+  {
+   "id": "t27-g129",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quina informació rellevant permet obtenir el rombe NFPA 704, que cal tenir en compte en l'ús d'aigua?",
+   "o": [
+    "L'estat d'agregació del producte",
+    "El número ONU de quatre xifres de la substància",
+    "Si el producte és incompatible amb l'aigua",
+    "La classe ADR del producte"
+   ],
+   "a": 2,
+   "e": "El rombe NFPA 704 permet identificar si el producte és incompatible amb l'aigua, cosa que cal tenir en compte en l'extinció o el refredament. En canvi, no n'identifica l'estat d'agregació.",
+   "p": "13"
+  },
+  {
+   "id": "t27-g130",
+   "tema": 27,
+   "of": null,
+   "q": "En l'exemple del manual de la caixa abandonada en un taller mecànic on un comptador Geiger detecta radiació elevada, què resulta ser la font?",
+   "o": [
+    "Una font de cesi-137 procedent d'un hospital abandonat",
+    "Material fissible d'una central nuclear",
+    "Una font d'una màquina antiga de gammagrafia industrial",
+    "Un instrument de mesura amb font radioactiva d'una obra pública"
+   ],
+   "a": 2,
+   "e": "L'exemple del manual descriu una font radiològica d'una màquina antiga de gammagrafia industrial. La font de cesi-137 d'un hospital abandonat correspon a l'accident de Goiânia.",
+   "p": "15"
+  },
+  {
+   "id": "t27-g131",
+   "tema": 27,
+   "of": null,
+   "q": "En l'exemple del manual d'un centre logístic amb una alerta de sobres sospitosos, quin agent es busca amb els sensors biològics?",
+   "o": [
+    "El virus de la grip A",
+    "Bacillus anthracis (àntrax)",
+    "El SARS-CoV-2",
+    "Toxines d'aigües fecals"
+   ],
+   "a": 1,
+   "e": "En l'exemple, s'utilitzen sensors biològics per detectar l'eventual presència de Bacillus anthracis (àntrax), sense resultat positiu.",
+   "p": "15"
+  },
+  {
+   "id": "t27-g132",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quin document del producte implicat cal sol·licitar o recopilar, quan sigui possible, com a documentació complementària?",
+   "o": [
+    "La fitxa de seguretat (MSDS o FDS)",
+    "La carta de ports del transportista",
+    "El certificat de manteniment anual",
+    "La fitxa operativa FOER del parc"
+   ],
+   "a": 0,
+   "e": "Entre la documentació complementària, el manual cita la fitxa de seguretat (MSDS o FDS) del producte, els projectes o registres industrials, els plànols actualitzats i els contactes tècnics de l'empresa.",
+   "p": "15"
+  },
+  {
+   "id": "t27-g133",
+   "tema": 27,
+   "of": null,
+   "q": "En la metodologia Font-Flux-Diana, què implica analitzar el flux?",
+   "o": [
+    "Determinar la mida i l'estat físic del risc inicial",
+    "Identificar cap on va el perill i a quina velocitat",
+    "Localitzar les víctimes directes i potencials",
+    "Decidir com tapar la fuita a la canonada"
+   ],
+   "a": 1,
+   "e": "Analitzar el flux implica identificar cap on va el perill i a quina velocitat ho fa, per determinar les zones que seran afectades. La mida i l'estat físic corresponen a l'avaluació de la font.",
+   "p": "17"
+  },
+  {
+   "id": "t27-g134",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, sobre què actuen principalment les maniobres de contenció i mitigació (ofensives)?",
+   "o": [
+    "Sobre la població i els actuants",
+    "Només sobre les dianes potencials",
+    "Sobre el zonatge i la descontaminació",
+    "Sobre el flux o sobre la font"
+   ],
+   "a": 3,
+   "e": "Les maniobres de contenció i mitigació (ofensives) actuen principalment sobre el flux o sobre la font; les de protecció i seguretat (defensives) actuen sobre les dianes, tant la població com els actuants.",
+   "p": "19"
+  },
+  {
+   "id": "t27-g135",
+   "tema": 27,
+   "of": null,
+   "q": "En la maniobra de taponament, quina eina cal per introduir les falques de fusta?",
+   "o": [
+    "Una clau de vàlvules",
+    "Una mordassa química",
+    "Una maceta",
+    "Un coixí de taponament"
+   ],
+   "a": 2,
+   "e": "El manual indica que cal una maceta per introduir les falques, que han de fer la pressió justa per limitar la fuita sense engrandir l'esquerda. La mordassa és pròpia de l'embridament.",
+   "p": "21"
+  },
+  {
+   "id": "t27-g136",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, què requereix la maniobra de transvasament, considerada tècnica i de risc elevat?",
+   "o": [
+    "Coneixement del producte, bombeig adequat i supervisió continuada",
+    "Només una cortina d'aigua polvoritzada al voltant de la cisterna danyada",
+    "La dilució prèvia del producte amb aigua abundant",
+    "L'obertura controlada d'una vàlvula de fase gas"
+   ],
+   "a": 0,
+   "e": "El transvasament requereix coneixement del producte, sistemes de bombeig adequats i supervisió continuada. Obrir una vàlvula de fase gas és la maniobra de despressuritzar.",
+   "p": "21"
+  },
+  {
+   "id": "t27-g137",
+   "tema": 27,
+   "of": null,
+   "q": "Amb quins mitjans es projecta l'aigua polvoritzada en la maniobra d'abatiment de núvol?",
+   "o": [
+    "Amb lones o escumes que cobreixin el vessament",
+    "Amb dutxes portàtils i sistemes de túnel",
+    "Amb un acortinador, una llança o un monitor",
+    "Amb ventiladors certificats ATEX"
+   ],
+   "a": 2,
+   "e": "L'abatiment de núvol consisteix a projectar aigua polvoritzada amb acortinador, llança o monitor per crear una barrera d'aigua. Les lones i escumes són de la supressió de vapors.",
+   "p": "22"
+  },
+  {
+   "id": "t27-g138",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, com s'ha de considerar el material absorbent un cop utilitzat en la maniobra d'absorció?",
+   "o": [
+    "Com a residu contaminat",
+    "Com a material reutilitzable",
+    "Com a residu urbà ordinari",
+    "Com a agent neutralitzant"
+   ],
+   "a": 0,
+   "e": "En la maniobra d'absorció (terres i sepiolita), el manual indica que s'ha de considerar el material absorbent utilitzat com a residu contaminat.",
+   "p": "24"
+  },
+  {
+   "id": "t27-g139",
+   "tema": 27,
+   "of": null,
+   "q": "Segons la taula resum de maniobres del manual, quina d'aquestes maniobres es classifica com a maniobra de mitigació?",
+   "o": [
+    "L'embridament",
+    "La despressurització",
+    "El tancament i aïllament",
+    "La ventilació"
+   ],
+   "a": 3,
+   "e": "A la taula resum, la ventilació (eliminar vapors d'espais tancats) és una maniobra de mitigació, com l'abatiment, la supressió de vapors, la dilució i l'absorció. Embridament, despressuritzar i tancament són de contenció.",
+   "p": "27"
+  },
+  {
+   "id": "t27-g140",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, en quina zona s'ubica el Centre de Comandament Avançat (CCA)?",
+   "o": [
+    "A la zona calenta",
+    "A la zona tèbia",
+    "A l'ABD",
+    "A la zona freda"
+   ],
+   "a": 3,
+   "e": "La zona freda és l'àrea lliure de contaminació on s'ubiquen el CCA, la coordinació amb altres cossos i la presa de decisions tàctiques.",
+   "p": "29"
+  },
+  {
+   "id": "t27-g141",
+   "tema": 27,
+   "of": null,
+   "q": "En el procediment general de descontaminació, quins elements dels vehicles destaca el manual que cal descontaminar?",
+   "o": [
+    "Els retrovisors, els vidres i les antenes",
+    "Les rodes i els elements exposats",
+    "La cabina i els seients",
+    "Els motors i els filtres d'aire"
+   ],
+   "a": 1,
+   "e": "El manual indica que els vehicles, especialment les rodes i altres elements que hagin tingut exposició o contacte, també s'han de descontaminar.",
+   "p": "30"
+  },
+  {
+   "id": "t27-g142",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, quin tipus de descontaminació és la més habitual i versàtil?",
+   "o": [
+    "La descontaminació a l'aire (venteig)",
+    "La descontaminació per encapsulament",
+    "La descontaminació química amb amfòters",
+    "La descontaminació amb aigua"
+   ],
+   "a": 3,
+   "e": "La descontaminació amb aigua (de baix o alt cabal) és la més habitual i versàtil i permet eliminar gran part de la contaminació química o biològica. El venteig es considera passiu.",
+   "p": "31"
+  },
+  {
+   "id": "t27-g143",
+   "tema": 27,
+   "of": null,
+   "q": "Segons el manual, com s'utilitza el vestit de protecció a líquids (antiesquitxos)?",
+   "o": [
+    "Sota l'EPI habitual, en contacte amb la pell",
+    "Sobre l'EPI habitual d'intervenció",
+    "Sempre dins d'un vestit tipus 1 ET",
+    "Només amb una línia d'aire extern"
+   ],
+   "a": 1,
+   "e": "El vestit antiesquitxos s'utilitza sobre l'EPI habitual d'intervenció i proporciona protecció afegida contra líquids inflamables o corrosius.",
+   "p": "33"
+  },
+  {
+   "id": "t27-g144",
+   "tema": 27,
+   "of": null,
+   "q": "Què signifiquen les sigles ET del vestit NRBQ Tipus 1 ET que han d'utilitzar els equips d'emergència?",
+   "o": [
+    "Emergency Team",
+    "Equip Tècnic",
+    "Estanc Total",
+    "Exposició Total"
+   ],
+   "a": 0,
+   "e": "El manual adverteix que no s'han de confondre els vestits EN 943-1 amb el dels equips d'emergència, que ha de ser Tipus 1 ET (Emergency Team), segons l'EN 943-2.",
+   "p": "34"
   }
  ]
 }
