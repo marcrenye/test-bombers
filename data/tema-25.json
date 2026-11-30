@@ -1247,6 +1247,756 @@
    "a": 0,
    "e": "Aplicacions: atac directe sobre flama baixa, rebaixar intensitat abans d'eines manuals, i refrescament i remat.",
    "p": "28"
+  },
+  {
+   "id": "t25-g084",
+   "tema": 25,
+   "of": null,
+   "q": "Segons les fites clau de l'evolució del sistema, què va passar l'any 1982?",
+   "o": [
+    "La institucionalització del Cos de Bombers de la Generalitat",
+    "La creació del programa Foc Verd de prevenció forestal",
+    "El naixement de les Agrupacions de Defensa Forestal (ADF)",
+    "La regulació i formalització de l'ús del foc tècnic com a eina de gestió"
+   ],
+   "a": 0,
+   "e": "El 1982 la restauració democràtica permet la creació (institucionalització) del Cos de Bombers de la Generalitat. Les ADF neixen el 1986, el Foc Verd el 1994 i la regulació del foc tècnic és del 2006.",
+   "p": "5"
+  },
+  {
+   "id": "t25-g085",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quina de les següents NO és una de les causes citades de l'augment descontrolat de la càrrega de combustible als boscos?",
+   "o": [
+    "L'abandonament agrícola i ramader",
+    "El declivi de la gestió forestal tradicional",
+    "L'augment de les cremes prescrites",
+    "La urbanització dispersa sense franges de protecció"
+   ],
+   "a": 2,
+   "e": "El manual cita l'abandonament agrícola i ramader, el declivi de la gestió forestal tradicional i la urbanització dispersa sense franges de protecció. Les cremes prescrites són, al contrari, una eina de gestió del combustible.",
+   "p": "6"
+  },
+  {
+   "id": "t25-g086",
+   "tema": 25,
+   "of": null,
+   "q": "Quina generació d'incendis forestals es caracteritza per la intensitat i la capacitat de generar focus secundaris a gran distància, amb l'anàlisi tècnica del foc i el foc tècnic com a resposta?",
+   "o": [
+    "Segona generació (1970-1980)",
+    "Tercera generació (1980-2000)",
+    "Quarta generació (2000-2010)",
+    "Primera generació (1950-1970)"
+   ],
+   "a": 1,
+   "e": "La tercera generació (1980-2000) es defineix per la intensitat i els focus secundaris a gran distància; la resposta és l'anàlisi tècnica del foc i el foc tècnic. La segona es caracteritza per la velocitat i la quarta per la interfase urbana-forestal.",
+   "p": "7"
+  },
+  {
+   "id": "t25-g087",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quina és la clau per fer front a la sisena generació d'incendis forestals?",
+   "o": [
+    "L'augment de recursos d'extinció i el desplegament immediat de tots els mitjans",
+    "La creació de tallafocs i la sectorització del territori",
+    "La defensa de nuclis habitats i el seguiment tecnològic",
+    "La prevenció, l'adaptació del territori i la resiliència col·lectiva"
+   ],
+   "a": 3,
+   "e": "Per a la sisena generació (a partir de 2016), incendis que poden superar qualsevol capacitat de resposta convencional, la clau és la prevenció, l'adaptació del territori i la resiliència col·lectiva. L'augment de recursos és la solució de la segona generació, els tallafocs de la primera i la defensa de nuclis habitats de la quarta.",
+   "p": "7"
+  },
+  {
+   "id": "t25-g088",
+   "tema": 25,
+   "of": null,
+   "q": "Quin organisme va crear el GRAF l'any 1999?",
+   "o": [
+    "L'Institut de Seguretat Pública de Catalunya",
+    "La Direcció General de Protecció Civil",
+    "La Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
+    "El Departament d'Agricultura, a través del Cos d'Agents Rurals de la Generalitat"
+   ],
+   "a": 2,
+   "e": "El GRAF va ser creat l'1 de març de 1999 per la Direcció General de Prevenció, Extinció d'Incendis i Salvaments. L'ISPC hi apareix com a canal de la formació interna i externa que imparteix el GRAF.",
+   "p": "8"
+  },
+  {
+   "id": "t25-g089",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quina eina manual va introduir el GRAF en l'atac indirecte?",
+   "o": [
+    "La pulaski",
+    "El batefocs",
+    "La motxilla d'aigua",
+    "El rasclet"
+   ],
+   "a": 0,
+   "e": "Entre les funcions del GRAF hi ha la introducció d'eines manuals com la pulaski en l'atac indirecte.",
+   "p": "8"
+  },
+  {
+   "id": "t25-g090",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, de quines maneres es pot plantejar el control del cap d'un incendi forestal?",
+   "o": [
+    "Exclusivament amb atac directe frontal amb línies d'aigua sobre el mateix cap",
+    "Només amb descàrregues de mitjans aeris sobre el front",
+    "Amb atac directe des de la cua cap al cap amb eines manuals",
+    "Per confinament, maniobres indirectes o accions des de flancs segurs"
+   ],
+   "a": 3,
+   "e": "L'actuació directa sobre el cap és molt arriscada; el seu control es pot plantejar per confinament, maniobres indirectes o accions des de flancs segurs.",
+   "p": "9"
+  },
+  {
+   "id": "t25-g091",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, què caracteritza els flancs d'un incendi forestal?",
+   "o": [
+    "Concentren el màxim de radiació, convecció i velocitat de propagació",
+    "El foc hi avança a velocitats moderades i sovint s'hi fan atacs directes",
+    "El foc s'hi propaga en direcció oposada al vent i al pendent",
+    "Són l'únic lloc on es pot fer un atac directe segur en incendis de baixa intensitat"
+   ],
+   "a": 1,
+   "e": "Als flancs el foc avança a velocitats moderades i sovint són els llocs escollits per a maniobres d'atac directe o combinades. El màxim de radiació i velocitat és al cap, i la propagació contra vent i pendent és pròpia de la cua.",
+   "p": "9"
+  },
+  {
+   "id": "t25-g092",
+   "tema": 25,
+   "of": null,
+   "q": "Per què s'ha de controlar la cua d'un incendi forestal tot i ser la part menys activa?",
+   "o": [
+    "Perquè pot augmentar d'intensitat si arriba a un punt de canvi de comportament",
+    "Perquè és on es concentra la major part dels focus secundaris",
+    "Perquè és la part on el foc avança més empès pel vent",
+    "Perquè és el punt on s'inicia sempre l'eix de propagació principal de l'incendi"
+   ],
+   "a": 0,
+   "e": "La cua, malgrat ser la part menys activa, s'ha de controlar ja que pot augmentar d'intensitat si arriba a un punt de canvi de comportament.",
+   "p": "10"
+  },
+  {
+   "id": "t25-g093",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, com es defineix el perímetre de l'incendi forestal?",
+   "o": [
+    "Línia imaginària que uneix el punt d'inici de l'incendi amb el cap del front actiu",
+    "Franja oberta fins a sòl mineral que delimita l'avanç del front",
+    "Línia tancada que engloba totes les zones afectades, incloent focus secundaris incorporats",
+    "Línia que uneix els extrems dels dos flancs passant pel davant del cap de l'incendi"
+   ],
+   "a": 2,
+   "e": "El perímetre és la línia tancada que engloba totes les zones afectades pel foc: cap, flancs, cua i qualsevol focus secundari incorporat. La línia del punt d'inici al cap és l'eix de propagació.",
+   "p": "10"
+  },
+  {
+   "id": "t25-g094",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, per què el control dels focus secundaris ha de ser prioritari?",
+   "o": [
+    "Perquè sempre apareixen a la cua de l'incendi",
+    "Perquè poden esdevenir nous caps de l'incendi",
+    "Perquè són la causa més habitual de represes",
+    "Perquè només es poden extingir amb mitjans aeris"
+   ],
+   "a": 1,
+   "e": "Els focus secundaris són un dels principals riscos de propagació i el seu control ha de ser prioritari, ja que poden esdevenir nous caps. La causa més habitual de represes és una rematada deficient.",
+   "p": "10"
+  },
+  {
+   "id": "t25-g095",
+   "tema": 25,
+   "of": null,
+   "q": "Quina de les següents NO és una avantatge de la numeració de sectors per parells i senars, segons el manual?",
+   "o": [
+    "Facilitar la ràdio-comunicació per identificar les diferents zones de l'incendi",
+    "Reduir errors de localització en situacions complexes",
+    "Definir els sectors amb un criteri comú de denominació",
+    "Assignar automàticament els mitjans aeris als sectors parells"
+   ],
+   "a": 3,
+   "e": "La codificació permet facilitar la ràdio-comunicació, reduir errors de localització i definir els sectors amb un criteri comú. A l'exemple del manual els sectors 2 i 4 tenen suport aeri, però no és cap regla automàtica.",
+   "p": "11"
+  },
+  {
+   "id": "t25-g096",
+   "tema": 25,
+   "of": null,
+   "q": "Com s'anomena el sistema de denominació de sectors utilitzat a França, segons el manual?",
+   "o": [
+    "Divisions identificades amb lletres en sentit horari",
+    "Sectors numèrics de parells al flanc dret i senars a l'esquerre",
+    "Zonage, amb zones numerades o anomenades segons la topografia",
+    "Quadrants anomenats segons els punts cardinals del cap"
+   ],
+   "a": 2,
+   "e": "A França divideixen l'incendi en zones anomenades «Zonage», numerades o anomenades segons la topografia (Zone Nord, Zone Sud). Les divisions amb lletres són el sistema dels Estats Units.",
+   "p": "11"
+  },
+  {
+   "id": "t25-g097",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quin dels següents espais NO és un exemple d'incendi de vegetació urbana?",
+   "o": [
+    "Una urbanització en entorn forestal amb habitatges disseminats",
+    "Un parc o jardí dins d'un nucli urbà consolidat",
+    "Una riera amb vegetació densa dins del nucli urbà",
+    "Un solar amb herba seca o vegetació abandonada"
+   ],
+   "a": 0,
+   "e": "La vegetació urbana inclou parcs i jardins, rambles o rieres amb vegetació densa i solars amb herba seca dins de nuclis urbans consolidats. Les urbanitzacions en entorn forestal corresponen a la interfície urbà-forestal (IUF).",
+   "p": "13"
+  },
+  {
+   "id": "t25-g098",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, en quins terrenys són especialment difícils d'extingir els focs de subsòl?",
+   "o": [
+    "En terrenys rocosos amb poca vegetació i sòl molt prim",
+    "En camps de cereal sec i madur",
+    "En pendents orientats al nord i ombrívols",
+    "En terrenys amb torba o matèria orgànica espessa"
+   ],
+   "a": 3,
+   "e": "Els focs de subsòl són dificultosos d'extingir, especialment en terrenys amb torba o matèria orgànica espessa, i poden restar latents dies o setmanes.",
+   "p": "14"
+  },
+  {
+   "id": "t25-g099",
+   "tema": 25,
+   "of": null,
+   "q": "Quins focs de superfície poden arribar fins a tres metres de flama, saltar pistes i afectar puntualment matolls i capçades?",
+   "o": [
+    "Els de baixa intensitat",
+    "Els de mitjana intensitat",
+    "Els d'alta intensitat",
+    "Els focs de subsòl latents"
+   ],
+   "a": 1,
+   "e": "Els focs de superfície de mitjana intensitat arriben fins a tres metres i poden saltar pistes i afectar puntualment matolls i capçades. Els de baixa no arriben a un metre i els d'alta superen els cinc.",
+   "p": "15"
+  },
+  {
+   "id": "t25-g100",
+   "tema": 25,
+   "of": null,
+   "q": "Com s'anomena el foc de capçades en què el foc es propaga per la superfície i per les capçades simultàniament?",
+   "o": [
+    "Foc de capçades passiu",
+    "Foc de capçades actiu",
+    "Antorxeig",
+    "Foc de subsòl"
+   ],
+   "a": 0,
+   "e": "En el foc de capçades passiu el combustible superficial i les capçades cremen alhora. En l'actiu el foc es propaga per les capçades sovint independentment de la superfície, i en l'antorxeig arriba només esporàdicament a les capçades.",
+   "p": "15"
+  },
+  {
+   "id": "t25-g101",
+   "tema": 25,
+   "of": null,
+   "q": "Segons la classificació per afectació, com es defineix l'«incendi forestal» (entre el conat i el GIF)?",
+   "o": [
+    "Incendi de vegetació que no supera una hectàrea d'extensió afectada",
+    "Incendi que afecta més de 500 ha de superfície forestal",
+    "De desenes o centenars d'ha, controlable amb recursos locals o regionals",
+    "Incendi que supera de forma sostinguda la capacitat dels sistemes d'extinció"
+   ],
+   "a": 2,
+   "e": "L'incendi forestal és el de desenes o centenars d'hectàrees que es pot controlar amb recursos locals o regionals. El conat no supera 1 ha i el GIF supera la capacitat d'extinció, afecta la població de forma important o més de 500 ha.",
+   "p": "16"
+  },
+  {
+   "id": "t25-g102",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quin és el factor condicional que s'afegeix als tres factors fonamentals dels patrons de propagació?",
+   "o": [
+    "La humitat relativa de l'aire",
+    "La presència d'una tempesta propera",
+    "L'hora del dia i la radiació solar",
+    "La continuïtat horitzontal del combustible"
+   ],
+   "a": 1,
+   "e": "El foc segueix patrons influenciats per tres factors fonamentals (topografia, vent i combustible) i un condicional: si hi ha una tempesta propera.",
+   "p": "16"
+  },
+  {
+   "id": "t25-g103",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, què passa quan una tempesta propera a un incendi forestal comença a descarregar?",
+   "o": [
+    "Els vents entren cap al nucli tempestuós i el foc hi és atret de forma progressiva",
+    "La pluja extingeix el front i s'estabilitza el perímetre",
+    "Els vents topogràfics s'inverteixen i passen a ser ascendents",
+    "Corrents descendents projecten els vents cap a fora en múltiples direccions"
+   ],
+   "a": 3,
+   "e": "Quan la tempesta descarrega es produeixen corrents descendents que projecten els vents cap a fora, sovint en múltiples direccions. Mentre s'està formant, en canvi, els vents entren cap al nucli i el foc hi pot ser atret.",
+   "p": "20"
+  },
+  {
+   "id": "t25-g104",
+   "tema": 25,
+   "of": null,
+   "q": "Segons la taula comparativa de patrons de propagació, quin és el risc principal d'un incendi topogràfic?",
+   "o": [
+    "Focs secundaris generats a gran distància",
+    "Col·lapse de la columna convectiva",
+    "Acceleració sobtada en vessant ascendent",
+    "Canvi sobtat de direcció per la tempesta"
+   ],
+   "a": 2,
+   "e": "La taula assigna al patró topogràfic el risc d'acceleració sobtada en vessant ascendent. Els focs secundaris són el risc del patró de vent i el col·lapse de columna, del convectiu.",
+   "p": "21"
+  },
+  {
+   "id": "t25-g105",
+   "tema": 25,
+   "of": null,
+   "q": "Quina informació ens dona una columna de fum completament vertical a l'arribada a un incendi forestal?",
+   "o": [
+    "Que l'efecte del vent és escàs",
+    "Que es tracta d'un foc de vent",
+    "Que hi ha una tempesta propera",
+    "Que el foc està gairebé extingit"
+   ],
+   "a": 0,
+   "e": "La inclinació indica la força i direcció del vent: una columna vertical indica que l'efecte del vent és escàs; una de fortament inclinada apunta a un foc de vent i una de partida, a vents canviants o inestabilitat.",
+   "p": "21"
+  },
+  {
+   "id": "t25-g106",
+   "tema": 25,
+   "of": null,
+   "q": "Si observem una columna de fum blanca, quin tipus de combustió ens indica?",
+   "o": [
+    "Combustió parcial de combustibles amb humitat mitjana",
+    "Combustió intensa de materials secs i molt disponibles",
+    "Combustió d'estructures i materials sintètics",
+    "Combustió de matèries verdes o humides i vapor d'aigua"
+   ],
+   "a": 3,
+   "e": "La columna blanca indica combustió de matèries verdes o humides i vapor d'aigua; la grisa, combustió parcial i humitat mitjana; la negra, combustió intensa de materials secs.",
+   "p": "22"
+  },
+  {
+   "id": "t25-g107",
+   "tema": 25,
+   "of": null,
+   "q": "En l'anàlisi de la columna de fum, què pot indicar l'observació de diverses columnes petites?",
+   "o": [
+    "Un foc concentrat d'alta intensitat",
+    "Ignicions múltiples o propagació erràtica",
+    "Que el vent general té poca força",
+    "Un foc feble a punt de quedar controlat"
+   ],
+   "a": 1,
+   "e": "Pel que fa al nombre i dispersió de focus, una sola columna indica foc concentrat i diverses columnes petites, ignicions múltiples o propagació erràtica.",
+   "p": "22"
+  },
+  {
+   "id": "t25-g108",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quin dels següents NO és un dels elements clau de la columna de fum que s'analitzen?",
+   "o": [
+    "La temperatura",
+    "La inclinació",
+    "La concentració",
+    "El color"
+   ],
+   "a": 0,
+   "e": "Els elements clau de la columna de fum són la inclinació, la concentració, el color i el nombre i dispersió de focus.",
+   "p": "21-22"
+  },
+  {
+   "id": "t25-g109",
+   "tema": 25,
+   "of": null,
+   "q": "En el CPS, quina eina es fa servir per saber si una orientació és calenta o freda en funció del moment del dia?",
+   "o": [
+    "La rosa dels vents",
+    "El mapa de pendents",
+    "Les corbes horàries",
+    "La fitxa d'anàlisi de l'incendi"
+   ],
+   "a": 2,
+   "e": "Per valorar l'orientació es fan servir les corbes horàries (corbes d'inflamabilitat segons l'orientació i l'hora), per saber si l'orientació és calenta o freda en aquell moment.",
+   "p": "24"
+  },
+  {
+   "id": "t25-g110",
+   "tema": 25,
+   "of": null,
+   "q": "Segons l'exemple del manual, quina alineació té un foc a la base d'un pendent en orientació nord i amb el vent topogràfic en contra?",
+   "o": [
+    "0/3",
+    "1/3",
+    "2/3",
+    "3/3"
+   ],
+   "a": 1,
+   "e": "Només el pendent afavoreix la propagació (+1): l'orientació nord no és calenta i el vent és en contra, per tant 1/3 (poca alineació).",
+   "p": "25"
+  },
+  {
+   "id": "t25-g111",
+   "tema": 25,
+   "of": null,
+   "q": "En el pas 5 del CPS, com s'anomena el lloc on el foc s'intensificarà i on cal defensar o replegar-se?",
+   "o": [
+    "Oportunitat",
+    "Finestra d'actuació",
+    "Punt d'ancoratge",
+    "Punt crític"
+   ],
+   "a": 3,
+   "e": "Al pas 5: actuar on el foc es debilitarà (oportunitat), defensar o replegar-se on s'intensificarà (punt crític) i tenir temps per avaluar, decidir i actuar (finestra d'actuació).",
+   "p": "27"
+  },
+  {
+   "id": "t25-g112",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quin avantatge aporta l'ús de l'alta pressió en la línia d'aigua per a incendis forestals?",
+   "o": [
+    "Més abast del raig, amb més consum d'aigua",
+    "Menys pressió a la llança i menys pèrdues de càrrega a la instal·lació",
+    "Més penetració i eficiència, amb menys consum d'aigua",
+    "Més cabal per apagar focs de capçades actius"
+   ],
+   "a": 2,
+   "e": "El Cos ha estat pioner en l'alta pressió per a incendis forestals: permet més capacitat de penetració i eficiència en l'extinció, reduint el consum d'aigua.",
+   "p": "28"
+  },
+  {
+   "id": "t25-g113",
+   "tema": 25,
+   "of": null,
+   "q": "En l'atac directe amb eines manuals, què es fa amb les brases després d'actuar sobre les flames?",
+   "o": [
+    "S'escombren cap a l'interior de la zona ja cremada",
+    "S'escampen cap a la vegetació encara no cremada",
+    "Es deixen al seu lloc fins a l'etapa de rereguarda",
+    "S'enterren sota la línia de defensa construïda"
+   ],
+   "a": 0,
+   "e": "Després d'actuar sobre les flames amb batefocs, motxilles o pulaski/pala, s'escombren les brases cap a l'interior de la zona ja cremada per evitar reignicions.",
+   "p": "29"
+  },
+  {
+   "id": "t25-g114",
+   "tema": 25,
+   "of": null,
+   "q": "Quina maniobra amb eines manuals crea una obertura lineal dins la massa forestal eliminant el matollar i part de l'estrat arbori?",
+   "o": [
+    "Línia de defensa",
+    "Condicionament d'espais oberts",
+    "Crema d'eixamplament",
+    "Obertura de caixa"
+   ],
+   "a": 3,
+   "e": "L'obertura de caixa elimina el matollar i part de l'estrat arbori (motoserra, pulaski, podall o desbrossadora). La línia de defensa arriba fins a sòl mineral i el condicionament d'espais oberts crea o amplia clars.",
+   "p": "29"
+  },
+  {
+   "id": "t25-g115",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quina diferència hi ha entre helicòpters i avions en l'extinció amb mitjans aeris?",
+   "o": [
+    "Els avions donen precisió; els helicòpters aboquen grans volums",
+    "Els helicòpters donen precisió; els avions aboquen grans volums",
+    "Només els avions poden descarregar productes retardants",
+    "Els helicòpters tenen efecte permanent i no cal rematar"
+   ],
+   "a": 1,
+   "e": "Els helicòpters ofereixen gran precisió en les descàrregues, mentre que els avions permeten abocar grans volums d'aigua o retardant en poc temps. Els mitjans aeris tenen sempre efecte temporal.",
+   "p": "30"
+  },
+  {
+   "id": "t25-g116",
+   "tema": 25,
+   "of": null,
+   "q": "Quina de les següents NO és una finalitat per a la qual el Cos de Bombers pot fer ús del foc tècnic, segons el manual?",
+   "o": [
+    "Eliminar els focus calents en l'etapa de rereguarda",
+    "Estabilitzar o extingir l'incendi",
+    "Redirigir o confinar l'incendi",
+    "Disminuir la intensitat de l'incendi"
+   ],
+   "a": 0,
+   "e": "El Cos pot fer ús del foc per estabilitzar, extingir, redirigir, confinar o disminuir la intensitat de l'incendi, cremant zones que previsiblement consumiria l'incendi.",
+   "p": "31"
+  },
+  {
+   "id": "t25-g117",
+   "tema": 25,
+   "of": null,
+   "q": "Quina maniobra de foc tècnic transforma un perímetre sinuós en una línia més recta, curta i fàcil de defensar?",
+   "o": [
+    "Contrafoc",
+    "Obertura de caixa",
+    "Maniobra de definició de perímetre",
+    "Crema prescrita"
+   ],
+   "a": 2,
+   "e": "La maniobra de definició de perímetre elimina amb foc tècnic el combustible entre el front actiu i ancoratges sòlids per transformar un perímetre irregular en una línia més recta i curta.",
+   "p": "31"
+  },
+  {
+   "id": "t25-g118",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, per què el contrafoc és una maniobra complexa i de risc?",
+   "o": [
+    "Necessita grans quantitats d'aigua i maquinària pesada de suport al llarg del front",
+    "Genera altes intensitats i té finestres d'actuació molt petites",
+    "Només es pot fer amb suport de mitjans aeris",
+    "Requereix l'ús de retardants al llarg del front"
+   ],
+   "a": 1,
+   "e": "El contrafoc genera altes intensitats, sacrifica el terreny entre fronts i només es pot executar en finestres d'actuació molt petites.",
+   "p": "31-32"
+  },
+  {
+   "id": "t25-g119",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quina és una aplicació habitual dels retardants i les escumes?",
+   "o": [
+    "Rematar el perímetre en l'etapa de rereguarda",
+    "Extingir els focs de subsòl en terrenys amb torba",
+    "Substituir la línia de defensa excavada fins a sòl mineral en incendis d'alta intensitat",
+    "Protegir urbanitzacions, línies elèctriques o centres de transformació"
+   ],
+   "a": 3,
+   "e": "Les aplicacions habituals són protegir infraestructures i zones sensibles (urbanitzacions, línies elèctriques, centres de transformació) i crear línies de reforç combinades amb maniobres indirectes.",
+   "p": "32"
+  },
+  {
+   "id": "t25-g120",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, en quina etapa de l'extinció es defineixen les línies d'ancoratge, els PEV i les línies de defensa?",
+   "o": [
+    "Etapa de remat",
+    "Etapa de rereguarda",
+    "Etapa d'atac",
+    "Fase d'incendi controlat"
+   ],
+   "a": 2,
+   "e": "En l'etapa d'atac, a més de frenar la propagació activa, es defineixen les línies d'ancoratge, els PEV i les línies de defensa i s'organitza l'incendi en sectors i zones.",
+   "p": "33"
+  },
+  {
+   "id": "t25-g121",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, com s'efectua la vigilància en l'etapa de rereguarda?",
+   "o": [
+    "Amb patrulles mòbils distribuïdes al llarg del perímetre",
+    "Amb un guaita fix situat al cap de l'incendi",
+    "Amb mitjans aeris que sobrevolen la zona cremada",
+    "Amb la sala de control, a partir d'imatges satel·litàries de la zona cremada"
+   ],
+   "a": 0,
+   "e": "La vigilància de la rereguarda s'efectua amb patrulles mòbils distribuïdes al llarg del perímetre i amb capacitat de resposta immediata davant qualsevol represa.",
+   "p": "34"
+  },
+  {
+   "id": "t25-g122",
+   "tema": 25,
+   "of": null,
+   "q": "Segons les fases de l'incendi del Pla INFOCAT, en quina fase el foc ja no avança però té algun punt calent i falta rematar el perímetre?",
+   "o": [
+    "Estabilitzat",
+    "Extingit",
+    "Actiu",
+    "Controlat"
+   ],
+   "a": 3,
+   "e": "En la fase de controlat el foc ja no es propaga lliurement, té algun punt calent però ja no avança i falta rematar el perímetre. En l'estabilitzat encara es propaga, però sense superar la capacitat d'extinció.",
+   "p": "34"
+  },
+  {
+   "id": "t25-g123",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el Pla INFOCAT, què passa si un incendi en fase d'estabilitzat es descontrola?",
+   "o": [
+    "Es considera un nou incendi i se li assigna una nova numeració",
+    "Torna a considerar-se actiu, sense comptar-se com a reinici",
+    "Passa directament a la fase de controlat",
+    "Es manté en fase d'estabilitzat fins que s'extingeix"
+   ],
+   "a": 1,
+   "e": "Segons l'esquema de fases, si l'incendi estabilitzat es descontrola no es considera un reinici, sinó que torna a considerar-se actiu. El nou incendi s'aplica quan torna a haver-hi foc en una zona extingida.",
+   "p": "34"
+  },
+  {
+   "id": "t25-g124",
+   "tema": 25,
+   "of": null,
+   "q": "En la taula de nivells de seguretat, a quin nivell correspon l'anàlisi de riscos globals, les zones d'exclusió i l'organització de sectors?",
+   "o": [
+    "Seguretat global de l'incident",
+    "Pla d'acció",
+    "Aplicació tàctica",
+    "Responsabilitat individual"
+   ],
+   "a": 0,
+   "e": "La seguretat global de l'incident inclou l'anàlisi de riscos globals, zones d'exclusió i organització de sectors. El pla d'acció defineix estratègia, objectius i recursos, i l'aplicació tàctica, maniobres amb mètodes segurs.",
+   "p": "35"
+  },
+  {
+   "id": "t25-g125",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, quina mesura es recomana davant el risc derivat de l'ús de mitjans aeris?",
+   "o": [
+    "Treballar sempre just a sota de la trajectòria de l'aeronau",
+    "Suspendre les maniobres terrestres durant tota la intervenció",
+    "Evitar treballar en línia amb les trajectòries de descàrrega",
+    "Mantenir el silenci de ràdio mentre operin les aeronaus"
+   ],
+   "a": 2,
+   "e": "Davant els riscos dels mitjans aeris cal respectar les zones de seguretat, evitar treballar en línia amb les trajectòries de descàrrega i mantenir comunicació clara entre comandaments i mitjans aeris.",
+   "p": "36"
+  },
+  {
+   "id": "t25-g126",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el manual, en quins escenaris es dona especialment el risc d'atrapament?",
+   "o": [
+    "Incendis agrícoles de cereal amb vent fluix, flama baixa i bona visibilitat del front",
+    "Canvis ràpids del vent, vegetació densa o indirectes sense vies de sortida",
+    "Zones ja cremades amb sòl mineral i bona visibilitat",
+    "Etapes de rereguarda amb patrulles mòbils al perímetre"
+   ],
+   "a": 1,
+   "e": "El risc d'atrapament es dona especialment amb canvis ràpids de direcció del vent, zones amb vegetació densa o maniobres indirectes sense control de les vies de sortida.",
+   "p": "36"
+  },
+  {
+   "id": "t25-g127",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el protocol LACES, quins exemples de punt d'ancoratge cita el manual?",
+   "o": [
+    "Barrancs, vessants solells o carenes amb arbrat",
+    "Vehicles autobomba estacionats o punts d'aigua",
+    "Zones de matoll baix situades davant del cap",
+    "Carreteres, tallafocs, rius o zones ja cremades"
+   ],
+   "a": 3,
+   "e": "El punt d'ancoratge és un lloc que el foc no pugui superar: infraestructures (carreteres, tallafocs, rius) o zones ja cremades.",
+   "p": "38"
+  },
+  {
+   "id": "t25-g128",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el LACES, com han de ser les rutes d'escapament?",
+   "o": [
+    "Improvisades pel guaita en el moment de detectar un canvi",
+    "Sempre en direcció al cap per on avança l'incendi",
+    "Planificades, senyalitzades i dimensionades segons la distància i la velocitat",
+    "Conegudes només pel cap de la unitat, que les comunica quan la situació empitjora"
+   ],
+   "a": 2,
+   "e": "Les rutes d'escapament han d'estar planificades, senyalitzades i dimensionades d'acord amb la distància al front i la velocitat de propagació prevista, i les ha de conèixer cada membre de l'equip.",
+   "p": "38"
+  },
+  {
+   "id": "t25-g129",
+   "tema": 25,
+   "of": null,
+   "q": "Segons el protocol LACES, què són les zones de seguretat o refugi?",
+   "o": [
+    "Espais on el personal es pot refugiar sense protecció addicional",
+    "Espais on s'aparquen els vehicles per carregar aigua",
+    "Punts des d'on el guaita observa tot el front de foc",
+    "Línies o llocs que el foc no pot superar i des d'on s'ha de començar qualsevol maniobra"
+   ],
+   "a": 0,
+   "e": "Les zones de seguretat són espais físics on el personal es pot refugiar sense necessitat de protecció addicional (superfícies cremades, afloraments rocosos, clars). La línia que el foc no pot superar és el punt d'ancoratge.",
+   "p": "38"
+  },
+  {
+   "id": "t25-g130",
+   "tema": 25,
+   "of": null,
+   "q": "En la fase prèvia de la maniobra d'autoprotecció (situació 1), què cal comprovar al parc?",
+   "o": [
+    "La pressió de les mànegues de 45 mm, les llances i els racors de la instal·lació",
+    "Els nivells d'oli, combustible i líquid de frens",
+    "Les mantes ignífugues i les bombones d'aire respirable",
+    "Les finestres, els conductes d'aire i els ruixadors de cabina"
+   ],
+   "a": 3,
+   "e": "Al parc cal comprovar el correcte funcionament de les finestres i conductes d'aire de la cabina, així com els ruixadors de cabina.",
+   "p": "39"
+  },
+  {
+   "id": "t25-g131",
+   "tema": 25,
+   "of": null,
+   "q": "En la situació 2 d'atrapament d'autobomba, de quin diàmetre ha de ser la línia pressuritzada?",
+   "o": [
+    "45 mm",
+    "25 mm",
+    "70 mm",
+    "100 mm"
+   ],
+   "a": 1,
+   "e": "El vehicle s'emplaça amb la cabina a l'ombra del foc, a 45º-60º del front, amb una línia de 25 mm pressuritzada i la llança a la zona d'ombra.",
+   "p": "39"
+  },
+  {
+   "id": "t25-g132",
+   "tema": 25,
+   "of": null,
+   "q": "Segons la guia de correccions, quin missatge s'afegeix a la fase crítica i sortida del vehicle (situació 3) en un atrapament d'autobomba?",
+   "o": [
+    "«CODI VERMELL, dotacions atrapades en fase crítica»",
+    "«MAYDAY, vehicle atrapat en zona de seguretat»",
+    "«CODI GROC, dotacions en fase preventiva»",
+    "«EMERGÈNCIA, sortida del vehicle immediata»"
+   ],
+   "a": 0,
+   "e": "La guia de correccions afegeix a la situació 3 que el cap de la UBI comunicarà, amb la marcació d'alarma del terminal, «CODI VERMELL, dotacions atrapades en fase crítica».",
+   "p": "39-40 (correcció)"
+  },
+  {
+   "id": "t25-g133",
+   "tema": 25,
+   "of": null,
+   "q": "En la fase crítica de l'atrapament (situació 3), on s'ha d'aturar el vehicle?",
+   "o": [
+    "Al fons d'un barranc protegit del vent",
+    "Al costat del front de flames, amb el motor parat i les portes obertes",
+    "En el lloc més ampli i lliure de vegetació possible",
+    "Sota arbres per aprofitar-ne l'ombra"
+   ],
+   "a": 2,
+   "e": "En la situació 3 el vehicle s'atura en el lloc més ampli i lliure de vegetació possible, deixant espais adequats per al refugi del personal.",
+   "p": "39-40"
   }
  ]
 }

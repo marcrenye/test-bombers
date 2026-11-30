@@ -1253,6 +1253,756 @@
    "a": 1,
    "e": "El sistema de pòrtics prefabricats de formigó s'usa sobretot en naus industrials, des dels anys 1990.",
    "p": "32"
+  },
+  {
+   "id": "t15-g052",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, què es pot produir quan la deformació d'un element arriba al seu límit de resistència?",
+   "o": [
+    "Un col·lapse de l'estructura.",
+    "Una patologia lleu que sempre és reversible.",
+    "Una redistribució de càrregues sense cap risc.",
+    "Una dilatació tèrmica controlada i prevista."
+   ],
+   "a": 0,
+   "e": "Quan la deformació arriba al límit de resistència d'un element es pot produir el col·lapse de l'estructura; abans d'aquest límit apareixen lesions (patologia estructural).",
+   "p": "6"
+  },
+  {
+   "id": "t15-g053",
+   "tema": 15,
+   "of": null,
+   "q": "Quants tipus principals d'esforç enumera el manual?",
+   "o": [
+    "Quatre",
+    "Cinc",
+    "Set",
+    "Sis"
+   ],
+   "a": 3,
+   "e": "Tracció, compressió, flexió, torsió, tallant o cisallament i vinclament: sis tipus principals.",
+   "p": "7"
+  },
+  {
+   "id": "t15-g054",
+   "tema": 15,
+   "of": null,
+   "q": "Què pot passar en un incendi als tirants i cables que treballen a tracció, segons el manual?",
+   "o": [
+    "Es contrauen amb la calor i augmenten molt la tensió.",
+    "Guanyen rigidesa perquè l'acer s'endureix amb la calor.",
+    "Poden allargar-se per l'escalfament i perdre tensió.",
+    "No es veuen afectats, ja que la tracció no depèn de la calor."
+   ],
+   "a": 2,
+   "e": "Els elements a tracció (tirants, cables) en un incendi poden allargar-se per l'escalfament, perdent tensió i estabilitat.",
+   "p": "8"
+  },
+  {
+   "id": "t15-g055",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, els elements que treballen a compressió són molt sensibles a:",
+   "o": [
+    "L'acció del vent, però no a la de la temperatura.",
+    "Qualsevol pèrdua de secció o degradació per temperatura.",
+    "Les vibracions, però mai a les pèrdues de secció.",
+    "La manca de tensió dels tirants metàl·lics que els estabilitzen."
+   ],
+   "a": 1,
+   "e": "Pilars, parets de càrrega, arcs, voltes i fonaments (compressió) són molt sensibles a qualsevol pèrdua de secció o degradació per temperatura.",
+   "p": "8"
+  },
+  {
+   "id": "t15-g056",
+   "tema": 15,
+   "of": null,
+   "q": "En quins d'aquests elements apareixen esforços de compressió, segons el manual?",
+   "o": [
+    "Tirants, cables i barres de cobert.",
+    "Mènsules, perns i unions cargolades.",
+    "Arcs, voltes i fonaments.",
+    "Mastelers, banderes i cèrcols perimetrals."
+   ],
+   "a": 2,
+   "e": "La compressió apareix a pilars, parets de càrrega, arcs, voltes i fonaments. Tirants i cables treballen a tracció; perns a tallant; mastelers a torsió.",
+   "p": "8"
+  },
+  {
+   "id": "t15-g057",
+   "tema": 15,
+   "of": null,
+   "q": "Quins materials resisteixen bé la torsió, segons el manual?",
+   "o": [
+    "El formigó en massa i la pedra natural.",
+    "L'acer i, segons la secció, la fusta.",
+    "La ceràmica i, segons el gruix, la tàpia.",
+    "El guix i, segons la dosificació, la calç."
+   ],
+   "a": 1,
+   "e": "La torsió la resisteixen bé l'acer i, segons la secció, la fusta.",
+   "p": "8"
+  },
+  {
+   "id": "t15-g058",
+   "tema": 15,
+   "of": null,
+   "q": "En quins elements apareix sobretot l'esforç tallant, segons el manual?",
+   "o": [
+    "Pilars molt esvelts, parets altes i barres de jàssera en gelosia.",
+    "Tirants, cables i barres que estabilitzen coberts lleugers.",
+    "Mènsules, unions cargolades o perns i bigues prop del suport.",
+    "Arcs, voltes, cúpules i sabates corregudes dels murs."
+   ],
+   "a": 2,
+   "e": "El tallant apareix en mènsules, unions cargolades o perns i bigues properes al suport. Pilars esvelts i gelosies: vinclament; tirants: tracció; arcs i voltes: compressió.",
+   "p": "8"
+  },
+  {
+   "id": "t15-g059",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, què augmenta molt el risc de vinclament?",
+   "o": [
+    "L'augment del cantell de les jàsseres.",
+    "La calor o qualsevol reducció de secció.",
+    "La disminució de la llargada de l'element.",
+    "Un recobriment més gran de les armadures."
+   ],
+   "a": 1,
+   "e": "La calor o qualsevol reducció de secció augmenta molt el risc de vinclament, que depèn de l'esveltesa (relació llargada-secció).",
+   "p": "8"
+  },
+  {
+   "id": "t15-g060",
+   "tema": 15,
+   "of": null,
+   "q": "Quin valor orientatiu de ruptura a compressió indica el manual per al formigó?",
+   "o": [
+    "Fins a 300 kg/cm²",
+    "Fins a 1.000 kg/cm²",
+    "De 400 a 700 kg/cm²",
+    "Menys de 25 kg/cm²"
+   ],
+   "a": 1,
+   "e": "Segons la taula, el formigó resisteix fins a 1.000 kg/cm² a compressió i menys de 25 a tracció; fins a 300 és la fàbrica de maó i 400-700 la fusta.",
+   "p": "9"
+  },
+  {
+   "id": "t15-g061",
+   "tema": 15,
+   "of": null,
+   "q": "Segons la taula de tensions de ruptura, quant resisteix la fusta a compressió?",
+   "o": [
+    "De 700 a 900 kg/cm²",
+    "De 400 a 700 kg/cm²",
+    "Fins a 1.000 kg/cm²",
+    "De 2.800 a 7.000 kg/cm²"
+   ],
+   "a": 1,
+   "e": "La fusta resisteix de 400 a 700 kg/cm² a compressió; 700-900 és el seu valor a tracció (trampa).",
+   "p": "9"
+  },
+  {
+   "id": "t15-g062",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el quadre esforç-material-estructura, què cal vigilar quan l'acer o la fusta treballen a compressió?",
+   "o": [
+    "La retracció.",
+    "El vinclament.",
+    "L'expansivitat.",
+    "El cisallament del terreny."
+   ],
+   "a": 1,
+   "e": "El quadre indica que l'acer i la fusta també treballen a compressió, però cal vigilar el vinclament.",
+   "p": "9"
+  },
+  {
+   "id": "t15-g063",
+   "tema": 15,
+   "of": null,
+   "q": "Com s'anomena la mescla només de conglomerant i aigua, segons el manual?",
+   "o": [
+    "Pasta",
+    "Morter",
+    "Formigó",
+    "Ciment"
+   ],
+   "a": 0,
+   "e": "Pasta: conglomerant + aigua; morter: + sorra; formigó: + àrids. El ciment és un conglomerant, no una mescla.",
+   "p": "10"
+  },
+  {
+   "id": "t15-g064",
+   "tema": 15,
+   "of": null,
+   "q": "Quin conglomerant es caracteritza per la retracció, una resistència alta i una flexibilitat baixa?",
+   "o": [
+    "El guix",
+    "El ciment",
+    "La calç",
+    "El guix i la calç"
+   ],
+   "a": 1,
+   "e": "Al quadre comparatiu, el ciment presenta retracció, resistència alta i flexibilitat baixa; el guix és expansiu i la calç neutra.",
+   "p": "11"
+  },
+  {
+   "id": "t15-g065",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, quin és l'ús més comú del guix?",
+   "o": [
+    "Revestiments exteriors.",
+    "Formigons estructurals.",
+    "Morters de fonamentació.",
+    "Revestiments interiors."
+   ],
+   "a": 3,
+   "e": "Ús més comú: guix, revestiments interiors; calç, revestiments exteriors; ciment, formigons estructurals i morters.",
+   "p": "11"
+  },
+  {
+   "id": "t15-g066",
+   "tema": 15,
+   "of": null,
+   "q": "Quin altre nom dona el manual al maó calat?",
+   "o": [
+    "Gero",
+    "Totxana",
+    "Revoltó",
+    "Pitxolí"
+   ],
+   "a": 0,
+   "e": "El manual cita maons massissos, calats (gero) o foradats (totxana). El revoltó és un complement de forjat i el pitxolí un revestiment.",
+   "p": "12"
+  },
+  {
+   "id": "t15-g067",
+   "tema": 15,
+   "of": null,
+   "q": "Quins d'aquests són maons lleugers per a envans, segons el manual?",
+   "o": [
+    "En quart, encadellats i súper-maons.",
+    "Massissos, de queixal i maons ordinaris.",
+    "Carreus, lloses i peces tallades.",
+    "Revoltons, cassetons i teules."
+   ],
+   "a": 0,
+   "e": "Maons lleugers per envans: en quart, encadellats, súper-maons. Carreus i lloses són de pedra; revoltons i cassetons, complements de forjat.",
+   "p": "12"
+  },
+  {
+   "id": "t15-g068",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, la fusta destaca per:",
+   "o": [
+    "L'alta reacció al foc i la seva incombustibilitat.",
+    "La bona relació resistència-pes i la versatilitat.",
+    "La seva expansivitat i la baixa flexibilitat.",
+    "Una resistència a compressió superior a l'acer."
+   ],
+   "a": 1,
+   "e": "La fusta és un material natural i lleuger que destaca per la bona relació resistència-pes i per la versatilitat.",
+   "p": "13"
+  },
+  {
+   "id": "t15-g069",
+   "tema": 15,
+   "of": null,
+   "q": "Quins tipus de làmines impermeabilitzants esmenta el manual?",
+   "o": [
+    "PVC, bituminoses i multicapes.",
+    "XPS, EPS i escumes de PU.",
+    "Llana de roca i llana de vidre.",
+    "Aglomerat, DM i tricapa."
+   ],
+   "a": 0,
+   "e": "Làmines impermeabilitzants: PVC, bituminoses, multicapes. XPS, EPS, PU i llanes són aïllaments; aglomerat i DM, taulers de fusta.",
+   "p": "15"
+  },
+  {
+   "id": "t15-g070",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, quina és la finalitat dels aïllaments?",
+   "o": [
+    "Impedir el pas de l'aigua a cobertes.",
+    "Augmentar la capacitat portant del forjat.",
+    "Protegir les armadures de la corrosió.",
+    "Reduir la transmissió de calor o so."
+   ],
+   "a": 3,
+   "e": "Els aïllaments són materials pensats per reduir la transmissió de calor o so; impedir el pas de l'aigua és la funció de les làmines impermeabilitzants.",
+   "p": "15"
+  },
+  {
+   "id": "t15-g071",
+   "tema": 15,
+   "of": null,
+   "q": "Segons els esquemes del manual, fins a quina profunditat aproximada es consideren superficials els fonaments?",
+   "o": [
+    "Fins a 1 m",
+    "Fins a 6 m",
+    "Fins a 3 m",
+    "Fins a 10 m"
+   ],
+   "a": 2,
+   "e": "Els esquemes indiquen fonaments superficials fins a 3 m i fonaments profunds a més de 3 m.",
+   "p": "17-18"
+  },
+  {
+   "id": "t15-g072",
+   "tema": 15,
+   "of": null,
+   "q": "A més de garantir l'estabilitat global, què han d'evitar els fonaments segons el manual?",
+   "o": [
+    "Assentaments diferencials, esquerdes o col·lapses.",
+    "La dilatació tèrmica de les bigues metàl·liques.",
+    "La propagació vertical del foc d'una planta a l'altra.",
+    "La transmissió de so entre habitatges veïns."
+   ],
+   "a": 0,
+   "e": "La funció dels fonaments és garantir l'estabilitat global i evitar assentaments diferencials, esquerdes o col·lapses.",
+   "p": "16"
+  },
+  {
+   "id": "t15-g073",
+   "tema": 15,
+   "of": null,
+   "q": "De quins materials poden ser els pilots o micropilots, segons el manual?",
+   "o": [
+    "Només de formigó armat.",
+    "De formigó, acer o fusta.",
+    "De fàbrica de maó o pedra.",
+    "De formigó en massa o tàpia."
+   ],
+   "a": 1,
+   "e": "Els pilots són elements cilíndrics clavats o perforats que poden ser de formigó, acer o fusta.",
+   "p": "17"
+  },
+  {
+   "id": "t15-g074",
+   "tema": 15,
+   "of": null,
+   "q": "Quan s'empren els murs de contenció o pantalles, segons el manual?",
+   "o": [
+    "Quan les càrregues es concentren en pilars aïllats concrets.",
+    "Per repartir la càrrega d'un mur al llarg d'una franja lineal.",
+    "Per unir diverses sabates i compensar esforços horitzontals del terreny.",
+    "Per retenir terres, sostenir soterranis o en terrenys inclinats."
+   ],
+   "a": 3,
+   "e": "Els murs de contenció o pantalles són fonaments verticals per retenir terres, sostenir soterranis o treballar en terrenys inclinats. Les altres funcions corresponen a sabates aïllades, corregudes i bigues de lligam.",
+   "p": "17"
+  },
+  {
+   "id": "t15-g075",
+   "tema": 15,
+   "of": null,
+   "q": "Quins materials són habituals en els murs de càrrega, segons el manual?",
+   "o": [
+    "Formigó armat prefabricat i acer laminat.",
+    "Totxana, maó en quart i maó encadellat.",
+    "Fusta laminada i taulers multicapa.",
+    "Maó massís, pedra, tapial i formigó antic."
+   ],
+   "a": 3,
+   "e": "Materials habituals dels murs de càrrega: maó massís, pedra, tapial, formigó antic. Els maons en quart i encadellats són per a envans.",
+   "p": "19"
+  },
+  {
+   "id": "t15-g076",
+   "tema": 15,
+   "of": null,
+   "q": "Com donen estabilitat global els murs de càrrega, segons el manual?",
+   "o": [
+    "Amb creus de Sant Andreu metàl·liques.",
+    "Amb la unió rígida entre pilar i forjat.",
+    "Amb tirants metàl·lics que treballen sempre a tracció.",
+    "Amb la seva massa i la trava amb altres murs."
+   ],
+   "a": 3,
+   "e": "Els murs de càrrega donen estabilitat global a través de la seva massa i la trava amb altres murs; la unió pilar-forjat és pròpia del porticat.",
+   "p": "19"
+  },
+  {
+   "id": "t15-g077",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, on poden patir una fallada sobtada els murs de càrrega?",
+   "o": [
+    "A la trobada amb la sabata correguda.",
+    "En els trams massissos sense obertures.",
+    "En zones amb obertures grans o llindes febles.",
+    "A la part alta del mur, just sota una coberta lleugera."
+   ],
+   "a": 2,
+   "e": "Entre els riscos dels murs de càrrega hi ha la fallada sobtada en zones amb obertures grans o llindes febles.",
+   "p": "19"
+  },
+  {
+   "id": "t15-g078",
+   "tema": 15,
+   "of": null,
+   "q": "Quina causa de degradació dels murs de càrrega assenyala el manual?",
+   "o": [
+    "La retracció del guix dels revestiments interiors.",
+    "L'excés de rigidesa de les pantalles veïnes.",
+    "Humitats o corrosió de biguetes metàl·liques encastades.",
+    "La dilatació tèrmica de les làmines impermeabilitzants de coberta."
+   ],
+   "a": 2,
+   "e": "El manual cita la degradació per humitats o per corrosió de biguetes metàl·liques encastades.",
+   "p": "19"
+  },
+  {
+   "id": "t15-g079",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, què poden indicar les esquerdes en una pantalla estructural?",
+   "o": [
+    "Problemes de torsió o vinclament.",
+    "Dilatació del revestiment exterior.",
+    "Excés de recobriment de la ferralla.",
+    "Problemes de tracció o flexió."
+   ],
+   "a": 3,
+   "e": "Riscos de les pantalles: les esquerdes poden indicar problemes de tracció o flexió, i poden patir col·lapse local si la ferralla perd adhesió o cobertura.",
+   "p": "20"
+  },
+  {
+   "id": "t15-g080",
+   "tema": 15,
+   "of": null,
+   "q": "Quina característica de les pilastres indica el manual?",
+   "o": [
+    "Sempre són els elements portants principals de l'edifici.",
+    "Són exclusives de les estructures porticades modernes.",
+    "Són murs de formigó armat molt esvelts i continus.",
+    "No sempre formen part del sistema estructural original."
+   ],
+   "a": 3,
+   "e": "Les pilastres són habituals en edificació antiga i reformes i no sempre formen part del sistema estructural original; els murs de formigó esvelts són les pantalles.",
+   "p": "20"
+  },
+  {
+   "id": "t15-g081",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, per què és determinant el comportament dels elements horitzontals en una emergència?",
+   "o": [
+    "Són els únics elements que mai no es deformen per l'acció del foc.",
+    "Concentren tota la càrrega de l'edifici just a la base dels pilars de planta baixa.",
+    "Solen ser els primers a patir deformacions visibles o col·lapses parcials.",
+    "No transmeten cap càrrega als elements verticals de l'estructura."
+   ],
+   "a": 2,
+   "e": "Els elements horitzontals acostumen a ser els primers que pateixen deformacions visibles, col·lapses parcials o propagació de foc.",
+   "p": "21"
+  },
+  {
+   "id": "t15-g082",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, quins són punts d'inspecció clau de les bigues?",
+   "o": [
+    "El centre de la llum i els revestiments.",
+    "Les unions biga-pilar i biga-mur.",
+    "Les juntes entre els revoltons ceràmics.",
+    "Els falsos sostres i els envans inferiors."
+   ],
+   "a": 1,
+   "e": "Riscos i punts crítics de les bigues: les unions biga-pilar i biga-mur són punts d'inspecció clau.",
+   "p": "22"
+  },
+  {
+   "id": "t15-g083",
+   "tema": 15,
+   "of": null,
+   "q": "Quin risc comporta la fallada d'una jàssera, segons el manual?",
+   "o": [
+    "Només el despreniment puntual del fals sostre.",
+    "Una fissuració lleu sense efectes sobre el forjat.",
+    "El vinclament immediat de tots els fonaments.",
+    "Un col·lapse progressiu de diversos trams de forjat."
+   ],
+   "a": 3,
+   "e": "Si una jàssera falla, pot provocar un col·lapse progressiu de diversos trams de forjat.",
+   "p": "23"
+  },
+  {
+   "id": "t15-g084",
+   "tema": 15,
+   "of": null,
+   "q": "Quan presenten un alt risc en incendis les jàsseres, segons el manual?",
+   "o": [
+    "Quan són de formigó ben recobert.",
+    "Quan formen part de lloses massisses.",
+    "Quan són metàl·liques no protegides.",
+    "Quan són de fusta laminada protegida."
+   ],
+   "a": 2,
+   "e": "Alt risc en incendis quan les jàsseres són metàl·liques no protegides.",
+   "p": "23"
+  },
+  {
+   "id": "t15-g085",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, què poden ocultar els elements no estructurals?",
+   "o": [
+    "Les càrregues que transmeten als fonaments.",
+    "La capacitat portant addicional que aporten als pilars.",
+    "Patologies estructurals, o dificultar-ne la detecció.",
+    "La funció resistent principal de l'edifici."
+   ],
+   "a": 2,
+   "e": "Els elements no estructurals, en alguns casos, poden ocultar patologies estructurals o dificultar-ne la detecció; no tenen funció resistent directa.",
+   "p": "24"
+  },
+  {
+   "id": "t15-g086",
+   "tema": 15,
+   "of": null,
+   "q": "Com defineix el manual un sistema constructiu?",
+   "o": [
+    "Conjunt coordinat d'elements estructurals i materials d'una edificació.",
+    "Conjunt de normes de càlcul aplicables a l'estructura de l'edifici.",
+    "Sistema de fonamentació escollit segons el tipus de terreny.",
+    "Distribució interior dels espais segons l'ús de l'edificació."
+   ],
+   "a": 0,
+   "e": "Un sistema constructiu és el conjunt coordinat d'elements estructurals i materials que configuren una edificació, tant per l'estabilitat com pel confort.",
+   "p": "25"
+  },
+  {
+   "id": "t15-g087",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, les soleres formen part de:",
+   "o": [
+    "L'estructura.",
+    "Les divisions internes.",
+    "Els fonaments profunds.",
+    "Els tancaments."
+   ],
+   "a": 3,
+   "e": "Els tancaments inclouen façanes, cobertes, soleres i altres parets exteriors.",
+   "p": "24-25"
+  },
+  {
+   "id": "t15-g088",
+   "tema": 15,
+   "of": null,
+   "q": "Segons l'esquema de jerarquia estructural, quin altre nom reben les jàsseres?",
+   "o": [
+    "Corretges.",
+    "Biguetes.",
+    "Bigues mestres.",
+    "Pilastres."
+   ],
+   "a": 2,
+   "e": "A l'esquema, les jàsseres també s'anomenen bigues mestres; les corretges són bigues en cobertes.",
+   "p": "27"
+  },
+  {
+   "id": "t15-g089",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, com estan formats els pòrtics dels sistemes de grans llums?",
+   "o": [
+    "Per pilars i jàsseres inclinades o corbades que treballen junts.",
+    "Per murs de càrrega travats amb altres murs perpendiculars.",
+    "Per lloses massisses de formigó sense biguetes diferenciades.",
+    "Per pantalles de formigó armat i murs de contenció de terres."
+   ],
+   "a": 0,
+   "e": "Els pòrtics estan formats per un conjunt de pilars i jàsseres inclinades o corbades que treballen conjuntament.",
+   "p": "29"
+  },
+  {
+   "id": "t15-g090",
+   "tema": 15,
+   "of": null,
+   "q": "Quin comportament al foc atribueix el manual als pòrtics de fusta?",
+   "o": [
+    "Pèrdua de resistència molt ràpida i col·lapse sobtat.",
+    "Totalment incombustible, sense cap protecció.",
+    "Idèntic al dels pòrtics metàl·lics no protegits.",
+    "Més previsible, però exigeix proteccions adequades."
+   ],
+   "a": 3,
+   "e": "La fusta té un comportament més previsible al foc, però exigeix proteccions adequades; la pèrdua ràpida de resistència és pròpia dels pòrtics metàl·lics.",
+   "p": "29"
+  },
+  {
+   "id": "t15-g091",
+   "tema": 15,
+   "of": null,
+   "q": "Quins mitjans per garantir l'estabilitat dels sistemes estructurals cita el manual?",
+   "o": [
+    "Trava, unions rígides i creus de Sant Andreu.",
+    "Revestiments, aïllaments i impermeabilitzacions.",
+    "Envans, falsos sostres i paviments interiors.",
+    "Làmines, rotllos i plaques sintètiques."
+   ],
+   "a": 0,
+   "e": "Cada sistema garanteix l'estabilitat amb trava, unions rígides, creus de Sant Andreu...",
+   "p": "30"
+  },
+  {
+   "id": "t15-g092",
+   "tema": 15,
+   "of": null,
+   "q": "Quin és l'element clau del sistema tradicional de murs de càrrega?",
+   "o": [
+    "La unió rígida entre el pilar i el forjat.",
+    "La cantonada entre murs de càrrega i de trava.",
+    "La unió entre el pilar i la jàssera prefabricada.",
+    "La llosa de fonamentació sota tot l'edifici."
+   ],
+   "a": 1,
+   "e": "En el sistema tradicional l'element clau és la cantonada entre murs de càrrega/trava; la unió pilar-forjat ho és del porticat i la unió pilar-jàssera, del prefabricat.",
+   "p": "30"
+  },
+  {
+   "id": "t15-g093",
+   "tema": 15,
+   "of": null,
+   "q": "Segons l'esquema del sistema tradicional de murs de càrrega, quina antiguitat té aquest sistema?",
+   "o": [
+    "Des del segle XIX.",
+    "Des dels romans.",
+    "Des dels anys 70.",
+    "Des dels anys 90."
+   ],
+   "a": 1,
+   "e": "És el sistema més antic, des dels romans fins a l'actualitat (en pluri-habitatge, fins als anys 60-70).",
+   "p": "30"
+  },
+  {
+   "id": "t15-g094",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, com acostumen a ser els forjats del sistema tradicional de murs de càrrega?",
+   "o": [
+    "Lloses massisses de formigó armat sense cap bigueta.",
+    "Forjats reticulars bidireccionals de formigó armat.",
+    "Bigues de fusta amb revoltó ceràmic o biguetes metàl·liques.",
+    "Xapes grecades col·laborants sobre jàsseres d'acer."
+   ],
+   "a": 2,
+   "e": "Al sistema tradicional els forjats acostumen a ser de bigues de fusta amb revoltó ceràmic o, en edificis més recents, de biguetes metàl·liques.",
+   "p": "28"
+  },
+  {
+   "id": "t15-g095",
+   "tema": 15,
+   "of": null,
+   "q": "Quina característica correspon a la casa medieval, segons el manual?",
+   "o": [
+    "Dues mitgeres paral·leles de càrrega a 3,5-4,5 m.",
+    "Sostres que carreguen en diverses direccions.",
+    "Estructura separada dels tancaments de façana i coberta.",
+    "No ortogonalitat ni regularitat dels espais entre murs."
+   ],
+   "a": 3,
+   "e": "Casa medieval: no ortogonalitat ni regularitat dels espais, sistemes sobreposats, irregularitat en la continuïtat. Mitgeres paral·leles: casa de cos; sostres en diverses direccions: casa de veïns.",
+   "p": "31"
+  },
+  {
+   "id": "t15-g096",
+   "tema": 15,
+   "of": null,
+   "q": "Quina distància hi ha generalment entre les mitgeres de càrrega d'una casa de cos?",
+   "o": [
+    "Entre 3,5 i 4,5 m.",
+    "Entre 1,5 i 2,5 m.",
+    "Entre 6 i 8 m.",
+    "Més de 8 m."
+   ],
+   "a": 0,
+   "e": "La casa de cos té dues parets mitgeres de càrrega paral·leles, amb una distància entre 3,5 i 4,5 m.",
+   "p": "31"
+  },
+  {
+   "id": "t15-g097",
+   "tema": 15,
+   "of": null,
+   "q": "Quin és l'ús més comú del sistema de pilars i forjats, segons el manual?",
+   "o": [
+    "Habitatge, i també oficines.",
+    "Naus industrials.",
+    "Equipaments esportius i agraris.",
+    "Pavellons esportius."
+   ],
+   "a": 0,
+   "e": "Sistema porticat: ús més comú habitatge, també oficines. Les naus industrials són l'ús comú dels pòrtics prefabricats.",
+   "p": "32"
+  },
+  {
+   "id": "t15-g098",
+   "tema": 15,
+   "of": null,
+   "q": "Com es garanteix l'estabilitat del sistema de pilars i forjats, segons el manual?",
+   "o": [
+    "Per la trava entre murs de càrrega i murs de trava.",
+    "Per la unió rígida pilars-forjats i pilars-fonaments.",
+    "Per la massa dels murs gruixuts de la façana.",
+    "Per tirants metàl·lics que treballen a tracció."
+   ],
+   "a": 1,
+   "e": "L'estabilitat del porticat la garanteix la unió rígida entre pilars i forjats i entre pilars i fonaments, que pot suportar càrregues verticals i esforços horitzontals.",
+   "p": "32"
+  },
+  {
+   "id": "t15-g099",
+   "tema": 15,
+   "of": null,
+   "q": "Segons l'esquema del sistema de pòrtics prefabricats de formigó, quina és la seva edat?",
+   "o": [
+    "Des dels anys 1990.",
+    "Des dels anys 1950.",
+    "Des dels anys 1970.",
+    "Des del segle XIX."
+   ],
+   "a": 0,
+   "e": "Pòrtics prefabricats de formigó: des dels anys 1990 fins a l'actualitat. Els anys 70 corresponen a l'expansió del porticat.",
+   "p": "32"
+  },
+  {
+   "id": "t15-g100",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, quin element és clau per a l'estabilitat dels pòrtics prefabricats de formigó?",
+   "o": [
+    "Les unions pilar-jàsseres i pilar-fonament.",
+    "La cantonada entre murs de càrrega i trava.",
+    "La unió entre els revoltons i les biguetes.",
+    "La trava de les façanes amb l'escala."
+   ],
+   "a": 0,
+   "e": "En el sistema de pòrtics prefabricats l'element clau és la unió pilar-jàsseres i pilar-fonament.",
+   "p": "32"
+  },
+  {
+   "id": "t15-g101",
+   "tema": 15,
+   "of": null,
+   "q": "Segons el manual, quin tipus de jàssera s'utilitza normalment en els pòrtics prefabricats de formigó?",
+   "o": [
+    "Una biga de fusta serrada o laminada.",
+    "Un perfil metàl·lic laminat en U o L.",
+    "Una biga delta o una jàssera de cantell.",
+    "Una jàssera de fàbrica de maó massís."
+   ],
+   "a": 2,
+   "e": "L'estructura es forma per la repetició d'un pòrtic: jàssera de formigó (normalment una biga delta o jàssera de cantell) sobre pilars també de formigó.",
+   "p": "32"
   }
  ]
 }

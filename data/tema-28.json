@@ -1811,6 +1811,756 @@
    "a": 0,
    "e": "El control d'hemorràgies busca aturar la pèrdua de sang per prevenir el xoc hipovolèmic; la perfusió reduïda és habitual en la hipovolèmia.",
    "p": "15 i 21"
+  },
+  {
+   "id": "t28-g076",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quin és l'objectiu principal de l'assistència sanitària en emergències?",
+   "o": [
+    "Establir el diagnòstic definitiu i iniciar el tractament farmacològic al lloc dels fets",
+    "Traslladar la víctima a l'hospital en el menor temps possible, sense cap valoració",
+    "Preservar la vida, estabilitzar les funcions vitals i facilitar la transferència segura",
+    "Substituir el SEM en tots els serveis en què els bombers arriben en primer lloc"
+   ],
+   "a": 2,
+   "e": "L'objectiu principal és preservar la vida, estabilitzar les funcions vitals i facilitar la transferència segura del pacient fins a l'atenció definitiva.",
+   "p": "4"
+  },
+  {
+   "id": "t28-g077",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina funció compleix l'assistència sanitària de Bombers respecte de la del SEM?",
+   "o": [
+    "La substitueix completament quan els bombers arriben abans que les unitats del SEM",
+    "Només es fa quan el SEM ho autoritza per escrit i sempre amb un metge present al lloc dels fets",
+    "Es limita al trasllat de la víctima, sense cap mena de valoració ni de suport vital",
+    "No la substitueix: fa detecció, estabilització i SVB fins que arriben els equips mèdics"
+   ],
+   "a": 3,
+   "e": "L'assistència de Bombers no substitueix la prestació sanitària professional del SEM, però compleix una funció essencial de detecció, estabilització i suport vital bàsic fins a l'arribada dels equips mèdics.",
+   "p": "5"
+  },
+  {
+   "id": "t28-g078",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què signifiquen les sigles GRAE?",
+   "o": [
+    "Grup de Rescat i Assistència d'Emergència",
+    "Grup de Recolzament en Accidents i Evacuacions",
+    "Grup d'Actuacions Especials",
+    "Grup de Resposta en Ambients Extrems"
+   ],
+   "a": 2,
+   "e": "El manual cita els GRAE (Grup d'Actuacions Especials) i el GROS Índia com a unitats que poden actuar com a enllaç entre l'atenció tècnica i la sanitària en entorns complexos.",
+   "p": "5"
+  },
+  {
+   "id": "t28-g079",
+   "tema": 28,
+   "of": null,
+   "q": "En la cadena assistencial descrita al manual, quin paper tenen els testimonis o primers intervinents?",
+   "o": [
+    "Coordinen el trasllat medicalitzat de la víctima al centre sanitari més adequat",
+    "Apliquen suport vital avançat i administren fàrmacs a la víctima",
+    "Fan el diagnòstic, el tractament i el seguiment de la víctima",
+    "Alerten els serveis d'emergència pel 112 i, si tenen formació, inicien SVB"
+   ],
+   "a": 3,
+   "e": "Els testimonis o primers intervinents alerten els serveis d'emergència mitjançant el 112 i, si tenen formació, poden iniciar maniobres de SVB o primers auxilis.",
+   "p": "5"
+  },
+  {
+   "id": "t28-g080",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina informació recollida en fases prèvies és clau per a la continuïtat assistencial a l'hospital?",
+   "o": [
+    "El nom i el número de tots els bombers que han intervingut al servei",
+    "Hora de l'incident, mecanisme de lesió i actuacions fetes",
+    "Les dades de l'asseguradora i el domicili de la víctima",
+    "El nombre de vehicles i de dotacions enviats al lloc"
+   ],
+   "a": 1,
+   "e": "La informació de fases prèvies (hora de l'incident, mecanisme de lesió, actuacions fetes) és clau per garantir una continuïtat assistencial segura a l'hospital.",
+   "p": "6"
+  },
+  {
+   "id": "t28-g081",
+   "tema": 28,
+   "of": null,
+   "q": "En l'exemple de cadena assistencial en una aturada cardiorespiratòria, què inclou la tercera baula?",
+   "o": [
+    "La RCP i la desfibril·lació precoces amb el DEA",
+    "El reconeixement precoç i la trucada al 112",
+    "La rehabilitació física, neurològica, cognitiva i emocional",
+    "El suport vital avançat i les cures postressuscitació"
+   ],
+   "a": 3,
+   "e": "La tercera baula és el suport vital avançat i les cures postressuscitació per part dels equips sanitaris especialitzats; la quarta és la supervivència i la recuperació.",
+   "p": "6"
+  },
+  {
+   "id": "t28-g082",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes actuacions forma part del paper dels bombers en l'assistència sanitària?",
+   "o": [
+    "La canalització venosa i l'administració de medicació",
+    "La comunicació i transferència d'informació als equips sanitaris",
+    "La intubació i el maneig avançat de la via aèria",
+    "El diagnòstic definitiu i el tractament hospitalari"
+   ],
+   "a": 1,
+   "e": "El paper dels bombers inclou la valoració inicial i classificació, el SVB i la immobilització, la mobilització i evacuació segura, i la comunicació i transferència d'informació als sanitaris.",
+   "p": "7"
+  },
+  {
+   "id": "t28-g083",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, per quin personal estan formats els equips del GEM?",
+   "o": [
+    "Personal mèdic i d'infermeria integrat en la guàrdia operativa",
+    "Bombers amb formació en primers auxilis i socorrisme aquàtic",
+    "Tècnics en emergències sanitàries del SEM en comissió de servei",
+    "Un bomber i un infermer que actuen com a unitat mixta"
+   ],
+   "a": 0,
+   "e": "El GEM està format per personal mèdic i d'infermeria integrat en l'estructura operativa de guàrdia, amb capacitat per medicalitzar el lloc. La unitat mixta bomber-infermer és el GROS Índia.",
+   "p": "7"
+  },
+  {
+   "id": "t28-g084",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què requereix una emergència, a diferència d'una urgència?",
+   "o": [
+    "Atenció en un termini de 24-48 hores per evitar possibles complicacions",
+    "Actuació immediata al lloc dels fets i recursos especialitzats disponibles 24 h",
+    "Només una consulta mèdica ordinària en un centre d'atenció primària",
+    "Que la víctima percebi la necessitat d'atenció, encara que no hi hagi risc vital"
+   ],
+   "a": 1,
+   "e": "Una emergència implica risc real per a la vida o la salut i requereix actuació immediata al lloc dels fets i recursos especialitzats disponibles les 24 h. El termini de 24-48 h correspon a la urgència.",
+   "p": "9"
+  },
+  {
+   "id": "t28-g085",
+   "tema": 28,
+   "of": null,
+   "q": "En terminologia topogràfica, què signifiquen els termes intern i extern?",
+   "o": [
+    "Més a prop o més lluny de la línia mitjana del cos",
+    "Més a prop o més lluny del tronc, en les extremitats",
+    "Més a prop o més lluny de la superfície corporal",
+    "En direcció al cap o en direcció al còccix"
+   ],
+   "a": 0,
+   "e": "Intern/extern: més a prop o més lluny de la línia mitjana. Proximal/distal es refereix al tronc, superficial/profund a la superfície i cranial/caudal al cap o al còccix.",
+   "p": "9"
+  },
+  {
+   "id": "t28-g086",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, com és la posició anatòmica estàndard?",
+   "o": [
+    "Dret, mirant al front, braços al costat del cos i palmells cap endavant",
+    "Estirat d'esquena, amb els braços creuats sobre el pit i les cames juntes",
+    "Dret, mirant al front, braços estesos en creu i palmells cap avall",
+    "Estirat de costat, amb el cap recolzat sobre el braç i genoll flexionat"
+   ],
+   "a": 0,
+   "e": "La posició anatòmica estàndard és dret, mirant al front, braços al costat del cos amb els palmells cap endavant; a partir d'ella es descriuen totes les localitzacions.",
+   "p": "10"
+  },
+  {
+   "id": "t28-g087",
+   "tema": 28,
+   "of": null,
+   "q": "Segons la classificació de la víctima del manual, com es defineix una víctima greu (urgent)?",
+   "o": [
+    "Estable, sense risc vital i amb lesions menors",
+    "Que no respon i no respira amb normalitat",
+    "Amb alteracions que comprometen la vida de manera immediata",
+    "Amb lesions importants, que requereix atenció ràpida"
+   ],
+   "a": 3,
+   "e": "Greu (urgent): lesions importants que requereixen atenció ràpida. Lleu és estable i sense risc vital; molt greu (emergència) compromet la vida; molt greu (reanimació) no respon i no respira amb normalitat.",
+   "p": "10"
+  },
+  {
+   "id": "t28-g088",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quin tipus d'intervenció sanitària de Bombers és la més freqüent?",
+   "o": [
+    "L'assistència sanitària en context de rescat",
+    "L'assistència sanitària especialitzada del GEM",
+    "El suport psicològic en grans emergències",
+    "L'assistència sanitària bàsica (primera resposta)"
+   ],
+   "a": 3,
+   "e": "L'assistència sanitària bàsica (primera resposta) és la més freqüent: valoració primària, SVB, OVACE, immobilització bàsica i assistència en trasllats.",
+   "p": "11"
+  },
+  {
+   "id": "t28-g089",
+   "tema": 28,
+   "of": null,
+   "q": "En l'assistència sanitària en context de rescat, quina tasca assumeix el bomber segons el manual?",
+   "o": [
+    "La intubació i la ventilació assistida de la víctima",
+    "L'administració de medicació i de fàrmacs analgèsics",
+    "La valoració i classificació de la gravetat (triatge)",
+    "La canalització venosa per a la reposició de líquids i sèrums"
+   ],
+   "a": 2,
+   "e": "En context de rescat el bomber assumeix triatge, immobilització, suport respiratori bàsic i coordinació amb sanitaris. Intubació, medicació i canalització són del GEM.",
+   "p": "11"
+  },
+  {
+   "id": "t28-g090",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quin és l'objectiu de la valoració primària?",
+   "o": [
+    "Fer un examen complet de cap a peus i recollir l'anamnesi de la víctima",
+    "Prendre totes les constants vitals amb el material de monitoratge disponible",
+    "Classificar la víctima segons l'escala de Glasgow abans de tocar-la",
+    "Detectar i tractar de seguida les lesions de risc imminent de mort (RIM)"
+   ],
+   "a": 3,
+   "e": "La valoració primària té com a objectiu detectar i tractar immediatament les alteracions que posen en perill la vida (lesions de risc imminent de mort, RIM), seguint l'XABCDE.",
+   "p": "12"
+  },
+  {
+   "id": "t28-g091",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina és la freqüència respiratòria normal en un adult?",
+   "o": [
+    "8-12 rpm",
+    "20-30 rpm",
+    "16-24 rpm",
+    "12-20 rpm"
+   ],
+   "a": 3,
+   "e": "En condicions normals la FR d'un adult es manté entre 12 i 20 respiracions per minut; per sobre de 20 és taquipnea i per sota de 12, bradipnea.",
+   "p": "13-14"
+  },
+  {
+   "id": "t28-g092",
+   "tema": 28,
+   "of": null,
+   "q": "En la valoració de la respiració, què pot suggerir que un costat del tòrax es mogui menys que l'altre?",
+   "o": [
+    "Una intoxicació per monòxid de carboni o per opioides",
+    "Una hipoglucèmia o un accident vascular cerebral",
+    "Un xoc hipovolèmic per una hemorràgia abdominal interna greu",
+    "Un pneumotòrax, fractures de costelles o alteracions pulmonars"
+   ],
+   "a": 3,
+   "e": "Si un costat del tòrax es mou menys que l'altre pot suggerir pneumotòrax, fractures de costelles o alteracions pulmonars.",
+   "p": "14"
+  },
+  {
+   "id": "t28-g093",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quins signes mostren que el pacient fa un esforç extra per respirar i indiquen compromís respiratori greu?",
+   "o": [
+    "L'ús de musculatura accessòria i l'aleteig nasal",
+    "La coloració vermellosa cirera i la sudoració",
+    "La bradipnea i les pupil·les contretes (miosi)",
+    "El pols radial fort i l'ompliment capil·lar ràpid"
+   ],
+   "a": 0,
+   "e": "L'ús de musculatura accessòria (coll, espatlles, intercostals) i l'aleteig nasal mostren un esforç extra per respirar, signe de compromís respiratori greu.",
+   "p": "14"
+  },
+  {
+   "id": "t28-g094",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, fins a quina pressió arterial aproximada es manté palpable el pols carotidi?",
+   "o": [
+    "Només amb pressions sistòliques superiors a 120 mmHg",
+    "Fins i tot amb pressions molt baixes, d'uns 60 mmHg",
+    "Fins a uns 80-90 mmHg, igual que el pols radial",
+    "Només amb pressions sistòliques superiors a 100 mmHg"
+   ],
+   "a": 1,
+   "e": "El pols carotidi és central i es manté fins i tot amb pressió arterial molt baixa (60 mmHg); el radial indica una sistòlica mínima d'uns 80-90 mmHg.",
+   "p": "15"
+  },
+  {
+   "id": "t28-g095",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què pot indicar un abdomen rígid o «en taula» en la valoració de la circulació?",
+   "o": [
+    "Una hemorràgia abdominal",
+    "Una fractura de fèmur",
+    "Una hipotèrmia lleu",
+    "Un pneumotòrax a tensió bilateral"
+   ],
+   "a": 0,
+   "e": "Per detectar hemorràgia interna es palpa l'abdomen: un abdomen rígid o «en taula» pot indicar hemorràgia abdominal.",
+   "p": "16"
+  },
+  {
+   "id": "t28-g096",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què suggereix una pell pàl·lida o freda?",
+   "o": [
+    "Una vasoconstricció perifèrica (xoc, hemorràgia o hipotèrmia)",
+    "Una intoxicació per monòxid de carboni en fase inicial",
+    "Una bona perfusió perifèrica amb oxigenació adequada",
+    "Un cop de calor amb hipertèrmia superior als 40 ºC"
+   ],
+   "a": 0,
+   "e": "Una pell pàl·lida o freda suggereix una vasoconstricció perifèrica, habitual en el xoc, l'hemorràgia o la hipotèrmia.",
+   "p": "16"
+  },
+  {
+   "id": "t28-g097",
+   "tema": 28,
+   "of": null,
+   "q": "En l'escala AVDN, quins estímuls dolorosos cita el manual per valorar la resposta D?",
+   "o": [
+    "La punxada amb agulla al dit",
+    "La pressió al trapezi o a l'estèrnum",
+    "El pessic al lòbul de l'orella",
+    "La llum intensa i directa sobre les pupil·les"
+   ],
+   "a": 1,
+   "e": "La D (respon a estímuls dolorosos) es valora amb estímuls com la pressió al trapezi o a l'estèrnum; és signe de compromís neurològic important.",
+   "p": "17"
+  },
+  {
+   "id": "t28-g098",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, com s'anomena la situació en què una pupil·la és més gran que l'altra?",
+   "o": [
+    "Anisocòria",
+    "Midriasi",
+    "Miosi",
+    "Nistagme"
+   ],
+   "a": 0,
+   "e": "L'anisocòria (una pupil·la més gran que l'altra) pot indicar lesió intracranial, compressió del nervi oculomotor o efectes de substàncies. La midriasi és dilatació i la miosi, contracció.",
+   "p": "17"
+  },
+  {
+   "id": "t28-g099",
+   "tema": 28,
+   "of": null,
+   "q": "En la fase d'exposició, on recomana el manual fer l'exploració i la retirada de roba sempre que sigui possible?",
+   "o": [
+    "A la via pública, per poder fer-la amb més llum i en el menor temps possible",
+    "Sempre a l'hospital, perquè mai s'ha de retirar roba al lloc de l'incident",
+    "En un espai que preservi la intimitat, com una ambulància o darrere de pantalles",
+    "Al mateix lloc on es troba la víctima, sense cap protecció, per no mobilitzar-la"
+   ],
+   "a": 2,
+   "e": "L'exploració i la retirada de roba s'han de fer en un espai que preservi la intimitat (ambulància, zona protegida, pantalles o mantes tèrmiques).",
+   "p": "17"
+  },
+  {
+   "id": "t28-g100",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quan s'inicia la valoració secundària?",
+   "o": [
+    "Abans de la valoració primària, per obtenir informació de testimonis",
+    "Només quan la víctima ja ha arribat al centre hospitalari de destinació",
+    "Després d'haver assegurat les funcions vitals amb la valoració primària",
+    "Simultàniament a l'hemorràgia massiva, abans de valorar la via aèria"
+   ],
+   "a": 2,
+   "e": "La valoració secundària és un examen complet que s'inicia després d'haver assegurat les funcions vitals bàsiques amb la valoració primària (XABCDE). Es pot fer al lloc o durant el trasllat.",
+   "p": "18"
+  },
+  {
+   "id": "t28-g101",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quin d'aquests signes pot suggerir una fractura de base de crani?",
+   "o": [
+    "Pupil·les massa contretes (miosi) i reactives",
+    "Sortida de líquid transparent pel nas o les orelles",
+    "Pell calenta i seca amb confusió i malestar",
+    "Coloració vermellosa cirera a la cara i llavis"
+   ],
+   "a": 1,
+   "e": "La sortida de sang o líquid transparent pel nas o les orelles, l'ull de mapatxe o l'hematoma retroauricular poden suggerir fractura de base de crani.",
+   "p": "21"
+  },
+  {
+   "id": "t28-g102",
+   "tema": 28,
+   "of": null,
+   "q": "Davant la mínima sospita de TCE, què indica el manual?",
+   "o": [
+    "Posar la víctima en posició de Trendelemburg per afavorir el reg sanguini cerebral",
+    "Donar-li líquids freds per evitar els vòmits en escopeta",
+    "Fer-la caminar per comprovar l'equilibri i la coordinació",
+    "Evitar mobilitzacions innecessàries i mantenir alineada la columna cervical"
+   ],
+   "a": 3,
+   "e": "Davant la mínima sospita de TCE cal evitar mobilitzacions innecessàries, mantenir alineada la columna cervical i assegurar una valoració XABCDE correcta.",
+   "p": "21"
+  },
+  {
+   "id": "t28-g103",
+   "tema": 28,
+   "of": null,
+   "q": "En el control d'hemorràgies per pressió directa, per què cal guardar o comptar les capes saturades de sang?",
+   "o": [
+    "Perquè s'han de lliurar a la policia com a prova del sinistre",
+    "Perquè s'han de tornar a fer servir un cop netes i desinfectades",
+    "Perquè el personal sanitari pugui valorar la pèrdua de sang",
+    "Perquè s'han de comptar per decidir l'hora de posar el torniquet"
+   ],
+   "a": 2,
+   "e": "Per poder valorar la pèrdua de sang per part del personal sanitari, cal guardar o comptar totes les capes que hagin quedat saturades.",
+   "p": "21"
+  },
+  {
+   "id": "t28-g104",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina és la seqüència del control d'una hemorràgia externa abans de recórrer al torniquet?",
+   "o": [
+    "Elevació de l'extremitat, compressió de l'artèria proximal i embenat",
+    "Pressió directa, embenat estàndard amb pressió manual i embenat compressiu",
+    "Embenat compressiu, pressió a l'engonal i elevació de l'extremitat",
+    "Torniquet provisional, pressió directa i retirada de les gases saturades"
+   ],
+   "a": 1,
+   "e": "Primer pressió directa, després embenat estàndard amb pressió manual ferma i, un cop controlat, embenat compressiu. L'elevació i la compressió proximal ja no són prioritàries.",
+   "p": "21"
+  },
+  {
+   "id": "t28-g105",
+   "tema": 28,
+   "of": null,
+   "q": "En un nen o nena d'entre 1 i 12 anys, quina posició del cap recomana el manual per a l'obertura de la via aèria?",
+   "o": [
+    "En posició neutra, igual que el lactant",
+    "Lleugerament estès, segons l'edat",
+    "En hiperextensió màxima com l'adult",
+    "En flexió, amb el mentó tocant el pit"
+   ],
+   "a": 1,
+   "e": "Els lactants, amb el cap en posició neutra, ja tenen la via aèria oberta; als nens cal ajustar la posició del cap lleugerament estesa, segons l'edat.",
+   "p": "22"
+  },
+  {
+   "id": "t28-g106",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina és la prioritat davant d'un conflicte entre obrir la via aèria i protegir el coll?",
+   "o": [
+    "Garantir la permeabilitat de la via aèria, encara que impliqui mobilitzar el coll",
+    "Protegir el coll en tots els casos, encara que la via aèria quedi parcialment obstruïda",
+    "Esperar el GEM perquè decideixi com s'ha d'obrir la via aèria",
+    "Col·locar primer el collaret cervical i després valorar la respiració"
+   ],
+   "a": 0,
+   "e": "La prioritat sempre és garantir la permeabilitat de la via aèria, encara que això impliqui mobilitzar el coll («la vida per sobre de la qualitat de vida»).",
+   "p": "22"
+  },
+  {
+   "id": "t28-g107",
+   "tema": 28,
+   "of": null,
+   "q": "En la maniobra de Heimlich, on s'ha de col·locar el puny tancat?",
+   "o": [
+    "Entre el melic i la part inferior de l'estèrnum",
+    "Just a sota de les costelles, al costat dret",
+    "Al centre del pit, a l'altura de la línia de les mamelles",
+    "Per sota del melic, a sobre del pubis"
+   ],
+   "a": 0,
+   "e": "En les compressions abdominals (Heimlich), el puny tancat es col·loca entre el melic i la part inferior de l'estèrnum, amb compressions cap endins i cap amunt.",
+   "p": "22"
+  },
+  {
+   "id": "t28-g108",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, en quins casos, a més de les embarassades, es fan compressions toràciques en lloc de la maniobra de Heimlich?",
+   "o": [
+    "En persones amb obesitat o que no es poden rodejar per l'abdomen",
+    "En totes les persones de més de 65 anys o amb osteoporosi",
+    "En nens d'1 a 12 anys, que no toleren les compressions abdominals",
+    "En víctimes que encara poden estossegar amb força"
+   ],
+   "a": 0,
+   "e": "Les compressions toràciques per darrere es fan també en persones amb obesitat i en aquelles que per constitució no es poden rodejar a l'alçada de l'abdomen. En nens es segueix el protocol d'adults.",
+   "p": "23"
+  },
+  {
+   "id": "t28-g109",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina tècnica de ventilació pot aplicar el personal no sanitari o sense material en un lactant?",
+   "o": [
+    "El baló d'insuflació amb reservori",
+    "Els dispositius supraglòtics",
+    "La ventilació boca-nas",
+    "La intubació orotraqueal"
+   ],
+   "a": 2,
+   "e": "El personal no sanitari o sense material pot fer ventilació màscara-boca, boca-boca o boca-nas en lactants. El baló és de personal sanitari i la intubació o supraglòtics, de suport avançat.",
+   "p": "23"
+  },
+  {
+   "id": "t28-g110",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què s'ha de fer quan no és possible fer ventilacions durant la RCP?",
+   "o": [
+    "Aturar la RCP fins que arribi el material de ventilació",
+    "Fer només ventilacions boca-boca",
+    "Mantenir les compressions toràciques contínues",
+    "Fer 15 compressions i esperar 2 minuts"
+   ],
+   "a": 2,
+   "e": "Si es disposa de material s'alternen 30 compressions i 2 ventilacions; quan no és possible ventilar, cal mantenir compressions toràciques contínues.",
+   "p": "24"
+  },
+  {
+   "id": "t28-g111",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes és una situació en què es poden aturar les maniobres de RCP?",
+   "o": [
+    "Quan han passat 10 minuts",
+    "Quan l'entorn esdevé insegur",
+    "Quan arriba el primer testimoni",
+    "Quan el DEA demana analitzar"
+   ],
+   "a": 1,
+   "e": "La RCP es continua fins que la persona mostra signes de vida i respira amb normalitat, els sanitaris indiquen que es pot aturar, l'entorn esdevé insegur o el rescatador s'esgota.",
+   "p": "24"
+  },
+  {
+   "id": "t28-g112",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què cal fer en la RCP d'una víctima amb hipotèrmia severa?",
+   "o": [
+    "Escalfar-la amb fonts de calor directes abans de començar la RCP",
+    "Comprovar les constants vitals durant 1 minut i protegir-la del fred",
+    "Fer 5 ventilacions de rescat i després només compressions toràciques contínues",
+    "No iniciar mai la RCP fins que la temperatura superi els 35 ºC"
+   ],
+   "a": 1,
+   "e": "En la RCP en hipotèrmia severa cal comprovar les constants vitals durant 1 minut i protegir la víctima del fred.",
+   "p": "24"
+  },
+  {
+   "id": "t28-g113",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quan es recomana fer la presa de constants vitals?",
+   "o": [
+    "Abans de la valoració primària, per tenir valors de referència inicials",
+    "Un cop estabilitzada la víctima i si es disposa del material adequat",
+    "Només a l'hospital, perquè els bombers no les poden mesurar",
+    "Durant la RCP, aturant les compressions cada minut per mesurar-les"
+   ],
+   "a": 1,
+   "e": "La presa de constants es recomana un cop estabilitzada la víctima i sempre que es disposi del material; els paràmetres bàsics són FR, FC i SpO₂.",
+   "p": "26"
+  },
+  {
+   "id": "t28-g114",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, què cal fer amb un cos estrany clavat profundament en una ferida?",
+   "o": [
+    "Retirar-lo de seguida i fer pressió directa sobre la ferida",
+    "No retirar-lo; protegir-lo i fixar la zona per evitar moviments",
+    "Retirar-lo i netejar la ferida amb aigua oxigenada abundant",
+    "Tallar-lo arran de pell i cobrir-lo amb un apòsit adherent"
+   ],
+   "a": 1,
+   "e": "No s'han de retirar els cossos estranys clavats profundament: es protegeixen i es fixa la zona per evitar moviments.",
+   "p": "26"
+  },
+  {
+   "id": "t28-g115",
+   "tema": 28,
+   "of": null,
+   "q": "Davant d'una cremada de primer grau (vermellor i dolor), quina actuació recull el manual?",
+   "o": [
+    "Aplicar gel directament sobre la zona fins que desaparegui el dolor",
+    "Rebentar les butllofes i cobrir-les amb crema o oli per hidratar bé la pell",
+    "Refrescar amb aigua freda uns minuts i cobrir amb apòsits no adherents",
+    "No aplicar res i deixar-les a l'aire per evitar infeccions"
+   ],
+   "a": 2,
+   "e": "En cremades de primer grau cal refrescar amb aigua freda uns minuts i cobrir amb apòsits no adherents; s'ha d'evitar l'aigua excessivament freda, el gel i el refredament general.",
+   "p": "26"
+  },
+  {
+   "id": "t28-g116",
+   "tema": 28,
+   "of": null,
+   "q": "Quina actuació indica el manual davant d'una cremada amb carbonització o pell blanca o negra (tercer grau)?",
+   "o": [
+    "Refredar-les amb gel durant 20 minuts i després aplicar-hi una crema hidratant",
+    "No aplicar cap substància, cobrir amb gasa estèril i evitar la pèrdua de calor",
+    "Rebentar les butllofes i netejar amb aigua i sabó abans de cobrir-les",
+    "Aplicar oli o remeis casolans per evitar que la pell s'enganxi a la gasa"
+   ],
+   "a": 1,
+   "e": "En cremades de tercer grau no s'ha d'aplicar cap substància, cal cobrir amb gasa estèril i evitar la pèrdua de calor; s'han d'evitar cremes, olis o remeis casolans.",
+   "p": "27"
+  },
+  {
+   "id": "t28-g117",
+   "tema": 28,
+   "of": null,
+   "q": "Davant d'una picada d'abella amb fibló, què indica el manual?",
+   "o": [
+    "Retirar el fibló amb cura, sense esprémer, i aplicar fred local",
+    "Esprémer la zona per extreure el verí i aplicar calor local",
+    "Fer un tall a la picada i xuclar el verí per eliminar-lo",
+    "Aplicar un torniquet per sobre de la picada per frenar el verí"
+   ],
+   "a": 0,
+   "e": "Si hi ha fibló, cal retirar-lo amb cura (no esprémer) i aplicar fred local; en cap cas s'ha de tallar, xuclar ni aplicar torniquets, i cal controlar signes de xoc anafilàctic.",
+   "p": "27"
+  },
+  {
+   "id": "t28-g118",
+   "tema": 28,
+   "of": null,
+   "q": "En l'actuació davant la hipotèrmia, per què cal evitar les fonts de calor directes?",
+   "o": [
+    "Perquè poden causar una vasodilatació brusca o un col·lapse circulatori",
+    "Perquè poden provocar cremades de tercer grau a la pell de la víctima",
+    "Perquè augmenten massa la saturació d'oxigen i la fan poc fiable",
+    "Perquè fan que la víctima perdi la consciència de manera immediata"
+   ],
+   "a": 0,
+   "e": "L'escalfament ha de ser progressiu, evitant fonts de calor directes que puguin causar vasodilatació brusca o col·lapse circulatori.",
+   "p": "27"
+  },
+  {
+   "id": "t28-g119",
+   "tema": 28,
+   "of": null,
+   "q": "En una víctima en hipotèrmia, quin pols cal valorar segons el manual?",
+   "o": [
+    "El pols radial, perquè és el més fàcil de palpar amb guants",
+    "El pols pedi, perquè és el més fiable en ambients freds",
+    "El pols central, perquè el perifèric pot no ser detectable",
+    "Cap, perquè el pulsioxímetre ja dona la freqüència exacta"
+   ],
+   "a": 2,
+   "e": "En hipotèrmia cal valorar el pols central (el perifèric pot no ser detectable) i tenir en compte que les lectures del pulsioxímetre no són fiables per la baixa temperatura.",
+   "p": "28"
+  },
+  {
+   "id": "t28-g120",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, com sol ser la pell d'un pacient amb cop de calor?",
+   "o": [
+    "Freda i humida",
+    "Pàl·lida i suada",
+    "Blavosa i freda",
+    "Calenta i seca"
+   ],
+   "a": 3,
+   "e": "El pacient amb cop de calor pot presentar pell calenta i seca, confusió, malestar intens, convulsions o pèrdua de consciència, amb FC i FR accelerades.",
+   "p": "28"
+  },
+  {
+   "id": "t28-g121",
+   "tema": 28,
+   "of": null,
+   "q": "En el refredament actiu d'un cop de calor, on recomana el manual col·locar draps freds?",
+   "o": [
+    "Només al front i al clatell, per protegir el cervell",
+    "A les mans i als peus, per refredar les extremitats",
+    "A zones d'alta vascularització com aixelles, engonals i coll",
+    "A l'abdomen i a l'esquena, per refredar els òrgans interns"
+   ],
+   "a": 2,
+   "e": "Es poden col·locar draps freds a zones d'alta vascularització com aixelles, engonals i coll, a més d'aplicar aigua fresca i ventilació.",
+   "p": "28"
+  },
+  {
+   "id": "t28-g122",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, com s'han de fer totes les mobilitzacions de la víctima?",
+   "o": [
+    "Amb el màxim de rescatadors possible, cadascun seguint el seu propi ritme",
+    "Girant primer el cap i després el tronc per controlar millor la columna",
+    "Amb un comandament únic, mantenint l'eix cap-tronc-extremitats alineat",
+    "Sense ordres verbals, per no alarmar la víctima durant la maniobra"
+   ],
+   "a": 2,
+   "e": "Totes les mobilitzacions s'han de fer amb un comandament únic, mantenint l'eix cap-tronc-extremitats alineat i evitant torsions.",
+   "p": "28"
+  },
+  {
+   "id": "t28-g123",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quan s'utilitza el volteig en bloc?",
+   "o": [
+    "Per accedir a l'esquena o col·locar una superfície rígida quan no es pot fer un pont",
+    "Per aixecar la víctima sense haver de voltejar-la en espais molt reduïts",
+    "Per traslladar la víctima a braços en trams curts i difícils fins a una zona segura",
+    "Per col·locar la víctima en Trendelemburg si presenta hipotensió"
+   ],
+   "a": 0,
+   "e": "El volteig en bloc permet girar el pacient mantenint l'alineació; s'usa per accedir a l'esquena o col·locar una superfície rígida quan no és possible fer un pont. L'intervinent del cap dirigeix.",
+   "p": "29"
+  },
+  {
+   "id": "t28-g124",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, des de quan i fins quan ha de ser permanent l'autoprotecció?",
+   "o": [
+    "Des que s'arriba al lloc fins que s'acaba la valoració primària",
+    "Només mentre hi ha víctimes atrapades o en perill imminent",
+    "Des que arriba el SEM fins que la víctima surt en ambulància",
+    "Des que es rep l'avís fins al tancament de la intervenció"
+   ],
+   "a": 3,
+   "e": "L'autoprotecció ha de ser permanent, des del moment en què es rep l'avís fins al tancament de la intervenció.",
+   "p": "30"
+  },
+  {
+   "id": "t28-g125",
+   "tema": 28,
+   "of": null,
+   "q": "Segons el manual, quin tipus de risc en l'assistència sanitària són les persones alterades?",
+   "o": [
+    "Un risc estructural de l'entorn",
+    "Un risc ambiental",
+    "Un risc físic",
+    "Un risc de comportament"
+   ],
+   "a": 3,
+   "e": "Els riscos poden ser físics (foc, trànsit, atmosferes tòxiques), estructurals (edificis col·lapsats), ambientals (neu, fred, inundació) o de comportament (persones alterades, risc biològic).",
+   "p": "30"
   }
  ]
 }

@@ -1367,6 +1367,756 @@
    "a": 1,
    "e": "L'arquitectura interconnectada facilita el treball simultani i una consciència situacional comuna; com a risc, pot generar dependència del sistema.",
    "p": "34"
+  },
+  {
+   "id": "t14-g056",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, per què les coordenades geogràfiques són poc pràctiques en mapes terrestres?",
+   "o": [
+    "Perquè no cobreixen tota la Terra i només serveixen per a la navegació aèria i marítima.",
+    "Perquè no les poden fer servir els aparells GPS ni els mapes globals d'internet.",
+    "Perquè només es poden expressar en graus decimals, i no en graus, minuts i segons.",
+    "Perquè els graus són poc intuïtius i els càlculs de distàncies, molt complexos."
+   ],
+   "a": 3,
+   "e": "Les geogràfiques cobreixen tota la Terra i s'usen en GPS i mapes d'internet, però en mapes terrestres són poc intuïtives i els càlculs de distàncies són complexos.",
+   "p": "8"
+  },
+  {
+   "id": "t14-g057",
+   "tema": 14,
+   "of": null,
+   "q": "Qui va definir el sistema de coordenades UTM i quan, segons el manual?",
+   "o": [
+    "Gerardus Mercator, cartògraf, al segle XVI.",
+    "La Unió Europea, l'any 1989.",
+    "L'Institut Geogràfic Nacional, el 1950.",
+    "L'exèrcit dels EUA, en la dècada de 1940."
+   ],
+   "a": 3,
+   "e": "El manual indica que l'exèrcit dels EUA va definir l'UTM a la dècada de 1940, basant-se en la projecció transversa de Mercator. Mercator (s. XVI) va proposar la projecció cilíndrica normal.",
+   "p": "8"
+  },
+  {
+   "id": "t14-g058",
+   "tema": 14,
+   "of": null,
+   "q": "En el sistema UTM, quines lletres s'exclouen de la designació de zones i per què?",
+   "o": [
+    "La I i la O, per no confondre-les amb números.",
+    "La A i la B, perquè corresponen als casquets polars.",
+    "La N i la S, per no confondre-les amb nord i sud.",
+    "La Y i la Z, perquè només hi ha 20 zones per fus."
+   ],
+   "a": 0,
+   "e": "Les zones s'identifiquen amb lletres de la C a la X començant pel sud, excloent la I i la O per no confondre-les amb números.",
+   "p": "8"
+  },
+  {
+   "id": "t14-g059",
+   "tema": 14,
+   "of": null,
+   "q": "Per què els casquets polars no estan inclosos en la quadrícula UTM?",
+   "o": [
+    "Perquè no hi ha cap territori habitat a més de 80º de latitud.",
+    "Perquè els satèl·lits GNSS no hi tenen cobertura de senyal.",
+    "Perquè s'hi fan servir altres projeccions amb menys distorsió.",
+    "Perquè el meridià central del fus no hi pot tenir X=500.000."
+   ],
+   "a": 2,
+   "e": "Els fusos es divideixen entre els paral·lels -80º i 84º; els casquets polars en queden fora perquè s'hi usen altres projeccions amb menys distorsió.",
+   "p": "8"
+  },
+  {
+   "id": "t14-g060",
+   "tema": 14,
+   "of": null,
+   "q": "Normalment, una coordenada UTM (X,Y) en metres correspon a:",
+   "o": [
+    "El vèrtex inferior esquerre d'un quadrat de terreny d'1×1 m.",
+    "El centre geomètric d'un quadrat de terreny d'1×1 quilòmetre.",
+    "El vèrtex superior dret d'un quadrat de terreny d'1×1 m.",
+    "El punt mitjà del fus on es troba el punt mesurat."
+   ],
+   "a": 0,
+   "e": "El manual indica que les coordenades (X,Y) en metres corresponen a la posició del vèrtex inferior esquerre d'un quadrat de terreny d'1×1 m.",
+   "p": "8"
+  },
+  {
+   "id": "t14-g061",
+   "tema": 14,
+   "of": null,
+   "q": "Per què s'assigna X = 500.000 m al meridià central de cada fus UTM?",
+   "o": [
+    "Per no tenir valors de X negatius i facilitar els càlculs.",
+    "Perquè cada fus fa exactament 500 km d'amplada a l'equador.",
+    "Perquè és la distància en metres del meridià central a Greenwich.",
+    "Per diferenciar l'hemisferi nord de l'hemisferi sud del planeta."
+   ],
+   "a": 0,
+   "e": "La X mesura la distància al meridià central en direcció E-O; se li dona 500.000 m per evitar valors negatius de X.",
+   "p": "8"
+  },
+  {
+   "id": "t14-g062",
+   "tema": 14,
+   "of": null,
+   "q": "Quants fusos UTM diferents hi ha a la Península Ibèrica, segons el manual?",
+   "o": [
+    "Tres: el 29, el 30 i el 31.",
+    "Un de sol: el 31.",
+    "Dos: el 30 i el 31.",
+    "Quatre: del 28 al 31, ambdós inclosos."
+   ],
+   "a": 0,
+   "e": "A Catalunya tot és zona 31T, però a la resta de la Península cal especificar el fus perquè n'hi ha tres (29, 30 i 31).",
+   "p": "8"
+  },
+  {
+   "id": "t14-g063",
+   "tema": 14,
+   "of": null,
+   "q": "Ens donen la coordenada UTM (425888, 459482) d'un punt de Catalunya. Segons el manual, què és el més probable?",
+   "o": [
+    "Que estigui en quilòmetres i sigui completament correcta.",
+    "Que estigui en metres però a la Y li falti un número.",
+    "Que la X i la Y s'hagin intercanviat entre si per error.",
+    "Que pertanyi a un altre fus diferent del 31 de Catalunya."
+   ],
+   "a": 1,
+   "e": "A Catalunya les UTM en metres tenen 6 xifres a la X i 7 a la Y; si la Y en té 6, probablement li falta un número.",
+   "p": "9"
+  },
+  {
+   "id": "t14-g064",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, què són les ortofotos?",
+   "o": [
+    "Mapes vectorials generats al dispositiu a partir de punts, línies i polígons.",
+    "Mapes topogràfics en sentit estricte, amb corbes de nivell incloses.",
+    "Fotografies aèries o de satèl·lit georeferenciades i amb bona resolució.",
+    "Dibuixos esquemàtics de les carreteres fets pels navegadors."
+   ],
+   "a": 2,
+   "e": "Les ortofotos són un tipus de «mapa» ràster: fotografies aèries o de satèl·lit georeferenciades; no són mapes topogràfics en sentit estricte.",
+   "p": "10"
+  },
+  {
+   "id": "t14-g065",
+   "tema": 14,
+   "of": null,
+   "q": "Per què l'equidistància de les corbes de nivell està relacionada amb l'escala del mapa?",
+   "o": [
+    "Per no sobrecarregar el mapa de corbes i fer-lo il·legible.",
+    "Perquè sempre ha de ser la centèsima part del denominador d'escala.",
+    "Perquè l'equidistància només es pot indicar en mapes de gran escala.",
+    "Perquè així totes les corbes de nivell passen a ser corbes mestres."
+   ],
+   "a": 0,
+   "e": "L'equidistància (separació vertical entre talls) ha de venir indicada i es relaciona amb l'escala per no sobrecarregar el mapa de corbes.",
+   "p": "12"
+  },
+  {
+   "id": "t14-g066",
+   "tema": 14,
+   "of": null,
+   "q": "Com es representen habitualment les corbes de nivell en un mapa topogràfic?",
+   "o": [
+    "Amb una línia fina de color marró.",
+    "Amb una línia gruixuda de color blau.",
+    "Amb un traç discontinu de color negre.",
+    "Amb una línia fina de color verd fosc."
+   ],
+   "a": 0,
+   "e": "Normalment són línies fines marrons; cada cert nombre (generalment 5) es dibuixa la corba mestra amb traç més gruixut.",
+   "p": "12"
+  },
+  {
+   "id": "t14-g067",
+   "tema": 14,
+   "of": null,
+   "q": "En zones planes, com es representa el relleu que queda entre dues corbes de nivell?",
+   "o": [
+    "Amb corbes mestres de traç més gruixut i marró.",
+    "Amb un ombrejat des del nord-oest.",
+    "Amb punts de cota de color blau.",
+    "Amb corbes auxiliars de traç discontinu."
+   ],
+   "a": 3,
+   "e": "En zones planes es poden afegir corbes auxiliars amb traç discontinu per representar el relleu entre dues corbes.",
+   "p": "12"
+  },
+  {
+   "id": "t14-g068",
+   "tema": 14,
+   "of": null,
+   "q": "Carenes i valls tenen formes semblants en V o U. Segons el manual, com es distingeixen normalment les valls?",
+   "o": [
+    "Tenen sempre formes més arrodonides i corbes de nivell molt més separades.",
+    "Les corbes de nivell que les formen es tanquen sobre si mateixes en cercles.",
+    "Tenen formes més punxegudes per l'erosió i hi sol haver un curs d'aigua.",
+    "Sempre estan representades amb el color vermell de les corbes mestres."
+   ],
+   "a": 2,
+   "e": "Les formes més punxegudes solen ser valls per l'erosió de l'aigua, i en general els mapes topogràfics hi dibuixen els cursos d'aigua.",
+   "p": "13"
+  },
+  {
+   "id": "t14-g069",
+   "tema": 14,
+   "of": null,
+   "q": "Si en un mapa topogràfic veiem una superfície d'aigua (mar, llac o estany), què en podem deduir del relleu?",
+   "o": [
+    "Que al seu voltant el terreny baixa.",
+    "Que al seu voltant el terreny puja.",
+    "Que és el punt més alt de la zona.",
+    "Que el terreny del voltant és pla."
+   ],
+   "a": 1,
+   "e": "El manual indica que, si veiem superfícies d'aigua, sabem que al voltant el terreny puja; i a partir dels turons, tot baixa.",
+   "p": "13"
+  },
+  {
+   "id": "t14-g070",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, quina afirmació sobre la llegenda d'un mapa és correcta?",
+   "o": [
+    "Només és necessària en els mapes impresos, mai en els mapes digitals.",
+    "Sempre hi és present i ocupa la cantonada superior dreta del mapa.",
+    "Només explica les corbes de nivell i no els altres elements del mapa.",
+    "És la clau per entendre el mapa, però no sempre hi és present."
+   ],
+   "a": 3,
+   "e": "Tot mapa hauria de tenir llegenda, que explica com es representa cada element, tot i que no sempre hi és (especialment en mapes digitals).",
+   "p": "15"
+  },
+  {
+   "id": "t14-g071",
+   "tema": 14,
+   "of": null,
+   "q": "Quina bona pràctica recomana el manual per orientar el mapa?",
+   "o": [
+    "Mantenir sempre el nord del mapa cap amunt per poder llegir correctament tots els textos i topònims.",
+    "Orientar el nord del mapa cap a la direcció on mirem, sigui quina sigui la nostra orientació real.",
+    "Orientar el sud del mapa cap al sol del migdia i girar-se d'esquena al lloc on volem anar.",
+    "Nord del mapa cap al nord veritable i encarats on volem anar, encara que quedi del revés."
+   ],
+   "a": 3,
+   "e": "Cal que el mapa es correspongui amb el terreny: nord del mapa cap al nord veritable i nosaltres encarats on volem anar, encara que veiem els textos girats.",
+   "p": "16"
+  },
+  {
+   "id": "t14-g072",
+   "tema": 14,
+   "of": null,
+   "q": "Com s'anomena el cercle graduat giratori de les brúixoles planes?",
+   "o": [
+    "Limbe",
+    "Azimut",
+    "Alidada",
+    "Agulla"
+   ],
+   "a": 0,
+   "e": "Les brúixoles planes i transparents tenen una fletxa de direcció, regles i un cercle graduat giratori anomenat limbe.",
+   "p": "17"
+  },
+  {
+   "id": "t14-g073",
+   "tema": 14,
+   "of": null,
+   "q": "Per orientar el mapa amb la brúixola, un cop col·locat el mapa horitzontal i la fletxa de la brúixola cap al nord del mapa, què cal fer?",
+   "o": [
+    "Girar només el limbe fins que la fletxa assenyali l'objectiu i llegir-hi l'angle.",
+    "Girar mapa i brúixola junts fins que l'agulla s'alineï amb el nord de la brúixola.",
+    "Girar només la brúixola, deixant el mapa quiet, fins que l'agulla apunti al sud.",
+    "Inclinar la brúixola fins que l'agulla quedi travada apuntant cap al nord del mapa."
+   ],
+   "a": 1,
+   "e": "El tercer pas és girar mapa i brúixola junts fins que l'agulla s'alineï amb el nord de la brúixola; aleshores el mapa queda orientat.",
+   "p": "17"
+  },
+  {
+   "id": "t14-g074",
+   "tema": 14,
+   "of": null,
+   "q": "Per prendre l'azimut d'un objecte, un cop la fletxa de la brúixola apunta a l'objectiu, què cal fer?",
+   "o": [
+    "Girar el mapa i la brúixola junts fins que la fletxa apunti cap al sud geogràfic.",
+    "Inclinar la brúixola fins que l'agulla quedi fixa i llegir l'angle a la fletxa.",
+    "Girar el limbe fins que l'agulla s'alineï amb el nord del limbe i llegir-hi l'angle.",
+    "Mesurar amb el regle de la brúixola la distància fins a l'objecte sobre el mapa."
+   ],
+   "a": 2,
+   "e": "Per tirar una visual: fletxa cap a l'objectiu, girar el limbe fins que l'agulla s'alineï amb el nord del limbe, i l'angle indicat és l'azimut.",
+   "p": "18"
+  },
+  {
+   "id": "t14-g075",
+   "tema": 14,
+   "of": null,
+   "q": "Durant l'horari d'hivern, com es calcula l'hora solar a partir de l'hora oficial?",
+   "o": [
+    "Restant-hi dues hores.",
+    "Restant-hi una hora.",
+    "Sumant-hi una hora.",
+    "Coincideixen exactament."
+   ],
+   "a": 1,
+   "e": "A l'estiu cal restar dues hores a l'hora oficial i a l'hivern, una hora.",
+   "p": "18"
+  },
+  {
+   "id": "t14-g076",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, quan està vigent l'horari d'estiu?",
+   "o": [
+    "Des del 21 de març fins al 23 de setembre, entre els equinoccis.",
+    "Des del primer diumenge d'abril fins al primer diumenge d'octubre.",
+    "Des de l'últim diumenge de març fins a l'últim diumenge d'octubre.",
+    "Des del solstici d'estiu fins al solstici d'hivern de cada any."
+   ],
+   "a": 2,
+   "e": "La nota del manual indica que l'horari d'estiu va de l'últim diumenge de març fins a l'últim diumenge d'octubre.",
+   "p": "18"
+  },
+  {
+   "id": "t14-g077",
+   "tema": 14,
+   "of": null,
+   "q": "Pel solstici d'estiu (aprox. 22 de juny), per on surt i es pon el sol aproximadament?",
+   "o": [
+    "Surt pel SE i es pon pel SO.",
+    "Surt per l'E i es pon per l'O.",
+    "Surt pel NE i es pon pel NO.",
+    "Surt pel NO i es pon pel NE."
+   ],
+   "a": 2,
+   "e": "A l'estiu el recorregut és llarg: surt pel NE i es pon pel NO. Al solstici d'hivern surt pel SE i es pon pel SO; exactament E-O només als equinoccis.",
+   "p": "19"
+  },
+  {
+   "id": "t14-g078",
+   "tema": 14,
+   "of": null,
+   "q": "De manera aproximada, on es troba el sol a les 15:00 h solars?",
+   "o": [
+    "Al sud-est.",
+    "Al sud-oest.",
+    "A l'oest.",
+    "Al sud."
+   ],
+   "a": 1,
+   "e": "Aproximadament: 6 h a l'est, 9 h al SE, 12 h exactament al sud, 15 h al SO i 18 h a l'oest.",
+   "p": "19"
+  },
+  {
+   "id": "t14-g079",
+   "tema": 14,
+   "of": null,
+   "q": "Si l'Ossa Major no és visible, com es pot localitzar l'estrella Polar segons el manual?",
+   "o": [
+    "A partir de la Lluna: la línia que uneix els seus extrems apunta a la Polar.",
+    "A partir d'Orió: les tres estrelles del cinturó apunten cap a la Polar.",
+    "A partir del sol de posta: la Polar apareix just a sobre del punt de posta.",
+    "A partir de Cassiopea: la bisectriu dels angles de la W apunta cap a la Polar."
+   ],
+   "a": 3,
+   "e": "Quan l'Ossa Major no és visible, la Polar es pot trobar a partir de Cassiopea: la bisectriu de qualsevol dels dos angles de la W hi apunta.",
+   "p": "20"
+  },
+  {
+   "id": "t14-g080",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, si unim imaginàriament els dos extrems de la Lluna i allarguem la línia fins a l'horitzó, el punt d'intersecció marca aproximadament:",
+   "o": [
+    "El nord.",
+    "L'est.",
+    "L'oest.",
+    "El sud."
+   ],
+   "a": 3,
+   "e": "A més de la fase (creixent: il·luminat cap a l'oest; minvant: cap a l'est), la línia que uneix els extrems de la Lluna fins a l'horitzó marca aproximadament el sud.",
+   "p": "21"
+  },
+  {
+   "id": "t14-g081",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, cap a on queda normalment l'altar de les esglésies i ermites cristianes?",
+   "o": [
+    "Cap a l'est, on surt el sol.",
+    "Cap a l'oest, on es pon el sol.",
+    "Cap al nord, on creix la molsa.",
+    "Cap al sud, cap al sol del migdia."
+   ],
+   "a": 0,
+   "e": "Les esglésies i ermites cristianes es construeixen normalment amb l'altar assenyalant cap al lloc on surt el sol (est).",
+   "p": "21"
+  },
+  {
+   "id": "t14-g082",
+   "tema": 14,
+   "of": null,
+   "q": "En les soques d'arbres tallats, cap a on solen estar més junts els anells de creixement?",
+   "o": [
+    "Cap al cantó que rebia menys sol, normalment el nord.",
+    "Cap al cantó que rebia més sol, normalment el sud.",
+    "Cap a l'est, per on surt el sol cada matí.",
+    "Cap al cantó d'on bufa més sovint el vent dominant."
+   ],
+   "a": 0,
+   "e": "Els anells solen estar més junts i atapeïts cap al cantó que rebia menys sol (normalment el nord); la molsa també creix normalment cap al nord.",
+   "p": "21"
+  },
+  {
+   "id": "t14-g083",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, com es calcula la posició en un GNSS?",
+   "o": [
+    "Per triangulació d'azimuts presos amb brúixola des de diversos observadors.",
+    "Per la intensitat del senyal de les antenes de telefonia mòbil més properes al receptor.",
+    "Per l'angle del sol respecte a l'horitzó mesurat pel receptor.",
+    "Per trilateració, a partir del temps que tarda el senyal de diversos satèl·lits."
+   ],
+   "a": 3,
+   "e": "La posició es calcula per trilateració (com la triangulació però amb distàncies) a partir del temps de viatge del senyal; per això els rellotges han d'estar sincronitzats.",
+   "p": "22"
+  },
+  {
+   "id": "t14-g084",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, quina distribució dels satèl·lits afavoreix una posició GNSS acurada?",
+   "o": [
+    "Que estiguin tots agrupats en un mateix costat del cel.",
+    "Que estiguin tots ben baixos, a prop de l'horitzó visible.",
+    "Que n'hi hagi un de sol, situat just a la vertical.",
+    "Que estiguin ben repartits per l'espai damunt nostre."
+   ],
+   "a": 3,
+   "e": "La geometria dels satèl·lits influeix en la precisió: cal que estiguin ben repartits damunt nostre, i no tots al mateix costat o cap a l'horitzó.",
+   "p": "22"
+  },
+  {
+   "id": "t14-g085",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, en quina font d'error GNSS s'inclou l'ús d'un datum incorrecte?",
+   "o": [
+    "En els errors del receptor.",
+    "En l'efecte multicamí.",
+    "En la propagació atmosfèrica.",
+    "En l'error intencionat."
+   ],
+   "a": 0,
+   "e": "Els errors del receptor inclouen problemes de calibratge o programari, o l'ús d'un datum incorrecte, que pot desplaçar la posició final.",
+   "p": "22"
+  },
+  {
+   "id": "t14-g086",
+   "tema": 14,
+   "of": null,
+   "q": "A quin país o regió correspon el sistema de posicionament BeiDou (BDS)?",
+   "o": [
+    "A Rússia.",
+    "Al Japó.",
+    "A la Xina.",
+    "A l'Índia."
+   ],
+   "a": 2,
+   "e": "GLONASS és de Rússia, Galileo de la UE, BeiDou de la Xina, QZSS del Japó i NavIC de l'Índia.",
+   "p": "23"
+  },
+  {
+   "id": "t14-g087",
+   "tema": 14,
+   "of": null,
+   "q": "En els drons, què és una «geofence» o gàbia?",
+   "o": [
+    "Una àrea restringida on no es permet volar, com un aeroport.",
+    "La funció de retorn automàtic al punt d'enlairament (RTH).",
+    "Un límit perquè el vehicle no surti d'una àrea predefinida.",
+    "Una ruta programada que el dron segueix de forma autònoma."
+   ],
+   "a": 2,
+   "e": "Els límits geogràfics poden ser geofence o gàbia (no sortir d'una àrea) o àrees restringides (no entrar en zones prohibides).",
+   "p": "24"
+  },
+  {
+   "id": "t14-g088",
+   "tema": 14,
+   "of": null,
+   "q": "Per calcular el desnivell entre dos punts amb un visor de mapes, què ha d'incloure el mapa?",
+   "o": [
+    "Una capa d'ortofotos de satèl·lit.",
+    "Un model d'elevació digital (DEM).",
+    "Una escala numèrica fixa 1:25.000.",
+    "La quadrícula del codi SOC."
+   ],
+   "a": 1,
+   "e": "Amb el mapa es poden mesurar distàncies; si inclou un model d'elevació digital (DEM), l'aparell pot calcular també el desnivell.",
+   "p": "25"
+  },
+  {
+   "id": "t14-g089",
+   "tema": 14,
+   "of": null,
+   "q": "Quin doble sistema de coordenades i quin datum té la Cartografia Operativa d'Emergències (COE)?",
+   "o": [
+    "UTM i SOC, amb datum ED50 de l'antic sistema.",
+    "Geogràfiques i SOC, amb datum WGS84.",
+    "UTM i geogràfiques, amb datum ETRS89.",
+    "Només UTM, amb datum ED50."
+   ],
+   "a": 2,
+   "e": "La COE té doble sistema de coordenades (UTM i geogràfiques), datum ETRS89 i el codi SOC com a sistema complementari.",
+   "p": "26"
+  },
+  {
+   "id": "t14-g090",
+   "tema": 14,
+   "of": null,
+   "q": "A la COE, què es consideren camins?",
+   "o": [
+    "Totes les vies amb una amplada mínima de 6 m, pavimentades o no.",
+    "Les vies que no són carretera, autopista, carrer ni corriol.",
+    "Només les pistes forestals on pot circular una BRP amb seguretat.",
+    "Tots els elements de la xarxa viària, incloses les autopistes i carrers."
+   ],
+   "a": 1,
+   "e": "Es consideren camins els elements de la xarxa viària que no són ni carretera, ni autopista, ni carrer, ni corriol.",
+   "p": "27"
+  },
+  {
+   "id": "t14-g091",
+   "tema": 14,
+   "of": null,
+   "q": "Com es representa un camí primari a la COE?",
+   "o": [
+    "Amb una línia groga amb puntejat verd.",
+    "Amb una línia groga contínua.",
+    "Amb un traç alternat groc i verd fosc.",
+    "Amb un traç negre continu."
+   ],
+   "a": 1,
+   "e": "Primari: línia groga contínua; secundari: groga amb puntejat verd; terciari: alternança de groc i verd fosc; no classificats: traç negre continu.",
+   "p": "27"
+  },
+  {
+   "id": "t14-g092",
+   "tema": 14,
+   "of": null,
+   "q": "Quina amplada té un camí secundari de la COE?",
+   "o": [
+    "Entre 3 i 5 m, amb sobreamples de més de 5 m.",
+    "Una amplada mínima de 6 m en tot el traçat.",
+    "Menys de 3 m d'amplada, sense cap mena de sobreample.",
+    "Entre 6 i 8 m, amb sobreamples cada 500 m."
+   ],
+   "a": 0,
+   "e": "El camí secundari té una amplada entre 3 i 5 m i sobreamples de més de 5 m cada 100 a 150 m; el primari té un mínim de 6 m.",
+   "p": "27"
+  },
+  {
+   "id": "t14-g093",
+   "tema": 14,
+   "of": null,
+   "q": "Com es representen a la COE els camins no accessibles a BRP?",
+   "o": [
+    "Amb un traç negre continu, igual que els camins no classificats.",
+    "Amb un traç discontinu vermell sobre blanc, amb vores vermelles.",
+    "Amb una línia groga contínua i les vores de color verd.",
+    "Amb un traç alternat de groc i verd fosc sense vores."
+   ],
+   "a": 1,
+   "e": "Els no accessibles a BRP (en general sí amb vehicle lleuger) es representen amb traç discontinu vermell sobre blanc amb vores vermelles.",
+   "p": "28"
+  },
+  {
+   "id": "t14-g094",
+   "tema": 14,
+   "of": null,
+   "q": "A la COE, què indica que les vores del traç d'un camí siguin de color negre?",
+   "o": [
+    "Que el camí no està classificat.",
+    "Que el camí està pavimentat.",
+    "Que no és accessible a BRP.",
+    "Que és d'un sol sentit."
+   ],
+   "a": 1,
+   "e": "Si no estan pavimentats, les vores són verdes (vermelles els no accessibles a BRP); si estan pavimentats, el lateral és negre i les primàries canvien el centre de groc a marró.",
+   "p": "28"
+  },
+  {
+   "id": "t14-g095",
+   "tema": 14,
+   "of": null,
+   "q": "A la llegenda de punts d'aigua de la COE, què indica una T sobre el símbol?",
+   "o": [
+    "Que és accessible per helicòpters.",
+    "Que és d'ús públic.",
+    "Que és un dipòsit cobert.",
+    "Que fa temps que no s'ha revisat."
+   ],
+   "a": 0,
+   "e": "La T indica accés per helicòpters; el fons groc, ús públic; l'aspa sobre un hidrant, que fa temps que no s'ha revisat.",
+   "p": "28"
+  },
+  {
+   "id": "t14-g096",
+   "tema": 14,
+   "of": null,
+   "q": "Quin tipus d'hidrant és més difícil de localitzar sobre el terreny segons el manual?",
+   "o": [
+    "L'hidrant de columna.",
+    "L'hidrant amb aspa.",
+    "L'hidrant d'arqueta.",
+    "L'hidrant d'ús públic."
+   ],
+   "a": 2,
+   "e": "Els hidrants es representen segons si són de columna (fàcilment visibles), d'arqueta (més difícils de localitzar) o no classificats.",
+   "p": "28"
+  },
+  {
+   "id": "t14-g097",
+   "tema": 14,
+   "of": null,
+   "q": "Quina d'aquestes infraestructures NO figura a la llista d'«altres infraestructures» que incorpora la COE?",
+   "o": [
+    "Punts de guaita.",
+    "Repetidors de la xarxa Rescat.",
+    "Centres educatius.",
+    "Punts de cobertura 112."
+   ],
+   "a": 2,
+   "e": "La COE incorpora franges de baixa càrrega, punts de guaita, parcs, línies elèctriques, estacions de servei, heliports, repetidors Rescat, punts de cobertura 112 i DEA.",
+   "p": "29"
+  },
+  {
+   "id": "t14-g098",
+   "tema": 14,
+   "of": null,
+   "q": "A la llegenda operativa de la COE, de quin color es representen les carreteres nacionals, comarcals i locals?",
+   "o": [
+    "Blau",
+    "Vermell",
+    "Groc",
+    "Marró"
+   ],
+   "a": 1,
+   "e": "La COE simplifica els colors: blau per a autopistes i autovies i vermell per a nacionals, comarcals i locals, per llegir millor pistes i camins forestals.",
+   "p": "30"
+  },
+  {
+   "id": "t14-g099",
+   "tema": 14,
+   "of": null,
+   "q": "Per trobar aproximadament la coordenada UTM d'un punt en un quadrat de la quadrícula quilomètrica de la COE, si dividim el quadrat en 10 parts, cada part equival a:",
+   "o": [
+    "100 m",
+    "10 m",
+    "250 m",
+    "1 km"
+   ],
+   "a": 0,
+   "e": "Es mesura la distància a la cantonada inferior esquerra del quadrat; aproximadament es pot dividir el quadrat d'1 km en 10 parts (una desena = 100 m).",
+   "p": "30"
+  },
+  {
+   "id": "t14-g100",
+   "tema": 14,
+   "of": null,
+   "q": "A les vores dels mapes de la COE, què passa amb les coordenades geogràfiques?",
+   "o": [
+    "No hi apareixen, només hi ha les coordenades UTM en metres.",
+    "Coincideixen exactament amb la quadrícula quilomètrica UTM.",
+    "Substitueixen les UTM en tots els fulls a partir del 2007.",
+    "Hi són com a complement, però no coincideixen amb cap quadrícula."
+   ],
+   "a": 3,
+   "e": "A les vores hi ha les coordenades geogràfiques com a complement de les UTM, però no coincideixen amb cap quadrícula, cosa que en dificulta l'ús.",
+   "p": "31"
+  },
+  {
+   "id": "t14-g101",
+   "tema": 14,
+   "of": null,
+   "q": "Quin organisme fa servir el codi amb què es numeren els mapes de la COE?",
+   "o": [
+    "L'Institut Cartogràfic i Geològic de Catalunya, per a l'ortofoto.",
+    "L'Instituto Geográfico Nacional (IGN), per al MTN 1:25.000.",
+    "L'exèrcit dels EUA, per a la quadrícula UTM de cada fus.",
+    "Bombers de la Generalitat, amb el codi SOC dels quadrants."
+   ],
+   "a": 1,
+   "e": "La col·lecció COE usa el codi de l'IGN per numerar el Mapa Topográfico Nacional (MTN) a escala 1:25.000.",
+   "p": "31"
+  },
+  {
+   "id": "t14-g102",
+   "tema": 14,
+   "of": null,
+   "q": "Segons el manual, com s'ha d'anomenar correctament el mapa de la COE número 522-1?",
+   "o": [
+    "Quadrant 522 secció 1.",
+    "Full 522 quadrant 1.",
+    "Mapa 1 full 522.",
+    "Mapa 522 full 1."
+   ],
+   "a": 3,
+   "e": "La manera correcta d'anomenar el mapa 522-1 és «Mapa 522 full 1»; a més, s'identifica amb el topònim de la població més representativa (Tortosa).",
+   "p": "32"
+  },
+  {
+   "id": "t14-g103",
+   "tema": 14,
+   "of": null,
+   "q": "Als mapes de la COE, de quin color es representa el codi del quadrant SOC?",
+   "o": [
+    "Gris, al centre de la quadrícula quilomètrica de l'UTM.",
+    "Negre, a la vora exterior del full del mapa.",
+    "Vermell, al centre de la quadrícula cinc-quilomètrica.",
+    "Blau, a la cantonada inferior esquerra del quadrat."
+   ],
+   "a": 2,
+   "e": "El quadrant es representa en vermell al centre de la quadrícula de 5 km i la secció en gris al centre de la quadrícula quilomètrica.",
+   "p": "32"
+  },
+  {
+   "id": "t14-g104",
+   "tema": 14,
+   "of": null,
+   "q": "En un SIG, per què es pot configurar que una capa només es mostri a partir d'un nivell de zoom?",
+   "o": [
+    "Per estalviar bateria del dispositiu de camp en ús.",
+    "Perquè les capes no es poden desactivar manualment.",
+    "Per impedir que altres usuaris editin la capa alhora.",
+    "Per evitar la sobrecàrrega d'informació en escales petites."
+   ],
+   "a": 3,
+   "e": "Les capes es poden activar o desactivar i configurar per mostrar-se a partir d'un nivell de zoom, evitant la sobrecàrrega d'informació en escales petites.",
+   "p": "35"
+  },
+  {
+   "id": "t14-g105",
+   "tema": 14,
+   "of": null,
+   "q": "Quina d'aquestes eines dels SIG registra els moviments efectuats, segons el manual?",
+   "o": [
+    "La conversió de coordenades.",
+    "La funció de rastre.",
+    "El filtre de gestió de flotes.",
+    "L'anàlisi de població."
+   ],
+   "a": 1,
+   "e": "La funció de rastre registra els moviments efectuats; la conversió de coordenades assegura compatibilitat entre sistemes de referència.",
+   "p": "37"
   }
  ]
 }

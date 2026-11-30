@@ -917,6 +917,756 @@
    "a": 2,
    "e": "Segons l'annex 2, ZULU 6 identifica persona èxitus.",
    "p": "28"
+  },
+  {
+   "id": "t17-g062",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el MAN.COMU.000, abans de l'arribada dels transceptors de ràdio, els bombers es coordinaven principalment mitjançant:",
+   "o": [
+    "Sirenes amb codis acústics establerts per a cada maniobra",
+    "Senyals lluminosos codificats i missatgers motoritzats",
+    "Xarxes locals analògiques connectades a les sales de control",
+    "La veu directa, els gestos, els avisos o el telèfon fix"
+   ],
+   "a": 3,
+   "e": "El manual explica que durant dècades es treballava sense emissores, confiant en la veu directa, els gestos, els avisos manuals o el telèfon fix.",
+   "p": "4"
+  },
+  {
+   "id": "t17-g063",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, en les antigues companyies de bombers, qui era l'encarregat d'ordenar les maniobres a realitzar?",
+   "o": [
+    "L'operador de sala",
+    "El corneta",
+    "El conductor de la bomba",
+    "El cap de parc"
+   ],
+   "a": 1,
+   "e": "El peu de foto de l'apartat 1.2 indica que el corneta era un element important perquè ordenava les maniobres a realitzar.",
+   "p": "4"
+  },
+  {
+   "id": "t17-g064",
+   "tema": 17,
+   "of": null,
+   "q": "Quina de les següents NO és una de les evolucions de les ràdios que enumera el manual?",
+   "o": [
+    "De sistemes digitals TETRA a xarxes de telefonia mòbil 5G",
+    "De models analògics de cobertura limitada a sistemes digitals TETRA",
+    "De xarxes locals a integració amb sales de control i centres de comandament",
+    "De ràdios per unitat a comunicació entre múltiples equips i comandaments"
+   ],
+   "a": 0,
+   "e": "El manual enumera tres evolucions: d'analògic a TETRA, de ràdios per unitat a múltiples equips i de xarxes locals a integració amb sales. No parla de passar a telefonia mòbil.",
+   "p": "4"
+  },
+  {
+   "id": "t17-g065",
+   "tema": 17,
+   "of": null,
+   "q": "Dins dels elements bàsics de la comunicació, el «canal» es defineix com:",
+   "o": [
+    "El mitjà físic pel qual es transmet el missatge",
+    "La situació en què es desenvolupa l'acte comunicatiu",
+    "El contingut concret que es vol transmetre",
+    "El conjunt de signes i regles que es fan servir"
+   ],
+   "a": 0,
+   "e": "Segons l'apartat 2.1, el canal és el mitjà físic pel qual es transmet el missatge; el codi és el conjunt de signes i regles i el context, la situació.",
+   "p": "6"
+  },
+  {
+   "id": "t17-g066",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, quins són els exemples d'error de comunicació que es produeixen quan falla algun element?",
+   "o": [
+    "Interferència elèctrica, pluja intensa, túnel massa profund",
+    "Missatge massa llarg, canal saturat, receptor desconcentrat",
+    "Canal equivocat, codi inexistent, emissor sense permisos",
+    "Bateria baixa, antena trencada, micròfon mal connectat al terminal"
+   ],
+   "a": 1,
+   "e": "L'apartat 2.1 posa com a exemples de fallada d'elements un missatge massa llarg, un canal saturat o un receptor desconcentrat.",
+   "p": "6"
+  },
+  {
+   "id": "t17-g067",
+   "tema": 17,
+   "of": null,
+   "q": "Quina de les següents NO és una pauta de la comunicació orientada a l'operativa (apartat 2.3)?",
+   "o": [
+    "Utilitzar llenguatge funcional, amb missatges curts i directes",
+    "Conèixer el rol i la posició pròpia",
+    "Explicar-ho tot amb detall per evitar dubtes",
+    "Pensar abans de parlar"
+   ],
+   "a": 2,
+   "e": "El manual demana seleccionar la informació: no cal explicar-ho tot, només allò útil i rellevant.",
+   "p": "6-7"
+  },
+  {
+   "id": "t17-g068",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, una bona comunicació operativa és «breu» quan:",
+   "o": [
+    "Usa poques paraules per al màxim d'informació útil",
+    "Evita ambigüitats i dobles interpretacions",
+    "Segueix una pauta coneguda per tots dos",
+    "No supera mai els deu segons de transmissió continuada"
+   ],
+   "a": 0,
+   "e": "La brevetat (2.4) és utilitzar el mínim de paraules per transmetre el màxim d'informació útil; evitar ambigüitats correspon a la claredat i la pauta coneguda a l'estructura.",
+   "p": "7"
+  },
+  {
+   "id": "t17-g069",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, la capacitat de comunicar de forma eficient en una emergència:",
+   "o": [
+    "S'ha de millorar amb la pràctica i l'entrenament",
+    "Depèn bàsicament de la qualitat del terminal",
+    "És una qualitat innata que no es pot entrenar gaire",
+    "Només és exigible als comandaments"
+   ],
+   "a": 0,
+   "e": "El manual afirma que comunicar de forma eficient no és una qualitat innata, sinó que s'ha de millorar mitjançant la pràctica i l'entrenament.",
+   "p": "7"
+  },
+  {
+   "id": "t17-g070",
+   "tema": 17,
+   "of": null,
+   "q": "En l'ús disciplinat de la xarxa, què s'ha de fer abans de parlar?",
+   "o": [
+    "Esperar que finalitzin les transmissions en curs",
+    "Activar el marcador PRIORITARI",
+    "Canviar al canal en mode directe",
+    "Demanar permís a la Sala de Control per poder emetre"
+   ],
+   "a": 0,
+   "e": "L'apartat 2.6.3 indica que, abans de parlar, cal esperar que finalitzin les transmissions en curs i mantenir l'escolta activa.",
+   "p": "8"
+  },
+  {
+   "id": "t17-g071",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, la frase «En principi tots estem bastant bé... de moment» és un exemple de:",
+   "o": [
+    "Missatge SENSE NOVETAT estàndard",
+    "Confirmació simple de recepció d'una ordre del cap",
+    "Informe de situació correcte",
+    "Missatge a evitar per manca de claredat i concreció"
+   ],
+   "a": 3,
+   "e": "L'apartat 2.6.4 la posa com a exemple a evitar: els missatges han de ser clars, sense ambigüitats, concrets i breus.",
+   "p": "8"
+  },
+  {
+   "id": "t17-g072",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, què passa si l'emissor no rep la confirmació d'un missatge?",
+   "o": [
+    "El missatge es dona per rebut automàticament passats 30 segons",
+    "Ha de passar a una trucada individual",
+    "La Sala de Control el retransmet automàticament",
+    "Tornarà a repetir-lo, perdent temps i ocupant el canal"
+   ],
+   "a": 3,
+   "e": "L'apartat 2.6.6 explica que sense confirmació l'emissor repetirà el missatge, perdent temps i ocupant el canal de manera inútil.",
+   "p": "9"
+  },
+  {
+   "id": "t17-g073",
+   "tema": 17,
+   "of": null,
+   "q": "En entorns sorollosos o amb baixa cobertura, el manual recomana:",
+   "o": [
+    "Parlar més ràpid per aprofitar la cobertura",
+    "Deixar de confirmar els missatges rebuts",
+    "Substituir els números i les adreces per codis ZULU",
+    "Parlar més a poc a poc i repetir les dades importants"
+   ],
+   "a": 3,
+   "e": "L'apartat 2.6.7 indica parlar més a poc a poc, repetir dades importants i usar codis fonètics i dígits separats.",
+   "p": "9"
+  },
+  {
+   "id": "t17-g074",
+   "tema": 17,
+   "of": null,
+   "q": "Abans de començar a parlar pel transceptor portàtil, l'usuari ha de comprovar que:",
+   "o": [
+    "El canal està lliure i cap unitat està transmetent",
+    "El terminal està en mode directe",
+    "La Sala de Control li ha donat torn",
+    "Té el GPS activat i la seva posició enviada a la sala"
+   ],
+   "a": 0,
+   "e": "L'apartat 3.2 diu que abans de parlar cal comprovar que el canal està lliure, és a dir, que cap altra unitat està transmetent.",
+   "p": "10"
+  },
+  {
+   "id": "t17-g075",
+   "tema": 17,
+   "of": null,
+   "q": "En el format «Control, 10.40 demanant...», el marcador DEMANANT s'utilitza per:",
+   "o": [
+    "Finalitzar l'enunciat i cedir el torn",
+    "Reforçar que es tracta d'una petició de comunicació",
+    "Demanar a l'altra unitat que repeteixi l'última indicació",
+    "Indicar que el missatge és prioritari"
+   ],
+   "a": 1,
+   "e": "Segons l'apartat 3.2 i l'annex 1, DEMANANT és un format alternatiu per indicar l'emissor i reforça que es tracta d'una petició de comunicació.",
+   "p": "10 i 26"
+  },
+  {
+   "id": "t17-g076",
+   "tema": 17,
+   "of": null,
+   "q": "Un cop establerta la comunicació, en acabar el missatge l'emissor el tanca amb el marcador CANVI per indicar que:",
+   "o": [
+    "Finalitza la conversa sense resposta",
+    "Es canviarà de canal de treball",
+    "Espera una resposta del receptor",
+    "El missatge és urgent i prioritari"
+   ],
+   "a": 2,
+   "e": "L'apartat 3.3 diu que el missatge es tanca amb CANVI, indicant que s'espera resposta; CANVI I TALLO és quan no se n'espera.",
+   "p": "10"
+  },
+  {
+   "id": "t17-g077",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, quan es transmeten valors numèrics com números de telèfon, s'han de dir:",
+   "o": [
+    "Sempre com a xifra completa per guanyar temps",
+    "Lletrejats sempre amb l'alfabet radiofònic internacional",
+    "Dígit per dígit o en parelles, amb pauses",
+    "Només per missatge SDS, mai per veu"
+   ],
+   "a": 2,
+   "e": "L'apartat 3.5.1 indica que els valors numèrics s'han de dir dígit per dígit o en parelles segons el context, fent una pausa entre cada un.",
+   "p": "11"
+  },
+  {
+   "id": "t17-g078",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, l'alfabet radiofònic internacional evita errors derivats de la fonètica similar entre lletres com:",
+   "o": [
+    "«C» i «K», o «S» i «Z»",
+    "«B» i «D», o «M» i «N»",
+    "«P» i «T», o «F» i «V»",
+    "«A» i «E», o «I» i «Y»"
+   ],
+   "a": 1,
+   "e": "L'apartat 3.5.2 posa com a exemples de fonètica similar «B» i «D», o «M» i «N».",
+   "p": "11"
+  },
+  {
+   "id": "t17-g079",
+   "tema": 17,
+   "of": null,
+   "q": "Segons l'alfabet radiofònic internacional del manual, la lletra «X» es transmet com:",
+   "o": [
+    "X-ray",
+    "Xylo",
+    "Xenon",
+    "Xavier"
+   ],
+   "a": 0,
+   "e": "A la taula de l'apartat 3.5.2, la X correspon a X-ray.",
+   "p": "11"
+  },
+  {
+   "id": "t17-g080",
+   "tema": 17,
+   "of": null,
+   "q": "Si el receptor d'una crida no pot atendre-la en aquell moment, el manual indica que ha de:",
+   "o": [
+    "No respondre fins que estigui preparat",
+    "Indicar a l'emissor si pot procedir o no («Esperi»)",
+    "Respondre amb CANVI I TALLO",
+    "Passar la crida a una altra unitat amb el marcador TRANSMET"
+   ],
+   "a": 1,
+   "e": "L'apartat 3.5.3 diu que, si no és factible la comunicació, cal indicar a l'emissor si pot procedir o no («Esperi Papa 10.40...»).",
+   "p": "12"
+  },
+  {
+   "id": "t17-g081",
+   "tema": 17,
+   "of": null,
+   "q": "Quan s'ordena silenci de ràdio en un moment crític, quins missatges s'hi exceptuen?",
+   "o": [
+    "Els informes de situació",
+    "Els estrictament operatius",
+    "Els de la Sala de Control",
+    "Els de comprovació d'emissora"
+   ],
+   "a": 1,
+   "e": "L'apartat 3.5.4 indica que el silenci de ràdio s'ordena amb excepció dels missatges estrictament operatius.",
+   "p": "12"
+  },
+  {
+   "id": "t17-g082",
+   "tema": 17,
+   "of": null,
+   "q": "Quin d'aquests NO és un dels factors que incrementen el risc de col·lapse de les comunicacions en actuacions a gran escala?",
+   "o": [
+    "L'alt volum d'informació entre múltiples actors",
+    "L'ús del mode directe dins d'un mateix equip",
+    "Els missatges urgents que no es poden ajornar",
+    "L'elevat nombre de recursos desplegats"
+   ],
+   "a": 1,
+   "e": "El capítol 4 cita com a factors la complexitat i volum d'informació, l'elevat nombre de recursos i els missatges urgents; el mode directe, de fet, evita saturar el canal de xarxa.",
+   "p": "13"
+  },
+  {
+   "id": "t17-g083",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, el pla de comunicacions ha de garantir la connexió fluïda entre els equips operatius, amb la SCT i, si escau:",
+   "o": [
+    "Amb els mitjans de comunicació presents a la zona",
+    "Amb el centre de comandament al lloc (CCB/CCA)",
+    "Amb el telèfon 112 dels ciutadans afectats",
+    "Amb la central de l'empresa de telefonia"
+   ],
+   "a": 1,
+   "e": "L'apartat 4.1 indica que el pla garanteix la connexió entre equips, amb la Sala de Control Territorial i, si escau, amb el CCB/CCA.",
+   "p": "13"
+  },
+  {
+   "id": "t17-g084",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, els equips de treball han de poder comunicar-se de manera fluida entre els seus membres, amb el seu comandament directe i:",
+   "o": [
+    "Amb tots els comandaments superiors de l'operatiu",
+    "Directament amb el Centre de Comandament Avançat",
+    "Amb la Sala de Control Territorial sense passar pel cap",
+    "Amb altres equips pròxims del mateix entorn"
+   ],
+   "a": 3,
+   "e": "L'apartat 4.1.1 inclou la comunicació amb altres equips pròxims en el mateix entorn d'actuació.",
+   "p": "14"
+  },
+  {
+   "id": "t17-g085",
+   "tema": 17,
+   "of": null,
+   "q": "Quina d'aquestes comunicacions NO es fa pel canal de treball d'agrupació en una intervenció ordinària?",
+   "o": [
+    "Transmissions entre parcs i la SCT",
+    "Vehicles en desplaçament i arribada al servei",
+    "La coordinació interna d'un mateix equip",
+    "Coordinació logística i informativa"
+   ],
+   "a": 2,
+   "e": "Segons 4.2.1 i 4.2.2, la coordinació entre bombers d'un mateix equip es fa en mode directe; la resta són comunicacions del canal d'agrupació.",
+   "p": "14"
+  },
+  {
+   "id": "t17-g086",
+   "tema": 17,
+   "of": null,
+   "q": "Els canals de grups especials (mitjans aeris o marítims) s'activen:",
+   "o": [
+    "Automàticament en sortir del parc qualsevol vehicle d'extinció",
+    "Sempre en totes les intervencions forestals",
+    "Només per decisió dels pilots de l'aeronau",
+    "Segons protocol, per indicació del comandament o la Sala"
+   ],
+   "a": 3,
+   "e": "L'apartat 4.2.3 diu que es configuren i s'activen segons protocols i sota l'autorització o indicació del comandament de la intervenció o la Sala de control.",
+   "p": "15"
+  },
+  {
+   "id": "t17-g087",
+   "tema": 17,
+   "of": null,
+   "q": "En una gran emergència, el canal de trànsit és gestionat normalment per:",
+   "o": [
+    "El primer vehicle arribat al lloc",
+    "La SCT o el Punt de trànsit, si està desplegat",
+    "El cap de sector de cada flanc",
+    "El Centre de Comandament Avançat (CCA) desplegat al lloc"
+   ],
+   "a": 1,
+   "e": "L'apartat 4.3.1 diu que el canal de trànsit és normalment gestionat per la SCT o el Punt de trànsit, si està desplegat.",
+   "p": "15"
+  },
+  {
+   "id": "t17-g088",
+   "tema": 17,
+   "of": null,
+   "q": "Quina d'aquestes comunicacions NO correspon al canal de trànsit en una gran emergència?",
+   "o": [
+    "Demanar indicacions de ruta d'accés",
+    "Moviments logístics com recanvis i relleus",
+    "Coordinació de l'arribada",
+    "Informes de progrés dels sectors"
+   ],
+   "a": 3,
+   "e": "Els informes de progrés dels sectors passen pel canal del servei (4.3.2); la resta són funcions del canal de trànsit (4.3.1).",
+   "p": "15"
+  },
+  {
+   "id": "t17-g089",
+   "tema": 17,
+   "of": null,
+   "q": "A més del flanc d'un incendi, quin altre exemple de sectors diferenciats amb canal propi dona el manual?",
+   "o": [
+    "Zona interior i exterior en un accident químic",
+    "Zona de càrrega i de descàrrega en un port",
+    "Planta baixa i coberta en un incendi d'habitatge",
+    "Carril d'anada i de tornada en un accident"
+   ],
+   "a": 0,
+   "e": "L'apartat 4.3.3 posa com a exemples el flanc dret i esquerre d'un incendi i la zona interior i exterior d'un accident químic.",
+   "p": "16"
+  },
+  {
+   "id": "t17-g090",
+   "tema": 17,
+   "of": null,
+   "q": "Per garantir la migració correcta de canals, el manual indica que:",
+   "o": [
+    "El responsable de cada sector confirmi el canvi de les seves unitats",
+    "La Sala de Control canviï remotament el canal de tots els terminals",
+    "Cada bomber esperi l'ordre individual del cap d'intervenció",
+    "El canvi es faci només quan totes les unitats hagin arribat"
+   ],
+   "a": 0,
+   "e": "L'apartat 4.4 demana un missatge clar i repetit, que el responsable de cada grup o sector confirmi el canvi i que tothom el faci sense dilació.",
+   "p": "16"
+  },
+  {
+   "id": "t17-g091",
+   "tema": 17,
+   "of": null,
+   "q": "Quina d'aquestes entitats NO apareix al manual entre els cossos que connecta la xarxa RESCAT?",
+   "o": [
+    "Les policies locals",
+    "L'ACA",
+    "Les companyies elèctriques",
+    "Els serveis tècnics de territori"
+   ],
+   "a": 2,
+   "e": "L'apartat 5 esmenta Bombers, Mossos, SEM, Agents Rurals, policies locals, ACA o serveis tècnics de territori; no hi surten companyies elèctriques.",
+   "p": "17"
+  },
+  {
+   "id": "t17-g092",
+   "tema": 17,
+   "of": null,
+   "q": "Quin avantatge de la xarxa RESCAT permet la continuïtat operativa en cas de tall elèctric?",
+   "o": [
+    "Disposa de sistemes d'alimentació alternatius",
+    "Usa la xarxa de telefonia convencional de suport",
+    "Els terminals no necessiten bateria",
+    "Funciona sempre en mode directe"
+   ],
+   "a": 0,
+   "e": "L'apartat 5.1 diu que RESCAT disposa de sistemes d'alimentació alternatius que permeten la continuïtat operativa si hi ha un tall de subministrament elèctric.",
+   "p": "18"
+  },
+  {
+   "id": "t17-g093",
+   "tema": 17,
+   "of": null,
+   "q": "Per què és especialment útil la xarxa RESCAT en un foc forestal amb diversos cossos?",
+   "o": [
+    "Perquè funciona per telefonia mòbil",
+    "Perquè cada cos té una xarxa pròpia independent de la resta",
+    "Perquè usa grups de comunicació compartits",
+    "Perquè només permet trucades individuals"
+   ],
+   "a": 2,
+   "e": "L'apartat 5.1.2 explica que RESCAT permet la coordinació entre serveis perquè utilitza grups de comunicació compartits.",
+   "p": "18"
+  },
+  {
+   "id": "t17-g094",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, si un terminal en mode xarxa no té connexió a cap repetidor:",
+   "o": [
+    "Continuarà enviant SDS amb normalitat",
+    "Podrà fer trucades d'emergència a la sala",
+    "No podrà treballar en mode xarxa",
+    "Passarà automàticament a trucada telefònica"
+   ],
+   "a": 2,
+   "e": "L'apartat 5.2.1 diu que en mode xarxa totes les comunicacions passen pels repetidors; sense connexió a cap repetidor no es pot treballar en mode xarxa.",
+   "p": "19"
+  },
+  {
+   "id": "t17-g095",
+   "tema": 17,
+   "of": null,
+   "q": "Pel que fa a la trucada individual en mode xarxa, el manual indica que:",
+   "o": [
+    "Només alguns la poden iniciar, però tots la poden rebre",
+    "Es pot escoltar des de qualsevol terminal connectat al canal",
+    "Tots els terminals la poden iniciar i rebre",
+    "Només la Sala de Control la pot rebre"
+   ],
+   "a": 0,
+   "e": "L'apartat 5.3.3 diu que és privada, que només alguns terminals estan autoritzats a iniciar-la però que tots els portàtils la poden rebre.",
+   "p": "20"
+  },
+  {
+   "id": "t17-g096",
+   "tema": 17,
+   "of": null,
+   "q": "Quin exemple dona el manual d'ús de la trucada telefònica des d'un transceptor?",
+   "o": [
+    "Un bomber dins d'un edifici parla pel canal 2",
+    "Un cap de parc demana reforç de personal per a l'endemà",
+    "La Sala avisa una emissora que és en un canal incorrecte",
+    "Un bomber GRAE en un cim truca a un refugi"
+   ],
+   "a": 3,
+   "e": "A l'apartat 5.3.4 l'exemple és un bomber GRAE en un cim sense cobertura de mòbil que contacta amb un refugi.",
+   "p": "21"
+  },
+  {
+   "id": "t17-g097",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual, quina tecla del terminal s'utilitza per enviar el missatge d'estat «POSICIÓ» (pròpia)?",
+   "o": [
+    "Tecla 0",
+    "Tecla 1",
+    "Tecla 9",
+    "Tecla 5"
+   ],
+   "a": 0,
+   "e": "La taula de l'apartat 5.3.5 assigna l'enviament del missatge «POSICIO» a la tecla 0.",
+   "p": "21"
+  },
+  {
+   "id": "t17-g098",
+   "tema": 17,
+   "of": null,
+   "q": "Segons el manual (amb la correcció de la guia orientativa), l'exemple d'ús dels missatges SDS és l'enviament d'un missatge logístic entre un cap de parc i:",
+   "o": [
+    "La Sala SCB",
+    "El CCA",
+    "El Punt de trànsit",
+    "La Sala SCT"
+   ],
+   "a": 0,
+   "e": "La guia de correccions modifica l'exemple de 5.3.6: el missatge de suport logístic s'envia entre un cap de parc i la Sala SCB (no CCB). Els SDS funcionen com un SMS.",
+   "p": "21"
+  },
+  {
+   "id": "t17-g099",
+   "tema": 17,
+   "of": null,
+   "q": "En l'exemple de trucada en mode directe del manual, per què el terminal D no es pot comunicar amb ningú?",
+   "o": [
+    "Perquè té la bateria esgotada",
+    "Perquè no té cobertura de la xarxa RESCAT a l'edifici",
+    "Perquè està fent de pont ràdio",
+    "Perquè va pel canal 1 i els altres pel 2"
+   ],
+   "a": 3,
+   "e": "A l'esquema de 5.3.7, D no pot comunicar-se amb ningú perquè va pel canal 1, mentre els altres usen el canal 2.",
+   "p": "22"
+  },
+  {
+   "id": "t17-g100",
+   "tema": 17,
+   "of": null,
+   "q": "En la trucada d'emergència en mode directe, el manual indica que qui la inicia:",
+   "o": [
+    "Ha d'esperar 30 segons per tornar a parlar",
+    "Envia automàticament la seva posició GPS a la Sala de Control",
+    "Sempre pot reprendre la paraula, encara que altres parlin",
+    "Queda aïllat del canal fins que la finalitza"
+   ],
+   "a": 2,
+   "e": "L'apartat 5.3.8 diu que qui la inicia sempre pot reprendre la paraula; en canvi, no arriba a la sala de control.",
+   "p": "22"
+  },
+  {
+   "id": "t17-g101",
+   "tema": 17,
+   "of": null,
+   "q": "Quina funció de l'emissora permet consultar les coordenades i accedir a una brúixola dinàmica?",
+   "o": [
+    "Risc Químic",
+    "GPS Info",
+    "Pont ràdio",
+    "Agenda"
+   ],
+   "a": 1,
+   "e": "L'apartat 5.3.9 descriu el GPS Info com la funció per consultar coordenades i una brúixola dinàmica que s'activa quan l'emissora es desplaça.",
+   "p": "22-23"
+  },
+  {
+   "id": "t17-g102",
+   "tema": 17,
+   "of": null,
+   "q": "Quina d'aquestes NO és una limitació operativa del mode Pont Ràdio?",
+   "o": [
+    "No es pot combinar amb el mode Repetidor",
+    "Només funciona entre terminals en mode xarxa",
+    "Només hi pot haver un pont actiu per canal i zona",
+    "El terminal que fa de pont només retransmet"
+   ],
+   "a": 1,
+   "e": "El pont ràdio precisament connecta un terminal en mode directe amb un canal en mode xarxa; les altres són limitacions que recull l'apartat 5.4.1.",
+   "p": "23"
+  },
+  {
+   "id": "t17-g103",
+   "tema": 17,
+   "of": null,
+   "q": "Quin exemple d'ús del mode repetidor dona el manual?",
+   "o": [
+    "Un bomber GRAE que truca a un refugi",
+    "Una unitat dins d'un edifici que parla amb la sala de control",
+    "Un terminal en un punt elevat en un rescat de muntanya",
+    "Un cap de parc que envia un SDS logístic"
+   ],
+   "a": 2,
+   "e": "L'apartat 5.4.2 posa l'exemple d'un rescat en zona muntanyosa on es col·loca un terminal en mode repetidor en un punt elevat.",
+   "p": "24"
+  },
+  {
+   "id": "t17-g104",
+   "tema": 17,
+   "of": null,
+   "q": "Segons les recomanacions operatives, quan s'ha de fer la comprovació ràpida del mode, la cobertura i el canal de la ràdio?",
+   "o": [
+    "En acabar la primera maniobra",
+    "En arribar a la zona de maniobra",
+    "Només a l'inici de la guàrdia",
+    "Abans de baixar del vehicle"
+   ],
+   "a": 3,
+   "e": "L'apartat 5.5 recomana fer sempre una comprovació ràpida abans de baixar del vehicle (mode xarxa o directe, cobertura i canal).",
+   "p": "25"
+  },
+  {
+   "id": "t17-g105",
+   "tema": 17,
+   "of": null,
+   "q": "Segons l'annex 1, quin marcador s'utilitza per demanar l'atenció d'una unitat a un missatge important?",
+   "o": [
+    "ENDAVANT",
+    "TRANSMET",
+    "ATENT",
+    "INTERROGO"
+   ],
+   "a": 2,
+   "e": "L'annex 1 defineix ATENT com el marcador que demana l'atenció d'una unitat a un missatge important («Atent 10.40 per Delta 0»).",
+   "p": "26"
+  },
+  {
+   "id": "t17-g106",
+   "tema": 17,
+   "of": null,
+   "q": "Segons l'annex 1, el marcador RECEPCIÓ NEGATIVA s'utilitza per comunicar que:",
+   "o": [
+    "La unitat no pot atendre la crida",
+    "No hi ha cobertura de la xarxa RESCAT a la zona",
+    "No s'ha rebut bé o no s'ha entès el missatge",
+    "Es denega una petició feta per una unitat"
+   ],
+   "a": 2,
+   "e": "L'annex 1 defineix RECEPCIÓ NEGATIVA com la comunicació que no s'ha rebut correctament el missatge anterior o que no s'ha entès; NEGATIU és la denegació.",
+   "p": "26"
+  },
+  {
+   "id": "t17-g107",
+   "tema": 17,
+   "of": null,
+   "q": "Quin marcador s'utilitza per indicar a una unitat que se li canvia l'actuació assignada?",
+   "o": [
+    "INFORME DE SITUACIÓ",
+    "NOVA ACTUACIÓ",
+    "CANVI I TALLO",
+    "CANVI D'ACTUACIÓ"
+   ],
+   "a": 3,
+   "e": "Segons l'annex 1, CANVI D'ACTUACIÓ indica a una unitat que se li canvia l'actuació assignada; NOVA ACTUACIÓ s'activa per a una actuació.",
+   "p": "26"
+  },
+  {
+   "id": "t17-g108",
+   "tema": 17,
+   "of": null,
+   "q": "Quin marcador s'utilitza per demanar a l'interlocutor que rebi un missatge i el faci arribar a una altra unitat?",
+   "o": [
+    "INTERROGO",
+    "TRANSMET",
+    "A TOTA LA MALLA",
+    "REPETEIXI"
+   ],
+   "a": 1,
+   "e": "L'annex 1 defineix TRANSMET com la sol·licitud que l'interlocutor rebi un missatge i el transmeti a una altra unitat.",
+   "p": "27"
+  },
+  {
+   "id": "t17-g109",
+   "tema": 17,
+   "of": null,
+   "q": "Quina diferència hi ha entre els marcadors INFORME DE PROGRÉS i INFORME DE SITUACIÓ?",
+   "o": [
+    "El primer és de trànsit; el segon, de mode directe",
+    "El primer és per escrit; el segon, per ràdio",
+    "El primer, d'una maniobra o tasca; el segon, de l'incident",
+    "El primer va a la Sala de Control; el segon, al cap de sector"
+   ],
+   "a": 2,
+   "e": "Segons l'annex 1, l'informe de progrés informa el superior d'una maniobra o tasca assignada i el de situació dona informació sobre la situació de l'incident.",
+   "p": "27"
+  },
+  {
+   "id": "t17-g110",
+   "tema": 17,
+   "of": null,
+   "q": "Segons l'annex 2, a més d'estalviar paraules, els codis també s'utilitzen quan:",
+   "o": [
+    "La cobertura és inferior a tres",
+    "Es parla amb altres cossos operatius",
+    "El canal està en mode directe",
+    "Cal transmetre informació sensible"
+   ],
+   "a": 3,
+   "e": "L'annex 2 diu que els codis s'usen per estalviar paraules, però també quan cal transmetre informació sensible.",
+   "p": "28"
+  },
+  {
+   "id": "t17-g111",
+   "tema": 17,
+   "of": null,
+   "q": "Segons l'annex 2, quin codi identifica una situació delictiva?",
+   "o": [
+    "ZULU ALFA",
+    "ZULU DELTA",
+    "ZULU MIKE",
+    "ZULU PAPA"
+   ],
+   "a": 1,
+   "e": "L'annex 2: ZULU DELTA identifica situació delictiva; ZULU PAPA, serveis policials; ZULU ALFA, intent d'autòlisi; ZULU MIKE, serveis sanitaris.",
+   "p": "28"
   }
  ]
 }

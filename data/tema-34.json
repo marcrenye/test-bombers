@@ -953,6 +953,756 @@
    "a": 2,
    "e": "La zona d'inundació ocasional correspon a T50 o T100; la freqüent a T10 o T25 i l'excepcional a T500.",
    "p": "11"
+  },
+  {
+   "id": "t34-g062",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, a Catalunya les inundacions són especialment greus en episodis de:",
+   "o": [
+    "Nevades intenses a cotes baixes seguides d'un fort augment de temperatura",
+    "Pluja feble i persistent durant setmanes, sobretot a l'estiu i a les comarques de l'interior",
+    "Pluja intensa de curta durada, com rissagues, pluges torrencials o gotes fredes",
+    "Desglaç primaveral als Pirineus, sense pluges significatives a la costa"
+   ],
+   "a": 2,
+   "e": "El manual remarca els episodis de pluja intensa de curta durada (rissagues, pluges torrencials, gotes fredes), que poden provocar desbordaments sobtats i gran simultaneïtat de serveis.",
+   "p": "3"
+  },
+  {
+   "id": "t34-g063",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quins tipus de fenòmens inclou la xifra de desastres naturals associats a les inundacions a escala global?",
+   "o": [
+    "Només els desbordaments dels grans rius en conques de més de mil quilòmetres quadrats de superfície",
+    "Tsunamis, esllavissades, allaus de neu i ruptures de preses hidroelèctriques",
+    "Exclusivament les inundacions urbanes per col·lapse de les xarxes de clavegueram",
+    "Desbordaments fluvials, avingudes torrencials, inundacions urbanes i temporals costaners"
+   ],
+   "a": 3,
+   "e": "El manual indica que aquest percentatge inclou desbordaments fluvials, avingudes torrencials, inundacions urbanes i temporals costaners.",
+   "p": "3"
+  },
+  {
+   "id": "t34-g064",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quina afirmació sobre l'impacte global de les inundacions és correcta?",
+   "o": [
+    "Les pèrdues econòmiques que generen són menors que les de qualsevol altre risc natural",
+    "També impacten greument en regions altament desenvolupades com Europa Occidental",
+    "Només afecten de manera greu els països amb poca capacitat de resposta",
+    "No tenen conseqüències emocionals ni socials rellevants sobre la població"
+   ],
+   "a": 1,
+   "e": "Tot i que sovint els més afectats són els països amb poca capacitat de resposta, el manual diu que també impacten greument en Europa Occidental, el sud-est asiàtic o zones urbanes dels EUA.",
+   "p": "3"
+  },
+  {
+   "id": "t34-g065",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les riuades del Bages i del Baix Llobregat de l'any 1971 van causar:",
+   "o": [
+    "21 persones mortes",
+    "Cap víctima mortal",
+    "Gairebé 1.000 persones mortes",
+    "Unes 210 persones mortes"
+   ],
+   "a": 0,
+   "e": "El manual cita les riuades del Bages i Baix Llobregat de 1971 amb 21 persones mortes. Les gairebé 1.000 morts corresponen a la riuada del Vallès Occidental de 1962.",
+   "p": "4"
+  },
+  {
+   "id": "t34-g066",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quins factors d'origen humà redueixen la capacitat natural d'absorció del sòl i afavoreixen l'escorrentia?",
+   "o": [
+    "La reforestació de les capçaleres, la conservació del sòl i la creació de basses de laminació",
+    "L'abandonament de conreus, l'augment de boscos i la renaturalització de les lleres",
+    "La construcció de dics, la neteja de rieres i el manteniment de la xarxa de drenatge",
+    "El creixement urbà desordenat, la impermeabilització del sòl i la pèrdua de coberta vegetal"
+   ],
+   "a": 3,
+   "e": "El manual atribueix aquest efecte al creixement urbà desordenat en zones inundables, la impermeabilització del sòl i la pèrdua de coberta vegetal; reforestar o fer basses són mesures de reducció.",
+   "p": "4"
+  },
+  {
+   "id": "t34-g067",
+   "tema": 34,
+   "of": null,
+   "q": "D'acord amb el manual, la funció dels dics, murs de contenció i basses de laminació és:",
+   "o": [
+    "Frenar o emmagatzemar l'aigua de forma temporal",
+    "Evacuar ràpidament l'aigua de pluja dels carrers",
+    "Mesurar en temps real el cabal circulant dels rius",
+    "Potabilitzar l'aigua per al consum de la població"
+   ],
+   "a": 0,
+   "e": "Dics, murs de contenció i basses de laminació serveixen per frenar o emmagatzemar l'aigua temporalment. Evacuar l'aigua de pluja de les zones urbanes és la funció del clavegueram pluvial.",
+   "p": "5"
+  },
+  {
+   "id": "t34-g068",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes és una mesura estructural contra les inundacions?",
+   "o": [
+    "Els plans d'emergència, els simulacres i els protocols",
+    "La cartografia de zones inundables i la regulació urbanística",
+    "L'elevació de carreteres per garantir-ne l'accessibilitat",
+    "Els sistemes d'alerta primerenca i el monitoratge de cabals"
+   ],
+   "a": 2,
+   "e": "Les mesures estructurals són obres físiques: dics, basses, clavegueram, reforç de ponts, comportes de regulació i elevació de carreteres. Cartografia, alertes i plans són no estructurals.",
+   "p": "5"
+  },
+  {
+   "id": "t34-g069",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les mesures no estructurals de reducció del risc d'inundació:",
+   "o": [
+    "Són menys eficaces i només s'apliquen quan les estructurals no són viables",
+    "Tenen un cost menor, però requereixen planificació, cooperació institucional i constància",
+    "Consisteixen a construir obres per modificar el comportament natural de l'aigua",
+    "Tenen un cost elevat i requereixen un manteniment constant de les infraestructures construïdes"
+   ],
+   "a": 1,
+   "e": "Les no estructurals tenen un cost menor però requereixen planificació, cooperació institucional i constància. El cost elevat i el manteniment constant caracteritzen les estructurals.",
+   "p": "6"
+  },
+  {
+   "id": "t34-g070",
+   "tema": 34,
+   "of": null,
+   "q": "Dins el paper dels serveis d'emergència, la tasca «Intervenir» comprèn, segons el manual:",
+   "o": [
+    "Maniobres de rescat, esgotament, contenció i suport",
+    "Reconèixer zones de risc i preparar el material",
+    "Treballar amb Protecció Civil, l'ACA, el CME i el SEM",
+    "Ajudar a la rehabilitació i a la neteja dels serveis"
+   ],
+   "a": 0,
+   "e": "Intervenir és dur a terme maniobres de rescat, esgotament, contenció i suport. Reconèixer zones és Preparar-se, treballar amb altres grups és Coordinar i la rehabilitació és Recuperar.",
+   "p": "6"
+  },
+  {
+   "id": "t34-g071",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, el GRAE Subaquàtic realitza actuacions en:",
+   "o": [
+    "Només en ports i aigües marítimes, sempre amb el suport previ de Salvament Marítim i Capitania",
+    "Rescats en alçada, ascensors i estructures col·lapsades per inundacions",
+    "Exclusivament en embassaments i rius de la conca de l'Ebre amb aforament",
+    "Aigües vives, aigües obertes, trencants amb fort onatge, espais confinats inundats i pous"
+   ],
+   "a": 3,
+   "e": "El GRAE Subaquàtic actua en aigües vives, aigües obertes, zones de trencants amb fort onatge, espais confinats inundats, pous, navegació i escenaris aquàtics d'alta complexitat.",
+   "p": "6"
+  },
+  {
+   "id": "t34-g072",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, en el tram mitjà d'un riu:",
+   "o": [
+    "L'aigua circula a gran velocitat per fort pendent i hi ha avingudes fulminants",
+    "Amb la pèrdua de pendent es formen meandres i el flux s'alenteix",
+    "El cabal és sempre nul excepte durant les gotes fredes de tardor",
+    "El pendent és mínim i el riu ocupa àmplies extensions durant dies"
+   ],
+   "a": 1,
+   "e": "Al tram mitjà, amb la pèrdua de pendent, el riu forma meandres i el flux s'alenteix, però encara pot créixer amb intensitat, sobretot en rieres urbanitzades.",
+   "p": "7"
+  },
+  {
+   "id": "t34-g073",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quin risc presenten els rius permanents?",
+   "o": [
+    "No presenten risc perquè el seu cabal és constant durant tot l'any",
+    "Poden generar desbordaments sobtats quan es reactiven després d'haver estat secs",
+    "Poden créixer molt en episodis de pluja, especialment en el tram mitjà i baix",
+    "Tenen un risc molt alt de riuades flash en zones urbanes o encaixades"
+   ],
+   "a": 2,
+   "e": "Els rius permanents poden créixer molt en episodis de pluja, sobretot al tram mitjà i baix. La reactivació és el risc dels intermitents i les riuades flash, el de torrents i rieres.",
+   "p": "8"
+  },
+  {
+   "id": "t34-g074",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les terrasses fluvials són:",
+   "o": [
+    "Corbes del riu on s'erosiona el marge exterior i pot col·lapsar",
+    "Punts de confluència de dos rius on el cabal es pot multiplicar",
+    "Zones contigües a la llera que poden quedar inundades amb molta facilitat",
+    "Elevacions al costat del riu que poden servir de refugi o barrera natural"
+   ],
+   "a": 3,
+   "e": "Les terrasses fluvials són elevacions al costat del riu que poden servir de refugi o barrera natural. Els marges són les zones contigües a la llera.",
+   "p": "8"
+  },
+  {
+   "id": "t34-g075",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quin efecte poden tenir els ponts, els murs o les acumulacions de vegetació i escombraries en un riu?",
+   "o": [
+    "Fer de colls d'ampolla i provocar desbordaments localitzats",
+    "Desviar l'aigua cap a les terrasses fluvials sense cap risc",
+    "Reduir la velocitat de l'aigua i evitar qualsevol desbordament",
+    "Augmentar la capacitat de desguàs del tram on es troben"
+   ],
+   "a": 0,
+   "e": "Els obstacles naturals o artificials (ponts, murs, vegetació o escombraries) poden fer de colls d'ampolla i provocar desbordaments localitzats.",
+   "p": "8"
+  },
+  {
+   "id": "t34-g076",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les inundacions per avinguda sobtada (flash floods) són típiques de:",
+   "o": [
+    "Grans rius amb conques molt extenses i trams baixos de molt poc pendent",
+    "Xarxes de clavegueram urbà amb trencaments de canonades",
+    "Rieres, torrents i barrancs amb conques petites i pendents acusades",
+    "Zones litorals afectades per llevantades i temporals marítims"
+   ],
+   "a": 2,
+   "e": "Les flash floods són típiques de rieres, torrents i barrancs amb conques petites i pendents acusades; l'aigua pot passar d'un cabal nul a una onada destructiva en minuts.",
+   "p": "9"
+  },
+  {
+   "id": "t34-g077",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, el període de retorn també s'anomena:",
+   "o": [
+    "Temps de concentració",
+    "Interval de recurrència",
+    "Coeficient d'escorrentia",
+    "Cabal de referència"
+   ],
+   "a": 1,
+   "e": "El període de retorn, també anomenat interval de recurrència, indica cada quants anys, de mitjana, pot passar un determinat episodi d'inundació.",
+   "p": "10"
+  },
+  {
+   "id": "t34-g078",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la zona d'inundació freqüent (T10 o T25) afecta sobretot:",
+   "o": [
+    "Nuclis urbans baixos i polígons industrials",
+    "Línies de tren i autovies",
+    "Grans àrees urbanes",
+    "Camins, conreus i zones rústiques"
+   ],
+   "a": 3,
+   "e": "La zona d'inundació freqüent afecta sobretot camins, conreus i zones rústiques, amb risc mitjà-baix. Els nuclis urbans baixos i polígons són propis de la zona ocasional.",
+   "p": "11"
+  },
+  {
+   "id": "t34-g079",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, el risc de la zona d'inundació ocasional (T50 o T100) es qualifica de:",
+   "o": [
+    "Risc significatiu",
+    "Risc alt en situacions extremes",
+    "Risc mitjà-baix",
+    "Risc nul o residual"
+   ],
+   "a": 0,
+   "e": "La zona d'inundació ocasional, que afecta nuclis urbans baixos, polígons i infraestructures bàsiques, té un risc significatiu.",
+   "p": "11"
+  },
+  {
+   "id": "t34-g080",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la classificació de zones inundables segons el període de retorn és clau, entre altres coses, per:",
+   "o": [
+    "Decidir quins bombers poden entrar a l'aigua sense EPI aquàtic específic",
+    "Calcular l'import exacte de les indemnitzacions que han de pagar les companyies asseguradores",
+    "Planificar la resposta operativa: on desplegar recursos i quines vies poden quedar tallades",
+    "Determinar l'hora exacta en què arribarà la crescuda a cada municipi"
+   ],
+   "a": 2,
+   "e": "Aquestes classificacions serveixen per establir limitacions urbanístiques, dissenyar mesures de protecció i planificar la resposta operativa (on desplegar recursos, com sectoritzar, quines vies es tallaran).",
+   "p": "11"
+  },
+  {
+   "id": "t34-g081",
+   "tema": 34,
+   "of": null,
+   "q": "En els avisos de perill del SMC, la «intensitat de pluja» es defineix com:",
+   "o": [
+    "La superfície del territori afectada per la pluja intensa",
+    "La quantitat d'aigua caiguda en un període molt curt",
+    "La probabilitat que la pluja provoqui inundacions",
+    "La quantitat total d'aigua acumulada durant dies"
+   ],
+   "a": 1,
+   "e": "La intensitat és la quantitat d'aigua caiguda en un període molt curt; l'acumulació és la quantitat total acumulada durant diverses hores o dies.",
+   "p": "11"
+  },
+  {
+   "id": "t34-g082",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, els avisos de perill del SMC són una eina clau per als serveis d'emergència perquè permeten:",
+   "o": [
+    "Dimensionar recursos, alertar la població i iniciar actuacions preventives",
+    "Substituir la valoració del territori afectat que fa el comandament",
+    "Saber amb exactitud quins carrers quedaran inundats i a quina hora",
+    "Activar automàticament el GRAE Subaquàtic sense haver de passar per la central"
+   ],
+   "a": 0,
+   "e": "Els avisos permeten la planificació i l'activació preventiva dels serveis d'emergència: dimensionar recursos, alertar la població i iniciar actuacions preventives.",
+   "p": "12"
+  },
+  {
+   "id": "t34-g083",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, el mapa SAIH Ebro (Sistema automàtic d'informació hidrològica):",
+   "o": [
+    "Només mostra les zones inundables segons els períodes de retorn",
+    "És el visor de Protecció Civil per detectar cons de dejecció",
+    "Cobreix totes les conques internes de Catalunya amb més aforadors que l'ACA",
+    "És específic de la conca de l'Ebre i conté menys aforadors que el de l'ACA"
+   ],
+   "a": 3,
+   "e": "El SAIH Ebro és similar al mapa de l'ACA però específic per a la conca de l'Ebre; conté menys aforadors i permet consultar cabals, previsió d'evolució i altres dades hidràuliques.",
+   "p": "12"
+  },
+  {
+   "id": "t34-g084",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quin efecte té la urbanització de la llera o del marge del riu sobre el risc d'inundació?",
+   "o": [
+    "Redueix l'escorrentia perquè l'asfalt i el formigó absorbeixen bona part de l'aigua de pluja",
+    "Allarga el temps de resposta de la xarxa de drenatge i en redueix el col·lapse",
+    "Elimina espais de desbordament natural i augmenta la velocitat i el volum de l'aigua",
+    "No té cap efecte si els habitatges disposen de soterranis impermeabilitzats"
+   ],
+   "a": 2,
+   "e": "Construir dins la zona inundable elimina espais de desbordament natural, i les superfícies impermeables incrementen la velocitat i el volum de l'aigua, reduint el temps de resposta.",
+   "p": "13"
+  },
+  {
+   "id": "t34-g085",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la pèrdua de vegetació a la conca augmenta el risc perquè:",
+   "o": [
+    "Sense vegetació el sòl es satura més lentament i retén més aigua",
+    "Els boscos actuen com a esponja i frenen l'escorrentia superficial",
+    "La vegetació augmenta la salinitat i la densitat de l'aigua dels rius",
+    "Els arbres caiguts són l'única causa dels colls d'ampolla als ponts"
+   ],
+   "a": 1,
+   "e": "Boscos i cobertes vegetals actuen com a esponja i frenen l'escorrentia; la seva desaparició (incendis, desforestació, agricultura intensiva) fa que l'aigua corri més ràpid i amb més força.",
+   "p": "13"
+  },
+  {
+   "id": "t34-g086",
+   "tema": 34,
+   "of": null,
+   "q": "Quan un pont amb obertura estreta queda embotellat per troncs, canyes o deixalles, el manual adverteix que:",
+   "o": [
+    "El pont fa de bassa de laminació i protegeix les zones situades aigües amunt del pas",
+    "L'aigua es filtra lentament pels sediments i el risc desapareix",
+    "El cabal aigües avall augmenta immediatament però sense cap risc",
+    "L'aigua s'embassa aigües amunt i pot desbordar violentament o desviar la llera"
+   ],
+   "a": 3,
+   "e": "L'efecte represa fa que l'aigua s'embassi aigües amunt fins que el cabal superi el punt i desbordi violentament, amb risc de trencament sobtat o desviament de la llera.",
+   "p": "13"
+  },
+  {
+   "id": "t34-g087",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, en el buidatge d'aigües, les autobombes són adequades per a:",
+   "o": [
+    "Llocs de difícil accés",
+    "Llots i aigües greixoses",
+    "Aigües clares o lleugerament brutes",
+    "Interiors amb accés a corrent elèctric"
+   ],
+   "a": 2,
+   "e": "Les autobombes són per a aigües clares o lleugerament brutes; per a llots i aigües greixoses hi ha bombes especials, les electrobombes són per a interiors i les motobombes per a llocs de difícil accés.",
+   "p": "14"
+  },
+  {
+   "id": "t34-g088",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, en les maniobres de buidatge i extracció d'aigües cal tenir en compte, entre altres factors:",
+   "o": [
+    "El tipus d'aigua, la capacitat de bombeig i la distància o desnivell a superar",
+    "Només el volum total d'aigua, perquè el destí de l'aigua extreta és indiferent",
+    "El nombre de veïns afectats i l'hora del dia en què es fa el bombeig",
+    "La temperatura de l'aigua i la seva salinitat, per triar el tipus de mànega"
+   ],
+   "a": 0,
+   "e": "Cal tenir en compte el tipus d'aigua, la capacitat de bombeig i la distància o desnivell; a més, el destí de l'aigua extreta s'ha de gestionar per no perjudicar altres zones.",
+   "p": "14"
+  },
+  {
+   "id": "t34-g089",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, en la potabilització d'aigua d'emergència, la clarificació elimina les partícules en suspensió mitjançant:",
+   "o": [
+    "Cloració o ozonització",
+    "Filtració o decantació",
+    "Radiació ultraviolada",
+    "Ebullició o destil·lació"
+   ],
+   "a": 1,
+   "e": "La clarificació elimina partícules en suspensió mitjançant filtració o decantació; la desinfecció és la que elimina microorganismes patògens.",
+   "p": "15"
+  },
+  {
+   "id": "t34-g090",
+   "tema": 34,
+   "of": null,
+   "q": "Quin d'aquests factors NO cita el manual entre els que determinen la selecció de la maniobra de recerca i rescat en zones inundades?",
+   "o": [
+    "El nombre i la condició de les persones desaparegudes",
+    "La profunditat i la força del corrent",
+    "El temps transcorregut des de l'avís",
+    "La titularitat pública o privada del terreny"
+   ],
+   "a": 3,
+   "e": "La selecció depèn del tipus de zona, la profunditat i força del corrent, la visibilitat i accessibilitat, el temps transcorregut des de l'avís i el nombre i condició de les persones; la titularitat del terreny no hi apareix.",
+   "p": "16"
+  },
+  {
+   "id": "t34-g091",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les maniobres indirectes són les preferents en primera instància sempre que les condicions ho permetin i la víctima:",
+   "o": [
+    "Estigui conscient i col·laboradora",
+    "Es trobi a més de cent metres",
+    "Estigui completament submergida i inconscient",
+    "Sigui arrossegada pel corrent"
+   ],
+   "a": 0,
+   "e": "Les indirectes són preferents en primera instància si les condicions ho permeten i la víctima està conscient i col·laboradora; són ràpides, segures i de fàcil execució.",
+   "p": "16"
+  },
+  {
+   "id": "t34-g092",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quina d'aquestes tècniques s'inclou dins les maniobres directes en el medi aquàtic?",
+   "o": [
+    "Estendre una corda amb un salvavides lligat a l'extrem",
+    "L'ús d'una perxa dielèctrica per acostar-se a la víctima",
+    "El remolc directe de la víctima, amb o sense flotador",
+    "El llançament de corda amb bossa de rescat des de la riba"
+   ],
+   "a": 2,
+   "e": "Les maniobres directes inclouen natació operativa, immobilització i control de la víctima i remolc directe amb o sense flotador. Bossa de corda, perxa i salvavides són maniobres indirectes.",
+   "p": "17"
+  },
+  {
+   "id": "t34-g093",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les maniobres combinades són especialment indicades quan:",
+   "o": [
+    "La víctima és conscient, col·labora i és a prop de la riba",
+    "Hi ha risc que el rescatador sigui arrossegat o perdi flotabilitat",
+    "No es disposa de cap corda ni de personal de suport situat a la vora",
+    "L'aigua està completament quieta i amb bona visibilitat"
+   ],
+   "a": 1,
+   "e": "Les combinades s'indiquen quan hi ha risc que el rescatador sigui arrossegat o perdi flotabilitat, l'escenari és gran o el temps de contacte és limitat i cal una recuperació ràpida.",
+   "p": "17"
+  },
+  {
+   "id": "t34-g094",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la tècnica combinada amb armilla i bossa amb corda de rescat s'usa en escenaris com:",
+   "o": [
+    "Platges i làmines d'aigua molt extenses",
+    "Zones portuàries amb víctimes submergides",
+    "Rieres urbanes, torrents o canals amb pendent",
+    "Pous i espais confinats completament inundats"
+   ],
+   "a": 2,
+   "e": "La tècnica amb armilla i bossa de corda s'usa en rieres urbanes, torrents o canals amb pendent; la línia de rescat de llarga distància és per a platges i làmines d'aigua extenses.",
+   "p": "17"
+  },
+  {
+   "id": "t34-g095",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la recerca a peu per la riba és especialment útil:",
+   "o": [
+    "En fases inicials o quan hi ha accés terrestre, en zones parcialment inundades o en retrocés",
+    "Només quan la víctima és submergida i inaccessible per qualsevol altre mitjà",
+    "Exclusivament de nit, quan l'helicòpter no pot volar per falta de visibilitat suficient",
+    "En zones completament inundades i aïllades, on no s'hi pot arribar per terra"
+   ],
+   "a": 0,
+   "e": "La recerca a peu és útil en fases inicials o quan hi ha accés terrestre, i és de les més ràpides de desplegar en zones parcialment inundades o en retrocés.",
+   "p": "18"
+  },
+  {
+   "id": "t34-g096",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, el rastreig intensiu en la recerca a peu està indicat quan:",
+   "o": [
+    "Hi ha poca informació precisa i cal cobrir àmplies zones de pressa",
+    "Es volen prioritzar els camins i els vehicles amb els accessos bloquejats",
+    "La víctima respon a la veu i es mou de manera activa",
+    "Se sospita que la víctima no pot respondre o està parcialment oculta"
+   ],
+   "a": 3,
+   "e": "El rastreig intensiu, lent i detallat, s'indica quan se sospita que la víctima no pot respondre activament o està parcialment oculta; es pot complementar amb pals o sondes.",
+   "p": "18"
+  },
+  {
+   "id": "t34-g097",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les embarcacions amb motor són eficients en:",
+   "o": [
+    "Rescats de curta distància en aigües molt someres i amb vegetació",
+    "Zones obertes, canals o rieres amb corrent suau o moderat",
+    "Zones amb víctimes submergides molt a prop",
+    "Zones pantanoses amb poc calat i vegetació densa"
+   ],
+   "a": 1,
+   "e": "Les embarcacions amb motor són eficients en zones obertes, canals o rieres amb corrent suau o moderat; mai s'han d'operar amb motor amb víctimes submergides properes.",
+   "p": "19"
+  },
+  {
+   "id": "t34-g098",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, les unitats canines de recerca en inundacions:",
+   "o": [
+    "Només són útils en zones urbanes amb molta visibilitat i poc espai",
+    "Poden localitzar víctimes vives o sense vida, en superfície o parcialment submergides",
+    "Treballen sempre de manera aïllada, sense coordinar-se amb els equips de sondatge ni visuals",
+    "Només poden localitzar víctimes vives que responen a la veu del guia"
+   ],
+   "a": 1,
+   "e": "Els gossos especialitzats localitzen per l'olfacte víctimes vives o sense vida, en superfície o parcialment submergides, i treballen coordinats amb guies i equips de sondatge o visuals.",
+   "p": "19"
+  },
+  {
+   "id": "t34-g099",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, quin avantatge aporten els drons en la recerca en inundacions?",
+   "o": [
+    "Substitueixen completament l'helicòpter en totes les fases de la recerca i el rescat",
+    "Permeten fer la recerca subaquàtica sense necessitat de bussejadors",
+    "Poden rescatar directament les víctimes i traslladar-les a zona segura",
+    "Capten imatges en directe i avaluen el moviment de l'aigua sense exposar personal"
+   ],
+   "a": 3,
+   "e": "Els drons, com a alternativa o complement de l'helicòpter, capten imatges en directe, fan seguiment de víctimes o avaluen el moviment de l'aigua sense exposar personal operatiu.",
+   "p": "20"
+  },
+  {
+   "id": "t34-g100",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la recerca subaquàtica feta per grups especialitzats es caracteritza per ser una maniobra:",
+   "o": [
+    "D'alt risc i alt cost operatiu",
+    "Feta sempre per personal no especialitzat",
+    "Preferent en primera instància",
+    "De baix risc i fàcil execució"
+   ],
+   "a": 0,
+   "e": "La recerca subaquàtica és una maniobra d'alt risc i alt cost operatiu, feta per bussejadors formats i només si hi ha indicis clars de presència d'una víctima.",
+   "p": "20"
+  },
+  {
+   "id": "t34-g101",
+   "tema": 34,
+   "of": null,
+   "q": "D'acord amb el manual, el personal especialitzat que valora l'afectació estructural després d'una inundació forma part de la guàrdia GREC, que és el:",
+   "o": [
+    "Grup de Recolzament en Espais Confinats",
+    "Grup de Resposta Especial en Crescudes",
+    "Grup de Recolzament en Estructures Col·lapsades",
+    "Grup de Rescat en Emergències Climàtiques Extremes"
+   ],
+   "a": 2,
+   "e": "La valoració de l'afectació estructural després d'una inundació la fa personal de la guàrdia GREC, Grup de Recolzament en Estructures Col·lapsades.",
+   "p": "20"
+  },
+  {
+   "id": "t34-g102",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, l'obertura de vies de comunicació després d'una inundació té com a objectiu:",
+   "o": [
+    "Retirar tots els vehicles arrossegats amb els mitjans dels bombers",
+    "Netejar la calçada de fang abans que hi accedeixin els equips",
+    "Obrir passos mínims per al trànsit de vehicles d'emergència i serveis essencials",
+    "Restablir completament la circulació de tots els vehicles particulars de la zona afectada"
+   ],
+   "a": 2,
+   "e": "Els bombers obren passos mínims que permetin el trànsit de vehicles d'emergència i serveis essencials en zones incomunicades per fang, vehicles arrossegats o obstacles.",
+   "p": "22"
+  },
+  {
+   "id": "t34-g103",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, durant quina d'aquestes situacions s'ha d'evitar l'entrada a l'aigua de rescatadors no especialitzats?",
+   "o": [
+    "Durant les maniobres indirectes amb perxa",
+    "Durant la recerca a peu per la riba",
+    "Durant la retirada d'arbres caiguts",
+    "Durant les maniobres de desembossament"
+   ],
+   "a": 3,
+   "e": "S'ha d'evitar l'entrada de rescatadors no especialitzats amb onatge de més de 2,5 m al mar, en rius de grau superior a 3 i durant maniobres de desembossament.",
+   "p": "23"
+  },
+  {
+   "id": "t34-g104",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, l'element de flotació de l'EPI aquàtic ha de ser específic i disposar de:",
+   "o": [
+    "Un sistema de llast regulable",
+    "Un sistema desembragable",
+    "Un ancoratge fix a la corda",
+    "Una bombona d'aire comprimit"
+   ],
+   "a": 1,
+   "e": "L'EPI aquàtic inclou un element de flotació específic amb sistema desembragable, casc, neoprè, guants i calçat, i corda de rescat si cal.",
+   "p": "23"
+  },
+  {
+   "id": "t34-g105",
+   "tema": 34,
+   "of": null,
+   "q": "Segons la pauta «un dins / un fora», el bomber que es queda fora de l'aigua ha de disposar de:",
+   "o": [
+    "Equip complet i línia de recuperació preparada",
+    "Una embarcació amb el motor en marxa a punt",
+    "Només un xiulet i una llanterna",
+    "Un equip de respiració autònoma"
+   ],
+   "a": 0,
+   "e": "El segon bomber, situat a l'exterior, ha de disposar d'equip complet i línia de recuperació preparada per intervenir en cas d'incidència.",
+   "p": "24"
+  },
+  {
+   "id": "t34-g106",
+   "tema": 34,
+   "of": null,
+   "q": "Segons la pauta de visió permanent en el medi aquàtic, els rescatadors han de:",
+   "o": [
+    "Treballar sempre en solitari per no interferir",
+    "Comunicar-se només per ràdio cada cinc minuts",
+    "Mantenir-se a la vista d'un supervisor o membre de l'equip",
+    "Mantenir-se sempre a menys de deu metres de la víctima"
+   ],
+   "a": 2,
+   "e": "Els rescatadors han d'estar a la vista d'un supervisor o membre de l'equip, evitant perdre el contacte visual per barreres físiques, corbes del curs o vegetació densa.",
+   "p": "24"
+  },
+  {
+   "id": "t34-g107",
+   "tema": 34,
+   "of": null,
+   "q": "En salvaments en rius i corrents, a més del guaita aigües amunt, el manual indica que cal preveure:",
+   "o": [
+    "Un segon guaita situat a la mateixa alçada que la víctima, a l'altra riba del riu",
+    "Recursos aigües avall per si la víctima o un rescatador són arrossegats",
+    "Un helicòpter en vol estacionari sobre el punt de rescat",
+    "Una barrera de sacs terrers aigües amunt per frenar el corrent"
+   ],
+   "a": 1,
+   "e": "En rius i corrents cal preveure recursos aigües avall que puguin intervenir si la víctima o un rescatador fossin arrossegats.",
+   "p": "24"
+  },
+  {
+   "id": "t34-g108",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, la zona calenta en una intervenció en medi aquàtic engloba com a mínim:",
+   "o": [
+    "L'àrea on s'atén les víctimes un cop rescatades i se'ls dona suport tèrmic",
+    "Tot el perímetre on s'estacionen els vehicles i es munten els equips de suport logístic",
+    "Només l'espai on es fa la immersió total dels bussejadors especialitzats",
+    "La làmina d'aigua o qualsevol superfície inestable amb possible contacte amb el medi"
+   ],
+   "a": 3,
+   "e": "La zona calenta és la de màxim risc i engloba com a mínim la làmina d'aigua o qualsevol superfície inestable on hi pugui haver contacte amb el medi aquàtic.",
+   "p": "25"
+  },
+  {
+   "id": "t34-g109",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, qualsevol intervinent que es trobi dins la zona calenta ha de:",
+   "o": [
+    "Tenir assignada una funció concreta i estar sota supervisió directa",
+    "Haver superat el curs d'especialista del GRAE Subaquàtic",
+    "Estar sempre ancorat a un vehicle situat a la zona freda",
+    "Portar obligatòriament equip de respiració autònoma i un vestit de neoprè"
+   ],
+   "a": 0,
+   "e": "Qualsevol intervinent dins la zona calenta ha de tenir assignada una funció concreta i estar sota supervisió directa; a més, el posicionament de vehicles no pot comprometre la retirada.",
+   "p": "25"
+  },
+  {
+   "id": "t34-g110",
+   "tema": 34,
+   "of": null,
+   "q": "En el sistema LACES adaptat al medi aquàtic, la lletra «S» (zona segura) consisteix a:",
+   "o": [
+    "Establir canals de comunicació visual, verbal o per ràdio",
+    "Determinar un espai lliure d'aigua o punts elevats on refugiar-se",
+    "Definir una ruta clara de sortida abans d'iniciar la maniobra",
+    "Assignar un observador que vigili l'evolució del nivell de l'aigua"
+   ],
+   "a": 1,
+   "e": "S (zona segura) és determinar un espai lliure d'aigua o punts elevats per refugiar-se. L'observador és la L, la ruta de sortida és la E i els canals de comunicació, la C.",
+   "p": "25"
+  },
+  {
+   "id": "t34-g111",
+   "tema": 34,
+   "of": null,
+   "q": "Segons el manual, abans d'accedir a edificis inundats, per prevenir el risc de col·lapse estructural cal:",
+   "o": [
+    "Fer un reconeixement visual previ",
+    "Esperar quaranta-vuit hores",
+    "Tallar el subministrament de gas",
+    "Bombejar tota l'aigua de l'interior"
+   ],
+   "a": 0,
+   "e": "L'aigua debilita murs, fonaments i talussos; per això cal fer un reconeixement visual previ abans d'accedir a edificis inundats.",
+   "p": "26"
   }
  ]
 }

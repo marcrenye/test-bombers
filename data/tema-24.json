@@ -845,6 +845,756 @@
    "a": 1,
    "e": "El decàleg inclou «El foc respira. Qui controla la ventilació, controla l'incendi» i adverteix que l'absència de fum no indica absència d'incendi.",
    "p": "37"
+  },
+  {
+   "id": "t24-g056",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, com eren fa unes dècades la majoria dels habitatges a Catalunya i quin efecte tenia en el foc?",
+   "o": [
+    "De construcció massissa i compartimentats, amb una propagació més lenta",
+    "De construcció lleugera i oberta, amb una propagació del foc molt més ràpida",
+    "D'estructura metàl·lica prefabricada, amb col·lapses sobtats freqüents",
+    "Amb façanes ventilades i aïllaments sintètics, amb incendis envoltants"
+   ],
+   "a": 0,
+   "e": "Fa unes dècades predominava la construcció massissa (pedra, totxo ceràmic i fusta) amb compartimentació clara, que generava una propagació més lenta del foc.",
+   "p": "4"
+  },
+  {
+   "id": "t24-g057",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quin risc comporten les estructures metàl·liques o prefabricades aparegudes amb la modernització del parc edificat?",
+   "o": [
+    "Generen fum blanc i fred que es confon amb vapor d'aigua",
+    "Poden patir col·lapses sobtats amb l'augment de la temperatura",
+    "Impedeixen l'ús de càmeres tèrmiques per la reflexió del metall",
+    "Fan impossible la ventilació per pressió positiva de l'edifici"
+   ],
+   "a": 1,
+   "e": "El manual indica que les estructures metàl·liques o prefabricades poden patir col·lapses sobtats amb l'augment de la temperatura.",
+   "p": "4"
+  },
+  {
+   "id": "t24-g058",
+   "tema": 24,
+   "of": null,
+   "q": "Quina necessitat va evidenciar l'incendi de la discoteca Flying (Saragossa, 1990), segons el MAN.INES.000?",
+   "o": [
+    "Atendre sistemàticament el risc d'esfondrament de gratacels",
+    "Resoldre les dificultats d'accés amb moltes persones atrapades",
+    "Millorar els protocols d'evacuació i detecció",
+    "Regular les façanes ventilades dels edificis residencials"
+   ],
+   "a": 2,
+   "e": "Segons el manual, el Flying, amb víctimes mortals i una gran càrrega tèrmica en interiors, va evidenciar la necessitat de millorar els protocols d'evacuació i detecció. El risc d'esfondrament és del Windsor i les dificultats d'accés amb molts atrapats, de Badalona.",
+   "p": "5"
+  },
+  {
+   "id": "t24-g059",
+   "tema": 24,
+   "of": null,
+   "q": "Quin incendi esmenta el MAN.INES.000 com el que va posar sobre la taula les dificultats d'intervenció amb moltes persones atrapades i problemes d'accés?",
+   "o": [
+    "La discoteca Flying de Saragossa (1990)",
+    "L'edifici Windsor de Madrid (2005)",
+    "Cap: el manual no n'esmenta cap amb aquestes dificultats",
+    "La nau abandonada de Badalona (2020)"
+   ],
+   "a": 3,
+   "e": "Segons el manual, la nau abandonada de Badalona (2020) va posar de manifest les dificultats d'intervenció amb moltes persones atrapades i problemes d'accés.",
+   "p": "5"
+  },
+  {
+   "id": "t24-g060",
+   "tema": 24,
+   "of": null,
+   "q": "Quins efectes secundaris greus poden generar els incendis estructurals, segons el MAN.INES.000?",
+   "o": [
+    "Explosions i afectació a instal·lacions de gas i electricitat",
+    "Inundacions de les plantes soterrànies per les pluges",
+    "Contaminació radiològica de l'entorn immediat de l'edifici",
+    "Incendis forestals per projecció de pavesa a gran distància de l'edifici"
+   ],
+   "a": 0,
+   "e": "El manual indica que els incendis estructurals poden generar efectes secundaris greus com explosions i afectació a instal·lacions de gas i electricitat.",
+   "p": "6"
+  },
+  {
+   "id": "t24-g061",
+   "tema": 24,
+   "of": null,
+   "q": "En els locals comercials, quina acció destaca el MAN.INES.000 com a important per evitar riscos afegits?",
+   "o": [
+    "Obrir totes les reixes per ventilar el local immediatament",
+    "Aplicar grans cabals amb monitors des de l'exterior",
+    "Localitzar ràpidament els quadres elèctrics i els subministraments",
+    "Evacuar primer el magatzem interior abans de la zona de venda al públic"
+   ],
+   "a": 2,
+   "e": "Als comerços és important localitzar quadres elèctrics i subministraments ràpidament per evitar riscos afegits; a més, poden tenir accessos posteriors ocults, reixes i subdivisions.",
+   "p": "7"
+  },
+  {
+   "id": "t24-g062",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quins elements poden contribuir a la propagació en centres educatius, sanitaris o residencials?",
+   "o": [
+    "Les façanes de pedra i els murs de càrrega massissos de l'edifici",
+    "Falsos sostres, conductes de subministraments i climatització",
+    "Les escales d'emergència exteriors i els balcons",
+    "Les portes EI dels sectors d'hospitalització"
+   ],
+   "a": 1,
+   "e": "En aquests centres els falsos sostres, els conductes per al pas dels subministraments i els sistemes de climatització poden contribuir a la propagació.",
+   "p": "7"
+  },
+  {
+   "id": "t24-g063",
+   "tema": 24,
+   "of": null,
+   "q": "En el treball sota rasant en infraestructures subterrànies, quin aspecte considera primordial el MAN.INES.000?",
+   "o": [
+    "L'ús de l'autoescala per accedir-hi",
+    "La ventilació natural per les boques d'accés",
+    "L'atac transicional des de la façana",
+    "L'orientació i la comunicació del personal"
+   ],
+   "a": 3,
+   "e": "Sota rasant la progressió interior és llarga i complexa, de manera que l'orientació i la comunicació del personal són primordials; la ventilació natural hi és limitada.",
+   "p": "7"
+  },
+  {
+   "id": "t24-g064",
+   "tema": 24,
+   "of": null,
+   "q": "Segons la nomenclatura estàndard de façanes del MAN.INES.000, quina és la façana A?",
+   "o": [
+    "L'accés principal o la que determini el cap d'intervenció",
+    "La situada a la dreta respecte de l'accés principal de l'edifici",
+    "La que dona al carrer amb més amplada de pas",
+    "La façana oposada a la que té l'incendi"
+   ],
+   "a": 0,
+   "e": "La façana A és l'accés principal o la que determini el cap d'intervenció; la D és a la dreta respecte de la A i la C és l'oposada en planta quadrada.",
+   "p": "8"
+  },
+  {
+   "id": "t24-g065",
+   "tema": 24,
+   "of": null,
+   "q": "Quina característica atribueix el MAN.INES.000 als edificis més nous en l'avaluació de l'any de construcció?",
+   "o": [
+    "Tenen estructures més fràgils, com bigues de fusta i envans lleugers",
+    "Més compartimentats però amb materials sintètics molt combustibles",
+    "No presenten cap risc de col·lapse perquè són de formigó armat",
+    "Tenen sempre distribucions interiors poc accessibles per als equips de bombers"
+   ],
+   "a": 1,
+   "e": "Els edificis antics poden tenir estructures més fràgils (bigues de fusta, envans lleugers); els més nous poden estar més compartimentats però incloure materials sintètics altament combustibles.",
+   "p": "9"
+  },
+  {
+   "id": "t24-g066",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quin inconvenient presenta un incendi en una planta alta respecte de les maniobres d'extinció?",
+   "o": [
+    "Augmenta molt el risc de propagació cap a les plantes inferiors per convecció dels fums",
+    "Impedeix sempre l'evacuació de totes les plantes inferiors a l'incendi",
+    "Pot limitar les maniobres des del vehicle per pèrdues de càrrega de les línies",
+    "Obliga a treballar sempre per la ruta calenta, sense visibilitat"
+   ],
+   "a": 2,
+   "e": "En plantes altes hi ha més dificultat per arribar a l'incendi i es poden limitar les maniobres des del vehicle per pèrdues de càrrega; en canvi, l'evacuació de les plantes inferiors pot ser més segura.",
+   "p": "11"
+  },
+  {
+   "id": "t24-g067",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, què pot indicar un fum de color gris fosc?",
+   "o": [
+    "Combustió incompleta de plàstics i sintètics en un espai amb dèficit d'oxigen",
+    "Vapor d'aigua procedent de la fase d'extinció",
+    "Un foc que tot just comença a desenvolupar-se",
+    "Combustió de materials orgànics amb ventilació parcial o infraventilat"
+   ],
+   "a": 3,
+   "e": "El fum gris fosc és habitual en combustions de materials orgànics (mobles, fusta) amb ventilació parcial o infraventilat. El negre s'associa a plàstics i sintètics.",
+   "p": "12"
+  },
+  {
+   "id": "t24-g068",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, què pot indicar un fum gris clar o blanc, calent i turbulent?",
+   "o": [
+    "Un foc que tot just comença a desenvolupar-se",
+    "Vapor d'aigua o fase de control/extinció",
+    "Restes d'un incendi ja extingit",
+    "Un incendi limitat per ventilació en fase de decaïment"
+   ],
+   "a": 0,
+   "e": "Si el fum gris clar o blanc és calent i turbulent pot ser senyal d'un foc que tot just comença; si és dens i fred, pot indicar vapor d'aigua o fase de control.",
+   "p": "12"
+  },
+  {
+   "id": "t24-g069",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, què pot indicar un fum lleuger i transparent?",
+   "o": [
+    "Un gran volum de combustibles en combustió i poca ventilació del recinte",
+    "Alta pressió interna i transició a flashover",
+    "Un foc incipient o allunyat, o restes d'un incendi extingit",
+    "Combustió de plàstics i derivats petroquímics"
+   ],
+   "a": 2,
+   "e": "El fum lleuger i transparent pot indicar un foc incipient o allunyat, o restes d'un incendi ja extingit. El fum molt dens i opac indica gran volum de combustible i/o poca ventilació.",
+   "p": "12"
+  },
+  {
+   "id": "t24-g070",
+   "tema": 24,
+   "of": null,
+   "q": "Què pot evidenciar el fum que surt per esquerdes, marcs de portes o teulades, segons el MAN.INES.000?",
+   "o": [
+    "Que l'incendi ja està extingit",
+    "Una pressió interna elevada en espais tancats",
+    "Que la ventilació natural funciona correctament",
+    "Que el foc és a la planta soterrani"
+   ],
+   "a": 1,
+   "e": "Fum sortint per esquerdes, marcs de portes o teulades pot evidenciar una pressió interna elevada en espais tancats.",
+   "p": "12"
+  },
+  {
+   "id": "t24-g071",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, en la propagació per façana, què és habitual si les finestres són obertes o trencades pel foc?",
+   "o": [
+    "Que el foc es propagui cap a les plantes soterrànies",
+    "Que l'incendi s'extingeixi per falta de comburent",
+    "Que el fum baixi cap a la planta baixa per l'escala i n'impedeixi l'accés",
+    "Que el pis immediatament superior comenci a cremar en pocs minuts"
+   ],
+   "a": 3,
+   "e": "És habitual que el pis immediatament superior al focus comenci a cremar en pocs minuts si les finestres són obertes o trencades pel foc.",
+   "p": "13"
+  },
+  {
+   "id": "t24-g072",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quin risc afegit comporta la propagació per patis i celoberts?",
+   "o": [
+    "Que pot afectar conduccions de gas o electricitat",
+    "Que el foc baixa per degoteig fins al soterrani",
+    "Que es converteix en un incendi envoltant de façana",
+    "Que s'inunden de fum les plantes soterrànies"
+   ],
+   "a": 0,
+   "e": "Els patis i celoberts poden actuar com a canal de propagació i, a més, poden afectar conduccions de gas o electricitat.",
+   "p": "14"
+  },
+  {
+   "id": "t24-g073",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quins materials poden fondre's i degotar incandescents sobre els pisos inferiors?",
+   "o": [
+    "Bigues de formigó i forjats ceràmics",
+    "Revestiments de sostre o tubs de PVC",
+    "Vidres de les finestres i marcs d'alumini",
+    "Portes EI i elements de sectorització"
+   ],
+   "a": 1,
+   "e": "Materials com revestiments de sostre o tubs de PVC (plàstics, cautxús o derivats) poden fondre's i degotar incandescents, iniciant nous focus.",
+   "p": "14"
+  },
+  {
+   "id": "t24-g074",
+   "tema": 24,
+   "of": null,
+   "q": "Quins indicis cita el MAN.INES.000 per detectar la presència de persones a l'interior d'una estructura?",
+   "o": [
+    "El color del fum i la velocitat de sortida per les obertures",
+    "La lectura del quadre de control dels ruixadors automàtics",
+    "Vehicles aparcats, llums encesos, finestres obertes o objectes personals",
+    "La temperatura de la porta d'accés mesurada amb el dors de la mà abans d'obrir"
+   ],
+   "a": 2,
+   "e": "Observant indicis: vehicles aparcats, llums encesos, finestres obertes o objectes personals poden indicar presència interior.",
+   "p": "14"
+  },
+  {
+   "id": "t24-g075",
+   "tema": 24,
+   "of": null,
+   "q": "Quins factors propis dels vaixells incrementen el risc de desorientació i atrapament dels intervinents, segons el MAN.INES.000?",
+   "o": [
+    "La presència de façanes ventilades i grans atris",
+    "L'abundància d'escales protegides i vestíbuls d'independència",
+    "La baixa càrrega de foc i l'absència de combustibles",
+    "El moviment propi del vaixell i les limitades vies de sortida"
+   ],
+   "a": 3,
+   "e": "En els vaixells, el moviment propi i les limitades vies de sortida incrementen el risc de desorientació i atrapament.",
+   "p": "8"
+  },
+  {
+   "id": "t24-g076",
+   "tema": 24,
+   "of": null,
+   "q": "Per què són perillosos els buits tècnics i els falsos sostres en la propagació d'un incendi estructural?",
+   "o": [
+    "Perquè el foc pot passar per conductes no tallafoc i generar focus secundaris",
+    "Perquè hi circula l'aigua de la xarxa de ruixadors automàtics",
+    "Perquè impedeixen la sortida de fum per les finestres de façana",
+    "Perquè concentren tot el vapor d'aigua de l'extinció a la planta baixa de l'edifici"
+   ],
+   "a": 0,
+   "e": "Pels buits tècnics i falsos sostres el foc pot passar d'un espai a un altre per conductes no tallafoc, generant focus secundaris inesperats.",
+   "p": "13"
+  },
+  {
+   "id": "t24-g077",
+   "tema": 24,
+   "of": null,
+   "q": "Com defineix el MAN.INES.000 el cabal operatiu en incendis estructurals?",
+   "o": [
+    "La quantitat màxima d'aigua per minut que pot impulsar la bomba del vehicle autobomba",
+    "El cabal total disponible a l'hidrant més proper a l'edifici",
+    "La quantitat mínima d'aigua per minut per controlar l'incendi garantint la seguretat",
+    "La quantitat d'aigua que cal per inundar completament el recinte"
+   ],
+   "a": 2,
+   "e": "És la quantitat mínima d'aigua per minut per controlar o extingir l'incendi garantint alhora la seguretat dels intervinents davant d'un comportament extrem sobtat.",
+   "p": "17"
+  },
+  {
+   "id": "t24-g078",
+   "tema": 24,
+   "of": null,
+   "q": "Quins moviments de llança s'utilitzen durant el progrés interior per desplaçar gasos i refredar uniformement?",
+   "o": [
+    "Raig tens continu dirigit al terra",
+    "En forma d'«O», de «Z» o de «figura de 8»",
+    "Pulsacions llargues de més de 10 s",
+    "Con de protecció fix cap a la porta"
+   ],
+   "a": 1,
+   "e": "Durant el progrés interior s'utilitzen moviments amplis en forma d'O, Z o figura de 8 per desplaçar gasos i refredar uniformement.",
+   "p": "19"
+  },
+  {
+   "id": "t24-g079",
+   "tema": 24,
+   "of": null,
+   "q": "En edificis grans o espais amplis, quina durada tenen les pulsacions de refredament de gasos?",
+   "o": [
+    "Molt curtes, de menys d'1 s",
+    "Contínues, durant més de 30 s",
+    "D'entre 10 i 15 s cadascuna",
+    "Una mica més llargues, d'1 a 5 s"
+   ],
+   "a": 3,
+   "e": "En espais grans les pulsacions són una mica més llargues (1-5 s); en espais petits o passadissos són molt curtes (<1 s).",
+   "p": "19"
+  },
+  {
+   "id": "t24-g080",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, què són les maniobres de contenció horitzontal?",
+   "o": [
+    "Les que eviten que un incendi passi d'un sector a un altre",
+    "Les que eviten la propagació pel buit de l'escala",
+    "Les que refreden les façanes dels edificis veïns per evitar el salt del foc",
+    "Les que es fan des de la coberta amb l'autoescala"
+   ],
+   "a": 0,
+   "e": "Les maniobres de contenció poden ser verticals, per evitar la propagació pel buit de l'escala, o horitzontals, per evitar que l'incendi passi d'un sector a un altre.",
+   "p": "21"
+  },
+  {
+   "id": "t24-g081",
+   "tema": 24,
+   "of": null,
+   "q": "D'acord amb la taula corregida de l'apartat 4.3.1, quina supervivència estimada té un espai de categoria baixa (porta oberta cap al focus)?",
+   "o": [
+    "Menys de 6 minuts",
+    "Entre 6 i 10 minuts",
+    "Més de 10 minuts",
+    "Quasi il·limitada"
+   ],
+   "a": 1,
+   "e": "Segons la correcció de la guia orientativa, la categoria baixa té una supervivència de 6-10 min. Més de 10 min correspon a mitja, menys de 6 min a mínima i quasi il·limitada a alta.",
+   "p": "22"
+  },
+  {
+   "id": "t24-g082",
+   "tema": 24,
+   "of": null,
+   "q": "Segons la taula corregida de l'apartat 4.3.1 del MAN.INES.000, quina supervivència estimada té la categoria alta?",
+   "o": [
+    "Més de 10 minuts",
+    "Entre 6 i 10 minuts",
+    "Quasi il·limitada",
+    "Més de 30 minuts"
+   ],
+   "a": 2,
+   "e": "Amb la correcció de la guia, la categoria alta (dues portes tancades o una porta EI) té una supervivència quasi il·limitada.",
+   "p": "22"
+  },
+  {
+   "id": "t24-g083",
+   "tema": 24,
+   "of": null,
+   "q": "En quina posició de l'ordre de prioritat de recerca se situen els espais amb alta probabilitat de supervivència?",
+   "o": [
+    "En primer lloc",
+    "En segon lloc",
+    "En tercer lloc",
+    "En darrer lloc (quarta)"
+   ],
+   "a": 3,
+   "e": "L'ordre és: baixa, mitja, mínima (només si no hi ha altres opcions o indicis) i, en darrer lloc, alta probabilitat de supervivència.",
+   "p": "22"
+  },
+  {
+   "id": "t24-g084",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quin dels següents és un dels objectius principals de les maniobres de recerca?",
+   "o": [
+    "Detectar condicions perilloses com deflagracions potencials o caigudes",
+    "Determinar la causa de l'incendi i preservar-ne les proves",
+    "Avaluar el valor econòmic dels béns afectats pel foc",
+    "Mesurar la concentració de monòxid de carboni a cada estança de l'habitatge afectat"
+   ],
+   "a": 0,
+   "e": "Els objectius són assegurar la localització i extracció de víctimes, evitar la pèrdua d'orientació, revisar l'espai de forma sistemàtica i detectar condicions perilloses com deflagracions o caigudes.",
+   "p": "23"
+  },
+  {
+   "id": "t24-g085",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quan es pot utilitzar el desplaçament a mitja alçada amb el tronc inclinat?",
+   "o": [
+    "Quan la visibilitat és nul·la i hi ha acumulació de calor",
+    "Només en espais exteriors sense fum",
+    "Quan hi ha certa visibilitat i el risc tèrmic és baix",
+    "Quan es progressa per una escala plena de fum"
+   ],
+   "a": 2,
+   "e": "El desplaçament a mitja alçada s'utilitza quan hi ha certa visibilitat i el risc tèrmic és baix; amb visibilitat nul·la i calor cal la progressió en rastreig total.",
+   "p": "24"
+  },
+  {
+   "id": "t24-g086",
+   "tema": 24,
+   "of": null,
+   "q": "En la tècnica de paret de referència (paret guia), què ha de fer el binomi?",
+   "o": [
+    "Tots dos membres avancen pel centre de l'estança",
+    "Un dels membres manté sempre contacte amb una paret o element fix",
+    "Cada membre segueix una paret diferent i es retroben a la sortida",
+    "Es fixa una corda a la paret cada tres metres"
+   ],
+   "a": 1,
+   "e": "Un dels membres del binomi manté sempre contacte amb una paret o element fix, cosa que permet recórrer l'espai de manera circular o en quadrícula.",
+   "p": "24"
+  },
+  {
+   "id": "t24-g087",
+   "tema": 24,
+   "of": null,
+   "q": "En la tècnica de revisió perimetral (paret dreta/esquerra), què s'ha de fer dins de cada habitació?",
+   "o": [
+    "Canviar de direcció a cada porta",
+    "Revisar primer el centre i després les parets",
+    "Entrar només fins al llindar i escoltar",
+    "Escollir una direcció de gir constant"
+   ],
+   "a": 3,
+   "e": "S'escull una direcció de gir constant dins de cada habitació (p. ex., sempre cap a l'esquerra) per assegurar la revisió completa.",
+   "p": "24"
+  },
+  {
+   "id": "t24-g088",
+   "tema": 24,
+   "of": null,
+   "q": "Quin d'aquests NO és un dels punts habituals de refugi de víctimes que cita el MAN.INES.000?",
+   "o": [
+    "Damunt d'armaris i prestatgeries",
+    "Darrere les portes",
+    "Sota llits o taules",
+    "Banys i interiors d'armaris de les habitacions"
+   ],
+   "a": 0,
+   "e": "Els punts habituals de refugi són darrere portes, sota llits o taules, banys i interiors d'armaris, i racons protegits de la zona de foc. Les parts altes acumulen fum i calor.",
+   "p": "24"
+  },
+  {
+   "id": "t24-g089",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, què NO s'ha de fer en la ventilació natural?",
+   "o": [
+    "Coordinar-la amb l'equip interior",
+    "Obrir finestres de forma simultània a diverses façanes",
+    "Confirmar que la sortida de fums no afecta un pati interior",
+    "Aplicar-la amb un atac interior actiu o imminent"
+   ],
+   "a": 1,
+   "e": "No s'han d'obrir finestres per curiositat ni simultàniament a diverses façanes, perquè pot trencar la direcció natural del flux i afavorir la propagació.",
+   "p": "26"
+  },
+  {
+   "id": "t24-g090",
+   "tema": 24,
+   "of": null,
+   "q": "A més dels incendis en fase de combustió incompleta, en quin altre cas es pot utilitzar l'antiventilació?",
+   "o": [
+    "Quan l'incendi és en una planta alta amb vent fort",
+    "Quan s'ha d'aplicar ventilació per pressió positiva directament al focus de l'incendi",
+    "Quan l'incendi està confinat en un sector i es ventila un altre sector",
+    "Quan l'incendi ja està extingit i cal ventilar"
+   ],
+   "a": 2,
+   "e": "L'antiventilació també es pot usar quan tenim l'incendi confinat en un sector i podem iniciar maniobres de ventilació en un altre sector.",
+   "p": "26"
+  },
+  {
+   "id": "t24-g091",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, en quins casos es pot aplicar la ventilació per pressió positiva (VPP)?",
+   "o": [
+    "Per ventilar directament el focus de l'incendi en fase de creixement",
+    "Només en incendis de soterranis amb gasos més pesants que l'aire",
+    "Només quan no s'ha pogut identificar el punt de sortida del fum",
+    "Per ventilar espais aïllats de l'incendi o la zona ja extingida"
+   ],
+   "a": 3,
+   "e": "La VPP es pot aplicar per ventilar espais aïllats de l'incendi (ventilació defensiva) o la zona de l'incendi un cop extingit (post incendi); mai en direcció directa al focus.",
+   "p": "27"
+  },
+  {
+   "id": "t24-g092",
+   "tema": 24,
+   "of": null,
+   "q": "En la ventilació per pressió negativa (VPN), on se situen els mitjans d'extracció?",
+   "o": [
+    "Dins del recinte, prop de l'obertura de sortida",
+    "Fora del recinte, davant de la porta d'entrada",
+    "Al replà de l'escala, bufant cap a l'interior",
+    "Al terrat de l'edifici, sobre la claraboia"
+   ],
+   "a": 0,
+   "e": "En la VPN els mitjans, mecànics o hidràulics, se situen dins del recinte prop de l'obertura de sortida per arrossegar els gasos de l'interior.",
+   "p": "27-28"
+  },
+  {
+   "id": "t24-g093",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, què s'ha de fer en cas de dubte sobre la ventilació?",
+   "o": [
+    "Ventilar per pressió positiva per guanyar visibilitat i reduir la temperatura",
+    "Obrir totes les finestres de la façana A",
+    "Esperar o aplicar antiventilació fins a tenir el control de l'incendi",
+    "Trencar la claraboia de l'escala"
+   ],
+   "a": 2,
+   "e": "La ventilació ha d'estar subordinada a l'extinció i autoritzada pel cap d'intervenció; en cas de dubte, cal esperar o aplicar antiventilació fins que es tingui el control.",
+   "p": "28"
+  },
+  {
+   "id": "t24-g094",
+   "tema": 24,
+   "of": null,
+   "q": "Què volen dir les sigles CACE en el MAN.INES.000?",
+   "o": [
+    "Centre d'atenció, comunicació i coordinació d'emergències",
+    "Control d'accessos i control d'equips de respiració autònoma",
+    "Codi d'actuació en col·lapses estructurals",
+    "Control automàtic de cabal a l'escomesa"
+   ],
+   "a": 1,
+   "e": "El CACE és el control d'accessos i control d'equips de respiració autònoma, un dels criteris de seguretat de la intervenció.",
+   "p": "30"
+  },
+  {
+   "id": "t24-g095",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, quins tòxics s'alliberen habitualment en la combustió de materials sintètics o mobles?",
+   "o": [
+    "Només vapor d'aigua i diòxid de carboni",
+    "Gas natural i butà de les instal·lacions",
+    "Radó i altres gasos radioactius",
+    "Monòxid de carboni, cianurs i altres compostos"
+   ],
+   "a": 3,
+   "e": "El risc per inhalació deriva de l'alliberament de monòxid de carboni, cianurs i altres compostos tòxics, habitual en la combustió de sintètics o mobles.",
+   "p": "30"
+  },
+  {
+   "id": "t24-g096",
+   "tema": 24,
+   "of": null,
+   "q": "Quina mesura preventiva recull el MAN.INES.000 davant del risc de pèrdua, desorientació o caiguda a diferent nivell?",
+   "o": [
+    "Reconeixement tàctil amb una eina, per exemple la destral",
+    "Ús de polseres tèrmiques i begudes isotòniques",
+    "Ús de guants dielèctrics quan es treballa prop d'instal·lacions actives",
+    "Torns curts de treball i descans entre rotacions"
+   ],
+   "a": 0,
+   "e": "Davant d'aquest risc es preveu la progressió en binomi amb contacte constant, l'ús de llanterna i el reconeixement tàctil amb eina (p. ex., destral). Les altres mesures corresponen a altres riscos.",
+   "p": "31"
+  },
+  {
+   "id": "t24-g097",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el MAN.INES.000, com es delimita la zona calenta en naus industrials?",
+   "o": [
+    "Un radi de 15 m al voltant de l'entrada",
+    "El doble de l'alçada de la façana",
+    "Un radi fix de 50 m al voltant de la nau",
+    "La meitat de l'alçada de la façana"
+   ],
+   "a": 1,
+   "e": "En naus industrials la zona calenta és el doble de l'alçada de la façana; en habitatges o edificis convencionals, radi de 15 m al voltant de l'entrada i projecció a la façana.",
+   "p": "32"
+  },
+  {
+   "id": "t24-g098",
+   "tema": 24,
+   "of": null,
+   "q": "Abans d'accedir a una zona de risc, què ha de comprovar especialment cada binomi en la revisió pròpia i mútua?",
+   "o": [
+    "La pressió de la xarxa d'hidrants",
+    "La ubicació de les escomeses de gas",
+    "El nivell d'aire de l'ERA",
+    "El color de la columna de fum"
+   ],
+   "a": 2,
+   "e": "Cada binomi ha de fer una revisió pròpia i mútua de l'EPI i l'ERA, comprovant especialment el nivell d'aire.",
+   "p": "33"
+  },
+  {
+   "id": "t24-g099",
+   "tema": 24,
+   "of": null,
+   "q": "Quin nom rep l'equip de rescat que s'activa amb el codi vermell?",
+   "o": [
+    "Equip CACE",
+    "Equip de relleu",
+    "Equip de suport tàctic",
+    "Equip SOS"
+   ],
+   "a": 3,
+   "e": "L'activació del codi vermell comporta activar un equip de rescat anomenat equip SOS, amb la missió de recerca i extracció del personal en perill.",
+   "p": "34"
+  },
+  {
+   "id": "t24-g100",
+   "tema": 24,
+   "of": null,
+   "q": "Quin patró de polvorització s'utilitza per arribar a distància, segons el MAN.INES.000?",
+   "o": [
+    "Raig tens",
+    "Con d'atac",
+    "Con de protecció",
+    "Pulsació curta al sostre"
+   ],
+   "a": 0,
+   "e": "El raig tens s'utilitza per arribar a distància; el con d'atac, per extinció a curta distància i refredar gasos, i el con de protecció per fer pantalla.",
+   "p": "35"
+  },
+  {
+   "id": "t24-g101",
+   "tema": 24,
+   "of": null,
+   "q": "En la fase d'avaluació de la porta de l'entrada segura, quin signe fa valorar el risc de backdraft o flashover induït?",
+   "o": [
+    "Fum blanc i fred que surt lentament",
+    "Absència total de fum per les escletxes",
+    "Fum molt fosc, dens i que es veu «bategar»",
+    "Porta freda al tacte i sense flama"
+   ],
+   "a": 2,
+   "e": "Es valora el risc de backdraft o flashover induït si el fum és molt fosc, dens i es veu «bategar».",
+   "p": "35"
+  },
+  {
+   "id": "t24-g102",
+   "tema": 24,
+   "of": null,
+   "q": "En la tècnica d'entrada segura, què es fa si després del pols d'aigua s'observa un comportament agressiu?",
+   "o": [
+    "S'entra ràpidament per atacar el focus",
+    "Es tanca la porta, es refreda de nou i s'espera",
+    "S'obre del tot la porta per ventilar",
+    "Es col·loca un ventilador VPP a la porta"
+   ],
+   "a": 1,
+   "e": "En la fase de tancament i valoració, si hi ha comportament agressiu (flama viva, gasos molt calents) es tanca la porta, es refreda de nou i s'espera.",
+   "p": "36"
+  },
+  {
+   "id": "t24-g103",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el decàleg del MAN.INES.000, de què depèn en gran mesura l'èxit en l'apartat AGO?",
+   "o": [
+    "Del cabal operatiu de la instal·lació hidràulica",
+    "De l'avaluació de les possibilitats de supervivència de les víctimes de l'interior",
+    "De les comunicacions entre els binomis",
+    "De la ubicació inicial dels vehicles i l'organització de la zona tèbia"
+   ],
+   "a": 3,
+   "e": "En l'apartat AGO del decàleg, l'èxit depèn en gran mesura de la ubicació inicial dels vehicles i de l'organització de la zona tèbia.",
+   "p": "37"
+  },
+  {
+   "id": "t24-g104",
+   "tema": 24,
+   "of": null,
+   "q": "Quina d'aquestes màximes forma part del decàleg del MAN.INES.000 en l'apartat d'estructura?",
+   "o": [
+    "No nedis a contracorrent: evita progressar contra fluxos unidireccionals de gasos",
+    "Obre totes les finestres de l'habitatge per guanyar visibilitat abans d'entrar-hi",
+    "Entra sempre per la façana on hi ha més fum per localitzar ràpidament el focus",
+    "Treballa en equips de tres per tenir més seguretat"
+   ],
+   "a": 0,
+   "e": "El decàleg inclou «Fes-t'ho fàcil: progressa per la ruta freda» i «No nedis a contracorrent: evita progressar contra fluxos unidireccionals de gasos».",
+   "p": "37"
+  },
+  {
+   "id": "t24-g105",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el decàleg del MAN.INES.000, quina afirmació sobre les víctimes és correcta?",
+   "o": [
+    "El rescat ha de ser sempre la primera acció de qualsevol intervenció amb víctimes",
+    "Les persones són la prioritat, però el rescat potser no ha de ser la primera acció",
+    "Cal rescatar primer les víctimes dels espais amb alta supervivència",
+    "Mai s'ha d'atacar el foc fins que totes les víctimes hagin estat evacuades de l'edifici"
+   ],
+   "a": 1,
+   "e": "El decàleg indica que les persones són la nostra prioritat, però el rescat potser no ha de ser la primera acció a executar, i cal avaluar les possibilitats de supervivència.",
+   "p": "37"
   }
  ]
 }

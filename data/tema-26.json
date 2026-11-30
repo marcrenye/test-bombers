@@ -887,6 +887,756 @@
    "a": 3,
    "e": "La remoció del material (eines manuals o maquinària) aplicant aigua a alta pressió als punts calents.",
    "p": "22"
+  },
+  {
+   "id": "t26-g060",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual d'incendis varis, quins aspectes NO substitueix aquest document?",
+   "o": [
+    "Els aspectes específics de rescat en accidents de trànsit, riscos tecnològics o incendis estructurals",
+    "Les pautes d'actuació en incendis de contenidors de residus urbans de superfície",
+    "Les metodologies d'actuació en incendis de vehicles lleugers, pesants i especials a la via pública",
+    "Les recomanacions tàctiques per a incendis de pneumàtics, plàstics i abocadors"
+   ],
+   "a": 0,
+   "e": "El manual no substitueix els aspectes específics per a rescat en accidents de trànsit, riscos tecnològics o incendis estructurals; la seva aplicació es limita als escenaris urbans considerats «incendis varis».",
+   "p": "4"
+  },
+  {
+   "id": "t26-g061",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, què determinen la mida i el pes d'un vehicle en cas d'incendi?",
+   "o": [
+    "El tipus d'agent extintor i el cabal mínim de la línia que cal fer servir",
+    "La necessitat d'activar sempre un AGO complet amb tres zones diferenciades",
+    "La càrrega de foc, la velocitat de propagació i la dificultat d'accés als punts crítics",
+    "El risc de BLEVE dels dipòsits i la possibilitat de flames invisibles a simple vista a l'habitacle"
+   ],
+   "a": 2,
+   "e": "Segons l'apartat 2.2.1, la mida i el pes del vehicle determinen la càrrega de foc, la velocitat de propagació de l'incendi i la dificultat d'accés als punts crítics, entre d'altres.",
+   "p": "5"
+  },
+  {
+   "id": "t26-g062",
+   "tema": 26,
+   "of": null,
+   "q": "Quin dels següents riscos s'associa, segons el manual, als incendis de vehicles pesants?",
+   "o": [
+    "Combustió ràpida per la presència de plàstics i escumes a l'habitacle dels turismes i motocicletes",
+    "Presència de bateries addicionals i sistemes auxiliars (hidràulics, elèctrics, plataformes)",
+    "Risc de fred criogènic i evaporació sobtada amb formació de núvol inflamable",
+    "Dificultat d'evacuació de passatgers amb mobilitat reduïda en transport escolar"
+   ],
+   "a": 1,
+   "e": "Per als vehicles pesants el manual cita més càrrega de foc i dificultat d'accés, gran volum de combustible, compartiments poc accessibles i bateries addicionals i sistemes auxiliars. La combustió ràpida per plàstics i escumes és pròpia dels lleugers.",
+   "p": "5"
+  },
+  {
+   "id": "t26-g063",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la classificació per massa i dimensions, quins vehicles s'inclouen entre els lleugers?",
+   "o": [
+    "Turismes, autobusos urbans, furgonetes i tràilers",
+    "Camions, tractors agrícoles i maquinària pesada",
+    "Motocicletes, autocars escolars, ambulàncies i camions lleugers",
+    "Turismes, furgonetes petites, motocicletes i ciclomotors"
+   ],
+   "a": 3,
+   "e": "Els vehicles lleugers són turismes, furgonetes petites, motocicletes i ciclomotors. Camions, autobusos, tràilers i maquinària pesada són vehicles pesants.",
+   "p": "5"
+  },
+  {
+   "id": "t26-g064",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quins riscos s'associen als incendis de vehicles de combustibles convencionals (benzina, dièsel)?",
+   "o": [
+    "Risc de BLEVE, flames invisibles i fred criogènic en cas de fuita",
+    "Thermal runaway de les bateries i reignició hores després de l'extinció",
+    "Incendis ràpids i intensos, vessaments de combustible i emissió de fums tòxics",
+    "Electrocució per circuits d'alt voltatge i explosió sobtada dels dipòsits d'hidrogen a pressió"
+   ],
+   "a": 2,
+   "e": "Per als combustibles convencionals el manual cita incendis ràpids i intensos, vessaments de combustible i emissió de fums tòxics. BLEVE, flames invisibles i fred criogènic corresponen als combustibles alternatius.",
+   "p": "5"
+  },
+  {
+   "id": "t26-g065",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin risc específic presenten els incendis de vehicles de transport de persones?",
+   "o": [
+    "La dificultat d'evacuació de persones amb mobilitat reduïda",
+    "La presència de dipòsits ocults o dobles de combustible",
+    "El risc de reaccions de la càrrega amb els agents extintors",
+    "La presència de líquids hidràulics inflamables al xassís"
+   ],
+   "a": 0,
+   "e": "Per al transport de persones el manual cita la presència d'un nombre elevat de passatgers i la dificultat d'evacuació de persones amb mobilitat reduïda. Les altres opcions són riscos de vehicles especials o de mercaderies.",
+   "p": "6"
+  },
+  {
+   "id": "t26-g066",
+   "tema": 26,
+   "of": null,
+   "q": "Quin dels següents riscos NO s'atribueix als vehicles de transport de mercaderies, segons el manual?",
+   "o": [
+    "Possibles càrregues desconegudes o mal etiquetades",
+    "Risc de reaccions amb els agents extintors utilitzats",
+    "Dificultat d'identificació immediata de la càrrega",
+    "Presència d'un nombre elevat de passatgers a bord"
+   ],
+   "a": 3,
+   "e": "Per als vehicles de mercaderies el manual cita càrregues desconegudes o mal etiquetades, risc de reaccions amb agents extintors i dificultat d'identificació immediata de la càrrega. El nombre elevat de passatgers és un risc del transport de persones.",
+   "p": "6"
+  },
+  {
+   "id": "t26-g067",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quins comportaments no habituals poden provocar les bateries d'alt voltatge, els dipòsits de gas a pressió i els materials sintètics dels vehicles actuals?",
+   "o": [
+    "Extinció espontània per manca d'oxigen dins de l'habitacle tancat",
+    "Reignició després de l'extinció i emissió de fums potencialment tòxics",
+    "Reducció de la càrrega de foc i de la velocitat de propagació",
+    "Desactivació automàtica dels sistemes de seguretat passiva i activa"
+   ],
+   "a": 1,
+   "e": "Segons l'apartat 2.3, aquests elements poden donar lloc a comportaments no habituals, com la possibilitat de reignició després de l'extinció o l'emissió de fums potencialment tòxics.",
+   "p": "6-7"
+  },
+  {
+   "id": "t26-g068",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la sistemàtica de treball davant d'un incendi de vehicle modern, quin és el primer pas?",
+   "o": [
+    "Fer una aproximació segura",
+    "Verificar la presència de víctimes",
+    "Establir el perímetre de seguretat",
+    "Valorar els riscos segons la propulsió"
+   ],
+   "a": 0,
+   "e": "La sistemàtica comença amb fer una aproximació segura; després, reconeixement inicial, valoració dels riscos segons la propulsió, perímetre de seguretat, verificació de víctimes, ús estricte d'EPI i ERA i tàctiques adaptades amb vigilància posterior.",
+   "p": "7"
+  },
+  {
+   "id": "t26-g069",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, en quin moment comença l'avaluació de riscos en un incendi de vehicle?",
+   "o": [
+    "En arribar a la zona d'intervenció",
+    "Un cop establert el zonatge de seguretat",
+    "Des del moment de l'avís",
+    "Després del reconeixement del vehicle"
+   ],
+   "a": 2,
+   "e": "L'avaluació de riscos comença des del moment de l'avís, considerant factors com la ubicació del vehicle (túnel, entorn urbà dens) i la presència de càrrega.",
+   "p": "7"
+  },
+  {
+   "id": "t26-g070",
+   "tema": 26,
+   "of": null,
+   "q": "Per què el manual considera imprescindible l'ús continu de l'ERA en els incendis de vehicles?",
+   "o": [
+    "Perquè la temperatura de l'habitacle supera sempre els límits de resistència de l'EPI",
+    "Perquè els gasos poden ser inodors o poc perceptibles i molt tòxics fins i tot en exposicions breus",
+    "Perquè el fum dels vehicles conté principalment vapor d'aigua a alta temperatura",
+    "Perquè l'aigua aplicada sobre el motor calent genera vapors que desplacen ràpidament l'oxigen de l'aire"
+   ],
+   "a": 1,
+   "e": "Els fums contenen monòxid de carboni, cianur d'hidrogen i clorur d'hidrogen; poden ser inodors o poc perceptibles i presenten elevada toxicitat fins i tot amb exposicions breus, per això cal l'ús continu de l'ERA.",
+   "p": "7-8"
+  },
+  {
+   "id": "t26-g071",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, què es recomana fer amb els dipòsits de combustible quan hi ha flames properes?",
+   "o": [
+    "Buidar-los immediatament amb una bomba de trasvasament",
+    "Obrir-ne el tap per alliberar la pressió acumulada",
+    "Cobrir-los amb una manta ignífuga sense aplicar aigua",
+    "Refredar-los i controlar les fuites per evitar la propagació"
+   ],
+   "a": 3,
+   "e": "Un dipòsit de plàstic pot vessar benzina i un de gas comprimit pot patir un augment de pressió; per això és recomanable refredar els dipòsits quan hi hagi flames properes i controlar les fuites.",
+   "p": "8"
+  },
+  {
+   "id": "t26-g072",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quines mesures addicionals exigeix el risc elèctric en vehicles híbrids i elèctrics?",
+   "o": [
+    "Desconnexió de la bateria amb eines convencionals abans d'aplicar cap agent",
+    "Extinció exclusiva amb pols química seca per evitar el risc d'electrocució dels bombers actuants",
+    "Gestió del sistema d'alta tensió, vigilància contínua i trasllat segur del vehicle",
+    "Retirada del vehicle a la grua immediatament després de veure-hi flames"
+   ],
+   "a": 2,
+   "e": "Les bateries d'alta tensió poden reiniciar-se hores després de l'extinció; cal la gestió adequada del sistema d'alta tensió, la vigilància contínua i un trasllat segur del vehicle després de la intervenció.",
+   "p": "8"
+  },
+  {
+   "id": "t26-g073",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quins components poden ser projectats o fracturar-se en un incendi de vehicle?",
+   "o": [
+    "Pneumàtics, vidres i taps de dipòsits de líquids",
+    "Seients, catifes i revestiments interiors",
+    "Fars, retrovisors i escuts de la carrosseria",
+    "Cables, fusibles i connectors de la bateria"
+   ],
+   "a": 0,
+   "e": "En l'apartat de projecció i fractura de components, el manual cita la ruptura de pneumàtics amb projecció de fragments, la fractura de vidres i l'expulsió amb força dels taps de dipòsits de líquids.",
+   "p": "8"
+  },
+  {
+   "id": "t26-g074",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin risc afegit comporten les vies amb pendent en l'entorn viari d'un incendi de vehicle?",
+   "o": [
+    "Formació de pirocúmuls",
+    "Inversió tèrmica dels fums",
+    "Thermal runaway de la bateria",
+    "Escorrenties de combustible"
+   ],
+   "a": 3,
+   "e": "En l'entorn viari cal tenir present el trànsit en circulació, possibles pendents que poden provocar escorrenties de combustible, càrregues ocultes i afectació a façanes o infraestructures.",
+   "p": "8"
+  },
+  {
+   "id": "t26-g075",
+   "tema": 26,
+   "of": null,
+   "q": "Quin dels següents NO és un indicador citat al manual per identificar el sistema de propulsió d'un vehicle?",
+   "o": [
+    "Els distintius del vehicle i els adhesius al parabrisa",
+    "El color de la columna de fum que desprèn",
+    "La presència d'endoll de càrrega o boques de gas",
+    "La identificació del model i la fitxa de seguretat"
+   ],
+   "a": 1,
+   "e": "El sistema de propulsió s'identifica pels distintius, els adhesius al parabrisa, la configuració del dipòsit, l'endoll de càrrega o boques de recàrrega de gas, o identificant el model i consultant-ne la fitxa de seguretat.",
+   "p": "9"
+  },
+  {
+   "id": "t26-g076",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la taula de riscos per sistema de propulsió, a quin combustible correspon la «possibilitat de trencament o fusió del dipòsit per calor amb vessament sobtat»?",
+   "o": [
+    "Gasolina",
+    "Dièsel",
+    "GNL",
+    "Hidrogen"
+   ],
+   "a": 0,
+   "e": "La taula assigna a la gasolina vapors molt inflamables, incendis ràpids i violents i possibilitat de trencament o fusió del dipòsit per calor amb vessament sobtat.",
+   "p": "9"
+  },
+  {
+   "id": "t26-g077",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la taula de riscos per sistema de propulsió, quin combustible presenta combustió persistent i emissió de fum dens i tòxic?",
+   "o": [
+    "Gasolina",
+    "GLP",
+    "Dièsel",
+    "GNC"
+   ],
+   "a": 2,
+   "e": "Per al dièsel, la taula cita combustió persistent, emissió de fum dens i tòxic i vapors inflamables a més de 62 ºC.",
+   "p": "9"
+  },
+  {
+   "id": "t26-g078",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la taula de riscos, a quin sistema de propulsió s'associa el «risc de ruptura violenta sobtada amb projecció de fragments» per l'alta pressió dels dipòsits?",
+   "o": [
+    "GLP (gas liquat del petroli)",
+    "GNC (gas natural comprimit)",
+    "GNL (gas natural liquat)",
+    "Dièsel"
+   ],
+   "a": 1,
+   "e": "La taula assigna al GNC alta pressió dels dipòsits, risc de ruptura violenta sobtada amb projecció de fragments, flama invisible en forma de torxa i atmosfera inflamable en espais confinats.",
+   "p": "9"
+  },
+  {
+   "id": "t26-g079",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la taula de riscos per sistema de propulsió, durant quant de temps després de l'extinció pot produir-se la reignició en vehicles elèctrics i híbrids?",
+   "o": [
+    "Només els primers minuts",
+    "Com a màxim mitja hora",
+    "Mai, si s'ha refredat bé",
+    "Hores o dies després"
+   ],
+   "a": 3,
+   "e": "La taula indica per a elèctrics i híbrids la possibilitat de reignició hores o dies després de l'extinció, a més de risc d'electrocució, thermal runaway i flama persistent.",
+   "p": "9"
+  },
+  {
+   "id": "t26-g080",
+   "tema": 26,
+   "of": null,
+   "q": "Quines zones té un AGO (Àrea General d'Operacions) complet, segons el manual?",
+   "o": [
+    "Intervenció, alerta i suport",
+    "Exclusió, seguretat i base",
+    "Calenta, tèbia i freda",
+    "Vermella, groga i verda"
+   ],
+   "a": 2,
+   "e": "En situacions complexes caldrà desplegar un AGO complet amb les tres zones diferenciades: calenta, tèbia i freda.",
+   "p": "10"
+  },
+  {
+   "id": "t26-g081",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, en la majoria d'incendis de vehicles, quina mesura de zonatge serà suficient?",
+   "o": [
+    "La zona d'autoprotecció al voltant del vehicle",
+    "Un AGO complet amb tres zones diferenciades",
+    "El tall total de la via en ambdós sentits",
+    "Un perímetre d'evacuació de 100 metres"
+   ],
+   "a": 0,
+   "e": "En la majoria d'intervencions la zona d'autoprotecció serà suficient per treballar amb eficàcia; l'AGO complet es reserva per a túnels, zones urbanes denses o vehicles pesants amb càrregues especials.",
+   "p": "10"
+  },
+  {
+   "id": "t26-g082",
+   "tema": 26,
+   "of": null,
+   "q": "Quines etiquetes a l'interior de la tapa del dipòsit de gas indiquen, segons el manual, un vehicle de gas (GLP, GNC o GNL)?",
+   "o": [
+    "E5, E10 o E85",
+    "B7, B10 o XTL",
+    "EV, Hybrid o Plug-in",
+    "LPG, CNG o LNG"
+   ],
+   "a": 3,
+   "e": "Els vehicles de gas poden dur l'etiqueta LPG, CNG o LNG a l'interior de la tapa del dipòsit de gas. E5/E10/E85 identifiquen gasolina, B7/B10/XTL dièsel i EV/Hybrid/Plug-in són inscripcions d'híbrids o elèctrics.",
+   "p": "11"
+  },
+  {
+   "id": "t26-g083",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin indicador extern pot fer pensar que un vehicle és totalment elèctric?",
+   "o": [
+    "Una doble boca de càrrega de combustible",
+    "L'absència de tub d'escapament de gasos",
+    "Un adhesiu a la part posterior del vehicle",
+    "Una boca de càrrega més ampla de l'habitual"
+   ],
+   "a": 1,
+   "e": "Els híbrids o elèctrics s'identifiquen per inscripcions com «Hybrid», «EV» o «Plug-in» i, en els elèctrics, per l'absència de tub d'escapament. L'adhesiu posterior i la doble boca són indicadors de vehicles de gas.",
+   "p": "11"
+  },
+  {
+   "id": "t26-g084",
+   "tema": 26,
+   "of": null,
+   "q": "Quin dels següents NO és un risc dels incendis de vehicles en pendents i desnivells, segons el manual?",
+   "o": [
+    "Acumulació de CO i HCN per manca de ventilació",
+    "Desplaçament del vehicle incendiat si no està estabilitzat",
+    "Vessament de combustible cap avall, posant en risc l'equip",
+    "Caiguda de rodes, pneumàtics o altres elements estructurals"
+   ],
+   "a": 0,
+   "e": "En pendents els riscos són el desplaçament del vehicle, el vessament de combustible cap avall i la caiguda de rodes o elements estructurals. L'acumulació de CO i HCN és un risc dels espais confinats.",
+   "p": "11-12"
+  },
+  {
+   "id": "t26-g085",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, què es recomana utilitzar per contenir líquids en un incendi de vehicle en pendent?",
+   "o": [
+    "Aigua a alta pressió",
+    "Pols química seca",
+    "Absorbents o terra",
+    "Escuma d'alta expansió"
+   ],
+   "a": 2,
+   "e": "En pendents es recomana posicionar els vehicles de bombers a la part superior, estabilitzar el vehicle afectat si és segur i utilitzar absorbents o terra per contenir líquids.",
+   "p": "11"
+  },
+  {
+   "id": "t26-g086",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin marge de seguretat hi ha sense protecció respiratòria davant els fums d'un vehicle en combustió?",
+   "o": [
+    "Uns cinc minuts d'exposició",
+    "Cap: l'EPI i l'ERA són obligatoris",
+    "Fins que el foc està controlat",
+    "Cap risc si es treballa a sobrevent"
+   ],
+   "a": 1,
+   "e": "El manual estableix que l'ús correcte de l'EPI i l'ERA és obligatori: els fums contenen gasos altament tòxics i no existeix cap marge de seguretat sense protecció respiratòria.",
+   "p": "13"
+  },
+  {
+   "id": "t26-g087",
+   "tema": 26,
+   "of": null,
+   "q": "En la tècnica bàsica d'extinció d'un incendi de vehicle, per a què s'utilitza el con d'atac?",
+   "o": [
+    "Per reduir la intensitat inicial a la màxima distància efectiva",
+    "Per segellar els vessaments de combustible a la calçada",
+    "Per ventilar l'habitacle abans d'obrir de cop les portes i el compartiment del motor",
+    "Per a l'autoprotecció i el refredament de superfícies i del dipòsit"
+   ],
+   "a": 3,
+   "e": "El con d'atac s'utilitza tant per autoprotecció com per al refredament de superfícies i del dipòsit de combustible. La reducció inicial d'intensitat a la màxima distància es fa amb raig directe.",
+   "p": "13"
+  },
+  {
+   "id": "t26-g088",
+   "tema": 26,
+   "of": null,
+   "q": "En un vehicle de benzina, què cal fer abans de qualsevol aproximació, segons el manual?",
+   "o": [
+    "Obrir el capó per comprovar l'origen de l'incendi",
+    "Desconnectar la bateria des de l'interior de l'habitacle",
+    "Refredar el dipòsit de combustible amb la línia d'aigua",
+    "Aplicar pols química seca sobre els pneumàtics"
+   ],
+   "a": 2,
+   "e": "La benzina és extremadament volàtil: cal refredar el dipòsit amb la línia d'aigua abans de qualsevol aproximació i evitar obrir el compartiment motor o les portes de cop.",
+   "p": "13"
+  },
+  {
+   "id": "t26-g089",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, amb què es fa sovint el segellat dels vessaments de benzina?",
+   "o": [
+    "Amb escuma, per evitar l'emanació de vapors inflamables",
+    "Amb aigua a raig directe, per dispersar-los cap al clavegueram",
+    "Amb pols química, per neutralitzar-ne la reactivitat",
+    "Amb sorra humida, per refredar la superfície de l'asfalt"
+   ],
+   "a": 0,
+   "e": "En vehicles de benzina, el segellat dels vessaments sovint es fa amb escuma per evitar l'emanació de vapors inflamables.",
+   "p": "13"
+  },
+  {
+   "id": "t26-g090",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quina característica tenen els vessaments de gasoil en un incendi de vehicle dièsel?",
+   "o": [
+    "Formen núvols inflamables pesants",
+    "Generen flames invisibles a l'ull",
+    "S'evaporen de manera instantània",
+    "Generen flames molt persistents"
+   ],
+   "a": 3,
+   "e": "Tot i que el gasoil és menys volàtil, els seus vessaments generen flames molt persistents; l'estratègia és similar a la de la benzina i el control dels vessaments és prioritari.",
+   "p": "14"
+  },
+  {
+   "id": "t26-g091",
+   "tema": 26,
+   "of": null,
+   "q": "En un vehicle amb GNL incendiat, quina actuació recomana el manual?",
+   "o": [
+    "Aplicar aigua directament sobre els cilindres per refredar-los de manera intensa",
+    "Mantenir distància, esperar l'estabilització i controlar amb ventilació i detectors de gasos",
+    "Apagar ràpidament la flama amb pols química per evitar la formació de núvols inflamables a la zona",
+    "Obrir les vàlvules dels cilindres per buidar el gas abans que s'escalfi"
+   ],
+   "a": 1,
+   "e": "Amb GNL l'aplicació directa d'aigua sobre els cilindres està desaconsellada; es recomana mantenir una distància adequada, esperar l'estabilització del sistema i controlar la zona amb ventilació i detectors de gasos.",
+   "p": "14"
+  },
+  {
+   "id": "t26-g092",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, què és recomanable en un incendi de vehicle amb pila d'hidrogen si hi ha dubtes sobre la situació del combustible?",
+   "o": [
+    "Consultar suport tècnic especialitzat",
+    "Atacar directament la flama amb escuma",
+    "Obrir el dipòsit per alliberar la pressió",
+    "Reduir el perímetre per controlar la fuita"
+   ],
+   "a": 0,
+   "e": "Amb pila d'hidrogen cal un perímetre ampli, refredar l'entorn i no atacar directament la flama; és recomanable consultar suport tècnic especialitzat en cas de dubte sobre la situació del combustible.",
+   "p": "14"
+  },
+  {
+   "id": "t26-g093",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin és l'origen freqüent dels incendis de contenidors?",
+   "o": [
+    "Autoignició de la matèria orgànica",
+    "Curtcircuits als sistemes hidràulics",
+    "Actes incívics, vandàlics o negligències",
+    "Llamps durant les tempestes d'estiu"
+   ],
+   "a": 2,
+   "e": "Els contenidors continuen representant un risc recurrent d'incendi, sovint originat per actes incívics, vandàlics o per negligències.",
+   "p": "15"
+  },
+  {
+   "id": "t26-g094",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, amb quins recursos es poden controlar la major part dels incendis de contenidors?",
+   "o": [
+    "Amb un AGO complet i suport de la policia",
+    "Amb els recursos bàsics de primera sortida",
+    "Amb maquinària pesada de l'ajuntament",
+    "Amb dues autobombes i una autoescala"
+   ],
+   "a": 1,
+   "e": "La major part d'incendis en contenidors es poden controlar amb els recursos bàsics de primera sortida, tot i que cal preveure l'afectació a persones, vehicles, façanes, arbrat o mobiliari urbà.",
+   "p": "15"
+  },
+  {
+   "id": "t26-g095",
+   "tema": 26,
+   "of": null,
+   "q": "Per què els incendis en contenidors de superfície de plàstic rarament queden limitats al focus inicial?",
+   "o": [
+    "Perquè les tapes metàl·liques transmeten la calor a les façanes",
+    "Perquè es troben sempre al costat d'un dipòsit de combustible",
+    "Perquè el contingut orgànic en descomposició genera gasos inflamables que exploten sovint",
+    "Pel degoteig de plàstic incandescent que encén elements adjacents"
+   ],
+   "a": 3,
+   "e": "Quan el plàstic (polietilè) es fon, el material incandescent pot degotejar i encendre altres contenidors, vehicles, façanes o persianes; per això rarament queden limitats al focus inicial.",
+   "p": "16"
+  },
+  {
+   "id": "t26-g096",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin és un dels principals riscos dels incendis de contenidors de superfície per als bombers i per a la població?",
+   "o": [
+    "L'enfonsament del terreny",
+    "L'electrocució per contacte",
+    "La inhalació dels fums",
+    "El fred criogènic del contingut"
+   ],
+   "a": 2,
+   "e": "Els contenidors de superfície són els més habituals en l'entorn urbà, i la inhalació dels fums d'aquests incendis representa un dels principals riscos tant per als bombers com per a la població.",
+   "p": "16"
+  },
+  {
+   "id": "t26-g097",
+   "tema": 26,
+   "of": null,
+   "q": "En la imatge d'identificació de contenidors del manual, la fracció de rebuig es diposita al contenidor de color:",
+   "o": [
+    "Gris",
+    "Marró",
+    "Blau",
+    "Verd"
+   ],
+   "a": 0,
+   "e": "Segons la imatge del manual: marró per a orgànica, groc per a envasos, blau per a paper i cartró, verd per a vidre i gris per a rebuig.",
+   "p": "17"
+  },
+  {
+   "id": "t26-g098",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin contingut de contenidor provoca una combustió irregular i imprevisible, amb flames de comportament variable i fum dens?",
+   "o": [
+    "Vidre",
+    "Paper i cartró",
+    "Envasos",
+    "Rebuig"
+   ],
+   "a": 3,
+   "e": "El rebuig, per la barreja heterogènia de residus, provoca una combustió irregular i imprevisible, amb flames variables i fum dens. El paper i cartró té alta facilitat d'ignició i combustió molt ràpida.",
+   "p": "17"
+  },
+  {
+   "id": "t26-g099",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin contingut de contenidor té una alta facilitat d'ignició, combustió molt ràpida i una càrrega de foc considerable?",
+   "o": [
+    "Orgànica",
+    "Paper i cartró",
+    "Vidre",
+    "Rebuig"
+   ],
+   "a": 1,
+   "e": "El paper i cartró tenen una alta facilitat d'ignició, generen una combustió molt ràpida i una càrrega de foc considerable. L'orgànica crema amb menys intensitat i el vidre no és combustible.",
+   "p": "17"
+  },
+  {
+   "id": "t26-g100",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, com es comporten estructuralment els contenidors en un incendi?",
+   "o": [
+    "Els de plàstic es fonen i col·lapsen; els metàl·lics es deformen i transmeten calor",
+    "Els metàl·lics es fonen i col·lapsen; els de plàstic es deformen sense arribar a cremar",
+    "Tots dos tipus resisteixen sense deformar-se fins a l'extinció final",
+    "Els de plàstic resisteixen més perquè el polietilè no és inflamable"
+   ],
+   "a": 0,
+   "e": "En el risc de col·lapse estructural, els contenidors de plàstic es fonen i col·lapsen, mentre que els metàl·lics poden deformar-se i transmetre la calor.",
+   "p": "18"
+  },
+  {
+   "id": "t26-g101",
+   "tema": 26,
+   "of": null,
+   "q": "Quins elements del contingut d'un contenidor cita el manual com a riscos ocults que poden explotar sobtadament?",
+   "o": [
+    "Restes de menjar, closques d'ou i pells de fruita",
+    "Ampolles de vidre buides, pots de conserva de llauna i envasos de iogurt",
+    "Aerosols, bateries de liti, dissolvents o recipients a pressió",
+    "Diaris, caixes de cartró i embalatges de paper"
+   ],
+   "a": 2,
+   "e": "Els riscos ocults inclouen aerosols, bateries de liti, dissolvents o recipients a pressió que poden explotar i projectar fragments tallants o incandescents.",
+   "p": "18"
+  },
+  {
+   "id": "t26-g102",
+   "tema": 26,
+   "of": null,
+   "q": "Quin dels següents NO és un risc específic dels contenidors soterrats o semisoterrats citat al manual?",
+   "o": [
+    "La fallada mecànica de la plataforma",
+    "La formació de núvols criogènics a la bústia",
+    "La presència de circuits elèctrics actius",
+    "La combustió de l'oli hidràulic"
+   ],
+   "a": 1,
+   "e": "Als soterrats i semisoterrats el manual cita la fallada mecànica de la plataforma, circuits elèctrics actius, combustió de l'oli hidràulic i atrapament d'operaris quan es manipula el sistema.",
+   "p": "18"
+  },
+  {
+   "id": "t26-g103",
+   "tema": 26,
+   "of": null,
+   "q": "Davant d'indicadors d'explosió imminent de recipients interns en un contenidor, quina és la millor mesura segons el manual?",
+   "o": [
+    "Atacar immediatament amb raig directe a curta distància",
+    "Obrir la tapa del contenidor per alliberar la pressió acumulada a l'interior",
+    "Bolcar el contenidor per accedir al fons del contingut",
+    "Augmentar la distància de seguretat i esperar l'estabilització"
+   ],
+   "a": 3,
+   "e": "Davant de sorolls interns o fum dens i irregular, la millor mesura és augmentar la distància de seguretat i esperar l'estabilització abans d'atacar directament.",
+   "p": "19"
+  },
+  {
+   "id": "t26-g104",
+   "tema": 26,
+   "of": null,
+   "q": "En l'extinció d'incendis de contenidors, quan pot ser necessari disposar d'una línia d'aigua secundària?",
+   "o": [
+    "Sempre que el contenidor sigui de vidre o metàl·lic",
+    "Quan el contingut sigui només de la fracció orgànica",
+    "Quan hi ha risc de propagació a contenidors adjacents o vehicles",
+    "Quan s'ha d'abocar el contingut a la via pública"
+   ],
+   "a": 2,
+   "e": "Sempre cal pensar en la possible propagació a contenidors adjacents o vehicles; en aquests casos pot ser necessària una línia d'aigua secundària de protecció.",
+   "p": "19"
+  },
+  {
+   "id": "t26-g105",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quant de temps pot mantenir-se un incendi de pneumàtics?",
+   "o": [
+    "Hores o dies, perquè el foc penetra en profunditat",
+    "Uns pocs minuts, perquè la goma crema molt ràpid",
+    "Menys d'una hora si s'aplica aigua a alta pressió",
+    "Només mentre hi hagi flama visible a la superfície"
+   ],
+   "a": 0,
+   "e": "Els incendis de pneumàtics són perillosos i persistents: el foc penetra en profunditat i pot mantenir-se durant hores o dies.",
+   "p": "20"
+  },
+  {
+   "id": "t26-g106",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin agent es recomana, quan sigui possible, per sufocar les flames superficials en incendis de pneumàtics i reduir la producció de fum?",
+   "o": [
+    "Pols química polivalent ABC",
+    "Aigua a raig directe i alta pressió",
+    "Escuma d'alta expansió per inundació",
+    "Escuma de baixa o mitja expansió"
+   ],
+   "a": 3,
+   "e": "En pneumàtics es recomana, quan sigui possible, l'ús d'escuma de baixa o mitja expansió per sufocar les flames superficials i reduir el fum; també cal valorar retirar el material no cremat.",
+   "p": "21"
+  },
+  {
+   "id": "t26-g107",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, quin risc addicional genera el plàstic fos en un incendi de plàstics i gomes?",
+   "o": [
+    "Formació de núvols criogènics a nivell del terra",
+    "Degoteig en flames que pot encendre nous focus secundaris",
+    "Explosió del material per l'alta pressió interna",
+    "Generació de flames invisibles difícils de detectar"
+   ],
+   "a": 1,
+   "e": "La combustió de plàstics produeix fum molt dens i irritant, i el plàstic fos genera degoteig en flames amb risc d'encendre nous focus secundaris.",
+   "p": "21"
+  },
+  {
+   "id": "t26-g108",
+   "tema": 26,
+   "of": null,
+   "q": "Segons el manual, com es pot produir l'exposició al risc biològic en un incendi d'abocador?",
+   "o": [
+    "Per contacte, talls, punxades, mossegades, picades o inhalació d'aerosols",
+    "Només per contacte directe amb l'aigua d'extinció que hi ha estat aplicada",
+    "Exclusivament per la ingestió accidental de restes de matèria orgànica",
+    "Únicament per la inhalació dels fums tòxics de la combustió dels plàstics"
+   ],
+   "a": 0,
+   "e": "En abocadors l'exposició biològica es pot produir per contacte directe amb residus, talls o punxades, mossegades o picades, o per inhalació d'aerosols generats durant la remoció del material.",
+   "p": "21"
+  },
+  {
+   "id": "t26-g109",
+   "tema": 26,
+   "of": null,
+   "q": "En un incendi d'abocador, quan es recomana fer la remoció del material amb eines manuals en lloc de maquinària pesada?",
+   "o": [
+    "Quan el foc ha penetrat en profunditat",
+    "Quan hi ha risc d'enfonsament de la massa",
+    "Quan hi ha poca acumulació de material",
+    "Quan l'extinció completa és inviable"
+   ],
+   "a": 2,
+   "e": "La tècnica més efectiva és la remoció del material amb eines manuals si hi ha poca acumulació, o amb maquinària pesada, mentre s'aplica aigua a alta pressió als punts calents.",
+   "p": "22"
   }
  ]
 }

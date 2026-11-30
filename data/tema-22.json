@@ -602,6 +602,411 @@
    "a": 0,
    "e": "Les instal·lacions de suport al comandament es despleguen sobre el terreny a petició del cap d'intervenció.",
    "p": "12"
+  },
+  {
+   "id": "t22-g041",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, des de quin any té instaurat el SISCOM el cos de Bombers de l'Ajuntament de Barcelona?",
+   "o": [
+    "2010",
+    "2015",
+    "2016",
+    "2012"
+   ],
+   "a": 1,
+   "e": "El SISCOM es va instaurar als Bombers de la Generalitat a partir del 2010; el cos de Bombers de l'Ajuntament de Barcelona el té instaurat des del 2015.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g042",
+   "tema": 22,
+   "of": null,
+   "q": "D'acord amb la definició del MAN.COMD.001, l'estructura jeràrquica i comuna del SISCOM inclou:",
+   "o": [
+    "Personal, procediments, instal·lacions i equipaments",
+    "Només els comandaments de guàrdia i les sales de control",
+    "Únicament els vehicles i els equips de protecció individual",
+    "Els recursos propis de Bombers, excloent-ne les altres agències"
+   ],
+   "a": 0,
+   "e": "El SISCOM és el model organitzatiu dels recursos de resposta integrats en una estructura jeràrquica i comuna, que inclou el personal, els procediments, les instal·lacions i els equipaments.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g043",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, per què és útil gestionar també els incidents més senzills sota els principis i l'estructura del SISCOM?",
+   "o": [
+    "Permet prescindir del cap d'intervenció en els serveis de poca complexitat",
+    "És obligatori per poder activar l'àrea de finances i administració de l'ICS",
+    "Ajuda a mantenir les habilitats per desplegar-lo en grans emergències",
+    "Evita haver d'elaborar cap Pla d'Acció de la Intervenció en aquests serveis"
+   ],
+   "a": 2,
+   "e": "Gestionar els incidents més senzills sota el SISCOM ajuda a perfeccionar i mantenir les habilitats necessàries per desplegar el sistema en emergències a gran escala.",
+   "p": "4"
+  },
+  {
+   "id": "t22-g044",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, a més de la comunicació fiable entre unitats i comandaments, el sistema de comunicacions de la intervenció ha de garantir:",
+   "o": [
+    "L'ús exclusiu de sigles operatives perquè els missatges siguin tan breus com sigui possible",
+    "Que cada agència actuant utilitzi la seva pròpia xarxa sense compartir criteris d'ús",
+    "Que totes les comunicacions passin obligatòriament per la Sala Central abans d'arribar a les unitats",
+    "La interoperabilitat amb altres organismes que treballin sota el comandament del cap de la intervenció"
+   ],
+   "a": 3,
+   "e": "El sistema de comunicacions ha de garantir la comunicació fiable entre unitats i comandaments i la interoperabilitat amb altres organismes, cossos o agrupacions que treballin sota el comandament del cap de la intervenció.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g045",
+   "tema": 22,
+   "of": null,
+   "q": "Quin decret cita el MAN.COMD.001 com a norma que recull el principi de comandament únic?",
+   "o": [
+    "Decret 276/2016, de 19 de juliol",
+    "Decret 277/2016, de 19 de juliol",
+    "Decret 276/2015, de 19 de juliol",
+    "Decret 267/2016, de 19 de juny"
+   ],
+   "a": 0,
+   "e": "El principi de comandament únic està recollit al Decret 276/2016, de 19 de juliol, de les funcions de guàrdia i del sistema de comandament.",
+   "p": "5"
+  },
+  {
+   "id": "t22-g046",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quan cal fer un relleu del comandament, per què ha d'incloure el traspàs de tota la informació rellevant?",
+   "o": [
+    "Perquè és l'únic requisit perquè la intervenció passi a comandament unificat",
+    "Perquè el comandament sortint conserva l'autoritat fins al final de l'incident",
+    "Perquè, si no, el nou comandament no tindria prou elements per dirigir",
+    "Perquè així es pot ampliar el tram de control per sobre de cinc línies"
+   ],
+   "a": 2,
+   "e": "El relleu s'ha de fer correctament i incloure el traspàs de tota la informació rellevant; en cas contrari, el comandament no disposaria dels elements necessaris per dirigir la intervenció.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g047",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quin document defineix les pautes per fer el relleu del comandament específicament per als Bombers de la Generalitat?",
+   "o": [
+    "La MAN.COMD.003",
+    "La GUI.ORGO.001",
+    "La MAN.SUPT.001",
+    "La MAN.COMD.002"
+   ],
+   "a": 1,
+   "e": "La INT.COMD.000 estableix el relleu dels nivells de comandament en l'àmbit operatiu i la GUI.ORGO.001 en defineix les pautes per als Bombers de la Generalitat. El MAN.COMD.003 tracta el PAI, el MAN.COMD.002 les posicions i el MAN.SUPT.001 les instal·lacions.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g048",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, el comandament integrat permet a agències amb diferents autoritats i responsabilitats treballar juntes de manera eficaç:",
+   "o": [
+    "Transferint totes les responsabilitats legals de cada agència al cap d'intervenció",
+    "Sense afectar l'autoritat, la responsabilitat ni la rendició de comptes de cada agència",
+    "Amb un Pla d'Acció diferent per a cada agència i sense un lloc de comandament comú",
+    "Compartint l'autoritat i la presa de decisions estratègiques entre totes elles"
+   ],
+   "a": 1,
+   "e": "El comandament integrat permet treballar junts sense afectar l'autoritat, la responsabilitat o la rendició de comptes de cada agència, amb un Pla d'Acció compartit. Compartir l'autoritat és propi del comandament unificat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g049",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, en el comandament unificat les diferents agències:",
+   "o": [
+    "Queden totes sota l'autoritat exclusiva del cap d'intervenció de Bombers",
+    "Actuen cadascuna amb objectius propis sense cap estratègia compartida",
+    "Comparteixen l'autoritat i fixen estratègies i objectius comuns",
+    "Gestionen la resposta cadascuna des de la seva pròpia sala de control"
+   ],
+   "a": 2,
+   "e": "En el comandament unificat les agències comparteixen l'autoritat i treballen conjuntament per establir un conjunt comú d'estratègies i objectius.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g050",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quan s'estableix un comandament unificat s'envia un alt comandament al Centre de Comandament Unificat per garantir:",
+   "o": [
+    "El relleu immediat del cap d'intervenció de cada agència actuant",
+    "La reducció del tram de control a una sola línia de comunicació",
+    "L'activació de l'àrea de finances i administració prevista a l'ICS",
+    "La coordinació general i la petició unificada de mitjans estatals"
+   ],
+   "a": 3,
+   "e": "Amb comandament unificat s'envia un alt comandament al Centre de Comandament Unificat per garantir la coordinació general i la petició unificada de mitjans estatals.",
+   "p": "6"
+  },
+  {
+   "id": "t22-g051",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, el principi de la cadena de comandament, entre altres efectes:",
+   "o": [
+    "Impedeix que el personal es comuniqui directament per compartir informació",
+    "Permet que una unitat rebi ordres de diversos comandaments alhora",
+    "Elimina la necessitat d'elaborar un Pla d'Acció de la Intervenció",
+    "Evita la confusió en la comunicació d'ordres i d'informes de situació"
+   ],
+   "a": 3,
+   "e": "La cadena de comandament crea una línia ordenada d'autoritat i evita la confusió en la comunicació d'ordres i informes. No ha d'impedir la comunicació directa entre el personal.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g052",
+   "tema": 22,
+   "of": null,
+   "q": "D'acord amb el concepte «+1/-1» descrit al MAN.COMD.001, cada unitat:",
+   "o": [
+    "Ha de tenir un únic superior jeràrquic definit, a qui reporta",
+    "Pot reportar a un màxim de dos superiors de nivells diferents",
+    "Ha de controlar sempre entre tres i cinc unitats subordinades",
+    "Reporta directament al cap d'intervenció, sense nivells intermedis"
+   ],
+   "a": 0,
+   "e": "El concepte «+1/-1» implica que cada comandament controla el personal sota la seva directa supervisió i que cada unitat té un únic superior jeràrquic definit, a qui reporta.",
+   "p": "7"
+  },
+  {
+   "id": "t22-g053",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el principi de planificació per objectius del MAN.COMD.001, en situacions de baixa complexitat els comandaments:",
+   "o": [
+    "Han de delegar sempre l'autoritat a comandaments subordinats des de l'inici",
+    "Poden dirigir personalment les unitats i participar directament en tasques",
+    "No poden participar en missions perquè han de mantenir el tram de control",
+    "Han de desplegar totes les àrees funcionals amb un responsable per a cadascuna"
+   ],
+   "a": 1,
+   "e": "En situacions de baixa complexitat, els comandaments poden dirigir personalment les unitats i participar directament en missions o tasques; la delegació s'inicia quan ja no poden exercir un control immediat.",
+   "p": "8"
+  },
+  {
+   "id": "t22-g054",
+   "tema": 22,
+   "of": null,
+   "q": "Segons l'estructura modular i escalable del SISCOM, qui assumeix les funcions corresponents a les posicions que no s'han desplegat?",
+   "o": [
+    "El cap de l'àrea d'operacions",
+    "El cap de l'àrea de suport",
+    "El comandament de sector més proper",
+    "El cap d'intervenció"
+   ],
+   "a": 3,
+   "e": "Només es despleguen les posicions necessàries i el cap d'intervenció (CI) assumeix aquelles funcions que no s'han desplegat; també és qui determina l'estructura a desplegar.",
+   "p": "8"
+  },
+  {
+   "id": "t22-g055",
+   "tema": 22,
+   "of": null,
+   "q": "Quin dels següents factors NO apareix al MAN.COMD.001 entre els que influeixen sobre el tram de control assignat?",
+   "o": [
+    "El tipus d'incident i les característiques del risc",
+    "L'antiguitat del comandament dins el cos de Bombers",
+    "Els factors de seguretat i el perill associat",
+    "La distància a què estan desplegades les unitats"
+   ],
+   "a": 1,
+   "e": "Influeixen sobre el tram de control el tipus d'incident, les característiques del risc, els factors de seguretat i perill associat i la distància a què estan desplegades les unitats o sectors. L'antiguitat no s'esmenta.",
+   "p": "8"
+  },
+  {
+   "id": "t22-g056",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, en intervencions complexes, què ha de transmetre de forma clara i concisa el cap d'intervenció als comandaments del seu equip quan delega funcions?",
+   "o": [
+    "Únicament la ubicació del CCA i la freqüència de ràdio de treball",
+    "La relació nominal de tots els intervinents i les seves categories",
+    "La voluntat i les intencions, les tasques clau i l'estat final desitjat",
+    "Les ordres detallades de cada tasca que ha de fer cada equip"
+   ],
+   "a": 2,
+   "e": "El cap d'intervenció ha de ser capaç de transmetre la voluntat i les intencions, les tasques clau i l'estat final desitjat, generant una estructura de funcions i posicions per sota seu.",
+   "p": "9"
+  },
+  {
+   "id": "t22-g057",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, en quantes àrees principals s'organitzen les funcions primàries del SISCOM a Bombers de la Generalitat?",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "e": "Les funcions primàries s'han organitzat en quatre àrees principals; a l'ICS n'hi ha una cinquena, de finances i administració, que no s'ha implementat a Bombers.",
+   "p": "9"
+  },
+  {
+   "id": "t22-g058",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina àrea funcional estableix l'estratègia, els objectius tàctics i les prioritats, i té la responsabilitat general de la gestió de l'emergència?",
+   "o": [
+    "Operacions",
+    "Planificació",
+    "Comandament",
+    "Suport"
+   ],
+   "a": 2,
+   "e": "El Comandament estableix l'estratègia, els objectius tàctics i les prioritats i té la responsabilitat general. Operacions executa el PAI i Planificació el prepara.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g059",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, l'àrea funcional de Suport es desplega mitjançant:",
+   "o": [
+    "Els sectors i les zones de l'incident",
+    "Els equips i les maniobres d'operacions",
+    "Les sales de control i els parcs",
+    "Les especialitats i el suport logístic"
+   ],
+   "a": 3,
+   "e": "Suport assumeix l'anàlisi i el suport tècnic o logístic i es desplega mitjançant les especialitats i el suport logístic; engloba la planificació i la logística.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g060",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina àrea funcional manté les dades sobre la situació actual i prevista i l'estat dels recursos assignats a la intervenció?",
+   "o": [
+    "Planificació",
+    "Logística",
+    "Operacions",
+    "Comandament"
+   ],
+   "a": 0,
+   "e": "Planificació recopila, avalua i difon la informació operativa i manté les dades de la situació actual i prevista i l'estat dels recursos assignats.",
+   "p": "10"
+  },
+  {
+   "id": "t22-g061",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, les tasques que té assignades un equip són:",
+   "o": [
+    "El conjunt d'objectius estratègics fixats per a tota la intervenció",
+    "Les subdivisions geogràfiques o funcionals de l'incident",
+    "Les funcions d'anàlisi i suport tècnic al comandament",
+    "Les accions pràctiques, específiques i concretes per implementar les maniobres"
+   ],
+   "a": 3,
+   "e": "L'equip, entitat més bàsica (un binomi, un vehicle...), té assignades tasques: accions pràctiques, específiques i concretes per implementar les maniobres.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g062",
+   "tema": 22,
+   "of": null,
+   "q": "Com defineix el MAN.COMD.001 una maniobra?",
+   "o": [
+    "Conjunt coordinat d'accions tàctiques per assolir objectius tàctics",
+    "Una subdivisió de l'incident per gestionar àrees geogràfiques o funcions",
+    "L'entitat més bàsica de l'organització, formada per un sol recurs",
+    "L'organització més alta de les funcions principals de la intervenció"
+   ],
+   "a": 0,
+   "e": "Maniobra: conjunt coordinat d'accions tàctiques específiques dissenyades per aconseguir els objectius tàctics. La subdivisió és el sector, el recurs únic és l'equip i l'organització més alta de funcions són les àrees funcionals.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g063",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, un grup:",
+   "o": [
+    "És una subdivisió geogràfica de l'incident amb comunicacions pròpies",
+    "S'organitza entorn d'una maniobra i està format per diversos equips",
+    "Inclou diversos sectors dins una àrea funcional més àmplia",
+    "Correspon a un sol recurs, com un binomi o un vehicle"
+   ],
+   "a": 1,
+   "e": "El grup s'organitza entorn d'una maniobra i està format per diversos equips amb funcions o tasques específiques. La zona inclou diversos sectors i l'equip és un sol recurs.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g064",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quina característica té el sector?",
+   "o": [
+    "Té un comandament i pot tenir comunicacions específiques",
+    "S'organitza sempre entorn d'una única maniobra",
+    "Inclou diverses zones dins la mateixa àrea funcional",
+    "És l'entitat més alta de l'estructura del SISCOM"
+   ],
+   "a": 0,
+   "e": "El sector és una subdivisió de l'incident per gestionar àrees geogràfiques o funcions especialitzades; cada sector té un comandament i pot tenir comunicacions específiques. És la zona la que inclou diversos sectors.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g065",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, què són les àrees funcionals dins l'organització dels recursos de la intervenció?",
+   "o": [
+    "Les subdivisions geogràfiques de l'incident que tenen un comandament propi",
+    "Els grups d'equips que s'organitzen entorn d'una mateixa maniobra",
+    "L'organització més alta de les funcions principals",
+    "Les instal·lacions fixes i mòbils de suport al comandament"
+   ],
+   "a": 2,
+   "e": "Les àrees funcionals són l'organització més alta de les funcions principals (operacions, planificació i logística); per sobre només hi ha el Comandament de la Intervenció.",
+   "p": "11"
+  },
+  {
+   "id": "t22-g066",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, quin és un exemple d'instal·lació fixa del SISCOM?",
+   "o": [
+    "Les sales de control",
+    "Les àrees de treball",
+    "Les unitats de comandament",
+    "Els centres de comandament avançat"
+   ],
+   "a": 0,
+   "e": "Les instal·lacions fixes són sales de control, parcs de bombers...; les mòbils, unitats de comandament, àrees de treball...",
+   "p": "12"
+  },
+  {
+   "id": "t22-g067",
+   "tema": 22,
+   "of": null,
+   "q": "Segons el MAN.COMD.001, en quin document estan definides les instal·lacions de suport al comandament?",
+   "o": [
+    "MAN.COMD.002",
+    "MAN.COMD.003",
+    "MAN.SUPT.001",
+    "INT.COMD.000"
+   ],
+   "a": 2,
+   "e": "Les instal·lacions de suport al comandament estan definides al MAN.SUPT.001. El MAN.COMD.002 defineix posicions i estructura, el MAN.COMD.003 el PAI i la INT.COMD.000 el relleu.",
+   "p": "12"
   }
  ]
 }

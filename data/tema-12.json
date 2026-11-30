@@ -1970,6 +1970,756 @@
    "a": 3,
    "e": "Té una flama curta de color blau, típica de les cuines de gas.",
    "p": "47"
+  },
+  {
+   "id": "t12-g101",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quins són exemples d'instal·lacions fotovoltaiques aïllades amb acumulació?",
+   "o": [
+    "Enllumenat públic, semàfors i catenàries",
+    "Subestacions, centres de transformació i ADU",
+    "Habitatges aïllats, autocaravanes i vaixells",
+    "Obres, fires i esdeveniments temporals"
+   ],
+   "a": 2,
+   "e": "Les fotovoltaiques aïllades amb acumulació (panells i bateries + inversor) es troben en habitatges aïllats, autocaravanes i vaixells. Obres, fires i esdeveniments són l'exemple d'instal·lacions amb generadors sense acumulació.",
+   "p": "7"
+  },
+  {
+   "id": "t12-g102",
+   "tema": 12,
+   "of": null,
+   "q": "Com s'anomena la protecció per la qual l'inversor d'una instal·lació d'autoconsum sense acumulació (on-grid) s'atura quan hi ha un tall de la xarxa?",
+   "o": [
+    "Protecció d'autorearmament",
+    "Protecció anti-illa",
+    "Protecció diferencial",
+    "Protecció de sobretensions"
+   ],
+   "a": 1,
+   "e": "En cas de tall de la xarxa, l'inversor s'atura per protecció anti-illa, tot i que la part DC (plaques i cables fins a l'inversor) continua en tensió mentre hi hagi llum.",
+   "p": "8"
+  },
+  {
+   "id": "t12-g103",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, fins a quina tensió poden arribar les bateries d'alta tensió de les instal·lacions d'autoconsum amb acumulació en indústries?",
+   "o": [
+    "400 V AC",
+    "1.500 V DC",
+    "800 V DC",
+    "48 V DC"
+   ],
+   "a": 2,
+   "e": "Les bateries domèstiques solen ser de 48 V DC, però en indústries hi pot haver bateries d'alta tensió de fins a 800 V DC.",
+   "p": "8"
+  },
+  {
+   "id": "t12-g104",
+   "tema": 12,
+   "of": null,
+   "q": "En cas de fallada de la xarxa, què poden fer les instal·lacions d'autoconsum amb acumulació (híbrides)?",
+   "o": [
+    "Aturar-se completament per protecció anti-illa i descarregar les bateries a terra",
+    "Mantenir en funcionament les càrregues essencials i desconnectar les no essencials",
+    "Arrencar automàticament el grup electrogen fix i alimentar tota la instal·lació",
+    "Injectar tota l'energia de les bateries a la xarxa de distribució del barri afectat pel tall"
+   ],
+   "a": 1,
+   "e": "Les híbrides poden mantenir les càrregues essencials en funcionament, mentre que les no essencials es desconnecten per seguretat.",
+   "p": "8"
+  },
+  {
+   "id": "t12-g105",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, a quina tensió s'alimenten els tramvies (TRAM)?",
+   "o": [
+    "3.000 V DC",
+    "750 V DC",
+    "1.500 V DC",
+    "25.000 V AC"
+   ],
+   "a": 1,
+   "e": "TRAM: 750 V DC; metro i FGC: 1.500 V DC; ADIF convencional: 3.000 V DC; alta velocitat: 25.000 V AC.",
+   "p": "9"
+  },
+  {
+   "id": "t12-g106",
+   "tema": 12,
+   "of": null,
+   "q": "Quin sistema d'alimentació utilitza el Tren Groc de la Catalunya Nord, segons el manual?",
+   "o": [
+    "Una catenària a 25.000 V en corrent altern",
+    "Un tercer carril col·locat al costat de la via",
+    "Una catenària alimentada amb un feeder paral·lel",
+    "Bateries que es recarreguen a cada estació"
+   ],
+   "a": 1,
+   "e": "El Tren Groc és un exemple de ferrocarril electrificat sense catenària: rep l'electricitat per un tercer carril addicional, separat dels rails ordinaris.",
+   "p": "9"
+  },
+  {
+   "id": "t12-g107",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, com es classifiquen les centrals hidràuliques i les eòliques?",
+   "o": [
+    "Centrals amb màquines rotatives no tèrmiques",
+    "Centrals amb màquines no rotatives",
+    "Centrals tèrmiques convencionals de turbina de vapor",
+    "Centrals de cogeneració industrial"
+   ],
+   "a": 0,
+   "e": "Les hidràuliques i eòliques fan girar un alternador (rotatives) aprofitant directament l'energia mecànica, sense calor: són no tèrmiques.",
+   "p": "10"
+  },
+  {
+   "id": "t12-g108",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què és una central de cogeneració?",
+   "o": [
+    "Turbines de gas que aprofiten la calor per a processos industrials i aboquen els excedents a la xarxa",
+    "Una central que pot generar electricitat o bombar aigua entre dos embassaments",
+    "Una turbina de gas i una de vapor que aprofiten conjuntament la calor residual per millorar-ne l'eficiència",
+    "Una central que funciona de manera contínua per cobrir la demanda mínima del sistema"
+   ],
+   "a": 0,
+   "e": "La cogeneració són principalment turbines de gas que aprofiten la calor per a processos industrials; l'electricitat es consumeix a la planta i els excedents van a la xarxa. Gas + vapor és el cicle combinat.",
+   "p": "10"
+  },
+  {
+   "id": "t12-g109",
+   "tema": 12,
+   "of": null,
+   "q": "A la sortida de les centrals de generació, els transformadors eleven la tensió:",
+   "o": [
+    "D'unes centenars de kV a milers de kV",
+    "De 230 V a 400 V per a la xarxa local",
+    "De 400 kV a 25 kV per a la distribució",
+    "D'unes desenes de kV a centenars de kV"
+   ],
+   "a": 3,
+   "e": "Els transformadors de sortida eleven el voltatge dels generadors (unes desenes de kV) al de la línia de transport (centenars de kV) per minimitzar pèrdues.",
+   "p": "11"
+  },
+  {
+   "id": "t12-g110",
+   "tema": 12,
+   "of": null,
+   "q": "Quines centrals actuen com a centrals de regulació, que ajusten la potència a les variacions previstes de la demanda?",
+   "o": [
+    "Les nuclears, molt estables i poc flexibles",
+    "Només les de motors de combustió interna",
+    "Les fotovoltaiques i les eòliques",
+    "Les hidràuliques i les de cicle combinat"
+   ],
+   "a": 3,
+   "e": "Centrals de regulació: hidràuliques i cicle combinat. Les nuclears són de fons, i algunes hidràuliques i els motors de combustió interna fan de punta.",
+   "p": "11"
+  },
+  {
+   "id": "t12-g111",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quina és la situació dels grans sistemes de bateries (BESS) a Catalunya?",
+   "o": [
+    "Encara no n'hi ha, però hi ha projectes previstos",
+    "Només n'hi ha associats a les centrals nuclears de fons",
+    "N'hi ha diversos en funcionament des de fa anys",
+    "Estan prohibits per la normativa del REBT"
+   ],
+   "a": 0,
+   "e": "A Austràlia o els EUA ja funcionen grans BESS; a Catalunya encara no n'hi ha, però hi ha projectes previstos que poden suposar nous reptes per als serveis d'emergència.",
+   "p": "11"
+  },
+  {
+   "id": "t12-g112",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, amb quins països es fan les interconnexions de la xarxa de transport elèctric?",
+   "o": [
+    "Portugal, Marroc i Algèria",
+    "França, Andorra i Itàlia",
+    "Només França i Portugal",
+    "França, Portugal i Marroc"
+   ],
+   "a": 3,
+   "e": "La xarxa de transport (operada per REE) fa les interconnexions amb els països veïns: França, Portugal i Marroc.",
+   "p": "12"
+  },
+  {
+   "id": "t12-g113",
+   "tema": 12,
+   "of": null,
+   "q": "Per què les línies de distribució de mitja tensió normalment no porten cables de guarda?",
+   "o": [
+    "Perquè el REBT prohibeix connectar a terra les torres metàl·liques de les línies de distribució",
+    "Perquè ja porten el conductor neutre, que fa la mateixa funció de protecció",
+    "Per raons econòmiques: hi ha molts més km i una descàrrega hi tindria menys afectació",
+    "Perquè la mitja tensió es distribueix en corrent continu i no l'afecten els llamps"
+   ],
+   "a": 2,
+   "e": "Val la pena protegir les línies de transport perquè una descàrrega hi té conseqüències molt greus; en distribució l'afectació és menor i hi ha molts més km a protegir.",
+   "p": "14"
+  },
+  {
+   "id": "t12-g114",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, per què es connecta a terra el neutre al centre de transformació?",
+   "o": [
+    "Per poder distribuir la baixa tensió amb només tres cables de fase, sense cap neutre a la línia",
+    "Per protegir el transformador de les descàrregues atmosfèriques directes",
+    "Per garantir una referència de les tensions i que funcionin els aparells de detecció de fuites",
+    "Per evitar que el terra pugui fer de camí de retorn del corrent cap al transformador"
+   ],
+   "a": 2,
+   "e": "El neutre es connecta a terra al CT per tenir una referència de tensions i perquè funcionin els detectors de fuites; la conseqüència és que el terra SÍ que esdevé camí de retorn.",
+   "p": "15-16"
+  },
+  {
+   "id": "t12-g115",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, com han de ser els cables de les instal·lacions aèries de baixa tensió?",
+   "o": [
+    "Nus i amb cables de guarda a la part superior dels pals, com en alta tensió",
+    "Nus, ja que l'aire fa d'aïllant i el REBT prohibeix els cables aïllats a la intempèrie",
+    "Aïllats només en monofàsica; en trifàsica han de ser sempre nus i sense neutre",
+    "Aïllats, tot i que la normativa permet cables nus en aplicacions especials justificades"
+   ],
+   "a": 3,
+   "e": "En les instal·lacions aèries de BT s'han d'utilitzar cables aïllats; la normativa permet nus en casos especials justificats, i encara se'n troben en instal·lacions antigues (guitarra).",
+   "p": "16"
+  },
+  {
+   "id": "t12-g116",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què conté la caixa general de protecció (CGP)?",
+   "o": [
+    "Els fusibles que protegeixen la línia general d'alimentació",
+    "L'interruptor general de maniobra de la centralització de comptadors",
+    "L'interruptor general automàtic (IGA) de cada usuari",
+    "Els comptadors i el diferencial general de l'edifici"
+   ],
+   "a": 0,
+   "e": "La CGP conté els fusibles que protegeixen la LGA i assenyala l'inici de la instal·lació propietat dels usuaris.",
+   "p": "18"
+  },
+  {
+   "id": "t12-g117",
+   "tema": 12,
+   "of": null,
+   "q": "On se situa l'interruptor general de maniobra (IGM) de la centralització de comptadors?",
+   "o": [
+    "Entre la línia general d'alimentació i l'embarrat general",
+    "Entre la caixa general de protecció i la línia general",
+    "Al quadre general de comandament i protecció de cada usuari",
+    "Entre cada comptador i la seva derivació individual"
+   ],
+   "a": 0,
+   "e": "L'IGM és una unitat funcional de la centralització que permet deixar-la fora de servei, i se situa entre la LGA i l'embarrat general.",
+   "p": "18"
+  },
+  {
+   "id": "t12-g118",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, les instal·lacions d'enllumenat públic i semàfors:",
+   "o": [
+    "Formen part de la xarxa de distribució i les opera directament l'empresa distribuïdora de la zona",
+    "Són instal·lacions receptores connectades a la BT i gestionades per ajuntaments o altres administracions",
+    "Es connecten directament a la mitja tensió sense comptador ni quadre elèctric propi",
+    "Són instal·lacions aïllades alimentades amb grups electrògens sense acumulació"
+   ],
+   "a": 1,
+   "e": "L'enllumenat públic i els semàfors són instal·lacions receptores, amb comptadors, quadres i dispositius propis, connectades a BT i gestionades per ajuntaments o altres administracions.",
+   "p": "19"
+  },
+  {
+   "id": "t12-g119",
+   "tema": 12,
+   "of": null,
+   "q": "Què és el poder de tall d'un fusible?",
+   "o": [
+    "El corrent màxim que pot interrompre de manera segura",
+    "La tensió màxima que suporta el portafusibles",
+    "El temps que triga el fil a fondre's davant d'un curtcircuit",
+    "El corrent nominal a partir del qual el fil es fon"
+   ],
+   "a": 0,
+   "e": "Les dades d'un fusible són tensió i corrent nominals, poder de tall (corrent màxim que pot interrompre amb seguretat), tipus d'ús i si és per a AC o DC.",
+   "p": "21"
+  },
+  {
+   "id": "t12-g120",
+   "tema": 12,
+   "of": null,
+   "q": "Quin element permet als magnetotèrmics obrir circuits sota càrrega amb seguretat?",
+   "o": [
+    "La cambra d'extinció d'arc",
+    "El bimetàl·lic tèrmic intern",
+    "El visor de l'estat del fusible",
+    "El botó de prova (Test/T)"
+   ],
+   "a": 0,
+   "e": "Els magnetotèrmics inclouen una cambra d'extinció d'arc, que els permet obrir circuits sota càrrega amb seguretat.",
+   "p": "22"
+  },
+  {
+   "id": "t12-g121",
+   "tema": 12,
+   "of": null,
+   "q": "En un magnetotèrmic, què indica la corba d'actuació?",
+   "o": [
+    "La rapidesa de la desconnexió magnètica",
+    "El corrent màxim que pot tallar amb seguretat",
+    "La tensió màxima a què pot treballar",
+    "El nombre de pols que protegeix l'aparell"
+   ],
+   "a": 0,
+   "e": "Dades del magnetotèrmic: tensió màxima, corrent nominal, poder de tall, corba d'actuació (rapidesa de la desconnexió magnètica) i nombre de pols.",
+   "p": "22"
+  },
+  {
+   "id": "t12-g122",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quina afirmació sobre la xarxa de distribució elèctrica és correcta?",
+   "o": [
+    "Utilitza diferencials de 30 mA a cada CT",
+    "Utilitza diferencials d'autorearmament",
+    "No utilitza diferencials",
+    "Utilitza diferencials de 300 mA"
+   ],
+   "a": 2,
+   "e": "El diferencial només protegeix el que hi ha aigües avall, i el manual remarca que la xarxa de distribució no utilitza diferencials.",
+   "p": "23"
+  },
+  {
+   "id": "t12-g123",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, en quins casos s'utilitzen diferencials de 10 mA?",
+   "o": [
+    "En indústries i enllumenat públic",
+    "Obligatòriament en tots els habitatges",
+    "A la xarxa de distribució de baixa tensió dels municipis",
+    "En ambients especialment humits o de risc alt"
+   ],
+   "a": 3,
+   "e": "10 mA: ambients especialment humits o de risc alt; 30 mA: obligatori a habitatges; 100 o 300 mA: indústries i enllumenat públic.",
+   "p": "23"
+  },
+  {
+   "id": "t12-g124",
+   "tema": 12,
+   "of": null,
+   "q": "En un aparell que combina diferencial i magnetotèrmic, què protegeix cadascuna de les parts?",
+   "o": [
+    "Totes dues parts protegeixen les persones davant de contactes directes",
+    "El magnetotèrmic protegeix la instal·lació i el diferencial les persones",
+    "El diferencial protegeix la instal·lació i el magnetotèrmic les persones",
+    "Totes dues parts protegeixen només contra les sobretensions transitòries"
+   ],
+   "a": 1,
+   "e": "El magnetotèrmic protegeix la instal·lació (sobrecàrregues i curtcircuits) i el diferencial les persones (fuites a terra); segons quin dispari s'identifica l'origen de la fallada.",
+   "p": "24"
+  },
+  {
+   "id": "t12-g125",
+   "tema": 12,
+   "of": null,
+   "q": "Si hi ha un defecte d'aïllament i la carcassa de l'aparell està ben connectada a terra, segons el manual:",
+   "o": [
+    "Només el magnetotèrmic pot desconnectar el circuit, perquè no hi ha fuita a terra",
+    "El corrent de defecte és molt petit i la carcassa queda en tensió de manera indefinida",
+    "El diferencial no dispara fins que una persona toca la carcassa i fa de camí a terra",
+    "El diferencial dispara abans que algú toqui la carcassa i no hi ha risc per a les persones"
+   ],
+   "a": 3,
+   "e": "Amb bona connexió a terra, el corrent de defecte va de seguida a terra, el diferencial detecta la fuita i dispara abans que ningú toqui la carcassa.",
+   "p": "24"
+  },
+  {
+   "id": "t12-g126",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què provoca les sobretensions transitòries?",
+   "o": [
+    "Les fuites de corrent a terra per un defecte d'aïllament",
+    "Llamps o maniobres a la xarxa, amb pics molt elevats i molt breus",
+    "Les sobrecàrregues per connectar massa aparells en un circuit",
+    "Problemes de la xarxa que mantenen la tensió alta de manera sostinguda"
+   ],
+   "a": 1,
+   "e": "Les transitòries són pics molt elevats i molt breus (mil·lisegons) causats per llamps o maniobres a la xarxa. Els increments sostinguts són sobretensions permanents.",
+   "p": "25"
+  },
+  {
+   "id": "t12-g127",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, els dispositius contra sobretensions transitòries d'una instal·lació fotovoltaica protegeixen davant d'un impacte directe de llamp?",
+   "o": [
+    "Només si l'inversor té protecció anti-illa activada",
+    "No; en aquests casos cal instal·lar parallamps específics",
+    "Sí, perquè deriven tota l'energia del llamp cap a terra",
+    "Sí, sempre que estiguin instal·lats a l'entrada del quadre, al costat de l'IGA"
+   ],
+   "a": 1,
+   "e": "Les proteccions DC als cables de les plaques protegeixen l'inversor dels pics induïts pels llamps, però no d'un impacte directe: calen parallamps específics, més complexos i costosos.",
+   "p": "25"
+  },
+  {
+   "id": "t12-g128",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quina és la nostra prioritat en fer servir els aparells de mesura en un servei?",
+   "o": [
+    "Mesurar la intensitat de cada circuit per localitzar l'aparell que ha fallat",
+    "Comprovar la resistència de la presa de terra abans de rearmar el diferencial",
+    "Detectar la presència de tensió per protegir-nos i verificar-ne l'absència per actuar",
+    "Fer una mesura acurada del valor de la tensió per informar la companyia elèctrica"
+   ],
+   "a": 2,
+   "e": "La prioritat no és fer una mesura acurada, sinó detectar la presència de tensió per protegir-nos i verificar-ne l'absència per actuar.",
+   "p": "26"
+  },
+  {
+   "id": "t12-g129",
+   "tema": 12,
+   "of": null,
+   "q": "A més de la tensió alterna, què poden detectar habitualment els discriminadors de tensió?",
+   "o": [
+    "Només camps elèctrics a distància, sense contacte",
+    "La resistència de terra i la freqüència de la xarxa",
+    "La intensitat que circula per un cable sense necessitat de tocar-lo",
+    "Corrent continu (amb indicació de polaritat) i continuïtat"
+   ],
+   "a": 3,
+   "e": "Els discriminadors habitualment també detecten corrent continu, amb indicació de polaritat, i continuïtat. Mesurar intensitat sense tocar és propi de la pinça amperimètrica.",
+   "p": "27"
+  },
+  {
+   "id": "t12-g130",
+   "tema": 12,
+   "of": null,
+   "q": "Segons la primera regla d'or (desconnectar la font d'alimentació), a quines instal·lacions cal parar especial atenció?",
+   "o": [
+    "A les monofàsiques, perquè el neutre no es pot desconnectar mai amb seguretat",
+    "A les que tenen diferencials de 30 mA, perquè poden disparar durant la desconnexió",
+    "A les que tenen elements que poden emmagatzemar energia, com bateries o condensadors",
+    "A les que tenen comptador digital, perquè limiten la potència contractada"
+   ],
+   "a": 2,
+   "e": "Cal desconnectar totes les fonts d'alimentació i tenir especial atenció a les instal·lacions amb elements que emmagatzemen energia, com bateries o condensadors.",
+   "p": "29"
+  },
+  {
+   "id": "t12-g131",
+   "tema": 12,
+   "of": null,
+   "q": "Segons les 5 regles d'or, per què cal posar la instal·lació a terra i en curtcircuit?",
+   "o": [
+    "Perquè la instal·lació quedi bloquejada amb cadenats i senyalitzada contra qualsevol reconnexió manual",
+    "Perquè es descarreguin les bateries i els condensadors abans de desconnectar-les",
+    "Perquè l'aparell de mesura pugui verificar l'absència de tensió en fases i neutre",
+    "Perquè, si hi ha una realimentació accidental, la descàrrega vagi a terra i saltin les proteccions"
+   ],
+   "a": 3,
+   "e": "La quarta regla busca que, en cas de realimentació accidental, la descàrrega es produeixi a terra, no arribi al personal i saltin les proteccions.",
+   "p": "29"
+  },
+  {
+   "id": "t12-g132",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què hem de fer si la tensió de la instal·lació és superior a la capacitat dielèctrica dels nostres equips?",
+   "o": [
+    "Actuar amb doble guant dielèctric",
+    "Actuar dret sobre l'estora aïllant",
+    "Abstenir-nos d'actuar",
+    "Actuar amb la perxa pel ganxo"
+   ],
+   "a": 2,
+   "e": "Cada eina i equip aïlla fins a un voltatge màxim; si la tensió és superior, ens hem d'abstenir d'actuar: la seguretat no és negociable.",
+   "p": "30"
+  },
+  {
+   "id": "t12-g133",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què cal fer amb els guants dielèctrics abans d'utilitzar-los?",
+   "o": [
+    "Verificar visualment que no tenen esquerdes, talls, deformacions ni deteriorament",
+    "Posar-los a sobre dels guants d'intervenció de cuir per sumar-ne la protecció",
+    "Comprovar-ne l'aïllament amb el tornavís buscapols en un endoll de 230 V",
+    "Mullar-los lleugerament perquè s'adaptin millor a les mans i n'augmenti l'aïllament"
+   ],
+   "a": 0,
+   "e": "Abans de fer-los servir s'han de verificar visualment (esquerdes, talls, deformacions, deteriorament) i s'han de revisar periòdicament. La classe ha de ser l'adequada per al voltatge.",
+   "p": "31"
+  },
+  {
+   "id": "t12-g134",
+   "tema": 12,
+   "of": null,
+   "q": "On va situat el filtre de la instal·lació general d'aigua?",
+   "o": [
+    "Abans del collet de presa, a la canonada de distribució",
+    "Davant de cada comptador divisionari, abans de la vàlvula de retenció",
+    "A la part superior dels ascendents, amb la purga",
+    "Després de la clau general, preferentment dins l'armari del comptador"
+   ],
+   "a": 3,
+   "e": "El filtre reté impureses que podrien provocar corrosió i va situat després de la clau general, preferentment dins l'armari del comptador.",
+   "p": "34"
+  },
+  {
+   "id": "t12-g135",
+   "tema": 12,
+   "of": null,
+   "q": "Quina funció té la clau de sortida de l'armari del comptador general d'aigua?",
+   "o": [
+    "Permet tallar el subministrament a l'edifici i facilita muntar i desmuntar el comptador",
+    "Evita que l'aigua de l'edifici retorni cap a la xarxa pública de distribució",
+    "Permet buidar els muntants per la part inferior durant les tasques de manteniment",
+    "Permet fer proves de pressió i de cabal sense haver de desmuntar el comptador"
+   ],
+   "a": 0,
+   "e": "La clau de sortida permet tallar el subministrament a l'edifici i facilita el muntatge i desmuntatge del comptador. Evitar retorns és funció de la vàlvula de retenció.",
+   "p": "34"
+  },
+  {
+   "id": "t12-g136",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, si els tubs d'alimentació d'aigua van encastats:",
+   "o": [
+    "Han de tenir una vàlvula de retenció a cada canvi de direcció",
+    "Han de ser de polietilè i anar embeinats dins un tub d'acer",
+    "Han d'incloure registres d'inspecció als extrems i als canvis de direcció",
+    "Han de passar per l'interior dels habitatges i mai per les zones comunitàries"
+   ],
+   "a": 2,
+   "e": "Els tubs d'alimentació han d'anar per zones comunitàries i, si són encastats, han d'incloure registres d'inspecció als extrems i als canvis de direcció.",
+   "p": "35"
+  },
+  {
+   "id": "t12-g137",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, a la instal·lació particular d'aigua de cada habitatge:",
+   "o": [
+    "Només el comptador divisionari ha de tenir clau de tall",
+    "L'aigua freda i la calenta comparteixen una sola clau",
+    "Tots els aparells han de tenir una clau de tall individual",
+    "Els escalfadors i les calderes no poden tenir una clau de tall pròpia"
+   ],
+   "a": 2,
+   "e": "La instal·lació particular inclou la clau de pas interior, derivacions d'aigua freda i calenta amb claus pròpies, i tots els aparells han de disposar d'una clau de tall individual.",
+   "p": "36"
+  },
+  {
+   "id": "t12-g138",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quina condició s'ha de complir entre dos pous de registre consecutius d'una claveguera?",
+   "o": [
+    "L'alineació ha de ser recta, tant en planta com en alçat",
+    "Hi ha d'haver sempre un sobreeixidor cap a un curs natural",
+    "Han d'estar separats exactament 250 m l'un de l'altre",
+    "Hi ha d'haver almenys una corba per reduir la velocitat"
+   ],
+   "a": 0,
+   "e": "Per facilitar la neteja s'eviten les corbes: entre cada dos pous l'alineació ha de ser recta en planta i alçat, i cal un pou de registre als canvis de pendent.",
+   "p": "37"
+  },
+  {
+   "id": "t12-g139",
+   "tema": 12,
+   "of": null,
+   "q": "En el clavegueram, què són les càmeres de neteja?",
+   "o": [
+    "Conductes que eviten l'acumulació de gasos als col·lectors mitjançant corrents d'aire",
+    "Elements que recullen l'aigua de calçades i voreres i la condueixen fins a les clavegueres",
+    "Trams intercalats en pendents pronunciats per controlar la velocitat de l'aigua",
+    "Dipòsits que acumulen petites aportacions d'aigua i les alliberen de cop per netejar les canonades"
+   ],
+   "a": 3,
+   "e": "Les càmeres de neteja acumulen petites aportacions d'aigua i les alliberen de forma sobtada; el buidatge ràpid facilita la neteja. Els altres són embornals, ràpids i ventilació.",
+   "p": "37"
+  },
+  {
+   "id": "t12-g140",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què és l'escomesa de sanejament d'un edifici?",
+   "o": [
+    "La connexió amb la xarxa d'aigua potable, formada pel collet de presa i la clau exterior",
+    "La fossa sèptica on s'aboquen les aigües residuals quan no hi ha clavegueram",
+    "El conducte vertical que recull les aigües pluvials de les cobertes i terrasses",
+    "El ramal que connecta l'edifici amb la claveguera municipal, del pou de registre al col·lector general"
+   ],
+   "a": 3,
+   "e": "L'escomesa de sanejament és el ramal principal que connecta l'edifici amb la claveguera municipal, des del pou de registre fins al col·lector general.",
+   "p": "38"
+  },
+  {
+   "id": "t12-g141",
+   "tema": 12,
+   "of": null,
+   "q": "En els col·lectors de sanejament soterrats, cada quants metres s'han de preveure registres per a la inspecció i el manteniment?",
+   "o": [
+    "50 m",
+    "250 m",
+    "2 m",
+    "15 m"
+   ],
+   "a": 3,
+   "e": "La connexió dels baixants es fa amb una arqueta de peu de baixant no sifònica i cal preveure registres cada 15 metres.",
+   "p": "39"
+  },
+  {
+   "id": "t12-g142",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quins són els elements principals de la instal·lació domèstica de gas butà?",
+   "o": [
+    "El comptador, la clau d'escomesa i el regulador",
+    "La bombona, el regulador de pressió i el tub flexible",
+    "La bombona, el comptador de gas i el conducte d'evacuació",
+    "La clau d'edifici, la clau d'usuari i el muntant"
+   ],
+   "a": 1,
+   "e": "Els elements principals de la instal·lació de butà són la bombona (UD-125), el regulador de pressió i el tub flexible homologat.",
+   "p": "40"
+  },
+  {
+   "id": "t12-g143",
+   "tema": 12,
+   "of": null,
+   "q": "Com s'anomena el gas obtingut a partir de la descomposició anaeròbia de matèria orgànica en plantes de tractament de residus?",
+   "o": [
+    "Gas de regasificació",
+    "Biogàs",
+    "Gas natural liquat",
+    "Gas propà"
+   ],
+   "a": 1,
+   "e": "El gas també es pot obtenir per descomposició anaeròbia de matèria orgànica en plantes de tractament de residus; en aquest cas s'anomena biogàs.",
+   "p": "41"
+  },
+  {
+   "id": "t12-g144",
+   "tema": 12,
+   "of": null,
+   "q": "A quines pressions transporta el gas la xarxa bàsica (gasoductes de transport primari)?",
+   "o": [
+    "Fins a 4 bar",
+    "Fins a 16 bar",
+    "Superiors a 60 bar",
+    "Entre 16 i 60 bar, com a màxim"
+   ],
+   "a": 2,
+   "e": "Xarxa bàsica: més de 60 bar; transport secundari: 16-60 bar; distribució: fins a 16 bar en trams principals.",
+   "p": "42"
+  },
+  {
+   "id": "t12-g145",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, què caracteritza una xarxa de distribució de gas mallada?",
+   "o": [
+    "El gas pot arribar per més d'un itinerari, cosa que millora la continuïtat del servei",
+    "El subministrament arriba per un únic camí des de l'estació de regulació i mesura",
+    "Només s'utilitza per a GLP i no per a gas natural canalitzat fins als habitatges",
+    "Opera sempre a pressions superiors a 60 bar per evitar talls de subministrament"
+   ],
+   "a": 0,
+   "e": "Les xarxes de distribució poden ser ramificades (un únic camí) o mallades (més d'un itinerari, millorant la continuïtat i reduint talls).",
+   "p": "42"
+  },
+  {
+   "id": "t12-g146",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quin és el material més habitual en les instal·lacions interiors domèstiques de gas?",
+   "o": [
+    "L'acer galvanitzat",
+    "El coure",
+    "El PVC gris",
+    "El polietilè"
+   ],
+   "a": 1,
+   "e": "El coure és el més habitual a l'interior dels habitatges. El polietilè, com a criteri general, no s'instal·la en trams interiors, i l'acer galvanitzat està en desús.",
+   "p": "43"
+  },
+  {
+   "id": "t12-g147",
+   "tema": 12,
+   "of": null,
+   "q": "Quan s'instal·la una clau de muntant col·lectiu en una instal·lació de gas?",
+   "o": [
+    "Sempre, a l'entrada de cada habitatge",
+    "Quan hi ha més d'un muntant col·lectiu",
+    "Quan l'edifici té una sola escala",
+    "Només quan l'edifici no té clau d'escomesa"
+   ],
+   "a": 1,
+   "e": "La clau de muntant col·lectiu talla el gas als usuaris d'un mateix muntant o sector, s'instal·la quan hi ha més d'un muntant col·lectiu i ha de ser accessible de grau 2 o 3.",
+   "p": "44"
+  },
+  {
+   "id": "t12-g148",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, on se situa la clau de comptador de gas?",
+   "o": [
+    "A la part superior del muntant col·lectiu, dins d'un armari amb pany normalitzat",
+    "Immediatament a l'entrada del comptador, i pot coincidir amb la clau d'usuari",
+    "Al límit de la propietat, accessible des de la via pública per als serveis d'emergència",
+    "Al costat de cada aparell, i no s'ha de confondre amb la vàlvula de l'aparell"
+   ],
+   "a": 1,
+   "e": "La clau de comptador està immediatament a l'entrada del comptador (o del regulador si es connecta directament al comptador) i en algunes instal·lacions coincideix amb la clau d'usuari.",
+   "p": "45"
+  },
+  {
+   "id": "t12-g149",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quins requisits ha de complir la clau de pas pròpia de cada regulador de gas?",
+   "o": [
+    "Coincidir sempre amb la clau d'escomesa per poder tallar tot l'edifici alhora",
+    "Estar just després del regulador, en un recinte diferent i amb accessibilitat de grau 3",
+    "Estar just abans del regulador, al mateix recinte, accessible amb grau 1 o 2",
+    "Estar a la façana de l'edifici, accessible només per a la companyia subministradora"
+   ],
+   "a": 2,
+   "e": "Cada regulador ha de tenir una clau de pas pròpia situada just abans del dispositiu, en el mateix recinte, accessible amb grau 1 o 2 per a l'usuari i la companyia.",
+   "p": "46"
+  },
+  {
+   "id": "t12-g150",
+   "tema": 12,
+   "of": null,
+   "q": "Segons el manual, quina és la funció del cremador d'un aparell gasodomèstic?",
+   "o": [
+    "Evacuar a l'exterior els productes de la combustió de l'aparell",
+    "Tallar automàticament el gas si es desprèn el tub flexible",
+    "Reduir la pressió del gas fins a la pressió de servei adequada per a l'aparell",
+    "Barrejar el gas amb l'aire (comburent) per garantir una combustió correcta"
+   ],
+   "a": 3,
+   "e": "L'element distintiu dels gasodomèstics és el cremador, que barreja el gas amb l'aire (comburent). Reduir pressió és funció del regulador i evacuar fums, dels conductes d'evacuació.",
+   "p": "47"
   }
  ]
 }

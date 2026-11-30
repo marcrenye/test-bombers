@@ -1658,6 +1658,756 @@
    "a": 1,
    "e": "Les escales especialment protegides reuneixen les condicions de les protegides i disposen d'un vestíbul d'independència en cada accés des de les plantes.",
    "p": "40"
+  },
+  {
+   "id": "t23-g055",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quina és la finalitat de la seguretat en cas d'incendi?",
+   "o": [
+    "Reduir a límits acceptables el risc que els usuaris pateixin danys per causa d'incendi",
+    "Evitar totes les causes que puguin originar un incendi en qualsevol tipus d'edifici",
+    "Garantir que cap incendi pugui superar el sector d'incendi on s'ha originat inicialment",
+    "Assegurar que l'estructura no col·lapsi mai, sigui quina sigui la durada de l'incendi"
+   ],
+   "a": 0,
+   "e": "La seguretat en cas d'incendi busca reduir, a límits acceptables, el risc que els usuaris pateixin danys per incendi. Evitar les causes que poden originar un incendi és la finalitat de la prevenció, no de la seguretat.",
+   "p": "4"
+  },
+  {
+   "id": "t23-g056",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quin aspecte innovador incorpora la Llei 3/2010, a més de determinar el procés de sol·licitud de llicència?",
+   "o": [
+    "L'obligació que els bombers revisin cada any tots els edificis d'habitatges existents",
+    "Un règim sancionador específic per als incompliments de la normativa contra incendis",
+    "La derogació del Codi tècnic de l'edificació a tot el territori de Catalunya",
+    "La creació del Catàleg d'elements de risc com a registre públic d'establiments"
+   ],
+   "a": 1,
+   "e": "La Llei 3/2010 crea un règim sancionador específic que permet corregir els incompliments detectats mitjançant la funció inspectora de la Generalitat. Les altres opcions no les atribueix el manual a aquesta llei.",
+   "p": "5"
+  },
+  {
+   "id": "t23-g057",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quines normes va derogar el Codi tècnic de l'edificació (CTE)?",
+   "o": [
+    "El Reglament d'instal·lacions de protecció contra incendis aprovat pel RD 513/2017",
+    "El Reglament de seguretat contra incendis en establiments industrials (RD 164/2025)",
+    "Les Normes bàsiques de l'edificació - Condicions de protecció contra incendis (NBE-CPI)",
+    "La Llei 3/2010 de prevenció i seguretat en matèria d'incendis en establiments i edificis"
+   ],
+   "a": 2,
+   "e": "El CTE (RD 314/2006) va derogar les anteriors NBE-CPI. El RIPCI i el RSCIEI són reglaments vigents que el manual cita com a normativa aplicable.",
+   "p": "6"
+  },
+  {
+   "id": "t23-g058",
+   "tema": 23,
+   "of": null,
+   "q": "Quan va entrar en vigor el RD 164/2025, que aprova el RSCIEI vigent, segons el MAN.SP.000?",
+   "o": [
+    "El 7 de gener de 2025",
+    "El 4 de març de 2025",
+    "El 3 de setembre de 2025",
+    "El 10 de maig de 2025"
+   ],
+   "a": 3,
+   "e": "El RD 164/2025 (de 4 de març) va entrar en vigor el 10/05/2025. El 7/01/2025 és l'entrada en vigor del Reglament (UE) 2024/3110 i el 3/09/2025 és la darrera actualització del RIPCI consolidat.",
+   "p": "2 i 6"
+  },
+  {
+   "id": "t23-g059",
+   "tema": 23,
+   "of": null,
+   "q": "D'acord amb el règim transitori del RD 164/2025, dins de quin termini han de finalitzar i posar-se en servei les obres que s'acullen a l'anterior reglament?",
+   "o": [
+    "Dins dels quatre anys següents a l'entrada en vigor del RD 164/2025",
+    "Dins dels sis mesos següents a l'atorgament de la llicència d'obres",
+    "Dins dels nou mesos següents a l'entrada en vigor del RD 164/2025",
+    "Dins dels dos anys següents a la sol·licitud de la llicència d'obres"
+   ],
+   "a": 0,
+   "e": "Les obres han de començar dins del termini d'eficàcia de la llicència (o dins dels nou mesos següents a l'atorgament) i han de finalitzar i posar-se en servei dins dels quatre anys següents a l'entrada en vigor del RD 164/2025.",
+   "p": "6"
+  },
+  {
+   "id": "t23-g060",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, qui elabora les instruccions tècniques complementàries (ITC) en matèria de seguretat contra incendis a Catalunya?",
+   "o": [
+    "La Taula d'Interpretació de la Normativa de Seguretat Contra Incendis",
+    "L'òrgan competent en matèria d'indústria del Govern de la Generalitat",
+    "L'Àrea de Prevenció i Inspecció d'Incendis de Bombers de la Generalitat",
+    "El Ministeri d'Habitatge a través del seu Consell Superior de l'Edificació"
+   ],
+   "a": 2,
+   "e": "Les ITC s'elaboren des de l'Àrea de Prevenció i Inspecció d'Incendis de Bombers i s'aproven per Ordres del Departament d'Interior i Seguretat Pública. La TINSCI elabora documents com el DT-12.",
+   "p": "6"
+  },
+  {
+   "id": "t23-g061",
+   "tema": 23,
+   "of": null,
+   "q": "Quina instrucció tècnica complementària de la DGPEIS regula els casos de vials d'accés sense sortida?",
+   "o": [
+    "SP120",
+    "SP113",
+    "SP133",
+    "DT-12"
+   ],
+   "a": 1,
+   "e": "La SP113 regula els vials d'accés sense sortida. La SP-120 tracta els hidrants per a l'omplerta de camions, la SP133 la compartimentació d'escales a la planta de sortida i el DT-12 és un document de la TINSCI.",
+   "p": "8"
+  },
+  {
+   "id": "t23-g062",
+   "tema": 23,
+   "of": null,
+   "q": "En els establiments industrials, a més de l'alçada d'evacuació superior a 9 m, en quin cas es regulen també les característiques dels espais de maniobra?",
+   "o": [
+    "Si tenen més de 50 treballadors per torn",
+    "Si la superfície construïda total supera els 500 m²",
+    "Si tenen més de dues plantes sota rasant",
+    "Si la superfície en planta supera els 1.000 m²"
+   ],
+   "a": 3,
+   "e": "Per a establiments industrials, els espais de maniobra també es regulen si la superfície en planta supera els 1.000 m².",
+   "p": "8"
+  },
+  {
+   "id": "t23-g063",
+   "tema": 23,
+   "of": null,
+   "q": "Per a edificis amb una alçada d'evacuació no superior a 9 m, què regula la normativa respecte dels espais de maniobra?",
+   "o": [
+    "Només les distàncies màximes fins als accessos a peu i l'ample mínim de pas",
+    "Les mateixes condicions que per als edificis de gran alçada, sense excepcions",
+    "Únicament la resistència al punxonament del paviment i el pendent màxim",
+    "Res, perquè aquests edificis no han de ser accessibles per als bombers"
+   ],
+   "a": 0,
+   "e": "Per a edificis amb menys alçada d'evacuació només es regulen les distàncies màximes des de l'espai fins als accessos a peu a l'edifici i l'ample mínim de pas.",
+   "p": "8"
+  },
+  {
+   "id": "t23-g064",
+   "tema": 23,
+   "of": null,
+   "q": "Quin d'aquests elements cita el MAN.SP.000 com a obstacle per al desplegament de l'autoescala un cop emplaçada?",
+   "o": [
+    "Les claus de pilones no normalitzades",
+    "Les branques de l'arbrat públic mal mantingudes",
+    "Els talls de circulació per festes a l'aire lliure",
+    "Els vehicles mal estacionats a la via d'accés"
+   ],
+   "a": 1,
+   "e": "Com a elements que dificulten el desplegament de l'autoescala el manual cita la ubicació inadequada del cablejat i el manteniment inadequat de l'arbrat. Les pilones, festes i vehicles mal estacionats dificulten l'accés per les vies d'intervenció.",
+   "p": "8"
+  },
+  {
+   "id": "t23-g065",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, què es considera façana accessible d'un edifici?",
+   "o": [
+    "La que dona a una via pública de més de 5 m d'amplada lliure",
+    "La que no té cap obertura i és resistent al foc en tota la seva alçada",
+    "La que disposa d'obertures per permetre l'accés dels bombers a cada planta ocupada",
+    "La façana principal, on hi ha l'accés general de l'edifici per als vianants a peu de carrer"
+   ],
+   "a": 2,
+   "e": "És la que disposa d'obertures (portals i finestres) que permeten l'accés dels bombers des de l'exterior a cada planta o forjat ocupat.",
+   "p": "9"
+  },
+  {
+   "id": "t23-g066",
+   "tema": 23,
+   "of": null,
+   "q": "Amb quins elements ha d'estar compartimentat el recinte d'una via de penetració protegida respecte de la resta de l'edifici?",
+   "o": [
+    "Elements constructius EI-60 i portes de vidre",
+    "Elements constructius REI-30 i cortines tallafums",
+    "Elements constructius E-90 sense requisits a les portes",
+    "Elements constructius EI-120 i portes resistents al foc"
+   ],
+   "a": 3,
+   "e": "El recinte de la via protegida està compartimentat respecte de la resta de l'edifici amb elements constructius EI-120 i portes resistents al foc.",
+   "p": "10"
+  },
+  {
+   "id": "t23-g067",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quina altra via de penetració és vàlida per als bombers, encara que amb menor grau de seguretat que les protegides?",
+   "o": [
+    "La que es fa per un sector d'incendi diferenciat",
+    "La que es fa pel celobert interior de l'edifici",
+    "La que es fa pel forat de l'ascensor",
+    "La que es fa pel mateix sector on s'ha originat el foc"
+   ],
+   "a": 0,
+   "e": "Una via de penetració vàlida, però amb menor grau de seguretat, és la que es fa per un sector d'incendi diferenciat del de l'origen de l'incendi, si la sectorització és correcta.",
+   "p": "10"
+  },
+  {
+   "id": "t23-g068",
+   "tema": 23,
+   "of": null,
+   "q": "En la classificació de reacció al foc, què indica la classe s3?",
+   "o": [
+    "Velocitat i quantitat d'emissió de fum baixes",
+    "Sense caiguda de gotes inflamades durant més de 10 s",
+    "Velocitat i quantitat d'emissió de fum elevades",
+    "Material equivalent a no combustible"
+   ],
+   "a": 2,
+   "e": "s3 correspon a velocitat i quantitat d'emissió de fum elevades (ni s1 ni s2); s1 és baixa i s2 mitjana. La caiguda de gotes es classifica amb d0, d1 i d2.",
+   "p": "11"
+  },
+  {
+   "id": "t23-g069",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, en quins passos d'instal·lacions NO cal donar continuïtat a la compartimentació contra incendis?",
+   "o": [
+    "En els conductes de ventilació de qualsevol mida",
+    "En els passos d'instal·lacions de petita secció",
+    "En els falsos sostres i els terres elevats",
+    "En els patinets d'instal·lacions verticals"
+   ],
+   "a": 1,
+   "e": "La compartimentació ha de tenir continuïtat als espais ocults (patinets, falsos sostres, terres elevats) i als passos d'instal·lacions, excepte els passos d'instal·lacions de petita secció.",
+   "p": "13"
+  },
+  {
+   "id": "t23-g070",
+   "tema": 23,
+   "of": null,
+   "q": "En el RSCIEI, quan dues façanes formen un angle de 180°, quina separació horitzontal mínima han de tenir les zones que no assoleixen una resistència EI t/2?",
+   "o": [
+    "0,5 m",
+    "2 m",
+    "3 m",
+    "1 m"
+   ],
+   "a": 3,
+   "e": "En façanes a 180° les zones que no assoleixen EI t/2 han d'estar separades horitzontalment almenys 1 m, sent EI t la resistència exigida a l'element de sectorització.",
+   "p": "14"
+  },
+  {
+   "id": "t23-g071",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quina solució alternativa pot resoldre en alguns casos la sectorització a nivell de coberta?",
+   "o": [
+    "Una franja longitudinal sota coberta resistent al foc",
+    "Una barrera de fums penjada del sostre",
+    "Un sistema de ruixadors a la cara exterior de la coberta",
+    "Una claraboia d'evacuació de fums a cada sector"
+   ],
+   "a": 0,
+   "e": "A més del mur tallafocs, en alguns casos la sectorització a nivell de coberta es pot resoldre mitjançant una franja longitudinal sota coberta resistent al foc.",
+   "p": "16"
+  },
+  {
+   "id": "t23-g072",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quin d'aquests sistemes NO és dels convencionals exigits per les reglamentacions generals, sinó que es deixa per a reglamentacions específiques?",
+   "o": [
+    "Boques d'incendi equipades",
+    "Sistemes d'extinció per escuma física",
+    "Columna seca",
+    "Sistemes de detecció automàtica d'incendis"
+   ],
+   "a": 1,
+   "e": "Les reglamentacions generals exigeixen sistemes convencionals (BIE, columna seca, detecció, etc.) i deixen per a reglamentacions específiques els sistemes d'aigua polvoritzada, escuma física, pols, agents gasosos, etc.",
+   "p": "16"
+  },
+  {
+   "id": "t23-g073",
+   "tema": 23,
+   "of": null,
+   "q": "Quina d'aquestes NO és una de les funcions d'un sistema de control de temperatura i evacuació de fums (SCTiEF) segons el MAN.SP.000?",
+   "o": [
+    "Protegir els recorreguts d'evacuació",
+    "Protegir els béns materials no afectats per l'incendi",
+    "Pressuritzar el recinte on es desenvolupa l'incendi",
+    "Controlar la temperatura dels gasos i fums d'incendi"
+   ],
+   "a": 2,
+   "e": "El SCTiEF serveix per despressuritzar (no pressuritzar) el recinte de l'incendi, a més de protegir recorreguts d'evacuació, controlar la temperatura i protegir els béns no afectats.",
+   "p": "17"
+  },
+  {
+   "id": "t23-g074",
+   "tema": 23,
+   "of": null,
+   "q": "Quina norma UNE cita el MAN.SP.000 com a referència per al disseny dels sistemes de control de temperatura i evacuació de fums?",
+   "o": [
+    "UNE 23500",
+    "UNE-EN 12845",
+    "UNE-EN 2",
+    "UNE 23585"
+   ],
+   "a": 3,
+   "e": "La UNE 23585 és la norma de referència per al disseny dels SCTiEF. La UNE 23500 i la UNE-EN 12845 regulen l'abastament d'aigua i els ruixadors, i la UNE-EN 2 les classes de foc.",
+   "p": "17"
+  },
+  {
+   "id": "t23-g075",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, què provoca la ventilació natural de fums d'incendi?",
+   "o": [
+    "Les forces de flotació per diferència de densitat i temperatura dels gasos",
+    "El desplaçament a pressió positiva dels gasos mitjançant ventiladors",
+    "La depressió generada pels ventiladors d'extracció de l'aparcament",
+    "La pressió diferencial creada a les escales protegides de l'edifici"
+   ],
+   "a": 0,
+   "e": "La ventilació natural és provocada per les forces de flotació derivades de la diferència de densitat i temperatura dels gasos. El desplaçament a pressió positiva amb ventiladors correspon a la ventilació forçada.",
+   "p": "18"
+  },
+  {
+   "id": "t23-g076",
+   "tema": 23,
+   "of": null,
+   "q": "Com s'han de situar els hidrants per a l'omplerta de camions de bombers respecte de les façanes accessibles?",
+   "o": [
+    "Qualsevol punt de façana accessible ha d'estar a menys de 40 m d'un hidrant",
+    "Hi ha d'haver un hidrant entre 5 i 15 m de cada façana accessible",
+    "Qualsevol punt de façana accessible a nivell de rasant ha d'estar a menys de 100 m d'un hidrant",
+    "Qualsevol punt de façana accessible ha d'estar a menys de 60 m d'un hidrant"
+   ],
+   "a": 2,
+   "e": "Els hidrants per a l'omplerta de camions s'han de situar de manera que qualsevol punt d'una façana accessible a nivell de rasant estigui a menys de 100 m. Els 40 m i els 5-15 m corresponen als hidrants propis industrials, i els 60 m a la columna seca.",
+   "p": "20"
+  },
+  {
+   "id": "t23-g077",
+   "tema": 23,
+   "of": null,
+   "q": "Sempre que sigui possible, a quina distància perpendicular a la façana ha d'estar cada hidrant propi d'un establiment industrial?",
+   "o": [
+    "Entre 1 i 5 metres",
+    "Entre 5 i 15 metres",
+    "Entre 15 i 40 metres",
+    "Entre 40 i 100 metres"
+   ],
+   "a": 1,
+   "e": "La distància entre cada hidrant propi i el límit exterior de l'edifici o zona protegida, mesurada perpendicularment a la façana, ha d'estar entre 5 i 15 m sempre que sigui possible.",
+   "p": "21"
+  },
+  {
+   "id": "t23-g078",
+   "tema": 23,
+   "of": null,
+   "q": "Entre quins valors de cabal mínim i d'autonomia es mouen les exigències dels hidrants propis d'impulsió directa dels establiments industrials?",
+   "o": [
+    "Entre 500 i 1.000 l/min i entre 30 i 60 minuts",
+    "Entre 1.000 i 2.000 l/min i durant 2 hores",
+    "Entre 3.000 i 5.000 l/min i entre 90 i 120 minuts",
+    "Entre 1.500 i 3.000 l/min i entre 60 i 90 minuts"
+   ],
+   "a": 3,
+   "e": "El cabal i l'autonomia depenen de la configuració i del risc intrínsec, amb valors entre 1.500 i 3.000 l/min i entre 60 i 90 minuts. Els 1.000 l/min durant 2 hores són dels hidrants per a l'omplerta de camions.",
+   "p": "21"
+  },
+  {
+   "id": "t23-g079",
+   "tema": 23,
+   "of": null,
+   "q": "Per què adverteix el MAN.SP.000 que cal anar amb compte si es fa entrar al cos de bomba l'aigua d'un hidrant d'impulsió directa?",
+   "o": [
+    "Perquè a pressions elevades, al voltant de 8-12 bar, es podria malmetre la bomba",
+    "Perquè l'aigua d'aquests hidrants conté additius escumògens que fan malbé la bomba",
+    "Perquè la pressió d'aquests hidrants és inferior a 1 bar i la bomba cavitaria",
+    "Perquè aquests hidrants són d'ús exclusiu per a l'omplerta de camions cisterna"
+   ],
+   "a": 0,
+   "e": "Els hidrants d'impulsió directa poden donar pressions elevades (voltant de 8-12 bar) que podrien malmetre la bomba si l'aigua s'hi fa entrar directament.",
+   "p": "21"
+  },
+  {
+   "id": "t23-g080",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, de quines boques de sortida disposen les columnes seques descendents?",
+   "o": [
+    "De sortida només a les plantes parelles",
+    "De sortida a totes les plantes",
+    "De sortida cada quatre plantes",
+    "De sortida només a la planta més baixa"
+   ],
+   "a": 1,
+   "e": "Les columnes seques ascendents tenen sortides a les plantes parelles fins a la vuitena i a totes a partir d'aquesta, mentre que les descendents disposen de sortida a totes les plantes.",
+   "p": "22"
+  },
+  {
+   "id": "t23-g081",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, on se situen les boques de sortida de la columna seca a cada planta?",
+   "o": [
+    "Al centre geomètric de cada planta",
+    "A la façana, al costat de cada obertura d'accés",
+    "En els recintes de l'escala o en els vestíbuls previs",
+    "Dins dels locals de risc especial de la planta"
+   ],
+   "a": 2,
+   "e": "Les boques de sortida a cada planta se situen en els recintes de l'escala o en els vestíbuls previs.",
+   "p": "22"
+  },
+  {
+   "id": "t23-g082",
+   "tema": 23,
+   "of": null,
+   "q": "A partir de quina alçada d'evacuació han de disposar de columna seca els establiments industrials?",
+   "o": [
+    "Més de 24 metres",
+    "Més de 9 metres",
+    "50 metres o superior",
+    "15 metres o superior"
+   ],
+   "a": 3,
+   "e": "Els establiments industrials amb alçada d'evacuació de 15 m o superior han de tenir columna seca. Els 24 m són per a residencial habitatge, administratiu, docent, etc.",
+   "p": "22"
+  },
+  {
+   "id": "t23-g083",
+   "tema": 23,
+   "of": null,
+   "q": "En un edifici d'ús residencial habitatge, a partir de quina alçada d'evacuació és exigible la columna seca?",
+   "o": [
+    "Si és superior a 24 metres",
+    "Si és igual o superior a 15 metres",
+    "Si és superior a 28 metres",
+    "Si és igual o superior a 50 metres"
+   ],
+   "a": 0,
+   "e": "En edificis d'ús residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència cal columna seca si l'alçada d'evacuació supera els 24 m.",
+   "p": "22"
+  },
+  {
+   "id": "t23-g084",
+   "tema": 23,
+   "of": null,
+   "q": "En quin cas han de disposar de columna seca els edificis o zones d'ús aparcament?",
+   "o": [
+    "Si tenen més de 2 plantes sota rasant o més de 3 sobre rasant",
+    "Si tenen més de 100 places en una sola planta",
+    "Si tenen més de 3 plantes sota rasant o més de 4 sobre rasant",
+    "Si l'alçada d'evacuació supera els 24 metres"
+   ],
+   "a": 2,
+   "e": "Els aparcaments necessiten columna seca si hi ha més de 3 plantes sota rasant o més de 4 sobre rasant, amb sortides a totes les plantes.",
+   "p": "22"
+  },
+  {
+   "id": "t23-g085",
+   "tema": 23,
+   "of": null,
+   "q": "En un sistema de bombeig principal doble d'abastament d'aigua contra incendis, què estableix el MAN.SP.000 sobre els motors?",
+   "o": [
+    "Tots dos han de ser obligatòriament elèctrics",
+    "Tan sols un pot ser elèctric i l'altre serà en general dièsel",
+    "Tots dos han de ser obligatòriament dièsel",
+    "Un ha de ser elèctric i l'altre de gasolina"
+   ],
+   "a": 1,
+   "e": "Amb bombeig doble, tan sols un dels motors pot ser elèctric i l'altre serà en general dièsel (pot ser elèctric si rep subministrament d'una altra companyia elèctrica).",
+   "p": "24"
+  },
+  {
+   "id": "t23-g086",
+   "tema": 23,
+   "of": null,
+   "q": "Com s'ha d'efectuar l'aturada del sistema de bombeig principal d'abastament d'aigua contra incendis?",
+   "o": [
+    "Automàticament quan es recupera la pressió",
+    "Automàticament quan s'atura la bomba jockey",
+    "Per temporitzador, als 60 minuts de funcionament",
+    "Sempre de forma manual"
+   ],
+   "a": 3,
+   "e": "L'aturada del bombeig principal ha de ser sempre manual; és la bomba jockey la que té arrencada i parada automàtiques.",
+   "p": "24"
+  },
+  {
+   "id": "t23-g087",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quin agent utilitzen els sistemes fixos de pols?",
+   "o": [
+    "Pols polivalent semblant a la dels extintors ABC",
+    "Pols específica per a metalls de classe D",
+    "Pols de bicarbonat apta només per a focs de classe B",
+    "Pols de sals de potassi per a campanes de cuina"
+   ],
+   "a": 0,
+   "e": "Els sistemes fixos de pols són de pols polivalent, semblant a la dels extintors polivalents ABC.",
+   "p": "25"
+  },
+  {
+   "id": "t23-g088",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, en quina situació és especialment apropiat un sistema d'extinció per agents gasosos?",
+   "o": [
+    "Quan el recinte està permanentment ocupat",
+    "Quan els equips a protegir no toleren l'aigua",
+    "Quan hi ha risc de glaçada a les canonades",
+    "Quan cal protegir grans espais oberts a l'exterior"
+   ],
+   "a": 1,
+   "e": "El manual indica que aquest sistema és molt apropiat quan els equips a protegir no toleren l'aigua. A més, un cop disparat, l'atmosfera pot esdevenir asfixiant.",
+   "p": "27"
+  },
+  {
+   "id": "t23-g089",
+   "tema": 23,
+   "of": null,
+   "q": "Quin d'aquests és un exemple d'aplicació d'actuació local d'un sistema d'extinció per agents gasosos segons el MAN.SP.000?",
+   "o": [
+    "Arxius documentals",
+    "Centres de càlcul o de dades",
+    "Transformadors elèctrics que funcionen amb oli refrigerant",
+    "Petits magatzems tancats"
+   ],
+   "a": 2,
+   "e": "L'actuació local s'aplica sobre equips amb risc (cuines, transformadors amb oli refrigerant). Arxius, petits magatzems i centres de dades són exemples d'inundació total.",
+   "p": "27"
+  },
+  {
+   "id": "t23-g090",
+   "tema": 23,
+   "of": null,
+   "q": "A partir de quina longitud s'inclouen els túnels de carretera i ferroviaris al Catàleg d'elements de risc?",
+   "o": [
+    "500 metres",
+    "1.000 metres",
+    "200 metres",
+    "400 metres"
+   ],
+   "a": 3,
+   "e": "El CER inclou els túnels de carretera i ferroviaris a partir de 400 m de longitud. Els 500 m són la distància a terreny forestal dels càmpings.",
+   "p": "28"
+  },
+  {
+   "id": "t23-g091",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, què s'entén per hospitalització de 24 hores a efectes del Catàleg d'elements de risc?",
+   "o": [
+    "Que els usuaris passen la nit a l'establiment i hi ha habitacions a tal efecte",
+    "Que l'establiment té servei d'urgències obert les 24 hores del dia",
+    "Que hi ha personal sanitari de guàrdia, encara que no hi pernocti ningú",
+    "Que els usuaris hi romanen almenys 24 hores seguides sense sortir"
+   ],
+   "a": 0,
+   "e": "Es considera que els usuaris passen la nit dins l'establiment i es disposa d'habitacions a tal efecte; s'aplica a hospitals, residències de gent gran, sanatoris, etc.",
+   "p": "28"
+  },
+  {
+   "id": "t23-g092",
+   "tema": 23,
+   "of": null,
+   "q": "Quin d'aquests elements s'inclou al CER sense que el MAN.SP.000 hi afegeixi cap condició de dificultat d'intervenció?",
+   "o": [
+    "Estacions de ferrocarril i metro",
+    "Establiments d'ús aparcament de vehicles",
+    "Establiments d'ús docent",
+    "Establiments d'activitats recreatives"
+   ],
+   "a": 2,
+   "e": "Els establiments d'ús docent s'inclouen sense més condició. Estacions (sota rasant), aparcaments i activitats recreatives s'hi inclouen només si presenten dificultats d'intervenció.",
+   "p": "29"
+  },
+  {
+   "id": "t23-g093",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quin és l'origen òptim de la ruta d'aproximació de la FOER sempre que sigui possible?",
+   "o": [
+    "L'accés principal a l'establiment",
+    "El mateix parc de bombers",
+    "La sala de control de la regió",
+    "L'hidrant més proper a l'establiment"
+   ],
+   "a": 1,
+   "e": "Cal partir d'un origen conegut i referenciat; sempre que sigui possible l'òptim és el propi parc, i si no, un element fàcilment reconeixible (rotonda, plaça, monument...). La ruta acaba a l'accés de l'establiment.",
+   "p": "31"
+  },
+  {
+   "id": "t23-g094",
+   "tema": 23,
+   "of": null,
+   "q": "En quants camps i blocs es distribueix la informació escrita de la caràtula de la FOER?",
+   "o": [
+    "12 camps agrupats en 3 blocs",
+    "20 camps agrupats en 5 blocs",
+    "16 camps agrupats en 4 blocs",
+    "18 camps agrupats en 4 blocs"
+   ],
+   "a": 3,
+   "e": "La informació escrita es distribueix en 18 camps agrupats en 4 grans blocs: dades generals, dades CI, riscos principals a destacar i dades d'intervenció.",
+   "p": "32"
+  },
+  {
+   "id": "t23-g095",
+   "tema": 23,
+   "of": null,
+   "q": "En quin bloc de la informació escrita de la FOER s'inclou el camp «Espai autoescala»?",
+   "o": [
+    "Dades intervenció",
+    "Dades generals",
+    "Dades CI",
+    "Riscos principals a destacar"
+   ],
+   "a": 0,
+   "e": "El bloc Dades intervenció inclou instal·lacions, espai autoescala, cobertura rescat i pla d'autoprotecció. Dades CI inclou estructura, plantes i veïnatge/sectorització.",
+   "p": "32"
+  },
+  {
+   "id": "t23-g096",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quina característica té la combustió simple?",
+   "o": [
+    "Propagació superior a 1 m/s, típica de vapors inflamables",
+    "Augment considerable de temperatura i propagació inferior a 1 m/s",
+    "Propagació superior a la velocitat del so (340 m/s)",
+    "Sense augment apreciable de temperatura i sense flama"
+   ],
+   "a": 1,
+   "e": "En la combustió simple hi ha un augment considerable de temperatura però la propagació és inferior a 1 m/s. Més d'1 m/s és deflagrant, més de 340 m/s detonant, i sense augment apreciable ni flama és la combustió lenta.",
+   "p": "36"
+  },
+  {
+   "id": "t23-g097",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, a què corresponen els focs de classe L?",
+   "o": [
+    "A incendis de metalls com el liti metàl·lic i el magnesi",
+    "A incendis en equips amb presència de tensió elèctrica",
+    "A incendis de cel·les i bateries d'ió liti sense liti metàl·lic",
+    "A incendis d'olis i greixos en aparells de cuina"
+   ],
+   "a": 2,
+   "e": "La classe L, incorporada a la classificació ISO, correspon a bateries d'ió liti que no contenen liti metàl·lic; la UNE-EN 2 manté A, B, C, D i F i el liti metàl·lic és classe D.",
+   "p": "36-37"
+  },
+  {
+   "id": "t23-g098",
+   "tema": 23,
+   "of": null,
+   "q": "Quin mecanisme d'extinció consisteix a interrompre les reaccions químiques en cadena que mantenen la combustió?",
+   "o": [
+    "Refredament",
+    "Sufocació",
+    "Dilució i dispersió",
+    "Inhibició"
+   ],
+   "a": 3,
+   "e": "La inhibició interromp les reaccions en cadena mitjançant compostos químics. El refredament redueix la temperatura, la sufocació actua sobre el comburent i la dilució/dispersió sobre el combustible.",
+   "p": "37"
+  },
+  {
+   "id": "t23-g099",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, quina és la via de justificació documental de prestacions davant del foc que dona més garanties?",
+   "o": [
+    "El marcatge «CE»",
+    "La declaració responsable del fabricant",
+    "El certificat de manteniment anual",
+    "L'informe de la FOER de l'establiment"
+   ],
+   "a": 0,
+   "e": "Una de les vies que dona més garanties és el marcatge CE; per als productes que encara no l'han d'ostentar, cal documentar assajos fets en laboratoris acreditats.",
+   "p": "38"
+  },
+  {
+   "id": "t23-g100",
+   "tema": 23,
+   "of": null,
+   "q": "A quins elements, a més dels revestiments, limita la normativa la reacció al foc segons el MAN.SP.000?",
+   "o": [
+    "Als pilars i forjats de les estructures portants de l'edifici",
+    "A les portes de pas entre sectors d'incendi diferents",
+    "Als elements decoratius i al mobiliari en establiments de pública concurrència",
+    "A les canonades de la xarxa d'abastament d'aigua contra incendis"
+   ],
+   "a": 2,
+   "e": "La normativa limita la reacció al foc dels revestiments i dels elements decoratius (materials suspesos) i mobiliari en pública concurrència: butaques, cortines, entapissats... La resistència al foc és la que fa referència a pilars, forjats i portes.",
+   "p": "38"
+  },
+  {
+   "id": "t23-g101",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, en quins graus de risc es classifiquen els locals i zones de risc especial?",
+   "o": [
+    "Mínim, baix i alt",
+    "Alt, mitjà i baix",
+    "Intrínsec, extrínsec i especial",
+    "Lleu, greu i molt greu"
+   ],
+   "a": 1,
+   "e": "Els locals i zones de risc especial es classifiquen en graus de risc alt, mitjà i baix en funció del seu ús, dimensions o densitat de càrrega de foc.",
+   "p": "39"
+  },
+  {
+   "id": "t23-g102",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el MAN.SP.000, què representa la densitat de càrrega de foc?",
+   "o": [
+    "La temperatura màxima que s'assoleix a un recinte durant un incendi totalment desenvolupat",
+    "El nombre de persones per metre quadrat que pot contenir un local o establiment",
+    "La velocitat de propagació del foc per unitat de temps en un sector d'incendi",
+    "L'energia calorífica per unitat de superfície que s'alliberaria en cremar tot el combustible"
+   ],
+   "a": 3,
+   "e": "És l'energia calorífica per unitat de superfície que s'alliberaria en l'incendi de tot el material combustible d'un espai; serveix per avaluar el nivell de risc intrínsec.",
+   "p": "39"
+  },
+  {
+   "id": "t23-g103",
+   "tema": 23,
+   "of": null,
+   "q": "Quina hipòtesi s'ha de tenir en compte en dimensionar la capacitat dels mitjans d'evacuació segons el MAN.SP.000?",
+   "o": [
+    "El bloqueig d'una sortida, porta, pas o escala, si escau",
+    "L'ocupació simultània de tots els sectors al 200%",
+    "La fallada de l'enllumenat d'emergència de tota la planta",
+    "L'evacuació exclusiva per l'escala exterior d'emergència"
+   ],
+   "a": 0,
+   "e": "La capacitat dels mitjans d'evacuació s'ha de dimensionar en relació a l'ocupació tenint en compte la hipòtesi de bloqueig d'una sortida, porta, pas o escala, si escau.",
+   "p": "40"
+  },
+  {
+   "id": "t23-g104",
+   "tema": 23,
+   "of": null,
+   "q": "D'acord amb la ITC SP133, què han de complir a la planta de sortida les escales protegides i especialment protegides d'evacuació ascendent?",
+   "o": [
+    "Disposar sempre de ventilació forçada per sobrepressió",
+    "Estar en sectors d'incendi diferents dels de les escales descendents",
+    "Comunicar directament amb l'aparcament sense vestíbul",
+    "Tenir un ascensor d'emergència dins del recinte"
+   ],
+   "a": 1,
+   "e": "Segons la SP133, a la planta de sortida les escales ascendents protegides i especialment protegides han d'estar compartimentades en sectors diferents dels de les escales descendents.",
+   "p": "40"
   }
  ]
 }
