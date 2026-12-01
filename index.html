@@ -496,6 +496,10 @@ function viewStats(){
       <div class="kpi"><b>${nf(rec)}</b><span>nota mitjana (últimes 2 setmanes)</span></div>
     </div>
     ${trend?`<p style="margin:10px 0 0">${trend}</p>`:""}
+    ${(()=>{const vist=new Set(H.map(h=>h[1])).size,tot=BANC.length,mai=tot-vist,p=pc(vist,tot);
+      return `<div class="trow" style="margin-top:12px"><div class="h"><b>Preguntes que no has fet mai</b><span>${mai.toLocaleString("ca-ES")}</span></div>
+      <div class="trk"><i style="width:${p}%;background:var(--red)"></i></div>
+      <span class="hint">Has vist ${vist.toLocaleString("ca-ES")} de les ${tot.toLocaleString("ca-ES")} preguntes del banc (${p}%).</span></div>`})()}
   </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:8px">Evolució de la nota</h2>${chart}</div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Simulacres d'examen</h2>
