@@ -3071,6 +3071,510 @@
    "a": 3,
    "e": "Els substituts dels halons són compostos halogenats amb fluor, sense brom ni clor, amb baix o nul ODP. Els halons sí que contenien brom, clor i fluor.",
    "p": "34-35"
+  },
+  {
+   "id": "t08-o079",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "A efectes pràctics, sol resumir-se la composició dels gasos de l’atmosfera com:",
+   "o": [
+    "Nitrogen 78%, oxigen 21%, altres gasos 1%.",
+    "Hidrogen 78%, oxigen 21%, altres gasos 1%.",
+    "Nitrogen 21%, oxigen 78%, altres gasos 1%.",
+    "Hidrogen 21%, oxigen 78%, altres gasos 1%"
+   ],
+   "a": 0,
+   "e": "El manual de teoria del foc diu que l'oxigen és aproximadament el 21% de l'aire, i el d'hidràulica (Tema 13, p. 8) que l'atmosfera està formada principalment per oxigen i nitrogen. Per tant, el nitrogen és el 78% restant majoritari, no l'hidrogen.",
+   "p": "14"
+  },
+  {
+   "id": "t08-o080",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Assenyaleu l’ordre correcte de les substàncies següents, segons el seu límit inferior d’inflamabilitat (LII) de menor a major.",
+   "o": [
+    "Butà, propà, età, metà.",
+    "Metà, età, propà, butà.",
+    "Butà, età, metà, propà.",
+    "Propà, metà, età, butà."
+   ],
+   "a": 0,
+   "e": "Segons la taula del manual, el LII del butà és 1,8%, el del propà 2,1% i el del metà 5%. L'únic ordre compatible amb aquests valors (butà < propà < metà) és el que situa l'età entre propà i metà.",
+   "p": "12"
+  },
+  {
+   "id": "t08-o081",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Quina de les opcions següents és CERTA en una combustió?",
+   "o": [
+    "L’agent reductor és el comburent, que oxida el combustible agafant-li electrons.",
+    "El combustible es redueix perdent electrons.",
+    "El comburent s’oxida donant electrons.",
+    "L’agent oxidant és el comburent, que es redueix guanyant electrons."
+   ],
+   "a": 3,
+   "e": "El comburent és l'agent oxidant de la combustió i el combustible és el material que s'oxida. En una reacció redox, qui s'oxida perd electrons i qui es redueix en guanya, per tant el comburent es redueix guanyant electrons.",
+   "p": "5, 14"
+  },
+  {
+   "id": "t08-o082",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "El comburent és:",
+   "o": [
+    "Un agent reductor i per això es redueix.",
+    "Un agent reductor i s'oxida.",
+    "Un agent oxidant i es redueix.",
+    "Un agent oxidant i per això s'oxida"
+   ],
+   "a": 2,
+   "e": "El comburent (p. ex. l'oxigen) és l'agent oxidant que provoca la combustió. Com que oxida el combustible, ell mateix es redueix (guanya electrons).",
+   "p": "5, 14"
+  },
+  {
+   "id": "t08-o083",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "El combustible és:",
+   "o": [
+    "Un agent reductor i per això es redueix.",
+    "Un agent reductor i s'oxida.",
+    "Un agent oxidant i es redueix.",
+    "Un agent oxidant i per això s'oxida"
+   ],
+   "a": 1,
+   "e": "El combustible és el material que s'oxida en la combustió; l'agent oxidant és el comburent. Per tant el combustible fa de reductor (cedeix electrons) i s'oxida; trampa: un reductor mai 'es redueix'.",
+   "p": "9, 14"
+  },
+  {
+   "id": "t08-o084",
+   "tema": 8,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Pot haver-hi propagació de la calor per radiació en el buit?",
+   "o": [
+    "No, aquest mecanisme de propagació de calor sempre necessita d'un medi material.",
+    "Sí, les ones electromagnétiques no necessiten de cap medi per propagar-se.",
+    "No, en el buit la calor només es pot propagar per conducció.",
+    "Si, però només en el cas de l'energia que ens arriba del sol."
+   ],
+   "a": 1,
+   "e": "La radiació transmet la calor en forma d'ones electromagnètiques i no necessita cap medi físic: pot viatjar pel buit. No és exclusiu del Sol, tots els objectes calents emeten radiació.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o085",
+   "tema": 8,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "La característica principal d’una combustió incompleta és que:",
+   "o": [
+    "No produeix calor",
+    "No produeix vapor d’aigua",
+    "Produeix molt més CO",
+    "Produeix molt més CO2"
+   ],
+   "a": 2,
+   "e": "En la combustió incompleta no hi ha prou oxigen i es genera monòxid de carboni (CO) i sutge, amb menys CO2 i aigua que en la completa. També allibera calor, encara que menys.",
+   "p": "7, 23"
+  },
+  {
+   "id": "t08-o086",
+   "tema": 8,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "D’acord amb la norma EN-2 les classes de foc són les següents:",
+   "o": [
+    "A: sòlids; B: gasos; C: metalls; D: elèctrics",
+    "A: sòlids; B:líquids; C: gasos; D: metalls",
+    "A: sòlids; B: líquids; C: gasos; D: elèctrics",
+    "A: sòlids; B:gasos; C: líquids; D: metalls"
+   ],
+   "a": 1,
+   "e": "Segons la norma EN 2 (UNE-EN 2): classe A sòlids, B líquids, C gasos i D metalls (a més de la F per olis de cuina). No existeix cap classe per a focs elèctrics.",
+   "p": "27"
+  },
+  {
+   "id": "t08-o087",
+   "tema": 8,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "Una deflagració és:",
+   "o": [
+    "Una combustió ràpida d’un gas o vapor inflamable",
+    "Cap de les respostes proposades és correcta",
+    "Una detonació",
+    "Una combustió lenta d’un líquid inflamable"
+   ],
+   "a": 0,
+   "e": "La deflagració és un tipus d'explosió, una combustió molt ràpida (més d'1 m/s però subsònica) d'una mescla de gas o vapor combustible amb l'aire. No és una detonació, que és supersònica.",
+   "p": "6, 12"
+  },
+  {
+   "id": "t08-o088",
+   "tema": 8,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "La norma espanyola que regula les classes de foc és:",
+   "o": [
+    "UNE EN 2",
+    "UNE 23111",
+    "UNE EN 340",
+    "UNE 23110"
+   ],
+   "a": 0,
+   "e": "La classificació de les classes de foc la fa la norma europea EN 2, adoptada a Espanya com a UNE-EN 2.",
+   "p": "27"
+  },
+  {
+   "id": "t08-o089",
+   "tema": 8,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "Què és la combustió?",
+   "o": [
+    "Un foc sense control en l’espai i el temps",
+    "La reacció exotèrmica d’un comburent",
+    "És l’escalfor que desprèn un combustible",
+    "La reacció exotèrmica d’una substància anomenada combustible"
+   ],
+   "a": 3,
+   "e": "La combustió és una reacció d'oxidació ràpida i exotèrmica entre una substància combustible i un comburent. Qui crema i s'oxida és el combustible, no el comburent.",
+   "p": "6"
+  },
+  {
+   "id": "t08-o090",
+   "tema": 8,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Si utilitzem un extintor portàtil de CO2 que es troba exposat al sol, a una temperatura interior de 42 ºC, i el disparem en un local infraventilat on hi ha un incendi actiu amb flama, què es pot afirmar?",
+   "o": [
+    "L’agent extintor es troba en fase gasosa, actua per sufocació i se situarà a la part alta del local.",
+    "L’agent extintor es troba en fase líquida i gasosa, actua per refredament i se situarà a la part baixa del local.",
+    "L’agent extintor es troba en fase gasosa, actua per sufocació i se situarà a la part baixa del local.",
+    "L’agent extintor es troba en fase líquida i gasosa, actua per sufocació i se situarà a la part baixa del local."
+   ],
+   "a": 2,
+   "e": "La temperatura crítica del CO2 és 30,1 ºC (tema 10, p. 18): a 42 ºC no es pot mantenir liquat i està en fase gasosa. El CO2 actua principalment per sufocació i, com que és més dens que l'aire, s'acumula a la part baixa del local.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o091",
+   "tema": 8,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "El mecanisme d’extinció pel trencament de la reacció interna en cadena és una propietat molt important que té:",
+   "o": [
+    "L’escuma.",
+    "L'aigua.",
+    "La pols química seca.",
+    "El diòxid de carboni."
+   ],
+   "a": 2,
+   "e": "El mecanisme principal de la pols química seca és la inhibició, és a dir, la interrupció de la reacció en cadena; la sufocació és secundària. L'aigua actua per refredament i l'escuma i el CO2 per sufocació.",
+   "p": "32"
+  },
+  {
+   "id": "t08-o092",
+   "tema": 8,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Assenyaleu per a quin tipus d’intervenció serà més eficaç l’escuma d’alta expansió:",
+   "o": [
+    "Per a extingir incendis amb gran radiació",
+    "Totes les respostes són incorrectes",
+    "Per a inundar grans espais tancats, com bodegues de vaixell",
+    "Per a sufocar petits incendis a l’aire lliure, com cotxes o altres vehicles"
+   ],
+   "a": 2,
+   "e": "L'escuma d'alta expansió (més de 200:1) serveix per omplir grans espais tancats (hangars, magatzems, bodegues) pel gran volum de bombolles que genera.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o093",
+   "tema": 8,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Les següents propietats, entre altres, fan que el CO2 (diòxid de carboni) sigui un agent útil per a l’extinció d’incendis. Quina és falsa?",
+   "o": [
+    "Al descarregar l’agent extintor directament sobre el combustible, es produeix un descens de la temperatura amb un efecte de refredament",
+    "És un agent extintor molt mal conductor de l’electricitat",
+    "La descàrrega de CO2 genera en la proximitat de la superfície en combustió una atmosfera pobre en oxigen, la qual cosa provoca que l’oxidació es redueixi considerablement",
+    "És un agent extintor químicament actiu molt adequat per extingir focs de reactius químics que contenen oxigen, com el nitrat de cel·lulosa"
+   ],
+   "a": 3,
+   "e": "El CO2 actua per sufocació (redueix l'oxigen) i secundàriament per refredament pel canvi de fase, i no és conductor de l'electricitat. No és un agent químicament actiu: no actua per reacció química sinó per desplaçament de l'oxigen.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o094",
+   "tema": 8,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "En quin dels següents escenaris no és gens efectiu utilitzar CO2 (diòxid de carboni) com a agent extintor?",
+   "o": [
+    "En focs de quadres elèctrics",
+    "En focs de metalls com el magnesi",
+    "En focs superficials de líquids combustibles",
+    "En focs de gas butà"
+   ],
+   "a": 1,
+   "e": "Els agents gasosos com el CO2 són eficaços en focs de líquids (B) i gasos (C) i segurs amb tensió elèctrica. Els focs de metalls (classe D) requereixen pols especials, no CO2.",
+   "p": "27, 33"
+  },
+  {
+   "id": "t08-o095",
+   "tema": 8,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "Quanta escuma obtindré amb 12 litres d’escumogen al 6% i un índex d’expansió de 7?",
+   "o": [
+    "720 litres",
+    "840 litres",
+    "1.400 litres",
+    "140 litres"
+   ],
+   "a": 2,
+   "e": "Amb un 6% d'escumogen, 12 L donen 12/0,06 = 200 L d'escumant (aigua + escumogen). Amb un coeficient d'expansió de 7, s'obtenen 200 × 7 = 1.400 L d'escuma.",
+   "p": "31"
+  },
+  {
+   "id": "t08-o096",
+   "tema": 8,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "En quin dels següents combustibles líquids és més eficaç l’aigua com a agent extintor?",
+   "o": [
+    "El de temperatura d’inflamació entre 56ºC i 90ºC",
+    "El de temperatura d’inflamació < 21ºC",
+    "El de temperatura d’inflamació entre 21ºC i 56ºC",
+    "El de temperatura d’inflamació > 100ºC"
+   ],
+   "a": 3,
+   "e": "La major part del refredament de l'aigua s'obté en vaporitzar-se a 100 ºC. Si el líquid emet vapors inflamables per sota d'aquesta temperatura, l'aigua no el refreda prou; per tant és més eficaç en líquids amb temperatura d'inflamació superior a 100 ºC.",
+   "p": "29"
+  },
+  {
+   "id": "t08-o097",
+   "tema": 8,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "En l’extinció de focs superficials de líquids, les escumes actuen bàsicament per:",
+   "o": [
+    "Sufocació",
+    "Dilució",
+    "Trencament de la reacció en cadena",
+    "Refredament"
+   ],
+   "a": 0,
+   "e": "El mecanisme principal de l'escuma és la sufocació: forma una capa aïllant sobre la superfície del líquid que el separa de l'oxigen i evita que alliberi vapors. El refredament és secundari.",
+   "p": "30"
+  },
+  {
+   "id": "t08-o098",
+   "tema": 8,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "Les següents propietats, entre altres, fan que el CO2 sigui un agent útil per a l’extinció d’incendis. Quina d’elles és falsa?",
+   "o": [
+    "Té una gran capacitat de refredament",
+    "No condueix l’electricitat",
+    "Es reparteix per totes les zones de l’àrea incendiada",
+    "No és combustible i no reacciona amb la majoria de les substàncies"
+   ],
+   "a": 0,
+   "e": "El CO2 actua principalment per sufocació i només secundàriament per refredament; per tant no té una gran capacitat de refredament. Sí que és no conductor de l'electricitat.",
+   "p": "34"
+  },
+  {
+   "id": "t08-o099",
+   "tema": 8,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "L’escuma, es pot utilitzar en presència d’electricitat?",
+   "o": [
+    "Sí, si és escuma d’alta densitat",
+    "Sí",
+    "No",
+    "Sí, si és escuma de baixa densitat"
+   ],
+   "a": 2,
+   "e": "La majoria d'escumes estan basades en aigua i són conductores de l'electricitat, amb les mateixes limitacions que l'aigua en presència de tensió.",
+   "p": "32"
+  },
+  {
+   "id": "t08-o100",
+   "tema": 8,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Quines són les diferents formes d’extinció?",
+   "o": [
+    "Pels mitjans aeris i pels mitjans de terra",
+    "Per l’atac directe, per l’atac indirecte i pel contrafoc",
+    "Per inhibició, per ofegament i per refredament",
+    "Per desalimentació, per sufocament, per refredament i per inhibició química de la flama"
+   ],
+   "a": 3,
+   "e": "Les tècniques d'extinció eliminen un costat del tetraedre del foc: combustible (desalimentació o inanició), comburent (sufocació), calor (refredament) i reacció en cadena (inhibició química).",
+   "p": "26"
+  },
+  {
+   "id": "t08-o101",
+   "tema": 8,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "L’escalfament per convecció s’explica:",
+   "o": [
+    "Pel contacte directe entre partícules sòlides o líquides.",
+    "Per l’absorció i la reflexió de les matèries líquides i gasoses.",
+    "Per la densitat diferencial causada per diferent temperatura.",
+    "Per les ones electromagnètiques que transmeten energia."
+   ],
+   "a": 2,
+   "e": "La convecció és el transport de calor pel moviment d'un fluid: els fluids calents es tornen menys densos i pugen, i els freds, més densos, baixen, creant corrents de convecció. El contacte directe és conducció i les ones electromagnètiques, radiació.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o102",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Referent a la seva densitat, quin és l’ordre correcte dels següents gasos de més dens a menys dens?",
+   "o": [
+    "Gas propà, aire, gas natural i gas butà.",
+    "Gas butà, gas propà, aire i gas natural.",
+    "Aire, gas natural, gas propà i gas butà.",
+    "Gas propà, gas butà, aire i gas natural."
+   ],
+   "a": 1,
+   "e": "Densitats de vapor relatives a l'aire (aire = 1): butà ≈ 2,0, propà ≈ 1,55 i metà (gas natural) ≈ 0,55. L'ordre de més a menys dens és butà, propà, aire i gas natural.",
+   "p": "13"
+  },
+  {
+   "id": "t08-o103",
+   "tema": 8,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quina afirmació es CORRECTA?",
+   "o": [
+    "Els materials de construcció ceràmics es caracteritzen per una alta fragilitat i poca duresa.",
+    "En un incendi, la velocitat de carbonització de la fusta disminueix a mesura que avança la quantitat de fusta carbonitzada.",
+    "L’acer és un aliatge poc tenaç.",
+    "En el formigó armat, generalment, la pèrdua de capacitat resistent per efecte de la calor és lenta i reversible."
+   ],
+   "a": 1,
+   "e": "La capa carbonitzada que es forma a la superfície de la fusta actua com a aïllant tèrmic i protegeix l'interior de la peça, de manera que l'avanç de la carbonització es frena a mesura que creix la capa carbonitzada.",
+   "p": "22"
+  },
+  {
+   "id": "t08-o104",
+   "tema": 8,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Indiqueu l’afirmació CORRECTA respecte als materials constructius següents:",
+   "o": [
+    "El guix és un material combustible i amb baixa conductivitat tèrmica.",
+    "La fusta és un material combustible i amb baixa conductivitat tèrmica.",
+    "L’acer és un material no combustible i amb baixa conductivitat tèrmica.",
+    "El formigó és un material no combustible i amb alta conductivitat tèrmica."
+   ],
+   "a": 1,
+   "e": "La fusta és combustible i, com l'aire, és bona aïllant tèrmica (baixa conductivitat). Els metalls com l'acer són bons conductors, i el formigó i el guix no són combustibles.",
+   "p": "19"
+  },
+  {
+   "id": "t08-o105",
+   "tema": 8,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quin material emprat en els elements estructurals en la construcció és el que, quan es sotmet a l’acció d’un incendi, diem que pot trencar per disminució o manca de secció resistent, que suporta per igual les traccions i les compressions i que els fenòmens tèrmics no es traslladaran al llarg de l’estructura?",
+   "o": [
+    "La ceràmica (maons).",
+    "La fusta.",
+    "L’acer.",
+    "El formigó."
+   ],
+   "a": 1,
+   "e": "La fusta perd secció per la carbonització (per això se sobredimensiona), resisteix bé tant la tracció com la compressió i és bona aïllant tèrmica, de manera que la calor no es transmet al llarg de l'estructura com passaria en l'acer.",
+   "p": "22"
+  },
+  {
+   "id": "t08-o106",
+   "tema": 8,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "L’efecte de Spalling, es produeix quan el foc afecta les estructures de tipus...",
+   "o": [
+    "De fosa",
+    "De formigó",
+    "De fusta",
+    "Metàl·liques"
+   ],
+   "a": 1,
+   "e": "L'spalling és el despreniment de la capa superficial del formigó per l'evaporació de l'aigua interna, que genera tensions; deixa al descobert el ferro intern, que perd resistència de manera accelerada.",
+   "p": "22"
   }
  ]
 }

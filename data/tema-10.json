@@ -2396,6 +2396,132 @@
    "a": 3,
    "e": "Segons la definició clàssica (Arrhenius), un àcid és un electròlit que en dissolució aquosa allibera ions H⁺; per això a la neutralització HA + BOH → BA + H₂O l’àcid aporta l’hidrogen. Les bases dissolen greixos i tornen blau el tornasol, i cedir un parell d’electrons és propi d’una base de Lewis.",
    "p": "12 i 13"
+  },
+  {
+   "id": "t10-o044",
+   "tema": 10,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quina és la definició de calor específica?",
+   "o": [
+    "És la calor absorbida per un gram d’un líquid per canviar a estat gasós",
+    "És la calor que té un gram d’una substància quan es troba en una situació de repòs absolut",
+    "És la calor necessària per a elevar un grau centígrad de temperatura d’un gram de substància determinada",
+    "És la calor absorbida per un gram d’un sòlid per canviar d’estat sòlid a líquid"
+   ],
+   "a": 2,
+   "e": "La calor específica és la calor necessària per augmentar 1 ºC la temperatura d'una unitat de massa d'un material (en cal/g°C, d'un gram). Els canvis d'estat corresponen a la calor latent, no a l'específica.",
+   "p": "23"
+  },
+  {
+   "id": "t10-o045",
+   "tema": 10,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Quina d’aquestes afirmacions no és correcta:",
+   "o": [
+    "La transferència d’energia calorífica sempre va del cos que té més temperatura al que en té menys",
+    "Les unitats per mesurar la temperatura són: graus centígrads, graus Fahrenheit, graus Kelvin i calories",
+    "Si dos cossos estan a diferent temperatura i entren en contacte, tendiran a igualar les seves temperatures",
+    "L’energia calorífica és un tipus d’energia que tenen tots els cossos"
+   ],
+   "a": 1,
+   "e": "La calor es mesura en joules o calories, però la temperatura es mesura en graus Celsius, Fahrenheit o kelvin. Incloure les calories com a unitat de temperatura és l'afirmació incorrecta.",
+   "p": "22"
+  },
+  {
+   "id": "t10-o046",
+   "tema": 10,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "En quina fase es pot trobar el CO2 d’un extintor de 5’5 kg de capacitat, de forma cilíndrica i a una temperatura de 42ºC?",
+   "o": [
+    "En fase gasosa",
+    "En forma de neu carbònica",
+    "Una part en fase líquida i una part en fase gasosa",
+    "En fase líquida"
+   ],
+   "a": 0,
+   "e": "La temperatura crítica del diòxid de carboni és 30,1 ºC: per sobre d'aquesta temperatura no es pot mantenir liquat per molta pressió que hi hagi. A 42 ºC, tot el CO2 de l'extintor és en fase gasosa.",
+   "p": "18"
+  },
+  {
+   "id": "t10-o047",
+   "tema": 10,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "A temperatura i quantitat de matèria constant:",
+   "o": [
+    "La Llei de Charles afirma que el volum d’un gas no depèn de la seva pressió",
+    "La pressió d’un gas és directament proporcional al seu volum",
+    "El volum d’un gas és directament proporcional a la seva pressió",
+    "El volum d’un gas és inversament proporcional a la seva pressió"
+   ],
+   "a": 3,
+   "e": "Llei de Boyle-Mariotte: per a una mateixa massa de gas a temperatura constant, pressió i volum són inversament proporcionals (P·V = constant). La llei de Charles relaciona volum i temperatura, no la pressió.",
+   "p": "19"
+  },
+  {
+   "id": "t10-o048",
+   "tema": 10,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Segons la Llei de Boyle-Mariotte, si s’augmenta la pressió a una massa de gas i la temperatura es manté constant, el seu volum:",
+   "o": [
+    "Disminueix",
+    "Es el mateix",
+    "Augmenta",
+    "Es manté invariabl"
+   ],
+   "a": 0,
+   "e": "Segons Boyle-Mariotte, a temperatura constant pressió i volum són inversament proporcionals: quan augmenta la pressió, el volum disminueix.",
+   "p": "19"
+  },
+  {
+   "id": "t10-o049",
+   "tema": 10,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Per canviar l’aigua de l’estat sòlid al líquid a 0º C s’ha de subministrar una quantitat de calor anomenada calor latent de fusió, que val:",
+   "o": [
+    "90 calories per cada gram d’aigua",
+    "100 calories per cada gram d’aigua",
+    "80 calories per cada gram d’aigua",
+    "40 calories per cada gram d’aigua"
+   ],
+   "a": 2,
+   "e": "El manual dona una calor latent de fusió de l'aigua de 79,7 cal/g (333,1 kJ/kg), és a dir, unes 80 calories per gram per passar de gel a aigua líquida a 0 °C.",
+   "p": "24"
+  },
+  {
+   "id": "t10-o050",
+   "tema": 10,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Els gasos es caracteritzen perquè...",
+   "o": [
+    "Tenen el mateix volum si augmentem la temperatura",
+    "Tenen tendència a ocupar tot el volum de què disposen",
+    "Sempre hi ha una baixada de pressió",
+    "Sempre tenen la mateixa forma"
+   ],
+   "a": 1,
+   "e": "En l'estat gasós les forces de cohesió són molt febles i les molècules se separen: un gas no té forma ni volum propis i ocupa sempre tot el volum possible.",
+   "p": "15"
   }
  ]
 }

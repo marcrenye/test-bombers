@@ -2900,6 +2900,186 @@
    "a": 2,
    "e": "En enrotllar-se capes augmenta el radi del tambor: la força de tracció disminueix molt i, a canvi, augmenta la velocitat.",
    "p": "34"
+  },
+  {
+   "id": "t09-o077",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "El kWh és una unitat de:",
+   "o": [
+    "Treball, del Sistema Internacional d'Unitats.",
+    "Treball, i no és del Sistema Internacional d'Unitats.",
+    "Potència, i no és del Sistema Internacional d’Unitats.",
+    "Força, i no és del Sistema Internacional d’Unitats."
+   ],
+   "a": 1,
+   "e": "El kWh és una unitat d'energia (treball): el manual d'electricitat (Tema 11, p. 8) la dona com a unitat del consum elèctric. Al SI el treball i l'energia es mesuren en joules, i l'hora no és unitat del SI (1 kWh = 3,6·10⁶ J).",
+   "p": "6"
+  },
+  {
+   "id": "t09-o078",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Si un vehicle es desplaça a velocitat constant des d'un punt A fins a un punt B, podem assegurar que:",
+   "o": [
+    "La seva acceleració és de 0 m/s2.",
+    "La seva acceleració és de 10 m/s2.",
+    "La seva acceleració és la velocitat inicial dividida pel temps de recorregut.",
+    "La seva acceleració és la velocitat final dividida pel temps de recorregut."
+   ],
+   "a": 0,
+   "e": "En el moviment rectilini uniforme el cos es mou a velocitat constant, sense accelerar ni desaccelerar: a = 0.",
+   "p": "15"
+  },
+  {
+   "id": "t09-o079",
+   "tema": 9,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "El principi de la conservació de l’energia mecànica, quan només actuen forces conservatives, ens relaciona energia cinètica (Ec), energia mecànica (Em) i energia potencial (Ep). L’expressió correcta d’aquesta relació és:",
+   "o": [
+    "Ep = Em + Ec = constant",
+    "Em = Ec – Ep = constant",
+    "Em = Ec + Ep = constant",
+    "Ec = Em + Ep = constant"
+   ],
+   "a": 2,
+   "e": "L'energia mecànica total és la suma de la cinètica i la potencial, i sense forces dissipatives es manté constant: Etotal = Ec + Ep = constant.",
+   "p": "25"
+  },
+  {
+   "id": "t09-o080",
+   "tema": 9,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "S’aplica una força de 16 N a un cos de 8 kg de massa. Quina acceleració tindrà el cos?",
+   "o": [
+    "2 m/s2",
+    "0’5 m/s2",
+    "128 m/s2",
+    "24 m/s2"
+   ],
+   "a": 0,
+   "e": "Per la llei fonamental de la dinàmica, F = m·a, i per tant a = F/m = 16 N / 8 kg = 2 m/s².",
+   "p": "18"
+  },
+  {
+   "id": "t09-o081",
+   "tema": 9,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Respecte de la temperatura, quina de les següents afirmacions és CERTA?",
+   "o": [
+    "El seu valor és inversament proporcional a la velocitat de les partícules de les molècules que conformen el material del qual es mesura.",
+    "És una magnitud escalar.",
+    "En el sistema internacional d’unitats, la unitat de temperatura és el grau Celsius (ºC).",
+    "En l’escala de graus Fahrenheit (ºF) es pren com a valor 0 ºF la temperatura normal corporal humana."
+   ],
+   "a": 1,
+   "e": "El manual de Física posa la temperatura com a exemple de magnitud escalar: es defineix amb un número i una unitat, sense direcció ni sentit. La unitat SI de temperatura és el kelvin, no el grau Celsius.",
+   "p": "9"
+  },
+  {
+   "id": "t09-o082",
+   "tema": 9,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Quin volum té un dipòsit de 50 cm2 de superfície i 20 cm d’alçada?",
+   "o": [
+    "10.000 l",
+    "1.000 l",
+    "1 l",
+    "1.000 m3"
+   ],
+   "a": 2,
+   "e": "Volum = superfície × alçada = 50 cm² × 20 cm = 1.000 cm³. Com que 1 L = 1.000 cm³, el dipòsit té 1 litre.",
+   "p": "6"
+  },
+  {
+   "id": "t09-o083",
+   "tema": 9,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Afirmar que per una instal·lació elèctrica circula un corrent de 0,3 mA d’intensitat, és afirmar que la intensitat que circula per la instal·lació és de:",
+   "o": [
+    "3 ampers.",
+    "30 microampers.",
+    "300 microampers.",
+    "0,3 microampers."
+   ],
+   "a": 2,
+   "e": "El prefix mili (m) val 10⁻³ i el micro (μ) 10⁻⁶, per tant 1 mA = 1.000 μA i 0,3 mA = 300 μA.",
+   "p": "7"
+  },
+  {
+   "id": "t09-o084",
+   "tema": 9,
+   "of": {
+    "any": "2019",
+    "conv": "81/19.2"
+   },
+   "q": "Un cargol de banc de l'aula de tecnologia té un pas de rosca de 0,5 cm i una maneta de 10 cm. Si s'aplica una força de 100 N a l'extrem de la maneta, el cargol subjectarà la peça amb una força aproximada de: (preneu pi=3,14)",
+   "o": [
+    "12.560 N",
+    "7.425 N",
+    "18.364 N",
+    "1.256 N"
+   ],
+   "a": 0,
+   "e": "Pel principi de conservació del treball, l'avantatge mecànic és la relació entre recorreguts (d entrada / d sortida). En una volta la maneta recorre 2π·0,1 m ≈ 0,628 m i el cargol (pla inclinat enrotllat) avança 0,005 m: AM ≈ 125,6, i 100 N · 125,6 ≈ 12.560 N.",
+   "p": "29"
+  },
+  {
+   "id": "t09-o085",
+   "tema": 9,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Hem d'aixecar un objecte que pesa 500 kg. Per fer la maniobra disposem d'un cabrestant que no podem ancorar a la vertical de la càrrega. Per solucionar-ho muntem una politja i fem un desviament de manera que la tracció es fa des d'uns 140 graus de la vertical. Quina tracció ha de fer el cabrestant? I quant ha de suportar l'ancoratge de la politja?",
+   "o": [
+    "El cabrestant suporta la meitat de la càrrega ja que la politja és fixa. L'ancoratge de la politja és el doble de la càrrega.",
+    "El cabrestant, 500 kg. L'ancoratge de la politja, menys de 500 kg.",
+    "El cabrestant, més de 500 kg. L'ancoratge de la politja la meitat de la càrrega.",
+    "El cabrestant, la meitat de la càrrega. L'ancoratge de la politja menys de 500 kg."
+   ],
+   "a": 1,
+   "e": "Una politja fixa només canvia la direcció de la corda (AM = 1), per tant el cabrestant ha de fer la mateixa tensió que el pes: 500 kg. L'ancoratge de la politja suporta la resultant de les dues tensions de 500 kg; si formen un angle obert de 140°, la resultant és ≈ 2·500·cos 70° ≈ 340 kg, és a dir, menys de 500 kg.",
+   "p": "34"
+  },
+  {
+   "id": "t09-o086",
+   "tema": 9,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Com s'anomena el moment d’una força tangencial aplicada a una determinada distància d’un eix de rotació, que en un motor equival al moment de torsió del cigonyal o de l’eix motor i representa la capacitat de produir treball?",
+   "o": [
+    "Potència indicada i s’expressa en cavalls de vapor (cv) o en watts (W).",
+    "Treball motriu i s'expressa en joules (J).",
+    "Parell motor i s’expressa en newtons per metre (Nm).",
+    "Potència efectiva i s’expressa en cavalls de vapor (CV) o en watts (W)."
+   ],
+   "a": 2,
+   "e": "El parell de forces o moment de força (M o T) es mesura en newton-metre (Nm), i el motor transmet un parell de forces a les rodes a través de la transmissió: és el parell motor. Compte amb la redacció: la unitat és el newton-metre (producte), no «newtons per metre».",
+   "p": "10"
   }
  ]
 }

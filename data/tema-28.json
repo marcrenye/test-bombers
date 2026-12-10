@@ -2561,6 +2561,186 @@
    "a": 3,
    "e": "Els riscos poden ser físics (foc, trànsit, atmosferes tòxiques), estructurals (edificis col·lapsats), ambientals (neu, fred, inundació) o de comportament (persones alterades, risc biològic).",
    "p": "30"
+  },
+  {
+   "id": "t28-o039",
+   "tema": 28,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En referència a les compressions toràciques d’alta qualitat en una situació d’aturada cardiorespiratòria, assenyaleu la resposta CORRECTA:",
+   "o": [
+    "La profunditat de les compressions no ha de superar en cap cas els 4 centímetres.",
+    "No deixeu que el tòrax s’expandeixi totalment després de cada compressió.",
+    "Sempre que sigui possible, feu les compressions amb el tòrax sobre una superfície dura.",
+    "Comprimiu el tòrax a un ritme que no superi les 100 compressions per minut."
+   ],
+   "a": 2,
+   "e": "La qualitat de la RCP exigeix compressions al centre del tòrax de 5-6 cm de profunditat, a 100-120 per minut i deixant que el tòrax es reexpandeixi completament; per això fer-les sobre una superfície dura és l'única afirmació correcta. Limitar-les a 4 cm, no deixar reexpandir el tòrax o no passar de 100/min contradiu el manual.",
+   "p": "24"
+  },
+  {
+   "id": "t28-o040",
+   "tema": 28,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Quan obrim la via aèria, si sospitem que hi ha una lesió cervical, quina maniobra farem conjuntament amb l’obertura de la via aèria?",
+   "o": [
+    "Dues insuflacions.",
+    "Posarem collarí.",
+    "Control cervical.",
+    "Tracció del coll."
+   ],
+   "a": 2,
+   "e": "Davant la mínima sospita de lesió cervical cal mantenir alineada la columna cervical (control cervical) i, en víctimes traumàtiques, obrir la via aèria amb la maniobra de tracció mandibular. Fer tracció del coll o perdre temps posant el collarí abans d'obrir la via aèria no és el que es demana.",
+   "p": "21-22"
+  },
+  {
+   "id": "t28-o041",
+   "tema": 28,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Quan comenceu a ventilar un pacient en aturada respiratòria, trobeu que té una gran dificultat perquè li entri aire a les vies respiratòries. Què fareu en primer lloc?",
+   "o": [
+    "Comprovar que la maniobra front-mentó està feta correctament",
+    "Seguir ventilant, però fent més força",
+    "Emprar la maniobra de Heimlich",
+    "Donar-li 5 cops a l’esquena"
+   ],
+   "a": 0,
+   "e": "Les maniobres d'obertura de la via aèria són essencials abans d'iniciar la ventilació, i cal garantir una via aèria permeable per assegurar una ventilació eficaç. Si l'aire no entra, el primer és revisar que la maniobra front-mentó s'ha fet bé; la maniobra de Heimlich i els cops a l'esquena són per a víctimes conscients amb OVACE.",
+   "p": "22-23"
+  },
+  {
+   "id": "t28-o042",
+   "tema": 28,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Un cop assegurat l’entorn, valoreu un pacient inconscient. Trobeu que respira i respon a estímuls sonors. Quina ha de ser la vostra actitud?",
+   "o": [
+    "Fer dues ventilacions i reavaluar-lo",
+    "Atès que respira, suposeu que té pols i, per tant, espereu que arribi una ambulància",
+    "Comprovar si respon a estímuls dolorosos",
+    "Col·locar-lo en posició lateral de seguretat mentre demaneu ajut"
+   ],
+   "a": 3,
+   "e": "La posició lateral de seguretat s'aplica a persones inconscients amb respiració espontània adequada i sense sospita de traumatisme, i s'hi manté mentre s'espera l'arribada dels serveis d'emergència. Fer ventilacions a qui respira o limitar-se a esperar sense protegir la via aèria no és correcte.",
+   "p": "25"
+  },
+  {
+   "id": "t28-o043",
+   "tema": 28,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "En l’actuació, davant de lesions o sospita de lesions de la columna vertebral:",
+   "o": [
+    "No hem de treure mai el casc",
+    "És bàsic mantenir sempre l’eix longitudinal del cos (cap – coll – tronc – pelvis – extremitats)",
+    "Es pot girar el cap si resta inconscient i no es queixa de dolor",
+    "Hem de fer seure el pacient perquè respiri millor"
+   ],
+   "a": 1,
+   "e": "En sospita de traumatisme vertebral o medul·lar, totes les mobilitzacions s'han de fer en bloc, amb comandament únic, mantenint l'eix cap-tronc-extremitats alineat i evitant torsions. Girar el cap o fer seure el pacient trencaria aquest eix.",
+   "p": "28"
+  },
+  {
+   "id": "t28-o044",
+   "tema": 28,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "En el cas d’una hemorràgia important de tipus arterial, quina serà l’actuació prioritària?",
+   "o": [
+    "Comprimir la ferida amb unes gases",
+    "Elevar el membre sagnant",
+    "Netejar la ferida",
+    "Avaluar el volum de sang perduda"
+   ],
+   "a": 0,
+   "e": "El primer pas en el control d'una hemorràgia és aplicar pressió directa sobre la ferida amb una gasa, un drap net o el mateix guant. L'elevació del membre ja no es considera una tècnica prioritària, i netejar la ferida o avaluar el volum perdut no aturen el sagnat.",
+   "p": "21"
+  },
+  {
+   "id": "t28-o045",
+   "tema": 28,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Segons el que marca actualment l’European Resuscitation Council, en el suport vital bàsic a l’adult:",
+   "o": [
+    "El ritme de compressions toràciques i insuflacions en la reanimació cardiopulmonar (RCP) és de 12 i 5 respectivament",
+    "Avaluarem primer la presència o no de pols carotidi, i a continuació, l’obertura de la via aèria",
+    "Avaluarem en primer lloc l’estat de consciència, i a continuació, si el pacient està inconscient, obrirem la via i avaluarem la ventilació i, si aquesta és defectuosa, donarem dues insuflacions i posteriorment alertarem",
+    "Avaluarem en primer lloc l’estat de consciència, i a continuació, si el pacient està inconscient, obrirem la via i avaluarem la ventilació i, si aquesta és defectuosa, alertarem"
+   ],
+   "a": 3,
+   "e": "La cadena de supervivència comença identificant que la persona no respon i no respira amb normalitat i activant immediatament el 112; després s'inicia la RCP. L'opció que fa dues insuflacions abans d'alertar és el protocol antic, i el pols carotidi no és el primer que es valora.",
+   "p": "6"
+  },
+  {
+   "id": "t28-o046",
+   "tema": 28,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Quin és el tractament bàsic de l’aturada cardíaca?",
+   "o": [
+    "La maniobra de Heimlich",
+    "El massatge cardíac",
+    "La ventilació pulmonar",
+    "L’electroxoc"
+   ],
+   "a": 1,
+   "e": "La RCP consisteix en compressions toràciques al centre del tòrax, i quan no es poden fer ventilacions s'han de mantenir compressions toràciques contínues: el massatge cardíac és el tractament bàsic. La desfibril·lació requereix DEA i la maniobra de Heimlich és per a l'OVACE.",
+   "p": "24"
+  },
+  {
+   "id": "t28-o047",
+   "tema": 28,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Entre les afirmacions següents sobre els DEA, quina és CORRECTA?",
+   "o": [
+    "Si no s’indica cap descàrrega, passats 20 segons reinicieu l'RCP amb 30 compressions.",
+    "Si hi ha més d’un socorrista, continueu l’RCP mentre es col·loquen els pegats.",
+    "La posició dels elèctrodes que es mostra al DEA o als pegats no és important.",
+    "La gent no formada pot realitzar compressions toràciques però no pot utilitzar un DEA."
+   ],
+   "a": 1,
+   "e": "Un cop confirmada l'aturada s'inicia la RCP i el DEA s'instal·la tan aviat com es pugui, sense aturar les compressions mentre es col·loquen els pegats. Els elèctrodes es posen seguint les instruccions del dispositiu, i quan no s'indica descàrrega cal reprendre immediatament la RCP, sense esperar 20 segons.",
+   "p": "25"
+  },
+  {
+   "id": "t28-o048",
+   "tema": 28,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Si durant la realització de maniobres de suport vital bàsic (SVB) l’anàlisi del desfibril·lador (DEA) ens diu que la descàrrega no està indicada, què cal fer?",
+   "o": [
+    "Reiniciar de forma immediata les compressions toràciques.",
+    "Reiniciar el DEA perquè amb tota probabilitat es tracta d’un error de programari (software).",
+    "Comprovar si la víctima respira.",
+    "Posar la víctima en posició lateral de seguretat (PLS)."
+   ],
+   "a": 0,
+   "e": "Quan el DEA indica que la descàrrega no està recomanada, s'ha de reprendre immediatament la RCP començant per les compressions toràciques, i mantenir-la uns 2 minuts fins a la nova anàlisi. Reiniciar el DEA, aturar-se a comprovar la respiració o posar la víctima en PLS interromp les compressions.",
+   "p": "25"
   }
  ]
 }

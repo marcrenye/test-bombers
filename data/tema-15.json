@@ -2003,6 +2003,258 @@
    "a": 2,
    "e": "L'estructura es forma per la repetició d'un pòrtic: jàssera de formigó (normalment una biga delta o jàssera de cantell) sobre pilars també de formigó.",
    "p": "32"
+  },
+  {
+   "id": "t15-o028",
+   "tema": 15,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quin seria el material més adequat per construir una paret de càrrega?",
+   "o": [
+    "CLT (Cross-Laminated Timber).",
+    "Totxana.",
+    "Supermaó.",
+    "Blocs o pavès de vidre."
+   ],
+   "a": 0,
+   "e": "El manual indica que la fusta laminada s'utilitza per a bigues i parets (també parets o sostres estructurals). En canvi, els súper-maons són maons lleugers per a envans i la totxana és maó foradat; el vidre no és un material portant.",
+   "p": "13"
+  },
+  {
+   "id": "t15-o029",
+   "tema": 15,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Què s’ha de tenir en consideració de la fusta emprada en la construcció?",
+   "o": [
+    "Que les característiques de la fusta laminada no depenen de la seva anisotropia.",
+    "Que té una alta conductivitat tèrmica.",
+    "Que és conductora de l’electricitat.",
+    "Que supera de manera similar les tensions de tracció i de compressió."
+   ],
+   "a": 3,
+   "e": "Segons el quadre esforç-material, la fusta treballa bé tant a tracció com a compressió (tensions de ruptura orientatives de 700-900 i 400-700 kg/cm²). No és bona conductora: el manual de teoria del foc la cita com a bon aïllant.",
+   "p": "9"
+  },
+  {
+   "id": "t15-o030",
+   "tema": 15,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Seleccioneu l’afirmació CORRECTA:",
+   "o": [
+    "El revoltó ceràmic es fa servir en forjats unidireccionals.",
+    "El formigó disminueix al 50% la seva resistència als 100ºC.",
+    "El vidre trempat ha rebut un tractament per augmentar la fragilitat.",
+    "El component majoritari del formigó és el ciment."
+   ],
+   "a": 0,
+   "e": "El manual mostra el revoltó com a complement de forjats, per exemple en el forjat unidireccional de bigues de formigó prefabricades amb revoltó pla, o en sostres de bigues metàl·liques o de fusta amb revoltó.",
+   "p": "23"
+  },
+  {
+   "id": "t15-o031",
+   "tema": 15,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "El formigó en massa és una barreja homogènia de…",
+   "o": [
+    "Ciment tipus I i aigua",
+    "Ciment, aigua i els àrids corresponents",
+    "Ciment tipus II, aigua i els corresponents rodons de l’armadura",
+    "Ciment tipus II i aigua"
+   ],
+   "a": 1,
+   "e": "Segons el manual, el formigó és conglomerant + aigua + àrids. El formigó en massa no porta armadures d'acer, que és el que el diferencia del formigó armat.",
+   "p": "10"
+  },
+  {
+   "id": "t15-o032",
+   "tema": 15,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Quina de les propietats següents no correspon al guix?",
+   "o": [
+    "Adherent",
+    "Resistent",
+    "D’adormiment ràpid",
+    "Soluble"
+   ],
+   "a": 1,
+   "e": "Al quadre comparatiu dels conglomerants, el guix presenta expansivitat, resistència baixa i flexibilitat baixa; per això el seu ús més comú són els revestiments interiors.",
+   "p": "11"
+  },
+  {
+   "id": "t15-o033",
+   "tema": 15,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Quin dels següents materials NO és un aglomerant en el sentit estricte?",
+   "o": [
+    "Guix",
+    "Calç",
+    "Ciment",
+    "Morter de calç"
+   ],
+   "a": 3,
+   "e": "Els conglomerants són el guix, la calç i el ciment. El morter és una mescla de conglomerant + aigua + sorra, així que el morter de calç no és un aglomerant, sinó un producte que en conté.",
+   "p": "10"
+  },
+  {
+   "id": "t15-o034",
+   "tema": 15,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Assenyala la resposta INCORRECTA referent a les parets de càrrega:",
+   "o": [
+    "Acostumen a disposar de poques obertures.",
+    "Treballen principalment a compressió.",
+    "El gruix d’aquestes caracteritza la seva capacitat resistent.",
+    "Els forjats que s'hi recolzen disposen d’àbacs, els quals serveixen per evitar el punxonament."
+   ],
+   "a": 3,
+   "e": "Les parets de càrrega treballen a compressió, el gruix (20-60 cm) en determina la capacitat portant i les obertures grans són un punt crític. Els àbacs contra el punxonament són propis dels forjats reticulars sobre pilars, no dels murs de càrrega.",
+   "p": "19"
+  },
+  {
+   "id": "t15-o035",
+   "tema": 15,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Quan parlem d’una paret de peu i mig, en format de peu català (de 2 peus iguals a 3 pams), ens referim a una paret amb un gruix de:",
+   "o": [
+    "Uns 15 cm aproximadament.",
+    "Uns 25 cm aproximadament.",
+    "Uns 45 cm aproximadament.",
+    "Uns 60 cm aproximadament."
+   ],
+   "a": 2,
+   "e": "El format català de maó és de 30x15 cm (la llargada és un peu). Una paret d'un peu fa uns 30 cm de gruix, i una de peu i mig, uns 45 cm.",
+   "p": "12"
+  },
+  {
+   "id": "t15-o036",
+   "tema": 15,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Una jàssera de formigó armat tindrà en el seu interior:",
+   "o": [
+    "Igual nombre de barres d’acer a la seva part superior que inferior.",
+    "Més barres d’acer als llocs on la peça és sotmesa a tracció.",
+    "Més barres d’acer als llocs on la peça és sotmesa a compressió.",
+    "Solament barres d’acer a la seva part inferior."
+   ],
+   "a": 1,
+   "e": "El formigó resisteix molt poc a tracció (< 25 kg/cm²) i l'acer hi resisteix molt bé. En una jàssera que treballa a flexió (compressió + tracció), les barres d'acer es concentren a les zones traccionades.",
+   "p": "9"
+  },
+  {
+   "id": "t15-o037",
+   "tema": 15,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "En un edifici construït en fàbrica de maó, quina d’aquestes parets no és estructural?",
+   "o": [
+    "Paret de trava",
+    "Paret de tancament",
+    "Paret divisòria interior",
+    "Paret de càrrega"
+   ],
+   "a": 2,
+   "e": "Les divisions interiors (envans) són elements no estructurals. En un edifici de fàbrica de maó, les parets de càrrega i les de trava són elements verticals estructurals, i les parets exteriors també hi fan de portants.",
+   "p": "24"
+  },
+  {
+   "id": "t15-o038",
+   "tema": 15,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "El comportament dels elements estructurals segueix un criteri en aguantar les seves càrregues, amb quina seqüència?",
+   "o": [
+    "Amb les deformacions es generen accions derivades dels esforços, que amb valor elevat impliquen la disminució de tensions.",
+    "Les tensions generen esforços i el seu valor s’incrementa amb les accions derivades de les deformacions.",
+    "Les tensions i les accions en valor excessiu impliquen un increment de deformacions i una disminució dels esforços.",
+    "Les accions generen esforços, els esforços generen tensions, i si el valor és excessiu es produeixen deformacions."
+   ],
+   "a": 3,
+   "e": "Les accions (permanents, variables, accidentals) generen esforços interns en els elements. Aquests esforços poden provocar deformacions i, si superen certs límits, lesions o fins i tot el col·lapse.",
+   "p": "6"
+  },
+  {
+   "id": "t15-o039",
+   "tema": 15,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "L’element de construcció “envanets de sostre mort”, en quin tipus de coberta el trobarem?",
+   "o": [
+    "En les metàl·liques de xapa grecada",
+    "En les lleugeres de fibrociment",
+    "En les planes",
+    "En les inclinades de teula ceràmica"
+   ],
+   "a": 3,
+   "e": "A l'esquema de tancaments del manual, la coberta amb envanets de sostre mort correspon a la coberta inclinada (de teula), no a la coberta plana.",
+   "p": "24"
+  },
+  {
+   "id": "t15-o040",
+   "tema": 15,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "En un pilar de formigó armat, quins esforços absorbeix principalment l’armadura d’acer?",
+   "o": [
+    "Únicament els de vinclament",
+    "Únicament els de compressió",
+    "Únicament els de tracció",
+    "Els de tracció i part dels de compressió"
+   ],
+   "a": 3,
+   "e": "Segons el quadre esforç-material, l'acer treballa bé a tracció i també a compressió (vigilant el vinclament). En un pilar de formigó armat, l'armadura absorbeix les traccions i col·labora amb el formigó a compressió.",
+   "p": "9"
+  },
+  {
+   "id": "t15-o041",
+   "tema": 15,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "Utilitzarem un sistema de pilotatge quan…",
+   "o": [
+    "Quan l’estructura de l’edifici que tenim previst construir en terreny resistent sigui d’obra de fàbrica",
+    "Quan el terreny sigui de tipus granític",
+    "El tipus de terreny on tenim previst construir sigui no resistent",
+    "El tipus de terreny on tenim previst construir sigui resistent"
+   ],
+   "a": 2,
+   "e": "Els pilots o micropilots es fan servir quan el terreny superficial és feble o inestable i cal transmetre les càrregues a capes més profundes i resistents.",
+   "p": "17"
   }
  ]
 }

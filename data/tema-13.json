@@ -3158,6 +3158,204 @@
    "a": 1,
    "e": "El sistema d'oscil·lació mou el raig de costat a costat entre dos límits mitjançant un mecanisme accionat per una turbina moguda per l'aigua d'extinció.",
    "p": "47-48"
+  },
+  {
+   "id": "t13-o053",
+   "tema": 13,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Una de les propietats dels fluids és la seva viscositat dinàmica. Quina és la unitat de mesura d’aquesta propietat en el Sistema Internacional?",
+   "o": [
+    "Pa·s.",
+    "Poise.",
+    "N·s.",
+    "La viscositat dinàmica és un propietat adimensional."
+   ],
+   "a": 0,
+   "e": "El manual d'hidràulica indica que la viscositat dinàmica (η) es mesura en Pa·s al SI (l'aigua té 0,001 Pa·s). El poise és una unitat CGS, no del SI, i la viscositat no és adimensional.",
+   "p": "6"
+  },
+  {
+   "id": "t13-o054",
+   "tema": 13,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Amb quines unitats base del sistema internacional expressem la pressió:",
+   "o": [
+    "Kg·m-1·s-2",
+    "N",
+    "Kg·m·s-2",
+    "Kg·cm-2"
+   ],
+   "a": 0,
+   "e": "P = F/S i 1 Pa = 1 N/m². Com que F = m·a, 1 N = 1 kg·m·s⁻², i per tant 1 Pa = kg·m⁻¹·s⁻². El newton sol és una unitat de força (kg·m·s⁻²) i el kg/cm² no és del SI.",
+   "p": "7-8"
+  },
+  {
+   "id": "t13-o055",
+   "tema": 13,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Les unitats de cabal en el sistema internacional (SI) són de:",
+   "o": [
+    "m3·s-1",
+    "m2·s",
+    "l/m2",
+    "galons/s"
+   ],
+   "a": 0,
+   "e": "Q = V/t = S·v; el manual especifica que al SI el cabal s'expressa en m³/s. Els l/min o m³/h són d'ús habitual però no del SI.",
+   "p": "13"
+  },
+  {
+   "id": "t13-o056",
+   "tema": 13,
+   "of": {
+    "any": "1999",
+    "conv": "41/99"
+   },
+   "q": "Una mateixa persona farà més pressió sobre la superfície si:",
+   "o": [
+    "Porta raquetes de neu",
+    "Va calçada amb bótes",
+    "Porta esquís",
+    "Totes igual"
+   ],
+   "a": 1,
+   "e": "La pressió és força per unitat de superfície (P = F/S). Amb el mateix pes, les botes tenen menys superfície de suport que les raquetes o els esquís, que reparteixen el pes sobre una superfície més gran.",
+   "p": "7"
+  },
+  {
+   "id": "t13-o057",
+   "tema": 13,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "En les mateixes condicions meteorològiques i al mateix moment, on tindríem una pressió atmosfèrica i una pressió parcial d’oxigen menor?",
+   "o": [
+    "A 300 m d’alçada",
+    "A 150 m d’alçada",
+    "A 100 m d’alçada",
+    "A 50 m d’alçada"
+   ],
+   "a": 0,
+   "e": "La pressió atmosfèrica disminueix amb l'altitud perquè hi ha menys aire per damunt (uns 0,129 m.c.a. per cada 100 m). Com que la proporció d'oxigen de l'aire no canvia, la pressió parcial d'oxigen també serà menor al punt més alt, 300 m.",
+   "p": "9"
+  },
+  {
+   "id": "t13-o058",
+   "tema": 13,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Què és la pressió atmosfèrica en un punt?",
+   "o": [
+    "La força del vent, per unitat de superfície, en aquest punt.",
+    "El pes de l’aire més la força del vent",
+    "El pes, per unitat de superfície, de la columna d’aire situada a sobre d’aquest punt",
+    "La pressió real d’aquest punt menys la mesurada a nivell de mar"
+   ],
+   "a": 2,
+   "e": "L'atmosfera té un pes que exerceix una força sobre la Terra, i la pressió és força per unitat de superfície (P = F/S, p. 7). Per tant, la pressió atmosfèrica és el pes de la columna d'aire que hi ha sobre el punt, per unitat de superfície. El vent no hi intervé.",
+   "p": "8"
+  },
+  {
+   "id": "t13-o059",
+   "tema": 13,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "La pressió atmosfèrica amb l’altura...",
+   "o": [
+    "Depèn de si és de dia o de nit",
+    "Augmenta",
+    "Disminueix",
+    "No presenta variacions"
+   ],
+   "a": 2,
+   "e": "La pressió atmosfèrica disminueix amb l'altitud, perquè disminueix la quantitat d'aire que queda per damunt (aproximadament 0,129 m.c.a. per cada 100 m d'ascens).",
+   "p": "9"
+  },
+  {
+   "id": "t13-o060",
+   "tema": 13,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Disposem d'una instal·lació de mànegues de 45 mm que es bifurca en dues de 25 mm i que tornen a confluir en una sola mànega de 45 mm. Una de les dues mànegues de 25 mm, la A, és el doble de llarga que la B. Quina de les dues instal·lacions té més pèrdues de pressió per fregament, la A o la B?",
+   "o": [
+    "La A, perquè en tenir més longitud, el cabal és inferior.",
+    "La A, tal com es reflecteix a les corbes de pèrdues de càrrega.",
+    "Tenen les mateixes pèrdues, ja que la llargada no influeix en les pèrdues de càrrega.",
+    "Tenen les mateixes pèrdues, ja que en disminuir el cabal a la A també hi disminueixen les pèrdues."
+   ],
+   "a": 3,
+   "e": "A la bifurcació i a la confluència les dues branques comparteixen els mateixos punts inicial i final, de manera que la pèrdua de càrrega entre aquests punts és la mateixa per a totes dues. Com que les pèrdues són proporcionals a la longitud i al quadrat del cabal, per la branca més llarga hi circula menys cabal i les pèrdues s'igualen (el cabal es reparteix segons com siguin les conduccions). Trampa: la llargada sí que influeix, però en el repartiment de cabal.",
+   "p": "21"
+  },
+  {
+   "id": "t13-o061",
+   "tema": 13,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "L’enunciat del principi de Pascal de la hidràulica diu:",
+   "o": [
+    "Que la pressió que es fa en un punt qualsevol d’un líquid es transmet a la mateixa intensitat i en totes les direccions a tots els punts del líquid",
+    "Que amb el doble de pes es necessita el doble de superfície per mantenir la mateixa pressió sobre el terra",
+    "Que la pressió atmosfèrica equilibra el pes d’una columna de fluid quan es fa el buit a la part alta d’aquesta columna de fluid",
+    "Totes les respostes proposades són correctes"
+   ],
+   "a": 0,
+   "e": "El principi de Pascal diu que la pressió exercida en un punt qualsevol d'un líquid tancat i en repòs es transmet amb la mateixa intensitat i en totes les direccions a tots els punts del líquid i a les parets del recipient. És la base del gat hidràulic.",
+   "p": "11"
+  },
+  {
+   "id": "t13-o062",
+   "tema": 13,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "El carburador en un motor, per fer la barreja aire/gasolina, aprofita un efecte físic anomenat:",
+   "o": [
+    "Efecte Coriolis.",
+    "Efecte Venturi.",
+    "La llei de Boyle-Mariotte de dinàmica de fluids.",
+    "La primera llei de Newton."
+   ],
+   "a": 1,
+   "e": "L'efecte Venturi: en un estretament el fluid accelera i la pressió disminueix. El manual cita els carburadors com a aplicació: a l'estret l'aire accelera i la baixa pressió aspira el combustible.",
+   "p": "25"
+  },
+  {
+   "id": "t13-o063",
+   "tema": 13,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "En un hidrant contra incendis, la pressió és màxima quan:",
+   "o": [
+    "El cabal és zero.",
+    "El cabal és el nominal.",
+    "El cabal és màxim.",
+    "El cabal és proporcional al factor K"
+   ],
+   "a": 0,
+   "e": "La corba característica d'un hidrant segueix el principi de més pressió, menys cabal i viceversa: la pressió màxima és la pressió en estàtic, és a dir, amb cabal zero. Quan es comença a demanar aigua, la pressió cau, per això una pressió estàtica alta no garanteix un bon hidrant.",
+   "p": "36"
   }
  ]
 }

@@ -1703,6 +1703,24 @@
    "a": 0,
    "e": "L'aigua debilita murs, fonaments i talussos; per això cal fer un reconeixement visual previ abans d'accedir a edificis inundats.",
    "p": "26"
+  },
+  {
+   "id": "t34-o003",
+   "tema": 34,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "Quins serien els mètodes per calcular el retorn dels aiguats en una determinada conca?",
+   "o": [
+    "No es poden calcular",
+    "Mètodes estadístics",
+    "Mètodes empírics o directes",
+    "Mètodes històrics o indirectes"
+   ],
+   "a": 1,
+   "e": "El manual defineix el període de retorn com un concepte estadístic, que indica cada quants anys, de mitjana, pot passar un episodi d'inundació (amb una probabilitat anual associada). Les dades històriques serveixen per elaborar-ne les cartografies, però el càlcul és estadístic.",
+   "p": "10"
   }
  ]
 }

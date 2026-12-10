@@ -2774,6 +2774,150 @@
    "a": 3,
    "e": "L’ordre és: 1) desconnectar, 2) prevenir la realimentació, 3) verificar l’absència de tensió, 4) posar a terra i en curtcircuit, 5) protegir i senyalitzar. Desconnectar va primer, la verificació va abans de la posada a terra i la realimentació és el pas 2. Per reposar la tensió es desfan en ordre invers.",
    "p": "28 i 29"
+  },
+  {
+   "id": "t12-o030",
+   "tema": 12,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "En circuits elèctrics, pots trobar un element de protecció que s’anomena fusible. De què protegeix aquest element?",
+   "o": [
+    "De sobreintensitats perquè, en cas de donar-se, no es fongui el cablejat aigües amunt, és a dir el cablejat que transporta electricitat fins al fusible.",
+    "De sobreintensitats perquè, en cas de donar-se, no es fongui el cablejat aigües avall, és a dir el cablejat que transporta electricitat des del fusible en direcció als receptors.",
+    "De sobrevoltatges perquè, en cas de donar-se, es fongui i desconnecti el circuit abans de malmetre els receptors.",
+    "De sobrevoltatges perquè, en cas de donar-se, es fongui i desconnecti el circuit i eviti contactes indirectes que podrien causar danys als usuaris."
+   ],
+   "a": 1,
+   "e": "Els fusibles es fonen quan el corrent supera el valor nominal i protegeixen cables i equips contra sobrecàrregues i curtcircuits (sobreintensitats), no contra sobretensions. Protegeixen el que alimenten, és a dir, el cablejat aigües avall (per exemple, els fusibles de la CGP protegeixen la línia general d'alimentació).",
+   "p": "21"
+  },
+  {
+   "id": "t12-o031",
+   "tema": 12,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "En una instal·lació d’enllaç per a un edifici amb centralització de comptadors, el comptador el trobarem entre:",
+   "o": [
+    "El fusible de seguretat i l’interruptor de control de potència.",
+    "L’interruptor de control de potència i l’interruptor general automàtic.",
+    "La línia general d’alimentació i el fusible de seguretat.",
+    "L’interruptor general de maniobra i el fusible de seguretat."
+   ],
+   "a": 0,
+   "e": "La derivació individual comença a l'embarrat general amb els fusibles de seguretat, comprèn l'equip de mesura (comptador) i acaba als dispositius generals de comandament i protecció de l'habitatge, el primer dels quals és l'ICP (quan n'hi ha). Per tant, el comptador queda entre el fusible de seguretat i l'ICP.",
+   "p": "18"
+  },
+  {
+   "id": "t12-o032",
+   "tema": 12,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "La caixa general de protecció (CGP) té la funció de protegir la línia general d’alimentació. En edificis de múltiples habitatges, què trobarem al seu interior, entre altres elements?",
+   "o": [
+    "Fusibles per a tots els conductors de fase i també fusible per al conductor de terra.",
+    "Fusibles per a tots els conductors de fase.",
+    "Un interruptor diferencial general.",
+    "L ’interruptor diferencial general i també l’interruptor de control de potència (ICP)."
+   ],
+   "a": 1,
+   "e": "La CGP conté els fusibles que protegeixen la línia general d'alimentació, que es posen als conductors de fase. Els diferencials i l'ICP formen part del quadre interior de cada usuari (la xarxa de distribució no utilitza diferencials), i el conductor de terra no s'ha d'interrompre mai.",
+   "p": "18"
+  },
+  {
+   "id": "t12-o033",
+   "tema": 12,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Indiqueu la resposta FALSA en relació amb l’interruptor diferencial:",
+   "o": [
+    "En un habitatge, la normativa permet instal·lar un interruptor diferencial per cada circuit, prescindint així d’un únic interruptor diferencial general, sempre que quedin protegits tots els circuits.",
+    "És un dispositiu de protecció complementària contra els contactes directes amb corrent diferencial residual menor o igual a 30 mA en ús domèstic.",
+    "En accionar el botó de test es provoca un corrent diferencial entre fase i neutre.",
+    "El trobarem ubicat preferentment sobre façanes exteriors dels edificis, en llocs d'accés lliure i permanent."
+   ],
+   "a": 3,
+   "e": "Els interruptors diferencials són al quadre general de comandament i protecció, a l'inici de la instal·lació interior de cada usuari, no a la façana. La resta és correcta: hi pot haver un o diversos diferencials, el de 30 mA és el dels habitatges i el botó Test provoca una fuita interna per comprovar-ne el funcionament.",
+   "p": "20"
+  },
+  {
+   "id": "t12-o034",
+   "tema": 12,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "La principal funció d'un interruptor diferencial és:",
+   "o": [
+    "Limitar el consum elèctric.",
+    "Evitar la fibril·lació del cor per una descàrrega elèctrica.",
+    "Diferenciar els interruptors de control de potència.",
+    "Assegurar que la presa de terra està dins dels 500 ohms."
+   ],
+   "a": 1,
+   "e": "El diferencial és la protecció més important per a les persones: detecta fuites de corrent a terra i desconnecta. El de 30 mA dels habitatges correspon al llindar crític de fibril·lació ventricular. No limita el consum (això ho fa l'ICP o el comptador).",
+   "p": "23"
+  },
+  {
+   "id": "t12-o035",
+   "tema": 12,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Què és ICP?",
+   "o": [
+    "És un interruptor diferencial",
+    "Són les inicials de les companyies subministradores d’electricitat",
+    "És l’índex de preus al consum que s’aplica al material elèctric",
+    "És un magnetotèrmic"
+   ],
+   "a": 3,
+   "e": "L'IGA és un magnetotèrmic situat al principi del quadre que protegeix tota la instal·lació i antigament es coneixia com a ICP, que a més limitava la potència contractada (avui ho fa el comptador intel·ligent).",
+   "p": "22"
+  },
+  {
+   "id": "t12-o036",
+   "tema": 12,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Una instal·lació domèstica de 220 V està dividida en 4 seccions. Cada secció està protegida per un petit interruptor automàtic (PIA). Dos d’aquests interruptors són de 10 A i els altres de 20 A. Si l’interruptor de control de potència d’efecte magnetotèrmic (ICP) és de 50 A:",
+   "o": [
+    "Per la instal·lació, com a màxim hi circularan 60 A",
+    "La potència contractada és de 11 KW",
+    "Els PIA saltaran quan el corrent total de la instal·lació superi els 50 A",
+    "Totes les respostes són incorrectes"
+   ],
+   "a": 1,
+   "e": "L'ICP limita la potència a la contractada: P = V·I = 220 V × 50 A = 11.000 W = 11 kW. No hi poden circular 60 A perquè l'ICP talla abans, i cada PIA només protegeix el seu circuit, no actua segons el corrent total.",
+   "p": "20"
+  },
+  {
+   "id": "t12-o037",
+   "tema": 12,
+   "of": {
+    "any": "2024",
+    "conv": "81/24"
+   },
+   "q": "Quin és el paper dels dispositius de seguretat anomenats reguladors de pressió en una instal·lació receptora de gas?",
+   "o": [
+    "Controlar i regular els nivells de gas segurs per a l’ús.",
+    "Garantir el subministrament constant, evitant fluctuacions perilloses.",
+    "Totes les respostes proposades són correctes.",
+    "Protegir aparells i equips connectats a la instal·lació per mantenir la pressió dins dels rangs de funcionament segurs."
+   ],
+   "a": 2,
+   "e": "Els reguladors redueixen la pressió de la xarxa (fins a 4 bar en gas natural) a la pressió de servei adequada per als aparells, i en el butà subministren el gas a una pressió baixa i constant. Per tant, totes les funcions proposades són correctes.",
+   "p": "46"
   }
  ]
 }

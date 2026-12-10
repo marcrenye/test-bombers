@@ -2117,6 +2117,78 @@
    "a": 1,
    "e": "La funció de rastre registra els moviments efectuats; la conversió de coordenades assegura compatibilitat entre sistemes de referència.",
    "p": "37"
+  },
+  {
+   "id": "t14-o031",
+   "tema": 14,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "En el sistema de coordenades UTM, la divisió de la superfície terrestre en franges verticals s’anomena FUS UTM, i la divisió de la superfície terrestre en franges horitzontals s’anomena ZONA UTM. Podries assenyalar quina és l’amplada en graus de la ZONA:",
+   "o": [
+    "6º de longitud.",
+    "6º de latitud.",
+    "8º de longitud.",
+    "8º de latitud."
+   ],
+   "a": 3,
+   "e": "Els fusos UTM són franges verticals de 6º de longitud; cada fus es divideix en 20 zones (franges horitzontals) entre els paral·lels -80º i 84º, identificades amb lletres de la C a la X, i per tant cada zona fa uns 8º de latitud. Trampa: els 6º corresponen a l'amplada del fus, no de la zona.",
+   "p": "8"
+  },
+  {
+   "id": "t14-o032",
+   "tema": 14,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "L’eix de coordenades X -o eix horitzontal o d’abscisses, en el sistema de coordenades UTM, ens permet calcular la distància...",
+   "o": [
+    "En el mateix sentit que en les coordenades geogràfiques ho fan els paral·lels",
+    "En el sentit cardinal S-N",
+    "En el sentit de la latitud",
+    "En el mateix sentit que en les coordenades geogràfiques ho fan els meridians"
+   ],
+   "a": 3,
+   "e": "La coordenada X mesura la distància d'un punt al meridià central del fus en direcció est-oest, igual que la longitud, que es mesura amb els meridians respecte al meridià de Greenwich. Els paral·lels, la latitud i el sentit S-N corresponen a la coordenada Y.",
+   "p": "8"
+  },
+  {
+   "id": "t14-o033",
+   "tema": 14,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "La millor projecció cartogràfica és...",
+   "o": [
+    "Mai no pot dir-se que una projecció sigui millor o pitjor, si no és en funció de l’ús a què s’hagi de destinar el mapa",
+    "La projecció equivalent de Peters",
+    "La projecció cònica de Lambert",
+    "La cilíndrica-conforme de Mercator"
+   ],
+   "a": 0,
+   "e": "Cada projecció cartogràfica té les seves pròpies característiques i distorsions, i un mapa es fa d'acord amb la seva finalitat: per exemple, la de Mercator va ser pensada per a la navegació oceànica però distorsiona molt lluny de l'equador. Per tant, cap projecció és millor en absolut; depèn de l'ús.",
+   "p": "7"
+  },
+  {
+   "id": "t14-o034",
+   "tema": 14,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Quines dades dels mapes comarcals de Catalunya, editats per l’Institut Cartogràfic de Catalunya, ens permeten saber els relleus del terreny?",
+   "o": [
+    "Les dades són insuficients per saber el relleu",
+    "Les corbes de nivell",
+    "Per saber el relleu necessitem un altre tipus de mapa",
+    "Els colors"
+   ],
+   "a": 1,
+   "e": "Les corbes de nivell (isohipses) uneixen punts de la mateixa altitud i són la forma de representar la morfologia del terreny en un mapa pla; la seva separació indica el pendent. Els mapes topogràfics de l'ICGC les inclouen a la base cartogràfica.",
+   "p": "12"
   }
  ]
 }

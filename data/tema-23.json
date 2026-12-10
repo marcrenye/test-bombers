@@ -2738,6 +2738,150 @@
    "a": 2,
    "e": "Per als productes que encara no han de dur el marcatge CE, s'han de documentar els assajos i la classificació de reacció o resistència al foc fets en laboratoris acreditats per una entitat oficialment reconeguda.",
    "p": "38"
+  },
+  {
+   "id": "t23-o048",
+   "tema": 23,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Els extintors que s'utilitzen per apagar o extingir el foc direm que són mitjans...",
+   "o": [
+    "De protecció passiva.",
+    "De protecció activa.",
+    "Que només pot utilitzar personal autoritzat.",
+    "Amb una pressió de treball de 30 bar."
+   ],
+   "a": 1,
+   "e": "El manual cita els extintors portàtils com a exemple de mesures de protecció activa, juntament amb la detecció automàtica, els polsadors, els ruixadors o els hidrants. Són mesures que precisen la interacció dels ocupants o dels equips intervinents, a diferència de la protecció passiva.",
+   "p": "4"
+  },
+  {
+   "id": "t23-o049",
+   "tema": 23,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "Si un edifici ha de disposar de columna seca, aquesta:",
+   "o": [
+    "Ha de tenir un diàmetre nominal de 70 mm",
+    "Ha de suportar una pressió de prova de 20 kg/cm2",
+    "Ha de tenir un diàmetre nominal de 80 mm",
+    "Ha de ser d’acer sense galvanitzar"
+   ],
+   "a": 2,
+   "e": "La columna seca és una columna ascendent de canonada d'acer galvanitzat de diàmetre 80 mm, sense aigua. Els 70 mm corresponen als ràcords de la connexió siamesa de la presa de façana, i la prova de pressió és de 15 o 25 kg/cm², no de 20.",
+   "p": "22"
+  },
+  {
+   "id": "t23-o050",
+   "tema": 23,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "A partir de quina planta, en els edificis que tinguin columna seca, s’han de col·locar sortides amb connexió siamesa, amb claus incorporades i ràcords de 45 mm amb tapa a cada planta?",
+   "o": [
+    "Novena",
+    "Setena",
+    "Sisena",
+    "Vuitena"
+   ],
+   "a": 3,
+   "e": "D'acord amb el RIPCI, les columnes seques ascendents tenen boques de sortida a les plantes parelles fins a la vuitena i a totes les plantes a partir d'aquesta, amb connexió siamesa, claus incorporades i ràcords de 45 mm amb tapa.",
+   "p": "22"
+  },
+  {
+   "id": "t23-o051",
+   "tema": 23,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Els sistemes de ruixadors automàtics inclouen en la seva actuació les següents etapes de lluita contra el foc:",
+   "o": [
+    "Controlen o extingeixen el foc però no el detecten ni donen l’alarma",
+    "Detecten el foc, donen l’alarma i el controlen o l’extingeixen",
+    "Donen l’alarma, controlen o extingeixen el foc però no el detecten",
+    "Detecten el foc, el controlen o extingeixen però no donen l’alarma"
+   ],
+   "a": 1,
+   "e": "Els ruixadors automàtics actuen per l'efecte de la temperatura sobre el fusible, de manera que combinen en el mateix sistema la detecció i l'extinció automàtica; a més, el pas de l'aigua per la vàlvula de control i alarma dona l'alarma. Per tant detecten, alarmen i controlen o extingeixen el foc.",
+   "p": "26"
+  },
+  {
+   "id": "t23-o052",
+   "tema": 23,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "La reacció al foc dels materials és una característica que afecta:",
+   "o": [
+    "La seva resistència al foc",
+    "Totes les respostes són incorrectes",
+    "La seva combustibilitat",
+    "La seva estabilitat al foc"
+   ],
+   "a": 2,
+   "e": "La reacció al foc mesura la contribució d'un material al desenvolupament del foc mitjançant la seva pròpia combustió; per classificar-la s'avalua la inflamabilitat i la combustibilitat (A1 i A2 equivalen a no combustible; B a E, combustibles). No s'ha de confondre amb la resistència al foc, que és pròpia dels elements constructius (R, E, I).",
+   "p": "11"
+  },
+  {
+   "id": "t23-o053",
+   "tema": 23,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Un element de construcció classificat com a REI:",
+   "o": [
+    "És estable al foc amb un tractament d’ignifugació i estanc al pas de les flames durant un temps determinat",
+    "És estable al foc i impedeix el pas de les flames durant un temps determinat",
+    "És estable al foc, estanc al pas de les flames i no emet gasos inflamables per la cara no exposada al foc durant un temps determinat, aïllant-la de la temperatura",
+    "Té un tractament retardador de la flama que supera els 20 minuts d’exposició al foc"
+   ],
+   "a": 2,
+   "e": "REI vol dir capacitat portant (R, l'antiga estabilitat al foc), integritat (E: impedeix el pas de flames i gasos calents cap a la cara no exposada) i aïllament tèrmic (I: impedeix el pas de la calor), tot durant un temps determinat. No té res a veure amb tractaments ignifugants ni retardants.",
+   "p": "12"
+  },
+  {
+   "id": "t23-o054",
+   "tema": 23,
+   "of": {
+    "any": "1998",
+    "conv": "41/98"
+   },
+   "q": "Un element de la construcció té la classificació de RE(t), antic paraflames PF, quan:",
+   "o": [
+    "Conserva durant un temps determinat l’estabilitat, l’estanquitat, l’aïllament tèrmic i la no emissió de gasos inflamables",
+    "Garanteixi la no transmissió de la temperatura provocada per la radiació de les flames",
+    "Roman inalterat pel que fa a la seva funció mecànica",
+    "Assegura l’estabilitat, l’estanquitat i la no emissió de gasos inflamables per la cara no exposada al foc"
+   ],
+   "a": 3,
+   "e": "RE combina la capacitat portant (R, estabilitat) i la integritat (E), que impedeix el pas de flames i gasos calents o l'aparició de flames a la cara no exposada. No inclou l'aïllament tèrmic (I), que és el que afegiria la classificació REI.",
+   "p": "12"
+  },
+  {
+   "id": "t23-o055",
+   "tema": 23,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Una encavallada que forma part de l’estructura portant d’una coberta lleugera i té una resistència al foc de 30 min, la seva classificació, en referència al seu comportament al foc és:",
+   "o": [
+    "EI 30.",
+    "REI 30",
+    "E 30.",
+    "R 30."
+   ],
+   "a": 3,
+   "e": "La capacitat portant (R) s'aplica als elements de sosteniment de l'edifici, com pilars, jàsseres, bigues i encavallades. Una encavallada no compartimenta, de manera que no li cal integritat (E) ni aïllament (I): és R 30.",
+   "p": "12"
   }
  ]
 }

@@ -2522,6 +2522,366 @@
    "a": 0,
    "e": "El manual adverteix que no s'han de confondre els vestits EN 943-1 amb el dels equips d'emergència, que ha de ser Tipus 1 ET (Emergency Team), segons l'EN 943-2.",
    "p": "34"
+  },
+  {
+   "id": "t27-o021",
+   "tema": 27,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Segons l’ADR, quin és el número d'identificació de perill que tindrà una substància líquida i inflamable que sigui transportada en un camió cisterna?",
+   "o": [
+    "3.",
+    "30.",
+    "33.",
+    "23"
+   ],
+   "a": 1,
+   "e": "En el panell taronja el codi de perill té 2 o 3 xifres: el 3 indica inflamabilitat de líquids i el 0 completa el codi quan el risc és simple, per tant un líquid inflamable porta el 30. El 33 indicaria un perill incrementat (molt inflamable) i el 23, un gas inflamable.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o022",
+   "tema": 27,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "El número de identificació de perill del panell taronja d’una matèria tòxica líquida, que reacciona amb l’aigua emetent gasos inflamables es correspon a:",
+   "o": [
+    "638.",
+    "630.",
+    "623.",
+    "266."
+   ],
+   "a": 2,
+   "e": "Primera xifra = perill principal: 6 (toxicitat); 2 = emissió de gasos; 3 = inflamabilitat. Matèria tòxica que reacciona amb l'aigua i emet gasos inflamables: 623 (de la mateixa manera que el 323 de la taula és un líquid inflamable que desprèn gasos inflamables amb l'aigua).",
+   "p": "12-13"
+  },
+  {
+   "id": "t27-o023",
+   "tema": 27,
+   "of": {
+    "any": "2019",
+    "conv": "81/19"
+   },
+   "q": "Un líquid criogènic:",
+   "o": [
+    "És un gas liquat a molt baixa temperatura.",
+    "És una gas liquat a elevada pressió.",
+    "És un líquid vaporitzat a elevada temperatura.",
+    "És un líquid vaporitzat a pressió propera al zero absolut."
+   ],
+   "a": 0,
+   "e": "Els líquids criogènics són gasos liquats a temperatures molt baixes: el manual esmenta la cisterna criogènica amb aïllament tèrmic per a gasos liquats com el nitrogen o l'oxigen (el nitrogen només és líquid per sota de -146,8 °C).",
+   "p": "14"
+  },
+  {
+   "id": "t27-o024",
+   "tema": 27,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "Una etiqueta de perill amb fons de color taronja, fa referència a una matèria de classe:",
+   "o": [
+    "1.",
+    "2.",
+    "6.",
+    "8."
+   ],
+   "a": 0,
+   "e": "A les etiquetes de perill ADR, la de fons taronja amb la bomba que explota correspon a la classe 1, explosius.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o025",
+   "tema": 27,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Els gasos no inflamables i els no tòxics estan sotmesos a la classificació de mercaderies perilloses segons ADR?",
+   "o": [
+    "No, perquè es consideren matèries no perilloses.",
+    "Sí. Es regulen segons ADR, encara que els vehicles que els transportin no requereixen etiquetes identificatives.",
+    "Sí. Es regulen segons ADR i es consideren classe 9.",
+    "Sí. Es consideren matèries perilloses segons ADR i es consideren classe 2."
+   ],
+   "a": 3,
+   "e": "Els gasos no inflamables i no tòxics són mercaderies perilloses ADR de la classe 2 (etiqueta 2.2, verda), al costat dels gasos inflamables (2.1) i tòxics (2.3). Per tant, porten etiqueta i no són classe 9.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o026",
+   "tema": 27,
+   "of": {
+    "any": "2009",
+    "conv": "76/09"
+   },
+   "q": "A quina tipologia de substàncies correspon el grup 6.2 en la classificació de mercaderies perilloses de l’ADR?",
+   "o": [
+    "Substàncies perilloses diverses",
+    "Substàncies corrosives",
+    "Peròxids orgànics",
+    "Substàncies infeccioses"
+   ],
+   "a": 3,
+   "e": "A la taula d'etiquetes ADR, la 6.1 correspon a les matèries tòxiques i la 6.2, a les matèries infeccioses.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o027",
+   "tema": 27,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "A quina classe pertanyen els peròxids orgànics?",
+   "o": [
+    "A la classe 6.2",
+    "A la classe 4.2",
+    "A la classe 5.2",
+    "A la classe 5.3"
+   ],
+   "a": 2,
+   "e": "La classe 5 es divideix en 5.1 (matèries comburents) i 5.2 (peròxids orgànics). La classe 5.3 no existeix.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o028",
+   "tema": 27,
+   "of": {
+    "any": "2008",
+    "conv": "72/08"
+   },
+   "q": "En el sistema normalitzat (estandaritzat) del diamant de perill fa servir nombres i colors en avís per definir els perills bàsics d’un material perillós. El color vermell amb el número 3 s’identifica amb:",
+   "o": [
+    "Materials que en si són normalment estables i que no reaccionen amb l’aigua",
+    "Materials que sota el foc no ofereixen perill més enllà que el d’un material combustible ordinari",
+    "Materials que s’han d’escalfar abans no tingui lloc la ignició",
+    "Líquids i sòlids que poden encendre’s quasi a qualsevol temperatura ambient"
+   ],
+   "a": 3,
+   "e": "Al quadrant vermell (inflamabilitat) del rombe NFPA 704, el 3 vol dir que la matèria s'inflama per sota de 37 °C, és a dir, que pot encendre's gairebé a qualsevol temperatura ambient. El 4 seria per sota de 25 °C.",
+   "p": "15"
+  },
+  {
+   "id": "t27-o029",
+   "tema": 27,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "En el diamant de perill el color groc s’identifica amb:",
+   "o": [
+    "El grau d’inflamabilitat",
+    "El poder d’oxidació, corrosió, alcalinitat",
+    "L’efecte sobre la salut",
+    "El grau de reactivitat"
+   ],
+   "a": 3,
+   "e": "Al rombe NFPA 704, blau = salut, vermell = inflamabilitat, groc = reactivitat i blanc = riscos específics.",
+   "p": "15"
+  },
+  {
+   "id": "t27-o030",
+   "tema": 27,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "Una substància que, en contacte amb l’aigua, desprèn gasos inflamables, a quina classe de mercaderia perillosa (ADR) correspon?",
+   "o": [
+    "Classe 1",
+    "Classe 2",
+    "Classe 4",
+    "Classe 8"
+   ],
+   "a": 2,
+   "e": "Les matèries que desprenen gasos inflamables en contacte amb l'aigua són la classe 4.3 (etiqueta blava de «perillós amb la humitat»), dins la classe 4 de l'ADR.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o031",
+   "tema": 27,
+   "of": {
+    "any": "2006",
+    "conv": "68/06"
+   },
+   "q": "El codi de perill 23 del panell taronja (ADR) indica que la mercaderia transportada és un:",
+   "o": [
+    "Gas comburent",
+    "Líquid inflamable",
+    "Gas inflamable",
+    "Gas explosiu"
+   ],
+   "a": 2,
+   "e": "En el codi de perill, el 2 indica emissió de gasos (gas) i el 3, inflamabilitat: el 23 correspon a un gas inflamable.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o032",
+   "tema": 27,
+   "of": {
+    "any": "2005",
+    "conv": "65/05"
+   },
+   "q": "El codi de perill 268 del panell taronja (ADR) indica que la mercaderia correspon a:",
+   "o": [
+    "Un gas tòxic i corrosiu",
+    "Un gas tòxic i comburent",
+    "Un gas molt tòxic",
+    "Un líquid tòxic i corrosiu"
+   ],
+   "a": 0,
+   "e": "El 2 indica gas (emissió de gasos), el 6 toxicitat i el 8 corrosivitat: el 268 és un gas tòxic i corrosiu. Compte: el 6 no és repetit, així que no és «molt tòxic».",
+   "p": "12"
+  },
+  {
+   "id": "t27-o033",
+   "tema": 27,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "L’etiqueta de matèria susceptible d’inflamació espontània és:",
+   "o": [
+    "Completament vermella",
+    "A ratlles vermelles i blanques",
+    "Meitat blanca, meitat vermella",
+    "Taronja"
+   ],
+   "a": 2,
+   "e": "L'etiqueta ADR 4.2 (matèries susceptibles d'inflamació espontània) té la meitat superior blanca i la inferior vermella. Les ratlles verticals vermelles i blanques són la 4.1 (sòlids inflamables).",
+   "p": "13"
+  },
+  {
+   "id": "t27-o034",
+   "tema": 27,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "D’acord amb l’ADR, quins productes són de la classe 5?",
+   "o": [
+    "Comburents",
+    "Corrosius",
+    "Infecciosos",
+    "Pirofòrics"
+   ],
+   "a": 0,
+   "e": "La classe 5 de l'ADR comprèn les matèries comburents (5.1) i els peròxids orgànics (5.2). Els corrosius són classe 8 i els infecciosos, 6.2.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o035",
+   "tema": 27,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "La placa taronja d’un transport de matèries perilloses posa 386 en la part superior. La seva interpretació com a codi de perill és:",
+   "o": [
+    "Matèria líquida tòxica i inflamable",
+    "Sòlid inflamable corrosiu",
+    "Gas tòxic corrosiu",
+    "Líquid inflamable, corrosiu tòxic"
+   ],
+   "a": 3,
+   "e": "Es llegeix xifra a xifra: 3 = inflamabilitat de líquids (perill principal), 8 = corrosivitat i 6 = toxicitat. El 386 és un líquid inflamable, corrosiu i tòxic.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o036",
+   "tema": 27,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "Què és el diamant de perill?",
+   "o": [
+    "Peça d’extrema duresa que s’utilitza per gravar la placa de contrast de les cisternes de mercaderies perilloses",
+    "Nom comú de l’etiqueta que indica perill per presència de carboni pur",
+    "Placa d’identificació del producte utilitzada per la National Fire Protection Association (NFPA)",
+    "Placa d’identificació del perill utilitzada per la National Fire Protection Association (NFPA)"
+   ],
+   "a": 3,
+   "e": "El rombe o diamant de perill NFPA 704 identifica els perills (salut, inflamabilitat, reactivitat i riscos específics) amb colors i números. No identifica el producte concret, a diferència del número ONU del panell ADR.",
+   "p": "14-15"
+  },
+  {
+   "id": "t27-o037",
+   "tema": 27,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "Una etiqueta de perill de color blanc amb ratlles verticals vermelles i un pictograma que representa una flama encesa ens indiquen:",
+   "o": [
+    "Perill d’incendi per sòlids inflamables",
+    "Perill d’autoignició",
+    "Perill d’incendi per líquid inflamable",
+    "Perill d’incendi per matèries espontàniament inflamables"
+   ],
+   "a": 0,
+   "e": "L'etiqueta ADR amb ratlles verticals vermelles i blanques i la flama correspon a la classe 4.1, sòlids inflamables. La d'inflamació espontània (4.2) és meitat blanca i meitat vermella.",
+   "p": "13"
+  },
+  {
+   "id": "t27-o038",
+   "tema": 27,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "En un transport per carretera de clorur de vinil que té el número ONU 1086, i que és un gas inflamable i explosiu, quin número de codi de perill ha de tenir?",
+   "o": [
+    "239",
+    "238",
+    "233",
+    "223"
+   ],
+   "a": 0,
+   "e": "Gas (2) inflamable (3) amb risc de reacció violenta espontània (9): 239. El 8 indicaria corrosivitat i la repetició del 3 o del 2, un increment d'aquest perill.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o039",
+   "tema": 27,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Hi ha una cisterna que porta els panells amb els indicatius següents: part superior, 669, i part inferior, 1541, corresponent a cianhidrina d’acetona. Indica’n quina és la resposta correcta:",
+   "o": [
+    "Es tracta d’una matèria molt perillosa, altament corrosiva i de reacció violenta",
+    "Es tracta d’un líquid quasi incolor molt tòxic i de reacció violenta",
+    "Es tracta d’un líquid quasi incolor poc tòxic",
+    "Es tracta d’un líquid quasi incolor molt comburent i de reacció violenta"
+   ],
+   "a": 1,
+   "e": "El 6 repetit (66) indica toxicitat incrementada (molt tòxic) i el 9, risc de reacció violenta espontània. Per tant, 669 és una matèria molt tòxica i de reacció violenta.",
+   "p": "12"
+  },
+  {
+   "id": "t27-o040",
+   "tema": 27,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "Què significa el número 236, situat en un plafó taronja?",
+   "o": [
+    "Que es un transport de butà",
+    "El producte que transporta el vehicle",
+    "La velocitat màxima a què pot circular el vehicle, expressada en unitats angleses",
+    "El perill del producte que transporta el vehicle"
+   ],
+   "a": 3,
+   "e": "En el panell taronja, el número de la part superior és el codi de perill (aquí: 2 gas, 3 inflamable, 6 tòxic) i el de la part inferior és el número ONU, que identifica la substància.",
+   "p": "12"
   }
  ]
 }

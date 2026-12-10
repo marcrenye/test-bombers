@@ -2066,6 +2066,150 @@
    "a": 1,
    "e": "Amb la carcassa posada a terra, el cos queda en paral·lel amb la presa de terra, que és un camí metàl·lic de resistència molt baixa. La resistència del cos és la més gran i, per tant, la majoria del corrent de fuita marxa per terra i no per la persona.",
    "p": "24 i 25"
+  },
+  {
+   "id": "t11-o029",
+   "tema": 11,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Si volem mesurar la intensitat que passa per un circuit, com connectarem l'amperímetre?",
+   "o": [
+    "En sèrie.",
+    "En paral·lel.",
+    "De manera mixta.",
+    "És indiferent."
+   ],
+   "a": 0,
+   "e": "En una connexió en sèrie la intensitat és la mateixa per a tots els elements, per tant l'amperímetre s'ha de posar en sèrie perquè hi passi tot el corrent del circuit que es vol mesurar.",
+   "p": "13"
+  },
+  {
+   "id": "t11-o030",
+   "tema": 11,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "Com connectaries un voltimetre i un amperímetre en un circuit de corrent continu?",
+   "o": [
+    "Tots dos en sèrie.",
+    "Tots dos en paral·lel,",
+    "El voltímetre, en sèrie i l'amperímetre, en paral·lel.",
+    "El voltimetre, en paral·lel i l'amperímetre, en sèrie"
+   ],
+   "a": 3,
+   "e": "En sèrie la intensitat és la mateixa per a tots els elements (l'amperímetre ha de ser travessat pel corrent que mesura) i en paral·lel la tensió és la mateixa en totes les branques (el voltímetre mesura la diferència de potencial entre els extrems de l'element).",
+   "p": "13"
+  },
+  {
+   "id": "t11-o031",
+   "tema": 11,
+   "of": {
+    "any": "2018",
+    "conv": "81/18"
+   },
+   "q": "La càrrega elèctrica es mesura en:",
+   "o": [
+    "Ampers.",
+    "Volts.",
+    "Coulombs.",
+    "Watts."
+   ],
+   "a": 2,
+   "e": "La càrrega elèctrica és la quantitat d'electrons que hi ha o que passen per un punt i es mesura en coulombs (C). L'ampere és la unitat d'intensitat (1 C per segon), el volt la de tensió i el watt la de potència.",
+   "p": "7"
+  },
+  {
+   "id": "t11-o032",
+   "tema": 11,
+   "of": {
+    "any": "2016",
+    "conv": "81/16"
+   },
+   "q": "El despreniment d'energia en forma de calor que provoca el pas del corrent s'anomena efecte:",
+   "o": [
+    "Joule.",
+    "Elèctric.",
+    "Farad.",
+    "Ohm."
+   ],
+   "a": 0,
+   "e": "L'efecte Joule és la transformació d'energia elèctrica en calor quan el corrent circula per un conductor amb resistència (Q = I²·R·t).",
+   "p": "10"
+  },
+  {
+   "id": "t11-o033",
+   "tema": 11,
+   "of": {
+    "any": "2000",
+    "conv": "55/00"
+   },
+   "q": "El potencial elèctric es mesura amb la unitat:",
+   "o": [
+    "Ohm",
+    "Volt",
+    "Coulomb",
+    "Watt"
+   ],
+   "a": 1,
+   "e": "La tensió, voltatge o diferència de potencial es mesura en volts (V). L'ohm és la unitat de resistència, el coulomb la de càrrega i el watt la de potència.",
+   "p": "7"
+  },
+  {
+   "id": "t11-o034",
+   "tema": 11,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "El repartiment del consum entre les tres fases d’una línia elèctrica té per objectiu:",
+   "o": [
+    "Subministrar als abonats buscant un equilibri en els consums per cada fase.",
+    "Subministrar als abonats segons si tenen o no tarifa nocturna.",
+    "Subministrar als abonats segons si tenen panells fotovoltaics o no.",
+    "Subministrar als abonats en funció de si tenen comptador analògic o digital."
+   ],
+   "a": 0,
+   "e": "En un sistema trifàsic equilibrat el corrent pel neutre és pràcticament zero i la potència és uniforme; el neutre treballa quan hi ha càrregues monofàsiques o desequilibris. Per això es reparteixen els abonats entre les tres fases buscant equilibrar els consums.",
+   "p": "18"
+  },
+  {
+   "id": "t11-o035",
+   "tema": 11,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "La quantitat de quilòmetres que es poden recórrer amb un vehicle elèctric varia segons la capacitat de la bateria. Quina de les unitats següents mesura la capacitat d’una bateria de cotxe?",
+   "o": [
+    "kTh (kilotesla hora)",
+    "V (volts)",
+    "kWh (kilowatt hora)",
+    "kVA (kilovolts amper)"
+   ],
+   "a": 2,
+   "e": "L'energia elèctrica emmagatzemada en una bateria es mesura en Wh o kWh: un cotxe 100% elèctric sol tenir entre 40 i 90 kWh. Matís: el manual reserva la paraula «capacitat» per als Ah, però entre les opcions l'única unitat d'energia és el kWh (el volt és tensió i el kVA, potència aparent).",
+   "p": "8"
+  },
+  {
+   "id": "t11-o036",
+   "tema": 11,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "L’energia elèctrica consumida per un motor es pot mesurar en:",
+   "o": [
+    "KW/h",
+    "KWh",
+    "W/h",
+    "Joules/s"
+   ],
+   "a": 1,
+   "e": "L'energia elèctrica és la potència consumida al llarg del temps i es mesura en watt-hora (Wh) o kilowatt-hora (kWh). Trampa: KW/h i W/h són quocients sense sentit i J/s equival al watt, que és unitat de potència, no d'energia.",
+   "p": "8"
   }
  ]
 }
