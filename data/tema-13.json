@@ -622,7 +622,7 @@
     "any": "2006",
     "conv": "68/06"
    },
-   "q": "Els fluids estan constituïts per mol.lècules, les quals estan unides entre elles per unes forces de cohesió que són relativament petites. Això explica que...",
+   "q": "Els fluids estan constituïts per mol·lècules, les quals estan unides entre elles per unes forces de cohesió que són relativament petites. Això explica que...",
    "o": [
     "Els fluids ofereixin poca resistència a la deformació en sentit tangencial",
     "Els fluids ofereixin molta resistència a la deformació en sentit tangencial",
@@ -1978,15 +1978,15 @@
    "id": "t13-g070",
    "tema": 13,
    "of": null,
-   "q": "Segons l'exemple de corba característica del manual, a 2400 rpm i amb 300 l/min, quina pressió dona la bomba?",
+   "q": "Segons l'exemple de corba característica del manual, una bomba a 2400 rpm dona 20 bar amb un cabal de 300 l/min. Què passa si, a les mateixes rpm, el cabal puja a 400 l/min?",
    "o": [
-    "10 bar",
-    "30 bar",
-    "40 bar",
-    "20 bar"
+    "La pressió cau fins a uns 10 bar.",
+    "La pressió es manté als 20 bar.",
+    "La pressió puja fins a uns 30 bar.",
+    "La pressió cau a 0 i la bomba es desceba."
    ],
-   "a": 3,
-   "e": "A 2400 rpm i 300 l/min dona 20 bar; si el cabal puja a 400 l/min la pressió cau a 10 bar.",
+   "a": 0,
+   "e": "En una bomba centrífuga, a més cabal, menys pressió: a 2400 rpm passa de 20 bar amb 300 l/min a uns 10 bar amb 400 l/min. Per mantenir 20 bar amb 400 l/min caldria pujar a 2800 rpm.",
    "p": "35"
   },
   {
@@ -3013,15 +3013,15 @@
    "id": "t13-g139",
    "tema": 13,
    "of": null,
-   "q": "En l'exemple del manual, en afegir un desnivell de 100 m a la instal·lació (bomba a 2400 rpm), quin és el nou punt de funcionament?",
+   "q": "En l'exemple del manual, una bomba a 2400 rpm treballa a 17 bar i 340 l/min. Si la instal·lació ha de superar un desnivell de 100 m (10 bar més de pressió estàtica), quin serà el nou punt de funcionament?",
    "o": [
     "27 bar i 340 l/min.",
     "22 bar i 270 l/min.",
-    "17 bar i 340 l/min.",
+    "22 bar i 340 l/min.",
     "27 bar i 180 l/min."
    ],
    "a": 1,
-   "e": "Sense desnivell el punt era 17 bar i 340 l/min; amb 100 m no és simplement 10 bar més, sinó que bomba i instal·lació s'equilibren a 22 bar i 270 l/min.",
+   "e": "No és simplement 10 bar més amb el mateix cabal: a 27 bar la bomba només podria donar uns 180 l/min, i amb menys cabal les pèrdues de càrrega disminueixen. La pressió i el cabal de la bomba s'equilibren amb el que demana la instal·lació, i el nou punt de funcionament queda a 22 bar i 270 l/min.",
    "p": "38"
   },
   {
