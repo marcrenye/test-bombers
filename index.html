@@ -118,6 +118,10 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .pill:disabled{opacity:.45;cursor:not-allowed}
 .srt{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 6px}.srt .seg{flex:1;min-width:230px}.srt .seg button{padding:8px 6px;min-height:44px}
 .simrow{display:flex;align-items:center;gap:12px}.simrow .sinfo{flex:1;display:flex;flex-direction:column;gap:2px}.simrow:first-child{border-top:0}
+.pad{margin-top:4px;border:1.5px dashed var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.padbar{display:flex;align-items:center;gap:16px;padding:6px 12px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.padbar span{flex:1;font-weight:600}.padbar .lnk{font-size:14px;min-height:32px}
+.pad canvas{display:block;width:100%;height:220px;touch-action:none;cursor:crosshair}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:30px;line-height:1.1;display:block}
@@ -403,9 +407,10 @@ function viewQ(){
     <p class="q">${esc(q.q)}</p>
     ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
       return `<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`}).join("")}
-    ${done?`${fb}<p>${esc(q.e)}</p>${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:""}
+    ${done?`${fb}<p>${esc(q.e)}</p>${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
   </div>`;
   if(!done)app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{it.pick=+b.dataset.o;viewQ()});
+  if(!done)mountPad(run.items[run.i]);
   const last=run.i===N-1;
   const pv=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior" title="Pregunta anterior">‹</button>`;
   barIn.innerHTML=pv+(done
@@ -432,6 +437,33 @@ function viewQ(){
     document.getElementById("bl").onclick=()=>{it.pick=null;validate("bl")};
   }
 }
+/* ---------- PISSARRA (només mentre la pregunta no està validada; no es guarda res) ---------- */
+let padShow=true,padEl=null,padItem=null;
+try{padShow=localStorage.getItem("bombers_pad")!=="0"}catch(e){}
+function mountPad(item){
+  const slot=document.getElementById("padSlot");if(!slot)return;
+  if(!padShow){slot.innerHTML=`<button class="pill" id="padOpen">✎ Obrir pissarra</button>`;
+    document.getElementById("padOpen").onclick=()=>{padShow=true;try{localStorage.setItem("bombers_pad","1")}catch(e){}mountPad(item)};return}
+  if(padItem!==item||!padEl){padItem=item;padEl=makePad()}
+  slot.innerHTML="";slot.appendChild(padEl);
+  if(!padEl._sized)sizePad(padEl);
+}
+function makePad(){
+  const w=document.createElement("div");w.className="pad";
+  w.innerHTML=`<div class="padbar"><span>Pissarra</span><button class="lnk" data-pc>Esborrar</button><button class="lnk" data-ph>Amagar</button></div><canvas aria-label="Pissarra per fer càlculs o esquemes"></canvas>`;
+  const cv=w.querySelector("canvas"),ctx=cv.getContext("2d");let drawing=false,lx=0,ly=0;
+  const pos=e=>{const r=cv.getBoundingClientRect(),d=cv.width/r.width;return[(e.clientX-r.left)*d,(e.clientY-r.top)*d]};
+  cv.addEventListener("pointerdown",e=>{drawing=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}[lx,ly]=pos(e);
+    ctx.strokeStyle=getComputedStyle(document.body).color;ctx.lineWidth=2.6*(cv.width/cv.getBoundingClientRect().width);ctx.lineCap="round";ctx.lineJoin="round";
+    ctx.beginPath();ctx.arc(lx,ly,ctx.lineWidth/2,0,7);ctx.fillStyle=ctx.strokeStyle;ctx.fill();e.preventDefault()});
+  cv.addEventListener("pointermove",e=>{if(!drawing)return;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(x,y);ctx.stroke();lx=x;ly=y;e.preventDefault()});
+  const end=()=>{drawing=false};cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);cv.addEventListener("pointerleave",end);
+  w.querySelector("[data-pc]").onclick=()=>ctx.clearRect(0,0,cv.width,cv.height);
+  w.querySelector("[data-ph]").onclick=()=>{padShow=false;try{localStorage.setItem("bombers_pad","0")}catch(e){}mountPad(padItem)};
+  return w;
+}
+function sizePad(w){const cv=w.querySelector("canvas"),r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,3);
+  if(!r.width)return;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);w._sized=true}
 const curIdx=()=>{const k=run.items.findIndex(x=>x.state===null);return k<0?run.items.length-1:k};
 document.addEventListener("keydown",e=>{
   if(!run||run.done||/INPUT|TEXTAREA/.test(e.target.tagName))return;
