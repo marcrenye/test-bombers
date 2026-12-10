@@ -29,7 +29,7 @@ header{background:var(--red);color:#fff;padding:14px max(5vw,16px) 0}
 .brand{display:flex;align-items:center;gap:10px}
 .brand h1{font-size:26px;letter-spacing:.3px}
 .tabs{display:flex;gap:4px;max-width:760px;margin:12px auto 0}
-.tab{flex:1;background:transparent;border:0;color:#ffd9de;padding:12px 8px;font-weight:600;border-bottom:4px solid transparent;min-height:48px}
+.tab{flex:1 1 auto;background:transparent;border:0;color:#ffd9de;padding:12px 4px;font-weight:600;font-size:15px;white-space:nowrap;border-bottom:4px solid transparent;min-height:48px}
 .tab[aria-selected=true]{color:#fff;border-color:var(--yel)}
 .badge[hidden]{display:none}.badge{display:inline-block;min-width:22px;padding:0 6px;border-radius:11px;background:var(--yel);color:#1b1617;font-size:13px;line-height:22px;margin-inline-start:6px}
 main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
@@ -114,6 +114,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .btn.sm{min-height:44px;padding:8px 16px;font-size:16px}
 .pill:disabled{opacity:.45;cursor:not-allowed}
 .srt{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 6px}.srt .seg{flex:1;min-width:230px}.srt .seg button{padding:8px 6px;min-height:44px}
+.simrow{display:flex;align-items:center;gap:12px}.simrow .sinfo{flex:1;display:flex;flex-direction:column;gap:2px}.simrow:first-child{border-top:0}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:30px;line-height:1.1;display:block}
@@ -143,6 +144,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
     <button class="tab" id="tab-new" role="tab" aria-selected="true">Nou test</button>
     <button class="tab" id="tab-err" role="tab" aria-selected="false">Errors<span class="badge" id="errBadge" hidden>0</span></button>
     <button class="tab" id="tab-st" role="tab" aria-selected="false">Estadístiques</button>
+    <button class="tab" id="tab-sim" role="tab" aria-selected="false">Simulacres</button>
   </nav>
 </header>
 <div id="syncTop" class="syncwrap"></div>
@@ -241,7 +243,7 @@ async function syncNow(){
     if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;store.hist=m.hist;store.tests=m.tests;store.presets=m.presets;try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
     await push();sync.last=Date.now();saveSync();setSync("");
     const sel=id=>document.getElementById(id).getAttribute("aria-selected")==="true";
-    if(!run&&sel("tab-err"))viewErrors();else if(!run&&sel("tab-st"))viewStats();else{updBadge();refreshSyncCard()}
+    if(!run&&sel("tab-err"))viewErrors();else if(!run&&sel("tab-st"))viewStats();else if(!run&&sel("tab-sim"))viewSims();else{updBadge();refreshSyncCard()}
   }catch(e){setSync(e&&e.message==="401"?"Sessió caducada: torna a sincronitzar":"Error en sincronitzar")}
   finally{busy=false;refreshSyncCard()}
 }
@@ -291,6 +293,7 @@ function setTab(t){
   document.getElementById("tab-new").setAttribute("aria-selected",t==="new");
   document.getElementById("tab-err").setAttribute("aria-selected",t==="err");
   document.getElementById("tab-st").setAttribute("aria-selected",t==="st");
+  document.getElementById("tab-sim").setAttribute("aria-selected",t==="sim");
 }
 
 /* ---------- PANTALLA: CONFIGURACIÓ ---------- */
@@ -355,9 +358,9 @@ function viewSetup(){
 }
 
 /* ---------- TEST ---------- */
-function start(ids,mode){
+function start(ids,mode,conv){
   const allT=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
-  run={mode,items:ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null})),i:0,sim:mode==="test"&&ids.length===70&&cfg.tipus==="totes"&&allT};
+  run={mode,items:ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null})),i:0,sim:!conv&&mode==="test"&&ids.length===70&&cfg.tipus==="totes"&&allT,conv:conv||null};
   viewQ();
 }
 function viewQ(){
@@ -420,14 +423,14 @@ function viewResult(){
   const tot=run.items.length,its=run.items.filter(x=>x.state!==null),N=its.length,A=its.filter(x=>x.state==="ok").length,E=its.filter(x=>x.state==="ko").length,B=N-A-E;
   const raw=(A-E/4)*8/N,Q=Math.max(0,raw),pass=Q>=4;
   run.done=true;
-  if(!run.saved){run.saved=true;store.tests.push({k:Date.now().toString(36)+Math.random().toString(36).slice(2,6),ts:Date.now(),mode:run.mode,n:N,A,E,B,Q:+Q.toFixed(3),sim:!!run.sim&&N===70});save()}
+  if(!run.saved){run.saved=true;store.tests.push({k:Date.now().toString(36)+Math.random().toString(36).slice(2,6),ts:Date.now(),mode:run.mode,n:N,A,E,B,Q:+Q.toFixed(3),sim:!!run.sim&&N===70,conv:run.conv||undefined});save()}
   const col=pass?"var(--ok)":"var(--ko)",pct=Math.round(Q/8*100);
   const bad=its.filter(x=>x.state!=="ok");
   app.innerHTML=`
   <div class="card sec">
     <div class="score">
       <div class="ring" style="background:conic-gradient(${col} ${pct}%,var(--line) 0)"><div style="width:108px;height:108px;border-radius:50%;background:var(--card);display:grid;place-items:center"><div><b>${Q.toFixed(2).replace(".",",")}</b><span class="hint">sobre 8</span></div></div></div>
-      <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2>${run.sim&&N===70?`<span class="tag of" style="display:inline-block;margin-top:6px">Simulacre d'examen</span>`:""}
+      <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2>${run.sim&&N===70?`<span class="tag of" style="display:inline-block;margin-top:6px">Simulacre d'examen</span>`:""}${run.conv?`<span class="tag of" style="display:inline-block;margin-top:6px">Convocatòria ${esc(run.conv)}</span>`:""}
         <p style="margin:6px 0 0">Equival a un <b>${(Q*10/8).toFixed(2).replace(".",",")}</b> sobre 10. Per aprovar la prova cal un 4 sobre 8.</p>
         ${N<tot?`<p class="hint" style="margin:6px 0 0">Test finalitzat abans d'hora: has respost ${N} de ${tot} preguntes i només es compten aquestes.</p>`:""}</div>
     </div>
@@ -477,6 +480,31 @@ function viewErrors(){
 document.getElementById("tab-new").onclick=()=>{if(!run||confirmLeave())viewSetup()};
 document.getElementById("tab-err").onclick=()=>{touchSync();if(!run||confirmLeave())viewErrors()};
 document.getElementById("tab-st").onclick=()=>{touchSync();if(!run||confirmLeave())viewStats()};
+document.getElementById("tab-sim").onclick=()=>{touchSync();if(!run||confirmLeave())viewSims()};
+
+/* ---------- SIMULACRES PER CONVOCATÒRIA ---------- */
+const convLabel=of=>of.conv==="81/19.2"?"2019.2":of.conv==="81/19"?"2019.1":of.any;
+function convs(){
+  const g={};
+  Object.keys(TEMES).map(Number).sort((a,b)=>a-b).forEach(t=>BANC.filter(q=>q.tema===t&&q.of).forEach(q=>{
+    const l=convLabel(q.of);(g[l]=g[l]||{label:l,codes:new Set(),ids:[],temes:new Set()});g[l].ids.push(q.id);g[l].temes.add(t);if(q.of.conv!==q.of.any)g[l].codes.add(q.of.conv)}));
+  return Object.values(g).sort((a,b)=>parseFloat(b.label)-parseFloat(a.label)||b.label.localeCompare(a.label));
+}
+function viewSims(){
+  run=null;setTab("sim");updBadge();bar.hidden=true;
+  const C=convs(),nf=x=>x.toFixed(2).replace(".",",");
+  app.innerHTML=`
+  <div class="card sec"><h2 style="font-size:26px;margin-bottom:6px">Simulacres per convocatòria</h2>
+    <p style="margin:0">Fes les preguntes oficials d'una convocatòria concreta, amb l'ordre dels temes i la nota amb el criteri oficial.</p>
+    <p class="hint" style="margin:8px 0 0">Només hi ha les preguntes oficials que corresponen al temari actual i tenen la resposta vigent; per això cada simulacre té menys preguntes que l'examen original. Les preguntes repetides en diversos anys surten a la convocatòria més recent.</p>
+  </div>
+  <div class="card">${C.map(c=>{const T=store.tests.filter(t=>t.conv===c.label);const last=T[T.length-1],best=T.length?Math.max(...T.map(t=>t.Q)):null;
+    return `<div class="trow simrow"><div class="sinfo"><div class="h"><b style="font-size:20px">Convocatòria ${esc(c.label)}</b></div>
+      <span class="hint">${c.ids.length} preguntes · ${c.temes.size} temes${c.codes.size?" · Conv. "+esc([...c.codes].join(", ")):""}</span>
+      <span class="hint">${T.length?`Fet ${T.length} ${T.length===1?"vegada":"vegades"} · última ${nf(last.Q)} · millor <b style="color:${best>=4?"var(--ok)":"var(--ko)"}">${nf(best)}</b>`:"Encara no l'has fet"}</span></div>
+      <button class="btn p sm" data-cv="${esc(c.label)}">Començar</button></div>`}).join("")}</div>`;
+  app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=convs().find(x=>x.label===b.dataset.cv);if(c)start(c.ids.slice(),"test",c.label);scrollTo(0,0)});
+}
 
 /* ---------- ESTADÍSTIQUES ---------- */
 let stSort={by:"encert",dir:"asc"};
