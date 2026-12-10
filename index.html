@@ -126,7 +126,9 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .sw i{width:22px;height:22px;border-radius:50%;display:block}
 .sw.on{border-color:var(--ink)}
 .pad canvas{display:block;width:100%;height:264px;touch-action:none;cursor:crosshair}
-.pad canvas.erasing{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Ccircle cx='13' cy='13' r='11.5' fill='white' fill-opacity='.4' stroke='%23555' stroke-width='1.5'/%3E%3C/svg%3E") 13 13,cell}
+.ersz{display:inline-flex;gap:2px;align-items:center;padding-left:4px;border-left:1px solid var(--line)}.ersz[hidden]{display:none}
+.sz{width:34px;height:34px;border-radius:8px;border:2px solid transparent;background:none;display:grid;place-items:center;padding:0}
+.sz i{display:block;border-radius:50%;border:1.5px solid var(--ink);background:var(--card)}.sz.on{border-color:var(--ink)}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:30px;line-height:1.1;display:block}
@@ -459,19 +461,22 @@ function makePad(){
   w.innerHTML=`<div class="padbar">
     ${PADCOL.map(([c,l],i)=>`<button class="sw${i===0?" on":""}" data-col="${c}" aria-label="${l}" title="${l}"><i style="background:${c==="ink"?"var(--ink)":c}"></i></button>`).join("")}
     <button class="sw er" data-er aria-label="Goma d'esborrar" title="Goma d'esborrar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 17.5 13.5 7l5 5L8 22.5H5L3 20.5z" fill="var(--card)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M13.5 7 16 4.5l5 5L18.5 12" fill="#f0a6b0" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 22.5h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <span class="ersz" hidden>${[["10","Petita"],["24","Mitjana"],["48","Gran"]].map(([z,l],i)=>`<button class="sz${i===1?" on":""}" data-sz="${z}" aria-label="Goma ${l.toLowerCase()}" title="Goma ${l.toLowerCase()}"><i style="width:${[8,14,22][i]}px;height:${[8,14,22][i]}px"></i></button>`).join("")}</span>
     <span class="sp"></span><button class="lnk" data-pc>Esborrar tot</button><button class="lnk" data-ph>Amagar</button></div>
     <canvas aria-label="Pissarra per fer càlculs o esquemes"></canvas>`;
-  const cv=w.querySelector("canvas"),ctx=cv.getContext("2d");let drawing=false,lx=0,ly=0,col="ink",er=false;
+  const cv=w.querySelector("canvas"),ctx=cv.getContext("2d");let drawing=false,lx=0,ly=0,col="ink",er=false,ez=24;
   const pos=e=>{const r=cv.getBoundingClientRect(),d=cv.width/r.width;return[(e.clientX-r.left)*d,(e.clientY-r.top)*d]};
   const setup=()=>{const k=cv.width/cv.getBoundingClientRect().width;
     ctx.globalCompositeOperation=er?"destination-out":"source-over";
     ctx.strokeStyle=ctx.fillStyle=col==="ink"?getComputedStyle(document.body).color:col;
-    ctx.lineWidth=(er?24:2.6)*k;ctx.lineCap="round";ctx.lineJoin="round"};
+    ctx.lineWidth=(er?ez:2.6)*k;ctx.lineCap="round";ctx.lineJoin="round"};
   cv.addEventListener("pointerdown",e=>{drawing=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}[lx,ly]=pos(e);setup();
     ctx.beginPath();ctx.arc(lx,ly,ctx.lineWidth/2,0,7);ctx.fill();e.preventDefault()});
   cv.addEventListener("pointermove",e=>{if(!drawing)return;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(x,y);ctx.stroke();lx=x;ly=y;e.preventDefault()});
   const end=()=>{drawing=false};cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);cv.addEventListener("pointerleave",end);
-  const sel=b=>{w.querySelectorAll(".sw").forEach(x=>x.classList.toggle("on",x===b));cv.classList.toggle("erasing",er)};
+  const curs=()=>{const r=ez/2;cv.style.cursor=er?`url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='${ez+4}' height='${ez+4}'%3E%3Ccircle cx='${r+2}' cy='${r+2}' r='${r}' fill='white' fill-opacity='.4' stroke='%23555' stroke-width='1.5'/%3E%3C/svg%3E") ${r+2} ${r+2},cell`:""};
+  const sel=b=>{w.querySelectorAll(".sw").forEach(x=>x.classList.toggle("on",x===b));w.querySelector(".ersz").hidden=!er;curs()};
+  w.querySelectorAll("[data-sz]").forEach(b=>b.onclick=()=>{ez=+b.dataset.sz;w.querySelectorAll("[data-sz]").forEach(x=>x.classList.toggle("on",x===b));curs()});
   w.querySelectorAll("[data-col]").forEach(b=>b.onclick=()=>{col=b.dataset.col;er=false;sel(b)});
   w.querySelector("[data-er]").onclick=e=>{er=true;sel(e.currentTarget)};
   w.querySelector("[data-pc]").onclick=()=>ctx.clearRect(0,0,cv.width,cv.height);
