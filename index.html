@@ -579,7 +579,7 @@ function viewStats(){
     return Object.entries(per).sort((A,B)=>{const ka=key(A[1],A[0]),kb=key(B[1],B[0]);
       if(ka===null&&kb===null)return A[0]-B[0];if(ka===null)return 1;if(kb===null)return -1;
       return (ka-kb)*d||A[0]-B[0]}).map(rowHtml).join("")};
-  const srtHtml=()=>`<div class="srt"><div class="seg">${[["encert","Encert"],["tema","Núm. tema"],["cob","Cobertura"]].map(([k,l])=>`<button data-sb="${k}" aria-pressed="${stSort.by===k}">${l}</button>`).join("")}</div>
+  const srtHtml=()=>`<div class="srt"><div class="seg">${[["encert","Encert"],["tema","Tema"],["cob","Cobertura"]].map(([k,l])=>`<button data-sb="${k}" aria-pressed="${stSort.by===k}">${l}</button>`).join("")}</div>
     <button class="pill" id="sDir">${stSort.dir==="asc"?(stSort.by==="tema"?"↑ 1 → 34":"↑ De menys a més"):(stSort.by==="tema"?"↓ 34 → 1":"↓ De més a menys")}</button></div>`;
   const tRows="";
   /* Oficials vs generades */
