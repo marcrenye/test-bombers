@@ -2720,6 +2720,60 @@
    "a": 3,
    "e": "L'element distintiu dels gasodomèstics és el cremador, que barreja el gas amb l'aire (comburent). Reduir pressió és funció del regulador i evacuar fums, dels conductes d'evacuació.",
    "p": "47"
+  },
+  {
+   "id": "t12-o027",
+   "tema": 12,
+   "of": {
+    "any": "2023",
+    "conv": "81/23"
+   },
+   "q": "Segons el Reial decret 614/2001, de 8 juny, sobre disposicions mínimes per a la protecció de la salut i la seguretat dels treballadors davant el risc elèctric, quina de les següents NO és una de les 5 etapes per treballar sense tensió elèctrica?",
+   "o": [
+    "Verificar l’absència de tensió.",
+    "Posada a terra i curtcircuit.",
+    "Senyalitzar la zona de treball.",
+    "Utilització de casc, guants i calçat de seguretat aïllant."
+   ],
+   "a": 3,
+   "e": "Les 5 regles d’or són: desconnectar, prevenir la realimentació, verificar l’absència de tensió, posar a terra i en curtcircuit, i protegir i senyalitzar la zona. Els EPI aïllants són recomanables, però no són cap de les cinc etapes.",
+   "p": "28 i 29"
+  },
+  {
+   "id": "t12-o028",
+   "tema": 12,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "Un dia de molt fred al parc de bombers estàs pensant en anar a buscar una altra manta o bé en endollar un calefactor de 5.000 watts de potència a la instal·lació del parc (de 230 volts i amb un ICP de 25 ampers). El circuit d’endolls de l’habitació on et trobes es protegeix amb un petit interruptor automàtic (PIA) de 16 ampers, per tant si connectes el calefactor:",
+   "o": [
+    "El circuit suportarà perfectament els menys de 3 ampers que consumeix.",
+    "El circuit hauria de suportar els 9,8 ampers que consumeix.",
+    "La intensitat serà major de 10 ampers, però el PIA no hauria de desconnectar el circuit perquè això li correspon fer-ho a l’interruptor de control de potència (ICP), que assumeix de sobres aquesta potència.",
+    "El PIA hauria de desconnectar el circuit, per tant segurament hauràs d’anar a buscar una altra manta."
+   ],
+   "a": 3,
+   "e": "I = P/V = 5.000/230 ≈ 21,7 A, per sobre dels 16 A del PIA. El magnetotèrmic protegeix cada circuit davant de sobrecàrregues i saltarà. L’ICP limita la potència de tota la instal·lació i no substitueix la protecció de cada circuit.",
+   "p": "20 i 21"
+  },
+  {
+   "id": "t12-o029",
+   "tema": 12,
+   "of": {
+    "any": "2021",
+    "conv": "81/21"
+   },
+   "q": "L’electricitat és una font de risc per als treballadors; és per això que en totes aquelles tasques en què calgui manipular una instal·lació elèctrica cal assegurar-se que la tasca es fa sense tensió. Per fer això s’han de seguir cinc passos coneguts com les regles d’or de la seguretat elèctrica, en un ordre específic. Quina de les afirmacions següents és CORRECTA?",
+   "o": [
+    "Abans de desconnectar la instal·lació sempre l’hem de protegir i senyalitzar.",
+    "Hem de curtcircuitar el circuit i posar-lo a terra de forma prèvia a fer les mesures per comprovar l’absència de tensió.",
+    "L’últim dels passos és prevenir qualsevol possible realimentació, assegurant els dispositius i senyalitzant la realització de treballs a la instal·lació.",
+    "Per tornar a donar tensió a la instal·lació amb seguretat s’han de desfer els cinc passos, però en ordre invers."
+   ],
+   "a": 3,
+   "e": "L’ordre és: 1) desconnectar, 2) prevenir la realimentació, 3) verificar l’absència de tensió, 4) posar a terra i en curtcircuit, 5) protegir i senyalitzar. Desconnectar va primer, la verificació va abans de la posada a terra i la realimentació és el pas 2. Per reposar la tensió es desfan en ordre invers.",
+   "p": "28 i 29"
   }
  ]
 }

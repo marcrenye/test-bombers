@@ -1976,6 +1976,96 @@
    "a": 2,
    "e": "Per efecte Joule, un excés de corrent o un mal contacte (augment de resistència) pot sobreescalfar els conductors, fondre l'aïllament i incendiar materials propers; és una causa freqüent d'incendis.",
    "p": "27"
+  },
+  {
+   "id": "t11-o024",
+   "tema": 11,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quina de les afirmacions següents descriu correctament l’aplicació de la llei d’Ohm en circuits de corrent altern?",
+   "o": [
+    "La llei d’Ohm només és vàlida quan no hi ha components que provoquin desfasament entre tensió i intensitat.",
+    "En presència de reactància, la llei d’Ohm continua essent vàlida si es considera la impedància del circuit.",
+    "La llei d’Ohm deixa de ser vàlida en corrent altern si el circuit inclou condensadors o inductàncies.",
+    "En corrent altern, la llei d’Ohm només és aplicable a valors mitjans de tensió i intensitat, però no a valors eficaços."
+   ],
+   "a": 1,
+   "e": "En corrent altern la llei d’Ohm segueix valent (V = I·Z) si en lloc de la resistència fem servir la impedància, que inclou la reactància de bobines i condensadors. Aquests elements són els que provoquen el desfasament entre tensió i intensitat. La llei es fa servir amb valors eficaços, no mitjans.",
+   "p": "16 i 20"
+  },
+  {
+   "id": "t11-o025",
+   "tema": 11,
+   "of": {
+    "any": "2025",
+    "conv": "81/25"
+   },
+   "q": "Quin dels paràmetres següents NO afecta directament el nivell de perillositat d’un contacte elèctric sobre el cos humà?",
+   "o": [
+    "Durada del contacte.",
+    "Freqüència del corrent.",
+    "Tensió aplicada.",
+    "Potència aparent de la xarxa."
+   ],
+   "a": 3,
+   "e": "La perillositat depèn del corrent que travessa el cos: de la tensió aplicada, la resistència del cos (humitat, recorregut), la durada del contacte i el tipus i freqüència del corrent (el llindar de 30 mA es dona a 50 Hz). La potència aparent de la xarxa no hi intervé directament.",
+   "p": "24"
+  },
+  {
+   "id": "t11-o026",
+   "tema": 11,
+   "of": {
+    "any": "2003",
+    "conv": "63/03"
+   },
+   "q": "En un circuit de corrent continu amb una pila de 6 volts amb dues resistències en paral·lel de 12 ohms, la intensitat és de:",
+   "o": [
+    "6 ampers",
+    "0,5 ampers",
+    "2 ampers",
+    "1 amper"
+   ],
+   "a": 3,
+   "e": "En paral·lel, 1/R = 1/12 + 1/12, i per tant R = 6 Ω. Per la llei d’Ohm, I = V/R = 6/6 = 1 A.",
+   "p": "14"
+  },
+  {
+   "id": "t11-o027",
+   "tema": 11,
+   "of": {
+    "any": "2002",
+    "conv": "59/02"
+   },
+   "q": "En un circuit elèctric de corrent continu, la resistència equivalent d’una associació de resistències en paral·lel és:",
+   "o": [
+    "Igual a la suma de resistències",
+    "Menor que qualsevol de les resistències",
+    "Igual a la major de les resistències",
+    "Igual a la suma de les inverses de les resistències"
+   ],
+   "a": 1,
+   "e": "En paral·lel, 1/Req = 1/R1 + 1/R2 + … Cada branca afegeix un camí més per al corrent, i per això la resistència equivalent sempre és menor que la més petita de les resistències. És la seva inversa, i no ella mateixa, la que és igual a la suma de les inverses.",
+   "p": "14"
+  },
+  {
+   "id": "t11-o028",
+   "tema": 11,
+   "of": {
+    "any": "2001",
+    "conv": "58/01"
+   },
+   "q": "Una persona està en contacte amb una màquina elèctrica connectada a 400 V, que té una fuita per una fase de la carcassa i que està connectada a terra. Com seran les resistències en funció de la resistivitat dels materials?",
+   "o": [
+    "No passa cap electricitat pel cos humà",
+    "La resistència del cos humà és la més gran",
+    "No hi ha cap resistència",
+    "La resistència del cos humà és més petita que la del motor"
+   ],
+   "a": 1,
+   "e": "Amb la carcassa posada a terra, el cos queda en paral·lel amb la presa de terra, que és un camí metàl·lic de resistència molt baixa. La resistència del cos és la més gran i, per tant, la majoria del corrent de fuita marxa per terra i no per la persona.",
+   "p": "24 i 25"
   }
  ]
 }
