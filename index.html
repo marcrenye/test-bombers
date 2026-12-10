@@ -120,9 +120,13 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .srt{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 6px}.srt .seg{flex:1;min-width:230px}.srt .seg button{padding:8px 6px;min-height:44px}
 .simrow{display:flex;align-items:center;gap:12px}.simrow .sinfo{flex:1;display:flex;flex-direction:column;gap:2px}.simrow:first-child{border-top:0}
 .pad{margin-top:4px;border:1.5px dashed var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
-.padbar{display:flex;align-items:center;gap:16px;padding:6px 12px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
-.padbar span{flex:1;font-weight:600}.padbar .lnk{font-size:14px;min-height:32px}
-.pad canvas{display:block;width:100%;height:220px;touch-action:none;cursor:crosshair}
+.padbar{display:flex;align-items:center;flex-wrap:wrap;gap:6px 6px;padding:6px 10px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.padbar .sp{flex:1}.padbar .lnk{font-size:14px;min-height:36px;padding:0 4px}
+.sw{width:38px;height:38px;border-radius:50%;border:2px solid transparent;background:none;display:grid;place-items:center;padding:0;color:var(--ink)}
+.sw i{width:22px;height:22px;border-radius:50%;display:block}
+.sw.on{border-color:var(--ink)}
+.pad canvas{display:block;width:100%;height:264px;touch-action:none;cursor:crosshair}
+.pad canvas.erasing{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Ccircle cx='13' cy='13' r='11.5' fill='white' fill-opacity='.4' stroke='%23555' stroke-width='1.5'/%3E%3C/svg%3E") 13 13,cell}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:30px;line-height:1.1;display:block}
@@ -449,16 +453,27 @@ function mountPad(item){
   slot.innerHTML="";slot.appendChild(padEl);
   if(!padEl._sized)sizePad(padEl);
 }
+const PADCOL=[["ink","Negre"],["#2f6fd6","Blau"],["#d0182f","Vermell"],["#1f9d55","Verd"]];
 function makePad(){
   const w=document.createElement("div");w.className="pad";
-  w.innerHTML=`<div class="padbar"><span>Pissarra</span><button class="lnk" data-pc>Esborrar</button><button class="lnk" data-ph>Amagar</button></div><canvas aria-label="Pissarra per fer càlculs o esquemes"></canvas>`;
-  const cv=w.querySelector("canvas"),ctx=cv.getContext("2d");let drawing=false,lx=0,ly=0;
+  w.innerHTML=`<div class="padbar">
+    ${PADCOL.map(([c,l],i)=>`<button class="sw${i===0?" on":""}" data-col="${c}" aria-label="${l}" title="${l}"><i style="background:${c==="ink"?"var(--ink)":c}"></i></button>`).join("")}
+    <button class="sw er" data-er aria-label="Goma d'esborrar" title="Goma d'esborrar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 17.5 13.5 7l5 5L8 22.5H5L3 20.5z" fill="var(--card)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M13.5 7 16 4.5l5 5L18.5 12" fill="#f0a6b0" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 22.5h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <span class="sp"></span><button class="lnk" data-pc>Esborrar tot</button><button class="lnk" data-ph>Amagar</button></div>
+    <canvas aria-label="Pissarra per fer càlculs o esquemes"></canvas>`;
+  const cv=w.querySelector("canvas"),ctx=cv.getContext("2d");let drawing=false,lx=0,ly=0,col="ink",er=false;
   const pos=e=>{const r=cv.getBoundingClientRect(),d=cv.width/r.width;return[(e.clientX-r.left)*d,(e.clientY-r.top)*d]};
-  cv.addEventListener("pointerdown",e=>{drawing=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}[lx,ly]=pos(e);
-    ctx.strokeStyle=getComputedStyle(document.body).color;ctx.lineWidth=2.6*(cv.width/cv.getBoundingClientRect().width);ctx.lineCap="round";ctx.lineJoin="round";
-    ctx.beginPath();ctx.arc(lx,ly,ctx.lineWidth/2,0,7);ctx.fillStyle=ctx.strokeStyle;ctx.fill();e.preventDefault()});
+  const setup=()=>{const k=cv.width/cv.getBoundingClientRect().width;
+    ctx.globalCompositeOperation=er?"destination-out":"source-over";
+    ctx.strokeStyle=ctx.fillStyle=col==="ink"?getComputedStyle(document.body).color:col;
+    ctx.lineWidth=(er?24:2.6)*k;ctx.lineCap="round";ctx.lineJoin="round"};
+  cv.addEventListener("pointerdown",e=>{drawing=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}[lx,ly]=pos(e);setup();
+    ctx.beginPath();ctx.arc(lx,ly,ctx.lineWidth/2,0,7);ctx.fill();e.preventDefault()});
   cv.addEventListener("pointermove",e=>{if(!drawing)return;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(x,y);ctx.stroke();lx=x;ly=y;e.preventDefault()});
   const end=()=>{drawing=false};cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);cv.addEventListener("pointerleave",end);
+  const sel=b=>{w.querySelectorAll(".sw").forEach(x=>x.classList.toggle("on",x===b));cv.classList.toggle("erasing",er)};
+  w.querySelectorAll("[data-col]").forEach(b=>b.onclick=()=>{col=b.dataset.col;er=false;sel(b)});
+  w.querySelector("[data-er]").onclick=e=>{er=true;sel(e.currentTarget)};
   w.querySelector("[data-pc]").onclick=()=>ctx.clearRect(0,0,cv.width,cv.height);
   w.querySelector("[data-ph]").onclick=()=>{padShow=false;mountPad(padItem)};
   return w;
