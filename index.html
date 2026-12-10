@@ -107,6 +107,9 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .legend{font-size:14px;color:var(--mute);margin:8px 0 0;padding-inline-start:18px}
 .pchip{display:inline-flex;align-items:stretch;border:1.5px solid var(--line);border-radius:999px;background:var(--card);overflow:hidden;min-height:44px}
 .pchip.on{border-color:var(--red);background:light-dark(#fdecee,#3a1a1f)}
+.pchip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:box-shadow .15s,transform .15s}
+.pchip.drag{transform:scale(1.06);box-shadow:0 6px 18px rgba(0,0,0,.25);border-color:var(--red);z-index:2;position:relative}
+#pRow.sorting .pchip:not(.drag){opacity:.7}
 .pchip .pa{border:0;background:none;padding:8px 6px 8px 14px;font-weight:600}
 .pchip .px{border:0;background:none;padding:0 12px 0 6px;font-size:20px;color:var(--mute);line-height:1}
 .pchip.del{align-items:center;gap:6px;padding:0 14px;border-color:var(--ko);font-size:15px}
@@ -271,7 +274,31 @@ const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<
 function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
 
 let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves"};
-let uiSave=false,uiDel=null;
+let uiSave=false,uiDel=null,justDragged=false;
+const presetList=()=>Object.entries(store.presets).filter(([,v])=>!v.del).sort((a,b)=>(a[1].o??1e15+(a[1].c||0))-(b[1].o??1e15+(b[1].c||0)));
+/* Arrossegar per reordenar: mantenir premut ~0,45 s i moure */
+function bindPresetDrag(){
+  const row=document.getElementById("pRow");if(!row)return;
+  let timer=null,drag=null,sx=0,sy=0;
+  const chips=()=>[...row.querySelectorAll(".pchip[data-k]")];
+  const pt=e=>e.touches?{x:e.touches[0].clientX,y:e.touches[0].clientY}:e.changedTouches?{x:e.changedTouches[0].clientX,y:e.changedTouches[0].clientY}:{x:e.clientX,y:e.clientY};
+  const down=e=>{const c=e.target.closest(".pchip[data-k]");if(!c||e.target.closest(".px")||(e.button&&e.button!==0))return;
+    const p=pt(e);sx=p.x;sy=p.y;clearTimeout(timer);
+    timer=setTimeout(()=>{drag=c;c.classList.add("drag");row.classList.add("sorting");try{navigator.vibrate&&navigator.vibrate(15)}catch(_){}} ,450)};
+  const move=e=>{if(!drag){if(timer){const p=pt(e);if(Math.abs(p.x-sx)>8||Math.abs(p.y-sy)>8){clearTimeout(timer);timer=null}}return}
+    if(e.cancelable)e.preventDefault();const p=pt(e);
+    const over=chips().find(c=>{if(c===drag)return false;const r=c.getBoundingClientRect();return p.x>=r.left&&p.x<=r.right&&p.y>=r.top&&p.y<=r.bottom});
+    if(over){const r=over.getBoundingClientRect(),after=p.x>r.left+r.width/2;row.insertBefore(drag,after?over.nextSibling:over)}};
+  const up=()=>{clearTimeout(timer);timer=null;if(!drag)return;
+    drag.classList.remove("drag");row.classList.remove("sorting");drag=null;justDragged=true;setTimeout(()=>justDragged=false,350);
+    const now=Date.now();chips().forEach((c,i)=>{const k=c.dataset.k,v=store.presets[k];if(v&&v.o!==i)store.presets[k]={...v,o:i,t:now}});save();viewSetup()};
+  row.addEventListener("touchstart",down,{passive:true});row.addEventListener("mousedown",down);
+  row.addEventListener("touchmove",move,{passive:false});
+  row.addEventListener("touchend",up);row.addEventListener("touchcancel",up);
+  if(window._pdm){document.removeEventListener("mousemove",window._pdm);document.removeEventListener("mouseup",window._pdu)}
+  window._pdm=move;window._pdu=up;document.addEventListener("mousemove",move);document.addEventListener("mouseup",up);
+  row.addEventListener("contextmenu",e=>{if(e.target.closest(".pchip"))e.preventDefault()});
+}
 function defName(){const t=[...cfg.temes].sort((a,b)=>a-b);if(t.length===Object.keys(TEMES).length)return "Tots els temes";
   if(t.length===1)return "Tema "+t[0];return "Temes "+(t.length>1?t.slice(0,-1).join(", ")+" i "+t[t.length-1]:"")}
 try{const v=localStorage.getItem("bombers_sel");if(v==="aleatori"||v==="noves")cfg.sel=v}catch(e){}
@@ -304,15 +331,15 @@ function viewSetup(){
   const all=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
   app.innerHTML=`
   <div class="sec"><h2>Seleccions guardades</h2>
-    ${(()=>{const P=Object.entries(store.presets).filter(([,v])=>!v.del).sort((a,b)=>(a[1].c||0)-(b[1].c||0));
+    ${(()=>{const P=presetList();
       const cur=[...cfg.temes].sort((a,b)=>a-b).join(",");
       const chips=P.map(([k,v])=>uiDel===k
         ?`<span class="pchip del">Eliminar «${esc(v.name)}»? <button class="lnk" data-py="${esc(k)}">Sí</button> <button class="lnk" data-pn>No</button></span>`
-        :`<span class="pchip ${v.temes.slice().sort((a,b)=>a-b).join(",")===cur?"on":""}"><button class="pa" data-p="${esc(k)}" title="Temes ${esc(v.temes.join(", "))}">${esc(v.name)}</button><button class="px" data-px="${esc(k)}" aria-label="Eliminar ${esc(v.name)}" title="Eliminar">×</button></span>`).join("");
+        :`<span class="pchip ${v.temes.slice().sort((a,b)=>a-b).join(",")===cur?"on":""}" data-k="${esc(k)}"><button class="pa" data-p="${esc(k)}" title="Temes ${esc(v.temes.join(", "))}">${esc(v.name)}</button><button class="px" data-px="${esc(k)}" aria-label="Eliminar ${esc(v.name)}" title="Eliminar">×</button></span>`).join("");
       const form=uiSave
         ?`<div class="row" style="margin-top:10px"><input id="pName" class="pin" maxlength="40" value="${esc(defName())}" aria-label="Nom de la selecció"><button class="btn p sm" id="pOk">Desar</button><button class="btn s sm" id="pNo">Cancel·lar</button></div>`
         :`<button class="pill" id="pSave" style="margin-top:${P.length?10:0}px" ${cfg.temes.size?"":"disabled"}>＋ Guardar selecció actual</button>`;
-      return `<div class="row">${chips}</div>${P.length?"":`<p class="hint" style="margin:0 0 8px">Encara no n'has guardat cap. Marca els temes que vulguis i prem «Guardar selecció actual».</p>`}${form}`})()}
+      return `<div class="row" id="pRow">${chips}</div>${P.length>1?`<p class="hint" style="margin:6px 0 0">Mantén premut un grup i arrossega'l per canviar-ne l'ordre.</p>`:""}${P.length?"":`<p class="hint" style="margin:0 0 8px">Encara no n'has guardat cap. Marca els temes que vulguis i prem «Guardar selecció actual».</p>`}${form}`})()}
   </div>
   <div class="sec"><h2>Temes</h2>
     <div class="row" style="margin-bottom:10px"><button class="pill" id="allT">${all?"Desmarcar tots":"Marcar tots"}</button></div>
@@ -338,14 +365,15 @@ function viewSetup(){
   bindSync();
   app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
   document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
-  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{const v=store.presets[b.dataset.p];if(!v)return;cfg.temes=new Set(v.temes.filter(t=>TEMES[t]));uiDel=null;viewSetup()});
+  bindPresetDrag();
+  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(justDragged)return;const v=store.presets[b.dataset.p];if(!v)return;cfg.temes=new Set(v.temes.filter(t=>TEMES[t]));uiDel=null;viewSetup()});
   app.querySelectorAll("[data-px]").forEach(b=>b.onclick=()=>{uiDel=b.dataset.px;uiSave=false;viewSetup()});
   app.querySelectorAll("[data-py]").forEach(b=>b.onclick=()=>{const v=store.presets[b.dataset.py];if(v){store.presets[b.dataset.py]={...v,del:true,t:Date.now()};save()}uiDel=null;viewSetup()});
   app.querySelectorAll("[data-pn]").forEach(b=>b.onclick=()=>{uiDel=null;viewSetup()});
   const ps=document.getElementById("pSave");if(ps)ps.onclick=()=>{uiSave=true;uiDel=null;viewSetup();const i=document.getElementById("pName");i.focus();i.select()};
   const pn=document.getElementById("pNo");if(pn)pn.onclick=()=>{uiSave=false;viewSetup()};
   const pok=document.getElementById("pOk");if(pok){const doSave=()=>{const name=(document.getElementById("pName").value.trim()||defName()).slice(0,40);const now=Date.now();
-      store.presets[now.toString(36)+Math.random().toString(36).slice(2,5)]={name,temes:[...cfg.temes].sort((a,b)=>a-b),c:now,t:now};save();uiSave=false;viewSetup()};
+      store.presets[now.toString(36)+Math.random().toString(36).slice(2,5)]={name,temes:[...cfg.temes].sort((a,b)=>a-b),c:now,t:now,o:presetList().length};save();uiSave=false;viewSetup()};
     pok.onclick=doSave;document.getElementById("pName").onkeydown=e=>{if(e.key==="Enter")doSave();if(e.key==="Escape"){uiSave=false;viewSetup()}}}
   app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
   app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{cfg.sel=b.dataset.s;try{localStorage.setItem("bombers_sel",cfg.sel)}catch(e){}viewSetup()});
