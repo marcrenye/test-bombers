@@ -121,7 +121,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .trow{padding:10px 0;border-top:1px solid var(--line)}
 .trow .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .trow .h b{font-weight:600}.trow .h span{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:20px;white-space:nowrap}
-.bl{display:grid;grid-template-columns:76px minmax(0,1fr) 44px;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:4px}.bl .trk{margin:0}.bl b{text-align:right;color:var(--ink);font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:18px}
+.sbar{display:grid;grid-template-columns:76px minmax(0,1fr) 44px;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:4px}.sbar .trk{margin:0}.sbar b{text-align:right;color:var(--ink);font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:18px}
 .trk{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 4px}.trk i{display:block;height:100%}
 .chart{width:100%;height:auto;display:block}
 .up{color:var(--ok)}.down{color:var(--ko)}
@@ -515,8 +515,8 @@ function viewStats(){
   H.forEach(h=>{const p=per[byId[h[1]].tema];if(!p)return;p.n++;if(h[2]===1)p.ok++;else if(h[2]===0)p.ko++;p.seen.add(h[1])});
   const rowHtml=([t,p])=>{const e=pc(p.ok,p.n),cv=pc(p.seen.size,p.tot);
     return `<div class="trow"><div class="h" style="margin-bottom:6px"><b>Tema ${t} · ${esc(TEMES[t])}</b></div>
-      <div class="bl"><span>Encert</span><div class="trk"><i style="width:${p.n?e:0}%;background:${col(e)}"></i></div><b>${p.n?e+"%":"–"}</b></div>
-      <div class="bl"><span>Cobertura</span><div class="trk"><i style="width:${cv}%;background:var(--blue)"></i></div><b>${cv}%</b></div>
+      <div class="sbar"><span>Encert</span><div class="trk"><i style="width:${p.n?e:0}%;background:${col(e)}"></i></div><b>${p.n?e+"%":"–"}</b></div>
+      <div class="sbar"><span>Cobertura</span><div class="trk"><i style="width:${cv}%;background:var(--blue)"></i></div><b>${cv}%</b></div>
       <span class="hint">${p.n?`${p.n} respostes · ${p.ko} fallades · `:"Encara no practicat · "}${p.seen.size} de ${p.tot} preguntes vistes</span></div>`};
   const sortRows=()=>{const d=stSort.dir==="asc"?1:-1;
     const key={encert:p=>p.n?p.ok/p.n:null,tema:(p,t)=>+t,cob:p=>p.tot?p.seen.size/p.tot:0}[stSort.by];
