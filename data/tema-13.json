@@ -1975,21 +1975,6 @@
    "p": "34"
   },
   {
-   "id": "t13-g070",
-   "tema": 13,
-   "of": null,
-   "q": "Segons l'exemple de corba característica del manual, una bomba a 2400 rpm dona 20 bar amb un cabal de 300 l/min. Què passa si, a les mateixes rpm, el cabal puja a 400 l/min?",
-   "o": [
-    "La pressió cau fins a uns 10 bar.",
-    "La pressió es manté als 20 bar.",
-    "La pressió puja fins a uns 30 bar.",
-    "La pressió cau a 0 i la bomba es desceba."
-   ],
-   "a": 0,
-   "e": "En una bomba centrífuga, a més cabal, menys pressió: a 2400 rpm passa de 20 bar amb 300 l/min a uns 10 bar amb 400 l/min. Per mantenir 20 bar amb 400 l/min caldria pujar a 2800 rpm.",
-   "p": "35"
-  },
-  {
    "id": "t13-g071",
    "tema": 13,
    "of": null,
@@ -3008,21 +2993,6 @@
    "a": 1,
    "e": "La corba de l'hidrant és com la d'una centrífuga (més pressió, menys cabal), però només n'hi ha una perquè no es pot variar la velocitat de gir.",
    "p": "36"
-  },
-  {
-   "id": "t13-g139",
-   "tema": 13,
-   "of": null,
-   "q": "En l'exemple del manual, una bomba a 2400 rpm treballa a 17 bar i 340 l/min. Si la instal·lació ha de superar un desnivell de 100 m (10 bar més de pressió estàtica), quin serà el nou punt de funcionament?",
-   "o": [
-    "27 bar i 340 l/min.",
-    "22 bar i 270 l/min.",
-    "22 bar i 340 l/min.",
-    "27 bar i 180 l/min."
-   ],
-   "a": 1,
-   "e": "No és simplement 10 bar més amb el mateix cabal: a 27 bar la bomba només podria donar uns 180 l/min, i amb menys cabal les pèrdues de càrrega disminueixen. La pressió i el cabal de la bomba s'equilibren amb el que demana la instal·lació, i el nou punt de funcionament queda a 22 bar i 270 l/min.",
-   "p": "38"
   },
   {
    "id": "t13-g140",
