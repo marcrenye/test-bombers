@@ -438,13 +438,13 @@ function viewQ(){
   }
 }
 /* ---------- PISSARRA (només mentre la pregunta no està validada; no es guarda res) ---------- */
-let padShow=true,padEl=null,padItem=null;
-try{padShow=localStorage.getItem("bombers_pad")!=="0"}catch(e){}
+let padShow=false,padEl=null,padItem=null;
 function mountPad(item){
   const slot=document.getElementById("padSlot");if(!slot)return;
+  if(padItem!==item){padItem=item;padEl=null;padShow=false}
   if(!padShow){slot.innerHTML=`<button class="pill" id="padOpen">✎ Obrir pissarra</button>`;
-    document.getElementById("padOpen").onclick=()=>{padShow=true;try{localStorage.setItem("bombers_pad","1")}catch(e){}mountPad(item)};return}
-  if(padItem!==item||!padEl){padItem=item;padEl=makePad()}
+    document.getElementById("padOpen").onclick=()=>{padShow=true;mountPad(item)};return}
+  if(!padEl)padEl=makePad();
   slot.innerHTML="";slot.appendChild(padEl);
   if(!padEl._sized)sizePad(padEl);
 }
@@ -459,7 +459,7 @@ function makePad(){
   cv.addEventListener("pointermove",e=>{if(!drawing)return;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(x,y);ctx.stroke();lx=x;ly=y;e.preventDefault()});
   const end=()=>{drawing=false};cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);cv.addEventListener("pointerleave",end);
   w.querySelector("[data-pc]").onclick=()=>ctx.clearRect(0,0,cv.width,cv.height);
-  w.querySelector("[data-ph]").onclick=()=>{padShow=false;try{localStorage.setItem("bombers_pad","0")}catch(e){}mountPad(padItem)};
+  w.querySelector("[data-ph]").onclick=()=>{padShow=false;mountPad(padItem)};
   return w;
 }
 function sizePad(w){const cv=w.querySelector("canvas"),r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,3);
