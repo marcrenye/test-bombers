@@ -64,6 +64,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .num input{width:90px;font-size:22px;text-align:center;padding:8px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-family:"Barlow Condensed"}
 .pill{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row[hidden]{display:none}
 .btn{border:0;border-radius:12px;padding:14px 20px;min-height:52px;font-weight:600;font-size:17px}
 .btn.p{background:var(--red);color:#fff}.btn.p:disabled{opacity:.4;cursor:not-allowed}
 .btn.s{background:transparent;border:1.5px solid var(--line)}
@@ -181,7 +182,7 @@ async function loadData(){
 const KEY="bombers_test_v1";
 let store={errors:{},gone:{},hist:[],tests:[]};
 try{const s=localStorage.getItem(KEY);if(s)store=Object.assign(store,JSON.parse(s))}catch(e){}
-if(!store.gone)store.gone={};if(!store.presets||typeof store.presets!=="object")store.presets={};if(!Array.isArray(store.hist))store.hist=[];if(!Array.isArray(store.tests))store.tests=[];
+if(!store.gone)store.gone={};if(!store.presets||typeof store.presets!=="object")store.presets={};if(!Array.isArray(store.hist))store.hist=[];if(!Array.isArray(store.tests))store.tests=[];if(!store.delT||typeof store.delT!=="object")store.delT={};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}if(sync.linked){clearTimeout(pushT);pushT=setTimeout(()=>{if(tokenOk())syncNow()},1500)}};
 const DAY=864e5;
 const today0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
@@ -217,7 +218,8 @@ function merge(a,b){
     if(kind==="e")out.errors[id]=best;else if(kind==="g")out.gone[id]=best;}
   const uni=(x,y,key,ts)=>{const m=new Map();for(const v of [...(x||[]),...(y||[])])m.set(key(v),v);return [...m.values()].sort((p,q)=>ts(p)-ts(q))};
   out.hist=uni(a.hist,b.hist,h=>h[0]+"|"+h[1],h=>h[0]);
-  out.tests=uni(a.tests,b.tests,t=>t.k,t=>t.ts);
+  out.delT={};for(const x of [a.delT||{},b.delT||{}])for(const[k,v]of Object.entries(x))out.delT[k]=Math.max(out.delT[k]||0,v);
+  out.tests=uni(a.tests,b.tests,t=>t.k,t=>t.ts).filter(t=>!out.delT[t.k]);
   out.presets={};for(const x of [a.presets||{},b.presets||{}])for(const[k,v]of Object.entries(x))if(!out.presets[k]||(v.t||0)>(out.presets[k].t||0))out.presets[k]=v;
   return out;
 }
@@ -677,6 +679,15 @@ function viewStats(){
   </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Encert per setmanes</h2>${wHtml||`<p class="hint">Sense dades.</p>`}</div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Per tema</h2><p class="hint" style="margin:0">Encert: verd ≥70%, groc 50-69%, vermell &lt;50%. Cobertura (blau): percentatge de preguntes del tema que ja has vist. Els temes no practicats surten sempre al final quan ordenes per encert.</p><div id="tSort">${srtHtml()}</div><div id="tList">${sortRows()}</div></div>
+  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Últims tests</h2>
+    <p class="hint" style="margin:0 0 6px">Si un test era una prova, el pots eliminar amb la ✕ i deixarà de comptar a les notes, gràfiques i simulacres.</p>
+    ${store.tests.length?store.tests.slice(-10).reverse().map(t=>{const tipus=t.sim?"Simulacre de 70":t.conv?"Simulacre "+esc(t.conv):t.mode==="test"?"Test":"Repàs d'errors";
+      return `<div class="trow" data-trow="${esc(t.k)}"><div class="h"><b>${new Date(t.ts).toLocaleDateString("ca-ES",{day:"numeric",month:"short"})} ${new Date(t.ts).toLocaleTimeString("ca-ES",{hour:"2-digit",minute:"2-digit"})} · ${tipus}</b>
+        <span style="display:flex;gap:10px;align-items:center"><b style="color:${t.Q>=4?"var(--ok)":"var(--ko)"}">${nf(t.Q)}</b><button class="pill" data-del="${esc(t.k)}" aria-label="Eliminar aquest test" style="padding:2px 10px">✕</button></span></div>
+        <span class="hint">${t.n} preguntes · ${t.A} encerts · ${t.E} errors · ${t.B} en blanc</span>
+        <div class="row" data-cf="${esc(t.k)}" hidden style="margin-top:6px"><span>Eliminar aquest test de les estadístiques?</span><button class="pill" data-yes="${esc(t.k)}" style="background:var(--red);color:#fff;border-color:var(--red)">Eliminar</button><button class="pill" data-no="${esc(t.k)}">Cancel·lar</button></div></div>`}).join("")
+      :`<p class="hint">Encara no hi ha cap test.</p>`}
+  </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Preguntes més fallades</h2>
     ${top.length?top.map(([id,n])=>{const q=byId[id];return `<div class="trow"><div class="tags">${tagHtml(q)}<span class="tag">${n} vegades</span></div><p style="margin:0">${esc(q.q)}</p><p class="hint" style="margin:4px 0 0">Correcta: ${esc(q.o[q.a])}</p></div>`}).join("")
       :`<p class="hint">Aquí sortiran les preguntes que hagis fallat 2 vegades o més.</p>`}
@@ -685,6 +696,9 @@ function viewStats(){
     document.getElementById("sDir").onclick=()=>{stSort.dir=stSort.dir==="asc"?"desc":"asc";saveSort();upd()}};
   const upd=()=>{document.getElementById("tSort").innerHTML=srtHtml();document.getElementById("tList").innerHTML=sortRows();bindSort()};
   bindSort();
+  app.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{app.querySelector(`[data-cf="${CSS.escape(b.dataset.del)}"]`).hidden=false});
+  app.querySelectorAll("[data-no]").forEach(b=>b.onclick=()=>{app.querySelector(`[data-cf="${CSS.escape(b.dataset.no)}"]`).hidden=true});
+  app.querySelectorAll("[data-yes]").forEach(b=>b.onclick=()=>{const k=b.dataset.yes;store.tests=store.tests.filter(t=>t.k!==k);store.delT[k]=Date.now();save();const y=scrollY;viewStats();scrollTo(0,y)});
 }
 let leaveArmed=false;
 function confirmLeave(){
