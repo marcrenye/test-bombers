@@ -604,16 +604,20 @@ function viewStats(){
   if(rec!=null&&prev!=null){const d=rec-prev;trend=Math.abs(d)<0.05?"Igual que les 2 setmanes anteriors":`<span class="${d>0?"up":"down"}">${d>0?"▲":"▼"} ${nf(Math.abs(d))}</span> respecte a les 2 setmanes anteriors (${nf(prev)})`}
   else if(rec!=null)trend="Encara no hi ha dades de les 2 setmanes anteriors per comparar";
   /* Evolució de notes */
-  const last=T.slice(-30);let chart="";
-  if(last.length>=2){
+  const mkChart=(last,aria,hint,minMsg,shape)=>{
+    if(last.length<2)return `<p class="hint">${minMsg}</p>`;
     const W=320,Hh=150,px=28,py=12,X=i=>px+i*(W-px-8)/(last.length-1),Y=q=>py+(1-q/8)*(Hh-2*py);
     const pts=last.map((t,i)=>X(i).toFixed(1)+","+Y(t.Q).toFixed(1)).join(" ");
-    chart=`<svg class="chart" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Evolució de la nota dels últims tests">
+    return `<svg class="chart" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="${aria}">
       ${[0,2,4,6,8].map(v=>`<line x1="${px}" x2="${W-4}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" ${v===4?'stroke-dasharray="4 3" stroke="var(--mute)"':""}/><text x="${px-6}" y="${Y(v)+4}" font-size="10" text-anchor="end" fill="var(--mute)">${v}</text>`).join("")}
       <polyline points="${pts}" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linejoin="round"/>
-      ${last.map((t,i)=>`<circle cx="${X(i)}" cy="${Y(t.Q)}" r="${t.sim?4.5:3}" fill="${t.Q>=4?"var(--ok)":"var(--ko)"}" stroke="var(--card)" stroke-width="1.5"/>`).join("")}
-    </svg><p class="hint" style="margin:4px 0 0">Últims ${last.length} tests. Línia discontínua: aprovat (4). Punts grans: simulacres.</p>`;
-  }else chart=`<p class="hint">Fes almenys 2 tests per veure el gràfic d'evolució.</p>`;
+      ${last.map((t,i)=>shape(t,X(i),Y(t.Q),t.Q>=4?"var(--ok)":"var(--ko)")).join("")}
+    </svg><p class="hint" style="margin:4px 0 0">${hint}</p>`};
+  const dot=(t,x,y,f,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="var(--card)" stroke-width="1.5"/>`;
+  const last=T.slice(-30);
+  const chart=mkChart(last,"Evolució de la nota dels últims tests",`Últims ${last.length} tests. Línia discontínua: aprovat (4). Punts grans: simulacres.`,"Fes almenys 2 tests per veure el gràfic d'evolució.",(t,x,y,f)=>dot(t,x,y,f,t.sim?4.5:3));
+  const SC=store.tests.filter(t=>t.sim||t.conv).slice(-30);
+  const simChart=mkChart(SC,"Evolució de la nota dels simulacres",`Últims ${SC.length} simulacres. Rodones: simulacre de 70 preguntes. Quadrats: simulacre per convocatòria. Línia discontínua: aprovat (4).`,"Fes almenys 2 simulacres (de 70 preguntes o per convocatòria) per veure'n l'evolució.",(t,x,y,f)=>t.conv?`<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="${f}" stroke="var(--card)" stroke-width="1.5"><title>Convocatòria ${esc(t.conv)}</title></rect>`:dot(t,x,y,f,4.5));
   /* Encert per setmanes (8 últimes) */
   const wk0=d=>{const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x.getTime()};
   const W={};H.filter(h=>h[2]!==2).forEach(h=>{const k=wk0(h[0]);(W[k]=W[k]||{n:0,ok:0}).n++;if(h[2]===1)W[k].ok++});
@@ -661,6 +665,8 @@ function viewStats(){
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Simulacres d'examen</h2>
     ${S.length?`<div class="kpis" style="margin-top:8px"><div class="kpi"><b>${S.length}</b><span>simulacres</span></div><div class="kpi"><b>${nf(avg(S))}</b><span>nota mitjana</span></div><div class="kpi"><b>${nf(S[S.length-1].Q)}</b><span>últim simulacre</span></div><div class="kpi"><b>${nf(Math.max(...S.map(t=>t.Q)))}</b><span>millor nota</span></div></div>`
       :`<p class="hint">Encara no n'has fet cap. Un simulacre és un test de 70 preguntes amb tots els temes i tipus «Totes».</p>`}
+
+    <h3 style="font-size:17px;margin:14px 0 6px">Evolució de la nota dels simulacres</h3>${simChart}
   </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Oficials vs. generades</h2>
     ${[["Preguntes oficials",O],["Preguntes generades",G]].map(([l,x])=>`<div class="trow"><div class="h"><b>${l}</b><span>${x.n?x.p+"%":"–"}</span></div>${x.n?`<div class="trk"><i style="width:${x.p}%;background:${col(x.p)}"></i></div>`:""}<span class="hint">${x.n} respostes</span></div>`).join("")}
