@@ -315,15 +315,18 @@ function defName(){const t=[...cfg.temes].sort((a,b)=>a-b);if(t.length===Object.
 try{const v=localStorage.getItem("bombers_sel");if(v==="aleatori"||v==="noves")cfg.sel=v}catch(e){}
 /* Selecció: "noves" = primer les mai vistes, després les menys vistes; "aleatori" = totalment a l'atzar */
 function seenCount(){const c={};for(const h of store.hist)c[h[1]]=(c[h[1]]||0)+1;return c}
+/* Una mateixa pregunta oficial pot ser a dos temes: en un test només ha de sortir una vegada */
+const dupKey=q=>q.of?q.of.conv+"|"+q.q.toLowerCase().replace(/[^a-z0-9à-ü]+/g," ").trim():q.id;
+const uniq=L=>{const s=new Set();return L.filter(q=>{const k=dupKey(q);if(s.has(k))return false;s.add(k);return true})};
 function pickIds(P,n){
-  if(cfg.sel==="aleatori")return shuffle(P).slice(0,n).map(q=>q.id);
+  if(cfg.sel==="aleatori")return uniq(shuffle(P)).slice(0,n).map(q=>q.id);
   const c=seenCount();
-  return shuffle(P).sort((a,b)=>(c[a.id]||0)-(c[b.id]||0)).slice(0,n).map(q=>q.id);
+  return uniq(shuffle(P).sort((a,b)=>(c[a.id]||0)-(c[b.id]||0))).slice(0,n).map(q=>q.id);
 }
 let run=null,errTema="tots";
 const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
 
-const pool=()=>BANC.filter(q=>cfg.temes.has(q.tema)&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of)));
+const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.tema)&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of))));
 const tagHtml=q=>`<span class="tag">Tema ${q.tema}</span>`+(q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
 const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id)n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
 
@@ -566,8 +569,9 @@ document.getElementById("tab-sim").onclick=()=>{touchSync();if(!run||confirmLeav
 /* ---------- SIMULACRES PER CONVOCATÒRIA ---------- */
 const convLabel=of=>of.conv==="81/19.2"?"2019.2":of.conv==="81/19"?"2019.1":of.any;
 function convs(){
-  const g={};
+  const g={},vist=new Set();
   Object.keys(TEMES).map(Number).sort((a,b)=>a-b).forEach(t=>BANC.filter(q=>q.tema===t&&q.of).forEach(q=>{
+    const k=dupKey(q);if(vist.has(k))return;vist.add(k);
     const l=convLabel(q.of);(g[l]=g[l]||{label:l,codes:new Set(),ids:[],temes:new Set()});g[l].ids.push(q.id);g[l].temes.add(t);if(q.of.conv!==q.of.any)g[l].codes.add(q.of.conv)}));
   return Object.values(g).sort((a,b)=>parseFloat(b.label)-parseFloat(a.label)||b.label.localeCompare(a.label));
 }
