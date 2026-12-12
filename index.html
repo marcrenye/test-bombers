@@ -102,6 +102,11 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .stat b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:28px;display:block}
 .formula{font-size:14px;color:var(--mute);margin-top:12px}
 .rev{border-top:1px solid var(--line);padding:12px 0}
+.timer{font:700 20px/1 "Barlow Condensed",system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:6px 10px;border-radius:10px;background:var(--line);white-space:nowrap}
+.timer.low{background:var(--red);color:#fff}
+.qimg{display:block;max-width:100%;max-height:70vh;margin:0 auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.mini{display:flex;flex-direction:column;gap:6px;margin:8px 0}.mini div{padding:8px 10px;border:1px solid var(--line);border-radius:10px}
+.mini .ok{border-color:var(--ok);background:var(--okbg)}.mini .ko{border-color:var(--ko);background:var(--kobg,#fdecee)}
 .rev p{margin:4px 0}
 .err{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0}
 .steps{display:flex;gap:4px;flex:none;margin-top:6px}
@@ -469,14 +474,20 @@ function viewQ(){
   }
 }
 /* ---------- PISSARRA (només mentre la pregunta no està validada; no es guarda res) ---------- */
-let padShow=false,padEl=null,padItem=null;
+let padShow=false,padEl=null,padItem=null,imgShow=false;
 function mountPad(item){
   const slot=document.getElementById("padSlot");if(!slot)return;
-  if(padItem!==item){padItem=item;padEl=null;padShow=false}
-  if(!padShow){slot.innerHTML=`<button class="pill" id="padOpen">✎ Obrir pissarra</button>`;
-    document.getElementById("padOpen").onclick=()=>{padShow=true;mountPad(item)};return}
+  if(padItem!==item){padItem=item;padEl=null;padShow=false;imgShow=false}
+  const q=byId[item.id],hasImg=!!(q&&q.img);
+  if(imgShow&&hasImg){slot.innerHTML=`<div class="row" style="margin-bottom:8px"><button class="pill" id="padOpen">✎ Obrir pissarra</button><button class="pill" id="imgHide">Amagar imatge</button></div><img class="qimg" src="data/${esc(q.img)}" alt="Imatge de la pregunta">`;
+    document.getElementById("padOpen").onclick=()=>{padShow=true;imgShow=false;mountPad(item)};
+    document.getElementById("imgHide").onclick=()=>{imgShow=false;mountPad(item)};return}
+  if(!padShow){slot.innerHTML=`<div class="row"><button class="pill" id="padOpen">✎ Obrir pissarra</button>${hasImg?`<button class="pill" id="imgOpen">🖼 Veure imatge</button>`:""}</div>`;
+    document.getElementById("padOpen").onclick=()=>{padShow=true;imgShow=false;mountPad(item)};
+    if(hasImg)document.getElementById("imgOpen").onclick=()=>{imgShow=true;padShow=false;mountPad(item)};return}
   if(!padEl)padEl=makePad();
-  slot.innerHTML="";slot.appendChild(padEl);
+  slot.innerHTML="";if(hasImg){const r=document.createElement("div");r.className="row";r.style.marginBottom="8px";r.innerHTML=`<button class="pill" id="imgOpen">🖼 Veure imatge</button>`;slot.appendChild(r);r.querySelector("button").onclick=()=>{imgShow=true;padShow=false;mountPad(item)}}
+  slot.appendChild(padEl);
   if(!padEl._sized)sizePad(padEl);
 }
 const PADCOL=[["ink","Negre"],["#2f6fd6","Blau"],["#d0182f","Vermell"],["#1f9d55","Verd"]];
@@ -521,6 +532,85 @@ function validate(st){
   if(st==="ok"){if(run.mode==="errors"){const r=markRightInReview(it.id);it.note=r==="fora"?"Superada! Ja surt de l'apartat d'errors.":r===1?"Tornarà a sortir demà.":"Tornarà a sortir d'aquí a 4 dies."}}
   else{markWrong(it.id);it.note="Torna al principi del repàs."}
   save();updBadge();viewQ();
+}
+
+/* ---------- SIMULACRE (mode examen: temps, sense correcció fins al final) ---------- */
+const mmss=t=>{t=Math.max(0,Math.round(t));return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")};
+let examTick=null;
+function startExam(ids,key){
+  const its=ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null,res:!!byId[id].res,anul:!!byId[id].anul}));
+  const nMain=its.filter(x=>!x.res).length,dur=Math.max(1,Math.round(80*nMain/70))*60;
+  run={mode:"exam",items:its,i:0,conv:key,t0:Date.now(),dur};
+  clearInterval(examTick);const me=run;
+  examTick=setInterval(()=>{if(run!==me||me.done){clearInterval(examTick);return}
+    const el=document.getElementById("tm"),left=me.dur-(Date.now()-me.t0)/1000;
+    if(left<=0){clearInterval(examTick);finishExam(true);return}
+    if(el){el.textContent=mmss((Date.now()-me.t0)/1000)+" / "+mmss(me.dur);el.classList.toggle("low",left<=300)}},1000);
+  viewExam();
+}
+function viewExam(){
+  const it=run.items[run.i],q=byId[it.id],N=run.items.length,nr=run.items.filter(x=>x.pick!==null).length;
+  const el=(Date.now()-run.t0)/1000;
+  app.innerHTML=`
+  <div class="prog"><div class="count">${run.i+1}<span>/${N}</span></div><div class="track"><i style="width:${nr/N*100}%"></i></div><span class="timer${run.dur-el<=300?" low":""}" id="tm" title="Temps transcorregut / temps total">${mmss(el)} / ${mmss(run.dur)}</span></div>
+  <p class="hint" style="margin:0 0 10px">Respostes marcades: <b>${nr}</b> de ${N}. Pots canviar-les fins que finalitzis. Si toques una resposta marcada, la desmarques.</p>
+  <div id="finBox" hidden class="card sec" style="border-color:var(--red)"></div>
+  <div class="card">
+    <div class="tags">${it.res?`<span class="tag of">Reserva</span>`:""}${tagHtml(q)}</div>
+    <p class="q">${esc(q.q)}</p>
+    ${it.order.map((oi,k)=>`<button class="opt${oi===it.pick?" sel":""}" data-o="${oi}"><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}
+    <div id="padSlot"></div>
+  </div>`;
+  app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;it.pick=it.pick===v?null:v;viewExam()});
+  mountPad(it);
+  barIn.innerHTML=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior">‹</button><button class="btn p" id="fin">Finalitzar</button><button class="btn s nav" id="nx" ${run.i===N-1?"disabled":""} aria-label="Pregunta següent">›</button>`;
+  bar.hidden=false;
+  document.getElementById("pv").onclick=()=>{if(run.i>0){run.i--;viewExam();scrollTo(0,0)}};
+  document.getElementById("nx").onclick=()=>{if(run.i<N-1){run.i++;viewExam();scrollTo(0,0)}};
+  document.getElementById("fin").onclick=()=>{const box=document.getElementById("finBox");box.hidden=!box.hidden;scrollTo(0,0);
+    box.innerHTML=`<p style="margin:0 0 10px">Vols entregar el simulacre? Tens <b>${nr}</b> de ${N} preguntes respostes; les que no ho estan compten com a blanc.</p><div class="row"><button class="btn p" id="finY">Sí, entregar</button><button class="btn s" id="finN">Continuar</button><button class="btn s" id="finX">Sortir sense guardar</button></div>`;
+    document.getElementById("finN").onclick=()=>{box.hidden=true};
+    document.getElementById("finY").onclick=()=>finishExam(false);
+    document.getElementById("finX").onclick=()=>{run.done=true;viewSims();scrollTo(0,0)}};
+}
+function finishExam(timeout){
+  if(run.done)return;run.done=true;run.timeout=timeout;run.used=Math.min(run.dur,(Date.now()-run.t0)/1000);
+  const main=run.items.filter(x=>!x.res),res=run.items.filter(x=>x.res&&!x.anul);
+  const nAn=main.filter(x=>x.anul).length;
+  const scored=[...main.filter(x=>!x.anul),...res.slice(0,nAn)];
+  run.items.forEach(x=>{x.state=x.pick===null?"bl":x.pick===byId[x.id].a?"ok":"ko";x.scored=scored.includes(x)});
+  const N=scored.length,A=scored.filter(x=>x.state==="ok").length,E=scored.filter(x=>x.state==="ko").length,B=N-A-E;
+  const now=Date.now();scored.forEach(x=>store.hist.push([now,x.id,x.state==="ok"?1:x.state==="ko"?0:2,2]));
+  const Q=Math.max(0,(A-E/4)*8/N);
+  store.tests.push({k:now.toString(36)+Math.random().toString(36).slice(2,6),ts:now,mode:"test",n:N,A,E,B,Q:+Q.toFixed(3),conv:run.conv,exam:1});save();
+  run.res={N,A,E,B,Q,raw:(A-E/4)*8/N};viewExamResult("tot");scrollTo(0,0);
+}
+function viewExamResult(f){
+  const {N,A,E,B,Q,raw}=run.res,pass=Q>=4,col=pass?"var(--ok)":"var(--ko)",pct=Math.round(Q/8*100);
+  const fails=id=>store.hist.filter(h=>h[1]===id&&h[2]===0).length;
+  const list=run.items.map((x,i)=>({x,i})).filter(({x})=>f==="tot"||(f==="ko"&&x.scored&&x.state==="ko")||(f==="bl"&&x.scored&&x.state==="bl"));
+  app.innerHTML=`
+  <div class="card sec"><div class="score">
+    <div class="ring" style="background:conic-gradient(${col} ${pct}%,var(--line) 0)"><div style="width:108px;height:108px;border-radius:50%;background:var(--card);display:grid;place-items:center"><div><b>${Q.toFixed(2).replace(".",",")}</b><span class="hint">sobre 8</span></div></div></div>
+    <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2><span class="tag of" style="display:inline-block;margin-top:6px">${SIMS.some(m=>m.nom===run.conv)?"Simulacre "+esc(run.conv):"Convocatòria "+esc(run.conv)}</span>
+      <p style="margin:6px 0 0">${run.timeout?"<b>S'ha acabat el temps.</b> ":""}Temps emprat: <b>${mmss(run.used)}</b> de ${mmss(run.dur)}.</p></div></div>
+    <div class="stats"><div class="stat"><b style="color:var(--ok)">${A}</b>Encerts</div><div class="stat"><b style="color:var(--ko)">${E}</b>Errors</div><div class="stat"><b>${B}</b>En blanc</div></div>
+    <p class="formula">Q = (A − E/4) × 8 / N = (${A} − ${E}/4) × 8 / ${N}${raw<0?" (resultat negatiu, es mostra 0)":""}.${run.items.some(x=>x.anul)?" Les preguntes anul·lades no compten i les substitueix la primera de reserva.":""}</p>
+  </div>
+  <div class="card"><h2 style="font-size:22px;margin-bottom:8px">Revisió de les preguntes</h2>
+    <div class="seg">${[["tot","Totes"],["ko","Errors"],["bl","En blanc"]].map(([k,l])=>`<button data-rf="${k}" aria-pressed="${f===k}">${l}</button>`).join("")}</div>
+    ${list.length?list.map(({x,i})=>{const q=byId[x.id],n=fails(x.id);
+      const st=x.anul?`<span class="tag">Anul·lada · no compta</span>`:x.res&&!x.scored?`<span class="tag">Reserva no utilitzada</span>`:x.state==="ok"?`<span class="tag" style="background:var(--ok);color:#fff">Encertada</span>`:x.state==="ko"?`<span class="tag" style="background:var(--ko);color:#fff">Fallada</span>`:`<span class="tag">En blanc</span>`;
+      return `<div class="rev"><div class="tags"><span class="tag">Pregunta ${i+1}</span>${x.res?`<span class="tag of">Reserva</span>`:""}${st}${n?`<span class="tag">Fallada ${n} ${n===1?"vegada":"vegades"} en total</span>`:""}</div>
+        <p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="data/${esc(q.img)}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
+        <div class="mini">${x.order.map((oi,k)=>`<div class="${oi===q.a?"ok":oi===x.pick?"ko":""}"><b>${L[k]}</b> ${esc(q.o[oi])}${oi===x.pick?" <span class=\"hint\">← la teva</span>":""}</div>`).join("")}</div>
+        ${q.e?`<p class="hint">${esc(q.e)}</p>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
+      :`<p class="hint">No n'hi ha cap.</p>`}
+  </div>`;
+  app.querySelectorAll("[data-rf]").forEach(b=>b.onclick=()=>viewExamResult(b.dataset.rf));
+  barIn.innerHTML=`<button class="btn s" id="sm">Simulacres</button><button class="btn p" id="nw">Nou test</button>`;bar.hidden=false;
+  document.getElementById("nw").onclick=()=>{viewSetup();scrollTo(0,0)};
+  document.getElementById("sm").onclick=()=>{viewSims();scrollTo(0,0)};
 }
 
 /* ---------- RESULTAT ---------- */
@@ -609,6 +699,7 @@ function viewSims(){
     ${simKind==="of"?`<p style="margin:12px 0 0">Fes les preguntes oficials d'una convocatòria concreta, amb l'ordre dels temes i la nota amb el criteri oficial.</p>
     <p class="hint" style="margin:8px 0 0">Només hi ha les preguntes oficials que corresponen al temari actual i tenen la resposta vigent; per això cada simulacre té menys preguntes que l'examen original. Les preguntes repetides en diversos anys surten a la convocatòria més recent.</p>`
     :`<p style="margin:12px 0 0">Simulacres d'examen elaborats per acadèmies, amb la nota amb el criteri oficial.</p>`}
+    <p class="hint" style="margin:8px 0 0">⏱ Amb temps, com a l'examen: 1 h 20 min per cada 70 preguntes (proporcional a les que tingui el simulacre). No veuràs si encertes fins que entreguis o s'acabi el temps, i llavors podràs revisar-les totes.</p>`
   </div>
   <div class="card">${C.length?C.map(c=>{const T=store.tests.filter(t=>t.conv===c.key);const last=T[T.length-1],best=T.length?Math.max(...T.map(t=>t.Q)):null;
     return `<div class="trow simrow"><div class="sinfo"><div class="h"><b style="font-size:20px">${esc(c.titol)}</b></div>
@@ -617,7 +708,7 @@ function viewSims(){
       <button class="btn p sm" data-cv="${esc(c.key)}">Començar</button></div>`}).join("")
     :`<div class="empty">Encara no hi ha cap simulacre no oficial.</div>`}</div>`;
   app.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{simKind=b.dataset.sk;try{localStorage.setItem("bombers_simkind",simKind)}catch(e){}viewSims()});
-  app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=C.find(x=>x.key===b.dataset.cv);if(c)start(c.ids.slice(),"test",c.key);scrollTo(0,0)});
+  app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=C.find(x=>x.key===b.dataset.cv);if(c)startExam(c.ids.slice(),c.key);scrollTo(0,0)});
 }
 
 /* ---------- ESTADÍSTIQUES ---------- */
