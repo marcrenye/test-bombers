@@ -141,7 +141,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:30px;line-height:1.1;display:block}
 .kpi span{font-size:14px;color:var(--mute)}
-.kpi b small{font-size:18px;color:var(--mute);font-weight:600}.kpi b em{font-style:normal;font-size:15px;font-weight:600;color:var(--mute);margin-left:6px;font-family:Barlow,system-ui,sans-serif}
+.kpi b small{font-size:18px;color:var(--mute);font-weight:600}.kpi b em{font-style:normal;font-size:15px;font-weight:600;color:var(--mute);font-family:Barlow,system-ui,sans-serif;white-space:nowrap}.kpi b span{font-size:inherit;color:inherit}.kpi b:has(em){display:flex;flex-wrap:wrap;align-items:baseline;column-gap:14px}.kpi b em i{font-style:normal;font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:23px;font-weight:700;color:var(--ink)}
 .trow{padding:10px 0;border-top:1px solid var(--line)}
 .trow .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .trow .h b{font-weight:600}.trow .h span{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:20px;white-space:nowrap}
@@ -799,7 +799,7 @@ function viewStats(){
   const F={};H.forEach(h=>{if(h[2]===0)F[h[1]]=(F[h[1]]||0)+1});
   const top=Object.entries(F).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).slice(0,10);
   /* Nota oficial sobre 8 i, al costat en petit, l'equivalent sobre 10 */
-  const n8=q=>q==null||isNaN(q)?nf(q):`${nf(q)}<small>/8</small><em>${nf(q*10/8)}/10</em>`;
+  const n8=q=>q==null||isNaN(q)?nf(q):`<span>${nf(q)}<small>/8</small></span><em><i>${nf(q*10/8)}</i>/10</em>`;
   app.innerHTML=`
   <div class="card sec"><h2 style="font-size:26px;margin-bottom:12px">Resum</h2>
     <div class="kpis">
