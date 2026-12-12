@@ -1173,6 +1173,1175 @@
      "res": 1
     }
    ]
+  },
+  {
+   "nom": "Binomi Model B",
+   "font": "Binomi Oposicions · Simulacre 81/26",
+   "preguntes": [
+    {
+     "id": "bin1-001",
+     "n": 1,
+     "tema": 26,
+     "q": "Quina de les següents opcions és correcta en relació al zonatge que s'ha d'establir en incendis de vehicles?",
+     "o": [
+      "Per a qualsevol tipologia de vehicle, en la majoria d'intervencions serà suficient un zonatge d'autoprotecció.",
+      "En vehicles elèctrics, cal desplegar d'entrada un AGO complet; per la resta de tipus de vehicles serà un zonatge d'autoprotecció.",
+      "En vehicles elèctrics i d'hidrogen, cal desplegar d'entrada un AGO complet; per la resta de tipus de vehicles serà un zonatge d'autoprotecció.",
+      "En vehicles elèctrics, d'hidrogen i de gas natural (GNC i GNL), cal desplegar d'entrada un AGO complet; per la resta de tipus de vehicles serà un zonatge d'autoprotecció."
+     ],
+     "a": 0,
+     "e": "El manual d'incendis varis indica que, en la majoria d'intervencions en vehicles, una zona d'autoprotecció és suficient per treballar amb seguretat, sigui quin sigui el tipus de vehicle. Només en situacions més complexes (túnels, zones urbanes denses o vehicles pesants amb càrregues especials) cal desplegar un AGO complet. El manual no lliga l'AGO d'entrada al tipus de propulsió (elèctric, hidrogen o gas), per això fallen les opcions que ho afirmen.",
+     "p": "11"
+    },
+    {
+     "id": "bin1-002",
+     "n": 2,
+     "tema": 25,
+     "q": "Com s'anomena l'etapa, en una intervenció en un incendi forestal, en què es busca aconseguir punts d'ancoratge que permetin limitar l'extensió de l'incendi, quan aquest encara es propaga?",
+     "o": [
+      "Etapa de foc actiu.",
+      "Etapa de foc estabilitzat.",
+      "Etapa de foc controlat.",
+      "Etapa d'atac."
+     ],
+     "a": 3,
+     "e": "L'etapa d'atac té com a objectiu frenar la propagació activa del foc i aconseguir punts d'ancoratge que en limitin l'expansió; és la més crítica perquè el foc encara avança. Les etapes que defineix el manual són atac, remat i rereguarda. «Foc actiu», «estabilitzat» o «controlat» descriuen estats de l'incendi, no etapes de la intervenció.",
+     "p": "34"
+    },
+    {
+     "id": "bin1-003",
+     "n": 3,
+     "tema": 23,
+     "q": "Quina resistència al foc s'espera que hagi de tenir una paret que separa dos habitacions que formen part del mateix sector d'incendis en un edifici d'ús hospitalari de 30 metres d'altura d'evacuació construït a base de forjats reticulars i pilars de formigó armat?",
+     "o": [
+      "EI-120.",
+      "EI-180.",
+      "REI-180.",
+      "Cap de les respostes proposades és correcta."
+     ],
+     "a": 3,
+     "e": "La resistència al foc s'exigeix als elements que delimiten sectors d'incendi (i a mitgeres, vies protegides, etc.), no a les parets interiors que separen recintes d'un mateix sector. Per tant, una paret entre dues habitacions del mateix sector no té cap exigència de resistència al foc. Els valors EI-120, EI-180 o REI-180 corresponen a elements de compartimentació entre sectors o a elements portants, no a aquest cas.",
+     "p": "13"
+    },
+    {
+     "id": "bin1-004",
+     "n": 4,
+     "tema": 5,
+     "q": "Segons la Llei 1/1998, de 7 de gener, de política lingüística, amb quina llengua s'han de fer els actes jurídics per a que tinguin plena validesa i eficàcia?",
+     "o": [
+      "En castellà únicament.",
+      "En castellà únicament, excepte els testaments, que també poden ser en català.",
+      "En català únicament.",
+      "En català o en castellà."
+     ],
+     "a": 3,
+     "e": "L'article 3 de la Llei 1/1998 estableix que català i castellà són oficials i que els actes jurídics fets en qualsevol de les dues llengües tenen plena validesa i eficàcia. Per això són incorrectes les opcions que limiten la validesa a una sola llengua o que fan excepcions per als testaments.",
+     "p": "1"
+    },
+    {
+     "id": "bin1-005",
+     "n": 5,
+     "tema": 10,
+     "q": "En una reacció química de neutralització entre un àcid i una base, quin és el resultat característic?",
+     "o": [
+      "La formació d'una sal i, generalment, d'aigua, degut a la combinació dels ions hidroni i hidròxid.",
+      "L'obtenció obligatòria d'un gas inflamable com a producte secundari de la reducció de protons.",
+      "La desaparició absoluta i total de tots els ions lliures presents en el medi.",
+      "La transformació immediata de l'àcid original en un agent oxidant fort per transferència d'electrons."
+     ],
+     "a": 0,
+     "e": "En la reacció àcid-base (neutralització), un àcid i una base reaccionen per formar una sal i aigua (HA + BOH → BA + H2O), per la combinació dels ions H+ (hidroni) i OH- (hidròxid). No genera necessàriament un gas inflamable, no fa desaparèixer tots els ions (la sal queda dissociada) i no és una reacció redox de transferència d'electrons.",
+     "p": "12"
+    },
+    {
+     "id": "bin1-006",
+     "n": 6,
+     "tema": 6,
+     "q": "Segons la llei 5/1994, de 4 de maig, de regulació dels serveis de prevenció i extinció d'incendis i de salvaments de Catalunya, Llei 4/1997, de 20 de maig, de protecció civil de Catalunya, si un bomber no compareix a prestar auxili en cas d'incendi, estant lliure de servei i havent-ne rebut l'ordre, està cometent una falta:",
+     "o": [
+      "Lleu.",
+      "Greu.",
+      "Molt greu.",
+      "Excepcional."
+     ],
+     "a": 1,
+     "e": "El règim disciplinari de la Llei 5/1994 classifica com a falta greu el fet de no comparèixer a prestar auxili estant lliure de servei. No acudir a les crides de sinistres estant de servei és una falta molt greu. La categoria «excepcional» no existeix i la falta lleu no correspon a aquesta conducta.",
+     "p": "7"
+    },
+    {
+     "id": "bin1-007",
+     "n": 7,
+     "tema": 15,
+     "q": "Segons els valors orientatius de ruptura dels materials de construcció, quin és el valor de la tensió de ruptura a la compressió de la fusta (en kg/cm2)?",
+     "o": [
+      "Inferior a 100.",
+      "Fins a 300.",
+      "De 400 a 700.",
+      "De 700 a 900."
+     ],
+     "a": 2,
+     "e": "La taula de valors orientatius de ruptura del manual de construcció dona per a la fusta una tensió de ruptura a compressió de 400 a 700 kg/cm2, i de 700 a 900 kg/cm2 a tracció. Per tant, la franja 700-900 correspon a la tracció de la fusta, no a la compressió. «Fins a 300» és el valor de la fàbrica de maó a compressió, i «inferior a 100» no correspon a cap material de la taula.",
+     "p": "9"
+    },
+    {
+     "id": "bin1-008",
+     "n": 8,
+     "tema": 17,
+     "q": "Quina de les següents opcions és correcta, en relació a les diferents opcions de configuració i funcionalitats que poden tenir les emissores de comunicació?",
+     "o": [
+      "Un terminal configurat com a \"Pont Ràdio\" actua com un canal bidireccional: replica les comunicacions del canal directe cap al canal de xarxa, i a l'inrevés; al mateix temps, al configurar-lo amb aquesta funcionalitat, no es pot combinar amb el mode repetidor.",
+      "La trucada d'emergència en mode directe només pot perdre la prioritat davant d'una trucada de la sala de control.",
+      "La trucada telefònica en mode xarxa només està habilitada en terminals amb permisos especials; en canvi, per seguretat, tots els terminals estan autoritzats a iniciar trucades individuals en mode xarxa.",
+      "Un terminal configurat com a \"Repetidor\" no permet parlar per aquest terminal."
+     ],
+     "a": 0,
+     "e": "El manual defineix el terminal en mode Pont Ràdio com un canal bidireccional que replica les comunicacions del canal directe cap al de xarxa i a l'inrevés, i indica que no es pot combinar amb el mode Repetidor. La trucada d'emergència en mode directe té màxima prioritat i no arriba a la sala de control. La trucada telefònica només la poden iniciar terminals amb permisos especials. A diferència del pont, el terminal repetidor sí que pot parlar i escoltar.",
+     "p": "22-24"
+    },
+    {
+     "id": "bin1-009",
+     "n": 9,
+     "tema": 12,
+     "q": "En cas que, en el transcurs d'una intervenció, un bomber faci contacte directe simultàniament amb la fase i el neutre d'un endoll, en un habitatge de nova construcció que compta amb tots els elements de protecció elèctrica reglamentaris i tenint en compte que aquest bomber està totalment aïllat del terra amb l'estora dielèctrica, quin mecanisme de protecció per a les persones el protegirà?",
+     "o": [
+      "L'interruptor diferencial.",
+      "El magnetotèrmic.",
+      "En aquest cas no necessita protecció perquè està totalment aïllat del terra.",
+      "Cap."
+     ],
+     "a": 3,
+     "e": "El diferencial només dispara quan detecta una diferència entre el corrent que entra i el que surt, és a dir, una fuita cap a terra. Si el bomber toca fase i neutre alhora i està aïllat de terra, el corrent entra i torna pel circuit sense fuita, i el diferencial no actua. El magnetotèrmic protegeix la instal·lació contra sobrecàrregues i curtcircuits, no les persones. Estar aïllat de terra tampoc el protegeix, perquè el cos tanca el circuit entre fase i neutre.",
+     "p": "24"
+    },
+    {
+     "id": "bin1-010",
+     "n": 10,
+     "tema": 9,
+     "q": "Una força de 250N s'aplica perpendicularment a una distància d'1,2m de l'eix de gir. Quin moment de força (o torque) genera respecte a aquest eix?",
+     "o": [
+      "275 N/m.",
+      "275 N·m.",
+      "300 N/m.",
+      "300 N·m."
+     ],
+     "a": 3,
+     "e": "El moment de força es calcula multiplicant la força per la distància a l'eix: 250 N × 1,2 m = 300 N·m. La unitat és el newton-metre (N·m), un producte, no un quocient (N/m). El valor 275 és un error de càlcul.",
+     "p": "10"
+    },
+    {
+     "id": "bin1-011",
+     "n": 11,
+     "tema": 20,
+     "q": "Hi ha determinades situacions que requereixen una gestió dels contaminants que va més enllà de l'anomenada gestió in situ per realitzar una gestió a parc o avançada. Quin tipus d'indicadors són els que s'han d'utilitzar per a determinar la conveniència d'una gestió de contaminants a parc o avançada i en quina circumstància?",
+     "o": [
+      "Només indicadors sensorials i només en intervencions urgents.",
+      "Indicadors sensorials i/o tècnics i només en intervencions urgents.",
+      "Només indicadors sensorials i en intervencions urgents i en pràctiques.",
+      "Indicadors sensorials i/o tècnics i en intervencions urgents i en pràctiques."
+     ],
+     "a": 3,
+     "e": "Segons el manual d'EPI, el tipus de gestió dels contaminants depèn tant de l'estat aparent de l'equip (indicadors sensorials) com del perfil toxicològic i de l'escenari d'exposició (indicadors tècnics). La gestió s'aplica després d'una intervenció i també després d'utilitzar l'equip en una pràctica o exercici. Per això fallen les opcions que només esmenten indicadors sensorials o que la limiten a les intervencions urgents.",
+     "p": "26-27"
+    },
+    {
+     "id": "bin1-012",
+     "n": 12,
+     "tema": 18,
+     "q": "Quina capacitat de càrrega d'aigua té un helicòpter d'extinció, dels que s'utilitzen al cos de bombers de la Generalitat, com a norma general i segons el que s'indica al manual de vehicles d'intervenció en emergències?",
+     "o": [
+      "Entre 500 i 1000 litres, com a màxim.",
+      "Entre 500 i 1500 litres, com a màxim.",
+      "Entre 1000 i 1500 litres, com a màxim.",
+      "Entre 1000 i 3000 litres, com a màxim."
+     ],
+     "a": 1,
+     "e": "El manual de vehicles indica que els helicòpters d'extinció tenen una capacitat de càrrega d'entre 500 i 1.500 litres. Les altres franges no coincideixen amb aquest valor. Els 1.000-1.650 litres corresponen a la cisterna de la BUL, no a un helicòpter.",
+     "p": "21"
+    },
+    {
+     "id": "bin1-013",
+     "n": 13,
+     "tema": 20,
+     "q": "Quina de les següents opcions no forma part dels complements necessaris per a risc biològic, segons el manual d'Equips de Protecció Individual d'intervenció en emergències?",
+     "o": [
+      "Ulleres forestals.",
+      "Botes d'intervenció.",
+      "Vestit de protecció tipus 6.",
+      "Guants de nitril d'exploració."
+     ],
+     "a": 1,
+     "e": "Els complements per a risc biològic són els que s'afegeixen a l'EPI per evitar el contacte amb fluids i agents infecciosos: guants d'un sol ús (nitril), ulleres o pantalles facials, màscares filtrants i granotes o bates impermeables (vestit tipus 6). Les botes d'intervenció formen part de l'EPI bàsic d'incendi estructural i no són un complement específic per al risc biològic.",
+     "p": "15"
+    },
+    {
+     "id": "bin1-014",
+     "n": 14,
+     "tema": 31,
+     "q": "Com s'anomena la maniobra per la qual una persona perduda és adreçada fins a un lloc segur de manera remota, per part de personal del cos de Bombers?",
+     "o": [
+      "Rescat.",
+      "Acompanyament.",
+      "Guiatge.",
+      "Recerca."
+     ],
+     "a": 2,
+     "e": "El manual de salvaments en el medi natural defineix el guiatge com la maniobra en què Bombers adreça la persona perduda fins a un lloc conegut i segur de manera remota. L'acompanyament implica desplaçar un recurs de Bombers fins a la persona. La recerca s'aplica quan no se sap on és, i el rescat requereix maniobres tècniques.",
+     "p": "14"
+    },
+    {
+     "id": "bin1-015",
+     "n": 15,
+     "tema": 9,
+     "q": "En el transcurs d'una intervenció, a un bomber li cau una eina Halligan des d'una alçada de 5m fins a terra. Quina serà la velocitat teòrica amb què arribarà l'eina a terra? Dades per a la resolució: no hi ha fricció amb l'aire; massa Halligan=5kg; g=10m/s2.",
+     "o": [
+      "14,8 km/h.",
+      "10 m/s.",
+      "5 m/s.",
+      "5 km/h."
+     ],
+     "a": 1,
+     "e": "En caiguda lliure sense fricció, v² = 2·g·h = 2 × 10 × 5 = 100, i per tant v = 10 m/s (uns 36 km/h). La massa de l'eina no influeix en la velocitat d'arribada. 5 m/s i 5 km/h són errors de càlcul, i 14,8 km/h no correspon a cap conversió correcta.",
+     "p": "17"
+    },
+    {
+     "id": "bin1-016",
+     "n": 16,
+     "tema": 7,
+     "q": "Quin és el centre superior de l'àmbit de coordinació de la guàrdia del cos de bombers que garanteix la gestió, coordinació i supervisió estratègica de la totalitat dels serveis, segons el Decret 276/2016, de 19 de juliol, de les funcions de guàrdia i del sistema de comandament dels serveis de prevenció, extinció d'incendis i salvaments de la Generalitat de Catalunya?",
+     "o": [
+      "La sala Central de Bombers.",
+      "El CECAT.",
+      "La Sala de Control Territorial.",
+      "El Centre de Comandament Avançat."
+     ],
+     "a": 0,
+     "e": "Segons el Decret 276/2016, la Sala Central de Bombers és el centre superior de coordinació de la guàrdia i garanteix la gestió, coordinació i supervisió estratègica de tots els serveis. Les Sales de Control Territorial actuen dins el seu àmbit territorial. El CECAT és el centre de coordinació de protecció civil, no de la guàrdia de Bombers, i el Centre de Comandament Avançat és una estructura sobre el terreny.",
+     "p": "3"
+    },
+    {
+     "id": "bin1-017",
+     "n": 17,
+     "tema": 15,
+     "q": "D'acord amb el comportament dels materials davant els diferents tipus d'esforços, en una estructura de formigó armat, quin és el motiu principal pel qual s'incorpora l'acer?",
+     "o": [
+      "Substituir totalment la resistència del formigó a compressió.",
+      "Evitar qualsevol deformació de la peça sota càrrega.",
+      "Reduir la densitat global de l'element constructiu.",
+      "Resistir els esforços de tracció que el formigó suporta pitjor."
+     ],
+     "a": 3,
+     "e": "El formigó resisteix molt bé la compressió però molt malament la tracció (menys de 25 kg/cm2); l'acer s'hi incorpora precisament per absorbir els esforços de tracció. L'acer no substitueix el formigó a compressió, no evita totes les deformacions i no redueix la densitat de l'element.",
+     "p": "8-9"
+    },
+    {
+     "id": "bin1-018",
+     "n": 18,
+     "tema": 3,
+     "q": "D'acord amb el que estableix la Llei 31/1995, de Prevenció de Riscos Laborals, respecte al desenvolupament de l'acció preventiva, la planificació de l'activitat preventiva ha d'incloure, entre d'altres elements:",
+     "o": [
+      "El calendari general de vacances del personal afectat.",
+      "Les mesures, el termini, les persones responsables i els recursos necessaris.",
+      "La previsió exclusiva de les mesures que requereixin inversió.",
+      "Únicament les mesures que s'hagin d'aplicar de forma immediata."
+     ],
+     "a": 1,
+     "e": "L'article 16 de la LPRL estableix que la planificació de l'activitat preventiva ha d'incloure els responsables, els recursos, els terminis i les mesures que s'han d'adoptar per eliminar o reduir els riscos detectats a l'avaluació. El calendari de vacances no hi té relació. Tampoc s'hi han d'incloure només les mesures amb inversió o d'aplicació immediata.",
+     "p": "6"
+    },
+    {
+     "id": "bin1-019",
+     "n": 19,
+     "tema": 4,
+     "q": "D'acord amb la Llei 17/2015, de 21 de juliol, d'igualtat efectiva de dones i homes, quin dels següents principis o objectius s'enquadra específicament dins l'àmbit de la seva regulació general i de la seva finalitat prioritària?",
+     "o": [
+      "Garantir de manera exclusiva la compensació econòmica en els casos de reducció de jornada per cura de familiars directes en l'àmbit privat.",
+      "Adoptar mesures per a eradicar qualsevol forma de discriminació per raó de sexe i promoure les condicions necessàries per fer real i efectiva la igualtat de dones i homes en tots els àmbits de la vida política, econòmica, cultural i social.",
+      "Establir un règim sancionador únic d'àmbit estatal aplicable a totes les empreses privades de més de cinquanta treballadors a Catalunya.",
+      "Establir un règim competencial concurrent d'àmbit autonòmic que vincula exclusivament les entitats locals de més de cinquanta mil habitants a la creació d'agències pròpies d'igualtat retributiva, exemptes de supervisió per part de l'Administració de la Generalitat."
+     ],
+     "a": 1,
+     "e": "L'objecte i les finalitats de la Llei 17/2015 (article 1) són fer efectiu el dret a la igualtat i a la no-discriminació per raó de sexe en tots els àmbits, i eliminar les discriminacions i les desigualtats. Les altres opcions inventen continguts (compensacions econòmiques exclusives, un règim sancionador estatal o agències locals exemptes de supervisió) que la llei no regula.",
+     "p": "27"
+    },
+    {
+     "id": "bin1-020",
+     "n": 20,
+     "tema": 24,
+     "q": "En un edifici plurifamiliar de planta baixa + 6 plantes hi ha un incendi actiu en un habitatge a la planta 2, l'incendi està desenvolupat i cremen dos habitacions d'aquest pis. Hi ha una única escala, està inundada de fum i a la planta superior (el sisè pis) hi ha constància que hi ha una persona gran. De forma genèrica, quina probabilitat de supervivència té aquesta víctima, sense tenir més informació del seu estat?",
+     "o": [
+      "Mínima.",
+      "Baixa.",
+      "Mitja.",
+      "Alta."
+     ],
+     "a": 2,
+     "e": "Amb la taula corregida del manual (Correccions de la guia), un espai separat del focus per una sola porta tancada té una supervivència «mitja» (més de 10 min). Es considera que és el cas d'un habitatge diferent de la sisena planta, separat de l'escala plena de fum per la seva porta d'entrada. La supervivència «mínima» correspon al recinte de l'incendi, la «baixa» a una porta oberta cap al focus i l'«alta» a dues portes tancades o una porta EI.",
+     "p": "23"
+    },
+    {
+     "id": "bin1-021",
+     "n": 21,
+     "tema": 8,
+     "q": "En analitzar l'efecte de dilució del comburent com a mecanisme de sufocació, quina és la concentració mínima d'oxigen per sota de la qual la majoria de combustibles no poden mantenir la flama?",
+     "o": [
+      "Per sota del 4%, com a màxim.",
+      "Per sota del 8%, com a màxim.",
+      "Per sota del 14%, com a màxim.",
+      "Per sota del 21%, com a màxim."
+     ],
+     "a": 2,
+     "e": "El manual de teoria del foc indica que, per a la majoria de combustibles, la flama s'extingeix per sota d'aproximadament un 14% d'oxigen; per això la dilució del comburent és eficaç. Un 21% és la concentració normal de l'aire. Valors del 4% o del 8% són molt inferiors al llindar en què la flama ja no es manté.",
+     "p": "16"
+    },
+    {
+     "id": "bin1-022",
+     "n": 22,
+     "tema": 16,
+     "q": "En el transcurs d'un servei en què el motiu de l'activació és per una alarma antirobatori que sona de manera accidental en un local sense risc aparent per a les persones, quina actuació és correcta segons el manual d'intervenció bàsica en assistències tècniques?",
+     "o": [
+      "Es pot desconnectar la central amb l'autorització verbal de la propietat, sense necessitat de presència policial, deixant constància de l'actuació.",
+      "Es pot desconnectar sense presència de policia sempre i quan rebem la seva autorització via telèfon, a través de l'empresa privada encarregada de la gestió.",
+      "Els Bombers poden desconnectar la central per iniciativa pròpia, sense presència policial, sempre i quan assegurin que no hi ha cap perill per a les persones ni els béns i el mètode que utilitzin no comporti el trencament de cap part de la instal·lació (poden anul·lar el fusible, per exemple).",
+      "En cas que decideixin desconnectar la bateria de la central, aquesta maniobra només la poden fer a requeriment de la policia competent i amb la seva presència."
+     ],
+     "a": 3,
+     "e": "Les alarmes antirobatori són un sistema privat de seguretat, i per això només es poden desconnectar a requeriment i sota la responsabilitat de la policia competent, i sempre amb la seva presència (tallant l'altaveu, anul·lant el fusible o desconnectant la bateria). No n'hi ha prou amb l'autorització verbal de la propietat, ni amb una autorització telefònica, ni amb la iniciativa pròpia de Bombers.",
+     "p": "24-25"
+    },
+    {
+     "id": "bin1-023",
+     "n": 23,
+     "tema": 22,
+     "q": "En el context del sistema de comandaments del cos de bombers, com s'anomena el principi que assegura la concentració dels esforços per a cada objectiu sota la direcció d'un comandament responsable i que li permet dirigir i controlar les accions de tot el personal sota la seva supervisió, de forma específica?",
+     "o": [
+      "El principi de cadena de comandament.",
+      "El principi de línia de comandament.",
+      "El principi de subordinació.",
+      "El principi del pla de l'actuació."
+     ],
+     "a": 0,
+     "e": "El principi de cadena de comandament crea una línia ordenada d'autoritat, assegura la concentració dels esforços per a cada objectiu sota un comandament responsable i li permet dirigir i controlar tot el personal sota la seva supervisió. La línia de comandament estableix que cada unitat respon davant d'un únic comandament. La subordinació i el pla d'actuació no són els principis definits amb aquest enunciat.",
+     "p": "8"
+    },
+    {
+     "id": "bin1-024",
+     "n": 24,
+     "tema": 1,
+     "q": "Pel que fa a l'Estatut d'autonomia de Catalunya de 2006 i la seva regulació de les institucions de la Generalitat, quina de les següents afirmacions sobre el Síndic de Greuges és estrictament correcta?",
+     "o": [
+      "És el pèrit anàleg del Defensor del Poble a Catalunya, encarregat d'emparar i defensar els drets i les llibertats compresos en el Títol I de la Constitució i de l'Estatut, essent elegit pel Parlament per majoria absoluta de tres cinquenes parts en primera votació, o per majoria simple en segona votació un cop transcorreguts quinze dies.",
+      "És el lloctinent del Parlament per a la defensa dels drets i les llibertats reconeguts a l'Estatut, essent elegit pel Ple del Parlament per majoria de tres cinquenes parts dels diputats, i compta amb la col·laboració d'adjunts en les seves funcions si així ho preveu el reglament de la institució.",
+      "És l'alt comissionat del Parlament per a la defensa dels drets i les llibertats compresos en el Títol I de la Constitució i en el de l'Estatut, essent elegit pel Parlament per majoria de tres cinquenes parts dels seus membres, i pot supervisar de manera d'ofici o a instància de part l'actuació de l'Administració de la Generalitat i dels ens locals de Catalunya.",
+      "És la institució de la Generalitat que té per funció supervisar l'activitat de l'Administració de la Generalitat, dels organismes públics i de les empreses concessionàries, essent elegit per majoria absoluta del Parlament i havent de retre comptes directament i exclusiva al Consell Executiu de manera anual."
+     ],
+     "a": 2,
+     "e": "El Síndic de Greuges és l'òrgan de la Generalitat que protegeix i defensa els drets i les llibertats reconeguts per la Constitució i per l'Estatut. L'elegeix el Parlament per majoria de tres cinquenes parts i supervisa l'actuació de l'Administració de la Generalitat i dels ens locals. Els distractors introdueixen errors: «pèrit», «lloctinent», una segona votació per majoria simple, l'elecció per majoria absoluta o una dependència del Consell Executiu.",
+     "p": "30"
+    },
+    {
+     "id": "bin1-025",
+     "n": 25,
+     "tema": 15,
+     "q": "Quins elements i sota quin tipus d'esforç es veuen afectats especialment pel mode de falla del pandeig?",
+     "o": [
+      "Elements esvelts sotmesos principalment a compressió.",
+      "Bigues curtes sotmeses només a tracció.",
+      "Murs massissos sotmesos exclusivament a tallant.",
+      "Forjats sotmesos només a càrregues puntuals."
+     ],
+     "a": 0,
+     "e": "El vinclament (pandeig) és la deformació lateral sobtada d'un element llarg sotmès a compressió i depèn molt de la seva esveltesa (relació llargada-secció). Afecta sobretot pilars, parets altes i barres de gelosia. No és propi d'elements a tracció, de murs massissos a tallant ni de forjats amb càrregues puntuals.",
+     "p": "8"
+    },
+    {
+     "id": "bin1-026",
+     "n": 26,
+     "tema": 14,
+     "q": "Segons el sistema de coordenades UTM (Universal Transverse Mercator), com es divideix geogràficament la superfície terrestre per a la seva representació?",
+     "o": [
+      "60 fusos de 6° cadascun i 20 trossos de 8° entre els meridians -80° i 84° identificats de la C a la X (lletres I i O excloses).",
+      "60 fusos de 6° cadascun i 20 trossos de 6° entre els meridians -80° i 84° identificats de la C a la X (lletres I i O excloses).",
+      "60 fusos de 6° cadascun i 60 trossos de 8° entre els meridians -80° i 84° identificats de la C a la X (lletres I i O excloses).",
+      "60 fusos de 6° cadascun i 60 trossos de 8° entre els meridians -80° i 84° identificats de la C a la X (lletres I i O excloses)."
+     ],
+     "a": 0,
+     "e": "El sistema UTM divideix la Terra en 60 fusos de 6° i cada fus en 20 trossos entre -80° i 84°, identificats amb lletres de la C a la X (sense la I ni la O). Cada tros fa 8° de latitud (20 × 8° = 160°, menys el darrer, que en fa 12°), tot i que el manual no indica aquesta amplada. Les opcions amb trossos de 6° o amb 60 trossos no quadren amb la divisió descrita.",
+     "p": "8"
+    },
+    {
+     "id": "bin1-027",
+     "n": 27,
+     "tema": 12,
+     "q": "Quina de les següents respostes és correcta en relació a l'accessibilitat que ha de tenir una clau de muntant col·lectiu en una instal·lació de gas domèstica, com a norma general?",
+     "o": [
+      "En cap cas ha de ser necessari utilitzar escales o mitjans mecànics especials per accedir-hi.",
+      "És necessari accedir-hi amb escales o mitjans mecànics, en qualsevol cas.",
+      "En alguns casos, cal accedir-hi per una zona privada.",
+      "Les respostes a i c són correctes."
+     ],
+     "a": 2,
+     "e": "El manual indica que la clau de muntant col·lectiu ha de ser accessible amb grau 2 o 3. El grau 3 inclou els casos en què cal accedir-hi per una zona privada (o comuna d'ús privat) o amb escales o mitjans mecànics; per tant, en alguns casos pot caldre passar per una zona privada. No és cert que mai calguin escales (el grau 3 les pot requerir), ni que sempre calguin (el grau 2 no les requereix). Cal tenir en compte que el manual també diu «des de zones comunes o públiques», cosa que fa l'enunciat una mica ambigu.",
+     "p": "44"
+    },
+    {
+     "id": "bin1-028",
+     "n": 28,
+     "tema": 30,
+     "q": "En una intervenció d'un col·lapse estructural en un habitatge plurifamiliar s'estableix el protocol de seguretat LACES. Quina de les següents opcions és incorrecta en relació a aquest protocol?",
+     "o": [
+      "Les rutes d'escapament estan pensades per garantir específicament l'evacuació des de les zones crítiques detectades dins la zona calenta cap a la zona tèbia.",
+      "Les rutes d'escapament han de garantir rutes d'evacuació segures des de qualsevol punt de la zona calenta.",
+      "Les zones de seguretat poden establir-se dins la zona calenta.",
+      "La zona de refugi no substitueix directament l'evacuació en una situació de perill."
+     ],
+     "a": 0,
+     "e": "La resposta incorrecta és la que limita les rutes d'escapament a l'evacuació des de les zones crítiques cap a la zona tèbia. El manual diu que s'han de planificar rutes d'evacuació segures des de qualsevol punt de la zona calenta. També diu que les zones de seguretat o refugi poden ser dins la zona calenta i que no substitueixen l'evacuació, per això les altres afirmacions són correctes.",
+     "p": "23"
+    },
+    {
+     "id": "bin1-029",
+     "n": 29,
+     "tema": 8,
+     "q": "Quin percentatge aproximat de l'energia tèrmica total alliberada en una combustió lliure d'hidrocarburs s'emet en forma de Radiació Tèrmica radiant directament a l'entorn?",
+     "o": [
+      "Menys de l'1%.",
+      "Entre un 15% i un 45% (depenent de la tipologia de flama i opacitat del fum).",
+      "Un 99% constant en qualsevol tipus de combustible.",
+      "En general, el 75% per llei de conservació d'entropia."
+     ],
+     "a": 1,
+     "e": "El temari tracta la radiació com un dels mecanismes principals de transmissió de calor i de propagació, però no en dona cap percentatge. Segons la bibliografia tècnica, la fracció radiant d'una flama lliure d'hidrocarburs és aproximadament d'entre un 15% i un 45%, segons el tipus de flama i la quantitat de sutge. Menys de l'1% és massa baix, i els percentatges «constants» o justificats «per llei» no tenen base física.",
+     "p": ""
+    },
+    {
+     "id": "bin1-030",
+     "n": 30,
+     "tema": 11,
+     "q": "Quin tipus de càrrega elèctrica provoca una diferència de temps (o fase) entre els pics de tensió i de corrent, en AC, pel qual la intensitat s'avança respecte a la tensió?",
+     "o": [
+      "Càrregues amplificadores.",
+      "Càrregues resistives.",
+      "Càrregues capacitives.",
+      "Càrregues inductives."
+     ],
+     "a": 2,
+     "e": "En les càrregues capacitives la intensitat va avançada respecte a la tensió, perquè el corrent flueix mentre es carrega el camp elèctric del condensador. En les càrregues inductives la intensitat va endarrerida, i en les resistives tensió i intensitat estan en fase. Les «càrregues amplificadores» no existeixen en aquesta classificació.",
+     "p": "19"
+    },
+    {
+     "id": "bin1-031",
+     "n": 31,
+     "tema": 23,
+     "q": "Quina de les següents opcions és correcta en relació a la regulació normativa dels hidrants, tant per l'omplerta de camions com pels d'impulsió directa per als establiments industrials?",
+     "o": [
+      "En hidrants per l'omplerta de camions, la xarxa ha de poder subministrar un cabal mínim de 1000 l/min a dos hidrants funcionant simultàniament durant 2 hores, amb una pressió de sortida per cada boca de l'hidrant superior a 150 kPa.",
+      "En hidrants d'impulsió directa per als establiments industrials, els cabals que han de subministrar depenen tant de la configuració de l'establiment com del seu nivell de risc intrínsec i estan compresos entre 1500 i 3000 l/min entre 60 i 90 minuts.",
+      "Quan el subministrament d'un grup d'hidrants per l'omplerta de camions depengui íntegrament d'una reserva pròpia, aquesta ha de tenir una capacitat mínima de 1000 m3.",
+      "En el cas dels hidrants d'impulsió directa, l'establiment no ha de disposar obligatòriament de les llances, però sí que ha de tenir disponibles mànegues d'extinció amb ràcord barcelona per acoblar les llances pròpies dels camions de bombers."
+     ],
+     "a": 1,
+     "e": "Els hidrants d'impulsió directa d'establiments industrials han de donar entre 1.500 i 3.000 l/min durant 60 a 90 minuts, segons la configuració i el nivell de risc intrínsec. Els distractors fallen per diversos motius: la pressió dels hidrants d'ompliment de camions ha de superar els 100 kPa (no 150), la reserva pròpia mínima és de 240 m3 (no 1.000) i l'establiment ha de disposar de mànegues, llances i accessoris.",
+     "p": "20-21"
+    },
+    {
+     "id": "bin1-032",
+     "n": 32,
+     "tema": 19,
+     "q": "Quina de les següents opcions és correcta en relació a l'utilització de la senyalització visual i acústica durant la conducció de vehicles en situació d'emergència?",
+     "o": [
+      "Durant el dia i amb il·luminació natural suficient, es pot utilitzar el senyal acústic (sirenes) sense necessitat dels senyals visuals (dispositius lluminosos de color blau).",
+      "A prop d'hospitals, com a criteri específic, la prioritat de pas és efectiva i suficient circulant únicament amb els senyals visuals (dispositius lluminosos de color blau).",
+      "En serveis d'intent d'autòlisi, és recomanable que, en la fase final del desplaçament i sempre que no comprometi la seguretat viària, els vehicles desactivin les sirenes, però els llums prioritaris sí que s'han de mantenir, com a recomanació general.",
+      "Els dispositius lluminosos de color blau (senyalització visual) s'han de situar a la part superior i davantera del vehicle; opcionalment, també a la part posterior en determinades circumstàncies."
+     ],
+     "a": 3,
+     "e": "El manual de conducció indica que els llums blaus s'han de situar a la part superior i davantera del vehicle, i opcionalment també a la part posterior si el frontal no és visible. La sirena només es pot utilitzar simultàniament amb la senyalització lluminosa. La prioritat de pas només és efectiva amb els dos senyals activats. En serveis d'autòlisi es recomana desactivar tant les sirenes com els llums prioritaris.",
+     "p": "8"
+    },
+    {
+     "id": "bin1-033",
+     "n": 33,
+     "tema": 20,
+     "q": "Quina funció de seguretat representa el següent pictograma, que podem trobar en diversos equips de protecció al cos de bombers de la Generalitat?",
+     "o": [
+      "Roba de protecció a la baixa tensió.",
+      "Roba de protecció a l'alta tensió.",
+      "Roba de protecció al risc de tempesta elèctrica.",
+      "Roba de protecció antiestàtica."
+     ],
+     "a": 3,
+     "e": "Entre els pictogrames d'EPI que recull el manual hi ha el d'«Electricitat estàtica» (EN 1149), que identifica la roba de protecció antiestàtica, capaç de dissipar les càrregues electrostàtiques per evitar espurnes en atmosferes inflamables. Aquest pictograma no indica protecció davant de la baixa tensió, l'alta tensió o les tempestes elèctriques, que requereixen equips dielèctrics específics.",
+     "p": "6",
+     "img": "sims/binomi1-q33.png"
+    },
+    {
+     "id": "bin1-034",
+     "n": 34,
+     "tema": 21,
+     "q": "El Pla bàsic d'emergència municipal (PBEM) és un document de protecció civil que és elaborat pels ajuntaments. On s'integra aquest document?",
+     "o": [
+      "El PBEM no s'integra a cap document.",
+      "S'integra als diferents PAM (Plans d'actuació municipal) específics de cada risc.",
+      "S'integra al CECAT.",
+      "S'integra al DUPROCIM."
+     ],
+     "a": 3,
+     "e": "Segons el manual, amb el text corregit per la Guia, el PBEM és el pla municipal multirisc per gestionar els riscos no especials i s'integra en el DUPROCIM (document únic de protecció civil municipal). No s'integra als PAM específics (que també formen part del DUPROCIM) ni al CECAT, que és un centre de coordinació i no un document.",
+     "p": "20"
+    },
+    {
+     "id": "bin1-035",
+     "n": 35,
+     "tema": 21,
+     "q": "Quants Centres de Comandament Avançat pot haver-hi en una emergència i qui n'és el coordinador per defecte?",
+     "o": [
+      "En qualsevol emergència hi ha un únic CCA, igual que hi ha un únic Pla d'Acció; pot ser coordinat pel responsable del Grup d'Intervenció o del Grup d'Ordre, com a norma general.",
+      "En qualsevol emergència hi ha un únic CCA i el coordinador sempre ha de ser el responsable del Grup d'Intervenció, a no ser que el/la director/a del Pla designi un altre responsable específic.",
+      "Hi ha determinades emergències en què és possible que hi hagi més d'un CCA; en aquests casos, el coordinador sempre és el responsable del Grup d'Intervenció.",
+      "Hi ha determinades emergències en què és possible que hi hagi més d'un CCA; el coordinador del CCA pot ser el responsable del Grup d'Intervenció o el del Grup d'Ordre, depenent de determinades circumstàncies."
+     ],
+     "a": 3,
+     "e": "En emergències que abasten un territori molt extens es poden constituir diversos CCA, cadascun responsable d'una àrea concreta. Per defecte, el coordinador és el responsable del Grup d'Intervenció, tret que la direcció del pla en designi un altre. Si l'emergència té un caràcter intencionat, la coordinació recau automàticament en el responsable del Grup d'Ordre. Per això fallen les opcions que diuen que sempre hi ha un sol CCA o que el coordinador sempre és el del Grup d'Intervenció.",
+     "p": "24"
+    },
+    {
+     "id": "bin1-036",
+     "n": 36,
+     "tema": 31,
+     "q": "Quina de les següents opcions és correcta, sobre la maniobra de recerca de punts probables, en el context d'un servei de recerca de persona perduda?",
+     "o": [
+      "Al tractar-se d'un o diversos punts concrets, es realitza només en el supòsit que la persona està estàtica, no es desplaça.",
+      "Es pot realitzar tant en el supòsit que la persona estigui estàtica o estigui en moviment.",
+      "Si aquesta maniobra es realitza en recerques de nens petits, requereix especialment que les diferents unitats que aniran a revisar un punt probable es coordinin correctament per a efectuar un tancament sincronitzat.",
+      "Aquesta maniobra té una efectivitat nocturna mitja i una velocitat d'execució mitja."
+     ],
+     "a": 1,
+     "e": "La recerca de punts probables revisa ubicacions concretes on és probable que la persona es dirigeixi (si està en moviment) o hi romangui (si està estàtica); per tant, serveix en tots dos supòsits. El tancament sincronitzat i l'ús en nens petits són propis de la recerca per contenció. Aquesta maniobra té una efectivitat nocturna alta, no mitja.",
+     "p": "21-22"
+    },
+    {
+     "id": "bin1-037",
+     "n": 37,
+     "tema": 13,
+     "q": "Quina de les següents respostes és correcta, en relació a un fluid que circula per una única conducció horitzontal, sense cap bifurcació i sense variacions en la seva secció i sense més variables a considerar?",
+     "o": [
+      "Amb un fluid amb una viscositat superior a 0, el cabal al principi de la conducció serà lleugerament superior que al final. Si el fluid és ideal, el cabal es manté constant.",
+      "En aquest cas, si el fluid té fregament amb la paret inferior de la canonada es produiran pèrdues de càrrega singulars.",
+      "Amb un fluid amb una viscositat superior a 0, la pressió dinàmica es mantindrà constant.",
+      "Qualsevol fluid, amb viscositat = 0 o superior, perd energia en circular per un tub d'aquestes característiques."
+     ],
+     "a": 2,
+     "e": "En una conducció horitzontal de secció constant, la velocitat no varia (equació de continuïtat), i per tant la pressió dinàmica és la mateixa al llarg del tub, encara que el fluid sigui viscós; el que es perd és pressió estàtica. El cabal es conserva sempre, també amb viscositat. El fregament amb les parets genera pèrdues lineals, no singulars, i un fluid ideal (viscositat zero) no perd energia.",
+     "p": "19-20"
+    },
+    {
+     "id": "bin1-038",
+     "n": 38,
+     "tema": 31,
+     "q": "Quina de les següents maniobres bàsiques amb cordes s'utilitza amb l'objectiu de facilitar el transport horitzontal o amb pendent entre dos punts separats per obstacles, com rius, barrancs o pendents pronunciats?",
+     "o": [
+      "Passamà.",
+      "Baranatge.",
+      "Tirolina.",
+      "Ascens tipus escalada."
+     ],
+     "a": 2,
+     "e": "La tirolina té com a objectiu facilitar el transport horitzontal o en pendent entre dos punts separats per obstacles (rius, barrancs o pendents pronunciats), amb cordes fortament tensionades per on llisca una politja. El passamà i el baranatge són maniobres d'assegurament per progressar per zones exposades. L'ascens tipus escalada serveix per guanyar alçada.",
+     "p": "17"
+    },
+    {
+     "id": "bin1-039",
+     "n": 39,
+     "tema": 6,
+     "q": "D'acord amb la Llei de regulació dels serveis de prevenció i extinció d'incendis i de salvaments de Catalunya, quina de les següents opcions constitueix una funció o intervenció pròpia del Cos de Bombers en l'àmbit de la protecció civil?",
+     "o": [
+      "Dirigir la instrucció operativa de qualsevol servei d'emergència.",
+      "Prevenir i reduir els riscos, i protegir persones, béns i medi ambient.",
+      "Assumir les funcions ordinàries dels serveis municipals.",
+      "Substituir les assegurances privades davant danys per emergència."
+     ],
+     "a": 1,
+     "e": "Entre les funcions que l'article 13 de la Llei 5/1994 atribueix al Cos de Bombers hi ha les activitats de prevenció per evitar o disminuir els riscos i la intervenció segons els plans de protecció civil per protegir persones i béns. Els distractors no són funcions del Cos: dirigir qualsevol servei d'emergència, assumir funcions ordinàries municipals o substituir les assegurances.",
+     "p": "4"
+    },
+    {
+     "id": "bin1-040",
+     "n": 40,
+     "tema": 29,
+     "q": "Quina resposta és correcta sobre la maniobra de triatge START realitzada en un incident de múltiples víctimes?",
+     "o": [
+      "Nen petit que plora i s'agafa al bomber. Pot caminar, però té una cremada parcial a la cara. Classificació: groga.",
+      "Dona estirada, respira a 22 rpm, pols absent al canell, però està conscient. Classificació: groga.",
+      "Dona gran amb ferida sagnant a la cama, està conscient i parla. Té pols radial present i respira a 20 rpm. Classificació: vermella.",
+      "Cap de les respostes proposades és correcta."
+     ],
+     "a": 3,
+     "e": "Segons els casos pràctics del manual, el nen que pot caminar es classifica VERD (no groc), la dona sense pols radial és VERMELL per perfusió deficient (no groc) i la dona gran conscient, amb pols radial i 20 rpm és GROC (no vermell). Com que les tres classificacions proposades són errònies, cap és correcta.",
+     "p": "14"
+    },
+    {
+     "id": "bin1-041",
+     "n": 41,
+     "tema": 29,
+     "q": "En una intervenció en un incident de múltiples víctimes, el punt mèdic avançat s'organitza amb la finalitat de:",
+     "o": [
+      "Substituir temporalment el centre hospitalari de referència durant la fase d'emergència.",
+      "Estacionar els recursos sanitaris fora de la zona de risc fins que finalitzi el triatge.",
+      "Concentrar l'assistència, estabilització i també l'evacuació sanitària de manera ordenada.",
+      "Classificar només les víctimes que ja han rebut una primera atenció a la zona de rescat."
+     ],
+     "a": 2,
+     "e": "L'àrea sanitària (equivalent al punt mèdic avançat) s'instal·la a zona freda per concentrar la valoració, l'atenció d'urgència, el retriatge META i l'evacuació hospitalària ordenada. No substitueix l'hospital, no és una zona d'estacionament de recursos i no es limita a classificar víctimes ja ateses.",
+     "p": "19"
+    },
+    {
+     "id": "bin1-042",
+     "n": 42,
+     "tema": 27,
+     "q": "Quina identificació correspon a un producte que presenta un risc de Gas a pressió, segons els criteris de classificació del sistema globalment harmonitzat de les Nacions Unides (SGA) a la legislació de la Unió Europea?",
+     "o": [
+      "GHS01.",
+      "GHS03.",
+      "GHS04.",
+      "GHS07."
+     ],
+     "a": 2,
+     "e": "El Reglament CLP integra els criteris de l'SGA i el pictograma GHS04 (bombona de gas) identifica els gasos a pressió. GHS01 correspon a explosius, GHS03 a comburents i GHS07 a toxicitat aguda menor o irritants (signe d'exclamació).",
+     "p": "11-12"
+    },
+    {
+     "id": "bin1-043",
+     "n": 43,
+     "tema": 28,
+     "q": "En una intervenció sanitària realitzes el càlcul d'escala de coma de Glasgow a una víctima adulta i obtens els següents resultats: com a resposta ocular obre els ulls al dolor, verbalitza paraules inadequades i presenta una resposta motora de retirar-se davant l'estímul dolorós. Quina puntuació de l'escala de coma de Glasgow obté?",
+     "o": [
+      "8.",
+      "9.",
+      "10.",
+      "11."
+     ],
+     "a": 1,
+     "e": "L'escala de Glasgow suma les tres respostes: obrir els ulls al dolor val 2, paraules inadequades val 3 i retirar-se davant l'estímul dolorós val 4, per tant 2+3+4 = 9. Les altres puntuacions resulten d'assignar malament algun dels tres valors.",
+     "p": "20-21"
+    },
+    {
+     "id": "bin1-044",
+     "n": 44,
+     "tema": 9,
+     "q": "S'ha d'arrossegar un bloc d'un col·lapse estructural de 1.200 kg de massa al llarg d'un pla inclinat d'un 30% d'elevació que forma un angle α respecte a l'horitzontal tal que sin(α) = 0,5 i cos(α) = 0,866. Si el coeficient de fricció dinàmic entre el bloc i la superfície del pla inclinat és μ = 0,25, quina és la força total necessària paral·lela al pla inclinat per fer pujar el bloc a velocitat constant? (Preneu g = 9,8 m/s²).",
+     "o": [
+      "5.880 N.",
+      "2.546 N.",
+      "8.426 N.",
+      "11.760 N."
+     ],
+     "a": 2,
+     "e": "Per pujar a velocitat constant cal vèncer la component del pes paral·lela al pla (m·g·sinα = 11.760 × 0,5 = 5.880 N) més el fregament (μ·m·g·cosα = 0,25 × 11.760 × 0,866 ≈ 2.546 N), total ≈ 8.426 N. 5.880 N i 2.546 N són només una de les dues components i 11.760 N és el pes total del bloc.",
+     "p": "31-32"
+    },
+    {
+     "id": "bin1-045",
+     "n": 45,
+     "tema": 13,
+     "q": "Quina de les següents opcions és incorrecta, en relació a les característiques i el funcionament d'una turbobomba d'ús comú i disponibles al cos de bombers?",
+     "o": [
+      "Si es tanca la sortida, ha de tenir algun dispositiu que alliberi la pressió (by-pass o vàlvula de sobrepressió) ja que si no aquesta augmentaria infinitament.",
+      "En tots els casos és accionada per un motor hidràulic i no necessita encebament.",
+      "Funciona rebent l'aigua pel seu centre (a sota) i expulsant-la, per centrifugació, cap a la perifèria.",
+      "Transforma energia mecànica en energia cinètica i pressió."
+     ],
+     "a": 0,
+     "e": "Alliberar la pressió amb by-pass o vàlvula de sobrepressió en tancar la sortida és propi de les bombes volumètriques; en una centrífuga com la turbobomba, amb la sortida tancada el rodet segueix girant sense que la pressió augmenti infinitament. Les altres afirmacions coincideixen amb el manual: la turbobomba és accionada per un motor hidràulic, és submergible i no necessita encebament, rep l'aigua pel centre i l'expulsa per centrifugació, i transforma energia mecànica en cinètica i pressió.",
+     "p": "30-31"
+    },
+    {
+     "id": "bin1-046",
+     "n": 46,
+     "tema": 11,
+     "q": "Durant una intervenció d'emergència nocturna, s'utilitzen diversos equips connectats a un generador portàtil: d'una banda, dos focus d'il·luminació LED de 250W cadascun que es mantenen encesos de manera contínua durant 4 hores; de l'altra, una eina de rescat elèctrica de 1500W que opera de forma intermitent acumulant un temps total de funcionament efectiu de 30 minuts. Quina és l'energia elèctrica total consumida per aquests equips al final de l'actuació?",
+     "o": [
+      "3500W.",
+      "2'75 kW/h.",
+      "3,5 kW/h.",
+      "Cap de les respostes proposades és correcta."
+     ],
+     "a": 3,
+     "e": "L'energia és potència per temps: focus 2 × 250 W × 4 h = 2.000 Wh i eina 1.500 W × 0,5 h = 750 Wh, total 2.750 Wh = 2,75 kWh. Cap opció ho expressa correctament: 3.500 W és una potència (i suma malament), i «kW/h» no és una unitat d'energia (la correcta és kWh), per això la plantilla dona «cap de les respostes».",
+     "p": "8"
+    },
+    {
+     "id": "bin1-047",
+     "n": 47,
+     "tema": 27,
+     "q": "En intervencions amb riscos NRBQ, cal disposar d'espais concrets on poder dur a terme tasques de descontaminació. Aquesta descontaminació operativa té per objectiu principal:",
+     "o": [
+      "Confirmar la identitat de la substància abans d'establir mesures de protecció personal.",
+      "Reduir o eliminar la contaminació abans de passar a zona tèbia.",
+      "Dispersar el producte perquè disminueixi la concentració a l'àrea inicialment afectada.",
+      "Substituir l'ús d'equips de protecció quan la substància no ha estat identificada."
+     ],
+     "a": 1,
+     "e": "La descontaminació evita que la substància surti de la zona calenta: l'ABD és el pas obligat de sortida cap a la zona tèbia i ningú ni res pot sortir sense descontaminar. No serveix per identificar la substància, no dispersa el producte i mai substitueix els EPI.",
+     "p": "30-31"
+    },
+    {
+     "id": "bin1-048",
+     "n": 48,
+     "tema": 14,
+     "q": "Pel que fa al disseny tècnic i a l'especificació geodèsica de la Cartografia Operativa d'Emergències (COE) utilitzada pel Cos de Bombers de la Generalitat de Catalunya, quin conjunt de paràmetres defineix la seva estructura cartogràfica base i el seu sistema de referència oficial?",
+     "o": [
+      "La COE s'elabora a escala 1:50.000 amb una equidistància entre corbes de nivell de 20 metres, adoptant el sistema de coordenades geogràfiques en graus decimals basat en el datum històric ED50 per garantir la compatibilitat amb la cartografia militar europea.",
+      "La COE es basa en la cartografia de l'ICGC a escala 1:25.000, amb una equidistància de 10 metres, un doble sistema de coordenades (UTM i geogràfiques) sota el datum oficial ETRS89, i incorpora de manera complementària el sistema de codificació SOC.",
+      "La COE utilitza exclusivament projeccions còniques conformes de Lambert centrades al meridià de Greenwich, amb una quadrícula mètrica de 10 × 10 km i un sistema de referència local WGS84 per evitar desajustos en els navegadors de vehicles.",
+      "La COE es construeix a partir de mapes ràster de resolució variable amb un datum basat en el fus 30 de la projecció de Mercator Normal."
+     ],
+     "a": 1,
+     "e": "Segons el manual, la COE es desplega sobre la base cartogràfica de l'ICGC a escala 1:25.000, amb equidistància de 10 m, datum ETRS89 i coordenades UTM i geogràfiques, i hi afegeix el sistema propi SOC. L'escala 1:50.000 amb ED50, les projeccions de Lambert i el Mercator normal no corresponen a la COE.",
+     "p": "26-27"
+    },
+    {
+     "id": "bin1-049",
+     "n": 49,
+     "tema": 24,
+     "q": "Quina de les següents afirmacions és correcta, en relació a la maniobra d'atac transicional, en el transcurs d'un incendi estructural d'un habitatge?",
+     "o": [
+      "Només realitzarem aquesta maniobra quan tinguem certesa que no hi ha víctimes a l'interior.",
+      "És una maniobra ofensiva.",
+      "El seu objectiu principal és l'extinció de l'incendi.",
+      "Es realitza a través de finestres, però no a través de portes."
+     ],
+     "a": 1,
+     "e": "És una maniobra ofensiva: el manual la defineix com a atac ofensiu exterior directe, que es fa abans d'entrar per reduir l'energia del foc i millorar la supervivència de les víctimes. Es pot fer per finestres, portes obertes o façanes trencades (no només per finestres), no exigeix certesa que no hi hagi víctimes i el seu objectiu no és l'extinció sinó preparar l'atac interior.",
+     "p": "20"
+    },
+    {
+     "id": "bin1-050",
+     "n": 50,
+     "tema": 13,
+     "q": "Durant una maniobra d'aspiració d'aigua amb una bomba centrífuga, quina de les següents conseqüències pot provocar l'entrada accidental d'aire a la línia d'aspiració?",
+     "o": [
+      "Un augment de la pressió de sortida degut a la cavitació.",
+      "Una millora del rendiment hidràulic per la reducció dels fregaments interns.",
+      "Una compensació automàtica de les pèrdues de càrrega del sistema.",
+      "Una disminució del cabal impulsat i dificultats greus per mantenir el cebament."
+     ],
+     "a": 3,
+     "e": "L'aire que entra a la línia d'aspiració trenca la depressió necessària perquè la pressió atmosfèrica empenyi l'aigua: disminueix el cabal i es pot perdre el cebament (cal bona estanquitat). No augmenta la pressió (la cavitació la redueix), no millora el rendiment i no compensa automàticament les pèrdues de càrrega.",
+     "p": "27-28"
+    },
+    {
+     "id": "bin1-051",
+     "n": 51,
+     "tema": 25,
+     "q": "Del ventall de maniobres amb foc tècnic que es poden executar en una intervenció d'incendi forestal existeix la crema d'eixamplament, quin és l'objectiu principal d'aquesta maniobra?",
+     "o": [
+      "L'objectiu és reduir la càrrega de massa arbrada i s'utilitza només en cremes controlades; en intervencions urgents s'utilitzen altres maniobres.",
+      "Simplificar perímetres sinuosos a una línia recta per facilitar el control de l'incendi.",
+      "Eliminar combustible davant del front de l'incendi provocant la seva extinció per manca de combustible.",
+      "Crear un incendi que avanci contra el principal i tots dos competeixin pel mateix combustible, quan es troben es neutralitzen."
+     ],
+     "a": 2,
+     "e": "La crema d'eixamplament elimina amb foc controlat el combustible entre un ancoratge i el front, de manera que el foc queda confinat i s'extingeix per manca de combustible. Simplificar perímetres sinuosos és la maniobra de definició de perímetre, crear un front que avanci contra el principal és el contrafoc, i no es limita a cremes controlades sense urgència.",
+     "p": "32"
+    },
+    {
+     "id": "bin1-052",
+     "n": 52,
+     "tema": 14,
+     "q": "Segons els criteris d'escala d'un mapa, quina distància real sobre el terreny equival a una longitud de 7 cm mesurada en un mapa a escala 1:25.000?",
+     "o": [
+      "17,5 m.",
+      "175 m.",
+      "1'75 km.",
+      "175 km."
+     ],
+     "a": 2,
+     "e": "A escala 1:25.000, 1 cm del mapa equival a 25.000 cm reals: 7 × 25.000 = 175.000 cm = 1.750 m = 1,75 km. Els altres valors desplacen la coma per un error de conversió d'unitats.",
+     "p": "11"
+    },
+    {
+     "id": "bin1-053",
+     "n": 53,
+     "tema": 27,
+     "q": "Quina és la metodologia més adequada per afrontar la fase de reconeixement en una intervenció amb riscos NRBQ?",
+     "o": [
+      "Seguir la seqüència Diana - Flux - Font.",
+      "Seguir la seqüència Flux - Diana - Font.",
+      "Seguir la seqüència Font - Diana - Flux.",
+      "Seguir la seqüència Font - Flux - Diana."
+     ],
+     "a": 3,
+     "e": "El reconeixement segueix l'ordre natural de propagació del risc, Font - Flux - Diana: origen, manera com es propaga i qui en pot quedar afectat. L'ordre invers (Diana - Flux - Font) és el de l'acció, no el del reconeixement, i les altres seqüències no figuren al manual.",
+     "p": "17-18"
+    },
+    {
+     "id": "bin1-054",
+     "n": 54,
+     "tema": 16,
+     "q": "En un servei de tall d'un arbre amb motoserra on hi ha perill de caiguda de l'arbre, quines són les dimensions correctes de les dues zones de risc de l'AGO (Àrea General d'Operacions) d'autoprotecció?",
+     "o": [
+      "Zona A: perímetre de 2,5 vegades l'alçada de l'arbre; zona B: radi mínim de 5 m al voltant del bomber/a.",
+      "Zona A: perímetre de 2 vegades l'alçada de l'arbre; zona B: radi mínim de 3 m al voltant del bomber/a.",
+      "Zona A: perímetre de 2,5 vegades l'alçada de l'arbre; zona B: radi mínim de 2 m al voltant del bomber/a.",
+      "Zona A: perímetre d'1,5 vegades l'alçada de l'arbre; zona B: radi mínim de 2 m al voltant del bomber/a."
+     ],
+     "a": 2,
+     "e": "El manual fixa la zona de risc A en un perímetre de dues vegades i mitja l'alçada de l'arbre i la zona B en un radi mínim de 2 m al voltant de l'operador de la motoserra. Els valors de 2 o 1,5 vegades l'alçada i els radis de 3 o 5 m no són els establerts.",
+     "p": "16"
+    },
+    {
+     "id": "bin1-055",
+     "n": 55,
+     "tema": 30,
+     "q": "En una intervenció d'un col·lapse estructural, quin senyal acústic de seguretat identifica una ordre de \"Continuar amb les operacions\", si per algun motiu s'han aturat amb anterioritat?",
+     "o": [
+      "3 tocs curts.",
+      "1 toc llarg.",
+      "1 toc curt i 1 toc llarg.",
+      "Cap de les respostes proposades és correcta."
+     ],
+     "a": 3,
+     "e": "Els senyals acústics del manual són: 3 tocs curts per a evacuació immediata, 1 toc llarg per aturar les operacions i 1 toc llarg + 1 toc curt per reprendre-les. L'opció proposada inverteix l'ordre (curt i llarg), i les altres corresponen a evacuar o aturar, de manera que cap és correcta.",
+     "p": "24"
+    },
+    {
+     "id": "bin1-056",
+     "n": 56,
+     "tema": 22,
+     "q": "En un incendi forestal de dimensions i complexitat elevades s'ha desplegat un nivell de comandament de SISCOM 4, amb totes les figures de l'àmbit operatiu i de suport desplegades. De les figures següents, quina és la que s'encarrega específicament de preparar i documentar el pla d'actuació?",
+     "o": [
+      "El cap de suport, directament.",
+      "El cap de logística, directament.",
+      "El cap de planificació, directament.",
+      "El cap d'operacions, directament."
+     ],
+     "a": 2,
+     "e": "L'àrea de planificació recull, avalua i difon la informació de l'incident i és la que prepara i documenta el PAI (pla d'actuació) i els mapes. Operacions executa el PAI, logística cobreix necessitats materials i suport engloba planificació i logística sense ser-ne l'encarregat directe.",
+     "p": "11"
+    },
+    {
+     "id": "bin1-057",
+     "n": 57,
+     "tema": 12,
+     "q": "En l'armari, o arqueta, del comptador general d'una instal·lació d'aigua en un edifici hi ha diversos elements que han de mantenir un ordre determinat, com a norma general. Quin és aquest ordre?",
+     "o": [
+      "Clau de tall general, filtre, comptador, aixeta o ràcord de prova, vàlvula de retenció i clau de sortida.",
+      "Clau de tall general, comptador, filtre, vàlvula de retenció, aixeta o ràcord de prova i clau de sortida.",
+      "Clau de tall general, aixeta o ràcord de prova, filtre, comptador, vàlvula de retenció i clau de sortida.",
+      "Clau de tall general, filtre, aixeta o ràcord de prova, comptador, vàlvula de retenció i clau de sortida."
+     ],
+     "a": 0,
+     "e": "El manual estableix l'ordre a l'armari del comptador: clau de tall general, filtre, comptador, aixeta o ràcord de prova, vàlvula de retenció i clau de sortida. Les altres seqüències canvien de lloc el filtre, el comptador o l'aixeta de prova.",
+     "p": "34"
+    },
+    {
+     "id": "bin1-058",
+     "n": 58,
+     "tema": 8,
+     "q": "Si dues superfícies a temperatura diferent estan separades pel buit, quin mecanisme permet la transmissió de calor entre elles?",
+     "o": [
+      "La conducció, mitjançant el contacte molecular a través del buit.",
+      "La convecció, mitjançant el moviment d'un fluid inexistent.",
+      "La difusió, pel desplaçament de partícules de l'aire.",
+      "La radiació, mitjançant ones electromagnètiques."
+     ],
+     "a": 3,
+     "e": "La radiació és transferència de calor per ones electromagnètiques i no necessita cap medi físic, per això travessa el buit (com la calor del Sol). La conducció i la convecció necessiten matèria, i la difusió de partícules d'aire no és un mecanisme de transmissió de calor i en el buit no hi ha aire.",
+     "p": "19"
+    },
+    {
+     "id": "bin1-059",
+     "n": 59,
+     "tema": 19,
+     "q": "Quina és la forma correcta d'activar la posició de marxa reductora en els camions de bombers, en cas d'haver de circular per fang o pendents molt pronunciades?",
+     "o": [
+      "Es pot activar en marxa, però com a molt a 10 km/h i en primera marxa.",
+      "Es pot activar en marxa, però com a molt a 10 km/h i en primera o segona marxa.",
+      "El vehicle ha d'estar totalment aturat.",
+      "Caldrà acompanyar l'activació de la reductora amb el bloqueig del diferencial davanter, com a norma general."
+     ],
+     "a": 2,
+     "e": "El manual indica que per activar la reductora cal aturar completament el vehicle, perquè els engranatges de la caixa de transferència encaixin sense patir danys; mai s'ha de connectar en moviment. Per això les opcions que permeten activar-la en marxa són incorrectes, i el bloqueig del diferencial és independent de la reductora.",
+     "p": "10"
+    },
+    {
+     "id": "bin1-060",
+     "n": 60,
+     "tema": 18,
+     "q": "Segons la codificació específica dels vehicles d'emergència dels bombers de la Generalitat i per tal de poder-los identificar ràpidament en una emergència, el segon i tercer número correspon a:",
+     "o": [
+      "Capacitat d'aigua.",
+      "Unitat o parc.",
+      "Tipus de vehicle.",
+      "Regió/Divisió."
+     ],
+     "a": 1,
+     "e": "El codi de 5 dígits és X.YY.ZZ: el primer dígit és la Regió/Divisió, el segon i el tercer la unitat o parc i els dos darrers el tipus de vehicle. La capacitat d'aigua no forma part del codi.",
+     "p": "5-6"
+    },
+    {
+     "id": "bin1-061",
+     "n": 61,
+     "tema": 17,
+     "q": "Quin dels següents codis identifica un bomber ferit greu?",
+     "o": [
+      "Zulú Mike.",
+      "Zulú 5.",
+      "Zulú 55.",
+      "Zulú 6."
+     ],
+     "a": 2,
+     "e": "Al codi de comunicacions, ZULU 55 identifica un bomber ferit greu. ZULU MIKE identifica serveis sanitaris, ZULU 5 un ferit greu (no bomber) i ZULU 6 una persona èxitus.",
+     "p": "29"
+    },
+    {
+     "id": "bin1-062",
+     "n": 62,
+     "tema": 26,
+     "q": "En un incendi de vehicle, quin sistema de propulsió s'associa de manera especialment característica als riscos d'inflamació molt elevada i de flama invisible i de molt difícil detecció, entre d'altres?",
+     "o": [
+      "Gas natural liquat (GNL).",
+      "Gas natural comprimit (GNC).",
+      "Elèctrics i híbrids.",
+      "Hidrogen."
+     ],
+     "a": 3,
+     "e": "La taula de riscos per sistema de propulsió atribueix a l'hidrogen una inflamabilitat molt elevada (rang d'ignició ampli), alta pressió i flama invisible de difícil detecció. El GNC també pot tenir flama invisible en forma de torxa, però sense el risc d'inflamabilitat extrema; el GNL aporta risc criogènic i els elèctrics i híbrids, risc d'alt voltatge.",
+     "p": "10"
+    },
+    {
+     "id": "bin1-063",
+     "n": 63,
+     "tema": 10,
+     "q": "Quin dels següents principis termodinàmics caracteritza una reacció química exotèrmica?",
+     "o": [
+      "No intercanvia cap tipus d'energia ni matèria amb el medi exterior, mantenint l'entalpia total constant.",
+      "Requereix una aportació contínua d'energia externa en forma de calor per poder mantenir el procés.",
+      "Absorbeix energia tèrmica del medi circumdant.",
+      "Allibera energia, habitualment en forma de calor i radiació, cap al medi extern com a conseqüència d'una variació negativa de l'entalpia del sistema."
+     ],
+     "a": 3,
+     "e": "Una reacció exotèrmica cedeix energia a l'entorn, generalment com a calor, i la variació d'entalpia és negativa (q < 0). Absorbir calor o necessitar aportació contínua d'energia és propi de les endotèrmiques, i no intercanviar energia ni matèria descriu un sistema aïllat, no una reacció exotèrmica.",
+     "p": "21-22"
+    },
+    {
+     "id": "bin1-064",
+     "n": 64,
+     "tema": 28,
+     "q": "En una intervenció d'àmbit sanitari, davant una hemorràgia externa greu, una actuació inicial adequada és:",
+     "o": [
+      "Elevar el membre afectat abans d'exercir qualsevol tipus de compressió sobre la ferida.",
+      "Retirar els coàguls per visualitzar el punt de sagnat i seleccionar el material de cura.",
+      "Aplicar pressió directa eficaç i valorar mesures de control addicionals segons evolució.",
+      "Aplicar fred local per reduir el sagnat abans de valorar la necessitat de compressió."
+     ],
+     "a": 2,
+     "e": "El primer pas en el control d'hemorràgies és la pressió directa sobre la ferida, sense retirar l'element en contacte (s'hi afegeixen capes), seguida d'embenat i, si no es controla en una extremitat, torniquet. L'elevació del membre ja no és prioritària, retirar coàguls fa tornar a sagnar i el fred no està indicat abans de comprimir.",
+     "p": "22"
+    },
+    {
+     "id": "bin1-065",
+     "n": 65,
+     "tema": 24,
+     "q": "En un incendi estructural d'un edifici d'ús comercial, el cap d'intervenció ha decidit que la façana on hi ha l'accés principal no serà la que s'anomeni façana A, sinó que en aquest cas aquesta façana serà la façana B. Pot ser correcta aquesta decisió (en aquest cas, no s'ha de tenir en compte cap altre variable que hagi afectat la seva decisió)?",
+     "o": [
+      "Sí, perquè en edificis d'ús comercial i d'habitatges (en la resta d'edificis no és així), el cap d'intervenció pot decidir que la denominació de façana A no sigui la que té l'accés principal.",
+      "Sí, però només perquè és un edifici d'ús comercial. Si fos un edifici d'habitatges plurifamiliar, la façana A ha de ser la que té l'accés principal.",
+      "No, la façana A ha de ser la que té l'accés principal.",
+      "Sí."
+     ],
+     "a": 3,
+     "e": "El manual defineix la façana A com l'accés principal o la que determini el cap d'intervenció, sense distingir per ús de l'edifici. Per tant, la decisió és correcta, i les opcions que limiten aquesta facultat a edificis comercials o d'habitatges, o que la neguen, no tenen base.",
+     "p": "9"
+    },
+    {
+     "id": "bin1-066",
+     "n": 66,
+     "tema": 2,
+     "q": "Pel que fa a les situacions administratives del personal funcionari de l'Administració de la Generalitat de Catalunya (regulades bàsicament al Decret legislatiu 1/1997 i a l'EBEP), quina de les següents afirmacions referents a l'excedència voluntària per interès particular és estrictament correcta?",
+     "o": [
+      "Requereix haver prestat serveis efectius en qualsevol administració pública durant un període mínim de cinc anys immediatament anteriors, no comporta reserva de lloc de treball i no té establert un límit màxim de permanència.",
+      "Comporta sempre la reserva obligatòria del lloc de treball d'origen durant tot el període que duri la situació, amb un termini màxim de permanència de deu anys.",
+      "Es pot concedir automàticament sense haver completat cap requisit d'antiguitat prèvia si el funcionari al·lega motius personals urgents, donant dret a percebre el 50 dels triennis consolidats.",
+      "Exigeix una antiguitat mínima de deu anys de servei actiu i atorga al funcionari el dret preferent a la reincorporació immediata en qualsevol vacant de la seva mateixa localitat."
+     ],
+     "a": 0,
+     "e": "L'excedència voluntària per interès particular exigeix 5 anys de servei actiu, no reserva la plaça i depèn de les necessitats del servei, sense un termini màxim de permanència. La reserva de plaça i el límit de deu anys, la concessió automàtica sense antiguitat amb dret a cobrar triennis, o l'exigència de deu anys d'antiguitat no s'ajusten a la regulació.",
+     "p": "15"
+    },
+    {
+     "id": "bin1-067",
+     "n": 67,
+     "tema": 7,
+     "q": "Quina modalitat de guàrdia pot tenir la posició de cap territorial, segons el Decret 276/2016, de 19 de juliol, de les funcions de guàrdia i del sistema de comandament dels serveis de prevenció, extinció d'incendis i salvaments de la Generalitat de Catalunya?",
+     "o": [
+      "Únicament de disponibilitat de localització i mobilització immediata.",
+      "Únicament de disponibilitat immediata.",
+      "De disponibilitat de localització i mobilització immediata o de disponibilitat immediata.",
+      "La modalitat de guàrdia no està regulada per la posició de cap territorial."
+     ],
+     "a": 2,
+     "e": "Segons la taula de posicions del Decret 276/2016, el cap territorial (alt comandament operatiu, rang I-SI) té modalitat DLMI-DI, és a dir, disponibilitat de localització i mobilització immediata o disponibilitat immediata. Les opcions que la limiten a una sola modalitat són incorrectes, i sí que està regulada.",
+     "p": "3"
+    },
+    {
+     "id": "bin1-068",
+     "n": 68,
+     "tema": 21,
+     "q": "Segons el manual operatiu Introducció a la gestió d'emergències i el sistema de protecció civil, dins del marc analític de la gestió integral dels riscos, com es defineix tècnicament el concepte de risc col·lectiu?",
+     "o": [
+      "Com la probabilitat estadística que es produeixi un fenomen perillós d'origen natural o tecnològic en un futur indeterminat sobre una zona geogràfica.",
+      "Com el resultat de la combinació matemàtica i multifactorial entre el perill, la vulnerabilitat i l'exposició.",
+      "Com el conjunt d'esdeveniments greus o extraordinaris i incontrolats que s'inclouen obligatòriament dins els plans especials i territorials de protecció civil.",
+      "Com la probabilitat d'afectació personal i material directa calculada exclusivament en funció del temps d'exposició de la població a una font de perill."
+     ],
+     "a": 1,
+     "e": "El manual defineix el risc col·lectiu amb la fórmula Risc = Perill × Vulnerabilitat × Exposició: el risc resulta de la combinació dels tres factors. La probabilitat del fenomen és només el perill, el conjunt de fets inclosos als plans no és una definició del risc i el temps d'exposició és només un dels factors.",
+     "p": "8"
+    },
+    {
+     "id": "bin1-069",
+     "n": 69,
+     "tema": 32,
+     "q": "En un servei d'accident de mobilitat viària, en què arriben els bombers com a primer cos d'emergències, hi ha una víctima inconscient dins el cotxe accidentat, que està en ordre de marxa. Quants bombers són necessaris, com a mínim, per a realitzar l'estabilització manual d'emergència i l'assistència sanitària?",
+     "o": [
+      "3.",
+      "4.",
+      "5.",
+      "6."
+     ],
+     "a": 2,
+     "e": "L'estabilització manual d'emergència, que es fa quan la víctima està inconscient, es fa actuant sobre els ponts de roda amb un mínim de 4 bombers. Si a més cal fer l'assistència sanitària, hi ha de ser un cinquè bomber, de manera que el mínim és 5. Amb 3 o 4 no es cobreixen les dues tasques i 6 no és el mínim.",
+     "p": "26"
+    },
+    {
+     "id": "bin1-070",
+     "n": 70,
+     "tema": 25,
+     "q": "Et dirigeixes a un incendi forestal amb el camió i, de lluny, veus la columna, que té les següents característiques: color gris fosc, inclinada i molt densa. Què podem deduir d'aquestes característiques?",
+     "o": [
+      "En incendis forestals no hem de fer deduccions de la columna de fum, l'experiència ha demostrat que no és fiable.",
+      "Que es tracta d'un incendi que crema en alta intensitat, reforçat pel vent i que el combustible està sec.",
+      "Que la vegetació està molt humida i que possiblement es tracta d'un incendi de subsòl.",
+      "Que l'efecte canviant de l'atmosfera ha generat un pirocúmul compatible amb incendis de sisena generació."
+     ],
+     "a": 1,
+     "e": "Una columna inclinada indica vent dominant que empeny el foc, una columna densa i compacta indica molta energia i un foc intens, i el color fosc s'associa a combustió intensa de combustible sec. La lectura de la columna és precisament una eina bàsica d'anàlisi; el fum blanc indica vegetació humida i el pirocúmul no té relació amb el color ni la inclinació descrits.",
+     "p": "22-23"
+    },
+    {
+     "id": "bin1-071",
+     "n": 71,
+     "tema": 32,
+     "q": "Et dirigeixes a un accident d'un autocar en bolcada lateral en què hi ha una víctima amb mig cos atrapat, motiu pel qual és possible que calgui aixecar el vehicle. Es tracta d'un autobús convencional (aproximadament 55 places). Quin pes màxim autoritzat hem de calcular que tindrà aquest vehicle, aproximadament?",
+     "o": [
+      "18 tones.",
+      "28 tones.",
+      "38 tones.",
+      "48 tones."
+     ],
+     "a": 0,
+     "e": "El manual indica que un autocar convencional de 55 places pot arribar a 18 tones de pes màxim autoritzat (PMA), dada clau per planificar l'estabilització i l'aixecament. Els valors de 28, 38 o 48 tones sobrepassen el que indica el manual.",
+     "p": "12",
+     "res": 1
+    },
+    {
+     "id": "bin1-072",
+     "n": 72,
+     "tema": 32,
+     "q": "Quina de les següents maniobres d'excarceració és la més indicada per alliberar les extremitats inferiors en casos d'atrapament en accidents de mobilitat viària, en víctimes situades als seients davanters del vehicle, especialment en col·lisions frontals d'alta energia?",
+     "o": [
+      "Desmunt lateral.",
+      "Desplaçament de volant i columna de direcció.",
+      "Desplaçament de davantal.",
+      "Les respostes B i C són correctes."
+     ],
+     "a": 2,
+     "e": "El desplaçament de davantal amplia l'espai de l'habitacle en atrapaments de les extremitats inferiors en col·lisions frontals d'alta energia. El desplaçament de volant i columna allibera el tors, però el manual diu expressament que no serveix per a l'atrapament de les extremitats inferiors, i el desmunt lateral és una maniobra d'accés.",
+     "p": "32",
+     "res": 1
+    },
+    {
+     "id": "bin1-073",
+     "n": 73,
+     "tema": 33,
+     "q": "En quins casos un sistema de retenció està pensat per parar una caiguda en alçada d'un bomber que ha de realitzar un treball o rescat en alçada?",
+     "o": [
+      "En cas que el factor de caiguda sigui inferior a 1.",
+      "En cas que el factor de caiguda sigui inferior a 2.",
+      "En cas que hagi de treballar o fer el rescat en suspensió.",
+      "En cap cas."
+     ],
+     "a": 3,
+     "e": "Un sistema de retenció només delimita l'espai de treball per impedir que l'usuari arribi a la zona amb risc de caiguda; el manual diu que no està pensat per parar una caiguda ni per subjectar en suspensió. Parar caigudes és funció dels sistemes anticaigudes, sigui quin sigui el factor de caiguda.",
+     "p": "12-13",
+     "res": 1
+    },
+    {
+     "id": "bin1-074",
+     "n": 74,
+     "tema": 33,
+     "q": "A partir de quina alçada cal que un bomber s'asseguri-hi amb un MGO per a progressar pels trams d'escala d'un vehicle autoescala durant un rescat?",
+     "o": [
+      "No hi ha definida una alçada mínima per aquesta situació.",
+      "En un rescat no cal que s'asseguri-hi.",
+      "A partir del segon tram d'escala.",
+      "El sistema MGO no és vàlid per assegurar-se en aquesta maniobra."
+     ],
+     "a": 0,
+     "e": "En intervencions amb autoescala, per moure's pels trams cal fer-ho amb el motor aturat i assegurat amb l'MGO, sempre i sense que el manual fixi cap alçada mínima. Per tant, no és cert que no calgui assegurar-se en un rescat, ni que només calgui a partir del segon tram, i l'MGO és precisament el sistema indicat.",
+     "p": "14",
+     "res": 1
+    },
+    {
+     "id": "bin1-075",
+     "n": 75,
+     "tema": 33,
+     "q": "Quin és el dispositiu mecànic que manté la cabina aturada quan no hi ha subministrament elèctric, en un ascensor sense cambra de màquines?",
+     "o": [
+      "Limitador de velocitat.",
+      "Fre de seguretat.",
+      "Dispositiu gearless.",
+      "Contrapès."
+     ],
+     "a": 1,
+     "e": "En l'ascensor sense cambra de màquines, el fre de seguretat integrat és el sistema associat al motor que manté la cabina aturada quan no hi ha subministrament elèctric. El limitador de velocitat només activa el fre en cas de velocitat excessiva, gearless és el tipus de motor i el contrapès només equilibra el pes de la cabina.",
+     "p": "18",
+     "res": 1
+    },
+    {
+     "id": "bin1-076",
+     "n": 76,
+     "tema": 34,
+     "q": "Quina de les següents maniobres és la més indicada per a realitzar rescats a l'aigua que siguin assumibles en rieres urbanes, per la qual el rescatador entra lligat al sistema desembragable de l'armilla, en un context meteorològic d'inundació?",
+     "o": [
+      "Rast reig intensiu.",
+      "Rast reig extensiu.",
+      "Tècnica combinada amb línia de rescat.",
+      "Tècnica combinada amb armilla i bossa amb corda de rescat."
+     ],
+     "a": 3,
+     "e": "En la tècnica combinada amb armilla i bossa de corda, el rescatador entra a l'aigua amb l'extrem de la corda lligat al sistema desembragable de l'armilla i se'l pot recuperar ràpidament des de terra; s'usa en rieres urbanes, torrents o canals. La línia de rescat és per a platges i làmines extenses, i els rastrejos són tècniques de recerca, no de rescat.",
+     "p": "18",
+     "res": 1
+    },
+    {
+     "id": "bin1-077",
+     "n": 77,
+     "tema": 34,
+     "q": "Quina de les següents opcions representa uns llindars alt de perill d'intensitat i d'acumulació de pluja, segons els paràmetres del Servei Meteorològic de Catalunya (SMC)?",
+     "o": [
+      "Intensitat de pluja de 100 mm / 30 minuts; acumulació de pluja de 150 mm / 24 hores.",
+      "Intensitat de pluja de 70 mm / 60 minuts; acumulació de pluja de 150 mm / 12 hores.",
+      "Intensitat de pluja de 50 mm / 30 minuts; acumulació de pluja de 210 mm / 24 hores.",
+      "Intensitat de pluja de 50 mm / 30 minuts; acumulació de pluja de 150 mm / 24 hores."
+     ],
+     "a": 2,
+     "e": "Els llindars alts del SMC són intensitat > 40 mm/30 min i acumulació > 200 mm/24 h; només 50 mm/30 min amb 210 mm/24 h supera tots dos. Amb 150 mm/24 h l'acumulació es queda al llindar baix (> 100 mm), i 70 mm/60 min o 150 mm/12 h no fan servir els períodes de referència.",
+     "p": "13",
+     "res": 1
+    }
+   ]
   }
  ]
 }
