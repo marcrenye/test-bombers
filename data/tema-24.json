@@ -1595,6 +1595,278 @@
    "a": 1,
    "e": "El decàleg indica que les persones són la nostra prioritat, però el rescat potser no ha de ser la primera acció a executar, i cal avaluar les possibilitats de supervivència.",
    "p": "37"
+  },
+  {
+   "id": "t24-d001",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons les pautes de la tècnica d'avanç i seguretat interior del MAN.INES.000, el binomi d'atac avança:",
+   "o": [
+    "De la zona tèbia cap a la zona calenta, amb moviments llargs i continus",
+    "De la zona calenta cap a la zona crítica, amb moviments curts i sincronitzats",
+    "De la zona freda cap a la zona crítica, sense aturar-se fins al focus",
+    "De la zona crítica cap a la zona calenta, refredant els gasos en retirada"
+   ],
+   "a": 1,
+   "e": "El manual indica que el binomi d'atac avança de la zona calenta cap a la zona crítica, amb moviments curts, sincronitzats i amb control constant de temperatura i visibilitat, mantenint sempre una línia de retirada clara. La zona tèbia i la freda són espais de suport, no el punt de partida de l'avanç interior.",
+   "p": "35"
+  },
+  {
+   "id": "t24-d002",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.INES.000, el punt de subministrament d'una línia d'aigua interior per a un incendi d'habitatge o similar pot ser:",
+   "o": [
+    "El vehicle autobomba o un hidrant d'impulsió directa, però no la columna seca",
+    "El vehicle autobomba, o una connexió de BIE o de columna seca en edificis equipats",
+    "El vehicle autobomba o la columna seca, però no una BIE, pel seu cabal limitat",
+    "El vehicle autobomba, la BIE o un hidrant de la xarxa pública connectat directament al tram d'atac"
+   ],
+   "a": 1,
+   "e": "El manual diu que el punt de subministrament és el vehicle autobomba, o una connexió de BIE o de columna seca en edificis equipats. No exclou cap d'aquestes connexions ni preveu connectar hidrants directament al tram d'atac: l'hidrant serveix per abastir el vehicle.",
+   "p": "18"
+  },
+  {
+   "id": "t24-d003",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre de prioritat de les maniobres de recerca segons la classificació dels espais per probabilitat de supervivència?",
+   "o": [
+    "Mitja, baixa, mínima i alta",
+    "Baixa, mitja, alta i mínima",
+    "Alta, mitja, baixa i mínima",
+    "Baixa, mitja, mínima i alta"
+   ],
+   "a": 3,
+   "e": "El manual estableix aquest ordre: 1) baixa probabilitat, 2) mitja, 3) mínima (no compatible amb la vida; només si no hi ha altres opcions o hi ha indicis clars) i 4) alta. La trampa és pensar que primer van els espais amb més probabilitat de supervivència, o que la mínima va sempre l'última.",
+   "p": "22"
+  },
+  {
+   "id": "t24-d004",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.INES.000, en quin cas s'utilitzen habitualment les línies de 25 mm en l'extinció d'interior?",
+   "o": [
+    "En escenaris amb alta càrrega tèrmica, perquè aporten més seguretat a les dotacions",
+    "En primers atacs o en edificis amb poca càrrega de foc",
+    "En incendis d'alt potencial, gràcies a la seva alta mobilitat",
+    "Quan cal un millor rendiment de refredament per a l'atac ofensiu"
+   ],
+   "a": 1,
+   "e": "Les línies de 25 mm són útils per a maniobres ràpides, amb alta mobilitat i cabal moderat, i es fan servir habitualment en primers atacs o en edificis amb poca càrrega de foc. Les de 45 mm són les que donen més cabal i millor rendiment de refredament i s'utilitzen en escenaris d'alta càrrega tèrmica o d'alt potencial.",
+   "p": "16"
+  },
+  {
+   "id": "t24-d005",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes mesures NO recull el MAN.INES.000 per al risc de contacte amb instal·lacions elèctriques actives?",
+   "o": [
+    "Tall del subministrament elèctric des de l'escomesa, si és accessible",
+    "Protecció amb guants dielèctrics si es treballa prop d'instal·lacions actives",
+    "Senyalització i comunicació de punts crítics",
+    "Avís immediat al responsable de control de serveis"
+   ],
+   "a": 2,
+   "e": "Per al risc elèctric el manual preveu el tall des de l'escomesa si és accessible, els guants dielèctrics prop d'instal·lacions actives i l'avís immediat al responsable de control de serveis. La senyalització i comunicació de punts crítics és una mesura del risc de pèrdua, desorientació o caiguda a diferent nivell.",
+   "p": "31"
+  },
+  {
+   "id": "t24-d006",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quina és la seqüència correcta de les fases de la tècnica d'entrada segura?",
+   "o": [
+    "Avaluació de la porta, tancament i valoració, obertura parcial i pols d'aigua, entrada i tancament controlat",
+    "Obertura parcial i pols d'aigua, avaluació de la porta, tancament i valoració, entrada i tancament controlat",
+    "Avaluació de la porta, obertura parcial i pols d'aigua, tancament i valoració, entrada i tancament controlat",
+    "Avaluació de la porta, obertura parcial i pols d'aigua, entrada i tancament controlat, tancament i valoració"
+   ],
+   "a": 2,
+   "e": "Les fases són: a) avaluació de la porta, b) obertura parcial i pols d'aigua, c) tancament i valoració (si el comportament és agressiu es tanca, es refreda i s'espera) i d) entrada i tancament controlat. Els distractors canvien l'ordre de dues fases.",
+   "p": "35-36"
+  },
+  {
+   "id": "t24-d007",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les consideracions següents NO correspon a la ventilació per pressió positiva (VPP) segons el MAN.INES.000?",
+   "o": [
+    "No s'ha d'aplicar mai si no s'ha identificat clarament el punt de sortida del fum",
+    "El ventilador s'ha de col·locar tocant la porta d'entrada per aprofitar al màxim el cabal",
+    "No s'ha d'aplicar mai en direcció directa al focus de l'incendi",
+    "La porta d'entrada on es col·loca el ventilador ha de quedar ben tancada pel flux d'aire"
+   ],
+   "a": 1,
+   "e": "El manual diu que el ventilador s'ha de col·locar a la distància necessària del punt d'entrada d'aire perquè el flux penetri dins del sector i la porta quedi ben tancada pel flux. Les altres tres són consideracions literals de la VPP.",
+   "p": "27"
+  },
+  {
+   "id": "t24-d008",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes NO és un dels avantatges de la ventilació per pressió negativa (VPN) que recull el MAN.INES.000?",
+   "o": [
+    "Es pot utilitzar en soterranis",
+    "Ofereix pocs riscos induïts",
+    "És simple i ràpida si aprofitem instal·lacions ja muntades",
+    "Bona extracció amb gasos més lleugers que l'aire"
+   ],
+   "a": 3,
+   "e": "El manual atribueix a la VPN una bona extracció amb gasos més pesants que l'aire, no més lleugers. També hi destaca que no dispersa fums a locals no afectats, que és simple i ràpida, que té pocs riscos induïts i que es pot fer servir en soterranis.",
+   "p": "28"
+  },
+  {
+   "id": "t24-d009",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "En la ventilació natural, en quins incendis indica el MAN.INES.000 que cal controlar molt bé l'entrada d'aire frontal?",
+   "o": [
+    "En incendis de planta baixa o primer pis",
+    "En incendis en plantes soterrani",
+    "En incendis a partir de la planta 8",
+    "En incendis en edificis de gran alçada amb vent"
+   ],
+   "a": 0,
+   "e": "Entre les consideracions de la ventilació natural, el manual remarca que en incendis de planta baixa o primer pis cal controlar molt bé l'entrada d'aire frontal. La planta 8 és el límit dels salvaments per façana, i el vent en alçada s'esmenta pels incendis sobrealimentats.",
+   "p": "26"
+  },
+  {
+   "id": "t24-d010",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.INES.000, quina d'aquestes és un exemple de maniobra OFENSIVA?",
+   "o": [
+    "Defensa d'escales amb ventiladors per pressuritzar",
+    "Protecció de sectors adjacents amb línies d'aigua a distància",
+    "Atac exterior pel sostre amb AEA en coberta col·lapsada",
+    "Línies exteriors a façana per refredar zones no afectades"
+   ],
+   "a": 2,
+   "e": "Encara que es faci des de l'exterior i amb AEA, l'atac pel sostre en coberta col·lapsada és ofensiu, perquè actua directament sobre el focus. La defensa d'escales i la protecció de sectors adjacents són defensives, i les línies exteriors a façana són maniobres de control de propagació.",
+   "p": "16, 20"
+  },
+  {
+   "id": "t24-d011",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.INES.000, com es classifica l'ús de monitors i d'autoescales amb canó per aplicar grans cabals a distància?",
+   "o": [
+    "Sempre com a maniobra defensiva",
+    "Com a maniobra defensiva o ofensiva segons l'objectiu",
+    "Sempre com a maniobra ofensiva exterior",
+    "Com a maniobra transicional"
+   ],
+   "a": 1,
+   "e": "El manual diu que són maniobres defensives o ofensives segons l'objectiu (protegir o atacar), i que es fan servir quan no és segur entrar o per reforçar maniobres simultànies. La maniobra transicional és una altra cosa: un atac exterior a nivell de terra abans d'entrar.",
+   "p": "20"
+  },
+  {
+   "id": "t24-d012",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre la maniobra d'atac transicional és INCORRECTA segons el MAN.INES.000?",
+   "o": [
+    "Redueix la potència de l'incendi i incrementa la probabilitat de supervivència de les víctimes",
+    "Es pot fer per finestres, portes obertes o façanes trencades",
+    "És ofensiva en la seva finalitat, però s'inicia des de l'exterior",
+    "Substitueix l'atac interior en incendis molt desenvolupats"
+   ],
+   "a": 3,
+   "e": "El manual és explícit: la maniobra transicional no substitueix l'atac interior, sinó que el prepara i el fa més segur. La resta d'afirmacions són correctes.",
+   "p": "19"
+  },
+  {
+   "id": "t24-d013",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre correcte de les actuacions que comporta l'activació del codi vermell?",
+   "o": [
+    "Activació de l'equip SOS, comunicació al cap d'intervenció i al dispositiu, preparació del personal a l'exterior",
+    "Comunicació al cap d'intervenció i al dispositiu, activació de l'equip SOS, preparació del personal a l'exterior",
+    "Comunicació al cap d'intervenció i al dispositiu, preparació del personal a l'exterior, activació de l'equip SOS",
+    "Preparació del personal a l'exterior, comunicació al cap d'intervenció i al dispositiu, activació de l'equip SOS"
+   ],
+   "a": 1,
+   "e": "Primer es comunica la situació al cap d'intervenció i a tot el dispositiu (i s'aturen les maniobres que puguin posar en risc el rescat), després s'activa l'equip SOS i, finalment, es prepara el personal a l'exterior per al suport i l'atenció sanitària.",
+   "p": "33-34"
+  },
+  {
+   "id": "t24-d014",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Respecte a la planta afectada per l'incendi, quina afirmació és correcta segons el MAN.INES.000?",
+   "o": [
+    "En incendis en plantes altes, l'evacuació de les plantes inferiors pot ser més segura",
+    "En incendis en plantes baixes, l'accés és més difícil, però el potencial d'afectació a les plantes superiors és baix",
+    "En incendis en plantes soterrani, cal prioritzar la ruta calenta per arribar abans al focus",
+    "En incendis en plantes altes, les maniobres d'extinció des del vehicle milloren perquè hi ha menys pèrdua de càrrega"
+   ],
+   "a": 0,
+   "e": "En plantes altes costa més arribar a l'incendi i les pèrdues de càrrega limiten les maniobres des del vehicle, però l'evacuació de les plantes inferiors pot ser més segura. En plantes baixes l'accés pot ser més senzill i el potencial d'afectació cap amunt és molt alt, i en soterranis cal buscar la ruta freda.",
+   "p": "10-11"
+  },
+  {
+   "id": "t24-d015",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests NO és un dels objectius operatius de la tècnica d'entrada segura segons el MAN.INES.000?",
+   "o": [
+    "Detectar i controlar el coixí de gasos calents abans de creuar el llindar",
+    "Evitar l'increment de la potència de l'incendi per entrada d'aire incontrolada",
+    "Evacuar el fum del recinte abans que hi accedeixi el binomi",
+    "Iniciar una maniobra ofensiva, segura i progressiva"
+   ],
+   "a": 2,
+   "e": "Els objectius de l'entrada segura són detectar i controlar el coixí de gasos calents, reduir el risc d'ignició dels fums, evitar l'increment de potència per entrada d'aire incontrolada i iniciar una maniobra ofensiva, segura i progressiva. Evacuar el fum abans d'entrar no n'és un objectiu: la porta només s'obre uns centímetres i el binomi la tanca darrere seu.",
+   "p": "35-36"
+  },
+  {
+   "id": "t24-d016",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'aplicació pràctica de l'observació de la columna de fum, l'aparició durant la intervenció d'un fum que deixa de ser fosc o surt més suau pot indicar:",
+   "o": [
+    "Que la ventilació, forçada o natural, està funcionant",
+    "Un foc incipient o allunyat, o restes d'un incendi",
+    "La combustió de materials orgànics amb ventilació parcial",
+    "Vapor d'aigua procedent de la fase de control o extinció"
+   ],
+   "a": 0,
+   "e": "El manual diu que observar la columna de fum permet valorar la ventilació: l'aparició de fum que deixa de ser fosc o surt més suau pot indicar que la ventilació està funcionant. Les altres opcions són interpretacions d'altres tipus de fum (lleuger i transparent, gris fosc, i gris clar o blanc dens i fred).",
+   "p": "13"
+  },
+  {
+   "id": "t24-d017",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.INES.000, com s'ha de procurar emplaçar les AEA a la zona lliure davant de la façana A?",
+   "o": [
+    "Perpendiculars a la façana i a 15 m de l'entrada principal",
+    "Fora de la zona calenta, a una distància del doble de l'alçada",
+    "Just davant de l'accés principal per protegir la via d'evacuació",
+    "Per poder treballar en les dues façanes pròximes a l'incendi"
+   ],
+   "a": 3,
+   "e": "El manual indica que les AEA s'han d'emplaçar, si es pot, de manera que puguin treballar en les dues façanes pròximes a l'incendi. Els 15 m i el doble de l'alçada són els criteris de delimitació de la zona calenta, no d'emplaçament de l'AEA.",
+   "p": "32"
   }
  ]
 }

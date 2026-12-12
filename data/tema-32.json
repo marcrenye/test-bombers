@@ -2087,6 +2087,214 @@
    "a": 2,
    "e": "Els vehicles bivalents tenen un motor de combustió adaptat a gas natural comprimit (GNC) o a gas liquat del petroli (GLP). Els GLP són el gas propà i el gas butà (tema 12, p. 40). Trampa: les altres opcions intercanvien les sigles o diuen «criogènic» en lloc de «comprimit».",
    "p": "7"
+  },
+  {
+   "id": "t32-d001",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Quan la vida de la víctima corre perill imminent i l'alliberament s'ha de basar en les mínimes maniobres necessàries per assolir un espai d'extracció suficient, el manual parla d'alliberament:",
+   "o": [
+    "D'emergència.",
+    "Controlat.",
+    "Immediat.",
+    "Prioritari."
+   ],
+   "a": 2,
+   "e": "És l'alliberament immediat, en què el temps passa a ser determinant. L'alliberament d'emergència n'és el cas extrem i només s'aplica en aturada cardíaca presenciada o incendi no controlable (sovint amb la maniobra de Rautek); el controlat busca un ampli espai i màxima qualitat quan no hi ha perill imminent.",
+   "p": "23"
+  },
+  {
+   "id": "t32-d002",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, els dissenys del vehicle que minimitzen els riscos d'incendi o d'explosió formen part de la seguretat:",
+   "o": [
+    "Secundària o passiva.",
+    "Terciària.",
+    "Primària o activa.",
+    "Estructural, regulada per la normativa ECE R66."
+   ],
+   "a": 1,
+   "e": "La seguretat terciària actua després de l'accident i inclou l'eCall, la facilitat d'accés per als equips de rescat, la identificació del vehicle i els dissenys que minimitzen els riscos d'incendi o explosió. La passiva minimitza lesions amb protecció física (cinturons, airbags, estructures deformables) i l'ECE R66 es refereix a la superestructura dels autobusos.",
+   "p": "9-10, 13"
+  },
+  {
+   "id": "t32-d003",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, la locomotora o cap de tren:",
+   "o": [
+    "Pot situar-se en un extrem o integrar-se en les unitats motoritzades, i funcionar amb electricitat (catenària o tercer rail) o gasoli.",
+    "Se situa sempre en un extrem del tren, separada dels cotxes de viatgers, i funciona amb electricitat per catenària o per tercer rail.",
+    "Pot situar-se en un extrem o integrar-se en les unitats motoritzades, però funciona sempre amb electricitat per catenària.",
+    "Se situa sempre en un extrem del tren, com a unitat independent, i pot funcionar amb electricitat (catenària o tercer rail) o gasoli."
+   ],
+   "a": 0,
+   "e": "La locomotora pot estar en un extrem o integrada en unitats motoritzades (trens moderns) i pot funcionar amb electricitat (catenària o tercer rail) o gasoli (dièsel). Cada distractor elimina una de les possibilitats de posició o d'alimentació.",
+   "p": "18"
+  },
+  {
+   "id": "t32-d004",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina configuració d'eixos de camió és molt comuna en transports mitjans i pesants?",
+   "o": [
+    "2 eixos (4x2).",
+    "4 eixos (8x4).",
+    "3 eixos (6x2 o 6x4).",
+    "3 eixos (6x6 o 8x2)."
+   ],
+   "a": 2,
+   "e": "Els 3 eixos (6x2 o 6x4) són molt comuns en transports mitjans i pesants. El 4x2 és propi de vehicles de menor tonatge, i el 8x4 correspon a 4 o més eixos (tràilers llargs o vehicles especials); 6x6 i 8x2 no figuren al manual.",
+   "p": "15"
+  },
+  {
+   "id": "t32-d005",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual (amb la correcció de la guia orientativa), el desmunt lateral de sostre en ordre de marxa és una maniobra:",
+   "o": [
+    "Similar a l'aplicada en vehicles en bolcada total, però adaptada a la posició de bolcada lateral.",
+    "Similar a l'aplicada en vehicles en bolcada lateral, però adaptada a la posició d'ordre de marxa.",
+    "Similar al desmunt total de sostre, però mantenint els muntants d'un dels costats.",
+    "Similar a la «llauna de sardines», però fent els talls amb eines hidràuliques."
+   ],
+   "a": 1,
+   "e": "La guia de correccions substitueix el text original: ara és una maniobra similar a la de bolcada lateral, adaptada a la posició d'ordre de marxa. La primera opció reprodueix el text erroni del manual abans de la correcció.",
+   "p": "30 (corregit)"
+  },
+  {
+   "id": "t32-d006",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les maniobres següents NO és d'excarceració, sinó complementària, segons el manual?",
+   "o": [
+    "L'elevació de volant.",
+    "El desplaçament de davantal.",
+    "El desplaçament de volant i columna de direcció.",
+    "El tall de volant."
+   ],
+   "a": 3,
+   "e": "El tall de volant figura entre les maniobres complementàries (amb el desplaçament o tall de pedals, el seient, l'abatiment de seient i la tenda). L'elevació de volant i el desplaçament de volant i columna, malgrat el nom semblant, són maniobres d'excarceració, com el desplaçament de davantal.",
+   "p": "31-33"
+  },
+  {
+   "id": "t32-d007",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "En l'organització de l'AGO en un accident de trànsit, on romanen els vehicles i mitjans necessaris per a l'actuació?",
+   "o": [
+    "A la zona tèbia.",
+    "A la zona calenta.",
+    "A la zona freda.",
+    "A l'àrea d'eines de la zona de transició."
+   ],
+   "a": 0,
+   "e": "La zona tèbia és on romanen els vehicles i mitjans necessaris. A la calenta s'executen les maniobres, a la freda resta el personal aliè, i l'àrea d'eines (a la transició calenta-tèbia) centralitza només les eines i materials que no s'estan utilitzant.",
+   "p": "34"
+  },
+  {
+   "id": "t32-d008",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "En l'estabilització primària d'un vehicle en bolcada lateral, a més de les falques a la banda del sostre, la maniobra es pot completar amb:",
+   "o": [
+    "Cunyes als travessers longitudinals en el seu mateix sentit i sota els muntants A.",
+    "Una cinquena falca als baixos de la part del darrere del vehicle.",
+    "Cunyes a la banda de les rodes, sota les taloneres.",
+    "Cunyes als ponts de roda per neutralitzar els amortidors."
+   ],
+   "a": 2,
+   "e": "En bolcada lateral es pot completar amb cunyes a la banda de les rodes, sota les taloneres, amb precaució pels punts calents. Les cunyes als travessers i sota els muntants A són de la bolcada total, la cinquena falca és de l'estabilització completa en ordre de marxa, i els ponts de roda s'esmenten en l'estabilització manual d'emergència.",
+   "p": "26"
+  },
+  {
+   "id": "t32-d009",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, per definir el Pla d'acció de la intervenció (PAI), el comandament de Bombers i el responsable sanitari valoren conjuntament les possibilitats d'extracció tenint en compte:",
+   "o": [
+    "La biomecànica de l'accident, el tipus d'atrapament i l'estat clínic de les persones implicades.",
+    "La biomecànica de l'accident, el tipus de vehicle implicat i el nombre total de víctimes que hi ha a l'escenari.",
+    "El tipus d'atrapament, l'estat clínic de les persones i els recursos de Bombers disponibles.",
+    "La posició del vehicle, el tipus d'atrapament i el temps d'arribada del suport sanitari."
+   ],
+   "a": 0,
+   "e": "El manual cita la biomecànica, el tipus d'atrapament i l'estat clínic de les persones implicades. Els distractors en mantenen un o dos i n'hi afegeixen un de plausible però no esmentat.",
+   "p": "24"
+  },
+  {
+   "id": "t32-d010",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, la senyalització de la zona de treball pel perill de sobreaccident s'ha de fer d'acord amb el Protocol operatiu d'intervencions en accidents de trànsit en vies interurbanes entre:",
+   "o": [
+    "SEM, Bombers i Mossos d'Esquadra.",
+    "SEM, Bombers i CME.",
+    "Bombers, Servei Català de Trànsit i policies locals.",
+    "SEM, Bombers i Servei Català de Trànsit."
+   ],
+   "a": 1,
+   "e": "El protocol citat és entre SEM, Bombers i CME. Els distractors substitueixen el tercer organisme per altres cossos que també actuen en accidents de trànsit.",
+   "p": "21"
+  },
+  {
+   "id": "t32-d011",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina maniobra d'abordatge de sostre és especialment útil en atrapaments complexos o quan es requereix una extracció en bloc?",
+   "o": [
+    "El desmunt parcial anterior de sostre.",
+    "El desmunt total de sostre.",
+    "El desmunt parcial posterior de sostre.",
+    "El desmunt parcial de sostre amb serra de sabre."
+   ],
+   "a": 1,
+   "e": "El desmunt total obre completament l'espai superior i és especialment útil en atrapaments complexos o extracció en bloc. Els desmunts parcials són més ràpids i segurs; l'anterior és apropiat quan es preveu una extracció posterior.",
+   "p": "28"
+  },
+  {
+   "id": "t32-d012",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les mesures següents NO figura entre les mesures bàsiques de gestió del risc biològic que recull el manual?",
+   "o": [
+    "Utilitzar guants sempre que s'entri en contacte amb una víctima o el seu entorn.",
+    "Dur mascareta FFP3 i ulleres sempre que hi hagi contacte amb fluids biològics.",
+    "Fer higiene de mans després de cada intervenció, encara que s'hagin usat guants.",
+    "Eliminar el material usat de forma segura en bosses o contenidors designats."
+   ],
+   "a": 1,
+   "e": "Les mesures bàsiques davant el risc biològic són: guants sempre que hi hagi contacte amb la víctima o el seu entorn, evitar punxades i contacte amb ferides obertes, eliminar el material en bosses o contenidors designats i higiene de mans encara que s'hagin usat guants. La mascareta FFP3 i les ulleres apareixen al manual, però com a EPI davant el risc de talls amb vidres i xapes.",
+   "p": "36-37"
+  },
+  {
+   "id": "t32-d013",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes mesures preventives NO figura a l'apartat de fuites i risc d'incendi del manual, sinó en el d'un altre risc específic?",
+   "o": [
+    "La inspecció visual i la detecció de fuites.",
+    "La preparació d'una instal·lació d'extinció preventiva amb mànega, escuma o extintors.",
+    "La desconnexió de bateries sempre que sigui possible.",
+    "La identificació de components d'alta tensió i l'ús de guants aïllants."
+   ],
+   "a": 3,
+   "e": "Davant fuites i risc d'incendi, el manual recull la inspecció visual i detecció de fuites, la instal·lació d'extinció preventiva (mànega, escuma o extintors) i la desconnexió de bateries sempre que sigui possible. La identificació de components d'alta tensió i els guants aïllants són mesures de l'apartat de risc elèctric (vehicles híbrids o elèctrics).",
+   "p": "36-37"
   }
  ]
 }

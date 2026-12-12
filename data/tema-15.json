@@ -2255,6 +2255,246 @@
    "a": 2,
    "e": "Els pilots o micropilots es fan servir quan el terreny superficial és feble o inestable i cal transmetre les càrregues a capes més profundes i resistents.",
    "p": "17"
+  },
+  {
+   "id": "t15-d001",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Quina parella acció – tipus d'acció és INCORRECTA segons el manual?",
+   "o": [
+    "El pes propi de l'edifici: acció permanent.",
+    "La neu: acció accidental.",
+    "L'ocupació de persones: acció variable.",
+    "Un impacte: acció accidental."
+   ],
+   "a": 1,
+   "e": "El manual classifica la neu, juntament amb el vent, el mobiliari i l'ocupació, com a acció variable. Les accidentals són les explosions, els impactes i els sismes, i la permanent és el pes propi.",
+   "p": "6"
+  },
+  {
+   "id": "t15-d002",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, com es defineixen les reaccions dins del comportament estructural?",
+   "o": [
+    "Les forces internes que es desenvolupen dins dels materials per resistir les càrregues.",
+    "Les forces o influències externes que actuen sobre l'edificació al llarg del temps.",
+    "Les forces de resposta que apareixen als punts de recolzament o d'unió dels elements.",
+    "Les deformacions que superen els límits previstos i generen lesions."
+   ],
+   "a": 2,
+   "e": "Les reaccions són les forces de resposta que apareixen als recolzaments o unions quan els elements reben càrregues. Les forces internes dels materials són els esforços, les influències externes són les accions i les deformacions excessives amb lesions són la patologia estructural.",
+   "p": "7"
+  },
+  {
+   "id": "t15-d003",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Quina parella esforç – materials que millor el resisteixen és INCORRECTA segons el manual?",
+   "o": [
+    "Compressió: pedra, ceràmica, formigó i terra.",
+    "Flexió: acer, fusta i formigó armat.",
+    "Torsió: acer i, segons la secció, fusta.",
+    "Tracció: pedra i ceràmica."
+   ],
+   "a": 3,
+   "e": "La tracció la resisteixen molt bé l'acer i la fusta. La pedra i la ceràmica són materials fràgils que suporten bé la compressió, però no la tracció. La resta de parelles són les del manual.",
+   "p": "8"
+  },
+  {
+   "id": "t15-d004",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin fenomen afecta sobretot els pilars, les parets altes, les barres de jàssera i els elements en gelosia?",
+   "o": [
+    "El vinclament.",
+    "La torsió.",
+    "L'esforç tallant.",
+    "La tracció."
+   ],
+   "a": 0,
+   "e": "El vinclament és la deformació lateral sobtada d'un element llarg comprimit, depèn de l'esveltesa i afecta sobretot pilars, parets altes, barres de jàssera i elements en gelosia. La torsió apareix en pals, banderes i cèrcols, i el tallant en mènsules, unions i bigues prop del suport.",
+   "p": "8"
+  },
+  {
+   "id": "t15-d005",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests NO és un dels taulers de fusta que esmenta el manual?",
+   "o": [
+    "Aglomerat.",
+    "OSB.",
+    "Tricapa.",
+    "DM."
+   ],
+   "a": 1,
+   "e": "Els taulers de fusta que cita el manual són l'aglomerat, el DM, el tricapa i el multicapa. L'OSB no figura en aquesta llista, tot i ser un tauler conegut; la trampa és que el tricapa i el DM, menys populars, sí que hi són.",
+   "p": "13"
+  },
+  {
+   "id": "t15-d006",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Quina parella tipologia d'aïllament – exemple és INCORRECTA segons el manual?",
+   "o": [
+    "Plaques sintètiques: XPS.",
+    "Escumes sintètiques: EPS.",
+    "A granel: cel·lulosa i tipus arlita.",
+    "Plaques naturals: cotó i llana."
+   ],
+   "a": 1,
+   "e": "Segons el manual, l'EPS, com l'XPS, és una placa sintètica; l'escuma sintètica que esmenta és el PU. A granel hi ha la cel·lulosa i els de tipus arlita, i les plaques naturals són de cotó i llana.",
+   "p": "15"
+  },
+  {
+   "id": "t15-d007",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests NO és un dels usos principals de l'acer que recull el manual?",
+   "o": [
+    "Revoltons de forjat.",
+    "Complement del formigó armat.",
+    "Revestiments.",
+    "Impermeabilitzacions."
+   ],
+   "a": 0,
+   "e": "El manual atribueix a l'acer estructures, complement del formigó (armat), revestiments i impermeabilitzacions. Els revoltons i cassetons són complements ceràmics de forjats.",
+   "p": "14"
+  },
+  {
+   "id": "t15-d008",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons la classificació d'elements estructurals del manual, els murs de trava són:",
+   "o": [
+    "Elements no estructurals de divisió interior.",
+    "Fonaments superficials lineals.",
+    "Elements horitzontals d'estabilització.",
+    "Elements verticals."
+   ],
+   "a": 3,
+   "e": "El manual inclou els pilars, els murs de càrrega i els murs de trava entre els elements verticals, que sostenen i transmeten les càrregues verticals. Els elements horitzontals són bigues, forjats i sostres.",
+   "p": "16"
+  },
+  {
+   "id": "t15-d009",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Quina parella material del pilar – ús habitual és correcta segons el manual?",
+   "o": [
+    "Acer: equipaments o edificis antics renovats.",
+    "Fusta: naus industrials i edificis lleugers.",
+    "Formigó armat: el més comú.",
+    "Fusta: el més comú en l'edificació moderna."
+   ],
+   "a": 2,
+   "e": "El formigó armat és el material més comú dels pilars. L'acer s'utilitza en naus industrials i edificis lleugers, i la fusta en equipaments o edificis antics renovats. Els distractors intercanvien aquests usos.",
+   "p": "20"
+  },
+  {
+   "id": "t15-d010",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin risc específic presenten les pantalles estructurals de formigó armat?",
+   "o": [
+    "Col·lapse local si la ferralla perd adhesió o cobertura.",
+    "Degradació per corrosió de biguetes metàl·liques encastades.",
+    "Desenganxar-se del mur i donar falsa sensació de seguretat.",
+    "Despreniments de sostres per la dilatació del metall."
+   ],
+   "a": 0,
+   "e": "Les pantalles poden patir col·lapse local si la ferralla perd adhesió o cobertura, i les esquerdes hi poden indicar problemes de tracció o flexió. La corrosió de biguetes encastades és un risc dels murs de càrrega, el desenganxament és propi de les pilastres i la dilatació, dels forjats metàl·lics.",
+   "p": "19-21"
+  },
+  {
+   "id": "t15-d011",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, els forjats metàl·lics de bigues d'acer amb revoltons ceràmics són habituals en edificis:",
+   "o": [
+    "A partir dels anys 70.",
+    "Dels segles XIX i XX.",
+    "Construïts des dels anys 1990.",
+    "D'època medieval."
+   ],
+   "a": 1,
+   "e": "El manual situa els forjats de bigues d'acer amb revoltons ceràmics en edificis dels segles XIX i XX; els forjats de fusta són propis de l'edificació antiga. Els anys 70 corresponen a la difusió del sistema porticat de pilars i forjats.",
+   "p": "21"
+  },
+  {
+   "id": "t15-d012",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons el principi de jerarquia estructural, quin és l'ordre de transmissió de les càrregues?",
+   "o": [
+    "Jàsseres → bigues → pilars o murs → fonaments.",
+    "Bigues → pilars o murs → jàsseres → fonaments.",
+    "Bigues → jàsseres → fonaments → pilars o murs.",
+    "Bigues → jàsseres → pilars o murs → fonaments."
+   ],
+   "a": 3,
+   "e": "Les bigues recullen les càrregues de biguetes, planxes o cobertes; les jàsseres agrupen les de les bigues secundàries; els pilars o murs reben el pes de les jàsseres i el porten als fonaments, que el reparteixen al terreny.",
+   "p": "26"
+  },
+  {
+   "id": "t15-d013",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Sobre el sistema de pilars i forjats (porticat), quina afirmació és INCORRECTA segons el manual?",
+   "o": [
+    "És molt habitual a partir dels anys 70.",
+    "Permet espais més oberts i edificis més alts.",
+    "Les façanes hi actuen com a elements portants secundaris.",
+    "Una afectació a un pilar pot comprometre diversos nivells."
+   ],
+   "a": 2,
+   "e": "En el sistema porticat l'esquelet resistent el formen pilars i jàsseres, i els tancaments (façanes i envans) no tenen funció estructural. La resta d'afirmacions són literals del manual.",
+   "p": "28 i 31"
+  },
+  {
+   "id": "t15-d014",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "En els sistemes de grans llums, quin tipus de pòrtic s'empra en equipaments esportius o agraris i pot ser laminat?",
+   "o": [
+    "El pòrtic de fusta.",
+    "El pòrtic metàl·lic.",
+    "El pòrtic prefabricat de formigó.",
+    "El pòrtic mixt d'acer i formigó."
+   ],
+   "a": 0,
+   "e": "Els pòrtics de fusta s'usen en equipaments esportius o agraris i poden ser laminats, amb grans llums i poc pes. Els metàl·lics són habituals en naus industrials i els prefabricats de formigó són molt robustos però pesats. El manual no parla de pòrtics mixtos.",
+   "p": "29"
+  },
+  {
+   "id": "t15-d015",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, dins dels elements no estructurals, els falsos sostres es classifiquen com a:",
+   "o": [
+    "Tancaments.",
+    "Divisions interiors.",
+    "Elements auxiliars d'acabat.",
+    "Elements horitzontals."
+   ],
+   "a": 1,
+   "e": "El manual inclou els envans i els falsos sostres entre les divisions interiors. Els tancaments són façanes, cobertes, soleres i parets exteriors, i els elements auxiliars són revestiments, acabats, aïllaments i impermeabilitzacions.",
+   "p": "24-25"
   }
  ]
 }

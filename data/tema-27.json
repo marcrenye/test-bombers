@@ -2882,6 +2882,310 @@
    "a": 3,
    "e": "En el panell taronja, el número de la part superior és el codi de perill (aquí: 2 gas, 3 inflamable, 6 tòxic) i el de la part inferior és el número ONU, que identifica la substància.",
    "p": "12"
+  },
+  {
+   "id": "t27-d001",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual d'intervenció bàsica en riscos NRBQ (amb correccions), en quina zona s'ubiquen els comandaments intermedis i els equips de relleu?",
+   "o": [
+    "A la zona freda, juntament amb el Centre de Comandament Avançat.",
+    "A la zona tèbia, dins les àrees de preparació logística.",
+    "A la zona calenta, a tocar del punt de descontaminació.",
+    "Al límit entre la zona calenta i la tèbia, a l'ABD."
+   ],
+   "a": 1,
+   "e": "La zona tèbia acull les àrees de preparació logística (muntatge d'equips, recanvi d'EPI, comandaments intermedis, equips de relleu). A la freda hi ha el CCA, la coordinació amb altres cossos i és l'única amb personal no operatiu o en reserva; l'ABD, segons la correcció, és a la zona calenta com a pas de sortida a la tèbia.",
+   "p": "28-29 (guia de correccions)"
+  },
+  {
+   "id": "t27-d002",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "En la metodologia inversa (Diana – Flux – Font), quina d'aquestes accions correspon a «contenir o alterar el flux» i no a «actuar sobre la font»?",
+   "o": [
+    "El tancament de vàlvules.",
+    "L'encapsulament de la font.",
+    "La ventilació forçada.",
+    "El transvasament del producte."
+   ],
+   "a": 2,
+   "e": "Per contenir o alterar el flux el manual cita l'abatiment de núvols, les barreres de contenció, la ventilació forçada i el tall de canals de propagació. L'embridament, el taponament, el tancament de vàlvules, el transvasament, l'encapsulament i la retirada segura són accions sobre la font.",
+   "p": "18"
+  },
+  {
+   "id": "t27-d003",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes accions NO s'inclou, segons el manual, en la fase de «protegir les dianes»?",
+   "o": [
+    "El confinament de la població.",
+    "L'avís a la població.",
+    "L'ús d'EPI adequats.",
+    "L'abatiment del núvol tòxic."
+   ],
+   "a": 3,
+   "e": "Protegir les dianes pot incloure confinament, evacuació, avís a la població, ús d'EPI adequats i creació de zones segures. L'abatiment de núvols és una acció típica per contenir o alterar el flux (l'exemple és ruixar amb aigua polvoritzada el núvol d'amoníac).",
+   "p": "17-18"
+  },
+  {
+   "id": "t27-d004",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de combinacions de números de perill del manual, quin número correspon a un sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables?",
+   "o": [
+    "423",
+    "X423",
+    "X323",
+    "44"
+   ],
+   "a": 1,
+   "e": "La taula indica X423: sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables. La X davant indica reacció violenta amb l'aigua, per això el 423 sol queda incomplet; el 323 és un líquid inflamable que reacciona amb l'aigua i el 44 un sòlid inflamable en estat fos a temperatura elevada.",
+   "p": "11-12"
+  },
+  {
+   "id": "t27-d005",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Quina relació hi ha entre el SGA i el CLP, segons el manual?",
+   "o": [
+    "El SGA és el reglament de la UE que integra els criteris de classificació del CLP de les Nacions Unides.",
+    "El CLP és el reglament de la UE que integra els criteris de classificació del SGA de les Nacions Unides.",
+    "El CLP és el sistema de les Nacions Unides i el SGA n'és el desenvolupament dins la Unió Europea.",
+    "El CLP és la norma europea que substitueix el SGA, que deixa d'aplicar-se a la Unió Europea."
+   ],
+   "a": 1,
+   "e": "El SGA (Sistema Globalment Harmonitzat) és de les Nacions Unides; el CLP (Classificació, Etiquetatge i Envasament) és el reglament europeu que integra els criteris del SGA a la legislació de la UE. No el substitueix sinó que l'incorpora; els altres distractors inverteixen l'àmbit de cada sistema.",
+   "p": "10"
+  },
+  {
+   "id": "t27-d006",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, les ruptures de dipòsits, les vàlvules defectuoses, les sobrepressions o els errors de manipulació són causes típiques de quina tipologia d'incident químic?",
+   "o": [
+    "Explosions.",
+    "Barreges o reaccions descontrolades.",
+    "Incendis químics.",
+    "Fuites o vessaments."
+   ],
+   "a": 3,
+   "e": "El manual atribueix aquestes causes a les fuites o vessaments. Les explosions tenen com a causes principals l'acumulació de gasos inflamables o la ruptura de contenidors a pressió per sobreescalfament o reaccions violentes; els incendis químics, la inflamació de líquids volàtils o dards de foc; i les barreges, la combinació de productes incompatibles.",
+   "p": "9"
+  },
+  {
+   "id": "t27-d007",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin d'aquests NO és un dels avantatges que aporta una identificació correcta de la substància en una emergència NRBQ?",
+   "o": [
+    "Determinar la perillositat real del producte.",
+    "Establir una zonificació i unes àrees de treball segures.",
+    "Determinar les responsabilitats de l'expedidor i del transportista.",
+    "Comunicar correctament la situació a altres serveis."
+   ],
+   "a": 2,
+   "e": "Una identificació correcta permet determinar la perillositat real, establir la zonificació, escollir els EPI, aplicar maniobres específiques i comunicar-se amb altres serveis. Les responsabilitats de l'expedidor i del transportista el manual les esmenta en els accidents de transport, però no com a finalitat de la identificació.",
+   "p": "10"
+  },
+  {
+   "id": "t27-d008",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, amb quin equip respiratori es poden utilitzar els vestits NRBQ estancs a gasos Tipus 1 ET dels equips d'emergència?",
+   "o": [
+    "Amb equips biampolla amb l'ERA dins el vestit, per compensar la limitació d'autonomia.",
+    "Amb una línia d'aire externa permanent, amb vàlvula de canvi a l'ERA si la pressió cau.",
+    "Amb equips autònoms d'una o dues ampolles, combinats amb una línia d'aire externa si es disposa de connexió.",
+    "Amb l'ERA a fora del vestit i una connexió específica entre l'ERA i el vestit per generar la pressió positiva."
+   ],
+   "a": 2,
+   "e": "Els vestits Tipus 1 ET (EN 943-2) es poden utilitzar amb equips autònoms d'una o dues ampolles, en combinació amb una línia d'aire externa si es disposa de connexió. Les altres opcions descriuen els vestits industrials de l'EN 943-1: el 1a (ERA dins, biampolla), el 1c (línia d'aire extern amb vàlvula automàtica) i el 1b (ERA a fora).",
+   "p": "34"
+  },
+  {
+   "id": "t27-d009",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula resum de maniobres, quina d'aquestes es classifica com a maniobra de contenció i no de mitigació?",
+   "o": [
+    "L'abatiment de núvol.",
+    "La supressió de vapors.",
+    "L'absorció.",
+    "La despressurització."
+   ],
+   "a": 3,
+   "e": "A la taula resum, despressuritzar és contenció (reduir la pressió interna obrint una vàlvula de forma controlada), igual que l'embridament, el taponament, el transvasament, la reducció de fuita i el tancament. L'abatiment de núvol, la supressió de vapors, la dilució, l'absorció i la ventilació són mitigació.",
+   "p": "27"
+  },
+  {
+   "id": "t27-d010",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Quin vestit encapsulat de la norma EN 943-1 incorpora un sistema de ventilació interior que millora el confort i permet jornades més llargues?",
+   "o": [
+    "Tipus 1a, totalment encapsulat amb l'ERA a dins.",
+    "Tipus 1b, no encapsulat amb l'ERA a fora.",
+    "Tipus 1c, encapsulat amb subministrament d'aire extern.",
+    "Tipus 1 ET, segons la norma EN 943-2."
+   ],
+   "a": 2,
+   "e": "El Tipus 1c porta una línia d'aire connectada a una font externa i incorpora ventilació interior, a canvi de limitar el moviment. El 1a té limitació d'autonomia i s'usa amb biampolla, el 1b permet canviar l'ERA sense treure's el vestit, i el 1 ET és el dels equips d'emergència (EN 943-2), no de l'EN 943-1.",
+   "p": "34"
+  },
+  {
+   "id": "t27-d011",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests NO és un dels tres principis generals de la descontaminació, segons el manual?",
+   "o": [
+    "No sortir mai de la zona calenta sense passar per descontaminació.",
+    "No permetre la sortida d'equips, materials o persones contaminades sense control.",
+    "Registrar i controlar el material contaminat i la generació de residus.",
+    "Descontaminar sempre les víctimes abans que els intervinents."
+   ],
+   "a": 3,
+   "e": "Els tres principis generals són: no sortir mai de la zona calenta sense descontaminació, no permetre la sortida d'equips, materials o persones contaminades sense control i registrar i controlar el material contaminat i els residus. El manual no estableix cap ordre de prioritat entre víctimes i intervinents.",
+   "p": "30"
+  },
+  {
+   "id": "t27-d012",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre de les fases del procediment general de descontaminació descrit al manual?",
+   "o": [
+    "Avaluació inicial, desvestit controlat, rentat i neutralització, descontaminació d'equips, gestió de residus, verificació final.",
+    "Avaluació inicial, rentat i neutralització, desvestit controlat, descontaminació d'equips, verificació final, gestió de residus.",
+    "Desvestit controlat, avaluació inicial, rentat i neutralització, descontaminació d'equips, gestió de residus, verificació final.",
+    "Avaluació inicial, desvestit controlat, descontaminació d'equips, rentat i neutralització, verificació final, gestió de residus."
+   ],
+   "a": 0,
+   "e": "El procediment habitual és: avaluació inicial, desvestit controlat, rentat i neutralització, descontaminació d'equips i materials, gestió de residus i verificació final amb sistemes de detecció. Els distractors avancen el rentat abans del desvestit o situen la verificació abans de la gestió de residus.",
+   "p": "30-31"
+  },
+  {
+   "id": "t27-d013",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "En l'avaluació inicial del procediment de descontaminació, quins nivells de contaminació es determinen segons el manual?",
+   "o": [
+    "Baix, mitjà i alt.",
+    "Lleu, moderat i greu.",
+    "Lleu, greu i molt greu.",
+    "Nivell 1, nivell 2 i nivell 3."
+   ],
+   "a": 1,
+   "e": "L'avaluació inicial inclou identificar el tipus de contaminant, determinar el nivell de contaminació (lleu, moderat, greu) i seleccionar el tipus de descontaminació (seca, amb aigua, química). Les altres escales són plausibles però no són les del manual.",
+   "p": "30"
+  },
+  {
+   "id": "t27-d014",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests NO és un dels criteris que cal tenir en compte per dissenyar les zones en una emergència NRBQ?",
+   "o": [
+    "La capacitat de detecció per valorar la presència del risc.",
+    "Les condicions ambientals (vent, pendents, sistemes de drenatge).",
+    "El nombre de dotacions disponibles a l'escenari.",
+    "La tipologia d'espai (urbà, confinat, industrial, sanitari)."
+   ],
+   "a": 2,
+   "e": "Els criteris de zonatge són la naturalesa del risc, la capacitat de detecció, les condicions ambientals, la tipologia d'espai i la morfologia del focus. Els recursos disponibles no hi figuren: el zonatge depèn del risc i de l'entorn, no de les dotacions.",
+   "p": "29"
+  },
+  {
+   "id": "t27-d015",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, com ha d'estar senyalitzada l'Àrea Bàsica de Descontaminació (ABD)?",
+   "o": [
+    "Normalment amb cons i cinta, almenys marcant el límit entre les zones tèbia i freda.",
+    "Normalment amb cons i cinta, almenys marcant el límit entre les zones calenta i tèbia.",
+    "Amb cartelleria al CCA, almenys marcant el límit entre les zones calenta i freda.",
+    "Amb balises lluminoses, almenys marcant el perímetre exterior de l'AGO."
+   ],
+   "a": 1,
+   "e": "L'ABD és la porta de sortida de la zona calenta cap a la tèbia; està senyalitzada normalment amb cons i cinta, almenys marcant el límit entre calenta i tèbia, i just davant s'hi fa el CACE. La trampa és situar-la entre la tèbia i la freda.",
+   "p": "32"
+  },
+  {
+   "id": "t27-d016",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "Segons el procediment general de descontaminació, què s'ha de fer amb els materials reutilitzables que han estat dins la zona calenta?",
+   "o": [
+    "Encapsular-los i lliurar-los directament a un gestor autoritzat, sense descontaminar-los.",
+    "Descontaminar-los a la zona freda, un cop feta la verificació final.",
+    "Descontaminar-los o, si cal, aïllar-los i destruir-los.",
+    "Deixar-los a la zona calenta fins que acabi la intervenció."
+   ],
+   "a": 2,
+   "e": "El manual diu que tots els materials reutilitzables que han estat a la zona calenta s'han de descontaminar o, si cal, aïllar i destruir, i que també cal descontaminar vehicles (especialment les rodes), eines i comunicacions. Res contaminat pot passar a la zona freda sense descontaminació, i l'encapsulament no elimina el contaminant.",
+   "p": "30"
+  },
+  {
+   "id": "t27-d017",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "En la metodologia Font – Flux – Diana, el manual posa «una persona infectada en una zona pública» com a exemple de:",
+   "o": [
+    "Font.",
+    "Flux.",
+    "Diana.",
+    "Efecte dòmino."
+   ],
+   "a": 0,
+   "e": "Entre els exemples de font (origen del problema) el manual cita un contenidor trencat amb àcid sulfúric, una fuita de clor en una piscina, una font radioactiva desprotegida i una persona infectada en una zona pública. La trampa és pensar que una persona sempre és diana; el flux biològic seria la transmissió per contacte o aerosols.",
+   "p": "16"
+  },
+  {
+   "id": "t27-d018",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "En l'exemple del manual d'un vessament petit de lleixiu concentrat, quina seqüència d'actuació es descriu?",
+   "o": [
+    "Absorbir primer amb sepiolita i després diluir amb aigua el residu absorbit.",
+    "Neutralitzar amb un àcid i després diluir amb aigua abundant abans de recollir-lo.",
+    "Aplicar aigua abundant per reduir-ne la concentració i després recollir-lo amb absorbent.",
+    "Cobrir amb escuma per suprimir vapors i després recollir-lo amb material absorbent."
+   ],
+   "a": 2,
+   "e": "A l'exemple de dilució s'aplica aigua abundant per reduir la concentració i l'acció oxidant del lleixiu i després es recull amb material absorbent. Neutralitzar un hipoclorit amb un àcid seria perillós, i la supressió de vapors és una altra maniobra.",
+   "p": "24"
+  },
+  {
+   "id": "t27-d019",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "q": "En la gestió de residus de la descontaminació, segons quin sistema es classifiquen els materials contaminats abans de traslladar-los a punts de gestió autoritzats?",
+   "o": [
+    "Segons el Codi Europeu de Residus.",
+    "Segons les classes de perill de l'ADR.",
+    "Segons els pictogrames del reglament CLP.",
+    "Segons el catàleg de l'Agència Catalana de Residus."
+   ],
+   "a": 0,
+   "e": "Els materials contaminats es recullen en contenidors específics i identificats, es classifiquen segons el Codi Europeu de Residus i es traslladen per transportistes autoritzats. El manual destaca la importància de l'Agència Catalana de Residus, però no diu que la classificació sigui segons un catàleg propi.",
+   "p": "31"
   }
  ]
 }

@@ -2882,6 +2882,294 @@
    "a": 3,
    "e": "La capacitat portant (R) s'aplica als elements de sosteniment de l'edifici, com pilars, jàsseres, bigues i encavallades. Una encavallada no compartimenta, de manera que no li cal integritat (E) ni aïllament (I): és R 30.",
    "p": "12"
+  },
+  {
+   "id": "t23-d001",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Segons els criteris del MAN.SP.000, en quin d'aquests casos és exigible la columna seca?",
+   "o": [
+    "Edifici d'ús hospitalari amb una alçada d'evacuació de 15 m",
+    "Edifici d'ús administratiu amb una alçada d'evacuació de 24 m",
+    "Establiment industrial amb una alçada d'evacuació de 15 m",
+    "Aparcament amb 3 plantes sota rasant"
+   ],
+   "a": 2,
+   "e": "Els establiments industrials necessiten columna seca amb una alçada d'evacuació de 15 m «o superior», de manera que amb 15 m exactes ja és exigible. En canvi, l'hospital l'ha de superar (més de 15 m), l'administratiu ha de superar els 24 m i l'aparcament ha de tenir més de 3 plantes sota rasant: tots tres casos es queden just al límit sense arribar-hi.",
+   "p": "22"
+  },
+  {
+   "id": "t23-d002",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina combinació de pressions mínimes de sortida és correcta segons el MAN.SP.000?",
+   "o": [
+    "Hidrants per a l'omplerta de camions: més de 100 kPa per boca; hidrants propis d'impulsió directa: 500 kPa",
+    "Hidrants per a l'omplerta de camions: 500 kPa per boca; hidrants propis d'impulsió directa: més de 100 kPa",
+    "Hidrants per a l'omplerta de camions: més de 100 kPa per boca; hidrants propis d'impulsió directa: 800-1.200 kPa",
+    "Hidrants per a l'omplerta de camions: més de 200 kPa per boca; hidrants propis d'impulsió directa: 500 kPa"
+   ],
+   "a": 0,
+   "e": "Els hidrants per omplir camions han de donar més de 100 kPa (1 bar) per boca, i els d'impulsió directa dels establiments industrials, 500 kPa (uns 5 bar) mentre descarreguen el cabal mínim. Els 8-12 bar són la pressió a la qual el manual avisa que es pot malmetre la bomba, no un requisit.",
+   "p": "20-21"
+  },
+  {
+   "id": "t23-d003",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Com s'interpreta la classificació de reacció al foc C-s3,d2?",
+   "o": [
+    "Combustible amb contribució mitjana al foc, emissió de fum elevada i sense caiguda de gotes durant més de 10 s",
+    "Combustible amb contribució limitada al foc, emissió de fum baixa i caiguda de gotes no classificada",
+    "Combustible amb contribució limitada al foc, emissió de fum elevada i caiguda de gotes no classificada",
+    "Combustible amb contribució molt limitada al foc, emissió de fum elevada i sense caiguda de gotes en 600 s"
+   ],
+   "a": 2,
+   "e": "La C és combustible amb contribució limitada (la B és molt limitada i la D mitjana); s3 vol dir velocitat i quantitat d'emissió de fum elevades (s1 és baixa), i d2 vol dir no classificat (ni d0 ni d1). Els 10 s corresponen a d1 i els 600 s a d0.",
+   "p": "11"
+  },
+  {
+   "id": "t23-d004",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les associacions següents entre element constructiu i resistència al foc exigida és INCORRECTA?",
+   "o": [
+    "Parets no portants entre sectors d'incendi: EI-t",
+    "Portes de pas entre sectors d'incendi: EI2-t-C5",
+    "Portes d'ascensor que comuniquen sectors diferents: E-t",
+    "Forjats entre sectors d'incendi: EI-t"
+   ],
+   "a": 3,
+   "e": "Els forjats i les parets portants entre sectors han de garantir capacitat portant, integritat i aïllament (REI-t), no només EI-t. La resta d'associacions són correctes: EI-t per a parets no portants, EI2-t-C5 per a portes de pas i E-t per a portes d'ascensor.",
+   "p": "12"
+  },
+  {
+   "id": "t23-d005",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina és la seqüència correcta de posada en marxa d'un sistema de bombeig d'abastament d'aigua contra incendis?",
+   "o": [
+    "Baixa la pressió per sota de la mínima de manteniment, el sistema rep una demanda superior a la capacitat de la jockey i s'ordena l'arrencada de la bomba principal",
+    "El sistema rep una demanda superior a la capacitat de la jockey, baixa la pressió per sota de la mínima de manteniment i s'ordena l'arrencada de la bomba principal",
+    "El sistema rep una demanda superior a la capacitat de la jockey, s'ordena l'arrencada de la bomba principal i baixa la pressió per sota de la mínima de manteniment",
+    "S'ordena l'arrencada de la bomba jockey, baixa la pressió per sota de la mínima de manteniment i el sistema rep una demanda superior a la capacitat de la principal"
+   ],
+   "a": 1,
+   "e": "L'ordre és: 1) demanda superior a la capacitat de la bomba jockey, 2) baixada de pressió per sota de la mínima de manteniment, 3) arrencada de la bomba principal (i, si escau, de la segona). L'aturada de la principal és sempre manual. Els distractors canvien l'ordre dels mateixos passos.",
+   "p": "24"
+  },
+  {
+   "id": "t23-d006",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre la columna seca és INCORRECTA segons el MAN.SP.000?",
+   "o": [
+    "Hi ha d'haver una vàlvula de seccionament cada 4 plantes, per sobre de la sortida corresponent",
+    "Les columnes seques descendents tenen sortida a totes les plantes",
+    "Abans de posar-la en servei es fa una prova d'estanqueïtat i resistència mecànica durant 2 hores",
+    "Als establiments industrials del RSCIEI, les sortides són a les plantes parells fins a la vuitena"
+   ],
+   "a": 3,
+   "e": "En els establiments industrials subjectes al RSCIEI vigent, les columnes seques han de tenir boques de sortida a totes les plantes. La regla de les plantes parells fins a la vuitena és la del RIPCI per a les columnes ascendents en general, i aquí s'aplica a un àmbit que no li correspon.",
+   "p": "22"
+  },
+  {
+   "id": "t23-d007",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "D'acord amb els criteris del Catàleg d'elements de risc (CER), quin d'aquests elements NO s'hi inclouria?",
+   "o": [
+    "Un túnel de carretera de 300 m de longitud",
+    "Un establiment residencial públic amb 25 places",
+    "Un edifici amb una alçada d'evacuació de 50 m",
+    "Un càmping amb dificultats d'intervenció situat a 400 m de terreny forestal"
+   ],
+   "a": 0,
+   "e": "Els túnels de carretera i ferroviaris s'inclouen a partir de 400 m de longitud, i 300 m no hi arriba. La resta compleixen els criteris: residencial públic amb més de 20 places, EGA 50 (alçada d'evacuació igual o superior a 50 m) i càmpings a menys de 500 m de terreny forestal amb dificultats d'intervenció.",
+   "p": "28-29"
+  },
+  {
+   "id": "t23-d008",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "En el cicle de la FOER, quina fase va immediatament abans de la distribució?",
+   "o": [
+    "L'elaboració i introducció de dades",
+    "La validació",
+    "La visita a l'establiment",
+    "El manteniment"
+   ],
+   "a": 1,
+   "e": "Les sis fases són: preparació de la visita, visita, elaboració i introducció de dades al SIG, validació, distribució i manteniment. La validació la fa un responsable de la Regió d'Emergències precisament abans que la fitxa es distribueixi.",
+   "p": "30"
+  },
+  {
+   "id": "t23-d009",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests camps de la informació escrita de la caràtula de la FOER NO forma part del bloc «Dades CI»?",
+   "o": [
+    "Tipus d'estructura",
+    "Nombre de plantes soterrani",
+    "Veïnatge i sectorització",
+    "Superfície"
+   ],
+   "a": 3,
+   "e": "El bloc Dades CI inclou el tipus d'estructura, el nombre de plantes soterrani i pis i el veïnatge i la sectorització. La superfície, encara que sembli una dada constructiva, és del bloc Dades generals, juntament amb l'activitat, la persona de contacte, l'adreça i l'ocupació.",
+   "p": "32"
+  },
+  {
+   "id": "t23-d010",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les associacions següents entre combustible i classe de foc és INCORRECTA segons el MAN.SP.000?",
+   "o": [
+    "Acetilè: classe C",
+    "Olis i greixos en aparells de cuina: classe F",
+    "Magnesi reduït a llimadures fines: classe D",
+    "Incendi en què intervé liti metàl·lic: classe L"
+   ],
+   "a": 3,
+   "e": "Els incendis en què intervé liti metàl·lic es continuen classificant com a classe D. La classe L, incorporada a la ISO, correspon a les bateries d'ió liti que no contenen liti metàl·lic, i no figura a la UNE-EN 2.",
+   "p": "36-37"
+  },
+  {
+   "id": "t23-d011",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina associació entre reglament i reial decret aprovatori és correcta segons el MAN.SP.000?",
+   "o": [
+    "RSCIEI vigent: RD 2267/2004",
+    "RIPCI: RD 513/2017",
+    "CTE: RD 842/2013",
+    "Reglament d'explosius: RD 164/2025"
+   ],
+   "a": 1,
+   "e": "El RIPCI s'aprova pel RD 513/2017. El RSCIEI vigent és el RD 164/2025, que substitueix el RD 2267/2004; el CTE és el RD 314/2006; el RD 842/2013 regula la classificació de reacció i resistència al foc, i el Reglament d'explosius és el RD 130/2017.",
+   "p": "2, 6, 13, 28"
+  },
+  {
+   "id": "t23-d012",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quin dels elements següents NO és un dels elements bàsics d'un sistema d'extinció automàtica segons el MAN.SP.000?",
+   "o": [
+    "Les línies de distribució",
+    "Els difusors o broquets de descàrrega",
+    "La bomba jockey de manteniment de pressió",
+    "Els equips de control"
+   ],
+   "a": 2,
+   "e": "Els elements bàsics d'un sistema d'extinció automàtica són l'emmagatzematge de l'agent, el dispositiu d'activació, les línies de distribució, els difusors o broquets de descàrrega i els equips de control. La bomba jockey forma part del sistema d'abastament d'aigua contra incendis (manté la pressió de la instal·lació), no dels elements bàsics del sistema d'extinció automàtica.",
+   "p": "22, 25-26"
+  },
+  {
+   "id": "t23-d013",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.SP.000, en quin cas s'inclouen les escoles bressol al Catàleg d'elements de risc (CER)?",
+   "o": [
+    "Sempre, com a establiments amb condicions especials d'evacuació",
+    "Quan tenen més de 20 places",
+    "Quan presenten dificultats d'intervenció especials o estan situades en un emplaçament de risc",
+    "Quan estan situades a menys de 500 m de terreny forestal"
+   ],
+   "a": 2,
+   "e": "Dins els establiments amb condicions especials d'evacuació, les escoles bressol s'inclouen al CER si presenten dificultats d'intervenció especials o estan situades en un emplaçament de risc. Les 20 places són el llindar dels establiments residencials públics i els 500 m de terreny forestal, el dels càmpings.",
+   "p": "28"
+  },
+  {
+   "id": "t23-d014",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quina part del RSCIEI regula, segons el MAN.SP.000, les condicions d'intervenció i l'accessibilitat des de l'exterior als establiments industrials?",
+   "o": [
+    "La secció 4 de l'annex II",
+    "La secció 5 de l'annex II",
+    "La secció 4 de l'annex I",
+    "L'annex III"
+   ],
+   "a": 0,
+   "e": "Les condicions d'accessibilitat des de l'exterior les regulen la secció SI 5 del DB SI del CTE i, per als establiments industrials, la secció 4 de l'annex II del RSCIEI. La trampa és confondre el número de la secció del CTE (5) amb el del RSCIEI (4).",
+   "p": "7"
+  },
+  {
+   "id": "t23-d015",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Segons els criteris del Catàleg d'elements de risc (CER), quin d'aquests establiments s'hi inclou sense que el manual exigeixi que presenti dificultats d'intervenció?",
+   "o": [
+    "Les estacions de ferrocarril i metro situades sota rasant",
+    "Els establiments d'ús aparcament de vehicles",
+    "Els establiments d'activitats recreatives",
+    "Els establiments d'ús docent"
+   ],
+   "a": 3,
+   "e": "El manual inclou al CER els establiments d'ús docent sense cap condició addicional. En canvi, les estacions de ferrocarril i metro (a més de ser sota rasant), els aparcaments i les activitats recreatives només hi entren si presenten dificultats d'intervenció.",
+   "p": "29"
+  },
+  {
+   "id": "t23-d016",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.SP.000, de què depenen els diferents tipus de ruixadors automàtics?",
+   "o": [
+    "Del tipus de fusible, del muntatge i del cabal i la pressió de funcionament del sistema",
+    "Del tipus de fusible, del diàmetre de la connexió i de la temperatura ambient del recinte",
+    "Del tipus de canonada (mullada o seca), del muntatge i de l'alçada del sostre",
+    "Del tipus d'agent extintor, del muntatge i del sistema de detecció associat"
+   ],
+   "a": 0,
+   "e": "El manual diferencia els ruixadors pel tipus de fusible (ampolla o termofusible), pel muntatge (paret, sostre muntant o sostre penjant) i pel cabal i la pressió de funcionament. El tipus de canonada (mullada, seca o d'acció prèvia) classifica els sistemes de ruixadors, no els ruixadors en si.",
+   "p": "26"
+  },
+  {
+   "id": "t23-d017",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.SP.000, el dimensionat dels espais de maniobra davant les façanes accessibles està concebut especialment per permetre l'emplaçament de:",
+   "o": [
+    "Les autobombes urbanes pesants",
+    "Les autoescales",
+    "Els vehicles de comandament i control",
+    "Els vehicles de subministrament d'aigua"
+   ],
+   "a": 1,
+   "e": "El manual especifica que el dimensionat dels espais de maniobra està concebut especialment per a l'emplaçament de les autoescales. Per això també esmenta obstacles com el cablejat o l'arbrat, que dificulten el desplegament de l'autoescala un cop emplaçada.",
+   "p": "8"
+  },
+  {
+   "id": "t23-d018",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "q": "Quin dels elements següents NO forma part d'un sistema de ventilació natural de fums d'incendi segons el MAN.SP.000?",
+   "o": [
+    "Ventiladors d'extracció i conductes d'aportació",
+    "Barreres de fums per crear dipòsits de fums en alçada",
+    "Obertures d'aportació d'aire a la part baixa",
+    "Un sistema de control de les obertures lligat a la detecció automàtica"
+   ],
+   "a": 0,
+   "e": "La ventilació natural funciona per forces de flotació i es compon de barreres de fums, obertures en coberta, obertures d'aportació a la part baixa i un control de les obertures lligat a la detecció. Els ventiladors i els conductes són propis de la ventilació forçada.",
+   "p": "18"
   }
  ]
 }

@@ -3575,6 +3575,326 @@
    "a": 1,
    "e": "L'spalling és el despreniment de la capa superficial del formigó per l'evaporació de l'aigua interna, que genera tensions; deixa al descobert el ferro intern, que perd resistència de manera accelerada.",
    "p": "22"
+  },
+  {
+   "id": "t08-d001",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina afirmació sobre la combustió incompleta és CORRECTA?",
+   "o": [
+    "Allibera menys energia que la completa i genera només CO i sutge, sense CO2 ni vapor d'aigua.",
+    "Allibera més energia que la completa, perquè el CO que genera continua cremant dins la flama.",
+    "Allibera menys energia que la completa i genera CO i sutge, a més de CO2 i aigua en menor proporció.",
+    "Allibera la mateixa energia que la completa, però en forma de flama taronja amb molt fum negre."
+   ],
+   "a": 2,
+   "e": "El manual diu que la combustió incompleta genera CO, sutge i també CO2 i aigua en menor proporció, i que allibera menys energia que la completa. La trampa és afirmar que no hi ha gens de CO2 ni aigua, o que l'energia alliberada és igual o superior.",
+   "p": "7"
+  },
+  {
+   "id": "t08-d002",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la classificació de les combustions per la velocitat de propagació del manual, la combustió ràpida es caracteritza per:",
+   "o": [
+    "L'absència de flama visible i un despreniment de calor molt gradual.",
+    "Un augment brusc de temperatura, volum i pressió, amb flama intensa.",
+    "La presència de flama, amb un front de reacció a més d'1 m/s però inferior a la velocitat del so.",
+    "La presència de flama, calor i llum intenses, amb una propagació a velocitat moderada."
+   ],
+   "a": 3,
+   "e": "La combustió ràpida és el que coneixem com a foc: flama, calor i llum intenses i propagació a velocitat moderada. El front a més d'1 m/s però subsònic defineix la deflagració, l'absència de flama amb calor gradual és la combustió lenta, i l'augment brusc de temperatura, volum i pressió és propi de l'explosió.",
+   "p": "6"
+  },
+  {
+   "id": "t08-d003",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de risc d'incendi del manual, quina d'aquestes afirmacions és CORRECTA?",
+   "o": [
+    "L'aiguarràs té un punt d'inflamació superior al del gasoil.",
+    "L'alcohol etílic té un punt d'autoinflamació inferior al de la gasolina.",
+    "L'acetona té un punt d'inflamació inferior al de l'alcohol etílic, però un punt d'autoinflamació superior.",
+    "La fusta de pi té un punt d'autoinflamació superior al del polietilè."
+   ],
+   "a": 2,
+   "e": "L'acetona s'inflama a -19 °C (l'alcohol etílic a 12 °C) però no s'autoinflama fins als 465 °C (l'alcohol a 370 °C). L'aiguarràs (35 °C) té un punt d'inflamació inferior al del gasoil (60 °C), la fusta de pi s'autoinflama a 280 °C i el polietilè a 350 °C, i la gasolina s'autoinflama a ≈220 °C, molt per sota de l'alcohol. La trampa és suposar que un punt d'inflamació baix implica també un punt d'autoinflamació baix.",
+   "p": "11"
+  },
+  {
+   "id": "t08-d004",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de risc d'incendi del manual, quina substància té el mateix punt d'autoinflamació que l'acetilè (350 °C)?",
+   "o": [
+    "El butà.",
+    "El polietilè.",
+    "L'alcohol etílic.",
+    "La fusta de pi."
+   ],
+   "a": 1,
+   "e": "El polietilè té un punt d'autoinflamació de 350 °C, igual que l'acetilè. El butà (360 °C) i l'alcohol etílic (370 °C) hi són molt a prop, i la fusta de pi s'autoinflama a 280 °C.",
+   "p": "11"
+  },
+  {
+   "id": "t08-d005",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la classificació bàsica de reacció al foc dels materials que recull el manual, l'alcohol i l'acetona són materials:",
+   "o": [
+    "Molt inflamables.",
+    "Inflamables.",
+    "Combustibles.",
+    "Molt inflamables, igual que la gasolina."
+   ],
+   "a": 1,
+   "e": "El manual posa l'alcohol i l'acetona com a exemples de materials inflamables, que s'encenen amb facilitat fins i tot a temperatura ambient. La gasolina, el gas natural, el cel·luloide o el porexpan són els exemples de materials molt inflamables, i els combustibles (fusta, cartró, gasoil) necessiten una aportació d'energia considerable.",
+   "p": "10"
+  },
+  {
+   "id": "t08-d006",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula del manual, quin és el rang d'inflamabilitat del propà?",
+   "o": [
+    "6,6%.",
+    "7,4%.",
+    "9,5%.",
+    "10%."
+   ],
+   "a": 1,
+   "e": "El propà té LII 2,1% i LSI 9,5%, és a dir, un rang de 7,4%. El 6,6% és el rang del butà, el 10% el del metà i el 9,5% és l'LSI del propà, no el rang.",
+   "p": "12"
+  },
+  {
+   "id": "t08-d007",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de rangs d'inflamabilitat del manual, quins són els límits del monòxid de carboni?",
+   "o": [
+    "LII 4% i LSI 75%.",
+    "LII 12,5% i LSI 75%.",
+    "LII 12,5% i LSI 74%.",
+    "LII 5% i LSI 74%."
+   ],
+   "a": 2,
+   "e": "El CO té LII 12,5% i LSI 74% (rang 61,5%). Els valors 4% i 75% són els de l'hidrogen i el 5% és l'LII del metà; els distractors barregen les dues files de la taula.",
+   "p": "12"
+  },
+  {
+   "id": "t08-d008",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, com es comporta un gas o vapor amb una densitat relativa a l'aire aproximadament igual a 1, i quin exemple en dona?",
+   "o": [
+    "Es barreja fàcilment amb l'aire i s'estén per tot l'espai; exemple: el monòxid de carboni.",
+    "Queda estratificat a mitja alçada del recinte sense barrejar-se; exemple: el monòxid de carboni.",
+    "Es barreja fàcilment amb l'aire i s'estén per tot l'espai; exemple: el metà.",
+    "Tendeix a acumular-se a les zones baixes però més lentament; exemple: el propà."
+   ],
+   "a": 0,
+   "e": "Els vapors de densitat ≈ 1 es barregen per difusió i convecció i poden formar una barreja inflamable estesa per tot l'espai; l'exemple és el CO (≈ 0,97). El metà (≈ 0,55) és més lleuger i puja als sostres, i el propà (≈ 1,55) és més pesant i forma «llacs» a prop del terra.",
+   "p": "13"
+  },
+  {
+   "id": "t08-d009",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de poder calorífic inferior del manual, quina ordenació de MÉS a MENYS PCI és correcta?",
+   "o": [
+    "Propà, metà, butà, gasolina.",
+    "Metà, butà, propà, gasolina.",
+    "Metà, propà, gasolina, butà.",
+    "Metà, propà, butà, gasolina."
+   ],
+   "a": 3,
+   "e": "Els valors són: metà 50 MJ/kg, propà 46,3, butà 45,7 i gasolina 44. Els distractors intercanvien posicions de valors molt propers (propà i butà, butà i gasolina).",
+   "p": "14"
+  },
+  {
+   "id": "t08-d010",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons la classificació de fonts d'ignició del manual, el fregament de corretges en maquinària i els frens sobreescalfats són fonts:",
+   "o": [
+    "Tèrmiques, del grup de les superfícies calentes.",
+    "Mecàniques, del grup de la fricció i el fregament.",
+    "Mecàniques, del grup de les guspires per impacte.",
+    "Químiques, per reacció exotèrmica dels materials."
+   ],
+   "a": 1,
+   "e": "El manual posa aquests casos com a exemples de fricció i fregament, dins de les fonts mecàniques. Les superfícies calentes (estufes, maquinària amb parts sobreescalfades) són fonts tèrmiques, i les guspires per impacte són l'altre grup de fonts mecàniques (esmoladores, rodes de tren).",
+   "p": "15"
+  },
+  {
+   "id": "t08-d011",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en comparació amb els halons, els seus substituts (HFCs, FK-5-1-12...):",
+   "o": [
+    "Tenen una eficàcia extintora lleugerament inferior i a vegades requereixen concentracions més altes.",
+    "Tenen una eficàcia extintora superior i requereixen concentracions més baixes.",
+    "Tenen la mateixa eficàcia, però provoquen un xoc tèrmic significatiu.",
+    "Tenen una eficàcia lleugerament inferior i no són segurs per a les persones a les concentracions d'extinció."
+   ],
+   "a": 0,
+   "e": "Els substituts dels halons són molt eficaços, similars als halons, però generalment amb una eficàcia lleugerament inferior, i a vegades cal una concentració més alta. A més, no provoquen xoc tèrmic significatiu i són segurs per a les persones a les concentracions d'extinció.",
+   "p": "35"
+  },
+  {
+   "id": "t08-d012",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina d'aquestes és una limitació comuna dels agents extintors gasosos?",
+   "o": [
+    "No són eficaços en focs de classe A amb brases profundes, perquè no penetren en el material.",
+    "Són poc eficaços en focs de gasos (classe C), perquè es barregen amb el gas combustible.",
+    "No es poden aplicar amb extintors portàtils, només amb sistemes fixos.",
+    "Deixen un residu lleuger que cal netejar després de la descàrrega."
+   ],
+   "a": 0,
+   "e": "El manual diu que els agents gasosos no són eficaços en sòlids amb brases profundes perquè no hi penetren. En canvi, són molt eficaços en focs de classe B i C, també es fan servir en extintors portàtils (sobretot el CO₂) i no deixen cap residu.",
+   "p": "33"
+  },
+  {
+   "id": "t08-d013",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les afirmacions següents sobre la conducció és INCORRECTA segons el manual?",
+   "o": [
+    "És el principal mecanisme de transmissió de calor en els sòlids.",
+    "Es produeix sense un desplaçament significatiu de la matèria.",
+    "La fusta i l'aire es consideren bons aïllants tèrmics.",
+    "És el mecanisme de transmissió més important en els incendis."
+   ],
+   "a": 3,
+   "e": "El manual diu expressament que la conducció no és el mecanisme de transmissió més important en els incendis; la convecció i la radiació hi tenen més pes. Les altres tres afirmacions sí que apareixen al manual.",
+   "p": "19"
+  },
+  {
+   "id": "t08-d014",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin és l'ordre correcte dels passos del cicle de propagació del foc a nous combustibles?",
+   "o": [
+    "Transmissió de calor, augment de la temperatura, emissió de gasos combustibles i ignició dels gasos.",
+    "Augment de la temperatura, transmissió de calor, emissió de gasos combustibles i ignició dels gasos.",
+    "Transmissió de calor, emissió de gasos combustibles, augment de la temperatura i ignició dels gasos.",
+    "Transmissió de calor, augment de la temperatura, ignició dels gasos i emissió de gasos combustibles."
+   ],
+   "a": 0,
+   "e": "Els quatre passos seqüencials són: 1) transmissió de calor, 2) augment de la temperatura del combustible, 3) emissió de gasos per piròlisi o evaporació i 4) ignició d'aquests gasos. Els distractors alteren l'ordre de dos passos.",
+   "p": "20"
+  },
+  {
+   "id": "t08-d015",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, una escuma indicada per omplir volums mitjans i per a focs amb vessaments és d'expansió:",
+   "o": [
+    "Baixa, fins a 20:1.",
+    "Mitjana, de 20:1 a 200:1.",
+    "Alta, de més de 200:1.",
+    "Mitjana, de 200:1 a 1.000:1."
+   ],
+   "a": 1,
+   "e": "La mitjana expansió (20:1 a 200:1) s'utilitza per omplir volums mitjans i en focs amb vessaments. La baixa expansió destaca per la projecció i l'adherència, i l'alta (més de 200:1), per omplir grans espais tancats. L'interval 200:1-1.000:1 no és el de la mitjana expansió.",
+   "p": "31"
+  },
+  {
+   "id": "t08-d016",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin d'aquests escumògens NO està afectat per la prohibició de compostos fluorats (PFAS) que s'aplica des del 4 de juliol de 2025?",
+   "o": [
+    "Escuma formadora de pel·lícula aquosa (AFFF).",
+    "Escuma fluoroproteínica formadora de pel·lícula (FFFP).",
+    "Escuma proteínica (P).",
+    "Escuma resistent a alcohols de tipus AR-AFFF."
+   ],
+   "a": 2,
+   "e": "Les escumes proteíniques (P) es basen en proteïnes animals hidrolitzades i el manual no hi associa additius fluorats. Les AFFF i les FFFP depenen de tensioactius fluorats (PFAS) i el manual les marca com a prohibides des del 4 de juliol de 2025; les AR-AFFF en són la versió resistent a alcohols, i per això el mercat se n'està desplaçant cap a les AR-FFF.",
+   "p": "30"
+  },
+  {
+   "id": "t08-d017",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les afirmacions següents sobre la pols química seca és INCORRECTA segons el manual?",
+   "o": [
+    "Està formada per partícules molt fines, d'entre 10 i 20 micres.",
+    "Pot ser apta per a focs de classe A, B, C i D, segons el tipus de pols.",
+    "Té una bona adherència sobre superfícies sòlides, cosa que ajuda a evitar la reignició.",
+    "Crea una atmosfera inerta duradora, cosa que evita la reignició del foc."
+   ],
+   "a": 3,
+   "e": "El manual cita com a limitació que la pols no crea una atmosfera inerta duradora, i que per això hi pot haver reignició. La trampa és que sí que reconeix que la seva adherència sobre superfícies sòlides ajuda a evitar la reignició.",
+   "p": "32-33"
+  },
+  {
+   "id": "t08-d018",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina afirmació sobre el flashover és CORRECTA?",
+   "o": [
+    "Pot produir-se tant en espais ben ventilats com amb ventilació limitada; en aquests últims, una entrada sobtada d'aire pot actuar com a detonant.",
+    "Només es pot produir en espais amb ventilació limitada, quan hi entra aire de manera sobtada.",
+    "Només es pot produir en espais ben ventilats, perquè necessita una aportació contínua d'oxigen.",
+    "És un fenomen impulsat principalment per la manca d'oxigen i la posterior entrada d'aire."
+   ],
+   "a": 0,
+   "e": "El manual diu que el flashover es pot produir amb bona ventilació (si hi ha prou combustible per generar la calor radiant) i amb ventilació limitada, on l'entrada d'aire pot accelerar el procés. És principalment un fenomen tèrmic; el que està impulsat per la manca d'oxigen i l'entrada posterior d'aire és el backdraft.",
+   "p": "23"
+  },
+  {
+   "id": "t08-d019",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, els focs de classe B són els de:",
+   "o": [
+    "Líquids inflamables o sòlids liquables, amb combustió en superfície i en profunditat.",
+    "Líquids inflamables o sòlids liquables, amb combustió principalment en superfície.",
+    "Líquids inflamables, olis i greixos de cuina, amb combustió principalment en superfície.",
+    "Sòlids que formen brases i líquids inflamables, amb combustió principalment en superfície."
+   ],
+   "a": 1,
+   "e": "La classe B inclou líquids inflamables o sòlids liquables (gasolina, ceres, quitrà...) i la combustió es produeix principalment en superfície. La combustió «en superfície i en profunditat» és pròpia de la classe A, i els olis i greixos de cuina són classe F.",
+   "p": "27"
+  },
+  {
+   "id": "t08-d020",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes NO és una de les raons que dona el manual per explicar per què l'aigua no és l'agent recomanat en focs de líquids inflamables?",
+   "o": [
+    "Si el líquid emet vapors per sota de 100 °C, l'aigua no el refreda prou per aturar-ne l'emissió.",
+    "Si el líquid és més lleuger que l'aigua, hi sura i l'aigua el pot dispersar i escampar.",
+    "L'aigua reacciona amb els hidrocarburs i allibera hidrogen, que augmenta el perill.",
+    "L'aigua que s'acumula al fons del recipient pot bullir de cop i provocar un boil-over."
+   ],
+   "a": 2,
+   "e": "L'alliberament de gasos inflamables (com l'hidrogen amb el magnesi) és la limitació de l'aigua en focs de metalls (classe D), no en líquids inflamables. Les altres tres són les raons que dona el manual per a la classe B.",
+   "p": "28-29"
   }
  ]
 }

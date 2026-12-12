@@ -2189,6 +2189,326 @@
    "a": 1,
    "e": "Les corbes de nivell (isohipses) uneixen punts de la mateixa altitud i són la forma de representar la morfologia del terreny en un mapa pla; la seva separació indica el pendent. Els mapes topogràfics de l'ICGC les inclouen a la base cartogràfica.",
    "p": "12"
+  },
+  {
+   "id": "t14-d001",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, entre quines latituds es divideix cada fus UTM en 20 trossos identificats amb lletres?",
+   "o": [
+    "Entre -84º i 80º.",
+    "Entre -80º i 84º.",
+    "Entre -80º i 80º.",
+    "Entre -90º i 90º."
+   ],
+   "a": 1,
+   "e": "Cada fus es divideix en 20 trossos entre els -80º i els 84º, identificats amb lletres de la C a la X començant pel sud. Els casquets polars queden fora (s'hi usen altres projeccions), i per això el sistema no arriba a ±90º. L'opció -84º/80º inverteix els límits.",
+   "p": "8"
+  },
+  {
+   "id": "t14-d002",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Un punt es troba a l'hemisferi sud, 3 km a l'oest del meridià central del seu fus i 2 km al sud de l'equador. Quines coordenades UTM (X, Y) té?",
+   "o": [
+    "(503.000, 9.998.000)",
+    "(497.000, 2.000)",
+    "(497.000, 9.998.000)",
+    "(497.000, 10.002.000)"
+   ],
+   "a": 2,
+   "e": "Al meridià central se li assigna X = 500.000 m i la X creix cap a l'est: 3 km a l'oest donen 497.000 m. A l'hemisferi sud, l'equador té Y = 10.000.000 m i la Y decreix cap al sud: 2 km al sud donen 9.998.000 m. Y = 2.000 aplicaria el criteri de l'hemisferi nord, i 10.002.000 faria créixer la Y cap al sud.",
+   "p": "8"
+  },
+  {
+   "id": "t14-d003",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Un company ens passa per ràdio la ubicació d'un punt de Catalunya en UTM: primer diu 4594842 i després 425888. Segons el manual, què és el més probable?",
+   "o": [
+    "Que estigui en metres, però amb la Y i la X girades.",
+    "Que estigui en quilòmetres i calgui multiplicar-la per 1.000.",
+    "Que estigui en metres, però a la X li falti un número.",
+    "Que correspongui a un punt de l'hemisferi sud."
+   ],
+   "a": 0,
+   "e": "A Catalunya la X té sempre 6 xifres i la Y 7. Si el primer valor en té 7 i el segon 6, ens han donat Y i X girades. En quilòmetres serien valors de 3 i 4 xifres. A la X no li falta cap xifra, i el nombre de xifres no indica l'hemisferi.",
+   "p": "9"
+  },
+  {
+   "id": "t14-d004",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Amb les coordenades de l'exemple del manual, Parc de Cerdanyola (425888, 4594842) i Parc de Manresa (404540, 4621680), quina distància en línia recta els separa aproximadament?",
+   "o": [
+    "Uns 26,8 km.",
+    "Uns 48,2 km.",
+    "Uns 21,3 km.",
+    "Uns 34,3 km."
+   ],
+   "a": 3,
+   "e": "Les diferències són 21.348 m en X i 26.838 m en Y; amb el teorema de Pitàgores, √(21.348² + 26.838²) ≈ 34.293 m ≈ 34,3 km. 48,2 km és la suma dels dos catets, i 26,8 i 21,3 km són només les components nord-sud i est-oest.",
+   "p": "9"
+  },
+  {
+   "id": "t14-d005",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre els mapes offline és correcta segons el manual?",
+   "o": [
+    "No requereixen connexió, però ocupen espai i s'han d'anar actualitzant.",
+    "Requereixen connexió per descarregar dades a mesura que canviem el zoom.",
+    "No requereixen connexió i s'actualitzen automàticament quan hi ha cobertura.",
+    "No requereixen connexió, però només admeten format vectorial."
+   ],
+   "a": 0,
+   "e": "Els mapes offline es descarreguen prèviament: són útils sense cobertura, però ocupen emmagatzematge i s'han de tornar a descarregar per actualitzar-los. Descarregar dades mentre ens desplacem és propi dels mapes online. El manual no els limita a cap format.",
+   "p": "11"
+  },
+  {
+   "id": "t14-d006",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "En un mapa de la COE, amb l'equidistància pròpia d'aquesta cartografia i una corba mestra cada 5 corbes, quina diferència d'altitud hi ha entre dues corbes mestres consecutives?",
+   "o": [
+    "25 m.",
+    "100 m.",
+    "50 m.",
+    "10 m."
+   ],
+   "a": 2,
+   "e": "La COE té una equidistància de 10 m i la corba mestra es dibuixa generalment cada 5 corbes, de manera que entre dues mestres hi ha 5 × 10 = 50 m. 10 m és la separació entre dues corbes normals, i 25 o 100 m sortirien d'equidistàncies de 5 o 20 m.",
+   "p": "12 i 26"
+  },
+  {
+   "id": "t14-d007",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Sobre l'ombrejat dels mapes topogràfics, quina afirmació és correcta segons el manual?",
+   "o": [
+    "La llum simulada prové sempre del sud, perquè reprodueix el sol del migdia.",
+    "La llum sol venir del nord-oest, però la seva orientació és arbitrària.",
+    "La llum simulada prové del nord-oest perquè correspon a la posició real del sol.",
+    "La llum simulada indica l'orientació de les vessants més ombrívoles reals."
+   ],
+   "a": 1,
+   "e": "L'ombrejat simula una llum que generalment ve del nord-oest, però el manual remarca que l'orientació d'aquest «sol» és arbitrària i no sempre correspon a una posició real: es tria la que fa més fàcil visualitzar el relleu.",
+   "p": "15"
+  },
+  {
+   "id": "t14-d008",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Ens donen un rumb i hem de saber cap on mirar amb la brúixola. Quin és l'ordre correcte de passos segons el manual?",
+   "o": [
+    "Girar la brúixola fins que l'agulla apunti al nord del limbe; girar el limbe fins al rumb; seguir la fletxa.",
+    "Girar el limbe fins que l'agulla coincideixi amb el rumb; girar la brúixola fins que la fletxa apunti al nord del mapa; seguir l'agulla imantada.",
+    "Apuntar la fletxa al nord del mapa; girar el limbe fins al rumb; seguir l'agulla imantada.",
+    "Girar el limbe fins que la fletxa coincideixi amb el rumb; girar la brúixola fins que l'agulla apunti al nord del limbe; seguir la fletxa."
+   ],
+   "a": 3,
+   "e": "Primer es gira el limbe fins que la direcció de la fletxa coincideixi amb el rumb buscat; després es gira tota la brúixola fins que l'agulla imantada apunti al nord del limbe, i la fletxa marca la direcció. Els distractors canvien l'ordre o confonen la fletxa amb l'agulla.",
+   "p": "18"
+  },
+  {
+   "id": "t14-d009",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "El 15 de juliol el rellotge marca les 17:00 h (hora oficial). Segons el manual, on es troba aproximadament el sol?",
+   "o": [
+    "Al sud.",
+    "A l'oest.",
+    "Al sud-oest.",
+    "Al sud-est."
+   ],
+   "a": 2,
+   "e": "A l'horari d'estiu cal restar dues hores a l'hora oficial: les 17:00 h oficials són les 15:00 h solars, quan el sol és aproximadament al sud-oest. A les 12:00 h solars és al sud, a les 18:00 h a l'oest i a les 9:00 h al sud-est.",
+   "p": "18-19"
+  },
+  {
+   "id": "t14-d010",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina diferència pot haver-hi entre els punts de sortida o posta del sol segons l'època de l'any?",
+   "o": [
+    "Fins a 90º.",
+    "Fins a 45º.",
+    "Fins a 23,5º.",
+    "Fins a 180º."
+   ],
+   "a": 0,
+   "e": "Al solstici d'estiu el sol surt pel NE i es pon pel NO, i al d'hivern surt pel SE i es pon pel SO. El manual indica que entre aquests punts hi pot haver una diferència considerable, de fins a 90º.",
+   "p": "19"
+  },
+  {
+   "id": "t14-d011",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin efecte té sobre el càlcul de la posició GNSS que el senyal reboti en edificis o parets de roca?",
+   "o": [
+    "El receptor calcula una distància més petita a aquest satèl·lit i la posició queda desplaçada.",
+    "El senyal arriba atenuat i el receptor descarta automàticament aquest satèl·lit.",
+    "El receptor calcula una distància més gran a aquest satèl·lit i la posició queda desplaçada.",
+    "El rellotge del receptor es desincronitza i es perd la posició en 3D."
+   ],
+   "a": 2,
+   "e": "En l'efecte multicamí el senyal rebota en superfícies properes i arriba per camins més llargs; com que la posició es calcula a partir del temps de viatge, el receptor calcula una distància més gran a aquest satèl·lit i la posició queda desplaçada. No és una distància més curta ni un descart automàtic, i la sincronització de rellotges és una altra qüestió.",
+   "p": "22"
+  },
+  {
+   "id": "t14-d012",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, l'estrella Polar:",
+   "o": [
+    "Assenyala el nord magnètic i és de primera magnitud.",
+    "Assenyala el nord geogràfic i és de primera magnitud.",
+    "Assenyala el nord magnètic i és de segona magnitud.",
+    "Assenyala el nord geogràfic i és de segona magnitud."
+   ],
+   "a": 3,
+   "e": "La Polar és l'única estrella que resta fixa i assenyala directament el nord geogràfic. No és gaire brillant (segona magnitud), però es reconeix fàcilment perquè no té altres estels brillants al voltant. El nord magnètic és el que indica la brúixola.",
+   "p": "20"
+  },
+  {
+   "id": "t14-d013",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes referències aproximatives d'orientació està descrita INCORRECTAMENT segons el manual?",
+   "o": [
+    "Plaques solars de les carreteres: gairebé sempre orientades cap al sud.",
+    "Mètode de l'ombra: determina directament l'eix nord-sud.",
+    "Molsa del tronc: creix a les zones més ombrívoles, normalment al nord.",
+    "Altar d'esglésies i ermites: normalment orientat cap a l'est."
+   ],
+   "a": 1,
+   "e": "Amb el desplaçament de l'ombra d'un pal es determina aproximadament l'eix oest-est, i el nord-sud s'obté per la perpendicular. La resta de referències són tal com les descriu el manual.",
+   "p": "21"
+  },
+  {
+   "id": "t14-d014",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre els sistemes GNSS és INCORRECTA segons el manual?",
+   "o": [
+    "GLONASS és el sistema de Rússia, amb cobertura global.",
+    "NavIC és el sistema de l'Índia i cobreix l'Índia i les regions veïnes.",
+    "QZSS és el sistema de la Xina i té cobertura global.",
+    "Galileo és el sistema de la UE, dissenyat principalment per a ús civil."
+   ],
+   "a": 2,
+   "e": "QZSS és el sistema del Japó, que millora la precisió a l'Àsia-Pacífic i té previst esdevenir global. El sistema de la Xina és BeiDou (BDS). La resta d'afirmacions són correctes.",
+   "p": "23"
+  },
+  {
+   "id": "t14-d015",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, com calcula la velocitat un aparell GNSS?",
+   "o": [
+    "A partir de l'efecte Doppler del senyal dels satèl·lits.",
+    "A partir de la diferència entre posicions en el temps.",
+    "A partir dels sensors inercials (acceleròmetres) integrats a l'aparell.",
+    "A partir del temps que tarda el senyal de cada satèl·lit a arribar."
+   ],
+   "a": 1,
+   "e": "El manual indica que la velocitat es calcula a partir de la diferència entre posicions en el temps. El temps de viatge del senyal serveix per calcular la posició per trilateració, no directament la velocitat, i el manual no parla de Doppler ni de sensors inercials.",
+   "p": "24"
+  },
+  {
+   "id": "t14-d016",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "En la funció de navegació cap a un waypoint guardat, què proporciona l'aparell GNSS segons el manual?",
+   "o": [
+    "La ruta òptima per camins i carreteres, amb recàlcul si ens desviem.",
+    "La direcció i la distància en línia recta cap a la destinació.",
+    "El desnivell acumulat i el temps estimat fins a la destinació.",
+    "La direcció i la distància seguint el track enregistrat."
+   ],
+   "a": 1,
+   "e": "Navegant cap a un waypoint, l'aparell dona la direcció i la distància en línia recta. La ruta òptima i el recàlcul són funcions dels navegadors de vehicles, i el desnivell acumulat forma part de les estadístiques del track.",
+   "p": "25"
+  },
+  {
+   "id": "t14-d017",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "En el codi SOC, on se situa la secció 09 dins del seu quadrant?",
+   "o": [
+    "A la segona fila començant pel sud i a la quarta columna començant per l'oest.",
+    "A la quarta fila començant pel nord i a la segona columna començant per l'oest.",
+    "A la segona fila començant pel nord i a la quarta columna començant per l'est.",
+    "A la segona fila començant pel nord i a la quarta columna començant per l'oest."
+   ],
+   "a": 3,
+   "e": "Cada quadrant de 5×5 km té 25 seccions d'1×1 km numerades de l'1 al 25 d'oest a est i de nord a sud: la primera fila (la del nord) va de l'1 al 5 i la segona del 6 al 10, de manera que la 09 és la quarta començant per l'oest a la segona fila començant pel nord. Els distractors inverteixen el sentit de la numeració o intercanvien fila i columna.",
+   "p": "32"
+  },
+  {
+   "id": "t14-d018",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "A la COE, com es distingeix un camí primari pavimentat d'un de no pavimentat?",
+   "o": [
+    "Té les vores verdes i el traç central passa de groc a marró.",
+    "Té les vores negres i el traç central es manté groc.",
+    "Té les vores vermelles i el traç central passa de groc a negre.",
+    "Té les vores negres i el traç central passa de groc a marró."
+   ],
+   "a": 3,
+   "e": "Els camins no pavimentats tenen les vores del traç verdes (vermelles els no accessibles a BRP). Els pavimentats tenen el lateral negre, i els primaris, a més, canvien el traç central de groc a marró.",
+   "p": "28"
+  },
+  {
+   "id": "t14-d019",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes NO és una característica dels punts d'aigua de la xarxa bàsica PAIF?",
+   "o": [
+    "Capacitat superior a 200 m³ (o a 120 m³ en els construïts amb l'antic criteri).",
+    "Accessibilitat per a helicòpters i per a mitjans terrestres d'extinció.",
+    "Ús exclusiu per a Bombers, indicat a la llegenda amb el fons groc.",
+    "Mecanismes establerts per al seu manteniment com a xarxa bàsica."
+   ],
+   "a": 2,
+   "e": "Els PAIF es defineixen per la capacitat (més de 200 m³, o més de 120 m³ amb l'antic criteri), per l'accessibilitat aèria i terrestre i pels mecanismes de manteniment. A la llegenda, el fons groc indica que el punt d'aigua és d'ús públic, no d'ús exclusiu.",
+   "p": "28"
+  },
+  {
+   "id": "t14-d020",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "q": "En quina de les dues llegendes de la COE es descriuen els punts de cobertura 112 i les subestacions elèctriques?",
+   "o": [
+    "En la llegenda operativa, amb les infraestructures de Bombers.",
+    "En la llegenda genèrica.",
+    "En la llegenda operativa, juntament amb la xarxa de carreteres.",
+    "En cap: només figuren a la capa digital del SIG-Bombers."
+   ],
+   "a": 1,
+   "e": "La llegenda genèrica descriu els símbols de base de l'ICGC i altres elements que s'hi han afegit perquè són importants per als bombers, com les subestacions o els punts de cobertura 112. L'operativa recull camins, punts d'aigua, hidrants i la xarxa de carreteres.",
+   "p": "29-30"
   }
  ]
 }

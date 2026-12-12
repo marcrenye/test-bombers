@@ -1757,6 +1757,198 @@
    "a": 3,
    "e": "L'EPI de la zona calenta pot incloure equip d'intervenció estructural; casc, guants, ulleres i mascareta; ERA si hi ha risc tòxic o fums; i comunicacions operatives.",
    "p": "22"
+  },
+  {
+   "id": "t29-d001",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre dels paràmetres que es valoren en el triatge bàsic START, segons el manual?",
+   "o": [
+    "Camina, respira, estat mental, perfusió (pols radial).",
+    "Respira, camina, perfusió (pols radial), estat mental.",
+    "Camina, respira, perfusió (pols radial), estat mental.",
+    "Camina, perfusió (pols radial), respira, estat mental."
+   ],
+   "a": 2,
+   "e": "L'algorisme START pregunta primer si camina (verd), després si respira (i la freqüència respiratòria), després la perfusió amb el pols radial i finalment l'estat mental (seguir ordres simples: groc; no: vermell). Els distractors intercanvien posicions consecutives.",
+   "p": "9-10"
+  },
+  {
+   "id": "t29-d002",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "En un IMV, una víctima no pot caminar, respira espontàniament a 32 rpm, té pols radial i segueix ordres simples. Com es classifica amb el mètode START?",
+   "o": [
+    "Groc (prioritat 2), perquè té pols radial i segueix ordres simples.",
+    "Vermell (prioritat 1), per la freqüència respiratòria.",
+    "Groc (prioritat 2), fins que es reavaluï amb el triatge META.",
+    "Vermell (prioritat 1), però només si a més no té pols radial."
+   ],
+   "a": 1,
+   "e": "Al START, si la víctima respira espontàniament es mesura la freqüència respiratòria: amb més de 30 rpm ja és VERMELL i no es passa a valorar la perfusió ni l'estat mental. El pols radial i el fet de seguir ordres només es comproven si la FR és inferior a 30; per això no es pot classificar com a groc.",
+   "p": "9"
+  },
+  {
+   "id": "t29-d003",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Una víctima no pot caminar però respira a 18 rpm, té pols radial i segueix ordres simples; presenta una fractura oberta de fèmur. Com es classifica amb el mètode START?",
+   "o": [
+    "Vermell (prioritat 1), per la gravetat de la fractura oberta.",
+    "Verd (prioritat 3), perquè les funcions vitals són normals.",
+    "Groc (prioritat 2), segons les funcions vitals valorades.",
+    "Vermell (prioritat 1), aplicant el criteri de dubte."
+   ],
+   "a": 2,
+   "e": "El START no valora lesions específiques sinó respiració, circulació i estat mental. Si no camina, FR < 30, té pols radial i segueix ordres, és GROC. No és verd perquè no camina, i el criteri de dubte s'aplica quan hi ha dubte en la classificació, no per la presència d'una lesió.",
+   "p": "9-10"
+  },
+  {
+   "id": "t29-d004",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Segons els mínims de l'APCAT, quina d'aquestes situacions ja permet considerar per si sola un incident de múltiples víctimes?",
+   "o": [
+    "5 víctimes greus o mortals.",
+    "9 víctimes que requereixen trasllat hospitalari.",
+    "8 víctimes lleus ateses in situ.",
+    "6 víctimes greus o mortals."
+   ],
+   "a": 3,
+   "e": "L'APCAT considera IMV, com a mínim, 6 o més víctimes greus o mortals o 10 o més que requereixin trasllat hospitalari (reals o potencials). 5 greus o 9 trasllats queden just per sota del llindar. Recordeu que, a més, l'activació del protocol és un criteri operatiu, no matemàtic.",
+   "p": "3"
+  },
+  {
+   "id": "t29-d005",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, a qui correspon decidir la ubicació del Centre de Comandament Avançat (CCA) i a qui preparar-ne la instal·lació?",
+   "o": [
+    "Decidir-la, als bombers; preparar-ne la instal·lació, a la cèl·lula d'avaluació.",
+    "Decidir-la, a la cèl·lula d'avaluació; preparar-ne la instal·lació, als bombers.",
+    "Decidir-la, al SEM; preparar-ne la instal·lació, a la cèl·lula d'avaluació.",
+    "Decidir-la, als Mossos d'Esquadra; preparar-ne la instal·lació, als bombers."
+   ],
+   "a": 0,
+   "e": "Entre les funcions dels bombers en un IMV hi ha decidir la ubicació del CCA. Entre les funcions de la cèl·lula d'avaluació (SEM, Bombers i Mossos) hi ha coordinar amb la resta d'operatius i preparar la instal·lació del CCA. El distractor principal intercanvia les dues funcions.",
+   "p": "4 i 16"
+  },
+  {
+   "id": "t29-d006",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula comparativa de mètodes de triatge, quin mètode té com a aplicació típica els incidents complexos amb personal format i com a inconvenient ser més lent i tècnic?",
+   "o": [
+    "START.",
+    "CareFlight.",
+    "SALT.",
+    "TSI / RTS."
+   ],
+   "a": 2,
+   "e": "El SALT és un mètode mixt, més complet i estructurat, però més lent i tècnic. El START és per a la primera intervenció extrahospitalària; el CareFlight, per a emergències prehospitalàries (no valora l'estat mental); i el TSI/RTS, per a hospitals i triatge avançat, amb el problema que requereix dades clíniques i temps.",
+   "p": "14"
+  },
+  {
+   "id": "t29-d007",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests nivells d'hospital NO figura entre els que el manual cita per distribuir les víctimes d'un IMV?",
+   "o": [
+    "Hospitals comarcals o bàsics.",
+    "Hospitals de referència.",
+    "Hospitals d'alta tecnologia.",
+    "Hospitals de campanya."
+   ],
+   "a": 3,
+   "e": "Per evitar el col·lapse d'un únic centre, les víctimes es distribueixen entre hospitals comarcals o bàsics, de referència i d'alta tecnologia (si cal atenció molt especialitzada). Els hospitals de campanya no hi figuren; l'atenció in situ es fa a l'Àrea Sanitària.",
+   "p": "19"
+  },
+  {
+   "id": "t29-d008",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "En un IMV amb sospita d'il·lícit penal, quina d'aquestes tasques correspon, segons el manual, a la policia i no als bombers?",
+   "o": [
+    "Assegurar la zona perimetral buscant explosius secundaris o artefactes sense detonar.",
+    "Estabilitzar les estructures afectades i eliminar el risc de col·lapse.",
+    "Aturar o confinar la fuita de gas o de productes químics.",
+    "Controlar i extingir l'incendi amb els mitjans adequats."
+   ],
+   "a": 0,
+   "e": "Quan hi ha sospita d'il·lícit penal, la policia controla la causa del risc: assegura el perímetre buscant explosius secundaris, preserva les proves i autoritza l'entrada dels bombers. Aturar fuites, extingir incendis i estabilitzar estructures són les tasques de Bombers quan el perill és d'origen ambiental, estructural o tecnològic.",
+   "p": "21"
+  },
+  {
+   "id": "t29-d009",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, de quina estructura és el Centre de Comandament Avançat (CCA) la continuació natural?",
+   "o": [
+    "De l'Àrea Sanitària.",
+    "De la cèl·lula d'avaluació.",
+    "Del primer cercle de seguretat.",
+    "Del Centre de Coordinació Operativa."
+   ],
+   "a": 1,
+   "e": "El CCA és la continuació natural de la cèl·lula d'avaluació, però amb la participació dels caps operatius de cada servei (Bombers, SEM, Mossos, policies locals, Protecció Civil...). La cèl·lula actua només en la fase inicial i després la rellevan els comandaments naturals, que es coordinen al CCA.",
+   "p": "16 i 18"
+  },
+  {
+   "id": "t29-d010",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula comparativa de mètodes de triatge del manual, quina és l'aplicació típica del START i quina la del CareFlight?",
+   "o": [
+    "START: emergències prehospitalàries; CareFlight: primera intervenció extrahospitalària.",
+    "START: primera intervenció extrahospitalària; CareFlight: incidents complexos amb personal format.",
+    "START: primera intervenció extrahospitalària; CareFlight: emergències prehospitalàries.",
+    "START: incidents complexos amb personal format; CareFlight: emergències prehospitalàries."
+   ],
+   "a": 2,
+   "e": "A la taula, el START (funcional) s'aplica típicament a la primera intervenció extrahospitalària i el CareFlight (funcional, valoració per mobilitat) a les emergències prehospitalàries. Els incidents complexos amb personal format són l'aplicació típica del SALT, i els hospitals i el triatge avançat, la del TSI/RTS.",
+   "p": "14"
+  },
+  {
+   "id": "t29-d011",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "En un IMV per una fuita de gas tòxic en una indústria, sense indicis d'il·lícit penal, qui assumeix el comandament operatiu i qui lidera l'atenció sanitària i l'evacuació de ferits?",
+   "o": [
+    "El SEM assumeix el comandament operatiu i també lidera l'atenció sanitària i l'evacuació.",
+    "Els Mossos assumeixen el comandament operatiu i el SEM lidera l'atenció sanitària i l'evacuació.",
+    "Els Bombers assumeixen el comandament operatiu i també lideren l'atenció sanitària i l'evacuació.",
+    "Els Bombers assumeixen el comandament operatiu i el SEM lidera l'atenció sanitària i l'evacuació."
+   ],
+   "a": 3,
+   "e": "Sense indicis d'il·lícit penal, el comandament operatiu recau en Bombers (accidents, incendis, incidents tecnològics...), que estableixen la zonificació. El SEM lidera l'atenció sanitària i l'evacuació de ferits, i la policia assumeix la seguretat i el control d'accessos (el comandament només en casos penals).",
+   "p": "4 i 16"
+  },
+  {
+   "id": "t29-d012",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre els triatges START i META és CORRECTA segons el manual?",
+   "o": [
+    "El START el pot aplicar personal no sanitari format; el META és responsabilitat del personal mèdic.",
+    "El START i el META poden ser aplicats indistintament pels bombers que coneguin la metodologia.",
+    "El META es fa al lloc de l'incident i el START, un cop les víctimes arriben a l'Àrea Sanitària.",
+    "El START té en compte diagnòstics mèdics i el META només valora les funcions vitals bàsiques."
+   ],
+   "a": 0,
+   "e": "El START no exigeix coneixements mèdics avançats i el poden aplicar bombers o policies formats. El META es fa a l'Àrea Sanitària, és responsabilitat del personal mèdic i té en compte diagnòstics, valoracions detallades i necessitats terapèutiques. Els distractors inverteixen el lloc o el contingut de cada triatge.",
+   "p": "9 i 11-12"
   }
  ]
 }

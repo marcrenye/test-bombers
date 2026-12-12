@@ -2741,6 +2741,182 @@
    "a": 0,
    "e": "Quan el DEA indica que la descàrrega no està recomanada, s'ha de reprendre immediatament la RCP començant per les compressions toràciques, i mantenir-la uns 2 minuts fins a la nova anàlisi. Reiniciar el DEA, aturar-se a comprovar la respiració o posar la víctima en PLS interromp les compressions.",
    "p": "25"
+  },
+  {
+   "id": "t28-d001",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Segons les taules de valors del manual, quina combinació de constants en un adult correspon alhora a taquipnea, bradicàrdia i hipòxia greu?",
+   "o": [
+    "FR 24 rpm, FC 55 bpm i SpO₂ 92 %.",
+    "FR 10 rpm, FC 55 bpm i SpO₂ 88 %.",
+    "FR 24 rpm, FC 105 bpm i SpO₂ 88 %.",
+    "FR 24 rpm, FC 55 bpm i SpO₂ 88 %."
+   ],
+   "a": 3,
+   "e": "Taquipnea és FR > 20 rpm, bradicàrdia FC < 60 bpm i hipòxia greu SpO₂ < 90 %. Una SpO₂ del 92 % és hipòxia lleu (90-94 %), una FR de 10 rpm és bradipnea (< 12) i una FC de 105 bpm és taquicàrdia (> 100).",
+   "p": "14-15"
+  },
+  {
+   "id": "t28-d002",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Una víctima obre els ulls només al dolor, emet sons incomprensibles i es retira davant l'estímul dolorós. Segons l'escala de Glasgow del manual, quina puntuació té i com s'interpreta?",
+   "o": [
+    "9 punts: TCE moderat.",
+    "8 punts: TCE moderat.",
+    "8 punts: TCE greu.",
+    "7 punts: TCE greu."
+   ],
+   "a": 2,
+   "e": "Obre els ulls al dolor = 2, sons incomprensibles = 2 i es retira davant l'estímul dolorós = 4: total 8. Segons la interpretació del manual, ≤ 8 punts és TCE greu amb risc vital; el moderat va de 9 a 12. La trampa és el límit entre greu i moderat.",
+   "p": "19-20"
+  },
+  {
+   "id": "t28-d003",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "En la resposta motora de l'escala de Glasgow del manual, quina puntuació i quin nom corresponen a la flexió anormal?",
+   "o": [
+    "3 punts: descerebració.",
+    "2 punts: decorticació.",
+    "3 punts: decorticació.",
+    "4 punts: decorticació."
+   ],
+   "a": 2,
+   "e": "La flexió anormal (decorticació) puntua 3 i l'extensió anormal (descerebració) puntua 2. El 4 correspon a «es retira davant l'estímul dolorós». Els distractors intercanvien els noms o desplacen la puntuació un nivell.",
+   "p": "20"
+  },
+  {
+   "id": "t28-d004",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Segons la correcció del punt 4.5 sobre la RCP pediàtrica, en quin cas es pot fer servir la tècnica d'una o dues mans també en un lactant?",
+   "o": [
+    "Quan no es puguin fer compressions de qualitat amb l'encerclament amb dos polzes.",
+    "Quan el rescatador estigui sol i hagi de fer la RCP durant 1 minut abans de demanar ajuda.",
+    "Mai: en lactants la correcció només admet l'encerclament del tòrax amb dos polzes.",
+    "Quan el lactant ja tingui més de 6 mesos i la tècnica de dos dits resulti insuficient."
+   ],
+   "a": 0,
+   "e": "La correcció indica que en lactants s'utilitza preferentment l'encerclament amb dos polzes i que la tècnica d'una o dues mans (la dels infants majors d'1 any) també es pot utilitzar quan no es puguin fer compressions de qualitat amb l'encerclament. Les compressions es fan sobre la meitat inferior de l'estèrnum; la tècnica de dos dits era el text antic.",
+   "p": "24 (guia de correccions)"
+  },
+  {
+   "id": "t28-d005",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, la hipòxia i el consum de drogues estimulants s'associen a:",
+   "o": [
+    "Miosi.",
+    "Anisocòria.",
+    "Midriasi.",
+    "Isocòria."
+   ],
+   "a": 2,
+   "e": "La midriasi (pupil·les massa dilatades) pot aparèixer en TCE greu, hipòxia, drogues estimulants o parada cardiorespiratòria. La miosi s'associa a opioides, antipsicòtics, hemorràgia intracranial o alteracions metabòliques, i l'anisocòria a lesió intracranial, compressió del nervi oculomotor o substàncies.",
+   "p": "17"
+  },
+  {
+   "id": "t28-d006",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "En l'anamnesi SPUMA de la valoració secundària, què representen la S i la P?",
+   "o": [
+    "Símptomes i patologies prèvies.",
+    "Succés i patologies prèvies.",
+    "Succés i pols.",
+    "Símptomes i pressió arterial."
+   ],
+   "a": 1,
+   "e": "SPUMA és Succés, Patologies prèvies, Última ingesta, Medicació habitual i Al·lèrgies. La trampa és interpretar la S com a símptomes o la P com una constant vital (pols, pressió), que pertanyen a la presa de constants, no a l'anamnesi.",
+   "p": "18"
+  },
+  {
+   "id": "t28-d007",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin és l'ordre del procediment general de la valoració secundària?",
+   "o": [
+    "Presa de constants vitals, identificació i anamnesi, examen físic de cap a peus, altres elements clau.",
+    "Identificació i anamnesi, examen físic de cap a peus, presa de constants vitals, altres elements clau.",
+    "Examen físic de cap a peus, identificació i anamnesi, presa de constants vitals, altres elements clau.",
+    "Identificació i anamnesi, presa de constants vitals, examen físic de cap a peus, altres elements clau."
+   ],
+   "a": 3,
+   "e": "El procediment general és: 1) identificació i anamnesi (SPUMA, si és conscient); 2) presa de constants vitals (si es disposa de material); 3) examen físic sistemàtic de cap a peus; 4) altres elements clau (pell, dolor, valoració neurològica ampliada). Els distractors alteren l'ordre de les tres primeres fases.",
+   "p": "18-19"
+  },
+  {
+   "id": "t28-d008",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina tècnica de ventilació correspon al personal sanitari, i no al personal no sanitari ni al d'SVA?",
+   "o": [
+    "Baló d'insuflació amb reservori connectat a l'ampolla d'oxigen.",
+    "Ús de dispositius supraglòtics per aïllar la via aèria.",
+    "Ventilació boca-nas en lactants amb màscara.",
+    "Intubació orotraqueal amb control de la via aèria."
+   ],
+   "a": 0,
+   "e": "El personal sanitari pot fer servir cànula de Guedel i baló d'insuflació amb reservori connectat a l'oxigen. La intubació i els dispositius supraglòtics són del personal entrenat en suport avançat, i la ventilació màscara-boca, boca-boca o boca-nas en lactants és del personal no sanitari o sense material.",
+   "p": "23"
+  },
+  {
+   "id": "t28-d009",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina pauta s'aplica en tots els casos de picades i mossegades?",
+   "o": [
+    "Netejar amb aigua i sabó i aplicar un torniquet suau si la picada és en una extremitat.",
+    "Netejar amb aigua i sabó, i no tallar, ni xuclar, ni aplicar torniquets.",
+    "Netejar amb sèrum fisiològic i aplicar fred local, i xuclar només si és una serp.",
+    "Netejar amb aigua i sabó i aplicar fred local, i retirar sempre el fibló esprement-lo."
+   ],
+   "a": 1,
+   "e": "En tots els casos cal netejar abundantment amb aigua i sabó i no tallar, xuclar ni aplicar torniquets. El fred local és específic de les picades d'insectes i el fibló s'ha de retirar amb cura sense esprémer.",
+   "p": "27"
+  },
+  {
+   "id": "t28-d010",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes actuacions NO forma part de l'actuació inicial davant un cop de calor, segons el manual?",
+   "o": [
+    "Refredament actiu amb aigua fresca o draps freds a aixelles, engonals i coll.",
+    "Oferir petites quantitats d'aigua si és conscient i pot empassar.",
+    "Posar la víctima en Trendelemburg en cas d'hipotensió.",
+    "Mantenir-la en horitzontal i evitar moviments bruscos pel risc d'arítmies."
+   ],
+   "a": 3,
+   "e": "Mantenir la víctima en horitzontal i minimitzar els moviments bruscos per evitar arítmies és una pauta de la hipotèrmia moderada o greu. En el cop de calor el manual indica refredament actiu, petites quantitats d'aigua si pot empassar, monitorar la saturació, Trendelemburg si hi ha hipotensió i valorar la PLS si no és traumàtica.",
+   "p": "27-28"
+  },
+  {
+   "id": "t28-d011",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "q": "En quines dues situacions adverteix el manual que la lectura del pulsioxímetre no és fiable?",
+   "o": [
+    "Intoxicació per monòxid de carboni i hipotèrmia.",
+    "Intoxicació per monòxid de carboni i cop de calor.",
+    "Hipotèrmia i hemorràgia massiva.",
+    "Cop de calor i traumatisme cranioencefàlic."
+   ],
+   "a": 0,
+   "e": "En la sospita d'intoxicació per CO la saturació del pulsioxímetre no és fiable i cal un pulsicooxímetre; en la hipotèrmia les lectures no són fiables per la baixa temperatura. En el cop de calor, al contrari, el manual indica monitorar la saturació d'oxigen.",
+   "p": "26-28"
   }
  ]
 }

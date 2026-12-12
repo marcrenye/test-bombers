@@ -1721,6 +1721,214 @@
    "a": 1,
    "e": "El manual defineix el període de retorn com un concepte estadístic, que indica cada quants anys, de mitjana, pot passar un episodi d'inundació (amb una probabilitat anual associada). Les dades històriques serveixen per elaborar-ne les cartografies, però el càlcul és estadístic.",
    "p": "10"
+  },
+  {
+   "id": "t34-d001",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de períodes de retorn del manual d'intervenció bàsica en inundacions, quina correspondència entre període de retorn i probabilitat anual és INCORRECTA?",
+   "o": [
+    "10 anys: 10%.",
+    "50 anys: 2%.",
+    "100 anys: 1%.",
+    "500 anys: 0,5%."
+   ],
+   "a": 3,
+   "e": "La probabilitat anual és l'invers del període de retorn: a 500 anys li correspon un 0,2%, no un 0,5% (que seria un període de 200 anys). Les altres tres correspondències són les de la taula.",
+   "p": "10"
+  },
+  {
+   "id": "t34-d002",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Sobre els trams fluvials que descriu el manual, quina afirmació és correcta?",
+   "o": [
+    "Al tram mitjà, amb la pèrdua de pendent, es formen meandres i el flux s'alenteix, però el riu encara pot créixer amb intensitat.",
+    "Al tram baix, les crescudes tenen una elevada capacitat d'arrossegament i el cabal pot augmentar en qüestió de minuts.",
+    "Al tram alt, el pendent és mínim i les inundacions solen ser extenses i persistents, i es poden prolongar durant hores o dies.",
+    "Al tram mitjà, el pendent és mínim i el riu pot ocupar àmplies extensions, sobretot si la crescuda coincideix amb marees altes."
+   ],
+   "a": 0,
+   "e": "Al tram mitjà es formen meandres i el flux s'alenteix, però encara pot créixer amb intensitat. Les crescudes en minuts amb gran arrossegament són del tram alt (capçalera), i el pendent mínim amb inundacions extenses i persistents, agreujades per les marees, és propi del tram baix.",
+   "p": "7"
+  },
+  {
+   "id": "t34-d003",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Segons la classificació dels rius pel règim hídric, quina associació entre tipus de riu i risc és correcta?",
+   "o": [
+    "Rius intermitents: risc molt alt de riuades flash, especialment en zones urbanes o encaixades.",
+    "Rius permanents: poden créixer molt en episodis de pluja, especialment en el tram mitjà i baix.",
+    "Torrents i rieres: poden generar desbordaments sobtats quan es reactiven a la primavera.",
+    "Rius permanents: poden generar desbordaments sobtats quan es reactiven després d'èpoques seques."
+   ],
+   "a": 1,
+   "e": "Els rius permanents poden créixer molt en episodis de pluja, sobretot en el tram mitjà i baix. Els desbordaments sobtats quan es reactiven són propis dels rius intermitents, i el risc molt alt de riuades flash correspon als torrents i rieres; els distractors intercanvien aquests riscos.",
+   "p": "8"
+  },
+  {
+   "id": "t34-d004",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, les inundacions costaneres, ocasionades per temporals marítims, llevantades o pujades del nivell del mar, poden provocar l'entrada d'aigua en zones litorals especialment quan coincideixen amb:",
+   "o": [
+    "Crescudes fluvials.",
+    "Episodis de saturació del sòl.",
+    "El col·lapse de la xarxa de clavegueram pluvial.",
+    "L'embotellament de ponts a prop de la desembocadura."
+   ],
+   "a": 0,
+   "e": "El manual descriu les inundacions costaneres com les causades per temporals marítims, llevantades o pujades del nivell del mar, especialment quan coincideixen amb crescudes fluvials. La saturació del sòl i l'embotellament de ponts són factors que augmenten el risc en general, i el col·lapse del clavegueram és la causa de les inundacions urbanes.",
+   "p": "9"
+  },
+  {
+   "id": "t34-d005",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les mesures següents per reduir el risc d'inundacions és, segons el manual, una mesura NO estructural?",
+   "o": [
+    "La construcció de comportes de regulació per controlar el pas de l'aigua.",
+    "El reforç de ponts existents i l'elevació de carreteres per mantenir l'accés.",
+    "La gestió integral de conques amb reforestació i conservació del sòl.",
+    "Les xarxes de clavegueram pluvial que evacuen ràpidament l'aigua de pluja."
+   ],
+   "a": 2,
+   "e": "La gestió integral de conques hidrogràfiques (reforestació, conservació del sòl, reducció de l'escorrentia) és una mesura no estructural, perquè no implica construir infraestructures. Les comportes, el reforç de ponts i el clavegueram pluvial són mesures estructurals.",
+   "p": "5-6"
+  },
+  {
+   "id": "t34-d006",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "En les maniobres de contenció i canalització de masses d'aigua, el manual indica que la maquinària pesada és necessària per:",
+   "o": [
+    "Fer contencions puntuals de desplegament ràpid i fàcil.",
+    "Oferir més estabilitat en situacions de llarga durada.",
+    "Fer una contenció ràpida amb barreres inflables o rígides.",
+    "Construir dics en escenaris extensos."
+   ],
+   "a": 3,
+   "e": "La maquinària pesada s'usa per construir dics en escenaris extensos. Les contencions puntuals i fàcils de desplegar són pròpies dels sacs terrers, l'estabilitat en episodis de llarga durada és dels gabions modulars, i la contenció ràpida correspon a les barreres temporals.",
+   "p": "14-15"
+  },
+  {
+   "id": "t34-d007",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Una persona conscient i col·laboradora està agafada a un arbre a pocs metres de la riba d'una riera amb corrent. Segons el manual, quina maniobra és preferent en primera instància?",
+   "o": [
+    "Una maniobra combinada amb armilla i bossa amb corda de rescat lligada al sistema desembragable.",
+    "Una maniobra directa de natació operativa i remolc fins a la riba.",
+    "Una maniobra combinada amb línia de rescat de llarga distància guiada des de terra.",
+    "Una maniobra indirecta, com el llançament de corda amb bossa de rescat."
+   ],
+   "a": 3,
+   "e": "Les maniobres indirectes, sense contacte amb l'aigua, són les preferents en primera instància sempre que les condicions ho permetin i la víctima estigui conscient i col·laboradora. Les combinades i les directes impliquen l'entrada del rescatador a l'aigua i es reserven per quan la víctima no pot col·laborar o l'escenari ho exigeix.",
+   "p": "16"
+  },
+  {
+   "id": "t34-d008",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "En el sistema LACES adaptat al medi aquàtic, a què correspon la lletra «L»?",
+   "o": [
+    "A un observador que vigila l'evolució de l'aigua.",
+    "A una línia desembragable que subjecta tota persona exposada a l'aigua.",
+    "Al límit de la zona calenta, que engloba la làmina d'aigua.",
+    "Al llançament de corda com a maniobra preferent."
+   ],
+   "a": 0,
+   "e": "La «L» correspon a Lookouts: un observador que manté la vigilància de l'evolució de l'aigua. La línia desembragable o assegurada forma part de la «A» (punts d'ancoratge), i el límit de la zona calenta i el llançament de corda no formen part de l'acrònim.",
+   "p": "25"
+  },
+  {
+   "id": "t34-d009",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "En la recerca a peu per la riba, quina característica correspon al rastreig extensiu i no a l'intensiu?",
+   "o": [
+    "Es fa sovint en grups reduïts, amb documentació fotogràfica o anotacions precises.",
+    "Es pot complementar amb pals o sondes en zones amb poca visibilitat de l'aigua.",
+    "Es prioritzen camins, zones d'acumulació d'aigua, vehicles o accessos bloquejats.",
+    "Està indicat quan se sospita que la víctima està parcialment oculta."
+   ],
+   "a": 2,
+   "e": "Prioritzar camins, zones d'acumulació d'aigua, vehicles o accessos bloquejats és propi del rastreig extensiu (ràpid, ampli, basat en la resposta de la víctima). Els grups reduïts amb documentació, l'ús de pals o sondes i la sospita de víctima oculta corresponen al rastreig intensiu.",
+   "p": "18"
+  },
+  {
+   "id": "t34-d010",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Sobre els episodis greus d'inundacions a Catalunya que esmenta el manual, quina associació és correcta?",
+   "o": [
+    "Riuada del Vallès Occidental: 1971, amb 21 persones mortes.",
+    "Riuades del Bages i Baix Llobregat: 1962, amb gairebé 1.000 persones mortes.",
+    "Riuada de Tarragona: 1994.",
+    "Riuades de les Terres de l'Ebre: 1994, 2018 i 2021."
+   ],
+   "a": 2,
+   "e": "El manual cita la riuada de Tarragona de 1994. La del Vallès Occidental va ser el 1962 (gairebé 1.000 morts), les del Bages i Baix Llobregat el 1971 (21 morts), i les de les Terres de l'Ebre els anys 2018, 2021 i 2023. Els distractors intercanvien dates i xifres.",
+   "p": "4"
+  },
+  {
+   "id": "t34-d011",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin avantatge té l'helicòpter respecte dels drons en la recerca en inundacions?",
+   "o": [
+    "Capta imatges en directe i fa el seguiment de víctimes.",
+    "Permet avaluar el moviment de l'aigua i fer reconeixement sense exposar personal operatiu.",
+    "Pot recórrer grans extensions i intervenir activament si troba una víctima.",
+    "Pot treballar sense exposar personal en zones inaccessibles per terra."
+   ],
+   "a": 2,
+   "e": "L'helicòpter recorre grans extensions en poc temps i té capacitat per intervenir activament si troba una víctima. Captar imatges en directe, fer seguiment de víctimes i avaluar el moviment de l'aigua sense exposar personal són avantatges que el manual atribueix als drons.",
+   "p": "19-20"
+  },
+  {
+   "id": "t34-d012",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, per què les embarcacions sense motor són útils sobretot en rescats de curta distància?",
+   "o": [
+    "Perquè són més lentes i exigents físicament.",
+    "Perquè no es poden fer servir amb víctimes submergides properes.",
+    "Perquè només poden navegar amb corrent suau o moderat.",
+    "Perquè tenen menys capacitat de càrrega que les de motor."
+   ],
+   "a": 0,
+   "e": "El manual les considera útils en rescats de curta distància perquè són més lentes i exigents físicament. La prohibició d'operar amb víctimes submergides properes es refereix a les embarcacions amb motor, igual que l'eficiència en corrents suaus o moderats; la capacitat de càrrega no s'esmenta.",
+   "p": "19"
+  },
+  {
+   "id": "t34-d013",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "q": "Sobre els tipus d'inundacions que descriu el manual, quina afirmació és INCORRECTA?",
+   "o": [
+    "Les inundacions fluvials són habituals en conques petites amb pendents acusades i passen de cabal nul a onada destructiva en minuts.",
+    "Les inundacions per avinguda sobtada són les més perilloses per la seva velocitat, la seva força i la falta d'avís previ.",
+    "Les inundacions urbanes, tot i ser de menor envergadura, poden generar greus afectacions puntuals a serveis, mobilitat i seguretat.",
+    "En les inundacions fluvials l'augment del cabal és progressiu, però pot assolir valors molt elevats i persistir hores o dies."
+   ],
+   "a": 0,
+   "e": "Les conques petites amb pendents acusades i el pas de cabal nul a onada destructiva en minuts són propis de les inundacions per avinguda sobtada (flash floods); les fluvials són habituals en conques grans i rius principals. Les altres tres afirmacions reprodueixen el manual.",
+   "p": "9"
   }
  ]
 }

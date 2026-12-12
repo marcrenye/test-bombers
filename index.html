@@ -80,6 +80,8 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:6px;background:var(--line)}
 .tag.code{font-weight:500;color:var(--mute);background:transparent;border:1px solid var(--line);user-select:all}
 .tag.of{background:var(--yel);color:#1b1617}
+.tag.dif{background:#6b0f1a;color:#fff}
+.seg.wrap{flex-wrap:wrap}.seg.wrap button{flex:1 1 30%}
 .q{font-size:clamp(20px,4.6vw,25px);font-weight:600;line-height:1.3;margin:0 0 16px;font-family:Barlow,system-ui,sans-serif}
 .opt{display:flex;gap:12px;width:100%;text-align:start;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;min-height:52px;line-height:1.4}
 .opt .l{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--mute);display:grid;place-items:center;font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:17px}
@@ -286,7 +288,10 @@ function setSync(m){syncMsg=m;refreshSyncCard()}
 const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<=Date.now()).map(([id])=>id);
 function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
 
-let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves"};
+let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves",pct:50};
+try{const v=+localStorage.getItem("bombers_pct");if([25,50,75].includes(v))cfg.pct=v}catch(e){}
+/* Tipus: totes · oficials · generades (sense difícils) · dificils · barrejat (totes, amb un % de difícils) */
+const filt=q=>cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?(!q.of&&!q.d):cfg.tipus==="dificils"?!!q.d:true;
 let uiSave=false,uiDel=null,justDragged=false;
 const presetList=()=>Object.entries(store.presets).filter(([,v])=>!v.del).sort((a,b)=>(a[1].o??1e15+(a[1].c||0))-(b[1].o??1e15+(b[1].c||0)));
 /* Arrossegar per reordenar: mantenir premut ~0,45 s i moure */
@@ -321,6 +326,12 @@ function seenCount(){const c={};for(const h of store.hist)c[h[1]]=(c[h[1]]||0)+1
 const dupKey=q=>q.of?q.of.conv+"|"+q.q.toLowerCase().replace(/[^a-z0-9à-ü]+/g," ").trim():q.id;
 const uniq=L=>{const s=new Set();return L.filter(q=>{const k=dupKey(q);if(s.has(k))return false;s.add(k);return true})};
 function pickIds(P,n){
+  if(cfg.tipus==="barrejat"){const D=P.filter(q=>q.d),R=P.filter(q=>!q.d);
+    let nd=Math.min(D.length,Math.round(n*cfg.pct/100)),nr=Math.min(R.length,n-nd);nd=Math.min(D.length,n-nr);
+    return [...pick1(D,nd),...pick1(R,nr)]}
+  return pick1(P,n);
+}
+function pick1(P,n){
   if(cfg.sel==="aleatori")return uniq(shuffle(P)).slice(0,n).map(q=>q.id);
   const c=seenCount();
   return uniq(shuffle(P).sort((a,b)=>(c[a.id]||0)-(c[b.id]||0))).slice(0,n).map(q=>q.id);
@@ -328,8 +339,8 @@ function pickIds(P,n){
 let run=null,errTema="tots";
 const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
 
-const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.tema)&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of))));
-const tagHtml=q=>`<span class="tag">Tema ${q.tema}</span>`+(q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
+const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.tema)&&filt(q)));
+const tagHtml=q=>`<span class="tag">Tema ${q.tema}</span>`+(q.d?`<span class="tag dif">Difícil</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
 const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id)n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
 
 function setTab(t){
@@ -342,7 +353,7 @@ function setTab(t){
 /* ---------- PANTALLA: CONFIGURACIÓ ---------- */
 function viewSetup(){
   run=null;setTab("new");updBadge();
-  const temaCount=t=>BANC.filter(q=>q.tema==t&&(cfg.tipus==="totes"||(cfg.tipus==="oficials"?q.of:!q.of))).length;
+  const temaCount=t=>BANC.filter(q=>q.tema==t&&filt(q)).length;
   const max=pool().length;if(cfg.n>max)cfg.n=max;if(cfg.n<1&&max)cfg.n=Math.min(20,max);
   const all=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
   app.innerHTML=`
@@ -363,7 +374,11 @@ function viewSetup(){
     <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
-    <div class="seg">${[["totes","Totes"],["oficials","Només oficials"],["generades","Només generades"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
+    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["dificils","Difícils"],["barrejat","Barreja amb difícils"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
+    ${cfg.tipus==="barrejat"?`<p style="margin:12px 0 6px;font-weight:600">Percentatge de preguntes difícils</p>
+      <div class="seg">${[25,50,75].map(v=>`<button data-pc="${v}" aria-pressed="${cfg.pct===v}">${v}%</button>`).join("")}</div>
+      <p class="hint">${(()=>{const P=pool(),d=P.filter(q=>q.d).length;const nd=Math.min(d,Math.round(cfg.n*cfg.pct/100));return `En un test de ${cfg.n}: ${nd} difícils i ${cfg.n-nd} de la resta (oficials i generades). Hi ha ${d} difícils als temes triats.`})()}</p>`
+    :`<p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari (sense les difícils).",dificils:"Preguntes elaborades amb l'estil dels exàmens: opcions molt semblants, incompletes o amb una dada canviada."}[cfg.tipus]}</p>`}
   </div>
   <div class="sec"><h2>Selecció de preguntes</h2>
     <div class="seg">${[["noves","Primer les no vistes"],["aleatori","Totalment aleatori"]].map(([k,l])=>`<button data-s="${k}" aria-pressed="${cfg.sel===k}">${l}</button>`).join("")}</div>
@@ -392,6 +407,7 @@ function viewSetup(){
       store.presets[now.toString(36)+Math.random().toString(36).slice(2,5)]={name,temes:[...cfg.temes].sort((a,b)=>a-b),c:now,t:now,o:presetList().length};save();uiSave=false;viewSetup()};
     pok.onclick=doSave;document.getElementById("pName").onkeydown=e=>{if(e.key==="Enter")doSave();if(e.key==="Escape"){uiSave=false;viewSetup()}}}
   app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
+  app.querySelectorAll("[data-pc]").forEach(b=>b.onclick=()=>{cfg.pct=+b.dataset.pc;try{localStorage.setItem("bombers_pct",cfg.pct)}catch(e){}viewSetup()});
   app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{cfg.sel=b.dataset.s;try{localStorage.setItem("bombers_sel",cfg.sel)}catch(e){}viewSetup()});
   app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{if(+b.dataset.n<=max){cfg.n=+b.dataset.n;viewSetup()}});
   const nq=document.getElementById("nq");
@@ -647,7 +663,7 @@ function viewStats(){
   const tRows="";
   /* Oficials vs generades */
   const og=f=>{const a=H.filter(h=>f(byId[h[1]]));return {n:a.length,p:pc(a.filter(h=>h[2]===1).length,a.length)}};
-  const O=og(q=>q.of),G=og(q=>!q.of);
+  const O=og(q=>q.of),G=og(q=>!q.of&&!q.d),Df=og(q=>q.d);
   /* Simulacres */
   const S=store.tests.filter(t=>t.sim);
   /* Més fallades */
@@ -674,8 +690,8 @@ function viewStats(){
 
     <h3 style="font-size:17px;margin:14px 0 6px">Evolució de la nota dels simulacres</h3>${simChart}
   </div>
-  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Oficials vs. generades</h2>
-    ${[["Preguntes oficials",O],["Preguntes generades",G]].map(([l,x])=>`<div class="trow"><div class="h"><b>${l}</b><span>${x.n?x.p+"%":"–"}</span></div>${x.n?`<div class="trk"><i style="width:${x.p}%;background:${col(x.p)}"></i></div>`:""}<span class="hint">${x.n} respostes</span></div>`).join("")}
+  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Oficials, generades i difícils</h2>
+    ${[["Preguntes oficials",O],["Preguntes generades",G],["Preguntes difícils",Df]].map(([l,x])=>`<div class="trow"><div class="h"><b>${l}</b><span>${x.n?x.p+"%":"–"}</span></div>${x.n?`<div class="trk"><i style="width:${x.p}%;background:${col(x.p)}"></i></div>`:""}<span class="hint">${x.n} respostes</span></div>`).join("")}
   </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Encert per setmanes</h2>${wHtml||`<p class="hint">Sense dades.</p>`}</div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Per tema</h2><p class="hint" style="margin:0">Encert: verd ≥70%, groc 50-69%, vermell &lt;50%. Cobertura (blau): percentatge de preguntes del tema que ja has vist. Els temes no practicats surten sempre al final quan ordenes per encert.</p><div id="tSort">${srtHtml()}</div><div id="tList">${sortRows()}</div></div>

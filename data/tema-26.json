@@ -1637,6 +1637,230 @@
    "a": 2,
    "e": "La tècnica més efectiva és la remoció del material amb eines manuals si hi ha poca acumulació, o amb maquinària pesada, mentre s'aplica aigua a alta pressió als punts calents.",
    "p": "22"
+  },
+  {
+   "id": "t26-d001",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons la sistemàtica de treball davant d'un incendi de vehicle modern, quin és l'ordre correcte dels passos que van entre el reconeixement inicial i l'aplicació de tàctiques d'extinció?",
+   "o": [
+    "Establir el perímetre i protegir del trànsit, valorar els riscos segons la propulsió, verificar víctimes, utilitzar EPI i ERA.",
+    "Valorar els riscos segons la propulsió, verificar víctimes, establir el perímetre i protegir del trànsit, utilitzar EPI i ERA.",
+    "Valorar els riscos segons la propulsió, establir el perímetre i protegir del trànsit, verificar víctimes, utilitzar EPI i ERA.",
+    "Verificar víctimes, valorar els riscos segons la propulsió, establir el perímetre i protegir del trànsit, utilitzar EPI i ERA."
+   ],
+   "a": 2,
+   "e": "La sistemàtica té 7 passos: aproximació segura, reconeixement inicial, valorar riscos segons la propulsió, establir perímetre i protegir del trànsit, verificar víctimes i prioritzar-ne el rescat, EPI i ERA, i tàctiques d'extinció amb vigilància posterior. La trampa és avançar el perímetre o la verificació de víctimes, que són passos vehins.",
+   "p": "7"
+  },
+  {
+   "id": "t26-d002",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, l'estratègia d'extinció en un incendi de vehicle dièsel:",
+   "o": [
+    "És similar a la dels vehicles de benzina, i el control dels vessaments amb escuma o absorbents és prioritari",
+    "Evita aplicar aigua directament sobre el dipòsit per no desactivar-ne els dispositius d'alleujament de pressió",
+    "Exigeix refredar de manera sostinguda i monitoritzar la temperatura almenys durant una hora",
+    "Permet valorar deixar cremar el vehicle si no afecta l'entorn, protegint només les exposicions properes"
+   ],
+   "a": 0,
+   "e": "Per al dièsel, el manual diu que, tot i que el gasoil és menys volàtil, els vessaments generen flames molt persistents; l'estratègia és similar a la de la benzina i el control dels vessaments amb escuma o absorbents és prioritari. Evitar l'aigua sobre els cilindres és propi del GNC, i el refredament sostingut amb monitorització d'una hora i l'opció de deixar cremar, dels vehicles elèctrics i híbrids.",
+   "p": "14"
+  },
+  {
+   "id": "t26-d003",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de riscos per sistema de propulsió, quin d'aquests riscos s'atribueix al GLP?",
+   "o": [
+    "Alta pressió dels dipòsits.",
+    "Possibilitat d'efecte torxa.",
+    "Atmosfera inflamable en espais confinats.",
+    "Evaporació sobtada amb formació de núvol inflamable."
+   ],
+   "a": 1,
+   "e": "Al GLP la taula li atribueix risc de BLEVE, possibilitat d'efecte torxa i ser un gas pesant acumulable en zones baixes. L'alta pressió dels dipòsits i l'atmosfera inflamable en espais confinats són del GNC, i l'evaporació sobtada amb núvol inflamable és del GNL.",
+   "p": "9"
+  },
+  {
+   "id": "t26-d004",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "A quin sistema de propulsió atribueix la taula de riscos el «perill en espais poc ventilats», juntament amb el risc criogènic?",
+   "o": [
+    "GNC (gas natural comprimit).",
+    "Hidrogen.",
+    "GNL (gas natural liquat).",
+    "GLP (gas liquat del petroli)."
+   ],
+   "a": 2,
+   "e": "El GNL té risc criogènic, evaporació sobtada amb núvol inflamable i perill en espais poc ventilats. El GNC té «atmosfera inflamable en espais confinats» i l'hidrogen «risc especialment alt en espais confinats», formulacions properes però no idèntiques; el GLP és el gas pesant que s'acumula en zones baixes.",
+   "p": "9"
+  },
+  {
+   "id": "t26-d005",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "En quin d'aquests vehicles el manual admet fer servir línies d'aigua per refredar directament els dipòsits en flames o amb flames que hi incideixin?",
+   "o": [
+    "Vehicles amb GLP.",
+    "Vehicles amb GNC.",
+    "Vehicles amb GNL.",
+    "Vehicles amb pila d'hidrogen."
+   ],
+   "a": 0,
+   "e": "Entre els vehicles de gas, només per al GLP el manual diu que es poden fer servir línies d'aigua per refredar els dipòsits en flames o amb flames que hi incideixin. En GNC l'aigua directa pot desactivar els dispositius d'alleujament de pressió, en GNL està desaconsellada i en hidrogen cal evitar atacar la flama: en tots tres l'aigua només protegeix exposicions properes.",
+   "p": "14"
+  },
+  {
+   "id": "t26-d006",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el tipus de raig amb la línia de Ø25 en alta pressió és CORRECTA segons el manual?",
+   "o": [
+    "En vehicles s'inicia amb raig difós a la màxima distància efectiva; en contenidors es treballa amb raig directe a distància prudent.",
+    "En vehicles s'inicia amb raig directe a la màxima distància efectiva; en contenidors es treballa amb raig difós a distància prudent.",
+    "Tant en vehicles com en contenidors s'inicia l'atac amb raig directe a la màxima distància efectiva possible.",
+    "Tant en vehicles com en contenidors s'inicia l'atac amb raig difós a una distància prudent del focus."
+   ],
+   "a": 1,
+   "e": "En vehicles la intensitat es redueix a la màxima distància efectiva utilitzant inicialment el raig directe (el con d'atac és per autoprotecció i refredament). En contenidors es treballa a distància prudent amb raig difós per controlar radiació i flama. Els distractors intercanvien o unifiquen els dos criteris.",
+   "p": "13 i 19"
+  },
+  {
+   "id": "t26-d007",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "En quin d'aquests escenaris el manual recomana l'escuma de baixa expansió sense esmentar la de mitjana expansió?",
+   "o": [
+    "Contenidors amb sospita de líquids inflamables.",
+    "Grans acumulacions de pneumàtics incendiats.",
+    "Concentracions de material sòlid a l'exterior.",
+    "Vessaments de combustible en incendis de vehicles."
+   ],
+   "a": 3,
+   "e": "Per a vessaments en incendis de vehicles es prioritza l'escuma de baixa expansió o, en menor mesura, absorbents. En contenidors amb líquids inflamables i en pneumàtics es parla d'escuma de baixa o mitjana expansió, i en material sòlid acumulat d'humectants o escuma sense especificar expansió.",
+   "p": "13, 19, 20 i 21"
+  },
+  {
+   "id": "t26-d008",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, què ha d'incloure la intervenció en un incendi de plàstics i gomes?",
+   "o": [
+    "L'aplicació d'aigua a alta pressió mentre es remou el material per arribar als punts calents",
+    "El control de la propagació amb tallafocs i, si cal, permetre que la combustió es consumeixi",
+    "L'atac amb aigua polvoritzada i l'ús d'agents escumògens o humectants que evitin reignicions",
+    "L'ús d'escuma de baixa o mitja expansió per sufocar les flames superficials i reduir el fum"
+   ],
+   "a": 2,
+   "e": "Per a plàstics i gomes, el manual indica l'atac amb aigua polvoritzada per refredar i contenir la combustió i l'ús d'agents escumògens o humectants que ajudin a evitar reignicions. L'aigua a alta pressió amb remoció és la tècnica dels abocadors, i el control amb tallafocs i l'escuma de baixa o mitja expansió són les mesures per a grans acumulacions de pneumàtics.",
+   "p": "21"
+  },
+  {
+   "id": "t26-d009",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Per a quin risc general dels incendis de vehicles el manual recomana evitar situar-se directament davant del capó, la porta posterior o les rodes?",
+   "o": [
+    "Projecció i fractura de components.",
+    "Combustibles líquids i gasosos.",
+    "Riscos elèctrics de l'alta tensió.",
+    "Sistemes pressuritzats i estructurals."
+   ],
+   "a": 3,
+   "e": "Pels airbags, pretensors, suspensions pneumàtiques i cilindres hidràulics, que poden actuar de manera brusca, s'evita el capó, la porta posterior i les rodes. Per a la projecció i fractura de components la recomanació és diferent: mantenir distància lateral i angular i no situar-se davant o darrere dels eixos.",
+   "p": "8"
+  },
+  {
+   "id": "t26-d010",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "En quin cas pot caldre, segons el manual, desplegar un AGO complet en un incendi de contenidors?",
+   "o": [
+    "Quan el foc és més intens o hi ha diversos contenidors afectats o amb riscos associats.",
+    "Quan l'incendi es produeix en una zona urbana densament poblada o en un túnel.",
+    "Sempre que el contenidor afectat sigui soterrat o semisoterrat.",
+    "Sempre que hi hagi sospita de líquids inflamables a l'interior."
+   ],
+   "a": 0,
+   "e": "Per als contenidors, normalment n'hi ha prou amb un perímetre bàsic d'autoprotecció i l'AGO complet es reserva per a foc més intens o diversos contenidors afectats o amb riscos associats. Els túnels i les zones urbanes denses són els criteris d'AGO per als incendis de vehicles; els líquids inflamables condicionen l'agent extintor, no el zonatge.",
+   "p": "10 i 19"
+  },
+  {
+   "id": "t26-d011",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, per quins dos motius els vehicles amb pila d'hidrogen presenten un risc elevat?",
+   "o": [
+    "La pressió extrema dels dipòsits i el risc criogènic.",
+    "La pressió extrema dels dipòsits i la invisibilitat de la flama.",
+    "La invisibilitat de la flama i el risc de thermal runaway.",
+    "La invisibilitat de la flama i l'acumulació en zones baixes."
+   ],
+   "a": 1,
+   "e": "El manual diu que els vehicles amb pila d'hidrogen presenten risc elevat per la pressió extrema dels dipòsits i la invisibilitat de la flama. El risc criogènic és del GNL, el thermal runaway de les bateries de liti i l'acumulació en zones baixes del GLP, que és un gas pesant.",
+   "p": "14"
+  },
+  {
+   "id": "t26-d012",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "En quin d'aquests incendis urbans el manual indica aplicar aigua a alta pressió per arribar als punts calents mentre es remou el material?",
+   "o": [
+    "Grans acumulacions de pneumàtics.",
+    "Concentracions de material sòlid a l'exterior.",
+    "Plàstics i gomes.",
+    "Abocadors i escombraries."
+   ],
+   "a": 3,
+   "e": "En abocadors la tècnica més efectiva és la remoció amb eines manuals o maquinària pesada mentre s'aplica aigua a alta pressió. En material sòlid i en plàstics es recomana aigua polvoritzada (o con d'atac), i en pneumàtics controlar la propagació, tallafocs i escuma de baixa o mitja expansió.",
+   "p": "20, 21 i 22"
+  },
+  {
+   "id": "t26-d013",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de riscos per sistema de propulsió, quin d'aquests riscos NO s'atribueix als vehicles elèctrics i híbrids?",
+   "o": [
+    "Circuits d'alt voltatge amb risc d'electrocució.",
+    "Flama persistent i difícil d'extingir.",
+    "Flama invisible i difícil detecció.",
+    "Bateries d'ions de liti amb risc de thermal runaway."
+   ],
+   "a": 2,
+   "e": "Als elèctrics i híbrids la taula els atribueix alt voltatge, thermal runaway, flama persistent i difícil d'extingir i reignició hores o dies després. La flama invisible i difícil detecció és de l'hidrogen (i la flama invisible en torxa, del GNC).",
+   "p": "9"
+  },
+  {
+   "id": "t26-d014",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin comportament poden tenir els dipòsits de combustible d'un vehicle exposats a la calor?",
+   "o": [
+    "El de plàstic pot vessar benzina i el de gas comprimit pot patir un augment de pressió.",
+    "El de plàstic pot patir un augment de pressió i el de gas comprimit pot vessar el gas liquat.",
+    "El de plàstic pot provocar una BLEVE i el de gas comprimit pot vessar per fusió del dipòsit.",
+    "El de plàstic i el de gas comprimit poden fondre's i vessar sobtadament el contingut."
+   ],
+   "a": 0,
+   "e": "A l'apartat de combustibles líquids i gasosos el manual diu que un dipòsit de plàstic exposat a temperatura pot vessar benzina i que un dipòsit de gas comprimit pot veure's afectat per un augment de pressió; per això es recomana refredar-los. Els distractors intercanvien els comportaments o atribueixen la BLEVE (pròpia del GLP) al dipòsit de plàstic.",
+   "p": "8"
   }
  ]
 }

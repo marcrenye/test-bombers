@@ -1997,6 +1997,262 @@
    "a": 2,
    "e": "En la situació 3 el vehicle s'atura en el lloc més ampli i lliure de vegetació possible, deixant espais adequats per al refugi del personal.",
    "p": "39-40"
+  },
+  {
+   "id": "t25-d001",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons el sistema CPS, quina alineació té un foc que puja per un pendent en una orientació nord (obaga) al migdia, amb el vent bufant a favor del front?",
+   "o": [
+    "3/3, plena alineació",
+    "2/3, mitja alineació",
+    "1/3, poca alineació",
+    "0/3, fora d'alineació"
+   ],
+   "a": 1,
+   "e": "El pendent ascendent suma 1 i el vent a favor del front suma 1, però l'orientació nord és freda i no suma: 2/3, mitja alineació. La plena alineació (3/3) requeriria també una orientació calenta (solell), com en l'exemple del manual del pendent orientat al sud al migdia.",
+   "p": "24-25"
+  },
+  {
+   "id": "t25-d002",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Quin és el TERCER pas del procés de valoració en 5 passos del CPS?",
+   "o": [
+    "Determinar l'alineació de forces actual",
+    "Interpretar l'efecte del canvi (a millor o a pitjor)",
+    "Localitzar els punts de canvi d'alineació",
+    "Planificar l'actuació en funció del comportament previst"
+   ],
+   "a": 2,
+   "e": "Els passos són: 1) identificar la tipologia, 2) determinar l'alineació actual, 3) localitzar els punts de canvi d'alineació, 4) interpretar l'efecte del canvi i 5) planificar l'actuació. La trampa és confondre localitzar el canvi (pas 3) amb interpretar-ne l'efecte (pas 4).",
+   "p": "26-27"
+  },
+  {
+   "id": "t25-d003",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Quina associació entre generació d'incendis forestals i característica principal és correcta?",
+   "o": [
+    "Segona generació: problemàtica de la interfase urbana-forestal",
+    "Tercera generació: intensitat i focus secundaris a gran distància",
+    "Quarta generació: simultaneïtat de diversos grans incendis",
+    "Cinquena generació: gran velocitat de propagació dels focs"
+   ],
+   "a": 1,
+   "e": "La tercera generació (1980-2000) es caracteritza per la intensitat i els focus secundaris a gran distància. La interfase urbana-forestal és de la quarta, la simultaneïtat de grans incendis de la cinquena i la gran velocitat de propagació de la segona: els distractors intercanvien generacions.",
+   "p": "7"
+  },
+  {
+   "id": "t25-d004",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre cronològic correcte d'aquestes fites del sistema d'incendis forestals a Catalunya?",
+   "o": [
+    "Naixement de les ADF, programa Foc Verd, creació del GRAF, regulació del foc tècnic",
+    "Programa Foc Verd, naixement de les ADF, creació del GRAF, regulació del foc tècnic",
+    "Naixement de les ADF, creació del GRAF, programa Foc Verd, regulació del foc tècnic",
+    "Naixement de les ADF, programa Foc Verd, regulació del foc tècnic, creació del GRAF"
+   ],
+   "a": 0,
+   "e": "L'ordre és: ADF el 1986, Foc Verd el 1994, GRAF el 1999 i regulació de l'ús del foc tècnic (cremes prescrites) el 2006. Els distractors intercanvien dues fites consecutives.",
+   "p": "5"
+  },
+  {
+   "id": "t25-d005",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Respecte als focs de superfície, quina associació entre intensitat i característiques és correcta?",
+   "o": [
+    "Baixa intensitat: flames de fins a tres metres, fàcilment aturades per petits obstacles",
+    "Alta intensitat: flames de més de tres metres que poden saltar pistes",
+    "Mitjana intensitat: flames de més de cinc metres que poden saltar carreteres",
+    "Mitjana intensitat: flames de fins a tres metres, que poden saltar pistes i afectar capçades"
+   ],
+   "a": 3,
+   "e": "Baixa intensitat: flames de menys d'un metre; mitjana: fins a tres metres, poden saltar pistes i afectar puntualment matolls i capçades; alta: més de cinc metres, focus secundaris a llarga distància i poden saltar carreteres. Els distractors barregen els llindars i els efectes.",
+   "p": "14-15"
+  },
+  {
+   "id": "t25-d006",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Quin dels criteris següents NO és un dels que el manual fa servir per definir un gran incendi forestal (GIF)?",
+   "o": [
+    "Mantenir de forma sostinguda una velocitat, intensitat i longitud de flama que supera la capacitat d'extinció",
+    "Poder afectar de forma important la població",
+    "Afectar més de 100 ha de massa arbrada",
+    "Afectar més de 500 ha"
+   ],
+   "a": 2,
+   "e": "Un GIF és l'incendi que supera de forma sostinguda la capacitat dels sistemes d'extinció, que pot afectar de forma important la població o que afecta més de 500 ha. No hi ha cap criteri de 100 ha de massa arbrada.",
+   "p": "16"
+  },
+  {
+   "id": "t25-d007",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Un incendi forestal propaga cap al sud. Segons el criteri dels Bombers de la Generalitat, com s'identifiquen els sectors del flanc situat a l'est?",
+   "o": [
+    "Amb números senars (1, 3, 5...)",
+    "Amb números parells (2, 4, 6...)",
+    "Amb lletres en sentit horari (A, B, C...)",
+    "Com a «Zone Est»"
+   ],
+   "a": 0,
+   "e": "Els flancs s'anomenen mirant des del darrere de l'incendi cap al cap: si el foc avança cap al sud, l'est queda a l'esquerra. El flanc esquerre es numera amb senars. Les lletres en sentit horari són el sistema dels EUA i la «Zone» el francès.",
+   "p": "9, 11"
+  },
+  {
+   "id": "t25-d008",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quan comença l'etapa de remat en l'extinció d'un incendi forestal?",
+   "o": [
+    "Quan el foc està estabilitzat i ja no supera la capacitat d'extinció.",
+    "Un cop el foc ja està controlat.",
+    "Quan s'han definit els punts d'ancoratge i les línies de defensa.",
+    "Quan l'incendi es dona per extingit."
+   ],
+   "a": 1,
+   "e": "La rematada comença un cop el foc ja està controlat, per eliminar els focus calents i les restes actives dins del perímetre. Estabilitzar el foc i definir els ancoratges i les línies de defensa són objectius de l'etapa d'atac, i la declaració d'extingit marca el final de la rereguarda.",
+   "p": "33"
+  },
+  {
+   "id": "t25-d009",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes característiques NO correspon als focs de subsòl segons el manual?",
+   "o": [
+    "Propagació lenta però persistent.",
+    "Generen molt de fum i poden passar desapercebuts a simple vista.",
+    "Poden continuar latents durant dies o setmanes si no es rematen bé.",
+    "Normalment s'aturen fàcilment amb petits obstacles."
+   ],
+   "a": 3,
+   "e": "Aturar-se fàcilment amb petits obstacles és propi dels focs de superfície de baixa intensitat. Dels focs de subsòl, el manual diu que tenen una propagació lenta però persistent, que generen molt de fum, que poden passar desapercebuts i que poden continuar latents durant dies o setmanes.",
+   "p": "14"
+  },
+  {
+   "id": "t25-d010",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina associació entre una observació de la columna de fum i la seva interpretació és CORRECTA?",
+   "o": [
+    "Columna blanca, espessa i que puja ràpidament: foc feble sobre combustible humit.",
+    "Columna difusa i poc definida: molta energia i elevació convectiva forta.",
+    "Columna de color gris: combustió parcial i humitat mitjana del combustible.",
+    "Columna partida: foc concentrat en un únic focus."
+   ],
+   "a": 2,
+   "e": "La columna grisa indica combustió parcial i humitat mitjana. L'exemple del manual diu que una columna blanca, espessa i que puja ràpidament indica un foc intens; la columna difusa indica un foc feble, i la partida, vents canviants o inestabilitat atmosfèrica.",
+   "p": "22"
+  },
+  {
+   "id": "t25-d011",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula comparativa de patrons de propagació, quina associació entre patró i propagació típica és CORRECTA?",
+   "o": [
+    "De vent: múltiples focus, a pulsacions.",
+    "Topogràfic: ascendent i moderada.",
+    "Convectiu: canvis sobtats de direcció.",
+    "Tempesta: ràpida i extensa."
+   ],
+   "a": 1,
+   "e": "El patró topogràfic té una propagació típica ascendent i moderada. La ràpida i extensa és la del patró de vent, la de múltiples focus a pulsacions és la del convectiu i els canvis sobtats de direcció són propis del patró amb tempesta.",
+   "p": "21"
+  },
+  {
+   "id": "t25-d012",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "En la situació 2 de la maniobra d'autoprotecció per atrapament d'autobomba, on se situa la llança de la línia de 25 mm pressuritzada?",
+   "o": [
+    "Dirigida cap al front de flames",
+    "A la zona d'ombra",
+    "Sobre els baixos del vehicle",
+    "Dins de la cabina amb la dotació"
+   ],
+   "a": 1,
+   "e": "A la situació 2 el vehicle s'orienta entre 45º i 60º amb la cabina a l'ombra del foc i la llança de la línia de 25 mm pressuritzada a la zona d'ombra. Cobrir els baixos del camió és una acció de la situació 3, quan la dotació surt del vehicle.",
+   "p": "39-40"
+  },
+  {
+   "id": "t25-d013",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en quins elements observables sobre el terreny es basa el Campbell Prediction System (CPS) i quan va néixer?",
+   "o": [
+    "Vent, pendent i combustible; a finals dels anys 80.",
+    "Vent, pendent i radiació solar; a la dècada del 1970.",
+    "Vent, pendent i radiació solar; a finals dels anys 80.",
+    "Vent, humitat relativa i radiació solar; a finals dels anys 90."
+   ],
+   "a": 2,
+   "e": "El CPS neix als Estats Units a finals dels anys 80 i es basa en tres elements observables: el vent, el pendent i la radiació solar, que es valora amb l'orientació. El combustible és un factor dels patrons de propagació, però no del CPS, i la dècada del 1970 correspon a l'origen de l'ICS.",
+   "p": "24"
+  },
+  {
+   "id": "t25-d014",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests projectes de recerca NO figura entre les col·laboracions del GRAF que esmenta el manual?",
+   "o": [
+    "Fire Paradox",
+    "FIRE-RES",
+    "FireSmart",
+    "EWED"
+   ],
+   "a": 2,
+   "e": "El manual esmenta la col·laboració del GRAF en els projectes Fire Paradox, FIRE-RES i EWED, a més dels seus propis projectes d'investigació. FireSmart no hi apareix.",
+   "p": "8"
+  },
+  {
+   "id": "t25-d015",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons la classificació de maniobres del manual, quin d'aquests mitjans s'inclou entre les maniobres d'atac paral·lel o indirecte, i NO entre les d'atac directe?",
+   "o": [
+    "Els mitjans aeris.",
+    "La maquinària pesada.",
+    "Les eines manuals.",
+    "Les línies d'aigua."
+   ],
+   "a": 1,
+   "e": "El manual inclou la maquinària pesada entre les maniobres d'atac indirecte, juntament amb les línies de defensa i el foc tècnic. L'atac directe es fa sobre el front de flames mitjançant aigua, eines manuals o mitjans aeris.",
+   "p": "27, 30-31"
+  },
+  {
+   "id": "t25-d016",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de nivells de seguretat del manual, quina associació entre nivell i funció és CORRECTA?",
+   "o": [
+    "Aplicació tàctica: anàlisi de riscos globals, zones d'exclusió i organització de sectors.",
+    "Seguretat global de l'incident: ús correcte de l'EPI, coneixement de la maniobra, atenció a l'entorn i LACES.",
+    "Responsabilitat individual: maniobres amb mètodes segurs, amb límits clars, zones segures i vigilància.",
+    "Pla d'acció: definir l'estratègia, els objectius i els recursos, i preveure els punts crítics."
+   ],
+   "a": 3,
+   "e": "El pla d'acció defineix l'estratègia, els objectius i els recursos, i ha de preveure els punts crítics. L'anàlisi de riscos globals i els sectors corresponen a la seguretat global de l'incident, les maniobres amb mètodes segurs a l'aplicació tàctica, i l'EPI i el LACES a la responsabilitat individual.",
+   "p": "35"
   }
  ]
 }

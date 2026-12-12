@@ -2210,6 +2210,326 @@
    "a": 1,
    "e": "L'energia elèctrica és la potència consumida al llarg del temps i es mesura en watt-hora (Wh) o kilowatt-hora (kWh). Trampa: KW/h i W/h són quocients sense sentit i J/s equival al watt, que és unitat de potència, no d'energia.",
    "p": "8"
+  },
+  {
+   "id": "t11-d001",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, el símil dels tres operaris que colpegen una estaca, cadascun en un moment diferent del cicle, il·lustra que en el corrent trifàsic:",
+   "o": [
+    "La tensió de línia és exactament el triple de la tensió de fase.",
+    "Les tres ones coincideixen en fase i sumen la força en el mateix instant.",
+    "El neutre transporta el triple del corrent de cada fase.",
+    "La suma de potències instantànies és estable i el treball resultant és constant i uniforme."
+   ],
+   "a": 3,
+   "e": "El manual fa servir els tres operaris per explicar el desfasament de 120°: cadascun colpeja en un moment diferent i el treball és constant i uniforme, igual que la potència instantània total del trifàsic és estable. En un sistema equilibrat el corrent pel neutre és pràcticament zero, la tensió de línia és de 400 V (no el triple de 230 V) i les ones no estan en fase.",
+   "p": "18"
+  },
+  {
+   "id": "t11-d002",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons els exemples del manual, quina potència elèctrica té un Tesla Model 3?",
+   "o": [
+    "Entre 40 i 90 kW.",
+    "Entre 15 i 20 kW.",
+    "Entre 200 i 400 kW.",
+    "Entre 2 i 4 MW."
+   ],
+   "a": 2,
+   "e": "El manual dona una potència de 200 a 400 kW per al Tesla Model 3. Els valors de 40-90 i de 15-20 apareixen al manual, però en kWh: són l'energia emmagatzemada en la bateria d'un BEV i el consum per recórrer 100 km.",
+   "p": "8"
+  },
+  {
+   "id": "t11-d003",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons els exemples d'energia del manual, quanta energia consumeixen 4 bombetes de 25 W enceses durant 8 hores?",
+   "o": [
+    "0,2 kWh.",
+    "0,8 kWh.",
+    "8 kWh.",
+    "800 kWh."
+   ],
+   "a": 1,
+   "e": "L'energia és potència per temps: 4 · 25 W = 100 W; 100 W · 8 h = 800 Wh = 0,8 kWh, igual que l'exemple del manual d'una bombeta de 10 W durant 10 h (100 Wh = 0,1 kWh). Els 800 kWh confonen Wh amb kWh, i 0,2 kWh correspon a una sola bombeta.",
+   "p": "8"
+  },
+  {
+   "id": "t11-d004",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'exemple del manual, quina energia emmagatzema aproximadament una bateria Hilti de 22 V i 5,2 Ah?",
+   "o": [
+    "5,2 Wh.",
+    "Uns 115 Wh.",
+    "Uns 27 Wh.",
+    "Uns 115 Ah."
+   ],
+   "a": 1,
+   "e": "L'energia emmagatzemada és la tensió per la capacitat: 22 V · 5,2 Ah ≈ 115 Wh. El manual adverteix que no s'ha de confondre l'energia (Wh) amb la capacitat (Ah); 27 Wh surt de sumar els dos valors en lloc de multiplicar-los.",
+   "p": "8"
+  },
+  {
+   "id": "t11-d005",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quanta energia consumeix un cotxe elèctric per recórrer 100 km?",
+   "o": [
+    "Entre 10 i 20 kWh.",
+    "Entre 15 i 20 kWh.",
+    "Entre 40 i 90 kWh.",
+    "Entre 200 i 400 kW."
+   ],
+   "a": 1,
+   "e": "El manual xifra el consum d'un cotxe elèctric en 15-20 kWh cada 100 km. Els 10-20 kWh corresponen a la bateria d'un híbrid endollable (PHEV), els 40-90 kWh a la bateria d'un BEV i els 200-400 kW són una potència, no una energia.",
+   "p": "8"
+  },
+  {
+   "id": "t11-d006",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Dos receptors de 4 Ω i 8 Ω es connecten en sèrie a una font de 24 V. Quina caiguda de tensió hi ha en el receptor de 8 Ω?",
+   "o": [
+    "8 V.",
+    "12 V.",
+    "16 V.",
+    "24 V."
+   ],
+   "a": 2,
+   "e": "Rtotal = 4 + 8 = 12 Ω; I = 24 / 12 = 2 A, igual per a tots els elements en sèrie. La caiguda en el receptor de 8 Ω és Vi = I · Ri = 2 · 8 = 16 V (i 8 V en el de 4 Ω). Els 24 V serien la tensió de cada receptor si estiguessin en paral·lel.",
+   "p": "13"
+  },
+  {
+   "id": "t11-d007",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Un receptor de 2 Ω es connecta en sèrie amb un conjunt de dos receptors en paral·lel de 6 Ω i 3 Ω. Quina és la resistència total del circuit?",
+   "o": [
+    "11 Ω.",
+    "1 Ω.",
+    "6,5 Ω.",
+    "4 Ω."
+   ],
+   "a": 3,
+   "e": "Primer es calcula el paral·lel: 1/R = 1/6 + 1/3 = 1/2, és a dir, 2 Ω. Després se suma en sèrie: 2 + 2 = 4 Ω. Els 11 Ω surten de posar-ho tot en sèrie i 1 Ω de posar-ho tot en paral·lel.",
+   "p": "13-14"
+  },
+  {
+   "id": "t11-d008",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina d'aquestes és una conseqüència d'una sobretensió?",
+   "o": [
+    "Fa baixar el factor de potència perquè augmenta la potència reactiva.",
+    "Fa que els transformadors deixin de funcionar perquè el camp magnètic deixa de variar.",
+    "Pot danyar l'aïllament i provocar fuites de corrent, curtcircuits i escalfament per efecte Joule.",
+    "Fa que l'aparell augmenti el corrent per intentar mantenir la potència constant."
+   ],
+   "a": 2,
+   "e": "Les sobretensions poden destruir l'aïllament (fuites, risc de xoc i curtcircuits) i provocar un increment perillós de la intensitat que escalfa els components. L'augment de corrent per mantenir la potència constant és el risc de la subtensió, que és la trampa; les altres dues opcions no hi tenen relació.",
+   "p": "27"
+  },
+  {
+   "id": "t11-d009",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en una situació de tensió de pas, la diferència de potencial entre els peus d'una persona és més gran:",
+   "o": [
+    "Com més grans fa les passes, però només quan ja és lluny del cable.",
+    "Només si va calçada, perquè la sola uneix els dos punts de contacte.",
+    "Com més petites fa les passes i més lluny del cable es troba.",
+    "Com més grans fa les passes i més a prop del cable es troba."
+   ],
+   "a": 3,
+   "e": "El gradient de tensió és més gran a prop del cable i la diferència de potencial augmenta com més separats són els punts de contacte; per això la diferència entre peus creix amb la mida de la passa i amb la proximitat al cable, i es recomanen passos petits amb els peus junts.",
+   "p": "25-26"
+  },
+  {
+   "id": "t11-d010",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, per què un factor de potència baix provoca més pèrdues en línies i transformadors?",
+   "o": [
+    "Perquè cal més intensitat per a la mateixa potència activa, i les pèrdues depenen de I².",
+    "Perquè la potència reactiva es converteix íntegrament en calor dins dels receptors.",
+    "Perquè les càrregues inductives fan pujar la tensió de la xarxa.",
+    "Perquè els condensadors de correcció consumeixen una gran quantitat de potència activa."
+   ],
+   "a": 0,
+   "e": "Amb un factor de potència baix la instal·lació necessita més intensitat per a la mateixa potència útil, i com que les pèrdues depenen de I² augmenten a línies i transformadors. La potència reactiva s'intercanvia cíclicament entre font i càrrega i no fa treball útil directe; els condensadors serveixen precisament per compensar-la.",
+   "p": "21"
+  },
+  {
+   "id": "t11-d011",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina d'aquestes NO és una aplicació de la inversió (DC → AC)?",
+   "o": [
+    "Injectar a la xarxa l'energia de les plaques fotovoltaiques.",
+    "Alimentar el motor d'un vehicle elèctric des de la bateria.",
+    "Els carregadors de mòbil o portàtil.",
+    "Els SAI, que mantenen l'alimentació en caigudes de tensió."
+   ],
+   "a": 2,
+   "e": "Els carregadors de mòbil o portàtil són una aplicació de la rectificació (AC → DC), igual que les fonts d'alimentació i l'alternador del cotxe. La fotovoltaica, els vehicles elèctrics, els SAI i l'eòlica són aplicacions dels inversors.",
+   "p": "22"
+  },
+  {
+   "id": "t11-d012",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, com funciona l'alternador d'un cotxe?",
+   "o": [
+    "Genera corrent altern, que es rectifica a continu per carregar la bateria.",
+    "Genera corrent continu, que s'inverteix a altern per carregar la bateria.",
+    "Genera corrent continu, que carrega la bateria directament.",
+    "Genera corrent altern, que carrega directament la bateria sense conversió."
+   ],
+   "a": 0,
+   "e": "El manual posa l'alternador del cotxe com a exemple de rectificació (AC → DC): genera corrent altern, que es rectifica a continu per carregar la bateria. La inversió (DC → AC) és el procés contrari, propi dels inversors.",
+   "p": "22"
+  },
+  {
+   "id": "t11-d013",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, els variadors de velocitat són convertidors:",
+   "o": [
+    "DC/DC, que eleven o redueixen la tensió contínua (step-up o step-down).",
+    "AC/AC, que modifiquen voltatge i/o freqüència, sovint passant per AC→DC→AC.",
+    "AC → DC, que rectifiquen el corrent amb díodes i condensadors.",
+    "DC → AC, que commuten el corrent per simular una ona sinusoïdal."
+   ],
+   "a": 1,
+   "e": "El manual classifica els variadors de velocitat com a conversió AC/AC per modificar voltatge i/o freqüència, sovint mitjançant un procés AC→DC→AC. Els distractors descriuen els convertidors DC/DC, els rectificadors i els inversors.",
+   "p": "22"
+  },
+  {
+   "id": "t11-d014",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin efecte de l'electricitat sobre el cos humà pot fer que la persona no es pugui deixar anar de l'element en tensió?",
+   "o": [
+    "Les contraccions musculars, que també poden provocar caigudes o una parada respiratòria.",
+    "La fibril·lació ventricular, que paralitza la musculatura de les mans.",
+    "Les cremades internes, que fan que la pell quedi adherida al conductor.",
+    "L'arc elèctric, que atrau la persona cap a l'element en tensió."
+   ],
+   "a": 0,
+   "e": "Les contraccions musculars incontrolables i violentes fan que la persona no es pugui deixar anar, pateixi caigudes o, si afecten la caixa toràcica, entri en parada respiratòria. La fibril·lació afecta el cor, les cremades són efecte Joule i l'arc elèctric és un efecte sobre les instal·lacions.",
+   "p": "24"
+  },
+  {
+   "id": "t11-d015",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, de què depèn la magnitud del corrent que indueix la variació d'un camp magnètic?",
+   "o": [
+    "Només de la intensitat del camp magnètic, sigui variable o no.",
+    "De la distància al conductor i de la secció dels seus cables.",
+    "De la tensió de la xarxa i del nombre de fases.",
+    "De la intensitat i de la velocitat de canvi del camp magnètic."
+   ],
+   "a": 3,
+   "e": "Segons el segon principi de l'electromagnetisme, la magnitud del corrent induït depèn de la intensitat i de la velocitat de canvi del camp magnètic. El distractor «només de la intensitat» és incomplet, i aquesta és la trampa.",
+   "p": "23"
+  },
+  {
+   "id": "t11-d016",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en una instal·lació monofàsica el conductor neutre:",
+   "o": [
+    "Tanca el circuit i permet l'oscil·lació dels electrons, tot i que físicament no hi «tornen» al generador.",
+    "És el conductor que transporta la tensió activa d'on surt l'energia.",
+    "Té sempre la mateixa tensió respecte a terra que la fase, però amb polaritat inversa.",
+    "Només és necessari quan hi ha càrregues trifàsiques desequilibrades."
+   ],
+   "a": 0,
+   "e": "El neutre és necessari per completar el circuit i permetre l'oscil·lació dels electrons; parlar de «retorn» és una manera de dir, perquè en AC els electrons ni venen per la fase ni tornen físicament pel neutre. La tensió activa la porta la fase, i el neutre, en condicions normals, no té tensió respecte a terra.",
+   "p": "17"
+  },
+  {
+   "id": "t11-d017",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, a quines tensions treballen els vehicles elèctrics per moure grans potències amb intensitats controlables?",
+   "o": [
+    "A 24 V.",
+    "A 400 o 800 V.",
+    "A 750, 1.500 o 3.000 V.",
+    "A 230 o 400 V de corrent altern."
+   ],
+   "a": 1,
+   "e": "El manual cita els vehicles elèctrics a 400 o 800 V. Els 24 V són dels camions, els 750, 1.500 o 3.000 V DC dels ferrocarrils i els 230/400 V, les tensions de la xarxa monofàsica i trifàsica.",
+   "p": "11"
+  },
+  {
+   "id": "t11-d018",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Si la intensitat que circula per un conductor es redueix a la meitat però el temps de circulació es duplica, la calor generada per efecte Joule (Q = I²·R·t):",
+   "o": [
+    "Es manté igual.",
+    "Es duplica.",
+    "Es redueix a la meitat.",
+    "Es redueix a la quarta part."
+   ],
+   "a": 2,
+   "e": "Reduir I a la meitat divideix la calor per 4 (perquè depèn del quadrat) i duplicar el temps la multiplica per 2: 2/4 = 1/2. Pensar que la intensitat i el temps es compensen és l'error que porta a «es manté igual».",
+   "p": "10"
+  },
+  {
+   "id": "t11-d019",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin d'aquests conductors, del mateix material, pot transportar més corrent?",
+   "o": [
+    "Un de llarg i gruixut.",
+    "Un de curt i prim.",
+    "Un de llarg i prim.",
+    "Un de curt i gruixut."
+   ],
+   "a": 3,
+   "e": "Segons el manual, com més curt i gruixut és el conductor, més corrent pot transportar. Els distractors compleixen només una de les dues condicions o cap.",
+   "p": "6"
+  },
+  {
+   "id": "t11-d020",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "q": "Si es duplica la tensió aplicada a una resistència que no varia, d'acord amb la llei d'Ohm i la fórmula P = V × I, la potència dissipada:",
+   "o": [
+    "Es quadruplica.",
+    "Es duplica.",
+    "Es manté igual.",
+    "Es redueix a la meitat."
+   ],
+   "a": 0,
+   "e": "Si R no varia, duplicar V duplica la intensitat (I = V / R); com que P = V × I, la potència es multiplica per 2 · 2 = 4. L'error habitual és pensar només en la tensió i respondre que es duplica.",
+   "p": "9-10"
   }
  ]
 }

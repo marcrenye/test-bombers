@@ -1868,6 +1868,310 @@
    "a": 2,
    "e": "El treballador ha de fer servir i cuidar els EPI, col·locar-los després de l’ús en un lloc adient i informar de defectes.",
    "p": "24"
+  },
+  {
+   "id": "t03-d001",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'article 2 de la Llei 31/1995, quin d'aquests NO figura entre les matèries sobre les quals la Llei estableix principis generals?",
+   "o": [
+    "La participació equilibrada",
+    "La formació dels treballadors en matèria preventiva",
+    "L'eliminació o disminució dels riscos derivats del treball",
+    "La sanció dels incompliments en matèria preventiva"
+   ],
+   "a": 3,
+   "e": "L'article 2 estableix principis generals sobre la prevenció dels riscos professionals, l'eliminació o disminució dels riscos, la informació, la consulta, la participació equilibrada i la formació dels treballadors. La sanció dels incompliments no figura en aquesta llista.",
+   "p": "3"
+  },
+  {
+   "id": "t03-d002",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons la definició d'EPI que recull el temari, un filtre intercanviable d'una màscara:",
+   "o": [
+    "No és un EPI, perquè per si sol no protegeix de cap risc",
+    "Només és EPI si porta el seu propi marcatge CE de categoria III",
+    "És un EPI, ja que la definició inclou els complements o accessoris",
+    "És un equip de treball, perquè és un instrument utilitzat en el treball"
+   ],
+   "a": 2,
+   "e": "La definició d'EPI inclou qualsevol complement o accessori destinat a protegir, i el temari posa com a exemple precisament el filtre intercanviable d'una màscara. El distractor de l'equip de treball aprofita la definició veïna (màquina, aparell, instrument o instal·lació).",
+   "p": "4, 17"
+  },
+  {
+   "id": "t03-d003",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'ordre en què l'article 15 enumera els principis de l'acció preventiva, els tres primers són:",
+   "o": [
+    "Avaluar els riscos, evitar els que es puguin evitar i combatre'ls en l'origen",
+    "Evitar els riscos, avaluar els que no es puguin evitar i combatre'ls en l'origen",
+    "Evitar els riscos, combatre'ls en l'origen i avaluar els que no es puguin evitar",
+    "Combatre els riscos en l'origen, evitar-los i avaluar els que persisteixin"
+   ],
+   "a": 1,
+   "e": "La seqüència lògica i legal és evitar els riscos, avaluar els que no es puguin evitar i combatre els riscos en l'origen. Els distractors contenen els mateixos principis en un altre ordre.",
+   "p": "5"
+  },
+  {
+   "id": "t03-d004",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'article 27, l'empresari ha de garantir que els treballadors menors ocupen llocs adequats a la seva manca d'experiència i immaduresa:",
+   "o": [
+    "Abans de la seva incorporació, i n'ha d'informar els joves i els seus tutors legals",
+    "Durant el primer mes de contracte, i n'ha d'informar la Inspecció de Treball",
+    "Abans de la seva incorporació, i n'ha d'informar només el comitè de seguretat i salut",
+    "Un cop feta l'avaluació inicial, i n'ha d'informar els delegats de prevenció"
+   ],
+   "a": 0,
+   "e": "La garantia s'ha de donar abans de la incorporació del menor, i l'empresari ha d'informar els joves i els seus tutors legals dels riscos i de les mesures adoptades. Els distractors canvien el moment o el destinatari de la informació.",
+   "p": "9"
+  },
+  {
+   "id": "t03-d005",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'article 32, quin d'aquests NO es considera recurs preventiu?",
+   "o": [
+    "Un o diversos treballadors designats de l'empresa",
+    "Un o diversos membres del servei de prevenció propi",
+    "Un o diversos membres dels serveis de prevenció aliens concertats",
+    "Un o diversos delegats de prevenció"
+   ],
+   "a": 3,
+   "e": "Són recursos preventius els treballadors designats i els membres dels serveis de prevenció propis o aliens concertats. Els delegats de prevenció són representants dels treballadors amb funcions de vigilància i control, no recursos preventius.",
+   "p": "12"
+  },
+  {
+   "id": "t03-d006",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "En una empresa de 900 treballadors, quants delegats de prevenció hi corresponen i quin crèdit horari mensual té cadascun?",
+   "o": [
+    "4 delegats i 35 hores",
+    "5 delegats i 40 hores",
+    "4 delegats i 40 hores",
+    "3 delegats i 40 hores"
+   ],
+   "a": 2,
+   "e": "De 501 a 1.000 treballadors corresponen 4 delegats de prevenció, i a partir de 751 treballadors el crèdit horari és de 40 hores mensuals. Les 35 hores són de 501 a 750 treballadors, i els 5 delegats corresponen a partir de 1.001 treballadors.",
+   "p": "13, 14"
+  },
+  {
+   "id": "t03-d007",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "A l'efecte de determinar el nombre de delegats de prevenció, els treballadors vinculats per contractes de durada determinada superior a un any:",
+   "o": [
+    "Es computen pels dies treballats l'any anterior a la designació",
+    "Es consideren treballadors fixos de plantilla",
+    "Es computen com a mig treballador cadascun",
+    "S'exclouen del còmput fins que siguin fixos"
+   ],
+   "a": 1,
+   "e": "Els contractes de durada determinada superior a un any es consideren fixos de plantilla. El còmput per dies treballats (cada 200 dies o fracció, un treballador) s'aplica als contractes de fins a un any.",
+   "p": "13"
+  },
+  {
+   "id": "t03-d008",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el temari, les empreses que tenen diferents centres de treball, pel que fa al comitè de seguretat i salut:",
+   "o": [
+    "Poden adoptar un comitè intercentres",
+    "Han de constituir un comitè a cada centre, sigui quina sigui la plantilla",
+    "Han de substituir el comitè per un únic delegat de prevenció",
+    "No poden constituir comitè de seguretat i salut"
+   ],
+   "a": 0,
+   "e": "El temari preveu que les empreses amb diferents centres de treball poden adoptar un comitè intercentres. El comitè només és obligatori a partir de 50 treballadors, de manera que no se n'ha de constituir un a cada centre sigui quina sigui la plantilla.",
+   "p": "15"
+  },
+  {
+   "id": "t03-d009",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'article 39, quina d'aquestes funcions del Comitè de Seguretat i Salut es classifica com a competència i no com a facultat?",
+   "o": [
+    "Conèixer directament la situació de la PRL al centre i fer-hi visites",
+    "Conèixer tots els documents i informes relatius a les condicions de treball",
+    "Conèixer i analitzar els danys produïts en la salut dels treballadors",
+    "Participar en l'elaboració, posada en pràctica i avaluació dels plans de prevenció"
+   ],
+   "a": 3,
+   "e": "Les competències del Comitè són participar en l'elaboració, posada en pràctica i avaluació dels plans i programes de prevenció, i promoure iniciatives de millora. Conèixer la situació i fer visites, conèixer documents i analitzar danys són facultats.",
+   "p": "15"
+  },
+  {
+   "id": "t03-d010",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el temari, les normes tècniques harmonitzades que s'utilitzen per avaluar la conformitat dels EPI amb el Reglament (UE) 2016/425 les elabora:",
+   "o": [
+    "Els organismes notificats de cada estat membre",
+    "L'Institut Nacional de Seguretat i Salut en el Treball",
+    "El Comitè Europeu de Normalització (CEN)",
+    "L'Organització Internacional de Normalització (ISO)"
+   ],
+   "a": 2,
+   "e": "Les normes harmonitzades les elabora el Comitè Europeu de Normalització (CEN). L'INSST ofereix informació i llistats de normes UNE, i els organismes notificats fan l'examen UE de tipus, però no elaboren les normes.",
+   "p": "16"
+  },
+  {
+   "id": "t03-d011",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el Reglament (UE) 2016/425, quin d'aquests riscos correspon als EPI de categoria I?",
+   "o": [
+    "Els raigs d'alta pressió",
+    "El contacte perllongat amb aigua",
+    "Les atmosferes amb falta d'oxigen",
+    "Els agents biològics nocius"
+   ],
+   "a": 1,
+   "e": "El contacte amb materials de neteja d'acció dèbil o el contacte perllongat amb aigua és un risc de categoria I. Els raigs d'alta pressió, les atmosferes amb falta d'oxigen i els agents biològics nocius són riscos de categoria III.",
+   "p": "18"
+  },
+  {
+   "id": "t03-d012",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Els EPI per a ambients amb baixes temperatures són de categoria III quan els efectes són comparables als d'una temperatura de l'aire de:",
+   "o": [
+    "-50 °C o menys",
+    "-30 °C o menys",
+    "-20 °C o menys",
+    "-100 °C o menys"
+   ],
+   "a": 0,
+   "e": "El llindar de categoria III per al fred és una temperatura de l'aire de -50 °C o menys; per a la calor, almenys 100 °C. El distractor de -100 °C aprofita la xifra de la calor.",
+   "p": "18"
+  },
+  {
+   "id": "t03-d013",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Quina classificació atribueix el temari als guants de protecció mecànica?",
+   "o": [
+    "3 tipus: A, B i C",
+    "6 tipus, de l'1 al 6",
+    "3 tipus: F1, F2 i F3",
+    "5 nivells, de l'1 al 5"
+   ],
+   "a": 3,
+   "e": "Els guants de protecció mecànica es classifiquen en 5 nivells (de l'1 al 5, de menys a més protecció). Els tipus A, B i C són dels guants de protecció química, F1-F3 del calçat de bombers i els tipus 1 a 6 de la roba de protecció química.",
+   "p": "19"
+  },
+  {
+   "id": "t03-d014",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el temari, els vestits de protecció química de tipus 2 es diferencien dels de tipus 1c perquè:",
+   "o": [
+    "Porten l'ERA a l'interior del vestit",
+    "Són de material transpirable",
+    "Les seves costures no són estanques",
+    "No ofereixen resistència a la permeació"
+   ],
+   "a": 2,
+   "e": "Els de tipus 2 són com els 1c però amb costures no estanques; continuen sent de material no transpirable i amb resistència a la permeació. Portar l'ERA a dins és propi del tipus 1a.",
+   "p": "20"
+  },
+  {
+   "id": "t03-d015",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "La roba de protecció química davant de polvoritzacions de líquids (esprai), amb connexions hermètiques i material que pot ser transpirable o no, és la de:",
+   "o": [
+    "Tipus 3",
+    "Tipus 4",
+    "Tipus 5",
+    "Tipus 6"
+   ],
+   "a": 1,
+   "e": "El tipus 4 (UNE-EN 14605) protegeix davant de polvoritzacions de líquids. El tipus 3 és davant de líquids a broll, el 5 davant de pols i partícules sòlides, i el 6 davant de petites esquitxades.",
+   "p": "20"
+  },
+  {
+   "id": "t03-d016",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Un fabricant vol comercialitzar un EPI de categoria III. Quin procediment d'avaluació de la conformitat li exigeix l'article 19 del Reglament (UE) 2016/425?",
+   "o": [
+    "Control intern de la producció, sense cap examen de tipus",
+    "Examen UE de tipus i conformitat basada només en el control intern",
+    "Declaració de conformitat del fabricant, sense organisme notificat",
+    "Examen UE de tipus i, a més, control supervisat aleatori o assegurament de qualitat"
+   ],
+   "a": 3,
+   "e": "La categoria III requereix examen UE de tipus i, a més, conformitat basada en el control intern amb control supervisat del producte a intervals aleatoris, o bé assegurament de la qualitat del procés de producció. El control intern és de categoria I i l'examen de tipus amb control intern és de categoria II.",
+   "p": "21"
+  },
+  {
+   "id": "t03-d017",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el temari, quins EPI han de passar un examen UE de tipus fet per un organisme de control notificat?",
+   "o": [
+    "Només els de categoria III",
+    "Els de les tres categories",
+    "Els de categoria II i III",
+    "Només els de categoria II"
+   ],
+   "a": 2,
+   "e": "Els EPI de categories II i III han de passar un examen UE de tipus fet per un organisme notificat. Per als de categoria I n'hi ha prou amb la declaració de conformitat. La trampa és que només a la categoria III el marcatge CE va seguit del número de l'organisme notificat.",
+   "p": "21, 22"
+  },
+  {
+   "id": "t03-d018",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el temari, en cas de faltes greus o molt greus d'un treballador designat per a les activitats de prevenció:",
+   "o": [
+    "Cal l'informe previ de la Inspecció de Treball i Seguretat Social",
+    "Cal escoltar-lo a ell i, a més, el comitè d'empresa o els delegats de personal",
+    "Només cal escoltar-lo a ell, sense audiència dels representants",
+    "Cal l'autorització prèvia del comitè de seguretat i salut"
+   ],
+   "a": 1,
+   "e": "Entre les garanties dels treballadors designats hi ha que, en faltes greus o molt greus, cal escoltar l'interessat i, a part, el comitè d'empresa o els delegats de personal.",
+   "p": "11"
+  },
+  {
+   "id": "t03-d019",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "q": "Segons el temari, entre les mesures d'adaptació de les condicions de treball per protecció de la maternitat es poden incloure:",
+   "o": [
+    "La no realització de treball nocturn o de treball a torns",
+    "La reducció de la retribució en proporció a la jornada",
+    "El pas a un lloc de categoria inferior amb la retribució del nou lloc",
+    "L'excedència forçosa durant tot l'embaràs"
+   ],
+   "a": 0,
+   "e": "Les mesures poden incloure no fer treball nocturn ni a torns. Si la treballadora passa a un lloc no corresponent al seu grup, conserva el conjunt de retribucions d'origen; i la figura prevista és la suspensió del contracte per risc durant l'embaràs, no l'excedència forçosa.",
+   "p": "9"
   }
  ]
 }

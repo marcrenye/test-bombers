@@ -1,11 +1,12 @@
 {
- "versio": "3.6.5",
+ "versio": "3.7",
  "temes": [
   {
    "tema": 1,
    "titol": "Constitució i Estatut",
    "fitxer": "tema-01.json",
    "generades": 138,
+   "dificils": 20,
    "oficials": 42
   },
   {
@@ -13,6 +14,7 @@
    "titol": "Funció pública",
    "fitxer": "tema-02.json",
    "generades": 140,
+   "dificils": 18,
    "oficials": 13
   },
   {
@@ -20,6 +22,7 @@
    "titol": "PRL i EPI",
    "fitxer": "tema-03.json",
    "generades": 110,
+   "dificils": 19,
    "oficials": 12
   },
   {
@@ -27,6 +30,7 @@
    "titol": "Igualtat: Llei 19/2020 i Llei 17/2015",
    "fitxer": "tema-04.json",
    "generades": 119,
+   "dificils": 20,
    "oficials": 6
   },
   {
@@ -34,6 +38,7 @@
    "titol": "Política lingüística (Llei 1/1998)",
    "fitxer": "tema-05.json",
    "generades": 54,
+   "dificils": 8,
    "oficials": 0
   },
   {
@@ -41,6 +46,7 @@
    "titol": "Llei de Bombers i Llei de Protecció Civil",
    "fitxer": "tema-06.json",
    "generades": 116,
+   "dificils": 20,
    "oficials": 43
   },
   {
@@ -48,6 +54,7 @@
    "titol": "Decret de guàrdia i Decret d'Interior",
    "fitxer": "tema-07.json",
    "generades": 109,
+   "dificils": 17,
    "oficials": 9
   },
   {
@@ -55,6 +62,7 @@
    "titol": "Teoria del foc i agents extintors",
    "fitxer": "tema-08.json",
    "generades": 111,
+   "dificils": 20,
    "oficials": 106
   },
   {
@@ -62,6 +70,7 @@
    "titol": "Física",
    "fitxer": "tema-09.json",
    "generades": 102,
+   "dificils": 20,
    "oficials": 86
   },
   {
@@ -69,6 +78,7 @@
    "titol": "Química",
    "fitxer": "tema-10.json",
    "generades": 108,
+   "dificils": 20,
    "oficials": 50
   },
   {
@@ -76,6 +86,7 @@
    "titol": "Electricitat",
    "fitxer": "tema-11.json",
    "generades": 104,
+   "dificils": 20,
    "oficials": 36
   },
   {
@@ -83,6 +94,7 @@
    "titol": "Instal·lacions",
    "fitxer": "tema-12.json",
    "generades": 150,
+   "dificils": 20,
    "oficials": 37
   },
   {
@@ -90,6 +102,7 @@
    "titol": "Hidràulica, bombes i instal·lacions",
    "fitxer": "tema-13.json",
    "generades": 148,
+   "dificils": 20,
    "oficials": 63
   },
   {
@@ -97,6 +110,7 @@
    "titol": "Cartografia i orientació",
    "fitxer": "tema-14.json",
    "generades": 105,
+   "dificils": 20,
    "oficials": 34
   },
   {
@@ -104,6 +118,7 @@
    "titol": "Construcció",
    "fitxer": "tema-15.json",
    "generades": 101,
+   "dificils": 15,
    "oficials": 41
   },
   {
@@ -111,6 +126,7 @@
    "titol": "Assistències tècniques",
    "fitxer": "tema-16.json",
    "generades": 116,
+   "dificils": 16,
    "oficials": 0
   },
   {
@@ -118,6 +134,7 @@
    "titol": "Comunicacions per ràdio",
    "fitxer": "tema-17.json",
    "generades": 111,
+   "dificils": 17,
    "oficials": 0
   },
   {
@@ -125,6 +142,7 @@
    "titol": "Vehicles d'intervenció",
    "fitxer": "tema-18.json",
    "generades": 105,
+   "dificils": 13,
    "oficials": 0
   },
   {
@@ -132,6 +150,7 @@
    "titol": "Conducció i mecànica",
    "fitxer": "tema-19.json",
    "generades": 117,
+   "dificils": 14,
    "oficials": 6
   },
   {
@@ -139,6 +158,7 @@
    "titol": "EPI d'intervenció en emergències",
    "fitxer": "tema-20.json",
    "generades": 108,
+   "dificils": 10,
    "oficials": 1
   },
   {
@@ -146,6 +166,7 @@
    "titol": "Gestió d'emergències i protecció civil",
    "fitxer": "tema-21.json",
    "generades": 125,
+   "dificils": 19,
    "oficials": 11
   },
   {
@@ -153,6 +174,7 @@
    "titol": "Sistema de Comandament (SISCOM)",
    "fitxer": "tema-22.json",
    "generades": 67,
+   "dificils": 12,
    "oficials": 0
   },
   {
@@ -160,6 +182,7 @@
    "titol": "Prevenció bàsica d'incendis",
    "fitxer": "tema-23.json",
    "generades": 126,
+   "dificils": 18,
    "oficials": 55
   },
   {
@@ -167,6 +190,7 @@
    "titol": "Intervenció en incendis estructurals",
    "fitxer": "tema-24.json",
    "generades": 105,
+   "dificils": 17,
    "oficials": 1
   },
   {
@@ -174,6 +198,7 @@
    "titol": "Intervenció bàsica en incendis forestals",
    "fitxer": "tema-25.json",
    "generades": 133,
+   "dificils": 16,
    "oficials": 0
   },
   {
@@ -181,6 +206,7 @@
    "titol": "Intervenció bàsica en incendis varis",
    "fitxer": "tema-26.json",
    "generades": 109,
+   "dificils": 14,
    "oficials": 0
   },
   {
@@ -188,6 +214,7 @@
    "titol": "Intervenció bàsica en riscos NRBQ",
    "fitxer": "tema-27.json",
    "generades": 144,
+   "dificils": 19,
    "oficials": 40
   },
   {
@@ -195,6 +222,7 @@
    "titol": "Assistència sanitària bàsica",
    "fitxer": "tema-28.json",
    "generades": 125,
+   "dificils": 11,
    "oficials": 48
   },
   {
@@ -202,6 +230,7 @@
    "titol": "Incidents de múltiples víctimes (IMV)",
    "fitxer": "tema-29.json",
    "generades": 117,
+   "dificils": 12,
    "oficials": 0
   },
   {
@@ -209,6 +238,7 @@
    "titol": "Estructures col·lapsades",
    "fitxer": "tema-30.json",
    "generades": 110,
+   "dificils": 15,
    "oficials": 5
   },
   {
@@ -216,6 +246,7 @@
    "titol": "Salvaments en el medi natural terrestre",
    "fitxer": "tema-31.json",
    "generades": 113,
+   "dificils": 17,
    "oficials": 0
   },
   {
@@ -223,6 +254,7 @@
    "titol": "Accidents de mobilitat viària",
    "fitxer": "tema-32.json",
    "generades": 133,
+   "dificils": 13,
    "oficials": 5
   },
   {
@@ -230,6 +262,7 @@
    "titol": "Intervenció bàsica en rescat urbà",
    "fitxer": "tema-33.json",
    "generades": 113,
+   "dificils": 13,
    "oficials": 11
   },
   {
@@ -237,6 +270,7 @@
    "titol": "Intervenció bàsica en inundacions",
    "fitxer": "tema-34.json",
    "generades": 111,
+   "dificils": 13,
    "oficials": 3
   }
  ]

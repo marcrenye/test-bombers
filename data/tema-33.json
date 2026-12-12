@@ -1895,6 +1895,214 @@
    "a": 3,
    "e": "En la valoració final es comprova l'estat de l'ascensor, es deixa fora de servei fins a la revisió de l'empresa de manteniment i es notifica la intervenció als responsables de l'edifici.",
    "p": "20"
+  },
+  {
+   "id": "t33-d001",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons el marc normatiu del rescat en alçada que recull el manual MAN.SVXX.000, quina correspondència entre norma i contingut és correcta?",
+   "o": [
+    "RD 1215/1997: condicions mínimes de seguretat i salut als llocs de treball.",
+    "RD 486/1997: obligació de protegir les zones amb risc de caiguda des de més de 2 metres.",
+    "Llei 31/1995: definició del concepte de «treball temporal en alçada».",
+    "RD 486/1997: condicions d'ús d'escales, bastides, línies de vida i sistemes anticaigudes."
+   ],
+   "a": 1,
+   "e": "El RD 486/1997 (condicions mínimes de seguretat i salut als llocs de treball) obliga a protegir les zones amb risc de caiguda de més de 2 m. El RD 1215/1997, modificat pel RD 2177/2004, regula l'ús d'escales, bastides i línies de vida i defineix el treball temporal en alçada; la Llei 31/1995 és la base general de prevenció. Els distractors atribueixen a una norma el contingut d'una altra.",
+   "p": "5"
+  },
+  {
+   "id": "t33-d002",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons la regulació específica d'equips de treball en alçada que cita el manual, el «treball temporal en alçada» és aquell que es du a terme:",
+   "o": [
+    "A una alçada superior a 3 metres i que comporta risc de caiguda.",
+    "A una alçada superior a 2 metres, encara que no comporti risc de caiguda.",
+    "A una alçada superior a 2 metres i que comporta risc de caiguda.",
+    "A una alçada igual o superior a 1,5 metres i que comporta risc de caiguda."
+   ],
+   "a": 2,
+   "e": "La definició exigeix les dues condicions: alçada superior a 2 m i risc de caiguda. Els distractors canvien la xifra (3 m, 1,5 m) o eliminen la condició del risc de caiguda.",
+   "p": "5"
+  },
+  {
+   "id": "t33-d003",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Sobre els sistemes de protecció individual contra caigudes, quina afirmació és correcta segons el manual?",
+   "o": [
+    "El sistema de retenció està pensat per parar una caiguda en alçada i subjectar l'usuari en suspensió.",
+    "El sistema de suspensió és independent del mode de progressió i es connecta a l'anella «A» de l'arnès.",
+    "El sistema anticaigudes impedeix la caiguda lliure, i per això no cal preveure alçada lliure.",
+    "El sistema anticaigudes no impedeix la caiguda lliure, sinó que la para limitant la força de xoc."
+   ],
+   "a": 3,
+   "e": "L'anticaigudes no impedeix la caiguda lliure: la para limitant la força de xoc, i per això cal preveure l'alçada lliure. La retenció només delimita l'espai per no entrar a la zona de risc; ser independent i connectar-se a l'anella «A» és propi de l'anticaigudes, no de la suspensió.",
+   "p": "11-12"
+  },
+  {
+   "id": "t33-d004",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les afirmacions següents sobre les maniobres de rescat en ascensors és INCORRECTA segons el manual?",
+   "o": [
+    "En l'ascensor sense cambra de màquines, es localitza l'armari de control electrònic, es talla el subministrament i s'usa el desbloqueig automàtic.",
+    "En l'ascensor electromecànic d'adherència, es desbloqueja el fre motor i es gira el volant fins que la cabina coincideix amb una planta transitable.",
+    "En l'ascensor hidràulic, la vàlvula de descàrrega manual permet tant fer baixar la cabina com elevar-la fins a una planta superior.",
+    "En l'ascensor hidràulic, la vàlvula de descàrrega manual fa descendir la cabina lentament i de manera controlada fins a la planta inferior."
+   ],
+   "a": 2,
+   "e": "Els ascensors hidràulics no permeten elevar la cabina sense el funcionament actiu de la bomba: la vàlvula de descàrrega només permet el descens controlat fins a la planta inferior. Les altres tres descripcions corresponen al manual.",
+   "p": "17-18"
+  },
+  {
+   "id": "t33-d005",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin és l'ordre correcte de la maniobra de rescat en un ascensor hidràulic?",
+   "o": [
+    "Localitzar el motor hidràulic, comprovar que l'ascensor està fora de servei, tallar la tensió des del quadre de comandament i activar la vàlvula de descàrrega manual.",
+    "Tallar la tensió des del quadre de comandament, localitzar el motor hidràulic, activar la vàlvula de descàrrega manual i comprovar que l'ascensor està fora de servei.",
+    "Localitzar el motor hidràulic, tallar la tensió des del quadre de comandament, activar la vàlvula de descàrrega manual i comprovar que l'ascensor està fora de servei.",
+    "Comprovar que l'ascensor està fora de servei, activar la vàlvula de descàrrega manual, localitzar el motor hidràulic i tallar la tensió des del quadre de comandament."
+   ],
+   "a": 0,
+   "e": "La seqüència del manual és: localitzar el motor hidràulic, comprovar que està fora de servei, tallar la tensió elèctrica des del quadre de comandament i, finalment, activar la vàlvula de descàrrega manual perquè la cabina baixi lentament. Els distractors contenen els mateixos passos en un altre ordre.",
+   "p": "18"
+  },
+  {
+   "id": "t33-d006",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual i la taula corregida de la guia orientativa, on se situa habitualment la cambra de màquines (o armari tècnic) en cada tipus d'ascensor?",
+   "o": [
+    "En l'electromecànic d'adherència, a les plantes inferiors, prop del fossat; en l'hidràulic, a la part superior de l'edifici.",
+    "En tots dos tipus, a la part superior de l'edifici, a sobre del recorregut de la cabina i del contrapès que l'equilibra.",
+    "En l'electromecànic d'adherència, a la part superior de l'edifici; en l'hidràulic, a prop del buit, sovint a les plantes inferiors.",
+    "En l'electromecànic d'adherència, dins del mateix forat de l'ascensor; en l'hidràulic, a la part superior de l'edifici."
+   ],
+   "a": 2,
+   "e": "En l'electromecànic d'adherència la cambra de màquines és habitualment a la part superior de l'edifici; en l'hidràulic el grup hidràulic és a prop del buit, sovint a les plantes inferiors (planta baixa). Tenir el motor dins del forat és propi dels ascensors sense cambra de màquines.",
+   "p": "15-16 i guia de correccions"
+  },
+  {
+   "id": "t33-d007",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Sobre els nusos més utilitzats en rescat, quina afirmació és correcta segons el manual?",
+   "o": [
+    "El nus de vuit resseguit o per sinus serveix com a nus de topall per evitar que la corda s'escapi d'un descensor.",
+    "El nus ballestrinca o pardal és un nus autoblocant que s'usa com a sistema de seguretat en descensos.",
+    "Els nusos Prusik i Machard s'utilitzen per a connexions ràpides i ajustables a ancoratges provisionals.",
+    "El nus de vuit simple serveix com a nus de topall i el resseguit, per assegurar la corda a l'arnès o a un punt fix."
+   ],
+   "a": 3,
+   "e": "El vuit simple fa de topall i el vuit resseguit o per sinus assegura l'ancoratge a l'arnès o a un punt fix. Els distractors intercanvien funcions: la connexió ràpida i ajustable és de la ballestrinca, i els autoblocants de seguretat són el Prusik i el Machard.",
+   "p": "6"
+  },
+  {
+   "id": "t33-d008",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina és la funció de cada tipus de politja o sistema mecànic?",
+   "o": [
+    "Politja simple: redirigir el moviment de la corda; politja amb bloqueig: evitar el retrocés de la càrrega.",
+    "Politja simple: reduir la força necessària; politja amb bloqueig: redirigir el moviment de la corda.",
+    "Politja simple: evitar el retrocés de la càrrega; polispast: redirigir el moviment de la corda tensada.",
+    "Politja amb bloqueig: reduir la força a la meitat; polispast: evitar el retrocés de la càrrega elevada."
+   ],
+   "a": 0,
+   "e": "La politja simple redirigeix el moviment de la corda, la politja amb bloqueig (autoblocant) evita el retrocés de la càrrega i el polispast, amb politges fixes i mòbils, redueix la força necessària. Els distractors intercanvien aquestes tres funcions.",
+   "p": "7"
+  },
+  {
+   "id": "t33-d009",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Amb un polispast d'avantatge mecànic 6:1, com el que il·lustra el manual, quina força teòrica (sense fregaments) cal fer per elevar una llitera amb víctima de 120 kg?",
+   "o": [
+    "40 kp.",
+    "30 kp.",
+    "24 kp.",
+    "20 kp."
+   ],
+   "a": 3,
+   "e": "Amb un avantatge mecànic de 6, la força teòrica és la càrrega dividida per 6: 120/6 = 20 kp. Els distractors corresponen a avantatges de 3 (40 kp), 4 (30 kp) i 5 (24 kp).",
+   "p": "10"
+  },
+  {
+   "id": "t33-d010",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Amb el mateix polispast 6:1, quants metres de corda cal recollir per l'extrem de tracció per elevar la llitera 2 metres?",
+   "o": [
+    "0,33 metres.",
+    "12 metres.",
+    "6 metres.",
+    "2 metres."
+   ],
+   "a": 1,
+   "e": "El que es guanya en força es perd en recorregut: amb un avantatge 6:1 cal recollir 6 vegades el desplaçament de la càrrega, és a dir, 6 × 2 = 12 m. Els errors habituals són dividir en lloc de multiplicar (0,33 m), confondre el resultat amb l'avantatge (6 m) o pensar que la corda es recull el mateix que puja la càrrega (2 m).",
+   "p": "10"
+  },
+  {
+   "id": "t33-d011",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons les pautes generals de seguretat en ascensors, com es verifica la posició exacta de la cabina dins del forat?",
+   "o": [
+    "Prement el polsador d'aturada d'emergència sobre la cabina i consultant l'empresa de manteniment.",
+    "Mitjançant inspecció visual des de les portes o mitjançant els indicadors del quadre.",
+    "Obrint la porta de qualsevol planta amb la clau de desbloqueig i inspeccionant el fossat.",
+    "Mitjançant els indicadors del quadre o la comunicació verbal amb les persones atrapades."
+   ],
+   "a": 1,
+   "e": "El manual indica la inspecció visual des de les portes o els indicadors del quadre. El polsador de cabina i obrir la porta d'una planta són accions per tallar la sèrie de seguretat; la comunicació verbal amb les persones atrapades serveix per avaluar i tranquil·litzar, i les claus només actuen si la cabina és a la planta o molt a prop.",
+   "p": "20"
+  },
+  {
+   "id": "t33-d012",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "En quin ordre presenta el manual aquestes pautes generals de seguretat en intervencions amb ascensors?",
+   "o": [
+    "Tallar el subministrament elèctric, identificar el tipus d'ascensor, bloquejar i senyalitzar, i verificar la posició de la cabina.",
+    "Identificar el tipus d'ascensor, verificar la posició de la cabina, tallar el subministrament elèctric, i bloquejar i senyalitzar.",
+    "Identificar el tipus d'ascensor, tallar el subministrament elèctric, bloquejar i senyalitzar, i verificar la posició de la cabina.",
+    "Identificar el tipus d'ascensor, bloquejar i senyalitzar, tallar el subministrament elèctric, i verificar la posició de la cabina."
+   ],
+   "a": 2,
+   "e": "El manual presenta, per aquest ordre: identificació del tipus d'ascensor (i comprovació de l'estat dels elements), tall de subministrament elèctric, bloqueig i senyalització («després de tallar la tensió») i verificació de la posició de la cabina, que precedeix l'ús de les claus de desbloqueig. Cap pauta pot anar abans de la identificació, i el bloqueig sempre segueix el tall de tensió.",
+   "p": "18-20"
+  },
+  {
+   "id": "t33-d013",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, l'ancoratge a l'anella ventral de l'arnès integrat al sobrepantaló en la maniobra amb elements de retenció permet:",
+   "o": [
+    "Parar la caiguda lliure limitant la força de xoc suportada per l'operador en cas de desequilibri.",
+    "Evitar l'entrada involuntària a l'àrea de perill i protegir l'operador en cas de desequilibri.",
+    "Posicionar-se en suspensió per treballar a la façana amb les mans lliures i sense risc de caiguda.",
+    "Progressar verticalment de manera autònoma per estructures metàl·liques i bastides."
+   ],
+   "a": 1,
+   "e": "La retenció evita l'entrada involuntària a l'àrea de perill i protegeix davant un desequilibri o moviment sobtat; no està pensada per parar caigudes. Parar la caiguda és funció de l'anticaigudes, posicionar-se en suspensió és del sistema de suspensió, i la progressió autònoma per estructures correspon a l'MGO.",
+   "p": "8, 11"
   }
  ]
 }

@@ -3356,6 +3356,326 @@
    "a": 0,
    "e": "La corba característica d'un hidrant segueix el principi de més pressió, menys cabal i viceversa: la pressió màxima és la pressió en estàtic, és a dir, amb cabal zero. Quan es comença a demanar aigua, la pressió cau, per això una pressió estàtica alta no garanteix un bon hidrant.",
    "p": "36"
+  },
+  {
+   "id": "t13-d001",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, a Bombers es fan servir manòmetres de pressió relativa per a diversos usos. Quin d'aquests NO n'és un dels esmentats?",
+   "o": [
+    "Mesurar la depressió dels manegots en aspiració.",
+    "Mesurar la pressió a la qual impulsem l'aigua amb la bomba.",
+    "Mesurar la pressió de l'aire dels equips de respiració autònoma.",
+    "Mesurar la pressió de l'aire dels coixins pneumàtics d'elevació."
+   ],
+   "a": 0,
+   "e": "El manual cita la pressió d'impulsió de la bomba, la que arriba a la llança d'escuma, l'aire dels ERA i el dels coixins d'elevació. Per a la depressió de l'aspiració no s'usa un manòmetre convencional sinó un manovacuòmetre, que mesura pressió i depressió.",
+   "p": "10"
+  },
+  {
+   "id": "t13-d002",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula d'unitats de pressió del manual, quina equivalència aproximada és CORRECTA?",
+   "o": [
+    "1 m.c.a. equival a 98,07 kPa.",
+    "1 psi equival a 68,95 kPa.",
+    "1 atm equival a 1,033 bar.",
+    "1 mmHg equival a 133,3 Pa."
+   ],
+   "a": 3,
+   "e": "La taula dona 1 mmHg = 133,3 Pa. La trampa és en les xifres veïnes: 1 m.c.a. són 9,80665 kPa (no 98), 1 psi són 6895 Pa (no 68,95 kPa) i 1 atm són 1,013 bar; el valor 1,033 correspon a kg/cm².",
+   "p": "8"
+  },
+  {
+   "id": "t13-d003",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin rang de viscositat dinàmica pot tenir un oli vegetal?",
+   "o": [
+    "Al voltant de 0,001 Pa·s.",
+    "Més de 5 Pa·s.",
+    "Entre 0,065 i 0,1 Pa·s.",
+    "Entre 0,0316 i 0,065 Pa·s."
+   ],
+   "a": 2,
+   "e": "El manual situa l'oli vegetal entre 0,065 i 0,1 Pa·s. 0,001 Pa·s és la viscositat de l'aigua, més de 5 Pa·s la de la mel, i 0,0316 és la pressió de vapor de l'aigua en bar, no una viscositat.",
+   "p": "6"
+  },
+  {
+   "id": "t13-d004",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Tenim aigua a temperatura ambient dins d'un recipient tancat i hi fem el buit fins a 0,02 bar absoluts. Segons el manual, què passarà?",
+   "o": [
+    "L'aigua no bullirà fins que no arribi a uns 90 ºC.",
+    "L'aigua començarà a bullir sense escalfar-la.",
+    "L'aigua no bullirà, perquè la pressió de vapor disminueix amb el buit.",
+    "L'aigua no bullirà, perquè el punt d'ebullició només depèn de la temperatura."
+   ],
+   "a": 1,
+   "e": "A temperatura ambient la pressió de vapor de l'aigua és de 0,0316 bar; si la pressió de l'entorn baixa per sota d'aquest valor, s'iguala o se supera i l'aigua bull. Els 90 ºC corresponen a l'exemple de la muntanya de 3000 m. La pressió de vapor depèn de la temperatura, no del buit.",
+   "p": "6"
+  },
+  {
+   "id": "t13-d005",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Un bidó tancat d'1 m³ queda totalment submergit en aigua de mar. Prenent la densitat que dona el manual per a l'aigua de mar i g = 9,8 m/s², quina empenta rep?",
+   "o": [
+    "Uns 9.800 N.",
+    "Uns 10.250 N.",
+    "Uns 1.004 N.",
+    "Uns 10.045 N."
+   ],
+   "a": 3,
+   "e": "Per Arquímedes, E = ρ·g·V = 1025·9,8·1 ≈ 10.045 N. 9.800 N seria amb aigua dolça (1000 kg/m³), 10.250 N amb g = 10 m/s² i 1.004 N és un error d'un ordre de magnitud.",
+   "p": "5 i 11"
+  },
+  {
+   "id": "t13-d006",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el flux turbulent és correcta segons el manual?",
+   "o": [
+    "Apareix a velocitats elevades, però el manual el considera poc freqüent en instal·lacions de bombers.",
+    "És el règim més habitual en instal·lacions d'intervenció i hi dissipa més ràpidament l'energia.",
+    "És el règim més habitual en instal·lacions d'intervenció, tot i que té menys pèrdues que el laminar.",
+    "Apareix a velocitats baixes, però és el més habitual en instal·lacions d'intervenció."
+   ],
+   "a": 1,
+   "e": "El flux turbulent es dona amb velocitat elevada, remolins i moviment desordenat; és el règim més habitual en les instal·lacions d'intervenció i l'energia s'hi dissipa més ràpidament (més pèrdues). La velocitat baixa i el fet de ser poc freqüent en bombers són característiques del flux laminar.",
+   "p": "12"
+  },
+  {
+   "id": "t13-d007",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "A l'exercici del manual amb l'aigua circulant a 2,5 m/s, quina parella diàmetre de mànega – cabal és correcta?",
+   "o": [
+    "Ø70 mm → 238,6 l/min.",
+    "Ø45 mm → 577,3 l/min.",
+    "Ø25 mm → 73,6 l/min.",
+    "Ø25 mm → 238,6 l/min."
+   ],
+   "a": 2,
+   "e": "L'exemple dona Ø25 → 73,6 l/min, Ø45 → 238,6 l/min i Ø70 → 577,3 l/min. Els distractors intercanvien els valors entre diàmetres.",
+   "p": "13"
+  },
+  {
+   "id": "t13-d008",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Segons els càlculs del manual, com és la pressió dinàmica de l'aigua circulant a 6 m/s comparada amb la pressió estàtica d'un desnivell de 10 m?",
+   "o": [
+    "La dinàmica (0,36 bar) és aproximadament un terç de l'estàtica (1 bar).",
+    "Totes dues són d'1 bar aproximadament.",
+    "La dinàmica (0,18 bar) supera l'estàtica (0,1 bar).",
+    "La dinàmica (0,18 bar) és molt inferior a l'estàtica (1 bar)."
+   ],
+   "a": 3,
+   "e": "Pdin = ½·ρ·v² = 500·36 = 18.000 Pa = 0,18 bar, mentre que 10 m de desnivell representen ρ·g·h = 1000·10·10 = 100.000 Pa = 1 bar. Per això el manual conclou que la pressió dinàmica és insignificant amb cabals normals i que el que fa variar molt la pressió són els desnivells. 0,36 bar oblida el factor ½ i 0,1 bar confon 10 m amb 1 m de columna.",
+   "p": "18"
+  },
+  {
+   "id": "t13-d009",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "A l'exemple del manual (corba de 8 bar, mànega de 70 mm), quina pèrdua de càrrega hi hauria si féssim passar 1.200 l/min per una sola mànega?",
+   "o": [
+    "0,56 bar.",
+    "0,32 bar.",
+    "0,16 bar.",
+    "1,8 bar."
+   ],
+   "a": 0,
+   "e": "El manual indica 0,16 bar per a 600 l/min i 0,56 bar si es fan passar 1.200 l/min per una sola mànega. Doblar el valor (0,32) ignora que les pèrdues creixen amb el quadrat del cabal; 0,16 bar és el que té cada mànega si en posem dues en paral·lel, i 1,8 bar és l'exemple de la mànega de 45 mm a 700 l/min.",
+   "p": "24"
+  },
+  {
+   "id": "t13-d010",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Sobre el cop d'ariet, quina afirmació és INCORRECTA segons el manual?",
+   "o": [
+    "L'ona de sobrepressió pot ser diverses vegades superior a la pressió de treball normal.",
+    "Es produeix per reduccions brusques de cabal a la instal·lació.",
+    "Cal especial cura amb les vàlvules de rosca, que s'han de tancar lentament.",
+    "Les vàlvules motoritzades s'han de regular perquè el tancament sigui prou lent."
+   ],
+   "a": 2,
+   "e": "Amb les vàlvules de rosca no hi ha d'haver problema perquè es triga prou a tancar-les; la cura especial és per a les vàlvules de bola (uns 8 s en mànegues de 70 mm). La resta d'afirmacions són literals del manual.",
+   "p": "27-28"
+  },
+  {
+   "id": "t13-d011",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Dos rodets d'una bomba centrífuga tenen el mateix diàmetre, però un té més amplada axial que l'altre. Segons el manual, el rodet més ample:",
+   "o": [
+    "Donarà més pressió amb el mateix cabal.",
+    "Donarà més cabal.",
+    "Donarà més pressió però menys cabal.",
+    "Tindrà més rendiment perquè serà tancat."
+   ],
+   "a": 1,
+   "e": "El manual diu que un rodet amb més amplada axial i el mateix diàmetre té un cabal més gran. Per guanyar pressió es posen rodets en sèrie (multietapa), i el rendiment depèn de si el rodet és obert o tancat, no de l'amplada.",
+   "p": "29-30"
+  },
+  {
+   "id": "t13-d012",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes afirmacions sobre les bombes volumètriques és FALSA segons el manual?",
+   "o": [
+    "Poden donar pressions molt elevades.",
+    "Són autocebants i algunes són reversibles.",
+    "El cabal està directament relacionat amb la velocitat d'accionament.",
+    "Són constructivament més senzilles que les centrífugues."
+   ],
+   "a": 3,
+   "e": "El manual diu que generalment són més complexes constructivament que les centrífugues; les senzilles i robustes són les centrífugues. La resta de característiques són pròpies de les volumètriques.",
+   "p": "30-31"
+  },
+  {
+   "id": "t13-d013",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "En una bomba de pistons axials, què determina la cursa dels pistons a cada volta?",
+   "o": [
+    "L'angle del pla inclinat amb què estan en contacte.",
+    "El nombre de lluernes de la placa d'entrada i sortida.",
+    "El règim de revolucions del motor que l'acciona.",
+    "La longitud de la manovella que els acciona."
+   ],
+   "a": 0,
+   "e": "Els pistons estan en contacte amb un pla inclinat que força el vaivé mentre gira el rotor, i l'angle d'aquest pla determina la cursa. No tenen cigonyal ni manovella, i les lluernes només fan l'entrada i la sortida del fluid. El règim de gir canvia el cabal per unitat de temps, no la cursa.",
+   "p": "33"
+  },
+  {
+   "id": "t13-d014",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quines bombes volumètriques porta el furgó de risc químic?",
+   "o": [
+    "Dues de peristàltiques i una de membrana.",
+    "Una de peristàltica i dues de membrana.",
+    "Una de peristàltica i una de pistons axials.",
+    "Una de membrana i una d'engranatges."
+   ],
+   "a": 1,
+   "e": "El manual diu que al furgó de risc químic en portem una de peristàltica i dues de membrana. La de pistons axials s'esmenta a la transmissió hidrostàtica de la bomba del BRP Scania.",
+   "p": "32 i 34"
+  },
+  {
+   "id": "t13-d015",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Segons la gràfica d'exemple de la corba característica d'una bomba centrífuga, què cal fer per mantenir 20 bar amb un cabal de 400 l/min?",
+   "o": [
+    "Mantenir la bomba a 2400 rpm.",
+    "Pujar la bomba a gairebé 3000 rpm.",
+    "Pujar la bomba a 3600 rpm.",
+    "Pujar la bomba a 2800 rpm."
+   ],
+   "a": 3,
+   "e": "A 2400 rpm, amb 400 l/min la pressió cau a 10 bar; per mantenir 20 bar cal pujar a 2800 rpm. Gairebé 3000 rpm és el que cal per a 300 l/min a 30 bar, i 3600 rpm el que permet mantenir 40 bar.",
+   "p": "35"
+  },
+  {
+   "id": "t13-d016",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "A l'exemple del punt de funcionament del manual (17 bar i 340 l/min a 2400 rpm en horitzontal), quin és el nou punt de funcionament si la instal·lació ha de superar un desnivell de 100 m?",
+   "o": [
+    "27 bar i 340 l/min.",
+    "27 bar i 180 l/min.",
+    "22 bar i 270 l/min.",
+    "17 bar i 270 l/min."
+   ],
+   "a": 2,
+   "e": "No se sumen simplement 10 bar: a 27 bar la bomba donaria només uns 180 l/min, però amb menys cabal baixen les pèrdues. Bomba i instal·lació s'equilibren a 22 bar i 270 l/min.",
+   "p": "38"
+  },
+  {
+   "id": "t13-d017",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Quina parella diàmetre de mànega – pressió és correcta segons el manual?",
+   "o": [
+    "45 mm: pressió de prova de 20 bar.",
+    "70 mm: pressió de prova de 20 bar.",
+    "25 mm: pressió de prova de 18 bar.",
+    "45 mm: pressió de treball de 40 bar."
+   ],
+   "a": 0,
+   "e": "Les de 25 mm tenen una pressió de treball de 40 bar, les de 45 mm una pressió de prova de 20 bar i les de 70 mm una pressió de prova de 18 bar. Els distractors intercanvien xifres i diàmetres.",
+   "p": "40-41"
+  },
+  {
+   "id": "t13-d018",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el plegat i el desplegament de mànegues és correcta segons el manual?",
+   "o": [
+    "Les de 70 mm es pleguen en rotlle doble i es despleguen per llançament o tracció.",
+    "Les de 45 mm es pleguen en rotlle simple i es despleguen per llançament o tracció.",
+    "Les de 25 mm es pleguen només en rotlle simple i es despleguen sempre per tracció.",
+    "Les de 45 mm es pleguen en madeixa o rotlle doble i es despleguen per llançament."
+   ],
+   "a": 1,
+   "e": "Les de 45 mm es pleguen en rotlle simple i es despleguen per llançament o per tracció. Les de 70 mm, rotlle simple i tracció. Les de 25 mm admeten rotlle simple, doble o madeixa provisional, i es despleguen per llançament.",
+   "p": "40-41"
+  },
+  {
+   "id": "t13-d019",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "En una mànega flexible de quatre capes, quines són impermeables i flexibles i donen un acabat llis a l'interior?",
+   "o": [
+    "La primera i la tercera.",
+    "La segona i la quarta.",
+    "La primera i la segona.",
+    "Només la primera."
+   ],
+   "a": 0,
+   "e": "Les capes primera i tercera (en vermell) són impermeables i flexibles, per a l'estanquitat i perquè hi hagi les mínimes pèrdues. La segona és de fibres sintètiques i dona la resistència, i la quarta (groga) protegeix de talls i abrasió.",
+   "p": "40"
+  },
+  {
+   "id": "t13-d020",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "q": "En una turbobomba, com circula l'aigua per la turbina motora i pel rodet d'impulsió?",
+   "o": [
+    "A la turbina entra pel centre i surt per la perifèria; al rodet, a l'inrevés.",
+    "A tots dos entra per la perifèria i surt pel centre.",
+    "A la turbina entra per la perifèria i surt pel centre; al rodet, a l'inrevés.",
+    "A tots dos entra pel centre i surt per la perifèria."
+   ],
+   "a": 2,
+   "e": "La turbina motora treballa a l'inrevés que el rodet: l'aigua hi entra per la perifèria i surt pel centre. El rodet d'impulsió rep l'aigua pel centre i l'expulsa per centrifugació cap a la perifèria. Tots dos van units per un eix comú.",
+   "p": "30"
   }
  ]
 }

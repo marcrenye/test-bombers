@@ -1667,6 +1667,278 @@
    "a": 1,
    "e": "L'annex 2: ZULU DELTA identifica situació delictiva; ZULU PAPA, serveis policials; ZULU ALFA, intent d'autòlisi; ZULU MIKE, serveis sanitaris.",
    "p": "28"
+  },
+  {
+   "id": "t17-d001",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "En l'escala de qualitat del senyal que s'utilitza en les comprovacions d'emissora, quin valor correspon a un senyal «intel·ligible», que es rep amb claredat?",
+   "o": [
+    "3.",
+    "4.",
+    "5.",
+    "2."
+   ],
+   "a": 1,
+   "e": "L'escala va d'1 a 5: 2 és intel·ligible de manera intermitent, 3 intel·ligible amb dificultat, 4 intel·ligible (es rep amb claredat) i 5 perfectament intel·ligible, fort i clar. La trampa és pensar que «es rep amb claredat» ja és el màxim de l'escala.",
+   "p": "13"
+  },
+  {
+   "id": "t17-d002",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, una bona comunicació operativa és «precisa» quan:",
+   "o": [
+    "Evita ambigüitats i dobles interpretacions.",
+    "Segueix una pauta coneguda per l'emissor i el receptor.",
+    "Utilitza el mínim de paraules per al màxim d'informació útil.",
+    "Transmet exactament el que es vol dir, amb dades concretes."
+   ],
+   "a": 3,
+   "e": "El manual defineix la comunicació precisa com la que transmet exactament el que es vol dir, amb dades concretes. Evitar ambigüitats és la definició de «clara», seguir una pauta coneguda és «estructurada» i usar el mínim de paraules és «breu»: són característiques vehines del mateix llistat.",
+   "p": "7"
+  },
+  {
+   "id": "t17-d003",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Una unitat treballa dins d'un edifici sense cobertura de xarxa i necessita comunicar-se amb la sala de control. Quina funcionalitat del transceptor TETRA ho permet?",
+   "o": [
+    "El mode repetidor, perquè amplia l'abast del mode directe.",
+    "El pont ràdio, perquè enllaça el canal directe amb un canal de xarxa.",
+    "La trucada d'emergència en mode directe, perquè té prioritat màxima.",
+    "La trucada individual, perquè és privada entre dos terminals."
+   ],
+   "a": 1,
+   "e": "El pont ràdio connecta un terminal en mode directe amb un canal en mode xarxa i permet, per exemple, que una unitat dins d'un edifici parli amb la sala. El repetidor només amplia l'abast entre terminals en mode directe, la trucada d'emergència en mode directe no arriba a la sala i la trucada individual requereix cobertura de xarxa.",
+   "p": "23"
+  },
+  {
+   "id": "t17-d004",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre les trucades individuals i telefòniques en mode xarxa és correcta segons el manual?",
+   "o": [
+    "Tots els terminals poden iniciar trucades individuals, però només alguns poden fer-ne de telefòniques.",
+    "Durant totes dues, el terminal continua rebent les comunicacions del canal operatiu.",
+    "Només alguns terminals les poden iniciar, i durant totes dues no es reben els missatges de canal.",
+    "Només alguns terminals poden rebre trucades individuals, però tots les poden iniciar."
+   ],
+   "a": 2,
+   "e": "Les trucades individuals només les poden iniciar terminals autoritzats (tots les poden rebre) i les telefòniques, terminals amb permisos especials; durant totes dues el terminal no rep les comunicacions de canal. Els distractors inverteixen qui inicia i qui rep, o diuen que el canal se segueix rebent.",
+   "p": "20-21"
+  },
+  {
+   "id": "t17-d005",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "A l'agenda de l'emissora, els contactes de comandaments, operadors de sala, UCM, parcs i altres unitats apareixen amb identificadors:",
+   "o": [
+    "TBS.",
+    "SDS.",
+    "PTT.",
+    "ISSI."
+   ],
+   "a": 3,
+   "e": "El manual indica que l'agenda inclou els contactes amb identificadors ISSI. TBS és l'antena repetidora de la xarxa, SDS són els missatges curts de text i PTT és el botó del micròfon: totes són sigles del mateix manual.",
+   "p": "22"
+  },
+  {
+   "id": "t17-d006",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes NO és una de les aplicacions accessibles des del menú de l'emissora que cita el manual?",
+   "o": [
+    "Risc químic (nivell de perill).",
+    "Posició de terminals.",
+    "Rumb i orientació.",
+    "Mesura de la qualitat del senyal."
+   ],
+   "a": 3,
+   "e": "Les aplicacions del menú que cita el manual són risc químic (nivell de perill), posició de terminals i rumb i orientació. La qualitat del senyal es valora de paraula (escala d'1 a 5) en les comprovacions d'emissora, no amb una aplicació.",
+   "p": "22"
+  },
+  {
+   "id": "t17-d007",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "En una gran emergència, per quin canal es transmeten els informes de progrés dels sectors?",
+   "o": [
+    "Pel canal propi del sector corresponent (canal del sector).",
+    "Pel canal del servei (general o de comandament).",
+    "Pel canal de trànsit.",
+    "Pel canal directe de proximitat."
+   ],
+   "a": 1,
+   "e": "Pel canal del servei hi passen l'evolució de l'emergència, les ordres generals i els informes de progrés dels sectors. Pel canal de cada sector hi van les ordres i els informes de progrés de les maniobres dins el sector: la diferència entre «sectors» i «maniobres» és la trampa.",
+   "p": "15-16"
+  },
+  {
+   "id": "t17-d008",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, els missatges d'estat (mode xarxa) serveixen per:",
+   "o": [
+    "Confirmar estats operatius, enviar una alerta o activar una petició de dades.",
+    "Enviar textos lliures de fins a 120 caràcters entre terminals.",
+    "Establir una conversa privada entre un transceptor i un telèfon.",
+    "Interrompre qualsevol comunicació activa del canal amb prioritat màxima, com un codi vermell."
+   ],
+   "a": 0,
+   "e": "Els missatges d'estat són predefinits, s'envien amb una sola pulsació i serveixen per confirmar estats operatius, enviar una alerta o activar una petició de dades. Els textos de fins a 120 caràcters són els SDS, la conversa amb un telèfon és la trucada telefònica i la prioritat màxima és pròpia de la trucada d'emergència.",
+   "p": "21"
+  },
+  {
+   "id": "t17-d009",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'annex 2, quin codi s'utilitza per identificar un bomber ferit greu?",
+   "o": [
+    "ZULU 5.",
+    "CODI VERMELL.",
+    "ZULU 55.",
+    "ZULU 6."
+   ],
+   "a": 2,
+   "e": "ZULU 55 identifica un bomber ferit greu (l'exemple del manual comença amb «silenci ràdio»). ZULU 5 és un ferit greu qualsevol i ZULU 6 una persona èxitus; CODI VERMELL és un marcador de l'annex 1 per indicar un aspecte crític de seguretat, no un codi d'identificació de víctimes.",
+   "p": "28"
+  },
+  {
+   "id": "t17-d010",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'annex 1, quin marcador s'utilitza per informar d'un fet rellevant no previst?",
+   "o": [
+    "INCIDÈNCIA.",
+    "PRIORITARI.",
+    "CODI VERMELL.",
+    "SENSE NOVETAT."
+   ],
+   "a": 0,
+   "e": "INCIDÈNCIA s'utilitza per informar d'un fet rellevant no previst, com una cadena que tanca un accés. PRIORITARI indica un missatge urgent que cal escoltar immediatament, CODI VERMELL un aspecte crític de seguretat i SENSE NOVETAT que no hi ha canvis.",
+   "p": "27"
+  },
+  {
+   "id": "t17-d011",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'annex 2, el codi ZULU ALFA identifica:",
+   "o": [
+    "Un ferit greu.",
+    "Una situació delictiva.",
+    "Un intent d'autòlisi.",
+    "Una persona èxitus."
+   ],
+   "a": 2,
+   "e": "ZULU ALFA identifica un intent d'autòlisi. El ferit greu és ZULU 5, la situació delictiva ZULU DELTA i la persona èxitus ZULU 6: tots són codis del mateix annex i fàcils d'intercanviar.",
+   "p": "28"
+  },
+  {
+   "id": "t17-d012",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el mode repetidor és INCORRECTA segons el manual?",
+   "o": [
+    "L'emissora que fa de repetidor pot parlar i escoltar.",
+    "Només hi pot haver un repetidor actiu per canal directe i zona.",
+    "Es pot activar encara que hi hagi un pont ràdio al mateix canal.",
+    "Permet comunicar terminals en mode directe fora de l'abast mutu."
+   ],
+   "a": 2,
+   "e": "El mode repetidor no es pot activar si hi ha un pont ràdio en funcionament al mateix canal. La resta és correcte: el repetidor, a diferència del pont, sí que pot parlar i escoltar, només n'hi pot haver un per canal directe i zona i serveix per enllaçar terminals que no es veuen entre ells.",
+   "p": "24"
+  },
+  {
+   "id": "t17-d013",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "En l'exemple de trucada en mode directe del manual (terminals A, B i C al canal 2, i D al canal 1), quina afirmació és correcta?",
+   "o": [
+    "A pot parlar amb C perquè són al mateix canal.",
+    "B pot parlar amb A i amb C.",
+    "C pot parlar amb D perquè té cobertura directa.",
+    "D pot parlar amb B si és dins del seu abast."
+   ],
+   "a": 1,
+   "e": "A l'exemple, B té cobertura directa amb A i amb C i pot parlar amb tots dos. C no arriba a A per cobertura, tot i compartir canal, i D no es pot comunicar amb ningú perquè va pel canal 1: en mode directe calen alhora mateix canal i abast.",
+   "p": "22"
+  },
+  {
+   "id": "t17-d014",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Quin d'aquests NO és un dels elements bàsics de la comunicació que enumera el manual?",
+   "o": [
+    "El codi.",
+    "La situació o context.",
+    "El canal.",
+    "La retroalimentació."
+   ],
+   "a": 3,
+   "e": "El manual enumera emissor, receptor, canal, codi, missatge i situació o context. La retroalimentació no hi figura com a element, tot i que el manual insisteix en la confirmació dels missatges com a bona pràctica.",
+   "p": "6"
+  },
+  {
+   "id": "t17-d015",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, els comandaments han de mantenir comunicació directa i de qualitat:",
+   "o": [
+    "Amb els equips sota la seva responsabilitat directa i amb el seu superior immediat.",
+    "Amb els equips sota la seva responsabilitat directa i amb la sala de control territorial.",
+    "Amb el seu superior immediat i amb els altres equips pròxims del mateix entorn.",
+    "Amb tots els equips de la intervenció, encara que no en depenguin directament."
+   ],
+   "a": 0,
+   "e": "Els comandaments han de comunicar amb els equips o comandaments que tenen sota responsabilitat directa i amb el seu comandament immediatament superior. La comunicació amb altres equips pròxims és pròpia dels equips de treball, i la connexió amb la SCT la garanteix el pla de comunicacions.",
+   "p": "13-14"
+  },
+  {
+   "id": "t17-d016",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, les funcionalitats de pont ràdio i de mode repetidor:",
+   "o": [
+    "Es poden activar en qualsevol transceptor i en diversos terminals alhora.",
+    "S'han d'activar en transceptors concrets i només un terminal per zona les pot utilitzar alhora.",
+    "Només les pot activar la sala de control de forma remota, i en un màxim de dos terminals per zona.",
+    "S'han d'activar en transceptors concrets i es poden combinar en un mateix terminal."
+   ],
+   "a": 1,
+   "e": "El manual indica que aquestes funcions s'activen en transceptors concrets i que només un terminal per zona les pot utilitzar alhora per evitar conflictes. A més, el pont ràdio no es pot combinar amb el mode repetidor, i s'activen amb autorització del comandament, no remotament per la sala.",
+   "p": "23"
+  },
+  {
+   "id": "t17-d017",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, el pla de comunicacions de la intervenció ha de preveure canals diferenciats:",
+   "o": [
+    "Si cal segmentar l'escenari per sectors geogràfics o funcionals.",
+    "Només quan intervenen altres cossos a la xarxa RESCAT.",
+    "Sempre, independentment de la dimensió de l'incident.",
+    "Únicament si es desplega al lloc un centre de comandament (CCB/CCA)."
+   ],
+   "a": 0,
+   "e": "El pla de comunicacions, responsabilitat del cap d'intervenció i proporcional a l'incident, ha de respectar l'estructura jeràrquica i preveure canals diferenciats si cal segmentar l'escenari per sectors geogràfics o funcionals. No depèn de la presència d'altres cossos ni d'un centre de comandament, i no és obligatori sempre.",
+   "p": "13"
   }
  ]
 }

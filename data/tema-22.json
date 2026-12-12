@@ -1007,6 +1007,198 @@
    "a": 2,
    "e": "Les instal·lacions de suport al comandament estan definides al MAN.SUPT.001. El MAN.COMD.002 defineix posicions i estructura, el MAN.COMD.003 el PAI i la INT.COMD.000 el relleu.",
    "p": "12"
+  },
+  {
+   "id": "t22-d001",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "En un accident de trànsit hi treballen Bombers, SEM i Mossos d'Esquadra, que gestionen la resposta des del Centre de Comandament Avançat sota la direcció del comandament que té assignada la responsabilitat i amb un únic Pla d'Acció. Segons el MAN.COMD.001, de quin tipus de comandament es tracta?",
+   "o": [
+    "Comandament unificat.",
+    "Comandament integrat.",
+    "Relleu del comandament.",
+    "Comandament compartit."
+   ],
+   "a": 1,
+   "e": "El comandament integrat s'aplica quan diverses agències operen en un mateix incident sota la direcció del comandament que té assignada la responsabilitat, amb un Pla d'Acció compartit i des del CCA. El unificat és per a grans emergències amb territoris limítrofs, on les agències comparteixen l'autoritat i es treballa des d'un Centre de Comandament Unificat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-d002",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el comandament integrat és INCORRECTA segons el MAN.COMD.001?",
+   "o": [
+    "Els comandaments de les agències gestionen la resposta des del Centre de Comandament Avançat.",
+    "Totes les agències actuants comparteixen un mateix Pla d'Acció.",
+    "Les agències comparteixen l'autoritat i la presa de decisions estratègiques.",
+    "No afecta l'autoritat ni la rendició de comptes de cada agència."
+   ],
+   "a": 2,
+   "e": "Compartir l'autoritat i la presa de decisions estratègiques és propi del comandament unificat. En el comandament integrat les agències treballen en equip sota la direcció del comandament que té assignada la responsabilitat, des del CCA i amb un Pla d'Acció comú, sense perdre cadascuna la seva autoritat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-d003",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre jeràrquic correcte de l'organització dels recursos de la intervenció en el SISCOM, de menor a major?",
+   "o": [
+    "Equip, grup, sector, zona, àrees funcionals, comandament de la intervenció.",
+    "Equip, sector, grup, zona, àrees funcionals, comandament de la intervenció.",
+    "Equip, grup, zona, sector, àrees funcionals, comandament de la intervenció.",
+    "Grup, equip, sector, zona, comandament de la intervenció, àrees funcionals."
+   ],
+   "a": 0,
+   "e": "L'equip és l'entitat més bàsica; diversos equips formen un grup entorn d'una maniobra; el sector és una subdivisió de l'incident; la zona inclou diversos sectors; les àrees funcionals són l'organització més alta de les funcions principals, i el comandament de la intervenció és l'entitat més alta. Els distractors intercanvien grup i sector, o zona i sector.",
+   "p": "11"
+  },
+  {
+   "id": "t22-d004",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el tram de control és correcta segons el MAN.COMD.001?",
+   "o": [
+    "S'ha d'ampliar en els incidents d'evolució ràpida, amb alta càrrega de treball.",
+    "S'ha de mantenir tan curt i simple com sigui possible.",
+    "A la majoria dels casos es manté entre cinc i set línies de comunicació.",
+    "Depèn exclusivament del nombre d'unitats operatives desplegades."
+   ],
+   "a": 1,
+   "e": "El manual demana mantenir el tram de control tan curt i simple com sigui possible, habitualment entre tres i cinc línies directes. En incidents ràpids o complexos s'ha de reduir al mínim (no ampliar), i hi influeixen el tipus d'incident, el risc, la seguretat i la distància de les unitats, no només el seu nombre.",
+   "p": "8-9"
+  },
+  {
+   "id": "t22-d005",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes funcions NO correspon a l'àrea funcional de Logística del SISCOM?",
+   "o": [
+    "Preveure les necessitats logístiques futures de l'incident.",
+    "Proporcionar i muntar les instal·lacions i la infraestructura de comunicacions.",
+    "Gestionar l'avituallament, el transport i el combustible.",
+    "Preparar i documentar el PAI i els mapes de l'incident."
+   ],
+   "a": 3,
+   "e": "Preparar i documentar el PAI i els mapes és tasca de l'àrea de Planificació. La Logística dona resposta a les necessitats de l'incident i preveu les futures: instal·lacions, avituallament, transport, subministraments, combustible, manteniment d'equips i infraestructura de comunicacions.",
+   "p": "10"
+  },
+  {
+   "id": "t22-d006",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.COMD.001, quina àrea funcional forma part del dispositiu d'assessorament i suport al comandament en els àmbits de coordinació i operatiu?",
+   "o": [
+    "Operacions.",
+    "Planificació.",
+    "Suport.",
+    "Comandament."
+   ],
+   "a": 2,
+   "e": "L'àrea de Suport assumeix l'anàlisi i el suport tècnic o logístic, forma part del dispositiu d'assessorament i suport al comandament en els àmbits de coordinació i operatiu, i engloba la planificació i la logística. Planificació n'és una part, però no és l'àrea que el manual defineix així.",
+   "p": "10"
+  },
+  {
+   "id": "t22-d007",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.COMD.001, quina correspondència entre document i contingut és correcta?",
+   "o": [
+    "MAN.COMD.002: el PAI i el procés de planificació.",
+    "MAN.COMD.003: les posicions i l'estructura del SISCOM.",
+    "GUI.ORGO.001: les pautes del relleu del comandament per als Bombers de la Generalitat.",
+    "MAN.SUPT.001: el relleu dels nivells de comandament en l'àmbit operatiu."
+   ],
+   "a": 2,
+   "e": "La GUI.ORGO.001 defineix les pautes del relleu per als Bombers de la Generalitat. El PAI és al MAN.COMD.003, les posicions i l'estructura al MAN.COMD.002, el relleu dels nivells de comandament a la INT.COMD.000 i les instal·lacions de suport al MAN.SUPT.001: els distractors intercanvien els documents.",
+   "p": "6-12"
+  },
+  {
+   "id": "t22-d008",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.COMD.001, com s'anomena la subdivisió de l'incident que es configura per gestionar àrees geogràfiques o funcions especialitzades?",
+   "o": [
+    "Zona.",
+    "Grup.",
+    "Àrea funcional.",
+    "Sector."
+   ],
+   "a": 3,
+   "e": "El sector és la subdivisió de l'incident per gestionar àrees geogràfiques o funcions especialitzades, amb un comandament i comunicacions específiques. La zona gestiona operacions dins d'una àrea funcional més àmplia i inclou diversos sectors, i el grup s'organitza entorn d'una maniobra.",
+   "p": "11"
+  },
+  {
+   "id": "t22-d009",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Un gran incendi forestal afecta de manera important Catalunya i un territori limítrof, i cal compartir la responsabilitat i la presa de decisions estratègiques entre diferents agències. Segons el MAN.COMD.001, quin model es pot instaurar i on s'envia un alt comandament?",
+   "o": [
+    "Comandament integrat; al Centre de Comandament Avançat.",
+    "Comandament unificat; al Centre de Comandament Avançat.",
+    "Comandament integrat; al Centre de Comandament Unificat.",
+    "Comandament unificat; al Centre de Comandament Unificat."
+   ],
+   "a": 3,
+   "e": "En grans emergències amb afectació important de territoris limítrofs es pot instaurar el comandament unificat, i s'envia un alt comandament al Centre de Comandament Unificat per garantir la coordinació general i la petició unificada de mitjans estatals. El Centre de Comandament Avançat és el lloc des d'on es gestiona el comandament integrat.",
+   "p": "6"
+  },
+  {
+   "id": "t22-d010",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "En l'apartat d'organització dels recursos de la intervenció, el MAN.COMD.001 defineix les àrees funcionals com l'organització més alta de les funcions principals. Quines funcions hi enumera?",
+   "o": [
+    "Operacions, planificació i logística.",
+    "Comandament, operacions i suport.",
+    "Operacions, suport i logística.",
+    "Planificació, logística i finances."
+   ],
+   "a": 0,
+   "e": "En aquest apartat el manual concreta les funcions principals com a operacions, planificació i logística. Comandament i suport són àrees de l'organigrama del SISCOM, però no apareixen en aquesta enumeració, i finances i administració és la cinquena àrea de l'ICS, que no s'ha implementat a Bombers.",
+   "p": "11"
+  },
+  {
+   "id": "t22-d011",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.COMD.001, quin principi crea una dependència jeràrquica entre els diferents nivells de l'organització que dona com a resultat un esquema coordinat?",
+   "o": [
+    "La cadena de comandament.",
+    "La línia de comandament.",
+    "El comandament únic.",
+    "La planificació per objectius."
+   ],
+   "a": 1,
+   "e": "La línia de comandament estableix que cada equip, grup, sector o zona respon davant d'un únic comandament, cosa que crea una dependència jeràrquica i un esquema coordinat. La cadena de comandament crea una línia ordenada d'autoritat i assegura la concentració dels esforços per a cada objectiu: tots dos formen el concepte +1/-1.",
+   "p": "7"
+  },
+  {
+   "id": "t22-d012",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "q": "Segons el MAN.COMD.001, l'Incident Command System (ICS) es va crear arran de:",
+   "o": [
+    "Una sèrie d'incendis catastròfics a la interfície urbana de Califòrnia.",
+    "Els atemptats terroristes que van afectar diverses ciutats dels Estats Units.",
+    "Una sèrie de terratrèmols que van col·lapsar estructures a Califòrnia.",
+    "Un seguit d'inundacions catastròfiques a la costa est dels Estats Units."
+   ],
+   "a": 0,
+   "e": "L'ICS es va desenvolupar als anys setanta als Estats Units després d'una sèrie d'incendis catastròfics a la interfície urbana de Califòrnia, els danys dels quals es van atribuir a una gestió i coordinació inadequades. El manual esmenta inundacions, terratrèmols i terrorisme com a exemples d'emergències en general, no com a origen de l'ICS.",
+   "p": "4"
   }
  ]
 }

@@ -1640,6 +1640,166 @@
    "a": 1,
    "e": "La gestió avançada s'estableix per als equips que necessiten maquinària o coneixements i habilitats específiques que no hi ha al parc (p. ex. màscares o jaqueta i sobrepantalons estructurals molt contaminats).",
    "p": "26"
+  },
+  {
+   "id": "t20-d001",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre els vestits d'intervenció és correcta segons el manual?",
+   "o": [
+    "El vestit pesant protegeix contra radiació tèrmica, flames, calor per contacte i vapor d'aigua calent",
+    "El vestit lleuger és de categoria III i protegeix davant flames directes breus i brases",
+    "El vestit lleuger ofereix la mateixa protecció tèrmica que el pesant, però és més transpirable",
+    "El vestit pesant és un conjunt jaquetó i sobrepantaló de 2 capes, amb barrera tèrmica"
+   ],
+   "a": 0,
+   "e": "El vestit pesant (categoria III, jaquetó + sobrepantaló de 3 capes) protegeix contra radiació tèrmica, flames, calor per contacte i vapor d'aigua calent. El lleuger és de categoria II i el manual remarca que no ofereix la mateixa protecció tèrmica que el pesant.",
+   "p": "7-8"
+  },
+  {
+   "id": "t20-d002",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Quin dels requisits següents és propi de la norma de vestuari per a incendis forestals (EN ISO 15384) i no de l'EN 469?",
+   "o": [
+    "Estructura multicapa amb barrera impermeable i barrera tèrmica",
+    "Resistència a la penetració d'aigua i de productes químics lleus",
+    "Protecció contra calor convectiva i calor per contacte",
+    "Transpirabilitat i resistència a la penetració de vapor d'aigua"
+   ],
+   "a": 3,
+   "e": "La norma forestal exigeix transpirabilitat i resistència a la penetració de vapor d'aigua per reduir l'estrès tèrmic, amb un vestit normalment d'una sola capa. La multicapa, la resistència a l'aigua i als químics lleus i la protecció contra calor convectiva i per contacte són de l'EN 469.",
+   "p": "5-6"
+  },
+  {
+   "id": "t20-d003",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "A les botes d'intervenció de cuir, què indica el pictograma «F»?",
+   "o": [
+    "Calçat apte per a incendis forestals",
+    "Sola resistent a fuels i hidrocarburs",
+    "Resistència al foc",
+    "Protecció contra el fred"
+   ],
+   "a": 2,
+   "e": "Els pictogrames externs de les botes de cuir són «F» (resistència al foc), «P» (plantilla anti-perforació) i «A» (propietat antiestàtica). La sola resistent a hidrocarburs és una característica de la bota, però no es correspon amb el pictograma «F».",
+   "p": "9"
+  },
+  {
+   "id": "t20-d004",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Quina etapa de la gestió de contaminants s'aplica als equips que no s'han pogut gestionar al lloc de l'actuació o en què aquesta gestió no ha estat suficient?",
+   "o": [
+    "La gestió in situ",
+    "La inspecció assistida",
+    "La gestió avançada o fora de parc",
+    "La gestió a parc"
+   ],
+   "a": 3,
+   "e": "La gestió a parc és per als equips no gestionats al lloc o insuficientment gestionats, sempre que els indicadors no determinin el contrari, i es fa a la zona bruta del parc. La gestió avançada es reserva per quan cal maquinària o coneixements que no hi ha al parc.",
+   "p": "26"
+  },
+  {
+   "id": "t20-d005",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Quin dels següents NO és un dels principis bàsics de la revisió diària dels EPI segons el manual?",
+   "o": [
+    "Rigor i detall",
+    "Traçabilitat i registre",
+    "Inspecció visual",
+    "Regularitat i disciplina"
+   ],
+   "a": 2,
+   "e": "Els principis bàsics de la revisió diària són regularitat i disciplina, rigor i detall, responsabilitat compartida i traçabilitat i registre. La inspecció visual existeix, però és un dels criteris generals de manteniment (amb neteja, proves funcionals i emmagatzematge).",
+   "p": "23"
+  },
+  {
+   "id": "t20-d006",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes característiques correspon al casc lleuger (forestal i tècnic)?",
+   "o": [
+    "Pantalla facial ampla i clatellera ignífuga",
+    "Preparat per afegir protecció auditiva i frontals de llum",
+    "Protecció integral de cap, cara, coll i orelles",
+    "Gran resistència tèrmica a la radiació i a les flames"
+   ],
+   "a": 1,
+   "e": "El casc lleuger està preparat per afegir protecció auditiva i frontals de llum, i sol portar ulleres panoràmiques o visera clara. La pantalla ampla amb clatellera, la protecció integral i la gran resistència tèrmica són característiques del casc pesant.",
+   "p": "6-7"
+  },
+  {
+   "id": "t20-d007",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Com defineix el manual els riscos davant dels quals protegeixen els EPI de categoria II?",
+   "o": [
+    "Riscos greus per a la salut, susceptibles de provocar danys irreversibles",
+    "Riscos mínims, d'efectes graduals que el treballador pot detectar a temps",
+    "Riscos mortals en exposicions de curta durada",
+    "Riscos que no es poden qualificar com a mínims ni com a mortals"
+   ],
+   "a": 3,
+   "e": "La categoria II es defineix per exclusió: riscos que no són ni mínims (categoria I) ni greus o mortals (categoria III). Els riscos greus amb danys irreversibles són els de categoria III, i els mínims d'efectes graduals, els de categoria I.",
+   "p": "4"
+  },
+  {
+   "id": "t20-d008",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Quin és l'ordre correcte del procediment bàsic per determinar el consum personal d'aire?",
+   "o": [
+    "Carregar l'ERA a pressió màxima, anotar la pressió inicial, fer una activitat controlada durant un temps fix, anotar la pressió final i calcular",
+    "Anotar la pressió inicial, carregar l'ERA a pressió màxima, fer una activitat controlada durant un temps fix, anotar la pressió final i calcular",
+    "Carregar l'ERA a pressió màxima, fer una activitat controlada durant un temps fix, anotar la pressió inicial i la final i calcular",
+    "Carregar l'ERA a pressió màxima, anotar la pressió inicial, anotar el temps de reserva, fer una activitat controlada i calcular"
+   ],
+   "a": 0,
+   "e": "El procediment és: 1) carregar l'ERA a pressió màxima (p. ex. 300 bars), 2) anotar la pressió inicial, 3) activitat controlada durant un temps fix (p. ex. 5 minuts), 4) anotar la pressió final i 5) calcular. Els distractors alteren l'ordre o introdueixen un pas que no existeix.",
+   "p": "21"
+  },
+  {
+   "id": "t20-d009",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quan s'inicia el procés de gestió dels contaminants?",
+   "o": [
+    "Quan l'equip arriba a la zona bruta del parc",
+    "Quan s'acaba la intervenció o finalitza la utilització de l'equip",
+    "Quan finalitza el torn de guàrdia",
+    "Quan la inspecció assistida ho determina"
+   ],
+   "a": 1,
+   "e": "El manual diu que la gestió dels contaminants comença en el moment en què s'acaba una intervenció o la utilització d'un equip, vehicle o eina. El final del torn de guàrdia s'esmenta per a les bones pràctiques, i la inspecció assistida només es fa si cal, dins la gestió in situ.",
+   "p": "25"
+  },
+  {
+   "id": "t20-d010",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, dins de quin tipus de risc es tracten com a complement de l'EPI el treball nocturn i els entorns amb molt soroll?",
+   "o": [
+    "Risc mecànic.",
+    "Risc per vies aèries.",
+    "Risc mediambiental i meteorològic.",
+    "Risc tèrmic."
+   ],
+   "a": 2,
+   "e": "El manual inclou dins del risc mediambiental i meteorològic tant les condicions climàtiques extremes (fred, calor, pluja, vent) com situacions ambientals adverses com el treball nocturn o els entorns amb molt soroll; els complements busquen el confort tèrmic i evitar cops de calor, hipotèrmies o fatiga prematura. El risc mecànic es refereix a impactes, talls, caigudes o atrapaments.",
+   "p": "15"
   }
  ]
 }

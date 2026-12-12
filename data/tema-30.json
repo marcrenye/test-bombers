@@ -1742,6 +1742,246 @@
    "a": 1,
    "e": "El manual preveu apuntalaments horitzontals per reforçar les parets laterals d'excavacions o rases i evitar enfonsaments; en rases profundes es col·loquen successivament a mesura que s'aprofundeix.",
    "p": "16"
+  },
+  {
+   "id": "t30-d001",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Quina correspondència entre senyals acústics de seguretat i significat és CORRECTA segons el manual d'estructures col·lapsades?",
+   "o": [
+    "1 toc llarg: evacuació immediata; 3 tocs curts: aturada de les operacions mantenint posicions.",
+    "1 toc llarg: aturada de les operacions mantenint posicions; 3 tocs curts: evacuació immediata.",
+    "1 toc llarg + 1 toc curt: aturada de les operacions; 3 tocs curts: socors.",
+    "3 tocs curts: es reprenen les operacions; tocs curts repetitius: evacuació immediata."
+   ],
+   "a": 1,
+   "e": "3 tocs curts = evacuació immediata per perill imminent; 1 toc llarg = aturada de totes les operacions mantenint posicions; 1 toc llarg + 1 toc curt = es reprenen les operacions; tocs curts repetitius = socors. Els distractors intercanvien els significats.",
+   "p": "23"
+  },
+  {
+   "id": "t30-d002",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "En el protocol LACES, a quines mesures corresponen les lletres A, C i E?",
+   "o": [
+    "Avaluació, Comunicacions i Evacuació.",
+    "Ancoratge, Control d'accessos i Escapament.",
+    "Alarma, Comunicacions i Equip SOS.",
+    "Ancoratge, Comunicacions i Escapament."
+   ],
+   "a": 3,
+   "e": "LACES és Look (guaita), Ancoratge (punt d'entrada controlat i identificable), Comunicacions, Escapament (rutes d'evacuació) i Seguretat (refugi). El control d'accessos i l'equip SOS són criteris de seguretat de l'emplaçament, però no lletres de LACES.",
+   "p": "22"
+  },
+  {
+   "id": "t30-d003",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "En el protocol LACES, quin d'aquests NO és un exemple de zona de Seguretat (refugi) que dona el manual?",
+   "o": [
+    "Un espai reforçat amb apuntalaments previs.",
+    "Un racó protegit per murs estructurals intactes.",
+    "Un punt fora de l'escenari, a dues edificacions no afectades.",
+    "Vehicles blindats estacionats estratègicament."
+   ],
+   "a": 2,
+   "e": "El refugi és un espai dins de la zona calenta, prèviament avaluat, relativament estable i accessible en pocs segons: espais reforçats amb apuntalaments, racons protegits per murs intactes o vehicles blindats. La distància de dues edificacions no afectades és el criteri d'emplaçament dels vehicles d'intervenció.",
+   "p": "20 i 22"
+  },
+  {
+   "id": "t30-d004",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Cal apuntalar un element que transmet una càrrega de 4.500 kg. Atenent només la resistència màxima per puntal que considera el manual, quants puntals calen com a mínim?",
+   "o": [
+    "4 puntals.",
+    "5 puntals.",
+    "9 puntals.",
+    "45 puntals."
+   ],
+   "a": 1,
+   "e": "Els criteris de Bombers consideren una resistència màxima de 1.000 kg per puntal: 4.500 / 1.000 = 4,5, per tant calen com a mínim 5 puntals (4 només suportarien 4.000 kg). A més, la distància entre puntals no pot superar el metre.",
+   "p": "13"
+  },
+  {
+   "id": "t30-d005",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Quina associació entre tipus d'apuntalament i forma de treball és CORRECTA segons el manual?",
+   "o": [
+    "Horitzontal: tracció i compressió diagonal; inclinat: empenta lateral.",
+    "Vertical: empenta lateral; horitzontal: transmissió de càrregues cap avall.",
+    "Horitzontal: empenta lateral; inclinat: tracció i compressió diagonal.",
+    "Inclinat: transmissió de càrregues cap avall; vertical: compressió diagonal."
+   ],
+   "a": 2,
+   "e": "Els verticals transmeten les càrregues cap avall, els horitzontals treballen en empenta lateral (resistint pressions o desplaçaments horitzontals) i els inclinats o oblics treballen en tracció i compressió diagonal. Els distractors intercanvien aquests modes.",
+   "p": "13, 15 i 16"
+  },
+  {
+   "id": "t30-d006",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "La substitució puntual de murs de càrrega en escenaris d'emergència és, segons el manual, una aplicació habitual de quin tipus d'apuntalament?",
+   "o": [
+    "Inclinat.",
+    "Horitzontal.",
+    "Vertical.",
+    "Apuntalament de fortuna."
+   ],
+   "a": 0,
+   "e": "Entre les aplicacions habituals dels apuntalaments inclinats hi ha murs amb desplom o esquerdes, elements descalçats, la substitució puntual de murs de càrrega i el reforç lateral per explosions, impactes o incendis. Els horitzontals s'usen per a murs que poden desplomar-se, rases i murs mitgers; els verticals, per sostenir forjats, sostres o bigues; l'apuntalament de fortuna el manual l'esmenta només com a possible resultat de la informació de les càmeres.",
+   "p": "16"
+  },
+  {
+   "id": "t30-d007",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin tipus de col·lapse es pot produir de forma sobtada o diferida i sol associar-se a incendis prolongats, explosions, sobrecàrregues o terratrèmols?",
+   "o": [
+    "El col·lapse parcial.",
+    "El col·lapse secundari.",
+    "El col·lapse progressiu.",
+    "El col·lapse total."
+   ],
+   "a": 3,
+   "e": "Del col·lapse total el manual diu que es pot produir de forma sobtada o diferida i que s'associa a situacions d'alta intensitat. El parcial és molt freqüent i pot passar desapercebut; el secundari es dona després d'un primer col·lapse, sovint en edificacions antigues. «Progressiu» no és cap dels tres tipus de la classificació.",
+   "p": "7-8"
+  },
+  {
+   "id": "t30-d008",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Quina seqüència de recerca de víctimes estableix el manual?",
+   "o": [
+    "Primer recerca instrumentalitzada amb geòfons i, si no dona resultats, recerca física amb crida i escolta.",
+    "Primer recerca física (amb crida i escolta) i, un cop completada, recerca instrumentalitzada o canina.",
+    "Primer recerca canina, després crida i escolta i, finalment, recerca física superficial.",
+    "Primer crida i escolta, després recerca instrumentalitzada i, finalment, recerca física superficial."
+   ],
+   "a": 1,
+   "e": "La recerca física, basada en la vista i l'oïda i que inclou la crida i escolta, és la primera fase i la base indispensable. Un cop completada es pot continuar amb tècniques més profundes com la instrumentalitzada (que s'usa després de la recerca física superficial) o la canina.",
+   "p": "10-11"
+  },
+  {
+   "id": "t30-d009",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Sota una V de marcatge de víctimes hi ha escrit «L - 3» i «D - 1». Es rescaten dues víctimes vives. Com ha de quedar el marcatge?",
+   "o": [
+    "Ratllar «L - 3» i escriure «L - 1», mantenint «D - 1».",
+    "Ratllar «L - 3» i escriure «L - 2», mantenint «D - 1».",
+    "Esborrar la V i pintar-ne una de nova amb «L - 1» i «D - 1».",
+    "Ratllar «L - 3» i «D - 1» i escriure només «L - 1»."
+   ],
+   "a": 0,
+   "e": "L - n indica víctimes vives confirmades i D - n mortes confirmades. El marcatge s'actualitza ratllant la línia afectada i escrivint el nombre que queda pendent: de 3 vives se'n rescaten 2 i en queda 1. La línia D - 1 no s'ha de ratllar perquè la víctima morta encara no s'ha evacuat; la zona només és «Clear» quan totes les línies L i D han estat ratllades.",
+   "p": "18"
+  },
+  {
+   "id": "t30-d010",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "En la senyalització de seguretat amb pintura, cintes o sticks lluminosos d'una estructura col·lapsada, quina correspondència és CORRECTA?",
+   "o": [
+    "Vermell: prohibició de pas; verd: rutes transitables; X: perill.",
+    "Vermell: perill; verd: rutes transitables; X: prohibició de pas.",
+    "Vermell: perill; verd: zona revisada sense víctimes; X: prohibició de pas.",
+    "Vermell: perill; verd: rutes transitables; X: zona revisada «Clear»."
+   ],
+   "a": 1,
+   "e": "El manual fixa el vermell per indicar perill, el verd per assenyalar rutes transitables i la X per prohibir el pas. La zona revisada sense víctimes («Clear») no té color propi: s'indica quan totes les línies L i D sota la V han estat ratllades.",
+   "p": "17"
+  },
+  {
+   "id": "t30-d011",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre el Grup de Recolzament en Estructures Col·lapsades (GREC) és CORRECTA segons el manual?",
+   "o": [
+    "Es va constituir oficialment el 2020 i el 2025 va començar la certificació com a equip STRAC.",
+    "Es va constituir oficialment el 2021 i el 2025 va començar la certificació com a equip USAR de l'INSARAG.",
+    "Es va constituir oficialment el 2021 i el 2025 va començar la certificació com a equip STRAC.",
+    "Es va constituir oficialment el 2022 i el 2024 va començar la certificació com a equip STRAC."
+   ],
+   "a": 2,
+   "e": "El GREC es va constituir oficialment el 2021 com a subàmbit de la guàrdia de suport, i el 2025 ha començat la certificació com a equip STRAC per al Mecanisme Europeu de Protecció Civil. El 2020 (nau de Badalona), el 2022 (Pont de Vilomara) i el 2024 (Armènia) són dates d'actuacions destacades.",
+   "p": "5"
+  },
+  {
+   "id": "t30-d012",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes NO és una de les mesures bàsiques per a la població afectada per un col·lapse que recull el manual?",
+   "o": [
+    "Delimitar un perímetre de seguretat d'accés restringit.",
+    "Oferir atenció psicosocial i informació clara als afectats.",
+    "Controlar la circulació amb talls de carrers i desviaments.",
+    "Registrar la presència de tothom qui entra a la zona calenta."
+   ],
+   "a": 3,
+   "e": "Les mesures bàsiques per a la població són el perímetre de seguretat, el desallotjament preventiu dels edificis adjacents, el control de circulació i l'atenció psicosocial. El registre de presència de qui entra a la zona calenta és un criteri de seguretat dels intervinents (control d'accessos), no una mesura per a la població afectada.",
+   "p": "20-21"
+  },
+  {
+   "id": "t30-d013",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin tipus de sistema promou l'INSARAG per a les operacions en entorns col·lapsats?",
+   "o": [
+    "Un sistema modular, escalable i autosuficient.",
+    "Un sistema modular, escalable i dependent dels recursos locals.",
+    "Un sistema centralitzat, jeràrquic i dirigit pel país afectat.",
+    "Un sistema escalable, autosuficient i coordinat per la Unió Europea."
+   ],
+   "a": 0,
+   "e": "Un dels objectius de l'INSARAG és promoure un sistema modular, escalable i autosuficient. Els equips certificats actuen de forma autònoma, sense dependre de recursos locals, i es coordinen a través de l'OSOCC, liderat per Nacions Unides, no per la Unió Europea.",
+   "p": "4 i 6"
+  },
+  {
+   "id": "t30-d014",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Quina agrupació de causes de col·lapse estructural és CORRECTA segons el manual?",
+   "o": [
+    "Humanes: reformes mal executades, incendis i explosions; naturals: nevades, esllavissades i vents intensos.",
+    "Humanes: reformes mal executades i falta de manteniment; naturals: incendis, nevades i esllavissades.",
+    "Humanes: negligències constructives i explosions; naturals: terratrèmols, incendis i aiguats.",
+    "Humanes: falta de manteniment, incendis i esllavissades; naturals: terratrèmols, aiguats i vents intensos."
+   ],
+   "a": 0,
+   "e": "El manual classifica com a causes humanes les reformes mal executades, la falta de manteniment, els incendis, les explosions i les negligències constructives, i com a naturals els terratrèmols, aiguats, nevades, esllavissades i vents intensos. La trampa és situar els incendis entre les naturals o les esllavissades entre les humanes.",
+   "p": "7"
+  },
+  {
+   "id": "t30-d015",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en què es diferencien la crida i escolta i la recerca amb geòfons pel que fa al silenci operatiu?",
+   "o": [
+    "La crida i escolta requereix silenci absolut; els geòfons, a més, obliguen a retirar els equips del perímetre immediat.",
+    "Els geòfons requereixen silenci absolut; la crida i escolta es pot fer mentre continua el desenrunament.",
+    "La crida i escolta requereix retirar els equips de la zona calenta; els geòfons només demanen reduir el soroll.",
+    "Cap de les dues requereix aturar l'activitat si es fa en zones on no hi ha espais vitals."
+   ],
+   "a": 0,
+   "e": "La crida i escolta consisteix a aturar completament l'activitat i fer silenci absolut. Per als geòfons, que detecten vibracions, els equips s'han de retirar del perímetre immediat i aturar qualsevol activitat. Retirar els equips de la zona calenta és una pauta de la recerca canina.",
+   "p": "10-12"
   }
  ]
 }

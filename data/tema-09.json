@@ -3080,6 +3080,326 @@
    "a": 2,
    "e": "El parell de forces o moment de força (M o T) es mesura en newton-metre (Nm), i el motor transmet un parell de forces a les rodes a través de la transmissió: és el parell motor. Compte amb la redacció: la unitat és el newton-metre (producte), no «newtons per metre».",
    "p": "10"
+  },
+  {
+   "id": "t09-d001",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula d'equivalències del manual, quina d'aquestes relacions és EXACTA i no una aproximació pràctica?",
+   "o": [
+    "1 bar = 1 kg/cm².",
+    "1 bar = 1,02 kg/cm².",
+    "1 kgf = 10 N.",
+    "1 bar = 10 mca."
+   ],
+   "a": 1,
+   "e": "La taula dona 1,02 kg/cm² = 1 bar, 10,2 mca = 1 bar i 1 kgf = 9,8 N. Les equivalències 1 bar ≈ 1 kg/cm² ≈ 10 mca i 1 kgf ≈ 10 N el manual les presenta com a aproximacions que es fan a la pràctica.",
+   "p": "7"
+  },
+  {
+   "id": "t09-d002",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons els exemples d'ús dels prefixos del SI del manual, 1 decanewton (daN) equival a:",
+   "o": [
+    "0,1 N, aproximadament 0,01 kgf.",
+    "100 N, aproximadament 10 kgf.",
+    "10 N, aproximadament 1 kgf.",
+    "10 N, aproximadament 0,1 kgf."
+   ],
+   "a": 2,
+   "e": "El prefix deca (da) multiplica per 10: 1 daN = 10 N ≈ 1 kgf, perquè 1 kgf ≈ 10 N. El 0,1 correspon al prefix deci (d) i el 100 a hecto (h); l'últim distractor manté els 10 N però s'equivoca en l'equivalència en kgf.",
+   "p": "8"
+  },
+  {
+   "id": "t09-d003",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de magnituds derivades del manual, quina parella magnitud-unitat del SI és INCORRECTA?",
+   "o": [
+    "Pressió: pascal (Pa).",
+    "Treball: joule (J).",
+    "Acceleració: metre per segon quadrat (m/s²).",
+    "Potència: joule (J)."
+   ],
+   "a": 3,
+   "e": "La potència es mesura en watts (W); el joule és la unitat del treball i de l'energia. La trampa és que treball i energia comparteixen unitat, però la potència no.",
+   "p": "6"
+  },
+  {
+   "id": "t09-d004",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quan una autoescala treballa de costat i la reacció R1 dels estabilitzadors del costat contrari es fa molt petita, la reacció R2 dels estabilitzadors del costat de treball:",
+   "o": [
+    "També es fa molt petita, perquè el centre de masses es desplaça cap a la cistella.",
+    "No influeix en l'estabilitat, perquè passa pel punt 0 i no fa moment.",
+    "Com a màxim arriba a la meitat del pes del vehicle, perquè el pes es reparteix entre tots els estabilitzadors.",
+    "Pot ser tant o més gran que tot el pes del vehicle, i el terra ha de ser capaç de suportar-la."
+   ],
+   "a": 3,
+   "e": "Com que P + Q = R1 + R2, quan R1 tendeix a zero, R2 pot ser tant o més gran que tot el pes del vehicle, i si el terra no ho suporta cedeix i l'autoescala bolca. Que R2 no faci moment respecte del punt 0 no vol dir que no influeixi: és una de les condicions perquè no bolqui (que el terra suporti R2).",
+   "p": "22"
+  },
+  {
+   "id": "t09-d005",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, un parell de forces és un sistema de dues forces:",
+   "o": [
+    "Iguals en mòdul i sentit, però de direcció contrària, aplicades en punts diferents.",
+    "Iguals en mòdul i direcció, però de sentit contrari, aplicades en punts diferents.",
+    "Iguals en mòdul, direcció i sentit, aplicades en punts diferents del mateix objecte.",
+    "Iguals en mòdul i direcció, però de sentit contrari, aplicades en el mateix punt."
+   ],
+   "a": 1,
+   "e": "El parell són dues forces iguals en mòdul i direcció, de sentit contrari i amb punts d'aplicació diferents, que produeixen rotació però no translació. Si s'apliquessin en el mateix punt s'anul·larien i no hi hauria gir.",
+   "p": "10"
+  },
+  {
+   "id": "t09-d006",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de trigonometria bàsica del manual, quina igualtat és CORRECTA?",
+   "o": [
+    "cos 45º = tg 45º = 1.",
+    "sin 60º = tg 60º ≈ 0,866.",
+    "tg 30º = cos 60º = 0,5.",
+    "sin 30º = cos 60º = 0,5."
+   ],
+   "a": 3,
+   "e": "Segons la taula, sin 30º i cos 60º valen 0,5. En canvi, tg 30º ≈ 0,57, tg 60º ≈ 1,7 (sin 60º = 0,866) i cos 45º ≈ 0,7 (només tg 45º = 1). Cada distractor iguala dos valors que a la taula són diferents.",
+   "p": "13"
+  },
+  {
+   "id": "t09-d007",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Una autoescala té el braç de 20 m i forma un angle de 60º amb el terra horitzontal. Segons el mètode del manual, a quina distància de la façana s'ha de situar i a quina alçada arriba?",
+   "o": [
+    "A 17,3 m de la façana; arriba a uns 10 m.",
+    "A 10 m de la façana; arriba a uns 14 m.",
+    "A 14 m de la façana; arriba a uns 17,3 m.",
+    "A 10 m de la façana; arriba a uns 17,3 m."
+   ],
+   "a": 3,
+   "e": "La distància és el costat adjacent: 20 · cos 60º = 20 · 0,5 = 10 m. L'alçada és el costat oposat: 20 · sin 60º = 20 · 0,866 ≈ 17,3 m. Els distractors intercanvien sinus i cosinus o fan servir 0,7, que correspon a 45º.",
+   "p": "14"
+  },
+  {
+   "id": "t09-d008",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Un vehicle frena sempre amb la mateixa desacceleració constant. Si circula al doble de velocitat, d'acord amb les fórmules del MUA del manual, la distància de frenada:",
+   "o": [
+    "Es quadruplica.",
+    "Es duplica.",
+    "Es manté igual.",
+    "Es multiplica per vuit."
+   ],
+   "a": 0,
+   "e": "Amb vf = 0, la fórmula d = (vf² − vi²) / 2a fa que la distància sigui proporcional al quadrat de la velocitat inicial: en doblar-la, la distància es multiplica per 4. El temps d'aturada (t = Δv / a) sí que només es duplica, i aquesta és la trampa.",
+   "p": "16"
+  },
+  {
+   "id": "t09-d009",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'exemple del manual, a quina velocitat arriba a terra un martell que cau des de 20 m d'alçada sense velocitat inicial (g = 9,8 m/s²)?",
+   "o": [
+    "Uns 14 m/s, és a dir, uns 50 km/h.",
+    "Uns 19,8 m/s, és a dir, uns 71 km/h.",
+    "Uns 19,8 m/s, és a dir, uns 55 km/h.",
+    "Uns 28 m/s, és a dir, uns 100 km/h."
+   ],
+   "a": 1,
+   "e": "vf² = 2 · 9,8 · 20 = 392, per tant vf ≈ 19,8 m/s; multiplicant per 3,6 dona ≈ 71 km/h. Un distractor manté els m/s però fa malament la conversió a km/h i els altres donen una velocitat errònia.",
+   "p": "17"
+  },
+  {
+   "id": "t09-d010",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina magnitud del moviment circular existeix NOMÉS en el moviment circular uniformement accelerat (MCUA)?",
+   "o": [
+    "L'acceleració centrípeta.",
+    "La velocitat angular.",
+    "L'acceleració angular.",
+    "La velocitat tangencial."
+   ],
+   "a": 2,
+   "e": "L'acceleració angular (α) indica com canvia la velocitat angular i, segons el manual, només existeix en el MCUA. L'acceleració centrípeta també hi és en el moviment circular uniforme, perquè canvia la direcció de la velocitat encara que el mòdul sigui constant.",
+   "p": "18"
+  },
+  {
+   "id": "t09-d011",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "En l'exemple del manual d'un xoc frontal entre un camió de 10.000 kg a 10 m/s i un cotxe de 2.000 kg a 20 m/s que queden enganxats, per què el conjunt es mou en el sentit del camió tot i que el cotxe va el doble de ràpid?",
+   "o": [
+    "Perquè la quantitat de moviment del camió és més gran que la del cotxe.",
+    "Perquè, en un xoc, el vehicle més pesant sempre imposa el seu sentit, independentment de la velocitat.",
+    "Perquè la velocitat del cotxe es pren negativa i, per tant, no es té en compte.",
+    "Perquè el fregament dels pneumàtics del camió és més gran que el del cotxe."
+   ],
+   "a": 0,
+   "e": "El camió té 100.000 kg·m/s i el cotxe −40.000 kg·m/s; la suma (60.000 kg·m/s) es conserva i el conjunt de 12.000 kg es mou a 5 m/s en el sentit del camió. El signe negatiu sí que compta (resta), el pes per si sol no decideix el resultat (també hi influeix la velocitat) i l'exemple suposa que no hi ha forces externes com el fregament.",
+   "p": "20-21"
+  },
+  {
+   "id": "t09-d012",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "En l'anàlisi de moments que fa el manual sobre una autoescala que treballa de costat, prenent com a punt 0 l'estabilitzador del costat de treball, quina afirmació és correcta?",
+   "o": [
+    "R1 i la càrrega Q tendeixen a bolcar, el pes P s'hi oposa i R2 no fa moment.",
+    "La càrrega Q i el pes P tendeixen a bolcar, R1 s'hi oposa i R2 no fa moment.",
+    "R1 i la càrrega Q tendeixen a bolcar, R2 s'hi oposa i el pes P no fa moment.",
+    "La càrrega Q tendeix a bolcar, P i R2 s'hi oposen i R1 no fa moment."
+   ],
+   "a": 0,
+   "e": "El manual indica que R1 i Q fan moment en sentit horari (de bolcada), P en sentit antihorari (d'antibolcada), i que R2 passa pel punt 0 i, per tant, no fa moment. Els distractors canvien el paper d'alguna força.",
+   "p": "22"
+  },
+  {
+   "id": "t09-d013",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, a igual pes total i igual velocitat de rotació, quin cos té més energia cinètica de rotació?",
+   "o": [
+    "El corró d'acer, perquè té la massa més concentrada.",
+    "La roda de bicicleta de muntanya, perquè té més massa a la perifèria.",
+    "Tots dos igual, perquè tenen el mateix pes i giren igual.",
+    "El corró d'acer, perquè el seu material és més dens."
+   ],
+   "a": 1,
+   "e": "L'energia cinètica de rotació depèn del moment d'inèrcia, que depèn sobretot de com es distribueix la massa respecte de l'eix. La roda de bicicleta de muntanya té la massa a la perifèria i, per això, més moment d'inèrcia i més energia de rotació que el corró d'acer.",
+   "p": "24"
+  },
+  {
+   "id": "t09-d014",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, entre dues superfícies en contacte hi haurà adherència mentre la força que intenta moure l'objecte sigui:",
+   "o": [
+    "Més petita que la força de fregament dinàmic.",
+    "Més gran que la força normal sobre la superfície.",
+    "Més petita que la força de fregament estàtic.",
+    "Igual o superior al fregament estàtic, però inferior al pes."
+   ],
+   "a": 2,
+   "e": "L'adherència es manté mentre la força aplicada no superi la força de fregament estàtic màxima; quan la supera, hi ha lliscament. El fregament dinàmic actua quan els cossos ja es mouen i normalment és inferior a l'estàtic.",
+   "p": "26-27"
+  },
+  {
+   "id": "t09-d015",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons els exemples del manual, quin d'aquests elements NO és una palanca de tercer gènere?",
+   "o": [
+    "El braç d'una retroexcavadora.",
+    "La pala d'un caiac.",
+    "Un obreampolles.",
+    "Una autoescala."
+   ],
+   "a": 2,
+   "e": "L'obreampolles és un exemple de palanca de segon gènere, com la perpalina, el carretó de mà o el trencanous. El braç de retroexcavadora, la pala del caiac, l'autoescala i la canya de pescar són palanques de tercer gènere, amb AM sempre inferior a 1.",
+   "p": "30"
+  },
+  {
+   "id": "t09-d016",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en un motor de combustió el rendiment global és baix perquè, a més de les pèrdues mecàniques, hi ha:",
+   "o": [
+    "Pèrdues tèrmiques (calor) en convertir l'energia química del combustible en treball mecànic.",
+    "Pèrdues per inèrcia de rotació de les rodes, que no es recuperen.",
+    "Pèrdues per energia potencial en les pujades, que el motor no pot recuperar en les baixades.",
+    "Pèrdues elèctriques en l'alternador, que són les més importants del sistema."
+   ],
+   "a": 0,
+   "e": "El manual explica que el rendiment global és el producte dels rendiments parcials i que en un motor de combustió, a més de les pèrdues mecàniques (engranatges, coixinets), hi ha pèrdues tèrmiques en la conversió de l'energia química en treball mecànic. Els altres conceptes no apareixen com a causa del baix rendiment.",
+   "p": "28"
+  },
+  {
+   "id": "t09-d017",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Aplicant el mètode de l'exemple del talús del manual, quina força total cal per arrossegar pel talús un cotxe de 1.000 kg amb les rodes bloquejades si el talús fa 30º i μ = 0,5 (g ≈ 10 m/s²)?",
+   "o": [
+    "Uns 5.000 N.",
+    "Uns 4.330 N.",
+    "Uns 9.330 N.",
+    "Uns 7.500 N."
+   ],
+   "a": 2,
+   "e": "P = 10.000 N. La component del pes al llarg del talús és 10.000 · sin 30º = 5.000 N; la normal és 10.000 · cos 30º ≈ 8.660 N i el fregament, 0,5 · 8.660 ≈ 4.330 N. Total: 5.000 + 4.330 ≈ 9.330 N. Els 5.000 N i els 4.330 N són només una de les dues components.",
+   "p": "32-33"
+  },
+  {
+   "id": "t09-d018",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, a quin tipus de palanca es pot assimilar una politja mòbil que duplica la força?",
+   "o": [
+    "A una palanca de primer gènere de braços iguals.",
+    "A una palanca de tercer gènere.",
+    "A una palanca de segon gènere.",
+    "A una palanca de primer gènere amb el fulcre a prop de la resistència."
+   ],
+   "a": 2,
+   "e": "El manual diu que la politja mòbil (AM = 2) es pot imaginar com una palanca de segon gènere. La palanca de primer gènere de braços iguals (AM = 1) és l'analogia que fa servir per a la politja fixa.",
+   "p": "34"
+  },
+  {
+   "id": "t09-d019",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "Un vehicle que circula a 10 m/s accelera de manera constant a 2 m/s² durant 5 s. Segons les fórmules del MUA del manual, quina distància recorre en aquest temps?",
+   "o": [
+    "50 m.",
+    "75 m.",
+    "100 m.",
+    "125 m."
+   ],
+   "a": 1,
+   "e": "d = vi · t + ½ · a · t² = 10 · 5 + ½ · 2 · 5² = 50 + 25 = 75 m. Els 50 m són només el terme de la velocitat inicial (com si fos un MRU) i els 100 m resulten d'oblidar el ½ (50 + 50).",
+   "p": "16"
+  },
+  {
+   "id": "t09-d020",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "q": "En l'exemple del manual d'un cotxe remolcat amb una eslinga que tiba de costat amb un angle de 60º, què passa amb la component transversal de la força?",
+   "o": [
+    "Existeix, la contraresta el fregament de les rodes i no fa treball útil.",
+    "Fa un treball negatiu que frena el cotxe i redueix el treball total.",
+    "Fa un treball positiu que se suma al de la component longitudinal.",
+    "No existeix, perquè tota la força es projecta sobre el desplaçament."
+   ],
+   "a": 0,
+   "e": "Només la component en la direcció del moviment (1.000 · cos 60º = 500 N) fa treball. La component transversal existeix, la contraresta el fregament de les rodes perquè el cotxe no es desviï, però no fa treball útil.",
+   "p": "23"
   }
  ]
 }

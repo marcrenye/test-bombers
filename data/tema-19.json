@@ -1865,6 +1865,230 @@
    "a": 1,
    "e": "El nivell de concentració no pot disminuir durant el retorn al parc i cal mantenir la conducció preventiva.",
    "p": "24"
+  },
+  {
+   "id": "t19-d001",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons les dates d'obligatorietat a la UE que dona el manual, quin és l'ordre cronològic correcte (del més antic al més recent)?",
+   "o": [
+    "ABS, ESP, airbags, eCall",
+    "Airbags, ABS, ESP, eCall",
+    "ABS, airbags, ESP, eCall",
+    "ABS, airbags, eCall, ESP"
+   ],
+   "a": 2,
+   "e": "El manual indica: ABS obligatori als vehicles nous des del 2004, airbags des del 2006, ESP des del 2014 i eCall des del 2018. Els distractors alteren l'ordre de dos sistemes propers en el temps.",
+   "p": "21-22"
+  },
+  {
+   "id": "t19-d002",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, de quins vehicles es pot dir que disposen de caixa de transferència?",
+   "o": [
+    "Només els 4x4 de tracció permanent",
+    "Només els 4x4 opcionals que porten reductora",
+    "Tots els 4x4, siguin de tracció permanent o opcional",
+    "Només els vehicles pesants amb bloqueig pneumàtic"
+   ],
+   "a": 2,
+   "e": "La caixa de transferència reparteix el parell motor cap als eixos davanter i posterior i, segons el manual, la tenen tots els vehicles 4x4, de tracció permanent o opcional. Els distractors restringeixen l'afirmació a un sol tipus de vehicle.",
+   "p": "16"
+  },
+  {
+   "id": "t19-d003",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, on s'han de situar els dispositius lluminosos blaus dels vehicles d'emergència?",
+   "o": [
+    "A la part superior i davantera, i opcionalment a la posterior si no és visible el frontal",
+    "A la part superior i posterior, i opcionalment a la davantera si no és visible el darrere",
+    "A la part superior i davantera, i obligatòriament també a la part posterior",
+    "A la part davantera i als laterals, i opcionalment a la part superior del vehicle"
+   ],
+   "a": 0,
+   "e": "Els llums blaus s'han de situar a la part superior i davantera, i només opcionalment a la posterior quan el frontal no és visible. Els distractors inverteixen davant i darrere, converteixen l'opció en obligació o canvien les ubicacions.",
+   "p": "7"
+  },
+  {
+   "id": "t19-d004",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre els tipus de molls de la suspensió és correcta segons el manual?",
+   "o": [
+    "Els helicoïdals són la millor opció per a camions pesants i de càrrega",
+    "Els pneumàtics són més senzills i requereixen menys manteniment que els tradicionals",
+    "Els de fulla s'utilitzen sobretot als eixos davanters dels camions per comoditat",
+    "Els de fulla són molt resistents, però transmeten més vibracions a la cabina"
+   ],
+   "a": 3,
+   "e": "Les ballestes (molls de fulla) suporten pesos elevats però ofereixen menys confort perquè transmeten més vibracions. Els distractors intercanvien característiques: els helicoïdals són els dels eixos davanters, i els pneumàtics són més complexos i requereixen més manteniment.",
+   "p": "15"
+  },
+  {
+   "id": "t19-d005",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin és un exemple de vehicle amb diferencials que no es poden bloquejar, en què si una roda motriu perd adherència el vehicle queda aturat?",
+   "o": [
+    "Els vehicles pesants de la DGPEIS",
+    "Els turismes 4x2 convencionals",
+    "Els vehicles 4x4 de tracció permanent",
+    "Els vehicles amb diferencial Torsen o Haldex"
+   ],
+   "a": 1,
+   "e": "El manual posa com a exemple de diferencial no bloquejable els turismes 4x2 convencionals. Els vehicles pesants de la DGPEIS porten bloqueig manual pneumàtic (fins a tres diferencials) i el Torsen i el Haldex són diferencials autoblocants.",
+   "p": "17"
+  },
+  {
+   "id": "t19-d006",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les llistes següents conté NOMÉS tipus de diferencials autoblocants esmentats al manual?",
+   "o": [
+    "Viscoacoblador, Haldex i ASR",
+    "Torsen, Haldex i intarder",
+    "Cons de fricció, discos de fricció i Torsen",
+    "Discos de fricció, viscoacoblador i ESC"
+   ],
+   "a": 2,
+   "e": "El manual cita com a autoblocants els de cons de fricció, discos de fricció, viscoacoblador, Torsen i Haldex. Cada distractor hi cola un element d'un altre sistema: l'ASR (control de tracció), l'intarder (retardador de frenada) o l'ESC (control d'estabilitat).",
+   "p": "17"
+  },
+  {
+   "id": "t19-d007",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Quina de les llistes següents conté NOMÉS elements de seguretat passiva segons el manual?",
+   "o": [
+    "Airbags, carrosseria deformable i ESP",
+    "Vidres laminats, reposacaps i sistema eCall",
+    "Cinturons, reposacaps i assistència a la frenada d'emergència",
+    "Suspensió, vidres laminats i airbags"
+   ],
+   "a": 1,
+   "e": "El manual inclou el sistema eCall entre els elements de seguretat passiva, juntament amb vidres laminats, cinturons, airbags, reposacaps i carrosseria deformable. L'ESP, l'assistència a la frenada d'emergència i la suspensió són de seguretat activa.",
+   "p": "21-22"
+  },
+  {
+   "id": "t19-d008",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en quina posició porten vidres laminats tots els vehicles?",
+   "o": [
+    "Al parabrisa i als vidres laterals davanters",
+    "Al parabrisa i al vidre posterior",
+    "A tots els vidres de l'habitacle",
+    "Només al parabrisa"
+   ],
+   "a": 3,
+   "e": "Tots els vehicles porten vidre laminat al parabrisa; només alguns models de gamma alta també el porten als vidres laterals i al darrere. Els distractors generalitzen a tots els vehicles el que només fan alguns.",
+   "p": "21"
+  },
+  {
+   "id": "t19-d009",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quins colors de fum anòmal poden indicar una avaria imminent?",
+   "o": [
+    "Blau, gris o negre",
+    "Blau, blanc o negre",
+    "Blanc, groc o negre",
+    "Gris, blanc o blau"
+   ],
+   "a": 1,
+   "e": "Entre els símptomes d'avaria imminent el manual esmenta el fum de color anòmal blau, blanc o negre. Cada distractor substitueix un d'aquests colors per un altre de semblant (gris o groc).",
+   "p": "20"
+  },
+  {
+   "id": "t19-d010",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Si no es poden complir les condicions de velocitat i trajectòria per bloquejar els diferencials en moviment, què indica el manual?",
+   "o": [
+    "Bloquejar només el central, que admet fins a 40 km/h",
+    "Activar la reductora en lloc dels bloquejos",
+    "Bloquejar-los en moviment reduint a primera marxa",
+    "Aturar-se, bloquejar-los i reiniciar la marxa suaument"
+   ],
+   "a": 3,
+   "e": "El manual diu que és preferible aturar-se i bloquejar-los, reiniciant la marxa suaument per evitar cops a l'engranatge. Els distractors proposen solucions alternatives que el manual no contempla per a aquest cas.",
+   "p": "18"
+  },
+  {
+   "id": "t19-d011",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, amb pluja les maniobres brusques de direcció, acceleració o frenada poden provocar pèrdua de control sobretot quan el camió:",
+   "o": [
+    "Circula amb el dipòsit d'aigua completament ple.",
+    "Viatja parcialment buit.",
+    "Circula amb la reductora connectada.",
+    "Circula en comboi darrere d'un altre vehicle pesant."
+   ],
+   "a": 1,
+   "e": "El manual adverteix que amb pluja cal evitar maniobres brusques perquè poden provocar pèrdua de control, sobretot si el camió viatja parcialment buit. El dipòsit ple genera inèrcies i risc de bolcada en general, però no és el cas que el manual destaca per a la pluja.",
+   "p": "11"
+  },
+  {
+   "id": "t19-d012",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en quines maniobres genera sovint situacions de risc la boira?",
+   "o": [
+    "Avançaments, encreuaments i incorporacions.",
+    "Aparcaments, marxes enrere i girs en cruïlles.",
+    "Frenades d'emergència, revolts tancats i baixades.",
+    "Avançaments, rotondes i entrades a túnels."
+   ],
+   "a": 0,
+   "e": "El manual diu que la boira sovint genera situacions de risc durant maniobres com avançaments, encreuaments o incorporacions, i que en carreteres ràpides o comarcals pot derivar en accidents múltiples. Les rotondes i els túnels apareixen en altres apartats (centre de gravetat i vent lateral), no en el de la boira.",
+   "p": "11"
+  },
+  {
+   "id": "t19-d013",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Quina afirmació sobre els bloquejos de diferencial dels vehicles 4x4 opcionals és correcta segons el manual?",
+   "o": [
+    "Tots en disposen, però només poden bloquejar el diferencial central.",
+    "Tots en disposen i són autoblocants, de manera que no cal accionar-los.",
+    "Alguns no en disposen, i ho compensen fent servir la reductora també sobre asfalt.",
+    "Alguns no en disposen, cosa que en limita la capacitat en situacions extremes."
+   ],
+   "a": 3,
+   "e": "El manual recorda que alguns 4x4 opcionals no disposen de bloquejos de diferencial, cosa que limita la seva capacitat en situacions extremes i obliga el conductor a aplicar altres tècniques de conducció. En els 4x4 opcionals la reductora no s'ha d'utilitzar sobre asfalt o superfícies molt adherents.",
+   "p": "18"
+  },
+  {
+   "id": "t19-d014",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "q": "Quina d'aquestes situacions NO és adequada per bloquejar els diferencials segons el manual?",
+   "o": [
+    "Un encreuament de ponts.",
+    "Una carretera mullada.",
+    "Un camí desconegut amb pendents.",
+    "Una baixada amb risc de perdre el contacte amb el terra."
+   ],
+   "a": 1,
+   "e": "Entre les situacions típiques per bloquejar-los el manual cita pujades o baixades amb risc de perdre contacte amb el terra, encreuament de ponts, superfícies amb molt poca adherència i camins desconeguts amb pendents. En canvi, diu expressament que en carreteres normals o mullades no s'han de bloquejar: sobre un ferm adherent poden trencar paliers i augmentar el radi de gir.",
+   "p": "18"
   }
  ]
 }

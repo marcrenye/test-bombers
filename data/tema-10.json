@@ -2522,6 +2522,326 @@
    "a": 1,
    "e": "En l'estat gasós les forces de cohesió són molt febles i les molècules se separen: un gas no té forma ni volum propis i ocupa sempre tot el volum possible.",
    "p": "15"
+  },
+  {
+   "id": "t10-d001",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en quin tipus d'enllaç es generen dipols quan un dels àtoms atrau més fortament els electrons que comparteix amb l'altre?",
+   "o": [
+    "En l'enllaç iònic.",
+    "En l'enllaç covalent.",
+    "En l'enllaç metàl·lic.",
+    "En el pont d'hidrogen."
+   ],
+   "a": 1,
+   "e": "En l'enllaç covalent dos no metalls comparteixen electrons, i aquesta compartició pot ser desigual: llavors apareixen dipols. En l'iònic hi ha transferència d'electrons (no compartició), en el metàl·lic es forma un núvol electrònic i el pont d'hidrogen és una força intermolecular, no un enllaç interatòmic.",
+   "p": "9"
+  },
+  {
+   "id": "t10-d002",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, les forces de Van der Waals (o forces de dispersió de London):",
+   "o": [
+    "Són atraccions entre dipols permanents d'un hidrogen unit a O, N o F, i són les més intenses.",
+    "Només es presenten en substàncies iòniques i expliquen els seus punts de fusió alts.",
+    "Són atraccions entre dipols induïts temporalment i són més dèbils que les dipol-dipol permanents.",
+    "Són atraccions entre dipols induïts temporalment i són més intenses que els ponts d'hidrogen."
+   ],
+   "a": 2,
+   "e": "Les forces de Van der Waals es donen en totes les substàncies moleculars entre dipols induïts temporalment en molècules no polars, i són més dèbils que les interaccions dipol-dipol permanents. Els distractors les confonen amb el pont d'hidrogen o amb les interaccions iòniques.",
+   "p": "10"
+  },
+  {
+   "id": "t10-d003",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, la reacció Zn + CuSO4 → ZnSO4 + Cu és:",
+   "o": [
+    "Una substitució doble, útil per neutralitzar vessaments abans de transvasar.",
+    "Una substitució simple, útil per preparar pastes extintores.",
+    "Una substitució doble, rellevant en l'anàlisi forense de residus metàl·lics.",
+    "Una substitució simple, rellevant en l'anàlisi forense de residus metàl·lics."
+   ],
+   "a": 3,
+   "e": "És una substitució simple (A + BC → AC + B): el zinc reemplaça el coure. El manual la relaciona amb l'anàlisi forense de residus metàl·lics després d'un incendi. Les pastes extintores corresponen a la síntesi de Ca(OH)2 i la neutralització, a la reacció àcid-base.",
+   "p": "12"
+  },
+  {
+   "id": "t10-d004",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons l'exemple del manual, 16 g de CH4 reaccionen amb 64 g d'O2 i produeixen 44 g de CO2 i 36 g d'H2O. Si es cremen completament 32 g de metà, quina massa de CO2 es formarà?",
+   "o": [
+    "44 g.",
+    "72 g.",
+    "88 g.",
+    "128 g."
+   ],
+   "a": 2,
+   "e": "Per la llei de Proust la relació entre masses és constant: si es dobla la massa de metà (de 16 a 32 g), també es dobla la de CO2 (de 44 a 88 g). Els 72 g serien l'aigua formada, els 128 g l'oxigen necessari i els 44 g corresponen a només 16 g de metà.",
+   "p": "13"
+  },
+  {
+   "id": "t10-d005",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Es cremen 44 g de propà (M ≈ 44 g/mol) amb 192 g d'oxigen (M ≈ 32 g/mol) segons C3H8 + 5 O2 → 3 CO2 + 4 H2O. Aplicant el mètode del manual, quin és el reactiu limitant i quant n'hi ha en excés?",
+   "o": [
+    "L'oxigen és el limitant i sobren 0,2 mol de propà.",
+    "El propà és el limitant i sobra 1 mol d'oxigen.",
+    "El propà és el limitant i sobren 0,2 mol d'oxigen.",
+    "Cap dels dos: reaccionen exactament en proporció."
+   ],
+   "a": 1,
+   "e": "Mols: 44 / 44 = 1 mol de propà i 192 / 32 = 6 mol d'O2. Dividint pels coeficients: propà 1 / 1 = 1 i oxigen 6 / 5 = 1,2; el valor més petit indica que el propà és el limitant. 1 mol de propà consumeix 5 mol d'O2 i, per tant, en sobra 1 mol. El 0,2 és la diferència entre quocients, no els mols sobrants.",
+   "p": "14-15"
+  },
+  {
+   "id": "t10-d006",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quin és l'ordre correcte dels passos per identificar el reactiu limitant?",
+   "o": [
+    "Calcular els mols de cada reactiu, dividir-los pels coeficients estequiomètrics i triar el valor més gran.",
+    "Dividir les masses pels coeficients estequiomètrics, calcular-ne els mols i triar el valor més petit.",
+    "Calcular els mols de cada reactiu, dividir-los pels coeficients estequiomètrics i triar el valor més petit.",
+    "Calcular els mols de cada reactiu, multiplicar-los pels coeficients estequiomètrics i triar el valor més petit."
+   ],
+   "a": 2,
+   "e": "El manual estableix: 1) calcular els mols de cada reactiu a partir de masses i masses molars; 2) dividir-los pels coeficients de l'equació ajustada; 3) el valor més petit indica el limitant. Els distractors canvien un pas o el criteri final.",
+   "p": "15"
+  },
+  {
+   "id": "t10-d007",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Una ampolla de gas és a 200 bar i 27 °C. Si s'escalfa fins a 327 °C sense que en variï el volum, quina pressió assolirà segons la llei de Gay-Lussac?",
+   "o": [
+    "Uns 2.422 bar.",
+    "Uns 218 bar.",
+    "100 bar.",
+    "400 bar."
+   ],
+   "a": 3,
+   "e": "Cal treballar en kelvin: 27 °C = 300 K i 327 °C = 600 K. Si P/T és constant, P2 = 200 · 600 / 300 = 400 bar. El valor de 2.422 bar surt de fer el càlcul en graus Celsius, que és l'error que el manual adverteix.",
+   "p": "20"
+  },
+  {
+   "id": "t10-d008",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Un sistema absorbeix 500 J de calor i, en expandir-se, fa 200 J de treball sobre l'entorn. D'acord amb la Primera Llei i la convenció de signes del manual, quina és la variació de la seva energia interna?",
+   "o": [
+    "ΔU = −300 J.",
+    "ΔU = +200 J.",
+    "ΔU = +700 J.",
+    "ΔU = +300 J."
+   ],
+   "a": 3,
+   "e": "ΔU = q + w. La calor absorbida és positiva (q = +500 J) i el treball que fa el sistema en expandir-se és negatiu (w = −200 J): ΔU = +300 J. El +700 J surt de considerar positiu el treball que fa el sistema.",
+   "p": "21"
+  },
+  {
+   "id": "t10-d009",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de calors específiques del manual, quina ordenació de MÉS a MENYS calor específica és correcta?",
+   "o": [
+    "Aigua, sorra, gel, ferro.",
+    "Aigua, gel, sorra, ferro.",
+    "Gel, aigua, sorra, coure.",
+    "Aigua, gel, coure, ferro."
+   ],
+   "a": 1,
+   "e": "Valors de la taula: aigua 4.180, gel 2.100, sorra 840, ferro 460 i coure 400 J/kg°C. Els distractors intercanvien el gel amb la sorra o amb l'aigua, o posen el coure per davant del ferro.",
+   "p": "23"
+  },
+  {
+   "id": "t10-d010",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "En l'exemple de mescles tèrmiques del manual, quina conclusió és correcta?",
+   "o": [
+    "1 kg de ferro amb 5 L d'aigua i 1 g de ferro amb 5 g d'aigua transfereixen la mateixa calor, però arriben a temperatures finals diferents.",
+    "1 kg d'aigua a 100 °C amb 5 L d'aigua a 20 °C arriba a la mateixa temperatura final que 1 kg de ferro a 100 °C.",
+    "1 kg de ferro amb 5 L d'aigua i 1 g de ferro amb 5 g d'aigua arriben a la mateixa temperatura final, però transfereixen calors molt diferents.",
+    "La calor transferida depèn només de la diferència de temperatures inicial entre els dos cossos."
+   ],
+   "a": 2,
+   "e": "Els casos del ferro arriben tots dos a 21,8 °C, però un transfereix 8.836,6 cal i l'altre 8,8 cal. Amb aigua a 100 °C la mescla arriba a 33,3 °C. El manual conclou que la calor transferida depèn de la diferència de temperatures, del material i de la quantitat.",
+   "p": "22-23"
+  },
+  {
+   "id": "t10-d011",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Quan 2 g de vapor d'aigua a 100 °C condensen a aigua líquida a 100 °C, segons les dades del manual:",
+   "o": [
+    "Absorbeixen 1.078 cal.",
+    "Alliberen 159,4 cal.",
+    "Absorbeixen 159,4 cal.",
+    "Alliberen 1.078 cal."
+   ],
+   "a": 3,
+   "e": "La calor latent de vaporització és 539 cal/g: 2 · 539 = 1.078 cal. La condensació (gas → líquid) és exotèrmica, per tant s'alliberen. El 159,4 cal correspon a la calor latent de fusió (2 · 79,7), i els distractors també inverteixen el sentit de l'intercanvi.",
+   "p": "24"
+  },
+  {
+   "id": "t10-d012",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, respecte dels alcans amb un nombre de carbonis similar, els alquens són:",
+   "o": [
+    "Lleugerament més polars i més densos, i tenen un punt d'ebullició més baix.",
+    "Lleugerament més polars i més densos, i tenen un punt d'ebullició més alt.",
+    "Lleugerament menys polars i menys densos, i tenen un punt d'ebullició més baix.",
+    "Lleugerament més polars i menys densos, i tenen un punt d'ebullició més alt."
+   ],
+   "a": 0,
+   "e": "El manual atribueix als alquens tres propietats físiques: lleugerament més polars, lleugerament més densos i un punt d'ebullició baix respecte dels alcans de nombre de carbonis similar. Cada distractor canvia una o dues d'aquestes propietats.",
+   "p": "25"
+  },
+  {
+   "id": "t10-d013",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, per què la combustió dels alquens és més ràpida i més calòrica que la dels alcans?",
+   "o": [
+    "Perquè són més polars i es barregen millor amb l'oxigen.",
+    "Perquè tenen una densitat d'enllaços més gran.",
+    "Perquè tenen el punt d'ebullició més baix.",
+    "Perquè són hidrocarburs saturats amb enllaços senzills."
+   ],
+   "a": 1,
+   "e": "El manual atribueix la combustió més ràpida i calòrica dels alquens a la major densitat d'enllaços. Els altres motius són propietats que el manual sí que esmenta (polaritat, punt d'ebullició), però no les relaciona amb la combustió; i els saturats són els alcans.",
+   "p": "25"
+  },
+  {
+   "id": "t10-d014",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula de densitats relatives del manual, quina ordenació de MÉS a MENYS densa és correcta?",
+   "o": [
+    "Aigua, alcohol, oli, gasolina.",
+    "Aigua, oli, gasolina, alcohol.",
+    "Aigua, oli, alcohol, gasolina.",
+    "Oli, aigua, alcohol, gasolina."
+   ],
+   "a": 2,
+   "e": "Valors de la taula: aigua 1, oli 0,92, alcohol 0,79 i gasolina 0,72. Tots tres líquids són menys densos que l'aigua, per això l'oli no pot anar per davant de l'aigua.",
+   "p": "26"
+  },
+  {
+   "id": "t10-d015",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, quina és la viscositat aproximada de l'oli d'oliva?",
+   "o": [
+    "1 cp.",
+    "20 cp.",
+    "Més de 2.000 cp.",
+    "84 cp."
+   ],
+   "a": 3,
+   "e": "El manual dona 1 cp per a l'aigua a 20 °C i 84 cp per a l'oli d'oliva, i diu que alguns olis superen els 2.000 cp. El 20 és la temperatura de referència de l'aigua, no una viscositat.",
+   "p": "29"
+  },
+  {
+   "id": "t10-d016",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, amb quin instrument es pot determinar actualment amb gran precisió la massa atòmica d'un element?",
+   "o": [
+    "Amb el cromatògraf de gases.",
+    "Amb l'espectrògraf de masses.",
+    "Amb el calorímetre.",
+    "Amb el diagrama de fases."
+   ],
+   "a": 1,
+   "e": "El manual explica que la massa atòmica és la mitjana ponderada de les masses dels isòtops segons la seva abundància i que actualment es pot determinar amb gran precisió amb l'espectrògraf de masses. Els altres instruments o eines no s'hi esmenten amb aquesta finalitat.",
+   "p": "8"
+  },
+  {
+   "id": "t10-d017",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, la substitució d'un hidrogen d'un alcà per un halogen (halogenació) es produeix:",
+   "o": [
+    "A alta temperatura o amb llum UV.",
+    "A temperatura ambient, de manera espontània.",
+    "Al doble enllaç, per addició d'halògens.",
+    "Només en presència de vapor d'aigua."
+   ],
+   "a": 0,
+   "e": "Els alcans són molt poc reactius a temperatura moderada, però poden substituir un hidrogen per un halogen a alta temperatura o amb llum UV. L'addició d'halògens al doble enllaç és pròpia dels alquens, igual que l'addició de vapor d'aigua.",
+   "p": "25"
+  },
+  {
+   "id": "t10-d018",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, en una intervenció amb un vessament d'àcid clorhídric o de sosa càustica, la neutralització amb una substància de caràcter contrari s'aplica:",
+   "o": [
+    "Abans del transvasament o la descontaminació, per reduir la corrosivitat, la toxicitat o els vapors perillosos.",
+    "Després del transvasament, només per reduir el volum de residus generats.",
+    "Només quan el producte ha entrat en contacte amb aigua dura.",
+    "Durant el transvasament, per evitar que el producte s'evapori."
+   ],
+   "a": 0,
+   "e": "El manual posa com a exemple de reacció àcid-base la neutralització de vessaments d'àcids o bases forts amb substàncies contràries abans del transvasament o la descontaminació, per reduir corrosivitat, toxicitat o vapors. Els distractors canvien el moment o la finalitat.",
+   "p": "12-13"
+  },
+  {
+   "id": "t10-d019",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, la benzina i el gasoil són:",
+   "o": [
+    "Mescles d'alcans i alquens, amb combustió ràpida i elevat poder calorífic.",
+    "Alcans purs de 5 a 17 àtoms de carboni, poc reactius.",
+    "Mescles d'alquens i alquins, altament reactius al doble i al triple enllaç.",
+    "Alquens purs, amb combustió més ràpida que els alcans per la densitat d'enllaços."
+   ],
+   "a": 0,
+   "e": "El manual descriu la benzina i el gasoil com a mescles d'alcans i alquens, amb un comportament de combustió ràpida i un poder calorífic elevat. Que els alcans de C5 a C17 siguin líquids no vol dir que aquests combustibles siguin alcans purs, i la combustió més ràpida per densitat d'enllaços és una propietat dels alquens.",
+   "p": "25"
+  },
+  {
+   "id": "t10-d020",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "q": "Segons el manual, l'hidròxid de calci que es forma quan la calç viva reacciona amb aigua:",
+   "o": [
+    "S'obté per síntesi i s'empra en pastes extintores per neutralitzar gasos àcids i calor.",
+    "S'obté per descomposició i s'empra en pastes extintores per neutralitzar gasos àcids.",
+    "S'obté per síntesi i s'empra per neutralitzar vessaments de sosa càustica.",
+    "S'obté per neutralització i s'empra com a additiu escumogen per a aigües dures."
+   ],
+   "a": 0,
+   "e": "CaO + H2O → Ca(OH)2 és una reacció de síntesi, i el manual diu que aquest hidròxid s'utilitza en pastes extintores per neutralitzar gasos àcids i calor. Una base com aquesta no serviria per neutralitzar la sosa càustica, que també és una base.",
+   "p": "11"
   }
  ]
 }
