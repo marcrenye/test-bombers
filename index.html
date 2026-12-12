@@ -176,7 +176,15 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 <script>
 {
 /* ---------- BANC DE PREGUNTES (prova: 10 preguntes, temes 1 i 2) ---------- */
-let TEMES={},BANC=[],byId={},SIMS=[];
+let TEMES={},BANC=[],byId={},SIMS=[],SIMS_WEB=[];
+/* Simulacres importats per l'usuari: es guarden a store.sims (navegador + Drive), no al repositori públic */
+const imgSrc=v=>/^data:image\//.test(v)?v:"data/"+v;
+function regSims(){
+  const imp=Object.values(store.sims||{}).filter(m=>!m.del&&m.preguntes);
+  SIMS=[...SIMS_WEB,...imp];
+  SIMS.forEach(m=>m.preguntes.forEach(q=>{q.sim=m.nom;byId[q.id]=q}));
+  if(run===null&&document.querySelector('[data-sk="ac"][aria-pressed="true"]'))viewSims();
+}
 async function loadData(){
   const idx=await (await fetch("data/index.json",{cache:"no-cache"})).json();
   const files=await Promise.all(idx.temes.map(t=>fetch("data/"+t.fitxer,{cache:"no-cache"}).then(r=>r.json())));
@@ -184,7 +192,8 @@ async function loadData(){
   byId=Object.fromEntries(BANC.map(q=>[q.id,q]));
   /* Simulacres no oficials (d'acadèmies): preguntes pròpies, fora del banc general */
   if(idx.simulacres){try{const S=await (await fetch("data/"+idx.simulacres,{cache:"no-cache"})).json();
-    SIMS=S.simulacres||[];SIMS.forEach(m=>m.preguntes.forEach(q=>{q.sim=m.nom;byId[q.id]=q}))}catch(e){SIMS=[]}}
+    SIMS_WEB=S.simulacres||[]}catch(e){SIMS_WEB=[]}}
+  regSims();
   return idx;
 }
 
@@ -230,6 +239,7 @@ function merge(a,b){
   out.hist=uni(a.hist,b.hist,h=>h[0]+"|"+h[1],h=>h[0]);
   out.delT={};for(const x of [a.delT||{},b.delT||{}])for(const[k,v]of Object.entries(x))out.delT[k]=Math.max(out.delT[k]||0,v);
   out.tests=uni(a.tests,b.tests,t=>t.k,t=>t.ts).filter(t=>!out.delT[t.k]);
+  out.sims={};for(const x of [a.sims||{},b.sims||{}])for(const[k,v]of Object.entries(x))if(!out.sims[k]||(v.t||0)>(out.sims[k].t||0))out.sims[k]=v;
   out.presets={};for(const x of [a.presets||{},b.presets||{}])for(const[k,v]of Object.entries(x))if(!out.presets[k]||(v.t||0)>(out.presets[k].t||0))out.presets[k]=v;
   return out;
 }
@@ -266,7 +276,7 @@ async function syncNow(){
   if(busy||!tokenOk())return;busy=true;setSync("");
   try{
     const remote=await pull();
-    if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;store.hist=m.hist;store.tests=m.tests;store.presets=m.presets;try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+    if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;store.hist=m.hist;store.tests=m.tests;store.presets=m.presets;store.delT=m.delT;store.sims=m.sims;regSims();try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
     await push();sync.last=Date.now();saveSync();setSync("");
     const sel=id=>document.getElementById(id).getAttribute("aria-selected")==="true";
     if(!run&&sel("tab-err"))viewErrors();else if(!run&&sel("tab-st"))viewStats();else if(!run&&sel("tab-sim"))viewSims();else{updBadge();refreshSyncCard()}
@@ -479,7 +489,7 @@ function mountPad(item){
   const slot=document.getElementById("padSlot");if(!slot)return;
   if(padItem!==item){padItem=item;padEl=null;padShow=false;imgShow=false}
   const q=byId[item.id],hasImg=!!(q&&q.img);
-  if(imgShow&&hasImg){slot.innerHTML=`<div class="row" style="margin-bottom:8px"><button class="pill" id="padOpen">✎ Obrir pissarra</button><button class="pill" id="imgHide">Amagar imatge</button></div><img class="qimg" src="data/${esc(q.img)}" alt="Imatge de la pregunta">`;
+  if(imgShow&&hasImg){slot.innerHTML=`<div class="row" style="margin-bottom:8px"><button class="pill" id="padOpen">✎ Obrir pissarra</button><button class="pill" id="imgHide">Amagar imatge</button></div><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta">`;
     document.getElementById("padOpen").onclick=()=>{padShow=true;imgShow=false;mountPad(item)};
     document.getElementById("imgHide").onclick=()=>{imgShow=false;mountPad(item)};return}
   if(!padShow){slot.innerHTML=`<div class="row"><button class="pill" id="padOpen">✎ Obrir pissarra</button>${hasImg?`<button class="pill" id="imgOpen">🖼 Veure imatge</button>`:""}</div>`;
@@ -556,7 +566,7 @@ function viewExam(){
   <p class="hint" style="margin:0 0 10px">Respostes marcades: <b>${nr}</b> de ${N}. Pots canviar-les fins que finalitzis. Si toques una resposta marcada, la desmarques.</p>
   <div id="finBox" hidden class="card sec" style="border-color:var(--red)"></div>
   <div class="card">
-    <div class="tags">${it.res?`<span class="tag of">Reserva</span>`:""}${tagHtml(q)}</div>
+    <div class="tags"><span class="tag">Pregunta ${run.i+1}</span>${it.res?`<span class="tag of">Reserva</span>`:""}<span class="tag code">${esc(q.id)}</span></div>
     <p class="q">${esc(q.q)}</p>
     ${it.order.map((oi,k)=>`<button class="opt${oi===it.pick?" sel":""}" data-o="${oi}"><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}
     <div id="padSlot"></div>
@@ -602,7 +612,7 @@ function viewExamResult(f){
     ${list.length?list.map(({x,i})=>{const q=byId[x.id],n=fails(x.id);
       const st=x.anul?`<span class="tag">Anul·lada · no compta</span>`:x.res&&!x.scored?`<span class="tag">Reserva no utilitzada</span>`:x.state==="ok"?`<span class="tag" style="background:var(--ok);color:#fff">Encertada</span>`:x.state==="ko"?`<span class="tag" style="background:var(--ko);color:#fff">Fallada</span>`:`<span class="tag">En blanc</span>`;
       return `<div class="rev"><div class="tags"><span class="tag">Pregunta ${i+1}</span>${x.res?`<span class="tag of">Reserva</span>`:""}${st}${n?`<span class="tag">Fallada ${n} ${n===1?"vegada":"vegades"} en total</span>`:""}</div>
-        <p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="data/${esc(q.img)}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
+        <p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
         <div class="mini">${x.order.map((oi,k)=>`<div class="${oi===q.a?"ok":oi===x.pick?"ko":""}"><b>${L[k]}</b> ${esc(q.o[oi])}${oi===x.pick?" <span class=\"hint\">← la teva</span>":""}</div>`).join("")}</div>
         ${q.e?`<p class="hint">${esc(q.e)}</p>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
       :`<p class="hint">No n'hi ha cap.</p>`}
@@ -706,7 +716,20 @@ function viewSims(){
       <span class="hint">${esc(c.info)}</span>
       <span class="hint">${T.length?`Fet ${T.length} ${T.length===1?"vegada":"vegades"} · última ${nf(last.Q)} · millor <b style="color:${best>=4?"var(--ok)":"var(--ko)"}">${nf(best)}</b>`:"Encara no l'has fet"}</span></div>
       <button class="btn p sm" data-cv="${esc(c.key)}">Començar</button></div>`}).join("")
-    :`<div class="empty">Encara no hi ha cap simulacre no oficial.</div>`}</div>`;
+    :`<div class="empty">Encara no hi ha cap simulacre no oficial.</div>`}</div>
+  ${simKind==="ac"?`<div class="card sec"><h2 style="font-size:20px;margin-bottom:6px">Importar un simulacre</h2>
+    <p class="hint" style="margin:0 0 10px">Tria el fitxer <b>.json</b> que t'hagi preparat Claude. Es guarda al teu navegador i, si tens el Drive connectat, als teus altres dispositius. No es publica enlloc.</p>
+    <label class="btn s" style="display:inline-block;cursor:pointer">Triar fitxer…<input type="file" id="simFile" accept=".json,application/json" hidden></label>
+    <p class="hint" id="simMsg" style="margin:8px 0 0"></p>
+    ${Object.values(store.sims||{}).filter(m=>!m.del).map(m=>`<div class="row" style="margin-top:10px;justify-content:space-between"><span>${esc(m.nom)}</span><button class="lnk" data-sdel="${esc(m.nom)}">Eliminar</button></div>`).join("")}
+  </div>`:""}`;
+  const sf=document.getElementById("simFile");
+  if(sf)sf.onchange=async()=>{const msg=document.getElementById("simMsg");try{const d=JSON.parse(await sf.files[0].text());
+    const L=d.simulacres||[d];let n=0;for(const m of L){if(!m.nom||!Array.isArray(m.preguntes)||!m.preguntes.every(q=>q.id&&q.q&&Array.isArray(q.o)&&q.o.length===4))throw new Error("format");
+      store.sims=store.sims||{};store.sims[m.nom]=Object.assign({},m,{t:Date.now()});n++}
+    save();regSims();viewSims();}catch(e){msg.textContent="No s'ha pogut importar: el fitxer no té el format esperat."}};
+  app.querySelectorAll("[data-sdel]").forEach(b=>b.onclick=()=>{if(!confirm("Eliminar el simulacre «"+b.dataset.sdel+"»? Els resultats que ja tens es conserven."))return;
+    store.sims[b.dataset.sdel]={nom:b.dataset.sdel,del:1,t:Date.now()};save();regSims();viewSims()});
   app.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{simKind=b.dataset.sk;try{localStorage.setItem("bombers_simkind",simKind)}catch(e){}viewSims()});
   app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=C.find(x=>x.key===b.dataset.cv);if(c)startExam(c.ids.slice(),c.key);scrollTo(0,0)});
 }
