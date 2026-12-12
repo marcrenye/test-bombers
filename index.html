@@ -699,7 +699,7 @@ function viewSims(){
     ${simKind==="of"?`<p style="margin:12px 0 0">Fes les preguntes oficials d'una convocatòria concreta, amb l'ordre dels temes i la nota amb el criteri oficial.</p>
     <p class="hint" style="margin:8px 0 0">Només hi ha les preguntes oficials que corresponen al temari actual i tenen la resposta vigent; per això cada simulacre té menys preguntes que l'examen original. Les preguntes repetides en diversos anys surten a la convocatòria més recent.</p>`
     :`<p style="margin:12px 0 0">Simulacres d'examen elaborats per acadèmies, amb la nota amb el criteri oficial.</p>`}
-    <p class="hint" style="margin:8px 0 0">⏱ Amb temps, com a l'examen: 1 h 20 min per cada 70 preguntes (proporcional a les que tingui el simulacre). No veuràs si encertes fins que entreguis o s'acabi el temps, i llavors podràs revisar-les totes.</p>`
+    <p class="hint" style="margin:8px 0 0">⏱ Amb temps, com a l'examen: 1 h 20 min per cada 70 preguntes (proporcional a les que tingui el simulacre). No veuràs si encertes fins que entreguis o s'acabi el temps, i llavors podràs revisar-les totes.</p>
   </div>
   <div class="card">${C.length?C.map(c=>{const T=store.tests.filter(t=>t.conv===c.key);const last=T[T.length-1],best=T.length?Math.max(...T.map(t=>t.Q)):null;
     return `<div class="trow simrow"><div class="sinfo"><div class="h"><b style="font-size:20px">${esc(c.titol)}</b></div>
