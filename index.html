@@ -461,7 +461,10 @@ function viewQ(){
   const pv=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior" title="Pregunta anterior">‹</button>`;
   barIn.innerHTML=pv+(done
     ?`<button class="btn p" id="nx">${last?"Veure resultat":"Següent ›"}</button>`
-    :`<button class="btn s" id="bl">En blanc</button><button class="btn p" id="va" ${it.pick===null?"disabled":""}>Validar</button>`);
+    :`<button class="btn p" id="va" ${it.pick===null?"disabled":""}>Validar</button><button class="btn s" id="bl" style="flex:0 0 auto;padding-left:18px;padding-right:18px" disabled>En blanc</button>`);
+  /* Protecció contra el doble toc: «En blanc» queda a la dreta (no sota «Següent») i s'activa uns instants després de canviar de pregunta */
+  if(!done){if(run.shownI!==run.i){run.shownI=run.i;run.shownAt=Date.now()}
+    const bl=document.getElementById("bl"),w=Math.max(0,700-(Date.now()-run.shownAt));setTimeout(()=>{if(bl.isConnected)bl.disabled=false},w)}
   const cur=curIdx();
   if(run.i<cur){const r=document.createElement("p");r.className="hint";r.style.margin="0 0 12px";
     r.innerHTML=`Estàs revisant una pregunta ja validada. <button class="lnk" id="goCur" style="font-size:14px">Anar a la pregunta ${cur+1}</button>`;
