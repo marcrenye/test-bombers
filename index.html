@@ -141,6 +141,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:30px;line-height:1.1;display:block}
 .kpi span{font-size:14px;color:var(--mute)}
+.kpi b small{font-size:18px;color:var(--mute);font-weight:600}.kpi b em{font-style:normal;font-size:15px;font-weight:600;color:var(--mute);margin-left:6px;font-family:Barlow,system-ui,sans-serif}
 .trow{padding:10px 0;border-top:1px solid var(--line)}
 .trow .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .trow .h b{font-weight:600}.trow .h span{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;font-size:20px;white-space:nowrap}
@@ -797,13 +798,15 @@ function viewStats(){
   /* Més fallades */
   const F={};H.forEach(h=>{if(h[2]===0)F[h[1]]=(F[h[1]]||0)+1});
   const top=Object.entries(F).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  /* Nota oficial sobre 8 i, al costat en petit, l'equivalent sobre 10 */
+  const n8=q=>q==null||isNaN(q)?nf(q):`${nf(q)}<small>/8</small><em>${nf(q*10/8)}/10</em>`;
   app.innerHTML=`
   <div class="card sec"><h2 style="font-size:26px;margin-bottom:12px">Resum</h2>
     <div class="kpis">
       <div class="kpi"><b>${T.length}</b><span>tests fets</span></div>
       <div class="kpi"><b>${H.length}</b><span>preguntes respostes</span></div>
       <div class="kpi"><b>${pc(ok,H.length)}%</b><span>encert global</span></div>
-      <div class="kpi"><b>${nf(rec)}</b><span>nota mitjana (últimes 2 setmanes)</span></div>
+      <div class="kpi"><b>${n8(rec)}</b><span>nota mitjana (últimes 2 setmanes)</span></div>
     </div>
     ${trend?`<p style="margin:10px 0 0">${trend}</p>`:""}
     ${(()=>{const vist=new Set(H.map(h=>h[1])).size,tot=BANC.length,mai=tot-vist,p=pc(vist,tot);
@@ -813,7 +816,7 @@ function viewStats(){
   </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:8px">Evolució de la nota</h2>${chart}</div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Simulacres d'examen</h2>
-    ${S.length?`<div class="kpis" style="margin-top:8px"><div class="kpi"><b>${S.length}</b><span>simulacres</span></div><div class="kpi"><b>${nf(avg(S))}</b><span>nota mitjana</span></div><div class="kpi"><b>${nf(S[S.length-1].Q)}</b><span>últim simulacre</span></div><div class="kpi"><b>${nf(Math.max(...S.map(t=>t.Q)))}</b><span>millor nota</span></div></div>`
+    ${S.length?`<div class="kpis" style="margin-top:8px"><div class="kpi"><b>${S.length}</b><span>simulacres</span></div><div class="kpi"><b>${n8(avg(S))}</b><span>nota mitjana</span></div><div class="kpi"><b>${n8(S[S.length-1].Q)}</b><span>últim simulacre</span></div><div class="kpi"><b>${n8(Math.max(...S.map(t=>t.Q)))}</b><span>millor nota</span></div></div>`
       :`<p class="hint">Encara no n'has fet cap. Un simulacre és un test de 70 preguntes amb tots els temes i tipus «Totes».</p>`}
 
     <h3 style="font-size:17px;margin:14px 0 6px">Evolució de la nota dels simulacres</h3>${simChart}
