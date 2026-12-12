@@ -171,12 +171,15 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 <script>
 {
 /* ---------- BANC DE PREGUNTES (prova: 10 preguntes, temes 1 i 2) ---------- */
-let TEMES={},BANC=[],byId={};
+let TEMES={},BANC=[],byId={},SIMS=[];
 async function loadData(){
   const idx=await (await fetch("data/index.json",{cache:"no-cache"})).json();
   const files=await Promise.all(idx.temes.map(t=>fetch("data/"+t.fitxer,{cache:"no-cache"}).then(r=>r.json())));
   files.forEach(f=>{TEMES[f.tema]=f.titol;BANC.push(...f.preguntes)});
   byId=Object.fromEntries(BANC.map(q=>[q.id,q]));
+  /* Simulacres no oficials (d'acadèmies): preguntes pròpies, fora del banc general */
+  if(idx.simulacres){try{const S=await (await fetch("data/"+idx.simulacres,{cache:"no-cache"})).json();
+    SIMS=S.simulacres||[];SIMS.forEach(m=>m.preguntes.forEach(q=>{q.sim=m.nom;byId[q.id]=q}))}catch(e){SIMS=[]}}
   return idx;
 }
 
@@ -340,7 +343,7 @@ let run=null,errTema="tots";
 const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
 
 const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.tema)&&filt(q)));
-const tagHtml=q=>`<span class="tag">Tema ${q.tema}</span>`+(q.d?`<span class="tag dif">Difícil</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
+const tagHtml=q=>(q.tema?`<span class="tag">Tema ${q.tema}</span>`:"")+(q.sim?`<span class="tag">Simulacre ${esc(q.sim)}</span>`:q.d?`<span class="tag dif">Difícil</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
 const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id)n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
 
 function setTab(t){
@@ -532,7 +535,7 @@ function viewResult(){
   <div class="card sec">
     <div class="score">
       <div class="ring" style="background:conic-gradient(${col} ${pct}%,var(--line) 0)"><div style="width:108px;height:108px;border-radius:50%;background:var(--card);display:grid;place-items:center"><div><b>${Q.toFixed(2).replace(".",",")}</b><span class="hint">sobre 8</span></div></div></div>
-      <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2>${run.sim&&N===70?`<span class="tag of" style="display:inline-block;margin-top:6px">Simulacre d'examen</span>`:""}${run.conv?`<span class="tag of" style="display:inline-block;margin-top:6px">Convocatòria ${esc(run.conv)}</span>`:""}
+      <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2>${run.sim&&N===70?`<span class="tag of" style="display:inline-block;margin-top:6px">Simulacre d'examen</span>`:""}${run.conv?`<span class="tag of" style="display:inline-block;margin-top:6px">${SIMS.some(m=>m.nom===run.conv)?"Simulacre "+esc(run.conv):"Convocatòria "+esc(run.conv)}</span>`:""}
         <p style="margin:6px 0 0">Equival a un <b>${(Q*10/8).toFixed(2).replace(".",",")}</b> sobre 10. Per aprovar la prova cal un 4 sobre 8.</p>
         ${N<tot?`<p class="hint" style="margin:6px 0 0">Test finalitzat abans d'hora: has respost ${N} de ${tot} preguntes i només es compten aquestes.</p>`:""}</div>
     </div>
@@ -593,20 +596,28 @@ function convs(){
     const l=convLabel(q.of);(g[l]=g[l]||{label:l,codes:new Set(),ids:[],temes:new Set()});g[l].ids.push(q.id);g[l].temes.add(t);if(q.of.conv!==q.of.any)g[l].codes.add(q.of.conv)}));
   return Object.values(g).sort((a,b)=>parseFloat(b.label)-parseFloat(a.label)||b.label.localeCompare(a.label));
 }
+let simKind="of";
+try{if(localStorage.getItem("bombers_simkind")==="ac")simKind="ac"}catch(e){}
 function viewSims(){
   run=null;setTab("sim");updBadge();bar.hidden=true;
-  const C=convs(),nf=x=>x.toFixed(2).replace(".",",");
+  const nf=x=>x.toFixed(2).replace(".",",");
+  const C=simKind==="of"?convs().map(c=>({key:c.label,titol:"Convocatòria "+c.label,ids:c.ids,info:`${c.ids.length} preguntes · ${c.temes.size} temes${c.codes.size?" · Conv. "+[...c.codes].join(", "):""}`}))
+    :SIMS.map(m=>({key:m.nom,titol:m.nom,ids:m.preguntes.map(q=>q.id),info:`${m.preguntes.length} preguntes${m.font?" · "+m.font:""}`}));
   app.innerHTML=`
-  <div class="card sec"><h2 style="font-size:26px;margin-bottom:6px">Simulacres per convocatòria</h2>
-    <p style="margin:0">Fes les preguntes oficials d'una convocatòria concreta, amb l'ordre dels temes i la nota amb el criteri oficial.</p>
-    <p class="hint" style="margin:8px 0 0">Només hi ha les preguntes oficials que corresponen al temari actual i tenen la resposta vigent; per això cada simulacre té menys preguntes que l'examen original. Les preguntes repetides en diversos anys surten a la convocatòria més recent.</p>
+  <div class="card sec"><h2 style="font-size:26px;margin-bottom:10px">Simulacres</h2>
+    <div class="seg">${[["of","Oficials"],["ac","No oficials"]].map(([k,l])=>`<button data-sk="${k}" aria-pressed="${simKind===k}">${l}</button>`).join("")}</div>
+    ${simKind==="of"?`<p style="margin:12px 0 0">Fes les preguntes oficials d'una convocatòria concreta, amb l'ordre dels temes i la nota amb el criteri oficial.</p>
+    <p class="hint" style="margin:8px 0 0">Només hi ha les preguntes oficials que corresponen al temari actual i tenen la resposta vigent; per això cada simulacre té menys preguntes que l'examen original. Les preguntes repetides en diversos anys surten a la convocatòria més recent.</p>`
+    :`<p style="margin:12px 0 0">Simulacres d'examen elaborats per acadèmies, amb la nota amb el criteri oficial.</p>`}
   </div>
-  <div class="card">${C.map(c=>{const T=store.tests.filter(t=>t.conv===c.label);const last=T[T.length-1],best=T.length?Math.max(...T.map(t=>t.Q)):null;
-    return `<div class="trow simrow"><div class="sinfo"><div class="h"><b style="font-size:20px">Convocatòria ${esc(c.label)}</b></div>
-      <span class="hint">${c.ids.length} preguntes · ${c.temes.size} temes${c.codes.size?" · Conv. "+esc([...c.codes].join(", ")):""}</span>
+  <div class="card">${C.length?C.map(c=>{const T=store.tests.filter(t=>t.conv===c.key);const last=T[T.length-1],best=T.length?Math.max(...T.map(t=>t.Q)):null;
+    return `<div class="trow simrow"><div class="sinfo"><div class="h"><b style="font-size:20px">${esc(c.titol)}</b></div>
+      <span class="hint">${esc(c.info)}</span>
       <span class="hint">${T.length?`Fet ${T.length} ${T.length===1?"vegada":"vegades"} · última ${nf(last.Q)} · millor <b style="color:${best>=4?"var(--ok)":"var(--ko)"}">${nf(best)}</b>`:"Encara no l'has fet"}</span></div>
-      <button class="btn p sm" data-cv="${esc(c.label)}">Començar</button></div>`}).join("")}</div>`;
-  app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=convs().find(x=>x.label===b.dataset.cv);if(c)start(c.ids.slice(),"test",c.label);scrollTo(0,0)});
+      <button class="btn p sm" data-cv="${esc(c.key)}">Començar</button></div>`}).join("")
+    :`<div class="empty">Encara no hi ha cap simulacre no oficial.</div>`}</div>`;
+  app.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{simKind=b.dataset.sk;try{localStorage.setItem("bombers_simkind",simKind)}catch(e){}viewSims()});
+  app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=C.find(x=>x.key===b.dataset.cv);if(c)start(c.ids.slice(),"test",c.key);scrollTo(0,0)});
 }
 
 /* ---------- ESTADÍSTIQUES ---------- */
@@ -639,7 +650,7 @@ function viewStats(){
   const last=T.slice(-30);
   const chart=mkChart(last,"Evolució de la nota dels últims tests",`Últims ${last.length} tests. Línia discontínua: aprovat (4). Punts grans: simulacres.`,"Fes almenys 2 tests per veure el gràfic d'evolució.",(t,x,y,f)=>dot(t,x,y,f,t.sim?4.5:3));
   const SC=store.tests.filter(t=>t.sim||t.conv).slice(-30);
-  const simChart=mkChart(SC,"Evolució de la nota dels simulacres",`Últims ${SC.length} simulacres. Rodones: simulacre de 70 preguntes. Quadrats: simulacre per convocatòria. Línia discontínua: aprovat (4).`,"Fes almenys 2 simulacres (de 70 preguntes o per convocatòria) per veure'n l'evolució.",(t,x,y,f)=>t.conv?`<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="${f}" stroke="var(--card)" stroke-width="1.5"><title>Convocatòria ${esc(t.conv)}</title></rect>`:dot(t,x,y,f,4.5));
+  const simChart=mkChart(SC,"Evolució de la nota dels simulacres",`Últims ${SC.length} simulacres. Rodones: simulacre de 70 preguntes. Quadrats: simulacre per convocatòria o d'acadèmia. Línia discontínua: aprovat (4).`,"Fes almenys 2 simulacres (de 70 preguntes o per convocatòria) per veure'n l'evolució.",(t,x,y,f)=>t.conv?`<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="${f}" stroke="var(--card)" stroke-width="1.5"><title>${esc(t.conv)}</title></rect>`:dot(t,x,y,f,4.5));
   /* Encert per setmanes (8 últimes) */
   const wk0=d=>{const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return x.getTime()};
   const W={};H.filter(h=>h[2]!==2).forEach(h=>{const k=wk0(h[0]);(W[k]=W[k]||{n:0,ok:0}).n++;if(h[2]===1)W[k].ok++});
