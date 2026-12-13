@@ -313,7 +313,7 @@ function setSync(m){syncMsg=m;refreshSyncCard()}
 const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<=Date.now()).map(([id])=>id);
 function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
 
-let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves",pct:50};
+let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves",pct:50,psel:new Set()};
 try{const v=+localStorage.getItem("bombers_pct");if([25,50,75].includes(v))cfg.pct=v}catch(e){}
 /* Tipus: totes · oficials · generades (sense difícils) · dificils · barrejat (totes, amb un % de difícils) */
 const filt=q=>cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?(!q.of&&!q.d):cfg.tipus==="dificils"?!!q.d:true;
@@ -387,11 +387,11 @@ function viewSetup(){
       const cur=[...cfg.temes].sort((a,b)=>a-b).join(",");
       const chips=P.map(([k,v])=>uiDel===k
         ?`<span class="pchip del">Eliminar «${esc(v.name)}»? <button class="lnk" data-py="${esc(k)}">Sí</button> <button class="lnk" data-pn>No</button></span>`
-        :`<span class="pchip ${v.temes.slice().sort((a,b)=>a-b).join(",")===cur?"on":""}" data-k="${esc(k)}"><button class="pa" data-p="${esc(k)}" title="Temes ${esc(v.temes.join(", "))}">${esc(v.name)}</button><button class="px" data-px="${esc(k)}" aria-label="Eliminar ${esc(v.name)}" title="Eliminar">×</button></span>`).join("");
+        :`<span class="pchip ${cfg.psel.has(k)?"on":""}" data-k="${esc(k)}"><button class="pa" data-p="${esc(k)}" aria-pressed="${cfg.psel.has(k)}" title="Temes ${esc(v.temes.map(tLab).join(", "))}">${esc(v.name)}</button><button class="px" data-px="${esc(k)}" aria-label="Eliminar ${esc(v.name)}" title="Eliminar">×</button></span>`).join("");
       const form=uiSave
         ?`<div class="row" style="margin-top:10px"><input id="pName" class="pin" maxlength="40" value="${esc(defName())}" aria-label="Nom de la selecció"><button class="btn p sm" id="pOk">Desar</button><button class="btn s sm" id="pNo">Cancel·lar</button></div>`
         :`<button class="pill" id="pSave" style="margin-top:${P.length?10:0}px" ${cfg.temes.size?"":"disabled"}>＋ Guardar selecció actual</button>`;
-      return `<div class="row" id="pRow">${chips}</div>${P.length>1?`<p class="hint" style="margin:6px 0 0">Mantén premut un grup i arrossega'l per canviar-ne l'ordre.</p>`:""}${P.length?"":`<p class="hint" style="margin:0 0 8px">Encara no n'has guardat cap. Marca els temes que vulguis i prem «Guardar selecció actual».</p>`}${form}`})()}
+      return `<div class="row" id="pRow">${chips}</div>${P.length>1?`<p class="hint" style="margin:6px 0 0">Pots marcar-ne més d'una: se sumen els seus temes. Mantén premut un grup i arrossega'l per canviar-ne l'ordre.</p>`:""}${P.length?"":`<p class="hint" style="margin:0 0 8px">Encara no n'has guardat cap. Marca els temes que vulguis i prem «Guardar selecció actual».</p>`}${form}`})()}
   </div>
   <div class="sec"><h2>Temes</h2>
     <div class="row" style="margin-bottom:10px"><button class="pill" id="allT">${all?"Desmarcar tots":"Marcar tots"}</button></div>
@@ -419,12 +419,15 @@ function viewSetup(){
   </div>
   ${sync.linked?`<p class="hint" style="text-align:center">Google Drive connectat. <button class="lnk" id="syncOff">Desconnectar</button></p>`:""}`;
   bindSync();
-  app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
-  document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
+  app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);cfg.psel.clear();viewSetup()});
+  document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));cfg.psel.clear();viewSetup()};
   bindPresetDrag();
-  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(justDragged)return;const v=store.presets[b.dataset.p];if(!v)return;cfg.temes=new Set(v.temes.map(t=>FUSIO[t]||t).filter(t=>TEMES[t]));uiDel=null;viewSetup()});
+  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(justDragged)return;const v=store.presets[b.dataset.p];if(!v)return;
+    /* Selecció múltiple: cada grup es marca o es desmarca i els temes són la unió dels grups marcats */
+    const k=b.dataset.p;cfg.psel.has(k)?cfg.psel.delete(k):cfg.psel.add(k);
+    cfg.temes=new Set([...cfg.psel].flatMap(x=>(store.presets[x]&&!store.presets[x].del?store.presets[x].temes:[])).map(t=>FUSIO[t]||t).filter(t=>TEMES[t]));uiDel=null;viewSetup()});
   app.querySelectorAll("[data-px]").forEach(b=>b.onclick=()=>{uiDel=b.dataset.px;uiSave=false;viewSetup()});
-  app.querySelectorAll("[data-py]").forEach(b=>b.onclick=()=>{const v=store.presets[b.dataset.py];if(v){store.presets[b.dataset.py]={...v,del:true,t:Date.now()};save()}uiDel=null;viewSetup()});
+  app.querySelectorAll("[data-py]").forEach(b=>b.onclick=()=>{const v=store.presets[b.dataset.py];if(v){store.presets[b.dataset.py]={...v,del:true,t:Date.now()};save()}cfg.psel.delete(b.dataset.py);uiDel=null;viewSetup()});
   app.querySelectorAll("[data-pn]").forEach(b=>b.onclick=()=>{uiDel=null;viewSetup()});
   const ps=document.getElementById("pSave");if(ps)ps.onclick=()=>{uiSave=true;uiDel=null;viewSetup();const i=document.getElementById("pName");i.focus();i.select()};
   const pn=document.getElementById("pNo");if(pn)pn.onclick=()=>{uiSave=false;viewSetup()};
