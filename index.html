@@ -463,7 +463,7 @@ function viewQ(){
     <p class="q">${esc(q.q)}</p>
     ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
       return `<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`}).join("")}
-    ${done?`${fb}<p>${esc(q.e)}</p>${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
+    ${done?`${fb}<p>${esc(q.e)}</p>${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
   </div>`;
   if(!done)app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{it.pick=+b.dataset.o;viewQ()});
   if(!done)mountPad(run.items[run.i]);
@@ -628,7 +628,7 @@ function viewExamResult(f){
       return `<div class="rev"><div class="tags"><span class="tag">Pregunta ${i+1}</span>${x.res?`<span class="tag of">Reserva</span>`:""}${st}${n?`<span class="tag">Fallada ${n} ${n===1?"vegada":"vegades"} en total</span>`:""}</div>
         <p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
         <div class="mini">${x.order.map((oi,k)=>`<div class="${oi===q.a?"ok":oi===x.pick?"ko":""}"><b>${L[k]}</b> ${esc(q.o[oi])}${oi===x.pick?" <span class=\"hint\">← la teva</span>":""}</div>`).join("")}</div>
-        ${q.e?`<p class="hint">${esc(q.e)}</p>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
+        ${q.e?`<p class="hint">${esc(q.e)}</p>`:""}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
       :`<p class="hint">No n'hi ha cap.</p>`}
   </div>`;
   app.querySelectorAll("[data-rf]").forEach(b=>b.onclick=()=>viewExamResult(b.dataset.rf));
