@@ -89,6 +89,10 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .l{background:var(--ok);border-color:var(--ok);color:#fff}
 .opt.ko{border-color:var(--ko);background:var(--kobg)}.opt.ko .l{background:var(--ko);border-color:var(--ko);color:#fff}
 .opt:disabled{cursor:default}
+.orow{display:flex;gap:8px;align-items:stretch;margin-bottom:10px}.orow .opt{margin-bottom:0;flex:1;min-width:0}
+.ox{flex:none;width:46px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-size:20px;color:var(--mute);padding:0}
+.orow.tach .opt{opacity:.45}.orow.tach .opt>span:last-child{text-decoration:line-through;text-decoration-thickness:2px}
+.orow.tach .ox{border-color:var(--ink);color:var(--ink)}
 .fb{border-radius:12px;padding:14px 16px;margin-top:6px;border-inline-start:6px solid}
 .fb.ok{background:var(--okbg);border-color:var(--ok)}.fb.ko{background:var(--kobg);border-color:var(--ko)}.fb.bl{background:var(--line);border-color:var(--mute)}
 .fb h3{font-size:22px;margin-bottom:6px}
@@ -445,6 +449,12 @@ function viewSetup(){
   bar.hidden=false;sb();
 }
 
+/* Descartar respostes: botó ✕ al costat de cada opció (ajuda visual, no és una resposta) */
+const isX=(it,oi)=>!!(it.cross&&it.cross.includes(oi));
+const oRow=(it,oi,btn,show)=>show?`<div class="orow${isX(it,oi)?" tach":""}">${btn}<button class="ox" data-x="${oi}" aria-label="${isX(it,oi)?"Recuperar la resposta":"Descartar la resposta"}" title="${isX(it,oi)?"Recuperar":"Descartar"}">${isX(it,oi)?"↺":"✕"}</button></div>`:btn;
+function bindX(it,redraw){app.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{const v=+b.dataset.x;it.cross=it.cross||[];
+  if(it.cross.includes(v))it.cross=it.cross.filter(x=>x!==v);else{it.cross.push(v);if(it.pick===v)it.pick=null}redraw()})}
+
 /* ---------- TEST ---------- */
 function start(ids,mode,conv){
   const allT=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
@@ -462,10 +472,10 @@ function viewQ(){
     <div class="tags">${tagHtml(q)}${vistaTag(q.id,!done)}${run.mode==="errors"?`<span class="tag">Repàs d'errors</span>`:""}</div>
     <p class="q">${esc(q.q)}</p>
     ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
-      return `<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`}).join("")}
+      return oRow(it,oi,`<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`,!done)}).join("")}
     ${done?`${fb}<p>${esc(q.e)}</p>${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
   </div>`;
-  if(!done)app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{it.pick=+b.dataset.o;viewQ()});
+  if(!done){app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;if(isX(it,v))return;it.pick=v;viewQ()});bindX(it,viewQ)}
   if(!done)mountPad(run.items[run.i]);
   const last=run.i===N-1;
   const pv=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior" title="Pregunta anterior">‹</button>`;
@@ -582,10 +592,10 @@ function viewExam(){
   <div class="card">
     <div class="tags"><span class="tag">Pregunta ${run.i+1}</span>${it.res?`<span class="tag of">Reserva</span>`:""}<span class="tag code">${esc(q.id)}</span></div>
     <p class="q">${esc(q.q)}</p>
-    ${it.order.map((oi,k)=>`<button class="opt${oi===it.pick?" sel":""}" data-o="${oi}"><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}
+    ${it.order.map((oi,k)=>oRow(it,oi,`<button class="opt${oi===it.pick?" sel":""}" data-o="${oi}"><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`,true)).join("")}
     <div id="padSlot"></div>
   </div>`;
-  app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;it.pick=it.pick===v?null:v;viewExam()});
+  app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;if(isX(it,v))return;it.pick=it.pick===v?null:v;viewExam()});bindX(it,viewExam);
   mountPad(it);
   barIn.innerHTML=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior">‹</button><button class="btn p" id="fin">Finalitzar</button><button class="btn s nav" id="nx" ${run.i===N-1?"disabled":""} aria-label="Pregunta següent">›</button>`;
   bar.hidden=false;
