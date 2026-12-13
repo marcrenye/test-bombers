@@ -179,6 +179,8 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 {
 /* ---------- BANC DE PREGUNTES (prova: 10 preguntes, temes 1 i 2) ---------- */
 let TEMES={},BANC=[],byId={},SIMS=[],SIMS_WEB=[];
+const FUSIO={21:6};const tLab=t=>{t=+t;const f=Object.keys(FUSIO).filter(a=>FUSIO[a]===t);return f.length?t+" + "+f.join(" + "):String(t)};
+const grpOf=q=>q.grp||FUSIO[q.tema]||q.tema;
 /* Simulacres importats per l'usuari: es guarden a store.sims (navegador + Drive), no al repositori públic */
 const imgSrc=v=>/^data:image\//.test(v)?v:"data/"+v;
 function regSims(){
@@ -191,6 +193,9 @@ async function loadData(){
   const idx=await (await fetch("data/index.json",{cache:"no-cache"})).json();
   const files=await Promise.all(idx.temes.map(t=>fetch("data/"+t.fitxer,{cache:"no-cache"}).then(r=>r.json())));
   files.forEach(f=>{TEMES[f.tema]=f.titol;BANC.push(...f.preguntes)});
+  /* Temes fusionats: el 21 s'estudia amb el 6. Cada pregunta conserva el seu tema (etiqueta i pàgina) i té un grup (grp) per seleccionar i comptar */
+  for(const[a,b]of Object.entries(FUSIO))if(TEMES[a]&&TEMES[b]){TEMES[b]=TEMES[b]+" + "+TEMES[a];delete TEMES[a]}
+  BANC.forEach(q=>q.grp=FUSIO[q.tema]||q.tema);
   byId=Object.fromEntries(BANC.map(q=>[q.id,q]));
   /* Simulacres no oficials (d'acadèmies): preguntes pròpies, fora del banc general */
   if(idx.simulacres){try{const S=await (await fetch("data/"+idx.simulacres,{cache:"no-cache"})).json();
@@ -338,7 +343,7 @@ function bindPresetDrag(){
   row.addEventListener("contextmenu",e=>{if(e.target.closest(".pchip"))e.preventDefault()});
 }
 function defName(){const t=[...cfg.temes].sort((a,b)=>a-b);if(t.length===Object.keys(TEMES).length)return "Tots els temes";
-  if(t.length===1)return "Tema "+t[0];return "Temes "+(t.length>1?t.slice(0,-1).join(", ")+" i "+t[t.length-1]:"")}
+  const L=t.map(tLab);if(L.length===1)return "Tema "+L[0];return "Temes "+(L.length>1?L.slice(0,-1).join(", ")+" i "+L[L.length-1]:"")}
 try{const v=localStorage.getItem("bombers_sel");if(v==="aleatori"||v==="noves")cfg.sel=v}catch(e){}
 /* Selecció: "noves" = primer les mai vistes, després les menys vistes; "aleatori" = totalment a l'atzar */
 function seenCount(){const c={};for(const h of store.hist)c[h[1]]=(c[h[1]]||0)+1;return c}
@@ -359,7 +364,7 @@ function pick1(P,n){
 let run=null,errTema="tots";
 const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
 
-const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.tema)&&filt(q)));
+const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.grp)&&filt(q)));
 const tagHtml=q=>(q.tema?`<span class="tag">Tema ${q.tema}</span>`:"")+(q.sim?`<span class="tag">Simulacre ${esc(q.sim)}</span>`:q.d?`<span class="tag dif">Difícil</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
 const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id)n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
 
@@ -373,7 +378,7 @@ function setTab(t){
 /* ---------- PANTALLA: CONFIGURACIÓ ---------- */
 function viewSetup(){
   run=null;setTab("new");updBadge();
-  const temaCount=t=>BANC.filter(q=>q.tema==t&&filt(q)).length;
+  const temaCount=t=>uniq(BANC.filter(q=>q.grp==t&&filt(q))).length;
   const max=pool().length;if(cfg.n>max)cfg.n=max;if(cfg.n<1&&max)cfg.n=Math.min(20,max);
   const all=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
   app.innerHTML=`
@@ -390,7 +395,7 @@ function viewSetup(){
   </div>
   <div class="sec"><h2>Temes</h2>
     <div class="row" style="margin-bottom:10px"><button class="pill" id="allT">${all?"Desmarcar tots":"Marcar tots"}</button></div>
-    <div class="grid">${Object.entries(TEMES).map(([t,n])=>`<label class="chk ${cfg.temes.has(+t)?"on":""}" title="${esc(n)}"><input type="checkbox" data-t="${t}" ${cfg.temes.has(+t)?"checked":""}><span><b>Tema ${t}</b><br><span class="hint">${esc(n)}</span></span><small>${temaCount(t)}</small></label>`).join("")}</div>
+    <div class="grid">${Object.entries(TEMES).map(([t,n])=>`<label class="chk ${cfg.temes.has(+t)?"on":""}" title="${esc(n)}"><input type="checkbox" data-t="${t}" ${cfg.temes.has(+t)?"checked":""}><span><b>Tema ${tLab(t)}</b><br><span class="hint">${esc(n)}</span></span><small>${temaCount(t)}</small></label>`).join("")}</div>
     <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
@@ -417,7 +422,7 @@ function viewSetup(){
   app.querySelectorAll("[data-t]").forEach(c=>c.onchange=()=>{const t=+c.dataset.t;c.checked?cfg.temes.add(t):cfg.temes.delete(t);viewSetup()});
   document.getElementById("allT").onclick=()=>{all?cfg.temes.clear():Object.keys(TEMES).forEach(t=>cfg.temes.add(+t));viewSetup()};
   bindPresetDrag();
-  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(justDragged)return;const v=store.presets[b.dataset.p];if(!v)return;cfg.temes=new Set(v.temes.filter(t=>TEMES[t]));uiDel=null;viewSetup()});
+  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(justDragged)return;const v=store.presets[b.dataset.p];if(!v)return;cfg.temes=new Set(v.temes.map(t=>FUSIO[t]||t).filter(t=>TEMES[t]));uiDel=null;viewSetup()});
   app.querySelectorAll("[data-px]").forEach(b=>b.onclick=()=>{uiDel=b.dataset.px;uiSave=false;viewSetup()});
   app.querySelectorAll("[data-py]").forEach(b=>b.onclick=()=>{const v=store.presets[b.dataset.py];if(v){store.presets[b.dataset.py]={...v,del:true,t:Date.now()};save()}uiDel=null;viewSetup()});
   app.querySelectorAll("[data-pn]").forEach(b=>b.onclick=()=>{uiDel=null;viewSetup()});
@@ -664,19 +669,19 @@ function viewResult(){
 function viewErrors(){
   run=null;setTab("err");updBadge();
   const allEnt=Object.entries(store.errors).filter(([id])=>byId[id]);
-  if(errTema!=="tots"&&!allEnt.some(([id])=>byId[id].tema===errTema))errTema="tots";
-  const inT=id=>errTema==="tots"||byId[id].tema===errTema;
+  if(errTema!=="tots"&&!allEnt.some(([id])=>grpOf(byId[id])===errTema))errTema="tots";
+  const inT=id=>errTema==="tots"||grpOf(byId[id])===errTema;
   const ent=allEnt.filter(([id])=>inT(id)).sort((a,b)=>a[1].due-b[1].due);
   const due=dueList().filter(inT);
-  const temesErr=[...new Set(allEnt.map(([id])=>byId[id].tema))].sort((a,b)=>a-b);
-  const dueT=t=>dueList().filter(id=>t==="tots"||byId[id].tema===t).length;
+  const temesErr=[...new Set(allEnt.map(([id])=>grpOf(byId[id])))].sort((a,b)=>a-b);
+  const dueT=t=>dueList().filter(id=>t==="tots"||grpOf(byId[id])===t).length;
   const filt=temesErr.length?`<div class="sec"><h2>Quins errors vols repassar?</h2><div class="row">
-    ${["tots",...temesErr].map(t=>`<button class="pill" data-et="${t}" aria-pressed="${errTema===t}" style="${errTema===t?"background:var(--red);color:#fff;border-color:var(--red)":""}">${t==="tots"?"Tots els temes":"Tema "+t} · ${dueT(t)}</button>`).join("")}
+    ${["tots",...temesErr].map(t=>`<button class="pill" data-et="${t}" aria-pressed="${errTema===t}" style="${errTema===t?"background:var(--red);color:#fff;border-color:var(--red)":""}">${t==="tots"?"Tots els temes":"Tema "+tLab(t)} · ${dueT(t)}</button>`).join("")}
     </div><p class="hint">El número indica les preguntes que et toquen avui.</p></div>`:"";
   const when=e=>{if(e.due<=Date.now())return "Pendent ara";const d=Math.round((e.due-today0())/DAY);return d===1?"Toca demà":`Toca d'aquí a ${d} dies`};
   app.innerHTML=`
   <div class="card sec"><h2 style="font-size:26px">Errors per repassar</h2>
-    <p style="margin:8px 0 0">${due.length?`Avui et toquen <b>${due.length}</b> preguntes${errTema==="tots"?"":" del tema "+errTema}.`:ent.length?"Avui no et toca cap pregunta. Torna demà!":"No tens cap error guardat."}</p>
+    <p style="margin:8px 0 0">${due.length?`Avui et toquen <b>${due.length}</b> preguntes${errTema==="tots"?"":" del tema "+tLab(errTema)}.`:ent.length?"Avui no et toca cap pregunta. Torna demà!":"No tens cap error guardat."}</p>
     <ul class="legend"><li>Fallada → la pots repassar ara</li><li>Encertada → torna a sortir demà</li><li>Encertada demà → torna al cap de 4 dies</li><li>Encertada al cap de 4 dies → surt d'aquí. Si falles en qualsevol pas, torna a començar.</li></ul>
   </div>
   ${filt}
@@ -697,7 +702,7 @@ document.getElementById("tab-sim").onclick=()=>{touchSync();if(!run||confirmLeav
 const convLabel=of=>of.conv==="81/19.2"?"2019.2":of.conv==="81/19"?"2019.1":of.any;
 function convs(){
   const g={},vist=new Set();
-  Object.keys(TEMES).map(Number).sort((a,b)=>a-b).forEach(t=>BANC.filter(q=>q.tema===t&&q.of).forEach(q=>{
+  Object.keys(TEMES).map(Number).sort((a,b)=>a-b).forEach(t=>BANC.filter(q=>q.grp===t&&q.of).forEach(q=>{
     const k=dupKey(q);if(vist.has(k))return;vist.add(k);
     const l=convLabel(q.of);(g[l]=g[l]||{label:l,codes:new Set(),ids:[],temes:new Set()});g[l].ids.push(q.id);g[l].temes.add(t);if(q.of.conv!==q.of.any)g[l].codes.add(q.of.conv)}));
   return Object.values(g).sort((a,b)=>parseFloat(b.label)-parseFloat(a.label)||b.label.localeCompare(a.label));
@@ -777,10 +782,10 @@ function viewStats(){
   const wks=Object.keys(W).map(Number).sort((a,b)=>a-b).slice(-8);
   const wHtml=wks.map(k=>{const p=pc(W[k].ok,W[k].n);return `<div class="trow"><div class="h"><b>Setmana del ${new Date(k).toLocaleDateString("ca-ES",{day:"numeric",month:"short"})}</b><span>${p}%</span></div><div class="trk"><i style="width:${p}%;background:${col(p)}"></i></div><span class="hint">${W[k].n} respostes</span></div>`}).join("");
   /* Per tema */
-  const per={};Object.keys(TEMES).forEach(t=>per[t]={n:0,ok:0,ko:0,seen:new Set(),tot:BANC.filter(q=>q.tema==t).length});
-  H.forEach(h=>{const p=per[byId[h[1]].tema];if(!p)return;p.n++;if(h[2]===1)p.ok++;else if(h[2]===0)p.ko++;p.seen.add(h[1])});
+  const per={};Object.keys(TEMES).forEach(t=>per[t]={n:0,ok:0,ko:0,seen:new Set(),tot:uniq(BANC.filter(q=>q.grp==t)).length});
+  H.forEach(h=>{const p=per[grpOf(byId[h[1]])];if(!p)return;p.n++;if(h[2]===1)p.ok++;else if(h[2]===0)p.ko++;p.seen.add(h[1])});
   const rowHtml=([t,p])=>{const e=pc(p.ok,p.n),cv=pc(p.seen.size,p.tot);
-    return `<div class="trow"><div class="h" style="margin-bottom:6px"><b>Tema ${t} · ${esc(TEMES[t])}</b></div>
+    return `<div class="trow"><div class="h" style="margin-bottom:6px"><b>Tema ${tLab(t)} · ${esc(TEMES[t])}</b></div>
       <div class="sbar"><span>Encert</span><div class="trk"><i style="width:${p.n?e:0}%;background:${col(e)}"></i></div><b>${p.n?e+"%":"–"}</b></div>
       <div class="sbar"><span>Cobertura</span><div class="trk"><i style="width:${cv}%;background:var(--blue)"></i></div><b>${cv}%</b></div>
       <span class="hint">${p.n?`${p.n} respostes · ${p.ko} fallades · `:"Encara no practicat · "}${p.seen.size} de ${p.tot} preguntes vistes</span></div>`};
