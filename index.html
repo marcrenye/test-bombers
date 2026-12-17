@@ -119,6 +119,10 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .steps i.f{background:var(--ok);border-color:var(--ok)}
 .empty{text-align:center;padding:30px 10px;color:var(--mute)}
 .legend{font-size:14px;color:var(--mute);margin:8px 0 0;padding-inline-start:18px}
+.fold>h2{cursor:pointer;display:flex;align-items:center;gap:10px;margin-bottom:2px!important;user-select:none}
+.fold>h2::after{content:"▸";margin-left:auto;font-size:18px;color:var(--mute);transition:transform .15s}
+.fold.open>h2::after{transform:rotate(90deg)}
+.fold>.fdesc{margin:0}.fold.open>.fdesc{display:none}.fold:not(.open)>.fbody{display:none}
 .prev{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
 .prev>div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;padding:8px 2px;border-radius:10px;border:1.5px solid transparent}
 .prev>div.avui{border-color:var(--line);background:color-mix(in srgb,var(--red) 6%,transparent)}
@@ -890,6 +894,15 @@ function viewStats(){
   const bindSort=()=>{document.querySelectorAll("[data-sb]").forEach(b=>b.onclick=()=>{const by=b.dataset.sb;if(stSort.by!==by){stSort.by=by;stSort.dir=by==="encert"?"asc":by==="tema"?"asc":"desc"}saveSort();upd()});
     document.getElementById("sDir").onclick=()=>{stSort.dir=stSort.dir==="asc"?"desc":"asc";saveSort();upd()}};
   const upd=()=>{document.getElementById("tSort").innerHTML=srtHtml();document.getElementById("tList").innerHTML=sortRows();bindSort()};
+  /* Apartats plegables: plegats per defecte; es recorda quins estan oberts */
+  const FOLD={"Encert per setmanes":"Percentatge d'encert de les últimes 8 setmanes.","Per tema":"Encert i cobertura de cada tema, amb opció d'ordenar-los.","Errors per tema":"Quantes vegades has fallat preguntes de cada tema.","Últims tests":"Els 10 últims tests, amb la nota, i opció d'eliminar-los.","Preguntes més fallades":"Les preguntes que has fallat més vegades, amb un filtre pel nombre de vegades."};
+  let obert=[];try{obert=JSON.parse(localStorage.getItem("bombers_fold")||"[]")}catch(e){}
+  app.querySelectorAll(".card.sec").forEach(c=>{const h=c.querySelector(":scope>h2");if(!h)return;const k=h.textContent.trim();if(!FOLD[k])return;
+    const body=document.createElement("div");body.className="fbody";while(h.nextSibling)body.appendChild(h.nextSibling);
+    const d=document.createElement("p");d.className="hint fdesc";d.textContent=FOLD[k];c.append(d,body);c.classList.add("fold");if(obert.includes(k))c.classList.add("open");
+    h.setAttribute("role","button");h.tabIndex=0;h.setAttribute("aria-expanded",c.classList.contains("open"));
+    const tg=()=>{const o=c.classList.toggle("open");h.setAttribute("aria-expanded",o);obert=obert.filter(x=>x!==k);if(o)obert.push(k);try{localStorage.setItem("bombers_fold",JSON.stringify(obert))}catch(e){}};
+    h.onclick=tg;h.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();tg()}}});
   bindSort();
   const bindMf=()=>{document.querySelectorAll("[data-mf]").forEach(b=>b.onclick=()=>{minF=+b.dataset.mf;topAll=false;try{localStorage.setItem("bombers_minf",minF)}catch(e){}document.getElementById("mfBox").innerHTML=topHtml();bindMf()});
     const a=document.getElementById("mfAll");if(a)a.onclick=()=>{topAll=true;document.getElementById("mfBox").innerHTML=topHtml();bindMf()}};
