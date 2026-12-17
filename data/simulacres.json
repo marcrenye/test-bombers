@@ -3962,7 +3962,7 @@
       ". Contribució limitada al foc, emissió de fum mitjana i possibilitat de caiguda de gotes inflamades si no cremen més de 10 s."
      ],
      "a": 1,
-     "e": "En la classificació de reacció al foc, C indica combustible amb contribució limitada al foc, s2 una emissió de fum mitjana i d0 l'absència de caiguda de gotes o partícules inflamades durant 600 s. La contribució molt limitada correspon a B, i d1 és el criteri de gotes que no cremen més de 10 s.",
+     "e": "En la classificació de reacció al foc, C indica combustible amb contribució limitada al foc, s2 una emissió de fum mitjana i d0 l'absència de caiguda de gotes o partícules inflamades durant 600 s. La contribució molt limitada correspon a B, i d1 és el criteri de gotes que no cremen més de 10 s.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
      "p": "11"
     },
     {
