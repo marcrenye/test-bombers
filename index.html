@@ -480,7 +480,7 @@ function viewQ(){
     <p class="q">${esc(q.q)}</p>
     ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
       return oRow(it,oi,`<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`,!done)}).join("")}
-    ${done?`${fb}<p>${esc(q.e)}</p>${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
+    ${done?`${fb}<p style="white-space:pre-line">${esc(q.e)}</p>${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
   </div>`;
   if(!done){app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;if(isX(it,v))return;it.pick=v;viewQ()});bindX(it,viewQ)}
   if(!done)mountPad(run.items[run.i]);
@@ -645,7 +645,7 @@ function viewExamResult(f){
       return `<div class="rev"><div class="tags"><span class="tag">Pregunta ${i+1}</span>${x.res?`<span class="tag of">Reserva</span>`:""}${st}${n?`<span class="tag">Fallada ${n} ${n===1?"vegada":"vegades"} en total</span>`:""}</div>
         <p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
         <div class="mini">${x.order.map((oi,k)=>`<div class="${oi===q.a?"ok":oi===x.pick?"ko":""}"><b>${L[k]}</b> ${esc(q.o[oi])}${oi===x.pick?" <span class=\"hint\">← la teva</span>":""}</div>`).join("")}</div>
-        ${q.e?`<p class="hint">${esc(q.e)}</p>`:""}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
+        ${q.e?`<p class="hint" style="white-space:pre-line">${esc(q.e)}</p>`:""}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
       :`<p class="hint">No n'hi ha cap.</p>`}
   </div>`;
   app.querySelectorAll("[data-rf]").forEach(b=>b.onclick=()=>viewExamResult(b.dataset.rf));
@@ -676,7 +676,7 @@ function viewResult(){
   <div class="card"><h2 style="font-size:22px">Repàs: ${bad.length?bad.length+" preguntes per revisar":"cap error, perfecte!"}</h2>
     ${bad.map(x=>{const q=byId[x.id];return `<div class="rev"><div class="tags">${tagHtml(q)}</div><p><b>${esc(q.q)}</b></p>
       ${x.pick!==null?`<p style="color:var(--ko)">La teva: ${esc(q.o[x.pick])}</p>`:`<p class="hint">En blanc</p>`}
-      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint">${esc(q.e)}</p><span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
+      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint" style="white-space:pre-line">${esc(q.e)}</p><span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
     ${bad.length?`<p class="hint" style="margin-top:12px">Totes aquestes preguntes ja són a l'apartat Errors.</p>`:""}
   </div>`;
   barIn.innerHTML=`<button class="btn s" id="er">Anar a errors</button><button class="btn p" id="nw">Nou test</button>`;

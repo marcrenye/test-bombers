@@ -630,7 +630,7 @@
     "Combustible, amb contribució mitja al foc"
    ],
    "a": 2,
-   "e": "Classe B: combustible, contribució molt limitada al foc.",
+   "e": "Classe B: combustible, amb contribució molt limitada al foc.\nTotes les euroclasses de reacció al foc:\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nA més, s'hi afegeix l'opacitat dels fums (s1 baixa, s2 mitjana, s3 elevada) i la caiguda de gotes inflamades (d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat). Exemple: sostres i parets de zones ocupables, C-s2,d0.",
    "p": "11"
   },
   {
