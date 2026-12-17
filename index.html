@@ -775,11 +775,12 @@ function viewSims(){
 }
 
 /* ---------- ESTADÍSTIQUES ---------- */
-let stSort={by:"encert",dir:"asc"};
+let stSort={by:"encert",dir:"asc"},minF=5,topAll=false;
+try{const v=+localStorage.getItem("bombers_minf");if([2,3,4,5,6].includes(v))minF=v}catch(e){}
 try{const v=JSON.parse(localStorage.getItem("bombers_stsort")||"null");if(v&&["encert","tema","cob"].includes(v.by)&&["asc","desc"].includes(v.dir))stSort=v}catch(e){}
 const saveSort=()=>{try{localStorage.setItem("bombers_stsort",JSON.stringify(stSort))}catch(e){}};
 function viewStats(){
-  run=null;setTab("st");updBadge();bar.hidden=true;
+  run=null;setTab("st");updBadge();bar.hidden=true;topAll=false;
   const H=store.hist.filter(h=>byId[h[1]]),T=store.tests.filter(t=>t.mode==="test"),now=Date.now(),D14=14*DAY;
   const pc=(a,b)=>b?Math.round(a/b*100):0,nf=x=>x==null?"–":x.toFixed(2).replace(".",",");
   const col=p=>p>=70?"var(--ok)":p>=50?"#d98c00":"var(--ko)";
@@ -833,7 +834,19 @@ function viewStats(){
   const S=store.tests.filter(t=>t.sim);
   /* Més fallades */
   const F={};H.forEach(h=>{if(h[2]===0)F[h[1]]=(F[h[1]]||0)+1});
-  const top=Object.entries(F).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  const topOf=m=>Object.entries(F).filter(([,n])=>n>=m).sort((a,b)=>b[1]-a[1]||grpOf(byId[a[0]])-grpOf(byId[b[0]]));
+  const topHtml=()=>{const L=topOf(minF),sh=topAll?L:L.slice(0,15);
+    return `<div class="seg" style="margin:8px 0 4px">${[2,3,4,5,6].map(m=>`<button data-mf="${m}" aria-pressed="${minF===m}">${m}+</button>`).join("")}</div>
+    <p class="hint" style="margin:0 0 6px">${L.length?`${L.length} preguntes fallades ${minF} vegades o més${minF===5?" (més de 4)":""}.`:`Encara no tens cap pregunta fallada ${minF} vegades o més.`}</p>
+    ${sh.map(([id,n])=>{const q=byId[id];return `<div class="trow"><div class="tags">${tagHtml(q)}<span class="tag" style="background:var(--ko);color:#fff;border-color:var(--ko)">Fallada ${n} vegades</span></div><p style="margin:0">${esc(q.q)}</p><p class="hint" style="margin:4px 0 0">Correcta: ${esc(q.o[q.a])}</p></div>`}).join("")}
+    ${L.length>sh.length?`<button class="pill" id="mfAll" style="margin-top:8px">Veure-les totes (${L.length})</button>`:""}`};
+  /* Errors per tema: fallades (sense comptar els blancs) i errors pendents de l'apartat Errors */
+  const EP={};H.forEach(h=>{const t=grpOf(byId[h[1]]);if(!TEMES[t])return;const x=EP[t]=EP[t]||{ko:0,n:0,q:new Set(),pend:0};x.n++;if(h[2]===0){x.ko++;x.q.add(h[1])}});
+  Object.keys(store.errors).forEach(id=>{if(!byId[id])return;const t=grpOf(byId[id]);if(EP[t])EP[t].pend++});
+  const epL=Object.entries(EP).filter(([,x])=>x.ko).sort((a,b)=>b[1].ko-a[1].ko||a[0]-b[0]),epMax=Math.max(1,...epL.map(([,x])=>x.ko));
+  const epHtml=epL.length?epL.map(([t,x])=>`<div class="trow"><div class="h"><b>Tema ${tLab(t)} · ${esc(TEMES[t])}</b><span>${x.ko}</span></div>
+      <div class="trk"><i style="width:${Math.round(x.ko/epMax*100)}%;background:var(--ko)"></i></div>
+      <span class="hint">${x.ko} fallades de ${x.n} respostes (${pc(x.ko,x.n)}%) · ${x.q.size} preguntes diferents · ${x.pend} pendents a Errors</span></div>`).join(""):`<p class="hint">Encara no has fallat cap pregunta.</p>`;
   /* Nota oficial sobre 8 i, al costat en petit, l'equivalent sobre 10 */
   const n8=q=>q==null||isNaN(q)?nf(q):`<span>${nf(q)}<small>/8</small></span><em><i>${nf(q*10/8)}</i>/10</em>`;
   app.innerHTML=`
@@ -871,14 +884,16 @@ function viewStats(){
         <div class="row" data-cf="${esc(t.k)}" hidden style="margin-top:6px"><span>Eliminar aquest test de les estadístiques?</span><button class="pill" data-yes="${esc(t.k)}" style="background:var(--red);color:#fff;border-color:var(--red)">Eliminar</button><button class="pill" data-no="${esc(t.k)}">Cancel·lar</button></div></div>`}).join("")
       :`<p class="hint">Encara no hi ha cap test.</p>`}
   </div>
-  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Preguntes més fallades</h2>
-    ${top.length?top.map(([id,n])=>{const q=byId[id];return `<div class="trow"><div class="tags">${tagHtml(q)}<span class="tag">${n} vegades</span></div><p style="margin:0">${esc(q.q)}</p><p class="hint" style="margin:4px 0 0">Correcta: ${esc(q.o[q.a])}</p></div>`}).join("")
-      :`<p class="hint">Aquí sortiran les preguntes que hagis fallat 2 vegades o més.</p>`}
+  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Errors per tema</h2><p class="hint" style="margin:0 0 4px">Vegades que has fallat preguntes de cada tema (els blancs no compten), de més a menys.</p>${epHtml}</div>
+  <div class="card sec" id="mfCard"><h2 style="font-size:22px;margin-bottom:4px">Preguntes més fallades</h2><div id="mfBox">${topHtml()}</div>
   </div>`;
   const bindSort=()=>{document.querySelectorAll("[data-sb]").forEach(b=>b.onclick=()=>{const by=b.dataset.sb;if(stSort.by!==by){stSort.by=by;stSort.dir=by==="encert"?"asc":by==="tema"?"asc":"desc"}saveSort();upd()});
     document.getElementById("sDir").onclick=()=>{stSort.dir=stSort.dir==="asc"?"desc":"asc";saveSort();upd()}};
   const upd=()=>{document.getElementById("tSort").innerHTML=srtHtml();document.getElementById("tList").innerHTML=sortRows();bindSort()};
   bindSort();
+  const bindMf=()=>{document.querySelectorAll("[data-mf]").forEach(b=>b.onclick=()=>{minF=+b.dataset.mf;topAll=false;try{localStorage.setItem("bombers_minf",minF)}catch(e){}document.getElementById("mfBox").innerHTML=topHtml();bindMf()});
+    const a=document.getElementById("mfAll");if(a)a.onclick=()=>{topAll=true;document.getElementById("mfBox").innerHTML=topHtml();bindMf()}};
+  bindMf();
   app.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{app.querySelector(`[data-cf="${CSS.escape(b.dataset.del)}"]`).hidden=false});
   app.querySelectorAll("[data-no]").forEach(b=>b.onclick=()=>{app.querySelector(`[data-cf="${CSS.escape(b.dataset.no)}"]`).hidden=true});
   app.querySelectorAll("[data-yes]").forEach(b=>b.onclick=()=>{const k=b.dataset.yes;store.tests=store.tests.filter(t=>t.k!==k);store.delT[k]=Date.now();save();const y=scrollY;viewStats();scrollTo(0,y)});
