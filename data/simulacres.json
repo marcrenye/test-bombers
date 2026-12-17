@@ -1175,6 +1175,1174 @@
    ]
   },
   {
+   "nom": "Òptim 2",
+   "font": "Acadèmia Òptim · Model PP1'26 · Posa't a prova 1 (17/08/26)",
+   "preguntes": [
+    {
+     "id": "opt2-001",
+     "n": 1,
+     "tema": 28,
+     "q": "Quina maniobra d’obertura de via aèria es prefereix en una víctima traumàtica?",
+     "o": [
+      "La posició neutra del cap.",
+      "La tracció mandibular.",
+      "La posició lateral de seguretat.",
+      "La maniobra front-mentó."
+     ],
+     "a": 1,
+     "e": "En una víctima traumàtica es prefereix la tracció mandibular per obrir la via aèria, perquè permet fer-ho sense moure el coll i protegeix la columna cervical. La maniobra front-mentó és l'opció habitual en víctimes no traumàtiques, ja que obliga a estendre el cap. La posició lateral de seguretat no és una maniobra d'obertura de via aèria i està contraindicada si hi ha sospita de lesió medul·lar.",
+     "p": "23"
+    },
+    {
+     "id": "opt2-002",
+     "n": 2,
+     "tema": 8,
+     "q": "Què poden alliberar les bateries d’ió liti en un Thermal Runaway?",
+     "o": [
+      "Nitrogen procedent dels separadors interns de la bateria.",
+      "Clor gasós procedent de l’electròlit de la bateria.",
+      "Diòxid de carboni que neutralitza la combustió interna.",
+      "Oxigen procedent de materials del càtode."
+     ],
+     "a": 3,
+     "e": "Les bateries d'ió liti, en un thermal runaway, poden alliberar oxigen a partir dels materials del càtode (òxids de cobalt, manganès o níquel); per això mantenen la combustió fins i tot sense aire exterior, com els materials oxidants. Ni el nitrogen ni el diòxid de carboni alimentarien la combustió, i el clor no és el gas que el manual associa a aquest fenomen.",
+     "p": "14"
+    },
+    {
+     "id": "opt2-003",
+     "n": 3,
+     "tema": 8,
+     "q": "Quina propietat física descriu el diòxid de carboni com a agent extintor?",
+     "o": [
+      "És més lleuger que l'aire i s'emmagatzema a alta pressió.",
+      "És incolor, més lleuger que l'aire i s'emmagatzema a baixa pressió.",
+      "És incolor, inodor, més dens que l'aire i s'emmagatzema a alta pressió.",
+      "És inodor, més dens que l'aire i s'emmagatzema a baixa pressió."
+     ],
+     "a": 2,
+     "e": "El manual descriu el CO₂ com un gas incolor, inodor i més dens que l'aire, que s'emmagatzema a alta pressió. Per ser més dens que l'aire desplaça l'oxigen i actua per sufocació a nivell baix. Les opcions que el presenten com a més lleuger que l'aire o emmagatzemat a baixa pressió són incorrectes.",
+     "p": "34"
+    },
+    {
+     "id": "opt2-004",
+     "n": 4,
+     "tema": 10,
+     "q": "En quina unitat s’ha d’expressar T a l’equació PV = nRT?",
+     "o": [
+      "En graus Celsius.",
+      "En kelvins.",
+      "En graus Fahrenheit.",
+      "En segons."
+     ],
+     "a": 1,
+     "e": "A l'equació dels gasos ideals PV = nRT la temperatura s'ha d'expressar en kelvins (escala absoluta), coherent amb la constant R = 0,0821 L·atm/mol·K. Usar graus Celsius o Fahrenheit donaria resultats erronis (fins i tot volums negatius sota 0 °C), i els segons són unitat de temps, no de temperatura.",
+     "p": "14"
+    },
+    {
+     "id": "opt2-005",
+     "n": 5,
+     "tema": 27,
+     "q": "Quina correspondència de colors del rombe NFPA 704 és correcta?",
+     "o": [
+      "Blau: inflamabilitat; vermell: salut; groc: risc específic; blanc: reactivitat.",
+      "Blau: reactivitat; vermell: risc específic; groc: salut; blanc: inflamabilitat.",
+      "Blau: salut; vermell: inflamabilitat; groc: reactivitat; blanc: risc específic.",
+      "Blau: risc específic; vermell: reactivitat; groc: inflamabilitat; blanc: salut. ​ ​ ​"
+     ],
+     "a": 2,
+     "e": "Al rombe NFPA 704 el blau indica el risc per a la salut, el vermell la inflamabilitat, el groc la reactivitat i el blanc els riscos específics (oxidant, corrosiu, no usar aigua, etc.). Les altres combinacions barregen aquests colors. Recorda que el blanc és especialment útil per saber si el producte és incompatible amb l'aigua.",
+     "p": "15"
+    },
+    {
+     "id": "opt2-006",
+     "n": 6,
+     "tema": 12,
+     "q": "D’on procedeixen les aigües negres d’un edifici?",
+     "o": [
+      "De dutxes i banyeres.",
+      "De cobertes i terrasses.",
+      "Dels vàters.",
+      "De lavabos i rentadores."
+     ],
+     "a": 2,
+     "e": "Les aigües negres són les procedents dels vàters. Les de dutxes, banyeres, piques, cuines i rentadores són aigües grises, i les de cobertes i terrasses són aigües pluvials. La xarxa de sanejament pot ser separativa (negres i grises per una banda i pluvials per una altra) o unitària.",
+     "p": "36"
+    },
+    {
+     "id": "opt2-007",
+     "n": 7,
+     "tema": 11,
+     "q": "El silici és un exemple de material...",
+     "o": [
+      "Aïllant.",
+      "Conductor.",
+      "Dielèctric.",
+      "Semiconductor."
+     ],
+     "a": 3,
+     "e": "El silici, com el germani, és un semiconductor: té una conductivitat intermèdia que es pot controlar i és la base dels components electrònics. Els conductors són metalls com el coure o l'alumini, i els aïllants o dielèctrics (dues denominacions del mateix grup) impedeixen el pas del corrent en condicions normals.",
+     "p": "6"
+    },
+    {
+     "id": "opt2-008",
+     "n": 8,
+     "tema": 1,
+     "q": "Quina missió té el Síndic de Greuges?",
+     "o": [
+      "Protegir els drets i les llibertats reconeguts per la Constitució i l’Estatut.",
+      "Regular de manera independent la comunicació audiovisual pública i privada.",
+      "Fiscalitzar els comptes i la gestió econòmica del sector públic de Catalunya.",
+      "Garantir l’adequació de les lleis catalanes a la Constitució i a l’Estatut."
+     ],
+     "a": 0,
+     "e": "El Síndic de Greuges té la funció de protegir i defensar els drets i les llibertats que reconeixen la Constitució i l'Estatut. Fiscalitzar els comptes i la gestió econòmica del sector públic és tasca de la Sindicatura de Comptes, i vetllar per l'adequació de les lleis a la CE i l'EAC correspon al Consell de Garanties Estatutàries. Regular la comunicació audiovisual és funció del Consell de l'Audiovisual de Catalunya.",
+     "p": "21"
+    },
+    {
+     "id": "opt2-009",
+     "n": 9,
+     "tema": 14,
+     "q": "Què és la toponímia en un mapa?",
+     "o": [
+      "La divisió del territori en municipis i comarques.",
+      "La representació de les altituds i el relleu.",
+      "La xarxa de carreteres, camins i ferrocarrils.",
+      "Els noms dels llocs, muntanyes i rius."
+     ],
+     "a": 3,
+     "e": "La toponímia és el conjunt de noms dels llocs, muntanyes, rius, etc. que apareixen al mapa. La divisió en municipis i comarques són els límits administratius, el relleu es representa amb les corbes de nivell i les cotes, i les carreteres i camins formen la xarxa de comunicacions.",
+     "p": "10"
+    },
+    {
+     "id": "opt2-010",
+     "n": 10,
+     "tema": 9,
+     "q": "Quines unitats corresponen a la quantitat de moviment?",
+     "o": [
+      "rad/s.",
+      "J/s.",
+      "N·m/s².",
+      "kg·m/s. ​ ​ ​"
+     ],
+     "a": 3,
+     "e": "La quantitat de moviment és el producte de la massa per la velocitat (p = m·v), per tant s'expressa en kg·m/s. És una magnitud vectorial amb la mateixa direcció i sentit que la velocitat. El J/s és la unitat de potència (watt), rad/s és una velocitat angular i N·m/s² no correspon a cap d'aquestes magnituds.",
+     "p": "19"
+    },
+    {
+     "id": "opt2-011",
+     "n": 11,
+     "tema": 23,
+     "q": "Quina capacitat mínima ha de tenir una reserva pròpia que alimenti íntegrament hidrants d'impulsió directa?",
+     "o": [
+      "240 m³.",
+      "90 m³.",
+      "100 m³.",
+      "500 m³."
+     ],
+     "a": 0,
+     "e": "Quan el subministrament dels hidrants propis d'impulsió directa d'un establiment industrial depèn íntegrament d'una reserva pròpia, aquesta ha de tenir una capacitat mínima de 240 m³. Els altres valors no són els que fixa la normativa (RSCIEI/RIPCI) recollida al temari.",
+     "p": "21"
+    },
+    {
+     "id": "opt2-012",
+     "n": 12,
+     "tema": 19,
+     "q": "Què passa amb els pneumàtics convencionals per sota dels 7 °C?",
+     "o": [
+      "Perden principalment flexibilitat sense afectar la tracció.",
+      "Perden gran part de la seva capacitat d’adherència.",
+      "Augmenten la pressió i redueixen la distància de frenada.",
+      "Mantenen l’adherència si el paviment és sec."
+     ],
+     "a": 1,
+     "e": "Per sota dels 7 °C els pneumàtics convencionals perden gran part de la seva capacitat d'adherència, perquè el compost s'endureix. No es tracta només d'una pèrdua de flexibilitat sense efectes: afecta directament la tracció i la frenada, també amb paviment sec, i el fred no augmenta la pressió sinó que la redueix.",
+     "p": "12"
+    },
+    {
+     "id": "opt2-013",
+     "n": 13,
+     "tema": 10,
+     "q": "Segons la teoria cinètico-molecular, com es mouen les partícules d’un gas ideal?",
+     "o": [
+      "En trajectòries circulars fixes al voltant del centre del recipient.",
+      "Quan augmenta la temperatura del gas té tendència a tendir cap avall.",
+      "Constantment, en línia recta i en direccions aleatòries.",
+      "En línia recta i en una mateixa direcció preferent."
+     ],
+     "a": 2,
+     "e": "Segons la teoria cinètico-molecular, les partícules d'un gas ideal es mouen constantment, en línia recta i en totes direccions de manera aleatòria, amb xocs perfectament elàstics. No segueixen trajectòries circulars ni una direcció preferent, i l'augment de temperatura n'incrementa la velocitat, no les fa anar cap avall.",
+     "p": "19"
+    },
+    {
+     "id": "opt2-014",
+     "n": 14,
+     "tema": 6,
+     "q": "Qui imposa les sancions disciplinàries segons la gravetat de la falta?",
+     "o": [
+      "El director o directora general imposa les lleus i greus, i el conseller o consellera les molt greus.",
+      "El conseller o consellera imposa les lleus i greus, i el director o directora general les molt greus.",
+      "El director o directora general imposa les sancions dels tres tipus de faltes.",
+      "El director o directora general imposa les lleus, i el conseller o consellera les greus i molt greus."
+     ],
+     "a": 0,
+     "e": "Segons la Llei de bombers recollida al temari, la incoació dels expedients dels tres tipus de faltes correspon al director o directora general, que també imposa les sancions per faltes lleus i greus; les de faltes molt greus les imposa el conseller o consellera. Les altres opcions inverteixen o barregen aquest repartiment.",
+     "p": "7"
+    },
+    {
+     "id": "opt2-015",
+     "n": 15,
+     "tema": 14,
+     "q": "En quantes bandes es divideix cada fus UTM?",
+     "o": [
+      "En 6 bandes.",
+      "En 20 bandes.",
+      "En 31 bandes.",
+      "En 60 bandes. ​ ​ ​"
+     ],
+     "a": 1,
+     "e": "En el sistema UTM la Terra es divideix en 60 fusos de 6° cadascun, i cada fus es divideix en 20 bandes (zones) entre els paral·lels 80° S i 84° N, identificades amb lletres (sense la I ni la O). El 60 correspon al nombre de fusos i el 31 al fus de Catalunya (zona 31T), no al nombre de bandes.",
+     "p": "8"
+    },
+    {
+     "id": "opt2-016",
+     "n": 16,
+     "tema": 28,
+     "q": "Quina puntuació de Glasgow correspon a un TCE moderat?",
+     "o": [
+      "De 6 a 10 punts.",
+      "De 3 a 8 punts.",
+      "De 9 a 12 punts.",
+      "De 13 a 15 punts."
+     ],
+     "a": 2,
+     "e": "L'Escala de Coma de Glasgow classifica el TCE en lleu (13-15 punts o ≥13), moderat (9-12 punts) i greu (≤8 punts, amb risc vital). El rang de 3 a 8 correspon al TCE greu i el de 13 a 15 al lleu; el de 6 a 10 no correspon a cap categoria.",
+     "p": "21"
+    },
+    {
+     "id": "opt2-017",
+     "n": 17,
+     "tema": 8,
+     "q": "Quin material pot generar HCN en cremar?",
+     "o": [
+      "Aigua d'extinció contaminada.",
+      "Formigó estructural sense recobriment.",
+      "Poliuretà de sofàs o aïllaments.",
+      "Diòxid de carboni acumulat."
+     ],
+     "a": 2,
+     "e": "El cianur d'hidrogen (HCN), gas extremadament tòxic, es genera en la combustió de materials com el poliuretà de sofàs, aïllaments i entapissats. El formigó no allibera HCN en cremar, el CO₂ és un producte final de la combustió (no en genera) i l'aigua d'extinció pot contaminar-se però no és un material que cremi.",
+     "p": "24"
+    },
+    {
+     "id": "opt2-018",
+     "n": 18,
+     "tema": 9,
+     "q": "Com es descriu la força centrífuga?",
+     "o": [
+      "Com una força mal anomenada que percebem cap a l'exterior, tot i que la força real va cap al centre.",
+      "Com la força real que sempre substitueix la força centrípeta cap al centre.",
+      "Com la força vertical que compensa el pes d'una autoescala en equilibri.",
+      "Com la força que només existeix quan no hi ha cap canvi de direcció."
+     ],
+     "a": 0,
+     "e": "Per canviar de direcció cal una força centrípeta dirigida cap al centre de la corba. La força centrífuga és la mal anomenada força que percebem com si ens empenyés cap a l'exterior, però la força real va cap al centre. No substitueix la centrípeta, no és la força que equilibra el pes de l'autoescala i només té sentit quan hi ha canvi de direcció.",
+     "p": "18"
+    },
+    {
+     "id": "opt2-019",
+     "n": 19,
+     "tema": 2,
+     "q": "Quin règim estatutari s’aplica al funcionari destinat en una altra administració?",
+     "o": [
+      "El règim especial del personal eventual.",
+      "El règim laboral comú aplicable al personal temporal.",
+      "El règim vigent a l’administració on presta els serveis.",
+      "El règim del departament d’origen durant tota la destinació."
+     ],
+     "a": 2,
+     "e": "En la situació de serveis en altres administracions públiques, el funcionari conserva la condició de funcionari de la Generalitat, però sense reserva de plaça i destinació, i se li aplica el règim estatutari vigent en l'administració on presta els serveis. No manté el règim del departament d'origen ni passa a un règim laboral o de personal eventual.",
+     "p": "14"
+    },
+    {
+     "id": "opt2-020",
+     "n": 20,
+     "tema": 15,
+     "q": "Quin ús s’associa principalment a la calç?",
+     "o": [
+      "Els formigons estructurals i els morters.",
+      "Conglomerant en reparacions urgents.",
+      "Els revestiments exteriors.",
+      "Els revestiments interiors. ​ ​ ​"
+     ],
+     "a": 2,
+     "e": "Segons el quadre de conglomerants del manual de construcció, l'ús més comú de la calç són els revestiments exteriors (té retracció neutra, resistència mitjana i flexibilitat alta). Els revestiments interiors s'associen al guix, i els formigons estructurals i morters al ciment.",
+     "p": "11"
+    },
+    {
+     "id": "opt2-021",
+     "n": 21,
+     "tema": 6,
+     "q": "Quina competència té el conseller o consellera d’Interior respecte dels plans d’àmbit de Catalunya?",
+     "o": [
+      "Homologar-los després de l’aprovació del Govern.",
+      "Delegar-ne l’activació als plens municipals afectats.",
+      "Declarar-ne l’activació i la desactivació.",
+      "Aprovar-ne els protocols operatius sense intervenció del Govern."
+     ],
+     "a": 2,
+     "e": "Entre les competències del conseller o consellera d'Interior hi ha declarar l'activació i desactivació dels plans de protecció civil d'àmbit de Catalunya (i, subsidiàriament, de la resta). L'homologació dels plans correspon a la Comissió de Protecció Civil de Catalunya, i l'aprovació dels plans correspon al Govern; els plens municipals no activen plans d'àmbit de Catalunya.",
+     "p": "16"
+    },
+    {
+     "id": "opt2-022",
+     "n": 22,
+     "tema": 19,
+     "q": "Quines conseqüències pot tenir un ús incorrecte de la tracció 4x4?",
+     "o": [
+      "Vibracions de suspensió, pèrdua de pressió o bloqueig del motor.",
+      "Pèrdua de frenada, augment de consum o bloqueig de la direcció.",
+      "Desgast dels frens, pèrdua de potència o augment del radi de gir.",
+      "Pèrdua de control, desgast prematur o bloqueig del vehicle."
+     ],
+     "a": 3,
+     "e": "El manual indica que un ús incorrecte de la tracció 4x4 (i de la reductora) pot provocar pèrdua de control, desgast prematur o bloqueig del vehicle. Les altres opcions barregen efectes que el temari no associa a la tracció, com pèrdua de frenada, bloqueig de la direcció o del motor, o augment del radi de gir.",
+     "p": "15"
+    },
+    {
+     "id": "opt2-023",
+     "n": 23,
+     "tema": 12,
+     "q": "Quin gas combustible pot obtenir-se per descomposició anaeròbia de matèria orgànica?",
+     "o": [
+      "Biogàs.",
+      "GLP.",
+      "GNL.",
+      "Gas de síntesi."
+     ],
+     "a": 0,
+     "e": "El gas obtingut per descomposició anaeròbia de matèria orgànica, per exemple en plantes de tractament de residus, rep el nom de biogàs. El GLP i el GNL procedeixen de recursos fòssils (derivats del petroli o gas natural liquat), i el gas de síntesi s'obté per processos industrials de gasificació.",
+     "p": "41"
+    },
+    {
+     "id": "opt2-024",
+     "n": 24,
+     "tema": 3,
+     "q": "Quants delegats de prevenció corresponen a una empresa de 101 a 500 treballadors?",
+     "o": [
+      "Dos delegats.",
+      "Tres delegats.",
+      "Quatre delegats.",
+      "Cinc delegats."
+     ],
+     "a": 1,
+     "e": "Segons l'article 35 de la Llei de prevenció de riscos laborals, en empreses de 101 a 500 treballadors corresponen 3 delegats de prevenció. De 50 a 100 en són 2, de 501 a 1.000 en són 4 i el nombre continua augmentant amb la plantilla.",
+     "p": "13"
+    },
+    {
+     "id": "opt2-025",
+     "n": 25,
+     "tema": 11,
+     "q": "Com es produeix el moviment en un motor elèctric?",
+     "o": [
+      "Els camps magnètics de les bobines interactuen amb imants i generen forces d’atracció o repulsió.",
+      "La tensió es rectifica dins les bobines i el neutre genera el moviment de rotació.",
+      "La potència aparent es converteix en freqüència i fa girar l’eix del motor.",
+      "La resistència de les bobines augmenta fins a crear una força mecànica directa. ​ ​ ​"
+     ],
+     "a": 0,
+     "e": "Un motor elèctric converteix energia elèctrica en mecànica: el corrent genera camps magnètics variables a les bobines que interactuen amb imants (permanents o electroimants) i provoquen forces d'atracció o repulsió que fan girar l'eix. No intervenen la rectificació al neutre, la conversió de potència aparent en freqüència ni l'augment de resistència.",
+     "p": "23"
+    },
+    {
+     "id": "opt2-026",
+     "n": 26,
+     "tema": 9,
+     "q": "Quina relació acostuma a haver-hi entre el fregament estàtic i el fregament dinàmic?",
+     "o": [
+      "El fregament dinàmic sempre és superior a l'estàtic, perquè actua mentre el cos es mou.",
+      "El fregament estàtic sol ser superior al dinàmic, perquè costa més arrencar que mantenir el moviment.",
+      "Tots dos tenen sempre el mateix valor, independentment de la superfície i del moviment.",
+      "Cap dels dos depèn del coeficient de fregament, sinó només de la velocitat."
+     ],
+     "a": 1,
+     "e": "El fregament estàtic, que s'oposa a l'inici del moviment, sol ser superior al dinàmic (μs > μd): costa més arrencar un cos que mantenir-lo en moviment. No són iguals ni el dinàmic és superior, i tots dos depenen del coeficient de fregament de les superfícies en contacte.",
+     "p": "26"
+    },
+    {
+     "id": "opt2-027",
+     "n": 27,
+     "tema": 14,
+     "q": "Quin sistema de referència és l’oficial a Europa?",
+     "o": [
+      "WGS84.",
+      "UTM.",
+      "ETRS89.",
+      "ED50."
+     ],
+     "a": 2,
+     "e": "La Unió Europea va adoptar l'ETRS89, gairebé idèntic al WGS84, com a sistema de referència oficial a Europa. El WGS84 és el sistema global que utilitza el GPS, l'ED50 és el datum antic que encara apareix en mapes vells, i l'UTM no és un sistema de referència geodèsic sinó una projecció.",
+     "p": "9"
+    },
+    {
+     "id": "opt2-028",
+     "n": 28,
+     "tema": 27,
+     "q": "Quins materials poden utilitzar-se per suprimir vapors?",
+     "o": [
+      "Cortines d’aigua o ventilació forçada.",
+      "Lones o escumes col·locades sobre el vessament.",
+      "Terra absorbent o sepiolita.",
+      "Panells rígids o barreres de contenció."
+     ],
+     "a": 1,
+     "e": "La supressió de vapors consisteix a cobrir el vessament amb lones o escumes per crear una cobertura no estanca que freni la producció de vapors; amb escuma cal escollir l'escumogen segons la polaritat i la densitat del producte. Les cortines d'aigua o la ventilació dispersen o abaten vapors, la terra absorbent o la sepiolita s'utilitzen per absorbir el líquid i les barreres serveixen per contenir-lo.",
+     "p": "23"
+    },
+    {
+     "id": "opt2-029",
+     "n": 29,
+     "tema": 9,
+     "q": "Com es pot estimar fàcilment la força resultant en polispastos simples?",
+     "o": [
+      "Comptant el número de politges mòbils i multiplicant-lo per 2.",
+      "Sumant el pes de totes les politges encara que no sostinguin la càrrega.",
+      "Comptant de quants trams de corda penja la càrrega.",
+      "Comptant el número de politges mòbils i multiplicant-lo per 2 i sumar-li 1."
+     ],
+     "a": 2,
+     "e": "En polispastos simples, com que la tensió és la mateixa en tota la corda, la força resultant es pot estimar comptant de quants trams de corda penja la càrrega. Les regles de multiplicar les politges mòbils per 2 (i sumar-hi 1) no són la regla del manual, i el pes de les politges que no sostenen la càrrega no s'hi suma.",
+     "p": "35"
+    },
+    {
+     "id": "opt2-030",
+     "n": 30,
+     "tema": 15,
+     "q": "Quin material presenta una resistència a tracció orientativa de 3.000 a 7.500 kg/cm²?",
+     "o": [
+      "La fusta.",
+      "L’acer.",
+      "La fàbrica de maó.",
+      "El formigó. ​ ​ ​"
+     ],
+     "a": 1,
+     "e": "Segons la taula de tensions de ruptura del manual de construcció, l'acer resisteix a tracció entre 3.000 i 7.500 kg/cm². La fusta en resisteix de 700 a 900, el formigó menys de 25 i la fàbrica de maó menys de 10, per això aquests dos darrers treballen sobretot a compressió.",
+     "p": "9"
+    },
+    {
+     "id": "opt2-031",
+     "n": 31,
+     "tema": 28,
+     "q": "Què significa la lletra V de l’escala AVDN?",
+     "o": [
+      "Respon a estímuls verbals.",
+      "Valora correctament l’entorn.",
+      "Respon a estímuls visuals.",
+      "Ventila espontàniament."
+     ],
+     "a": 0,
+     "e": "A l'escala AVDN la V vol dir que el pacient respon a estímuls verbals: no està completament alerta, però respon quan se li parla obrint els ulls, emetent sons o movent-se. L'escala valora el nivell de consciència (Alerta, Verbal, Dolor, No respon), no la ventilació, la visió ni l'orientació a l'entorn.",
+     "p": "17"
+    },
+    {
+     "id": "opt2-032",
+     "n": 32,
+     "tema": 15,
+     "q": "Què són les reaccions estructurals?",
+     "o": [
+      "Forces internes distribuïdes uniformement per tota la secció del material.",
+      "Forces de resposta que apareixen als recolzaments o a les unions dels elements estructurals.",
+      "Accions externes permanents que actuen sobre l’edifici durant la seva vida útil.",
+      "Deformacions residuals que apareixen quan se supera el límit de resistència."
+     ],
+     "a": 1,
+     "e": "Les reaccions són les forces de resposta que apareixen als punts de recolzament o d'unió dels elements estructurals quan aquests reben accions. No s'han de confondre amb les accions externes (permanents o variables) que actuen sobre l'edifici, amb els esforços interns del material ni amb les deformacions.",
+     "p": "7"
+    },
+    {
+     "id": "opt2-033",
+     "n": 33,
+     "tema": 28,
+     "q": "Quin és el rang normal de freqüència respiratòria en un adult?",
+     "o": [
+      "De 30 a 40 respiracions per minut.",
+      "De 8 a 12 respiracions per minut.",
+      "De 20 a 30 respiracions per minut.",
+      "De 12 a 20 respiracions per minut."
+     ],
+     "a": 3,
+     "e": "En un adult en condicions normals la freqüència respiratòria es manté entre 12 i 20 respiracions per minut. Per sobre de 20 es parla de taquipnea; per tant, els rangs de 20-30 o 30-40 són anormals, i el de 8-12 inclou valors baixos que poden indicar bradipnea.",
+     "p": "14"
+    },
+    {
+     "id": "opt2-034",
+     "n": 34,
+     "tema": 8,
+     "q": "Què passa amb la flama al punt d’inflamació?",
+     "o": [
+      "Es manté de forma continuada mentre hi hagi aire disponible.",
+      "S’encén momentàniament i s’apaga si no hi ha vapors sostinguts.",
+      "Apareix sense font d’ignició perquè la substància ja s’autoencén.",
+      "Es transforma en combustió completa per manca de vapors acumulats."
+     ],
+     "a": 1,
+     "e": "El punt d'inflamació és la temperatura mínima a la qual un combustible emet prou vapors per formar una mescla inflamable que s'encén momentàniament amb una font d'ignició externa, però la flama no es manté. Mantenir la flama de forma continuada correspon al punt de combustió, lleugerament superior, i encendre's sense font d'ignició correspon al punt d'autoinflamació.",
+     "p": "10"
+    },
+    {
+     "id": "opt2-035",
+     "n": 35,
+     "tema": 19,
+     "q": "On s’han de col·locar les cadenes en vehicles pesants?",
+     "o": [
+      "A l’eix amb menys càrrega.",
+      "Al davant.",
+      "Al darrere.",
+      "A les rodes directrius."
+     ],
+     "a": 2,
+     "e": "En la conducció amb neu i gel, el manual recomana col·locar les cadenes al darrere en vehicles pesants, que és on hi ha l'eix motriu i la càrrega. Posar-les a l'eix amb menys càrrega o només a les rodes directrius del davant no és la indicació del temari per a aquests vehicles.",
+     "p": "12"
+    },
+    {
+     "id": "opt2-036",
+     "n": 36,
+     "tema": 2,
+     "q": "Quines funcions exerceix el personal eventual?",
+     "o": [
+      "Funcions reservades a l’exercici de potestats públiques.",
+      "Funcions ordinàries de substitució temporal de funcionaris.",
+      "Funcions instrumentals sotmeses a contracte laboral fix.",
+      "Funcions de confiança o assessorament especial. ​ ​ ​"
+     ],
+     "a": 3,
+     "e": "El personal eventual exerceix funcions qualificades de confiança o assessorament especial, amb nomenament i cessament lliures, i cessa quan cessa l'autoritat a qui presta serveis. Les funcions que impliquen exercici de potestats públiques estan reservades als funcionaris, les substitucions temporals corresponen a funcionaris interins i el contracte laboral fix és propi del personal laboral.",
+     "p": "7"
+    },
+    {
+     "id": "opt2-037",
+     "n": 37,
+     "tema": 8,
+     "q": "Quin risc presenten els vapors amb densitat relativa superior a 1?",
+     "o": [
+      "Poden baixar, acumular-se en zones baixes i desplaçar-se fins a una font d’ignició.",
+      "Es dispersen ràpidament cap a zones elevades quan no hi ha ventilació.",
+      "Deixen de formar mescles inflamables quan arriben a fosses o soterranis.",
+      "Es comporten com l’aire i ocupen de manera homogènia tot el recinte."
+     ],
+     "a": 0,
+     "e": "Els vapors amb densitat relativa superior a 1 són més pesats que l'aire: tendeixen a baixar i acumular-se en zones baixes, fosses o soterranis, i es poden desplaçar arran de terra fins a una font d'ignició allunyada. Els que pugen i es dispersen són els de densitat inferior a 1, i els que es barregen de manera homogènia són els de densitat propera a 1.",
+     "p": "13"
+    },
+    {
+     "id": "opt2-038",
+     "n": 38,
+     "tema": 13,
+     "q": "Com varia l’altura màxima d’aspiració quan augmenta l’altitud?",
+     "o": [
+      "Augmenta perquè disminueix la densitat de l’aire.",
+      "Disminueix perquè baixa la pressió atmosfèrica.",
+      "Es manté constant perquè la bomba genera la depressió.",
+      "Augmenta perquè baixa la pressió de vapor de l’aigua."
+     ],
+     "a": 1,
+     "e": "L'alçada màxima d'aspiració depèn de la pressió atmosfèrica que empeny l'aigua cap a la bomba. Amb l'altitud la pressió atmosfèrica baixa (uns 0,129 mca cada 100 m), de manera que l'alçada d'aspiració disminueix: a 1.000 m ja es perden prop d'1,3 m. No augmenta ni es manté constant, perquè la bomba només crea la depressió.",
+     "p": "27"
+    },
+    {
+     "id": "opt2-039",
+     "n": 39,
+     "tema": 14,
+     "q": "Quants dígits té el número identificador d’un full 1:50.000?",
+     "o": [
+      "3 xifres.",
+      "5 xifres.",
+      "2 xifres.",
+      "4 xifres."
+     ],
+     "a": 0,
+     "e": "Tot el territori espanyol està dividit en fulls a escala 1:50.000 identificats amb un número de 3 xifres. Cada full es divideix en 4 parts per obtenir els mapes a escala 1:25.000. Els fulls d'aquesta escala no s'identifiquen amb 2, 4 ni 5 xifres.",
+     "p": "31"
+    },
+    {
+     "id": "opt2-040",
+     "n": 40,
+     "tema": 13,
+     "q": "Quin efecte té l’augment lleuger del diàmetre sobre les pèrdues de càrrega?",
+     "o": [
+      "Les augmenta proporcionalment.",
+      "Les manté exactament iguals.",
+      "Les redueix lleugerament.",
+      "Les transforma en pressió atmosfèrica."
+     ],
+     "a": 2,
+     "e": "El manual d'hidràulica indica que les pèrdues de càrrega lineals són inversament proporcionals a la cinquena potència del diàmetre, de manera que augmentar una mica el diàmetre en redueix les pèrdues. No les augmenta ni les manté: la relació és inversa. Tampoc tenen res a veure amb la pressió atmosfèrica, ja que són energia perduda per fricció. El manual parla fins i tot d'una «disminució notable»: l'important és que les pèrdues baixen.",
+     "p": "21"
+    },
+    {
+     "id": "opt2-041",
+     "n": 41,
+     "tema": 12,
+     "q": "Quina informació solen indicar les plaques d’identificació de les torres elèctriques?",
+     "o": [
+      "La potència de cada consumidor i la tensió de la seva instal·lació.",
+      "La intensitat de cada fase i el consum anual de la zona.",
+      "El nombre de centrals connectades i la demanda instantània.",
+      "La tensió de la línia i el nom de l’empresa operadora."
+     ],
+     "a": 3,
+     "e": "Les torres elèctriques solen portar plaques d'identificació que indiquen la tensió de la línia i/o el nom de l'empresa operadora, informació útil per saber amb quin risc treballem. No informen de potències ni consums dels usuaris, ni de la intensitat per fase ni de la demanda de la xarxa.",
+     "p": "14"
+    },
+    {
+     "id": "opt2-042",
+     "n": 42,
+     "tema": 23,
+     "q": "Com treballa la ventilació forçada d’un aparcament?",
+     "o": [
+      "Per sobrepressió, amb les obertures d’extracció tancades durant l’incendi.",
+      "Per flotació, sense ventiladors ni aportació d’aire exterior.",
+      "Per sectorització, mitjançant elements EI que substitueixen l’extracció.",
+      "Per depressió, amb ventiladors d’extracció i admissió d’aire natural o mecànica. ​ ​ ​"
+     ],
+     "a": 3,
+     "e": "En aparcaments, la ventilació forçada renova l'aire amb ventiladors d'extracció i l'admissió d'aire pot ser natural o mecànica; funciona per depressió, garantint un cabal mínim de sortida i un màxim d'admissió segons el nombre de places. No treballa per sobrepressió (que és propi d'escales protegides) ni per flotació, que correspon a la ventilació natural.",
+     "p": "19"
+    },
+    {
+     "id": "opt2-043",
+     "n": 43,
+     "tema": 7,
+     "q": "Quines àrees d'operacions tenen 3 unitats territorials?",
+     "o": [
+      "REL, REC, REG.",
+      "REMS, REMN, REG.",
+      "REC, REL, RETE.",
+      "RET, REP, RETE."
+     ],
+     "a": 1,
+     "e": "Segons el Decret d'estructura, s'adscriuen 3 unitats territorials a les regions Metropolitana Nord (REMN), Metropolitana Sud (REMS) i Girona (REG). Centre, Tarragona, Lleida, Pirineus i Terres de l'Ebre en tenen 2, per això les combinacions que inclouen REC, REL, RET, REP o RETE són incorrectes.",
+     "p": "8"
+    },
+    {
+     "id": "opt2-044",
+     "n": 44,
+     "tema": 9,
+     "q": "Què estudia la cinemàtica?",
+     "o": [
+      "La calor generada per la fricció entre dos cossos.",
+      "La intensitat lluminosa d'un objecte en moviment.",
+      "La causa física que provoca el moviment d'un cos.",
+      "El moviment d'un cos sense tenir en compte les forces que el provoquen."
+     ],
+     "a": 3,
+     "e": "La cinemàtica estudia el moviment d'un cos sense tenir en compte les causes (forces) que el provoquen; es limita a descriure com es mou (posició, velocitat, acceleració). Estudiar les forces que causen el moviment correspon a la dinàmica, i la calor per fricció o la intensitat lluminosa no hi tenen relació.",
+     "p": "14"
+    },
+    {
+     "id": "opt2-045",
+     "n": 45,
+     "tema": 8,
+     "q": "Quin concepte permet quantificar el poder calorífic en un espai o edifici?",
+     "o": [
+      "La densitat relativa dels vapors generats pel combustible.",
+      "El rang d’inflamabilitat de la mescla amb l’aire.",
+      "La càrrega de foc de l’espai o edifici.",
+      "El punt d’autoignició dels materials presents."
+     ],
+     "a": 2,
+     "e": "El poder calorífic permet quantificar la càrrega de foc d'un espai o edifici, que representa l'energia tèrmica total que es pot alliberar en un incendi en aquell lloc. La densitat dels vapors, el rang d'inflamabilitat o el punt d'autoignició són propietats dels combustibles relacionades amb la ignició, no amb la quantitat d'energia acumulada.",
+     "p": "13"
+    },
+    {
+     "id": "opt2-046",
+     "n": 46,
+     "tema": 7,
+     "q": "El comandament operatiu bàsic quines categories el poden dur a terme?",
+     "o": [
+      "Caporal i sergent.",
+      "Caporal, sergent i oficial.",
+      "Bomber de 1a i caporal.",
+      "Bomber de 1a, caporal i sergent."
+     ],
+     "a": 3,
+     "e": "Segons el Decret de guàrdia (Decret 276/2016), la posició de cap de sortida té nivell de comandament operatiu bàsic i la poden exercir sergents, caporals i bombers de 1a (rang S-C-B1). L'oficial ja no hi entra perquè el sotscap territorial (comandament operatiu intermedi) correspon a sotsinspector, oficial o sergent.",
+     "p": "3"
+    },
+    {
+     "id": "opt2-047",
+     "n": 47,
+     "tema": 15,
+     "q": "Quina funció tenen les jàsseres?",
+     "o": [
+      "Repartir una càrrega puntual directament sobre el terreny.",
+      "Formar divisions interiors no portants.",
+      "Retenir terres en terrenys inclinats.",
+      "Agrupar les càrregues de diverses bigues secundàries."
+     ],
+     "a": 3,
+     "e": "Les jàsseres són les bigues principals: elements de més cantell i capacitat que agrupen les càrregues de diverses bigues secundàries i les transmeten als pilars. Repartir una càrrega puntual al terreny és funció dels fonaments, retenir terres correspon als murs de contenció i les divisions no portants són envans.",
+     "p": "23"
+    },
+    {
+     "id": "opt2-048",
+     "n": 48,
+     "tema": 10,
+     "q": "Què exigeix la conservació dels àtoms en una equació química ajustada?",
+     "o": [
+      "Que hi hagi el mateix nombre d’àtoms de cada element als reactius i als productes.",
+      "Que hi hagi el mateix nombre total de molècules a cada costat de l’equació.",
+      "Que tots els reactius i productes tinguin el mateix coeficient estequiomètric.",
+      "Que la massa molar de cada substància sigui igual abans i després de la reacció. ​ ​ ​"
+     ],
+     "a": 0,
+     "e": "La conservació de la massa en una reacció química suposa la conservació dels àtoms: a l'equació ajustada hi ha d'haver el mateix nombre d'àtoms de cada element als reactius i als productes, i per això es posen coeficients estequiomètrics. El nombre total de molècules pot canviar, els coeficients no han de ser iguals i la massa molar de cada substància és diferent.",
+     "p": "11"
+    },
+    {
+     "id": "opt2-049",
+     "n": 49,
+     "tema": 14,
+     "q": "Quina amplada mínima té un camí terciari?",
+     "o": [
+      "5 m.",
+      "6 m.",
+      "3 m.",
+      "2 m."
+     ],
+     "a": 2,
+     "e": "Segons la classificació de camins de la cartografia operativa, els camins terciaris no permeten el creuament segur de dos vehicles pesats i tenen una amplada mínima de 3 m; s'han de considerar d'un sol sentit. Els primaris tenen un mínim de 6 m i els secundaris entre 3 i 5 m amb sobreamples de més de 5 m. Nota: la plantilla de l'acadèmia marca 5 m, però el temari (Tema 14, pàg. 27) diu clarament 3 m; aquí es dona per bona la del temari.",
+     "p": "27"
+    },
+    {
+     "id": "opt2-050",
+     "n": 50,
+     "tema": 23,
+     "q": "Quin comportament correspon a la classe C?",
+     "o": [
+      "Material combustible amb una contribució limitada al foc.",
+      "Material combustible amb una contribució molt limitada al foc.",
+      "Material combustible amb una contribució mitjana al foc.",
+      "Material combustible amb una contribució alta al foc."
+     ],
+     "a": 0,
+     "e": "En la classificació europea de reacció al foc, la classe C correspon a un material combustible amb contribució limitada al foc. La B és contribució molt limitada, la D mitjana i la E alta; per això cal no confondre «limitada» amb «molt limitada».",
+     "p": "11"
+    },
+    {
+     "id": "opt2-051",
+     "n": 51,
+     "tema": 11,
+     "q": "Si una persona toca un únic element energitzat però es manté aïllada de qualsevol altre potencial, què passa?",
+     "o": [
+      "El cos és travessat pel corrent total del circuit perquè el contacte amb tensió ja completa el recorregut.",
+      "No circula corrent sostingut pel cos perquè no existeix un camí de retorn que tanqui el circuit.",
+      "El cos forma una branca en paral·lel i rep una part del corrent encara que no hi hagi segon punt de contacte.",
+      "El corrent circula fins que el cos adquireix el mateix potencial i després queda limitat per la resistència de la pell."
+     ],
+     "a": 1,
+     "e": "Si toquem només un element energitzat però no tanquem el circuit, el corrent «no té on anar» i no circula pel cos: estem al mateix potencial de l'element però aïllats, com l'ocell al cable o el bomber sobre l'estora aïllant. Que tot el corrent passi pel cos (circuit en sèrie) o una part (circuit en paral·lel) exigeix un segon punt de contacte a un potencial diferent.",
+     "p": "25"
+    },
+    {
+     "id": "opt2-052",
+     "n": 52,
+     "tema": 1,
+     "q": "Quant dura el mandat dels membres del Tribunal Constitucional?",
+     "o": [
+      "Sis anys, amb renovació per meitats cada tres anys.",
+      "Nou anys, amb renovació per terços cada tres anys.",
+      "Nou anys, amb renovació total al final del mandat.",
+      "Dotze anys, amb renovació per terços cada quatre anys."
+     ],
+     "a": 1,
+     "e": "Els 12 membres del Tribunal Constitucional són nomenats pel Rei per un període de 9 anys i es renova un terç cada 3 anys. No són sis ni dotze anys, i la renovació no és per meitats ni total al final del mandat.",
+     "p": "13"
+    },
+    {
+     "id": "opt2-053",
+     "n": 53,
+     "tema": 4,
+     "q": "Quin àmbit s’ha d’incloure en els plans d’igualtat del sector públic segons l’article 15 de la Llei 17/2015?",
+     "o": [
+      "La gestió tributària amb perspectiva territorial.",
+      "La regulació dels serveis mínims en vaga.",
+      "La prevenció de riscos laborals amb perspectiva de gènere.",
+      "La classificació pressupostària dels departaments. ​ ​ ​"
+     ],
+     "a": 2,
+     "e": "L'article 15 de la Llei 17/2015 regula els plans d'igualtat del sector públic i, entre els àmbits d'actuació que han d'incloure, hi ha la prevenció de riscos laborals amb perspectiva de gènere, a més de l'accés, la promoció, les condicions laborals, la conciliació o l'assetjament. La gestió tributària, els serveis mínims de vaga o la classificació pressupostària no hi figuren.",
+     "p": "30"
+    },
+    {
+     "id": "opt2-054",
+     "n": 54,
+     "tema": 12,
+     "q": "Quina sensibilitat diferencial és obligatòria habitualment en habitatges?",
+     "o": [
+      "10 A.",
+      "30 mA.",
+      "100 A.",
+      "300 V."
+     ],
+     "a": 1,
+     "e": "La sensibilitat d'un diferencial indica la diferència de corrent a partir de la qual desconnecta; la de 30 mA és obligatòria als habitatges perquè és el nivell de protecció per a persones. Els de 100 o 300 mA s'usen en indústria i enllumenat públic; 10 A o 100 A són valors d'intensitat de magnetotèrmics i 300 V és una tensió.",
+     "p": "23"
+    },
+    {
+     "id": "opt2-055",
+     "n": 55,
+     "tema": 27,
+     "q": "Quina funció tenen els espectròmetres portàtils Raman o FTIR?",
+     "o": [
+      "Identificar compostos químics mitjançant l’anàlisi de l’espectre.",
+      "Mesurar el pH mitjançant un canvi de color.",
+      "Determinar gasos concrets amb sensors catalítics o electroquímics.",
+      "Estimar concentracions amb tubs colorimètrics."
+     ],
+     "a": 0,
+     "e": "Els espectròmetres portàtils Raman o FTIR identifiquen compostos químics per anàlisi de l'espectre. Els detectors amb sensors catalítics o electroquímics mesuren gasos concrets (inflamables, O₂, CO, H₂S) i els tubs colorimètrics canvien de color davant d'alguns productes o en donen la concentració en ppm.",
+     "p": "15"
+    },
+    {
+     "id": "opt2-056",
+     "n": 56,
+     "tema": 23,
+     "q": "Quina longitud màxima pot tenir el recorregut des de l’escala protegida fins a una sortida de l’edifici?",
+     "o": [
+      "10 metres.",
+      "20 metres.",
+      "15 metres.",
+      "25 metres."
+     ],
+     "a": 2,
+     "e": "En una escala protegida, el recorregut des de la seva sortida fins a una sortida de l'edifici no ha de superar els 15 metres, excepte quan es faci per un sector de risc mínim, on s'aplica el límit d'aquest sector. Els valors de 10, 20 o 25 m no són els que fixa el temari per a aquest tram.",
+     "p": "10"
+    },
+    {
+     "id": "opt2-057",
+     "n": 57,
+     "tema": 10,
+     "q": "Com varia la pressió de vapor d’un líquid quan augmenta la temperatura?",
+     "o": [
+      "Disminueix de manera progressiva.",
+      "Es manté constant per a cada líquid.",
+      "S’iguala immediatament a la pressió atmosfèrica.",
+      "Augmenta."
+     ],
+     "a": 3,
+     "e": "Cada substància té la seva pròpia pressió de vapor, que augmenta amb la temperatura: com més calent és el líquid, més fàcilment s'evapora. No disminueix ni es manté constant, i només s'iguala a la pressió externa quan s'arriba al punt d'ebullició, no de manera immediata.",
+     "p": "17"
+    },
+    {
+     "id": "opt2-058",
+     "n": 58,
+     "tema": 28,
+     "q": "Quina estructura es troba en una posició més caudal?",
+     "o": [
+      "L’espatlla respecte de l’abdomen.",
+      "El tòrax respecte de la pelvis.",
+      "El genoll respecte del tòrax.",
+      "El cap respecte del coll."
+     ],
+     "a": 2,
+     "e": "En la terminologia anatòmica, caudal vol dir en direcció al còccix i cranial en direcció al cap. El genoll és més caudal que el tòrax; en canvi, l'espatlla és més cranial que l'abdomen, el tòrax més cranial que la pelvis i el cap més cranial que el coll.",
+     "p": "10"
+    },
+    {
+     "id": "opt2-059",
+     "n": 59,
+     "tema": 19,
+     "q": "Què descriu l’angle de sortida posterior d’un vehicle d’intervenció?",
+     "o": [
+      "La capacitat de superar una cresta sense tocar la zona central.",
+      "La capacitat de girar sense bloquejar el diferencial posterior.",
+      "La capacitat de baixar un pendent o superar un esglaó sense tocar la part posterior.",
+      "La capacitat d’afrontar una pujada sense tocar la part frontal. ​ ​ ​"
+     ],
+     "a": 2,
+     "e": "L'angle de sortida (posterior) indica la facilitat amb què el vehicle pot baixar d'un pendent o superar un obstacle sense tocar la part posterior (para-xocs, dipòsit). Afrontar una pujada sense tocar el davant és l'angle d'atac i superar una cresta sense tocar el centre és l'angle ventral.",
+     "p": "19"
+    },
+    {
+     "id": "opt2-060",
+     "n": 60,
+     "tema": 27,
+     "q": "Quina és la principal dificultat del risc biològic?",
+     "o": [
+      "La identificació de la font, perquè sovint no hi ha cap etiqueta.",
+      "La delimitació del flux, perquè pot variar segons l’entorn.",
+      "L’elecció de la descontaminació, perquè depèn del contaminant.",
+      "La detecció, perquè no és habitual disposar d’aparells de mesura."
+     ],
+     "a": 3,
+     "e": "El risc biològic pot estar present en gairebé tots els escenaris i la seva principal dificultat és la detecció, perquè no és habitual disposar d'aparells de mesura. La identificació de la font, la delimitació o l'elecció de la descontaminació també són reptes, però el temari destaca la detecció com a dificultat principal.",
+     "p": "7"
+    },
+    {
+     "id": "opt2-061",
+     "n": 61,
+     "tema": 23,
+     "q": "Què representa el criteri I de resistència al foc?",
+     "o": [
+      "La capacitat de mantenir la funció portant de l’estructura.",
+      "La capacitat d’impedir el pas de la calor a través d’un element de separació.",
+      "La capacitat d’impedir el pas de flames i gasos calents.",
+      "La capacitat de limitar l’emissió de fum i partícules."
+     ],
+     "a": 1,
+     "e": "El criteri I (aïllament tèrmic) és la capacitat d'un element constructiu de separació per impedir el pas de la calor durant un temps en minuts. La capacitat portant és el criteri R i impedir el pas de flames i gasos calents és la integritat E; l'emissió de fums no és el criteri I.",
+     "p": "12"
+    },
+    {
+     "id": "opt2-062",
+     "n": 62,
+     "tema": 11,
+     "q": "Què és la potència elèctrica?",
+     "o": [
+      "La quantitat total de treball elèctric realitzat durant un període de temps determinat.",
+      "La velocitat a la qual es realitza un treball elèctric o la quantitat d’energia que consumeix o genera un aparell per unitat de temps.",
+      "La força que impulsa els electrons a moure’s a través d’un conductor.",
+      "La quantitat d’electrons que passen per un punt d’un circuit en un temps determinat."
+     ],
+     "a": 1,
+     "e": "La potència elèctrica és la velocitat a la qual es realitza un treball elèctric, o l'energia que consumeix o genera un aparell per unitat de temps (P = V · I). El treball total en un període és energia, la força que impulsa els electrons és la tensió i la quantitat d'electrons per unitat de temps és la intensitat.",
+     "p": "8"
+    },
+    {
+     "id": "opt2-063",
+     "n": 63,
+     "tema": 7,
+     "q": "De quina divisió depèn l’Àrea del Grup d’Actuació Forestal?",
+     "o": [
+      "De la Divisió d’Emergències Climàtiques i Grups Operatius Especials.",
+      "De la Divisió d’Operacions.",
+      "De la Divisió de Coordinació d’Emergències.",
+      "De la Divisió de Planificació i Gestió."
+     ],
+     "a": 0,
+     "e": "Segons el Decret d'estructura del Departament d'Interior, l'Àrea del Grup d'Actuació Forestal depèn de la Divisió d'Emergències Climàtiques i Grups Operatius Especials (DECGOE), juntament amb les àrees de mitjans aeris i de gestió dels GOE. La Divisió d'Operacions, la de Coordinació d'Emergències i la de Planificació i Gestió tenen altres àrees adscrites.",
+     "p": "7"
+    },
+    {
+     "id": "opt2-064",
+     "n": 64,
+     "tema": 12,
+     "q": "Segons quins criteris es poden classificar les instal·lacions aïllades?",
+     "o": [
+      "Segons la connexió a xarxa i el nombre de punts de consum.",
+      "Segons la tensió de treball i el tipus de corrent.",
+      "Segons la font de generació i la presència o no d’acumulació.",
+      "Segons el nombre de panells i el tipus d’inversor."
+     ],
+     "a": 2,
+     "e": "Les instal·lacions aïllades funcionen de manera autònoma, sense connexió a la xarxa, i es classifiquen segons la seva font de generació i si inclouen o no un sistema d'acumulació d'energia (per exemple, fotovoltaiques amb acumulació). La connexió a xarxa no és un criteri perquè per definició no n'hi ha, i el nombre de panells o el tipus d'inversor no són els criteris del temari.",
+     "p": "7"
+    },
+    {
+     "id": "opt2-065",
+     "n": 65,
+     "tema": 11,
+     "q": "Què significa que un material sigui dielèctric?",
+     "o": [
+      "Que condueix el corrent en ambdós sentits.",
+      "Que és apte tant per a corrent continu com altern.",
+      "Que actua com a aïllant en condicions normals.",
+      "Que augmenta la conductivitat quan és més estret. ​ ​ ​"
+     ],
+     "a": 2,
+     "e": "Un material dielèctric és un aïllant: impedeix el pas del corrent en condicions normals, tot i que si s'arriba a la seva tensió de ruptura pot comportar-se com a conductor. Exemples són el plàstic, la goma, el vidre o la fusta seca. No té a veure amb conduir en els dos sentits ni amb servir per a corrent continu i altern.",
+     "p": "6"
+    },
+    {
+     "id": "opt2-066",
+     "n": 66,
+     "tema": 12,
+     "q": "Quina tensió és habitual en bateries d'instal·lacions domèstiques d’autoconsum?",
+     "o": [
+      "48 V DC.",
+      "230 V AC.",
+      "800 V DC.",
+      "400 V AC."
+     ],
+     "a": 0,
+     "e": "En l'autoconsum amb acumulació, les bateries domèstiques solen ser de 48 V DC, mentre que en indústries hi pot haver bateries d'alta tensió de fins a 800 V DC. Els 230 V i 400 V AC són tensions de la xarxa de distribució en corrent altern, no de les bateries.",
+     "p": "8"
+    },
+    {
+     "id": "opt2-067",
+     "n": 67,
+     "tema": 28,
+     "q": "Durant quant temps s’han de comprovar les constants vitals en una hipotèrmia severa?",
+     "o": [
+      "Durant 10 segons.",
+      "Durant 2 minuts.",
+      "Durant 1 minut.",
+      "Durant 20 segons."
+     ],
+     "a": 2,
+     "e": "En la RCP en hipotèrmia severa cal comprovar les constants vitals durant 1 minut, perquè el pols i la respiració poden ser molt lents i difícils de detectar. Els 10 segons són el temps de comprovació habitual en la RCP estàndard, i ni 20 segons ni 2 minuts són els que indica el temari.",
+     "p": "25"
+    },
+    {
+     "id": "opt2-068",
+     "n": 68,
+     "tema": 19,
+     "q": "Com actua la barra estabilitzadora en una corba?",
+     "o": [
+      "Reparteix la força entre les dues rodes i redueix la inclinació.",
+      "Bloqueja les dues suspensions i impedeix qualsevol moviment vertical.",
+      "Concentra la força a la roda exterior i augmenta la inclinació.",
+      "Transmet el parell motor entre els eixos i redueix la velocitat."
+     ],
+     "a": 0,
+     "e": "Quan el vehicle entra en una corba el pes tendeix a desplaçar-se cap a un costat; la barra estabilitzadora reparteix aquesta força entre les dues rodes i redueix la inclinació (balanceig). No bloqueja les suspensions ni concentra la força a la roda exterior, i transmetre el parell entre eixos és funció de la caixa de transferència.",
+     "p": "17"
+    },
+    {
+     "id": "opt2-069",
+     "n": 69,
+     "tema": 13,
+     "q": "Per a què s’utilitzen principalment les mànegues de 70 mm?",
+     "o": [
+      "Per a l’atac interior amb cabals baixos.",
+      "Per a l’aspiració amb depressió.",
+      "Per a la dosificació d’escumogen.",
+      "Per alimentar cisternes i monitors."
+     ],
+     "a": 3,
+     "e": "Les mànegues de 70 mm són les més utilitzades per alimentar cisternes i monitors; pel seu pes i poca maniobrabilitat són poc adequades per a línies d'atac amb llança. L'atac amb cabals baixos es fa amb mànegues més lleugeres (25 o 45 mm), i l'aspiració o la dosificació d'escumogen no són el seu ús principal.",
+     "p": "41"
+    },
+    {
+     "id": "opt2-070",
+     "n": 70,
+     "tema": 13,
+     "q": "Quina fórmula expressa l’empenta hidrostàtica?",
+     "o": [
+      "E = ρ · g · V.",
+      "P = ρ · g · h.",
+      "Q = S · v.",
+      "F = P / S. ​ ​ ​"
+     ],
+     "a": 0,
+     "e": "L'empenta hidrostàtica (principi d'Arquimedes) s'expressa com E = ρ · g · V, on V és el volum de líquid desplaçat. P = ρ · g · h és la pressió hidrostàtica, Q = S · v és l'equació del cabal i F = P / S no és cap relació correcta (la pressió és P = F / S).",
+     "p": "11"
+    },
+    {
+     "id": "opt2-071",
+     "n": 71,
+     "tema": 10,
+     "q": "Què és la sublimació?",
+     "o": [
+      "El pas de gas a sòlid sense passar per l’estat líquid.",
+      "El pas de sòlid a líquid per absorció d’energia.",
+      "El pas de líquid a gas a la temperatura d’ebullició.",
+      "El pas de sòlid a gas sense passar per l’estat líquid."
+     ],
+     "a": 3,
+     "e": "La sublimació és el pas directe de sòlid a gas sense passar per l'estat líquid. El pas de gas a sòlid és la sublimació inversa (o deposició), el pas de sòlid a líquid és la fusió i el de líquid a gas a la temperatura d'ebullició és l'ebullició.",
+     "p": "16",
+     "res": 1
+    },
+    {
+     "id": "opt2-072",
+     "n": 72,
+     "tema": 4,
+     "q": "Segons l’article 1 de la Llei 17/2015, què han de fer les polítiques públiques davant els obstacles imposats per raó de sexe?",
+     "o": [
+      "Classificar-los.",
+      "Compensar-los econòmicament.",
+      "Traslladar-los a la negociació col·lectiva.",
+      "Remoure’ls."
+     ],
+     "a": 3,
+     "e": "Entre les finalitats de la Llei 17/2015 (article 1) hi ha garantir que les polítiques públiques remoguin els obstacles imposats per raó de sexe, contribueixin a erradicar estereotips i assegurin l'autonomia de les dones. La llei no parla de classificar-los, compensar-los econòmicament ni traslladar-los a la negociació col·lectiva.",
+     "p": "27",
+     "res": 1
+    },
+    {
+     "id": "opt2-073",
+     "n": 73,
+     "tema": 10,
+     "q": "Què indica q < 0?",
+     "o": [
+      "Que el sistema cedeix calor a l’entorn.",
+      "Que l’energia interna del sistema augmenta.",
+      "Que l’entorn està comprimint el sistema.",
+      "Que el sistema absorbeix calor de l’entorn."
+     ],
+     "a": 0,
+     "e": "Segons el conveni de signes de la termodinàmica, q < 0 vol dir que el sistema cedeix calor a l'entorn (procés exotèrmic). Si el sistema absorbeix calor, q > 0; la compressió per part de l'entorn es relaciona amb el treball (w), no amb la calor.",
+     "p": "21",
+     "res": 1
+    },
+    {
+     "id": "opt2-074",
+     "n": 74,
+     "tema": 3,
+     "q": "Qui ha de garantir que l’empresa disposi d’una modalitat preventiva adequada si parlem de riscos laborals?",
+     "o": [
+      "L’empresari, com a responsable de l’organització preventiva.",
+      "El comitè de seguretat i salut, com a òrgan consultiu.",
+      "La Inspecció de Treball, com a autoritat de control.",
+      "Els delegats de prevenció, com a representants laborals."
+     ],
+     "a": 0,
+     "e": "Segons la Llei de prevenció de riscos laborals, és l'empresari qui ha d'organitzar la prevenció escollint una modalitat: designar treballadors, constituir un servei de prevenció propi o concertar-lo amb una entitat aliena. El comitè de seguretat i salut i els delegats de prevenció són òrgans de consulta i participació, i la Inspecció de Treball només en controla el compliment.",
+     "p": "10",
+     "res": 1
+    },
+    {
+     "id": "opt2-075",
+     "n": 75,
+     "tema": 6,
+     "q": "Quin tràmit precedeix l’aprovació del PROCICAT pel Govern?",
+     "o": [
+      "L’homologació prèvia de tots els plans municipals integrats.",
+      "L’informe previ de la Comissió de Protecció Civil de Catalunya.",
+      "L’autorització del Centre de Coordinació Operativa de Catalunya.",
+      "L’audiència prèvia dels alcaldes de tots els municipis de Catalunya. ​ ​ ​"
+     ],
+     "a": 1,
+     "e": "Segons la Llei de protecció civil de Catalunya, el PROCICAT l'aprova el Govern a proposta del conseller d'Interior, amb l'informe previ de la Comissió de Protecció Civil de Catalunya. L'homologació de plans municipals, l'autorització del CECAT o l'audiència dels alcaldes no són tràmits previs d'aquesta aprovació.",
+     "p": "11",
+     "res": 1
+    },
+    {
+     "id": "opt2-076",
+     "n": 76,
+     "tema": 15,
+     "q": "Què poden indicar les esquerdes en una pantalla estructural?",
+     "o": [
+      "Problemes de tracció o de flexió.",
+      "Una pèrdua de capacitat del ferro intern d’un forjat.",
+      "Una degradació per humitat de les biguetes encastades.",
+      "Una dilatació de les bigues metàl·liques d’un sostre."
+     ],
+     "a": 0,
+     "e": "Les pantalles estructurals són murs esvelts de formigó armat que donen rigidesa i resisteixen esforços horitzontals; les esquerdes que hi apareixen poden indicar problemes de tracció o de flexió. Les altres opcions es refereixen a forjats, biguetes o bigues metàl·liques, que són elements diferents de la pantalla.",
+     "p": "20",
+     "res": 1
+    },
+    {
+     "id": "opt2-077",
+     "n": 77,
+     "tema": 27,
+     "q": "Qui té responsabilitats en un accident de transport, a més dels bombers?",
+     "o": [
+      "El destinatari i l’ajuntament.",
+      "L’expedidor i el transportista.",
+      "El fabricant i el servei sanitari.",
+      "L’operador logístic i la policia local."
+     ],
+     "a": 1,
+     "e": "En els accidents de transport de mercaderies perilloses amb afectació de la càrrega, els bombers intervenen al lloc, però també hi tenen responsabilitats l'expedidor i el transportista, segons la normativa de referència (ADR). El destinatari, el fabricant, l'operador logístic o la policia local no són els que assenyala el temari.",
+     "p": "10",
+     "res": 1
+    }
+   ]
+  },
+  {
    "nom": "Binomi Model B",
    "font": "Binomi Oposicions · Simulacre 81/26",
    "preguntes": [
