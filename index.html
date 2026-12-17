@@ -119,6 +119,13 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .steps i.f{background:var(--ok);border-color:var(--ok)}
 .empty{text-align:center;padding:30px 10px;color:var(--mute)}
 .legend{font-size:14px;color:var(--mute);margin:8px 0 0;padding-inline-start:18px}
+.prev{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.prev>div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;padding:8px 2px;border-radius:10px;border:1.5px solid transparent}
+.prev>div.avui{border-color:var(--line);background:color-mix(in srgb,var(--red) 6%,transparent)}
+.prev b{font-family:"Barlow Condensed",sans-serif;font-size:22px;line-height:1;color:var(--redd)}.prev b.z{color:var(--mute);font-weight:500}
+.prev i{display:block;width:60%;max-width:34px;border-radius:5px 5px 2px 2px;background:var(--red)}
+.prev span{font-size:13px;color:var(--mute)}.prev .avui span{color:var(--ink);font-weight:600}
+.prevtot{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:14px}.prevtot b{color:var(--ink);font-size:18px}
 .pchip{display:inline-flex;align-items:stretch;border:1.5px solid var(--line);border-radius:999px;background:var(--card);overflow:hidden;min-height:44px}
 .pchip.on{border-color:var(--red);background:light-dark(#fdecee,#3a1a1f)}
 .pchip{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:box-shadow .15s,transform .15s}
@@ -692,11 +699,20 @@ function viewErrors(){
     ${["tots",...temesErr].map(t=>`<button class="pill" data-et="${t}" aria-pressed="${errTema===t}" style="${errTema===t?"background:var(--red);color:#fff;border-color:var(--red)":""}">${t==="tots"?"Tots els temes":"Tema "+tLab(t)} · ${dueT(t)}</button>`).join("")}
     </div><p class="hint">El número indica les preguntes que et toquen avui.</p></div>`:"";
   const when=e=>{if(e.due<=Date.now())return "Pendent ara";const d=Math.round((e.due-today0())/DAY);return d===1?"Toca demà":`Toca d'aquí a ${d} dies`};
+  /* Previsió: quantes preguntes toquen avui (incloses les endarrerides) i cadascun dels 4 dies següents */
+  const DN=["Dg","Dl","Dt","Dc","Dj","Dv","Ds"],t0=today0();
+  const prevN=[0,1,2,3,4].map(d=>allEnt.filter(([,e])=>d===0?e.due<t0+DAY:e.due>=t0+d*DAY&&e.due<t0+(d+1)*DAY).length);
+  const prevMax=Math.max(1,...prevN);
+  const prev=allEnt.length?`<div class="card sec"><h2>Pròxims 4 dies</h2><p class="hint" style="margin:4px 0 0">Repassos programats per dia (tots els temes)</p>
+    <div class="prev">${prevN.map((n,d)=>{const dt=new Date(t0+d*DAY+12*3600e3);const lab=d===0?"Avui":d===1?"Demà":DN[dt.getDay()]+" "+dt.getDate();
+      return `<div class="${d===0?"avui":""}"><b class="${n?"":"z"}">${n}</b><i style="height:${n?Math.max(6,Math.round(64*n/prevMax)):0}px"></i><span>${lab}</span></div>`}).join("")}</div>
+    <p class="prevtot">Total programats: <b>${prevN.reduce((a,b)=>a+b,0)}</b></p></div>`:"";
   app.innerHTML=`
   <div class="card sec"><h2 style="font-size:26px">Errors per repassar</h2>
     <p style="margin:8px 0 0">${due.length?`Avui et toquen <b>${due.length}</b> preguntes${errTema==="tots"?"":" del tema "+tLab(errTema)}.`:ent.length?"Avui no et toca cap pregunta. Torna demà!":"No tens cap error guardat."}</p>
     <ul class="legend"><li>Fallada → la pots repassar ara</li><li>Encertada → torna a sortir demà</li><li>Encertada demà → torna al cap de 4 dies</li><li>Encertada al cap de 4 dies → surt d'aquí. Si falles en qualsevol pas, torna a començar.</li></ul>
   </div>
+  ${prev}
   ${filt}
   <div class="card">${ent.length?ent.map(([id,e])=>{const q=byId[id];return `<div class="err"><div class="steps" title="Pas ${e.lvl} de 3">${[0,1,2].map(k=>`<i class="${k<e.lvl?"f":""}"></i>`).join("")}</div>
     <div><div class="tags">${tagHtml(q)}<span class="tag">${when(e)}</span></div><p style="margin:0">${esc(q.q)}</p></div></div>`}).join(""):`<div class="empty">Quan fallis o deixis en blanc una pregunta, apareixerà aquí.</div>`}</div>`;
