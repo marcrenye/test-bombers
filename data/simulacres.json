@@ -4678,6 +4678,1174 @@
      "res": 1
     }
    ]
+  },
+  {
+   "nom": "Propi 1",
+   "font": "Propi · elaborat amb l'estil dels exàmens oficials 81/21–81/25",
+   "preguntes": [
+    {
+     "id": "prp1-001",
+     "n": 1,
+     "tema": 1,
+     "q": "Es planteja una reforma de la Constitució espanyola. Segons el temari, quina d'aquestes modificacions es podria tramitar pel procediment de reforma ordinari (aprovació per 3/5 de cada cambra)?",
+     "o": [
+      "La d'un dret de la secció 1a del capítol II del títol I, com el dret de vaga",
+      "La d'un article del títol preliminar, com el dels valors superiors",
+      "La d'un principi rector de la política social i econòmica (capítol III del títol I)",
+      "La d'un article del títol II, com el de la successió a la Corona"
+     ],
+     "a": 2,
+     "e": "La reforma ordinària afecta tot el que no sigui el títol preliminar, la secció 1a del capítol II del títol I (drets fonamentals, art. 15-29) i el títol II. Els principis rectors del capítol III del títol I hi queden fora, per tant segueixen el procediment ordinari. El dret de vaga (art. 28), els valors superiors (títol preliminar) i la Corona exigeixen la reforma extraordinària (2/3, dissolució, ratificació i referèndum).",
+     "p": "13"
+    },
+    {
+     "id": "prp1-002",
+     "n": 2,
+     "tema": 1,
+     "q": "Segons la taula d'institucions del temari, quina d'aquestes afirmacions sobre la Sindicatura de Comptes de Catalunya és INCORRECTA?",
+     "o": [
+      "Depèn orgànicament del Parlament i actua amb plena autonomia.",
+      "Els seus 7 síndics són elegits pel Parlament per majoria absoluta.",
+      "El Síndic Major és elegit entre els síndics per un període de 3 anys.",
+      "Els síndics tenen un mandat de 6 anys, renovable una sola vegada."
+     ],
+     "a": 1,
+     "e": "Els 7 síndics, amb 15 anys d'experiència, són elegits pel Parlament per 3/5, no per majoria absoluta. La resta és correcta: depèn orgànicament del Parlament amb plena autonomia, el Síndic Major s'elegeix entre ells per 3 anys i el mandat és de 6 anys renovable un cop.",
+     "p": "31"
+    },
+    {
+     "id": "prp1-003",
+     "n": 3,
+     "tema": 2,
+     "q": "Un funcionari del grup A té una retribució de 40.000 € anuals per l'activitat principal en jornada ordinària i se li autoritza una activitat compatible. Si no hi ha cap acord exprés del Consell Executiu i no s'arriba al límit retributiu del càrrec de director general, la remuneració total màxima que pot percebre és de:",
+     "o": [
+      "52.000 €",
+      "54.000 €",
+      "56.000 €",
+      "60.000 €"
+     ],
+     "a": 0,
+     "e": "Segons l'article 5 de la Llei 21/1987, la remuneració total no pot superar la de l'activitat principal incrementada en un 30% per al grup A: 40.000 × 1,30 = 52.000 €. Els percentatges del 35%, 40% i 50% corresponen als grups B, C i E, que donarien 54.000, 56.000 i 60.000 €.",
+     "p": "23"
+    },
+    {
+     "id": "prp1-004",
+     "n": 4,
+     "tema": 3,
+     "q": "Una empresa té 480 treballadors amb contracte indefinit. A més, durant l'any anterior a la designació hi han treballat persones amb contractes d'un termini de fins a un any que sumen 4.400 dies treballats. Segons l'article 35 de la Llei 31/1995, quants delegats de prevenció li corresponen?",
+     "o": [
+      "3 delegats de prevenció",
+      "5 delegats de prevenció",
+      "2 delegats de prevenció",
+      "4 delegats de prevenció"
+     ],
+     "a": 3,
+     "e": "Els contractats per un termini de fins a un any es computen a raó d'un treballador per cada 200 dies treballats o fracció: 4.400 / 200 = 22. La plantilla computable és 480 + 22 = 502, dins la franja de 501 a 1.000, que correspon a 4 delegats. Qui no compta els temporals es queda a la franja de 101 a 500 (3 delegats).",
+     "p": "13"
+    },
+    {
+     "id": "prp1-005",
+     "n": 5,
+     "tema": 4,
+     "q": "Una bombera rep de manera reiterada comentaris i bromes de caràcter sexual de dos companys de la seva mateixa categoria i torn, i presenta per escrit una sol·licitud d'intervenció. Segons el Protocol que recull el temari, quin tipus d'assetjament és i qui actua primer davant la sol·licitud?",
+     "o": [
+      "Vertical ascendent; la secretaria general del departament inicia la investigació.",
+      "Horitzontal; la secretaria general del departament rep i instrueix la sol·licitud.",
+      "Horitzontal; la Direcció General de Funció Pública inicia un procés confidencial de constatació d'indicis.",
+      "Vertical descendent; la Direcció General de Funció Pública inicia un procés confidencial de constatació d'indicis."
+     ],
+     "a": 2,
+     "e": "L'assetjament exercit per una o diverses persones sobre una altra de la mateixa categoria o grup de treball és horitzontal. Davant la sol·licitud d'intervenció, la Direcció General de Funció Pública inicia un procés confidencial i ràpid de constatació d'indicis. La persona titular de la secretaria general intervé a la fase de resolució, i el vertical descendent o ascendent requereix diferència jeràrquica.",
+     "p": "12, 17"
+    },
+    {
+     "id": "prp1-006",
+     "n": 6,
+     "tema": 5,
+     "q": "Una entitat financera revisa la documentació que fa servir a Catalunya. Segons l'article 15 de la Llei 1/1998, quin d'aquests documents ha d'estar redactat, com a mínim, en català?",
+     "o": [
+      "Els títols valor que l'entitat emet i posa en circulació",
+      "Els xecs, pagarés i talonaris que ofereix als clients",
+      "El conveni col·lectiu de la seva plantilla",
+      "Els documents privats que signa amb altres empreses"
+     ],
+     "a": 1,
+     "e": "L'article 15 estableix que els xecs, pagarés, talonaris i altres documents oferts per entitats financeres als clients han d'estar redactats, com a mínim, en català. Els títols valor són vàlids en qualsevol de les dues llengües oficials; els convenis col·lectius es redacten en la llengua que acordin les parts (art. 16), i els documents privats entre diverses parts, en la llengua oficial que acordin.",
+     "p": "5"
+    },
+    {
+     "id": "prp1-007",
+     "n": 7,
+     "tema": 6,
+     "q": "Un municipi de 35.000 habitants no té servei propi de prevenció i extinció d'incendis i ha arribat a un acord amb la Generalitat perquè sigui aquesta qui li presti. Segons el temari de la Llei 5/1994:",
+     "o": [
+      "Com que el servei li és obligatori, el municipi ha de fer una aportació econòmica.",
+      "Com que el servei li és voluntari, la Generalitat el presta sense cap aportació municipal.",
+      "La Generalitat el presta subsidiàriament i el finançament l'assumeix la diputació.",
+      "L'acord no és possible, perquè els municipis de més de 20.000 habitants l'han de prestar directament."
+     ],
+     "a": 0,
+     "e": "Per a municipis de més de 20.000 habitants és obligatori tenir SPEIS; si s'acorda amb la Generalitat que doni ella el servei, el municipi fa una aportació econòmica. El servei només és voluntari per als municipis de 20.000 habitants o menys, i quan el municipi no el presta, la Generalitat el presta subsidiàriament i ella mateixa en determina la quantia de finançament.",
+     "p": "120"
+    },
+    {
+     "id": "prp1-008",
+     "n": 8,
+     "tema": 6,
+     "q": "En un municipi de 14.500 habitants s'ha incoat un expedient per una infracció en matèria de protecció civil. Segons el quadre de potestat sancionadora de la Llei 4/1997 que recull el temari, l'alcalde pot imposar sancions:",
+     "o": [
+      "Fins a 6.010 €",
+      "Fins a 60.101 €",
+      "Fins a 150.253 €",
+      "Fins a 12.020 €"
+     ],
+     "a": 3,
+     "e": "L'alcalde pot sancionar fins a 12.020 € en municipis de menys de 20.000 habitants i fins a 60.101 € en els de més de 20.000. 150.253 € és el límit del conseller/a d'Interior (i el màxim de les infraccions greus), i 6.010 € és el màxim de les infraccions lleus.",
+     "p": "131"
+    },
+    {
+     "id": "prp1-009",
+     "n": 9,
+     "tema": 7,
+     "q": "En un incendi industrial, el cap de coordinació territorial determina que la intervenció requereix el nivell 3 de comandament del SISCOM. Quina posició de guàrdia correspon a aquest nivell i quines característiques té segons el quadre de l'àmbit operatiu?",
+     "o": [
+      "Sotscap territorial: comandament operatiu intermedi, torn SI-O-S i modalitat DI.",
+      "Cap territorial: alt comandament operatiu, torn I-SI i modalitat DLMI-DI.",
+      "Cap territorial: comandament operatiu intermedi, torn SI-O-S i modalitat DI.",
+      "Cap operatiu: màxim comandament operatiu, torn I i modalitat DLMI-DI."
+     ],
+     "a": 1,
+     "e": "Els nivells del SISCOM són 1 cap de sortida, 2 sotscap territorial, 3 cap territorial, 4 cap operatiu i 5 SGO. El cap territorial és alt comandament operatiu, amb torn rotatori I-SI i modalitat DLMI-DI. Comandament operatiu intermedi, torn SI-O-S i DI són les dades del sotscap territorial (nivell 2), i el cap operatiu correspon al nivell 4.",
+     "p": "131, 135"
+    },
+    {
+     "id": "prp1-010",
+     "n": 10,
+     "tema": 7,
+     "q": "Segons el Decret 12/2023, quin òrgan coordina i supervisa la logística integral de la Direcció General i controla els centres logístics i la relació amb els proveïdors?",
+     "o": [
+      "La Unitat de Suport Operatiu",
+      "La Divisió de Coordinació d'Emergències",
+      "L'Àrea de Logística",
+      "L'Àrea d'Equipaments Operatius"
+     ],
+     "a": 2,
+     "e": "L'Àrea de Logística (art. 40 bis) coordina i supervisa la logística integral de la Direcció General, gestiona l'emmagatzematge i la reposició d'equips, material i vestuari i controla els centres logístics i la relació amb proveïdors. La Unitat de Suport Operatiu dona suport logístic al comandament i desplega centres de comandament avançat; la Divisió de Coordinació d'Emergències organitza la logística operativa i la mobilització de recursos; l'Àrea d'Equipaments Operatius (SGT) fixa especificacions d'equipaments.",
+     "p": "138-139"
+    },
+    {
+     "id": "prp1-011",
+     "n": 11,
+     "tema": 8,
+     "q": "En un taller hospitalari s'ha produït una fuita d'oxigen medicinal i la concentració d'oxigen a l'ambient arriba al 24%. Segons el manual, quin efecte té aquesta concentració sobre una eventual combustió?",
+     "o": [
+      "La velocitat de combustió es duplica respecte a l'aire normal, i amb un 40% d'oxigen es multiplicaria per 4.",
+      "La velocitat de combustió es multiplica per 4 respecte a l'aire normal, i amb un 40% d'oxigen es multiplicaria per 8.",
+      "La velocitat de combustió augmenta un 24% respecte a l'aire normal, i amb un 40% d'oxigen es duplicaria.",
+      "La velocitat de combustió es duplica, però el rang d'inflamabilitat es redueix perquè disminueix el LSI."
+     ],
+     "a": 0,
+     "e": "Amb un 24% d'oxigen la velocitat de combustió es duplica respecte a l'aire normal i amb un 40% es multiplica per 4. A més, l'excés d'oxigen amplia el rang d'inflamabilitat, augmentant sobretot el LSI, no reduint-lo. Les altres xifres no són les del manual.",
+     "p": "16"
+    },
+    {
+     "id": "prp1-012",
+     "n": 12,
+     "tema": 8,
+     "q": "Un dipòsit obert d'aiguarràs, amb un punt d'inflamació de 35 °C i un punt d'autoinflamació de 253 °C, es troba a 36 °C. Si s'hi apropa una flama oberta, què és el més probable segons les definicions del manual?",
+     "o": [
+      "No s'encendrà, perquè el líquid no ha arribat a la seva temperatura d'autoinflamació.",
+      "Els vapors es poden inflamar momentàniament, però és possible que la flama no es mantingui perquè el punt de combustió és uns graus superior.",
+      "S'encendrà i mantindrà la flama de manera continuada, perquè el punt de combustió és sempre inferior al d'inflamació.",
+      "S'encendrà espontàniament fins i tot sense la flama, perquè ja ha superat el punt d'inflamació."
+     ],
+     "a": 1,
+     "e": "Al punt d'inflamació el combustible emet prou vapors per encendre's momentàniament amb una font d'ignició externa, però la flama no es manté. Per mantenir-la cal arribar al punt de combustió, que sempre és lleugerament superior (uns pocs graus). L'autoinflamació, sense font externa, només passaria a uns 253 °C.",
+     "p": "10-11"
+    },
+    {
+     "id": "prp1-013",
+     "n": 13,
+     "tema": 8,
+     "q": "Segons la classificació de les fonts d'ignició del manual, quina de les associacions següents és INCORRECTA?",
+     "o": [
+      "Guspires d'una desbrossadora en impactar contra una pedra: font mecànica.",
+      "Radiació solar concentrada per efecte lupa: font tèrmica.",
+      "Descàrrega d'electricitat estàtica: font mecànica.",
+      "Encenalls de fusta mal emmagatzemats que s'escalfen per oxidació: font química."
+     ],
+     "a": 2,
+     "e": "Les descàrregues d'electricitat estàtica, com els arcs voltaics i les guspires elèctriques, són fonts elèctriques. Les guspires per impacte són mecàniques, l'efecte lupa és un fenomen natural dins les fonts tèrmiques i la combustió espontània d'encenalls és una font química.",
+     "p": "15"
+    },
+    {
+     "id": "prp1-014",
+     "n": 14,
+     "tema": 8,
+     "q": "En relació amb els efectes de la calor sobre els materials estructurals durant un incendi, quina de les afirmacions següents és INCORRECTA?",
+     "o": [
+      "En el formigó, l'evaporació de l'aigua interna pot provocar el despreniment de la capa superficial (spalling) i deixar al descobert el ferro.",
+      "En la fusta, la capa carbonitzada actua com a aïllant tèrmic i protegeix l'interior de la peça durant un temps.",
+      "L'acer perd ràpidament la capacitat de càrrega a partir dels 300 °C i esdevé pràcticament inútil per sobre dels 550-600 °C.",
+      "Un cop extingit l'incendi, la contracció de l'acer en refredar-se és uniforme i l'estructura recupera la seva integritat original."
+     ],
+     "a": 3,
+     "e": "El manual adverteix que la contracció en refredar-se pot no ser uniforme i deixar l'estructura deformada, inestable i sense la integritat original; per això moltes estructures s'han d'enderrocar. La resta d'afirmacions (spalling, capa carbonitzada de la fusta i temperatures crítiques de l'acer) són literals del manual.",
+     "p": "21-22"
+    },
+    {
+     "id": "prp1-015",
+     "n": 15,
+     "tema": 8,
+     "q": "Disposem d'un bidó de 30 litres d'escumogen que dosifiquem al 3% i d'una llança que produeix escuma amb un coeficient d'expansió de 1:80. Quin volum d'escuma obtindrem aproximadament i com es classifica aquesta escuma?",
+     "o": [
+      "2.400 litres; escuma de baixa expansió.",
+      "80.000 litres; escuma de mitjana expansió.",
+      "80.000 litres; escuma d'alta expansió.",
+      "8.000 litres; escuma de mitjana expansió."
+     ],
+     "a": 1,
+     "e": "30 L d'escumogen al 3% donen 30 / 0,03 = 1.000 L d'escumant, i amb un coeficient 1:80 s'obtenen 1.000 × 80 = 80.000 L d'escuma. Un coeficient entre 20:1 i 200:1 correspon a mitjana expansió; l'alta expansió és per sobre de 200:1. Multiplicar directament els 30 L per 80 és un error típic.",
+     "p": "31"
+    },
+    {
+     "id": "prp1-016",
+     "n": 16,
+     "tema": 8,
+     "q": "Pel que fa als agents extintors gasosos, quina de les afirmacions següents és CORRECTA?",
+     "o": [
+      "El CO₂ actua exclusivament per sufocació i, a diferència dels gasos inerts, no provoca xoc tèrmic en els equips.",
+      "Els gasos inerts (IG-55, IG-541) actuen per sufocació i per inhibició química, i són tòxics a la concentració d'extinció.",
+      "Els substituts dels halons són compostos halogenats amb fluor, sense brom ni clor, i actuen principalment per inhibició química amb un efecte secundari de refredament.",
+      "Els halons es van prohibir l'any 1987 pel Protocol de Kyoto i actualment no se'n permet cap ús."
+     ],
+     "a": 2,
+     "e": "Els substituts dels halons (HFCs, FK-5-1-12...) porten fluor però no brom ni clor i actuen per inhibició química amb refredament secundari. El CO₂ té refredament secundari i pot provocar xoc tèrmic; els gasos inerts actuen només per sufocació i no són tòxics; els halons es van prohibir el 1994 pel Protocol de Montreal i es mantenen per a usos crítics.",
+     "p": "34-35"
+    },
+    {
+     "id": "prp1-017",
+     "n": 17,
+     "tema": 8,
+     "q": "Segons el manual, quina afirmació sobre l'aigua com a agent extintor és CORRECTA?",
+     "o": [
+      "Cada litre d'aigua que es vaporitza genera aproximadament 1.700 litres de vapor, que contribueixen a la sufocació com a mecanisme secundari.",
+      "El seu mecanisme d'extinció principal és la sufocació pel vapor generat, i el refredament n'és el secundari.",
+      "Cada litre d'aigua que es vaporitza genera aproximadament 170 litres de vapor, que contribueixen al refredament com a mecanisme principal.",
+      "En fase vapor, la capacitat d'absorbir calor de l'aigua és aproximadament el doble que en fase líquida."
+     ],
+     "a": 0,
+     "e": "El refredament és el mecanisme principal de l'aigua (elevada calor específica i, sobretot, calor latent de vaporització) i la sufocació el secundari, gràcies als uns 1.700 L de vapor per litre d'aigua. En fase vapor l'aigua absorbeix aproximadament la meitat de calor que en fase líquida, no el doble.",
+     "p": "28"
+    },
+    {
+     "id": "prp1-018",
+     "n": 18,
+     "tema": 8,
+     "q": "Pel que fa a la dosificació i les formes d'aplicació de l'escuma, quina de les afirmacions següents és CORRECTA?",
+     "o": [
+      "En les escumes de baixa expansió, l'aire s'incorpora mitjançant generadors especials amb ventiladors que el forcen a entrar.",
+      "L'escumant és el concentrat escumogen pur, abans que es barregi amb l'aigua.",
+      "La proporció habitual d'escumogen en aigua és del 10%, el 15% o el 20%, segons el tipus d'escuma.",
+      "En els sistemes CAF, l'aire comprimit s'injecta a la línia de mànegues, abans de la llança, juntament amb la barreja d'aigua i escumogen."
+     ],
+     "a": 3,
+     "e": "En els sistemes d'escuma d'aire comprimit (CAF) l'aire s'injecta a pressió a la línia de mànegues, abans de la llança, amb la barreja aigua/escumogen. Els generadors amb ventiladors són propis de l'alta expansió, l'escumant és la solució d'aigua i escumogen, i la dosificació habitual és de l'1%, el 3% o el 6%.",
+     "p": "31"
+    },
+    {
+     "id": "prp1-019",
+     "n": 19,
+     "tema": 9,
+     "q": "Segons la taula d'equivalències d'unitats del manual, quina de les relacions següents és INCORRECTA?",
+     "o": [
+      "1 CV = 735,5 W",
+      "1 rad = 57,3º",
+      "1 bar = 10.000 Pa",
+      "10,2 mca = 1 bar"
+     ],
+     "a": 2,
+     "e": "1 bar equival a 100.000 Pa, no a 10.000 Pa. Les altres equivalències són literals de la taula del manual: 1 CV = 735,5 W, 1 rad = 57,3º i 10,2 mca = 1 bar (a la pràctica, 1 bar ≈ 1 kg/cm² ≈ 10 mca).",
+     "p": "7"
+    },
+    {
+     "id": "prp1-020",
+     "n": 20,
+     "tema": 9,
+     "q": "Per limitacions d'espai, una autoescala s'ha d'emplaçar a 9 m de la façana i treballarà amb el braç formant un angle de 60° amb el terra horitzontal. Quina longitud de braç caldrà desplegar perquè l'extrem arribi a la façana i a quina alçada aproximada arribarà? (sin 60° ≈ 0,866; cos 60° = 0,5)",
+     "o": [
+      "4,5 m de braç; arribarà a uns 3,9 m d'alçada.",
+      "10,4 m de braç; arribarà a uns 9 m d'alçada.",
+      "18 m de braç; arribarà a uns 31,2 m d'alçada.",
+      "18 m de braç; arribarà a uns 15,6 m d'alçada."
+     ],
+     "a": 3,
+     "e": "La distància a la façana és el costat adjacent: cos 60° = 9 / L, per tant L = 9 / 0,5 = 18 m. L'alçada és el costat oposat: 18 · sin 60° ≈ 18 · 0,866 ≈ 15,6 m. Multiplicar en lloc de dividir dona 4,5 m, dividir pel sinus dona 10,4 m i fer servir la tangent (≈1,7) dona 31,2 m.",
+     "p": "14"
+    },
+    {
+     "id": "prp1-021",
+     "n": 21,
+     "tema": 9,
+     "q": "Un turisme de 1.500 kg circula a 20 m/s i xoca per darrere contra una furgoneta de 2.500 kg aturada. Si després del xoc queden enganxats i no hi ha forces externes, a quina velocitat es mou el conjunt just després de l'impacte?",
+     "o": [
+      "7,5 m/s",
+      "12 m/s",
+      "10 m/s",
+      "20 m/s"
+     ],
+     "a": 0,
+     "e": "Es conserva la quantitat de moviment: p = 1.500 · 20 = 30.000 kg·m/s. Després del xoc la massa és 1.500 + 2.500 = 4.000 kg, i v = 30.000 / 4.000 = 7,5 m/s. Dividir només per la massa de la furgoneta dona 12 m/s.",
+     "p": "19-20"
+    },
+    {
+     "id": "prp1-022",
+     "n": 22,
+     "tema": 9,
+     "q": "Un vehicle de bombers passa de 36 km/h a 72 km/h en 5 segons amb acceleració constant. Quina és la seva acceleració i quina distància recorre en aquest interval?",
+     "o": [
+      "a = 7,2 m/s² i recorre 270 m.",
+      "a = 2 m/s² i recorre 75 m.",
+      "a = 2 m/s² i recorre 100 m.",
+      "a = 4 m/s² i recorre 75 m."
+     ],
+     "a": 1,
+     "e": "Cal passar a m/s: 36 km/h = 10 m/s i 72 km/h = 20 m/s. L'acceleració és (20 − 10) / 5 = 2 m/s², i la distància és la velocitat mitjana per temps: (10 + 20) / 2 · 5 = 75 m. Fer els càlculs en km/h dona 7,2 i 270, i multiplicar la velocitat final pel temps dona 100 m.",
+     "p": "16-17"
+    },
+    {
+     "id": "prp1-023",
+     "n": 23,
+     "tema": 9,
+     "q": "Segons el manual, quina afirmació sobre l'energia cinètica de rotació i el moment d'inèrcia és CORRECTA?",
+     "o": [
+      "El moment d'inèrcia depèn només de la massa total del cos, i no de com està distribuïda respecte a l'eix de gir.",
+      "Una roda de camió que rodola té la mateixa energia cinètica total que una roda idèntica que es desplaça a la mateixa velocitat sense girar.",
+      "L'energia cinètica de rotació es calcula com ½ · m · ω², on m és la massa del cos i ω la velocitat angular.",
+      "A igual diàmetre, una roda de bicicleta de muntanya té més inèrcia de rotació que una de carretera, perquè té molta més massa a la perifèria."
+     ],
+     "a": 3,
+     "e": "El moment d'inèrcia depèn de la massa i, sobretot, de la seva distribució respecte a l'eix; per això la roda de muntanya, amb més massa a la perifèria, costa més d'accelerar i frenar. L'energia de rotació és ½ · I · ω², i una roda que gira té més energia total que una que només es trasllada.",
+     "p": "24"
+    },
+    {
+     "id": "prp1-024",
+     "n": 24,
+     "tema": 9,
+     "q": "Segons la classificació de les palanques del manual, quina de les associacions següents és INCORRECTA?",
+     "o": [
+      "Carretó de mà: palanca de tercer gènere, amb avantatge mecànic sempre inferior a 1.",
+      "Trencanous: palanca de segon gènere, amb avantatge mecànic sempre superior a 1.",
+      "Pala del caiac: palanca de tercer gènere, amb avantatge mecànic sempre inferior a 1.",
+      "Pota de cabra: palanca de primer gènere, amb un avantatge mecànic que depèn de la posició del fulcre."
+     ],
+     "a": 0,
+     "e": "El carretó de mà és una palanca de segon gènere (la resistència és entre el fulcre i la força) i sempre dona un avantatge mecànic superior a 1. El trencanous també és de segon gènere, la pala del caiac de tercer i la pota de cabra de primer, amb AM superior, igual o inferior a 1 segons on sigui el fulcre.",
+     "p": "30"
+    },
+    {
+     "id": "prp1-025",
+     "n": 25,
+     "tema": 9,
+     "q": "Un cabestrant estira un vehicle amb una força constant de 5.000 N i el desplaça a una velocitat constant de 0,2 m/s durant 30 segons. Quina potència desenvolupa i quin treball fa en aquest temps?",
+     "o": [
+      "5 kW i 150 kJ",
+      "25 kW i 750 kJ",
+      "1 kW i 30 kJ",
+      "1 kW i 150 kJ"
+     ],
+     "a": 2,
+     "e": "La potència és P = F · v = 5.000 · 0,2 = 1.000 W = 1 kW. En 30 s recorre 0,2 · 30 = 6 m, i el treball és W = F · d = 5.000 · 6 = 30.000 J = 30 kJ (o P · t = 1.000 · 30). Multiplicar la força pel temps (150 kJ) o dividir-la per la velocitat (25 kW) són errors de fórmula.",
+     "p": "22, 27"
+    },
+    {
+     "id": "prp1-026",
+     "n": 26,
+     "tema": 10,
+     "q": "En relació amb els enllaços químics i les forces intermoleculars, quina de les afirmacions següents és INCORRECTA?",
+     "o": [
+      "L'enllaç iònic es forma entre un metall, que cedeix electrons, i un no metall, que en capta.",
+      "L'enllaç covalent es produeix quan dos àtoms no metàl·lics comparteixen un o més electrons de valència.",
+      "Les forces intermoleculars són considerablement més febles que els enllaços interatòmics.",
+      "Les forces de Van der Waals són les forces intermoleculars més intenses i expliquen per què el gel flota."
+     ],
+     "a": 3,
+     "e": "Les forces de Van der Waals (de dispersió o de London) són més dèbils que les interaccions dipol-dipol permanents. És el pont d'hidrogen el que crea una atracció molt forta i explica que el gel floti i que l'aigua tingui un punt d'ebullició tan alt. Les altres tres afirmacions són literals del manual.",
+     "p": "8-10"
+    },
+    {
+     "id": "prp1-027",
+     "n": 27,
+     "tema": 10,
+     "q": "En la combustió completa del metà (CH₄ + 2 O₂ → CO₂ + 2 H₂O) es cremen 32 g de metà (massa molar 16 g/mol). Quin volum de CO₂ es genera en condicions normals (0 °C i 1 atm)?",
+     "o": [
+      "44,8 L",
+      "22,4 L",
+      "89,6 L",
+      "716,8 L"
+     ],
+     "a": 0,
+     "e": "32 g / 16 g/mol = 2 mol de CH₄. Segons l'equació ajustada, 1 mol de CH₄ dona 1 mol de CO₂, per tant es formen 2 mol de CO₂, i en condicions normals 2 · 22,4 L = 44,8 L. 22,4 L correspondria a un sol mol, i multiplicar els grams pel volum molar (716,8 L) barreja unitats.",
+     "p": "13-14"
+    },
+    {
+     "id": "prp1-028",
+     "n": 28,
+     "tema": 10,
+     "q": "Quanta calor cal aportar perquè 2 kg d'aigua a 20 °C es converteixin totalment en vapor a 100 °C a pressió atmosfèrica? (calor específica de l'aigua líquida: 1 cal/g·°C; calor latent de vaporització: 539 cal/g)",
+     "o": [
+      "160 kcal",
+      "1.078 kcal",
+      "1.238 kcal",
+      "619 kcal"
+     ],
+     "a": 2,
+     "e": "Primer cal escalfar l'aigua fins a 100 °C: Q1 = 2.000 g · 1 · (100 − 20) = 160.000 cal = 160 kcal. Després cal vaporitzar-la: Q2 = 2.000 g · 539 = 1.078.000 cal = 1.078 kcal. En total, 1.238 kcal; 619 kcal seria el resultat per a 1 kg.",
+     "p": "24"
+    },
+    {
+     "id": "prp1-029",
+     "n": 29,
+     "tema": 10,
+     "q": "Pel que fa a la viscositat dels líquids, quina de les afirmacions següents és CORRECTA?",
+     "o": [
+      "La viscositat d'un líquid augmenta a mesura que n'augmenta la temperatura.",
+      "Un oli SAE 10W 50 es comporta a −18 °C com un SAE 10 i a 99 °C com un SAE 50.",
+      "L'índex SAE és una unitat de mesura de la viscositat, equivalent als centipoises.",
+      "L'aigua a 20 °C té una viscositat d'uns 84 cp, semblant a la de l'oli d'oliva."
+     ],
+     "a": 1,
+     "e": "L'índex SAE no és una unitat de mesura, sinó un indicatiu de com de viscós és l'oli en fred i en calent: un SAE 10W 50 es comporta com un SAE 10 a −18 °C i com un SAE 50 a 99 °C. La viscositat disminueix en augmentar la temperatura, i l'aigua a 20 °C té 1 cp (els 84 cp són de l'oli d'oliva).",
+     "p": "29"
+    },
+    {
+     "id": "prp1-030",
+     "n": 30,
+     "tema": 11,
+     "q": "Dos focus d'il·luminació, de 6 Ω i 3 Ω, estan connectats en paral·lel a una font de 12 V. Quina és la resistència equivalent del circuit i la intensitat total que subministra la font?",
+     "o": [
+      "2 Ω i 6 A",
+      "9 Ω i 1,33 A",
+      "4,5 Ω i 2,67 A",
+      "2 Ω i 24 A"
+     ],
+     "a": 0,
+     "e": "En paral·lel, 1/Rt = 1/6 + 1/3 = 1/2, i per tant Rt = 2 Ω. La intensitat total és I = V / Rt = 12 / 2 = 6 A, que també és la suma de les branques (12/6 = 2 A i 12/3 = 4 A). 9 Ω i 1,33 A serien els valors en sèrie.",
+     "p": "14"
+    },
+    {
+     "id": "prp1-031",
+     "n": 31,
+     "tema": 11,
+     "q": "En relació amb els principis de l'electromagnetisme, quina de les afirmacions següents és INCORRECTA?",
+     "o": [
+      "La força del camp magnètic que genera un conductor és proporcional a la intensitat del corrent que hi circula.",
+      "Els transformadors són reversibles i només funcionen amb corrent altern.",
+      "La força del camp magnètic al voltant d'un conductor augmenta a mesura que ens n'allunyem.",
+      "Un generador converteix energia mecànica en elèctrica perquè un camp magnètic que gira indueix corrent en una bobina quieta."
+     ],
+     "a": 2,
+     "e": "La força del camp magnètic disminueix ràpidament a mesura que ens allunyem del conductor (és inversament proporcional a la distància). Les altres afirmacions són correctes: el camp és proporcional a la intensitat, els transformadors són reversibles i només funcionen amb AC, i el generador fa el procés invers al motor.",
+     "p": "23"
+    },
+    {
+     "id": "prp1-032",
+     "n": 32,
+     "tema": 11,
+     "q": "Una bateria d'una eina de rescat és de 36 V i 4 Ah. Si alimenta una eina que consumeix 288 W de manera contínua, quina energia emmagatzema la bateria i quant temps podrà funcionar aproximadament?",
+     "o": [
+      "144 Wh; unes 2 hores.",
+      "9 Wh; uns 2 minuts.",
+      "40 Wh; uns 8 minuts.",
+      "144 Wh; uns 30 minuts."
+     ],
+     "a": 3,
+     "e": "L'energia emmagatzemada és tensió per capacitat: 36 V · 4 Ah = 144 Wh (els Ah són capacitat, no energia). El temps de funcionament és l'energia dividida per la potència: 144 Wh / 288 W = 0,5 h, és a dir, uns 30 minuts. Dividir la potència per l'energia donaria 2 hores.",
+     "p": "8"
+    },
+    {
+     "id": "prp1-033",
+     "n": 33,
+     "tema": 12,
+     "q": "Durant un servei al costat d'una línia elèctrica aèria observes que les cadenes d'aïlladors de vidre tenen 20 discs i que a la part més alta de les torres hi ha dos cables addicionals. Aplicant els trucs del manual per identificar la línia, quina tensió aproximada té i quina funció tenen aquests dos cables superiors?",
+     "o": [
+      "Uns 220 kV; són cables de guarda connectats a terra que protegeixen la línia contra les descàrregues atmosfèriques.",
+      "Uns 20 kV; són el neutre i un conductor de reserva de la línia trifàsica.",
+      "Uns 220 kV; són els conductors de fase d'un segon circuit de la mateixa línia.",
+      "Uns 400 kV; són cables de guarda connectats a terra que protegeixen la línia contra les descàrregues atmosfèriques."
+     ],
+     "a": 0,
+     "e": "La regla mnemotècnica del manual és d'uns 11 kV per disc d'aïllador: 20 × 11 ≈ 220 kV (és l'exemple que dona el mateix manual). Els cables addicionals de la part superior de la torre són cables de protecció o de guarda, connectats a terra, propis de les línies de transport, i protegeixen contra els llamps. Llegir els discs com a kV dona 20 kV; el transport en alta i mitja tensió es fa en trifàsica sense neutre, i un segon circuit afegiria 3 conductors de fase més, no 2 cables a dalt de tot (el manual avisa de no confondre'ls). 400 kV requeriria uns 36-37 discs segons la regla.",
+     "p": "11-14"
+    },
+    {
+     "id": "prp1-034",
+     "n": 34,
+     "tema": 12,
+     "q": "Per treballar en un quadre elèctric d'una nau, la dotació ha obert l'interruptor que l'alimenta, l'ha bloquejat amb un cadenat i hi ha penjat el rètol «No connectar». Segons les 5 regles d'or, quin és el pas següent?",
+     "o": [
+      "Posar a terra i en curtcircuit la instal·lació, ja que el bloqueig ja garanteix que no hi ha tensió.",
+      "Verificar l'absència de tensió en totes les fases i el neutre i respecte a terra, amb un aparell comprovat abans.",
+      "Delimitar i senyalitzar la zona de treball amb tanques i cintes, que és el pas que segueix el bloqueig.",
+      "Comprovar amb el detector sense contacte que no pita, cosa que n'hi ha prou per confirmar l'absència de tensió."
+     ],
+     "a": 1,
+     "e": "L'ordre és: 1) desconnectar, 2) prevenir la realimentació (cadenats, senyalització «No connectar»), 3) verificar l'absència de tensió, 4) posar a terra i en curtcircuit i 5) protegir i senyalitzar la zona. La verificació es fa en tots els conductors (fases i neutre) i respecte a terra, amb un aparell que s'ha comprovat abans i que és adequat a la tensió. Si el detector sense contacte no pita, no n'hi ha prou: cal confirmar-ho amb un voltímetre. La posada a terra i la senyalització de la zona són passos posteriors.",
+     "p": "26-29"
+    },
+    {
+     "id": "prp1-035",
+     "n": 35,
+     "tema": 12,
+     "q": "Sobre els interruptors diferencials, quina afirmació és INCORRECTA segons el manual d'instal·lacions?",
+     "o": [
+      "El diferencial de 30 mA és obligatori als habitatges i és el nivell de protecció per a persones.",
+      "En indústries i en l'enllumenat públic se'n posen de 100 o 300 mA per evitar dispars massa freqüents.",
+      "Protegeix tant el que hi ha aigües amunt com el que hi ha aigües avall del punt on està instal·lat.",
+      "La xarxa de distribució no utilitza diferencials."
+     ],
+     "a": 2,
+     "e": "El diferencial només protegeix el que hi ha aigües avall (el que alimenta) i no detecta res del que hi ha abans. La resta d'afirmacions són literals del manual: 30 mA obligatori als habitatges, 100-300 mA a indústries i enllumenat públic, i la xarxa de distribució no en fa servir.",
+     "p": "23"
+    },
+    {
+     "id": "prp1-036",
+     "n": 36,
+     "tema": 12,
+     "q": "Sobre l'accessibilitat de les claus de pas d'una instal·lació de gas, quina afirmació és INCORRECTA?",
+     "o": [
+      "La clau d'escomesa ha de ser accessible amb grau 1 o 2 des de zona pública.",
+      "La clau de connexió d'aparell ha de ser accessible amb grau 1 per a l'usuari.",
+      "La clau d'usuari ha de ser accessible amb grau 2 per a la subministradora, des de zones de propietat comuna.",
+      "La clau de muntant col·lectiu ha de ser accessible amb grau 1 des de l'interior de cada habitatge."
+     ],
+     "a": 3,
+     "e": "La clau de muntant col·lectiu talla diversos usuaris que comparteixen muntant. Ha de ser accessible amb grau 2 o 3 des de zones comunes o públiques, mai des de l'interior d'un habitatge. Les altres tres associacions entre clau i grau d'accessibilitat són les que dona el manual.",
+     "p": "44-45"
+    },
+    {
+     "id": "prp1-037",
+     "n": 37,
+     "tema": 13,
+     "q": "La bomba d'una autobomba és al carrer i la llança és en un balcó situat 12 m més amunt. La línia té 3 mànegues de 45 mm, i amb el cabal de treball cada mànega té una pèrdua de càrrega de 0,8 bar. Si a la llança calen 6 bar, quina pressió aproximada ha de donar la bomba?",
+     "o": [
+      "8,4 bar.",
+      "7,2 bar.",
+      "9,6 bar.",
+      "8,0 bar."
+     ],
+     "a": 2,
+     "e": "La pressió a la bomba és la de la llança més les pèrdues de totes les mànegues en sèrie més el desnivell (1 bar per cada 10 m): 6 + 3 × 0,8 + 1,2 = 9,6 bar. Si s'oblida el desnivell surten 8,4 bar; si es resta en lloc de sumar, 7,2 bar; i si només es compta una mànega, 8,0 bar.",
+     "p": "18 i 22-24"
+    },
+    {
+     "id": "prp1-038",
+     "n": 38,
+     "tema": 13,
+     "q": "En una instal·lació de mànegues del mateix diàmetre, es duplica la longitud de la línia i també el cabal que hi circula. Aproximadament, com varien les pèrdues de càrrega lineals?",
+     "o": [
+      "Es multipliquen per 4.",
+      "Es multipliquen per 2.",
+      "Es multipliquen per 16.",
+      "Es multipliquen per 8."
+     ],
+     "a": 3,
+     "e": "Les pèrdues lineals són directament proporcionals a la longitud i al quadrat del cabal. Doblant la longitud es multipliquen per 2, i doblant el cabal, per 2² = 4: en total, 2 × 4 = 8. Per 4 només es tindria en compte el cabal; per 2, només la longitud; i per 16 s'elevaria al quadrat també la longitud.",
+     "p": "21"
+    },
+    {
+     "id": "prp1-039",
+     "n": 39,
+     "tema": 13,
+     "q": "Un dipòsit obert d'aigua dolça, situat a nivell del mar, té 5 m d'alçada d'aigua. Considerant 1 atm ≈ 1 bar i 10 m.c.a. ≈ 1 bar, quina pressió absoluta aproximada hi ha al fons?",
+     "o": [
+      "1,5 bar.",
+      "0,5 bar.",
+      "5 bar.",
+      "6 bar."
+     ],
+     "a": 0,
+     "e": "Segons la llei de Stevin, la pressió hidrostàtica depèn només de l'alçada de la columna: 5 m d'aigua ≈ 0,5 bar (pressió relativa). La pressió absoluta és la relativa més l'atmosfèrica: 0,5 + 1 = 1,5 bar. Els 0,5 bar són la pressió relativa (la que marcaria un manòmetre), i els 5 o 6 bar resulten d'equivocar la conversió dels metres de columna d'aigua.",
+     "p": "9-10"
+    },
+    {
+     "id": "prp1-040",
+     "n": 40,
+     "tema": 14,
+     "q": "En un mapa de la Cartografia Operativa d'Emergències (COE), dos punts estan separats 2 cm sobre el paper, i el punt B és 10 corbes de nivell per sobre del punt A. Quin és el pendent mitjà aproximat entre tots dos punts?",
+     "o": [
+      "10%.",
+      "2%.",
+      "20%.",
+      "40%."
+     ],
+     "a": 2,
+     "e": "La COE és a escala 1:25.000 amb una equidistància de 10 m. Els 2 cm sobre el paper són 50.000 cm = 500 m, i les 10 corbes són 100 m de desnivell. El pendent és 100/500 = 20%. El 10% surt de prendre una equidistància de 5 m, i el 2%, d'equivocar l'escala.",
+     "p": "12 i 26"
+    },
+    {
+     "id": "prp1-041",
+     "n": 41,
+     "tema": 15,
+     "q": "En un edifici plurifamiliar construït als anys noranta, la dotació vol obrir un forat en una paret interior de maó per accedir a una habitació contigua. Segons el sistema constructiu més probable, quina valoració és correcta?",
+     "o": [
+      "La paret s'ha de considerar portant, ja que en aquest sistema els murs interiors gruixuts suporten els forjats.",
+      "La paret és portant, perquè en el sistema porticat els envans contribueixen a travar els pilars.",
+      "En principi la paret no és estructural; el punt crític de l'edifici són les sabates corregudes que la sostenen.",
+      "En principi la paret no és estructural; el punt crític de l'edifici són els pilars i les unions pilar-forjat."
+     ],
+     "a": 3,
+     "e": "A partir dels anys setanta el sistema habitual és el de pilars i forjats (porticat). En aquest sistema les parets no tenen funció estructural (són tancaments o divisions) i l'element clau són els pilars i la unió pilar-forjat. Els murs interiors portants són propis del sistema tradicional de murs de càrrega, i les sabates corregudes són la fonamentació d'aquests murs, no d'un envà.",
+     "p": "16, 28 i 31"
+    },
+    {
+     "id": "prp1-042",
+     "n": 42,
+     "tema": 15,
+     "q": "En un sanejament, observes que una biga de fusta presenta una fissura just al costat del recolzament al mur, com si una part de la peça tendís a lliscar respecte de l'altra. Quin esforç és el responsable principal d'aquesta lesió?",
+     "o": [
+      "Tallant o cisallament.",
+      "Torsió.",
+      "Vinclament.",
+      "Tracció."
+     ],
+     "a": 0,
+     "e": "L'esforç tallant tendeix a fer lliscar una part de l'element respecte de l'altra. Apareix sobretot a les bigues a prop del suport, i per això cal vigilar la zona propera als recolzaments. La torsió és un gir que retorça la peça, el vinclament és una deformació lateral d'elements comprimits esvelts i la tracció estira l'element.",
+     "p": "8"
+    },
+    {
+     "id": "prp1-043",
+     "n": 43,
+     "tema": 15,
+     "q": "Després d'una explosió en un edifici de pilars i forjats, es detecten quatre danys: un envà esquerdat a l'última planta, una biga secundària fissurada, una jàssera deformada a la planta primera i un pilar de la planta baixa amb pèrdua de secció. D'acord amb el principi de jerarquia estructural, quin és, en principi, el dany més greu?",
+     "o": [
+      "La jàssera deformada a la planta primera.",
+      "El pilar de la planta baixa amb pèrdua de secció.",
+      "La biga secundària fissurada.",
+      "L'envà esquerdat de l'última planta."
+     ],
+     "a": 1,
+     "e": "Les càrregues baixen per bigues → jàsseres → pilars o murs → fonaments. Com més avall és un element en aquesta jerarquia, més càrrega acumula i més greu és el seu col·lapse. Un pilar de planta baixa rep el pes de totes les plantes superiors. La jàssera també és crítica, però és per sobre del pilar en la cadena de transmissió, i l'envà no és estructural.",
+     "p": "26-27"
+    },
+    {
+     "id": "prp1-044",
+     "n": 44,
+     "tema": 16,
+     "q": "Per la finestra d'un primer pis veieu una persona estesa a terra que no respon. La porta d'entrada és cuirassada, el propietari no hi és i la policia encara no ha arribat. Quina actuació s'ajusta al manual d'assistències tècniques?",
+     "o": [
+      "Cal esperar la policia, ja que sense consentiment del propietari només es pot entrar amb un requeriment judicial.",
+      "Cal atacar la porta amb palanca gran i ariet, que són les eines recomanades per a una porta cuirassada.",
+      "Cal aplicar només tècniques no destructives perquè no hi ha presència policial, i documentar-ho després.",
+      "Es pot accedir pel perill per a la persona, amb obertura immediata, prioritzant un accés alternatiu i documentant l'actuació."
+     ],
+     "a": 3,
+     "e": "Sense consentiment es pot entrar si hi ha perill per a persones o béns, o per ordre judicial. Una persona inconscient és un salvament urgent: obertura immediata, destructiva si cal. En una porta cuirassada es recomana serra o talladora, o un accés alternatiu, evitant la porta com a via primària. Si no hi ha policia, cal documentar sempre l'actuació. La palanca gran i l'ariet són les eines per a la porta blindada.",
+     "p": "19-22"
+    },
+    {
+     "id": "prp1-045",
+     "n": 45,
+     "tema": 17,
+     "q": "Un bomber treballa en mode directe dins d'un soterrani i, davant d'un incident greu, activa la trucada d'emergència del seu transceptor. Quina afirmació és correcta?",
+     "o": [
+      "Té la màxima prioritat dins el canal directe i pot reprendre la paraula, però l'alerta no arriba a la sala de control.",
+      "Té la màxima prioritat i, a més, envia automàticament la seva posició GPS a la sala de control.",
+      "L'alerta arriba a la sala de control a través del repetidor més proper, igual que en mode xarxa.",
+      "Té la mateixa prioritat que les altres comunicacions i ha d'esperar que acabin les transmissions en curs."
+     ],
+     "a": 0,
+     "e": "La trucada d'emergència en mode directe té la màxima prioritat dins del canal directe, i qui la inicia sempre pot reprendre la paraula. La seva limitació és que no arriba a la sala de control ni activa serveis centralitzats. A més, en mode directe no es poden enviar posicions GPS ni missatges SDS, i no es fan servir repetidors.",
+     "p": "19 i 21-22"
+    },
+    {
+     "id": "prp1-046",
+     "n": 46,
+     "tema": 18,
+     "q": "Una BNP carregada amb 10.000 litres d'aigua treballa sense alimentació externa i fa servir la seva bomba d'alta capacitat al cabal màxim que indica el manual. Aproximadament, quant de temps trigarà a buidar la cisterna?",
+     "o": [
+      "Uns 20 minuts.",
+      "Uns 2 minuts.",
+      "Uns 5 minuts.",
+      "Uns 10 minuts."
+     ],
+     "a": 1,
+     "e": "La BNP té entre 7.000 i 10.000 l d'aigua i una bomba d'alta capacitat de fins a 5.000 l/min a 10 bar. Per tant, 10.000 l ÷ 5.000 l/min = 2 minuts. Aquest càlcul mostra per què la seva funció principal és alimentar altres vehicles o abastir zones sense hidrants. Els 20 minuts correspondrien a un cabal deu vegades més petit.",
+     "p": "11"
+    },
+    {
+     "id": "prp1-047",
+     "n": 47,
+     "tema": 19,
+     "q": "Una BRP amb tracció 4×4 opcional circula per una pista en línia recta a 30 km/h, en 2H. El conductor veu que s'acosta a una pujada forta i enfangada i vol circular en 4L. Quina actuació és correcta?",
+     "o": [
+      "Pot passar directament a 4L en marxa, ja que va a menys de 40 km/h i en línia recta.",
+      "Ha d'aturar-se per connectar el 4H, però el pas de 4H a 4L es pot fer en marxa a menys de 5 km/h.",
+      "Pot connectar el 4H en marxa, però per passar a 4L ha d'aturar completament el vehicle i passar per punt mort.",
+      "Pot connectar el 4H i el 4L en marxa, sempre que hagi bloquejat abans el diferencial central."
+     ],
+     "a": 2,
+     "e": "En un 4×4 opcional, el pas de 2H a 4H es pot fer en marxa a menys de 40 km/h i en línia recta. En canvi, per passar de 4H a 4L cal aturar-se completament i passar per punt mort, perquè els engranatges de la caixa de transferència no es facin malbé. El límit de 5 km/h correspon al bloqueig en marxa dels diferencials posterior i anterior, no a la reductora.",
+     "p": "9 i 16"
+    },
+    {
+     "id": "prp1-048",
+     "n": 48,
+     "tema": 19,
+     "q": "Sobre els diferencials i el seu bloqueig, quina afirmació és INCORRECTA segons el manual de conducció i mecànica?",
+     "o": [
+      "En un diferencial no bloquejable, si una roda motriu perd adherència, tota la força es transmet a aquesta roda i el vehicle queda aturat.",
+      "Els vehicles pesants de la DGPEIS amb bloqueig manual poden bloquejar fins a tres diferencials mitjançant un sistema pneumàtic.",
+      "Els diferencials autoblocants es bloquegen automàticament quan detecten pèrdua de tracció; n'hi ha de tipus Torsen o Haldex.",
+      "El moment adequat per bloquejar els diferencials és quan el vehicle ja ha quedat encallat, per poder-ne sortir."
+     ],
+     "a": 3,
+     "e": "Els diferencials s'han de bloquejar sempre abans d'arribar a l'obstacle i mai quan el vehicle ja està encallat, perquè aleshores es poden fer malbé els mecanismes. Les altres tres afirmacions descriuen correctament els diferencials no bloquejables, els de bloqueig manual dels vehicles pesants i els autoblocants.",
+     "p": "9 i 17"
+    },
+    {
+     "id": "prp1-049",
+     "n": 49,
+     "tema": 20,
+     "q": "Un bomber entra en un incendi d'interior amb un ERA d'ampolla de 6 litres carregada a 300 bar. El seu consum personal mesurat és de 45 l/min. Si reserva aproximadament el 25 % de la capacitat de l'ampolla, tal com indica el manual, quina és la seva autonomia operativa abans d'haver d'iniciar la sortida?",
+     "o": [
+      "30 minuts",
+      "40 minuts",
+      "25 minuts",
+      "20 minuts"
+     ],
+     "a": 0,
+     "e": "Capacitat total = 6 l × 300 bar = 1.800 l. La reserva (aprox. 25 %) són 450 l, que no s'han d'utilitzar per a la feina operativa i han de permetre una sortida segura: queden 1.350 l ÷ 45 l/min = 30 min. 40 minuts és el resultat d'ignorar la reserva, i 20 minuts el de reservar-ne la meitat.",
+     "p": "21"
+    },
+    {
+     "id": "prp1-050",
+     "n": 50,
+     "tema": 21,
+     "q": "S'activa un pla de protecció civil per un núvol tòxic d'origen químic. Cal controlar els accessos a la zona afectada, desallotjar els habitatges més exposats i habilitar un punt d'acollida amb mantes, aliments i zona de descans per a les persones desallotjades. Quina assignació de tasques als grups actuants és CORRECTA?",
+     "o": [
+      "Accessos: Grup d'Ordre; evacuació i punt d'acollida: Grup Logístic",
+      "Accessos i evacuació: Grup d'Ordre; punt d'acollida: Grup Logístic",
+      "Accessos: Grup d'Ordre; evacuació: Grup d'Intervenció; acollida: Grup Sanitari",
+      "Evacuació: Grup d'Intervenció; accessos i punt d'acollida: Grup Logístic"
+     ],
+     "a": 1,
+     "e": "El manual atribueix al Grup d'Ordre (coordinat pels Mossos d'Esquadra) el control de perímetres i accessos i la realització d'evacuacions. La instal·lació de refugis o punts d'acollida i el suport a evacuats són funcions del Grup Logístic (coordinat per la DG de Protecció Civil). El Grup d'Intervenció actua sobre el risc i el Sanitari presta l'assistència sanitària, però cap dels dos fa l'evacuació ni l'acollida.",
+     "p": "25-26"
+    },
+    {
+     "id": "prp1-051",
+     "n": 51,
+     "tema": 22,
+     "q": "En un incendi d'evolució ràpida en una nau industrial, el cap d'intervenció té vuit equips que li reporten directament. D'acord amb els principis del SISCOM, quina actuació és la més adequada?",
+     "o": [
+      "Mantenir les vuit línies, perquè en un incident d'evolució ràpida cal ampliar el tram de control",
+      "Mantenir les vuit línies, perquè el tram de control recomanat se situa entre cinc i deu línies",
+      "Delegar funcions en comandaments subordinats per reduir les línies que li reporten directament",
+      "Dirigir personalment tots els equips, perquè el comandament únic no permet delegar autoritat"
+     ],
+     "a": 2,
+     "e": "El tram de control s'ha de mantenir tan curt i simple com sigui possible, habitualment entre tres i cinc línies directes, i en incidents d'evolució ràpida o complexos cal reduir-lo al mínim; només en situacions estables es pot ampliar. Per mantenir-lo, el CI ha de delegar funcions i generar una estructura de posicions per sota seu. El comandament únic concentra la responsabilitat, però no impedeix la delegació d'autoritat per objectius.",
+     "p": "9"
+    },
+    {
+     "id": "prp1-052",
+     "n": 52,
+     "tema": 23,
+     "q": "En una instal·lació de columna seca d'un edifici d'habitatges de gran alçada, on s'han de situar les vàlvules de seccionament segons el MAN.SP.000?",
+     "o": [
+      "Cada 4 plantes, per sota de la sortida corresponent",
+      "Cada 2 plantes, per sobre de la sortida corresponent",
+      "A la vuitena planta, on comencen les sortides a totes les plantes",
+      "Cada 4 plantes, per sobre de la sortida corresponent"
+     ],
+     "a": 3,
+     "e": "El manual indica que cada 4 plantes hi haurà una vàlvula de seccionament per sobre de la sortida corresponent, i que les vàlvules seran de bola amb palanca de seccionament incorporada. No van per sota de la sortida ni cada 2 plantes; la vuitena planta és la referència de les boques de sortida de les columnes ascendents (plantes parelles fins a la vuitena i totes a partir d'aquesta), no del seccionament.",
+     "p": "22"
+    },
+    {
+     "id": "prp1-053",
+     "n": 53,
+     "tema": 23,
+     "q": "Els hidrants per a l'omplerta de camions d'un polígon depenen íntegrament d'una reserva pròpia. Si es calcula el volum necessari per garantir el cabal mínim que el MAN.SP.000 exigeix a aquests hidrants, quin resultat s'obté?",
+     "o": [
+      "240 m³, que coincideix amb la capacitat mínima exigida a la reserva pròpia",
+      "120 m³, ja que el cabal mínim s'exigeix a un sol hidrant durant 2 hores",
+      "480 m³, ja que cal sumar el cabal de les dues boques de 70 mm de cada hidrant",
+      "60 m³, ja que el cabal mínim s'exigeix a dos hidrants durant 30 minuts"
+     ],
+     "a": 0,
+     "e": "La xarxa ha de poder subministrar 1.000 l/min a dos hidrants funcionant simultàniament durant 2 hores: 2 × 1.000 l/min × 120 min = 240.000 l = 240 m³, que és justament la capacitat mínima que el manual exigeix quan el subministrament depèn íntegrament d'una reserva pròpia. Considerar un sol hidrant dona 120 m³; el cabal s'exigeix per hidrant, no per boca, i el temps és de 2 hores, no de 30 minuts.",
+     "p": "20"
+    },
+    {
+     "id": "prp1-054",
+     "n": 54,
+     "tema": 23,
+     "q": "Quin dels edificis següents NO està obligat a disposar de columna seca segons els criteris recollits al MAN.SP.000?",
+     "o": [
+      "Un edifici d'ús hospitalari amb una alçada d'evacuació de 18 m",
+      "Un edifici d'ús docent amb una alçada d'evacuació de 22 m",
+      "Un establiment industrial amb una alçada d'evacuació de 15 m",
+      "Un aparcament amb quatre plantes sota rasant"
+     ],
+     "a": 1,
+     "e": "En els usos residencial habitatge, administratiu, residencial públic, docent, comercial i de pública concurrència, la columna seca s'exigeix si l'alçada d'evacuació supera els 24 m; per tant, un docent de 22 m no n'ha de tenir. En canvi, sí que n'han de tenir l'hospitalari de més de 15 m, l'establiment industrial de 15 m o més i l'aparcament amb més de 3 plantes sota rasant (o més de 4 sobre rasant).",
+     "p": "22"
+    },
+    {
+     "id": "prp1-055",
+     "n": 55,
+     "tema": 23,
+     "q": "Un centre de dades està protegit per un sistema fix d'extinció per agents gasosos amb detecció automàtica de dues zones. Quina afirmació sobre el seu funcionament és CORRECTA segons el MAN.SP.000?",
+     "o": [
+      "N'hi ha prou que detecti una de les dues zones perquè el gas es descarregui de forma immediata",
+      "El retard previ a la descàrrega serveix perquè el gas assoleixi la concentració d'extinció",
+      "La central ha de rebre senyal de les dues zones i el dispar sol tenir un retard per advertir el personal",
+      "Un cop descarregat, el gas no altera l'atmosfera i s'hi pot entrar sense protecció respiratòria"
+     ],
+     "a": 2,
+     "e": "La central de detecció necessita rebre senyal d'ambdues zones simultàniament per disparar el gas, normalment després d'un retard temporal que serveix per advertir el personal perquè abandoni el recinte; a l'entrada hi ha d'haver un rètol indicatiu del sistema disparat. Un cop disparat, l'atmosfera del recinte pot esdevenir asfixiant per manca d'oxigen, per la qual cosa no s'hi pot entrar sense protecció.",
+     "p": "25-27"
+    },
+    {
+     "id": "prp1-056",
+     "n": 56,
+     "tema": 24,
+     "q": "En un incendi d'habitatge, l'equip de recerca ha de revisar quatre espais: (1) una habitació llunyana separada del focus per dues portes tancades; (2) una habitació contigua al focus amb la porta oberta; (3) el recinte on s'ha iniciat el foc; (4) una habitació propera separada per una sola porta tancada. Quin és l'ordre de recerca que estableix el MAN.INES.000?",
+     "o": [
+      "2, 4, 3, 1",
+      "3, 2, 4, 1",
+      "2, 4, 1, 3",
+      "1, 4, 2, 3"
+     ],
+     "a": 0,
+     "e": "L'ordre de prioritat de recerca és: 1r espais de probabilitat baixa (porta oberta cap al focus), 2n de probabilitat mitja (una sola porta tancada), 3r de probabilitat mínima (dins el recinte de l'incendi, considerats no compatibles amb la vida; només si no hi ha altres opcions o indicis clars) i 4t de probabilitat alta (dues portes tancades o una porta EI). Començar pel recinte del foc o deixar-lo en darrer lloc són els errors habituals.",
+     "p": "22"
+    },
+    {
+     "id": "prp1-057",
+     "n": 57,
+     "tema": 25,
+     "q": "Segons el MAN.INVE.000, quina correspondència entre un risc específic dels incendis de vegetació i la mesura de seguretat associada és INCORRECTA?",
+     "o": [
+      "Càrrega de treball física i estrès tèrmic: pauses programades, relleus freqüents, consum regular d'aigua i vigilància mútua dins l'equip",
+      "Canvis bruscos en el comportament del foc: treballar preferentment en zones tancades i arrecerades del vent, on el foc és menys sensible a l'alineació de forces",
+      "Condicions del terreny i riscos naturals: avaluar el terreny abans d'entrar-hi i mantenir el grup cohesionat i amb visibilitat mútua",
+      "Atrapaments: mantenir sempre una ruta d'escapament clara i reconeguda i comunicar posicions i direccions de progressió"
+     ],
+     "a": 1,
+     "e": "Davant els canvis bruscos de comportament del foc (vent, topografia o alineació de forces), el manual indica mantenir l'observació contínua de la columna de fum, identificar punts de canvi, evitar maniobres en zones tancades o sense rutes d'escapament i aplicar el LACES de forma estricta; per tant, treballar en zones tancades és just el contrari. Les altres tres correspondències (estrès tèrmic, terreny i riscos naturals, i atrapaments) són les mesures que recull el manual.",
+     "p": "35-36"
+    },
+    {
+     "id": "prp1-058",
+     "n": 58,
+     "tema": 26,
+     "q": "Segons el MAN.INXX.000, quina d'aquestes correspondències entre tipus d'incendi urbà i maniobra recomanada és INCORRECTA?",
+     "o": [
+      "Gran acumulació de pneumàtics: controlar la propagació, establir tallafocs i, si cal, permetre una combustió controlada",
+      "Pila de fusta i mobles a l'exterior: aigua polvoritzada o con d'atac i, en grans acumulacions, humectants o escuma",
+      "Plàstics i gomes: raig compacte a curta distància, evitant agents humectants que afavoreixen el degoteig en flames",
+      "Contenidor amb sospita de líquids inflamables: escuma de baixa o mitjana expansió, més segura i estable"
+     ],
+     "a": 2,
+     "e": "En incendis de plàstics i gomes el manual indica atac amb aigua polvoritzada per refredar i contenir la combustió, i l'ús d'agents escumògens o humectants per evitar reignicions; el degoteig en flames és un risc del plàstic fos, no dels humectants. Les altres tres correspondències són les que recull el manual per a pneumàtics, concentracions de material sòlid i contenidors amb líquids inflamables.",
+     "p": "19-21"
+    },
+    {
+     "id": "prp1-059",
+     "n": 59,
+     "tema": 27,
+     "q": "Un dia de molta calor, una bombona de gas liquat d'una instal·lació perd per una vàlvula, sense cap focus d'ignició a prop. Quina maniobra té com a objectiu limitar la fuita evitant que el gas de l'interior s'escalfi?",
+     "o": [
+      "Supressió de vapors: cobrir el recipient amb escuma triada segons la polaritat del producte",
+      "Taponament: aplicar falques i coixins de taponament a baixa pressió sobre el punt de fuita",
+      "Despressurització: obrir controladament una vàlvula de fase líquida per buidar el recipient",
+      "Reducció de la fuita: cobrir el recipient amb lones perquè no absorbeixi calor de l'ambient"
+     ],
+     "a": 3,
+     "e": "La reducció de la fuita d'un gas liquat contingut dins un contenidor busca limitar la fuita i evitar l'escalfament del gas: es cobreix el recipient amb lones per mantenir la temperatura del producte. La supressió de vapors cobreix el vessament, no el recipient; el taponament és per a líquids a pressió atmosfèrica que s'escapen per una esquerda, i la despressurització obre una vàlvula de fase gas, no de fase líquida.",
+     "p": "23"
+    },
+    {
+     "id": "prp1-060",
+     "n": 60,
+     "tema": 27,
+     "q": "Un camió bolca i vessa un líquid inflamable, de vapors pesants, que avança cap a una reixa de clavegueram propera, amb risc de formar una atmosfera explosiva en subsòl i soterranis. Quina actuació proposa el MAN.RRTT.000 per a aquest cas?",
+     "o": [
+      "Fer un tap amb lones i sorra sobre el punt de clavegueram per on es pot dispersar el producte",
+      "Diluir el producte amb aigua abundant abans que arribi a la reixa per reduir-ne la concentració",
+      "Ventilar el clavegueram amb ventiladors convencionals per dispersar els vapors que s'hi acumulin",
+      "Muntar una cortina d'aigua polvoritzada sobre la reixa per abatre els vapors abans que hi entrin"
+     ],
+     "a": 0,
+     "e": "Dins la contenció i reconducció, la maniobra 2 consisteix a crear un tap amb lones i sorra sobre un punt de possible dispersió (clavegueram) davant líquids contaminants o inflamables i pesants que puguin crear una atmosfera explosiva en subsòl i soterranis. La dilució és poc recomanable perquè genera més producte a gestionar; en ambients potencialment explosius els ventiladors no ATEX poden provocar la ignició, i l'abatiment de núvol s'adreça a gasos o vapors, no a retenir un líquid.",
+     "p": "26"
+    },
+    {
+     "id": "prp1-061",
+     "n": 61,
+     "tema": 27,
+     "q": "Un camió accidentat porta una placa taronja amb «X423» a la part superior i «1428» a la part inferior. Quina interpretació és correcta?",
+     "o": [
+      "1428 és el codi de perill i X423 és el número ONU que identifica la substància concreta transportada",
+      "X423 és el codi de perill (sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables) i 1428, el número ONU",
+      "X423 és el codi de perill (líquid inflamable que reacciona amb l'aigua i desprèn gasos inflamables) i 1428, el número ONU",
+      "X423 és el codi de perill, en què la X indica un increment del perill principal, i 1428 és la classe d'etiqueta ADR"
+     ],
+     "a": 1,
+     "e": "A la placa taronja ADR, la part superior conté el codi de perill (2 o 3 xifres, amb la X davant si reacciona violentament amb l'aigua) i la inferior, el número ONU de 4 xifres que identifica la substància. X423 correspon a un sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables; el líquid inflamable que reacciona amb l'aigua és el 323, i l'increment del perill s'indica repetint una xifra, no amb la X.",
+     "p": "11-12"
+    },
+    {
+     "id": "prp1-062",
+     "n": 62,
+     "tema": 28,
+     "q": "Durant la valoració primària d'un adult accidentat obteniu: FR 24 rpm, SpO₂ 92 %, FC 112 bpm i ompliment capil·lar de 3 segons. Segons les taules del manual, quina interpretació és correcta?",
+     "o": [
+      "Taquipnea, hipòxia greu, taquicàrdia i perfusió normal",
+      "FR normal, hipòxia lleu, taquicàrdia i perfusió reduïda",
+      "Taquipnea, hipòxia lleu, taquicàrdia i perfusió reduïda",
+      "Taquipnea, saturació normal, FC normal i perfusió reduïda"
+     ],
+     "a": 2,
+     "e": "Segons el manual: FR normal 12-20 rpm (més de 20 és taquipnea); SpO₂ 95-100 % normal, 90-94 % hipòxia lleu i menys de 90 % hipòxia greu; FC normal 60-100 bpm (més de 100 és taquicàrdia), i ompliment capil·lar normal per sota de 2 s (més de 2 s indica perfusió reduïda). Per tant: taquipnea, hipòxia lleu, taquicàrdia i perfusió reduïda. El signe d'alerta immediata per FR és superar les 30 rpm, però 24 rpm ja és taquipnea.",
+     "p": "14-15"
+    },
+    {
+     "id": "prp1-063",
+     "n": 63,
+     "tema": 28,
+     "q": "En un pacient politraumatitzat no es palpa el pols radial, però sí el carotidi. Segons el manual, què suggereix aquesta troballa?",
+     "o": [
+      "Una pressió sistòlica normal, ja que el pols radial no és fiable en pacients traumàtics",
+      "Una pressió sistòlica inferior a 60 mmHg, ja que el pols carotidi desapareix abans que el radial",
+      "Una pressió sistòlica d'uns 120 mmHg, que cal confirmar palpant tots dos carotidis alhora",
+      "Una pressió sistòlica probablement inferior a 80-90 mmHg, però encara d'uns 60 mmHg o més"
+     ],
+     "a": 3,
+     "e": "La presència de pols radial indica generalment una pressió sistòlica mínima d'uns 80-90 mmHg, mentre que el pols carotidi, central, es manté fins i tot amb pressions molt baixes (uns 60 mmHg). Si hi ha carotidi però no radial, la pressió probablement és inferior a 80-90 mmHg. El carotidi és l'últim a desaparèixer, i s'ha de palpar sempre un sol costat del coll.",
+     "p": "15"
+    },
+    {
+     "id": "prp1-064",
+     "n": 64,
+     "tema": 28,
+     "q": "En l'atenció a una víctima amb hipotèrmia i alteració del nivell de consciència, quina actuació és INCORRECTA segons el manual?",
+     "o": [
+      "Donar-li begudes calentes per afavorir l'escalfament des de l'interior",
+      "Retirar-la de l'ambient fred i treure-li la roba humida quan sigui segur fer-ho",
+      "Mantenir-la en horitzontal i minimitzar els moviments bruscos",
+      "Valorar el pols central i no refiar-se de la lectura del pulsioxímetre"
+     ],
+     "a": 0,
+     "e": "El manual adverteix que no s'han de donar begudes calentes a pacients amb alteració de la consciència pel risc d'aspiració. Sí que cal retirar el pacient del fred i treure-li la roba humida quan sigui segur, mantenir-lo en horitzontal evitant moviments bruscos (risc d'arítmies) i valorar el pols central, ja que el perifèric pot no detectar-se i el pulsioxímetre no és fiable per la baixa temperatura.",
+     "p": "27"
+    },
+    {
+     "id": "prp1-065",
+     "n": 65,
+     "tema": 29,
+     "q": "En un IMV apliqueu el triatge START a tres víctimes que no poden caminar: A) no respira, però comença a respirar quan li obriu la via aèria; B) respira a 24 rpm, té pols radial i no és capaç de seguir ordres simples; C) no respira ni tan sols després d'obrir-li la via aèria. Quina classificació és correcta?",
+     "o": [
+      "A vermella, B groga, C negra",
+      "A negra, B vermella, C negra",
+      "A vermella, B vermella, C negra",
+      "A groga, B vermella, C vermella"
+     ],
+     "a": 2,
+     "e": "En el START, si la víctima no respira s'obre la via aèria: si llavors respira és VERMELLA (prioritat 1) i, si continua sense respirar, NEGRA (prioritat 4). Una víctima amb menys de 30 rpm i pols radial passa a l'estat mental: si no pot seguir ordres simples o està confusa és VERMELLA; només seria GROGA si pogués seguir ordres.",
+     "p": "9-10"
+    },
+    {
+     "id": "prp1-066",
+     "n": 66,
+     "tema": 30,
+     "q": "Cal apuntalar verticalment una biga de 3,5 m de llargada, amb un puntal a cada extrem, que transmet una càrrega estimada de 6.500 kg. Aplicant els criteris bàsics d'apuntalament dels Bombers de la Generalitat, quin és el nombre mínim de puntals?",
+     "o": [
+      "5 puntals",
+      "6 puntals",
+      "4 puntals",
+      "7 puntals"
+     ],
+     "a": 3,
+     "e": "Criteris: la distància entre puntals no pot superar 1 m i cada puntal té una resistència màxima de 1.000 kg. Per separació: 3,5 m exigeixen 4 trams, és a dir, 5 puntals. Per càrrega: 6.500 ÷ 1.000 = 6,5, és a dir, 7 puntals. Mana el criteri més exigent: 7. Amb 5 només es compleix la separació, i amb 6 no s'arriba a la càrrega.",
+     "p": "13"
+    },
+    {
+     "id": "prp1-067",
+     "n": 67,
+     "tema": 31,
+     "q": "En un rescat en un barranc cal: (1) baixar des de dalt fins a la víctima; (2) fer pujar un rescatador des del fons per una paret on no és possible grimpar ni escalar amb seguretat; (3) traslladar la llitera a l'altra banda del riu, on no es pot progressar a peu. Quina combinació de maniobres és la correcta?",
+     "o": [
+      "Ràpel, ascens per corda fixa i tirolina",
+      "Ràpel, ascens tipus escalada i passamans",
+      "Ràpel, ascens per corda fixa i passamans",
+      "Polispast, ascens tipus escalada i tirolina"
+     ],
+     "a": 0,
+     "e": "El ràpel permet el descens controlat per corda; l'ascens per corda fixa (bloquejadors, pedal i arnès) s'utilitza quan no és possible grimpar o escalar amb seguretat, i és habitual per sortir d'una zona fonda; la tirolina transporta persones, materials o víctimes entre dos punts separats per rius o barrancs quan no es pot progressar a peu. L'ascens tipus escalada exigeix poder progressar pel terreny, i el passamans només assegura el desplaçament del personal.",
+     "p": "15-16"
+    },
+    {
+     "id": "prp1-068",
+     "n": 68,
+     "tema": 32,
+     "q": "En una col·lisió entre dos turismes, el blanc té el conductor a l'interior amb una fractura de fèmur: no està enganxat per la ferralla, però cal crear més espai per extreure'l sense agreujar la lesió, i la seva vida no corre perill imminent. El turisme vermell és buit. Quina valoració és correcta?",
+     "o": [
+      "Turisme blanc: vehicle A; atrapament físic 2; alliberament immediat",
+      "Turisme blanc: vehicle A; atrapament físic 1; alliberament controlat",
+      "Turisme blanc: vehicle B; atrapament mecànic; alliberament controlat",
+      "Turisme blanc: vehicle A; atrapament mecànic; alliberament immediat"
+     ],
+     "a": 1,
+     "e": "El vehicle A és el que té víctimes a l'interior (el B, el que no en té). Quan no hi ha atrapament estructural però les lesions obliguen a crear més espai, és atrapament físic 1; el físic 2 implica víctima enganxada a la ferralla, i el mecànic, víctimes il·leses o molt lleus que no poden sortir per les deformacions. Sense perill imminent per a la vida, l'alliberament és controlat, buscant un ampli espai d'extracció i màxima qualitat.",
+     "p": "21-22"
+    },
+    {
+     "id": "prp1-069",
+     "n": 69,
+     "tema": 33,
+     "q": "En un rescat en un ascensor aturat entre dues plantes, la dotació ja ha obert la porta d'una planta per garantir la desconnexió del motor. Segons les pautes de seguretat del manual, què cal fer, com a mínim, abans d'iniciar el rescat?",
+     "o": [
+      "Res més, perquè obrir la porta d'una planta ja garanteix la desconnexió del motor",
+      "Prémer el polsador d'alarma de l'interior de la cabina per confirmar l'aturada",
+      "Prémer també el polsador d'emergència del fossat o el d'aturada sobre la cabina",
+      "Activar la vàlvula de descàrrega manual per deixar el sistema sense pressió"
+     ],
+     "a": 2,
+     "e": "Per garantir la desconnexió del motor es pot actuar sobre les sèries de seguretat obrint la porta de qualsevol planta, prement el polsador d'emergència del fossat o prement el polsador d'aturada d'emergència sobre la cabina, i cal activar com a mínim 2 d'aquestes funcions abans del rescat. El polsador d'alarma de l'interior de la cabina no és cap d'aquestes funcions, i la vàlvula de descàrrega manual és pròpia de la maniobra en ascensors hidràulics.",
+     "p": "19"
+    },
+    {
+     "id": "prp1-070",
+     "n": 70,
+     "tema": 34,
+     "q": "En una intervenció per inundacions, un bomber se situa sobre una rampa de formigó mullada, a tocar de la làmina d'aigua, per assegurar un company que hi ha entrat. Ell no ha d'entrar a l'aigua. En quina zona es troba segons el manual?",
+     "o": [
+      "Zona calenta, subzona d'aigua o crítica, perquè assegura directament un company que és dins l'aigua",
+      "Fora de la zona calenta, perquè aquesta només comprèn la làmina d'aigua i ell no hi ha d'entrar",
+      "Zona calenta, subzona humida, però no cal que tingui funció assignada perquè no té contacte voluntari amb l'aigua",
+      "Zona calenta, subzona humida, i ha de tenir una funció concreta assignada i estar sota supervisió directa"
+     ],
+     "a": 3,
+     "e": "La zona calenta engloba com a mínim la làmina d'aigua o qualsevol superfície inestable on hi pot haver contacte amb el medi aquàtic, i es divideix en zona d'aigua o crítica (contacte directe i voluntari amb l'aigua, per immersió parcial o total) i zona humida (marges, espigons, rampes o riberes amb risc de caiguda o contacte involuntari). El bomber de la rampa és a la zona humida, dins la calenta, i qualsevol intervinent dins la zona calenta ha de tenir una funció concreta assignada i estar sota supervisió directa. Assegurar un company no el situa a la zona d'aigua si ell no hi entra.",
+     "p": "24-25"
+    },
+    {
+     "id": "prp1-071",
+     "n": 71,
+     "tema": 8,
+     "q": "Arran de la prohibició a la UE, des del 4 de juliol de 2025, de les escumes amb compostos fluorats (PFAS), quin escumogen és l'alternativa adequada per a un incendi d'un dipòsit d'alcohol (combustible polar)?",
+     "o": [
+      "AR-AFFF",
+      "AR-FFF",
+      "FFFP",
+      "AFFF"
+     ],
+     "a": 1,
+     "e": "Els combustibles polars com els alcohols destrueixen les escumes convencionals i requereixen escumes resistents a alcohols (AR). Amb la prohibició dels PFAS, que afecta les AFFF i les FFFP (i, per tant, les AR-AFFF), el mercat tendeix a les AR-FFF, lliures de fluor.",
+     "p": "30",
+     "res": 1
+    },
+    {
+     "id": "prp1-072",
+     "n": 72,
+     "tema": 9,
+     "q": "Per treure aigua d'un pou fem servir un torn amb un tambor de 10 cm de radi i una manovella de 40 cm de radi. Sense tenir en compte el fregament, quina força cal aplicar a la manovella per aguantar una càrrega de 800 N i quin és l'avantatge mecànic?",
+     "o": [
+      "3.200 N i AM = 4",
+      "200 N i AM = 4",
+      "200 N i AM = 0,25",
+      "400 N i AM = 2"
+     ],
+     "a": 1,
+     "e": "El torn funciona com una palanca giratòria: Fin · R = Fout · r, i per tant Fin = 800 · 10 / 40 = 200 N. L'avantatge mecànic és AM = R / r = 40 / 10 = 4. Invertir la relació dona 3.200 N o AM = 0,25.",
+     "p": "33",
+     "res": 1
+    },
+    {
+     "id": "prp1-073",
+     "n": 73,
+     "tema": 12,
+     "q": "Has de comprovar amb un multímetre de selector manual la tensió del banc de bateries domèstiques d'una instal·lació d'autoconsum híbrida. Quina posició del selector és la més adequada?",
+     "o": [
+      "20 V DC.",
+      "200 V DC.",
+      "500 V AC.",
+      "200 V AC."
+     ],
+     "a": 1,
+     "e": "Les bateries domèstiques de les instal·lacions híbrides solen ser de 48 V en corrent continu. Per tant, cal triar DC i un rang superior al valor esperat: 200 V DC. La posició de 20 V DC es queda curta, i les posicions AC no corresponen al tipus de corrent d'una bateria. És el mateix criteri que el manual aplica a les bateries d'un camió.",
+     "p": "8 i 28",
+     "res": 1
+    },
+    {
+     "id": "prp1-074",
+     "n": 74,
+     "tema": 13,
+     "q": "Un gat hidràulic té l'èmbol petit de 2 cm de diàmetre i l'èmbol gran de 10 cm de diàmetre. Si s'aplica una força de 400 N sobre l'èmbol petit, quina força s'obté a l'èmbol gran?",
+     "o": [
+      "2.000 N.",
+      "10.000 N.",
+      "4.000 N.",
+      "40.000 N."
+     ],
+     "a": 1,
+     "e": "Pel principi de Pascal, la pressió es transmet igual i la força es multiplica per la relació de superfícies. Si el diàmetre és 5 vegades més gran, la superfície ho és 5² = 25 vegades: 400 × 25 = 10.000 N. Els 2.000 N surten de multiplicar per la relació de diàmetres en lloc de la de superfícies.",
+     "p": "11",
+     "res": 1
+    },
+    {
+     "id": "prp1-075",
+     "n": 75,
+     "tema": 15,
+     "q": "Sobre els sistemes estructurals de grans llums, quina afirmació és INCORRECTA segons el manual de construcció?",
+     "o": [
+      "Els pòrtics metàl·lics perden resistència amb molta rapidesa en un incendi, i això pot provocar col·lapses sobtats.",
+      "Els pòrtics de fusta tenen un comportament més previsible al foc, però exigeixen proteccions adequades.",
+      "S'utilitzen per cobrir espais de més de 4 m sense pilars intermedis, com habitatges entre mitgeres.",
+      "Els pòrtics prefabricats de formigó poden generar col·lapses molt greus si fallen els recolzaments o les unions."
+     ],
+     "a": 2,
+     "e": "Els sistemes de grans llums cobreixen llums de més de 8 m (naus, magatzems, pavellons). Els de 4 a 8 m són sistemes de llums petites. La resta d'afirmacions descriuen correctament el comportament dels pòrtics metàl·lics, de fusta i prefabricats de formigó.",
+     "p": "27-29",
+     "res": 1
+    },
+    {
+     "id": "prp1-076",
+     "n": 76,
+     "tema": 23,
+     "q": "En una nau, uns vapors inflamables es barregen amb l'aire i s'encenen; el front de flama avança a uns 50 m/s. Segons la classificació per velocitat i mecanisme de propagació del MAN.SP.000, de quin tipus de combustió es tracta?",
+     "o": [
+      "Detonant, perquè supera 1 m/s i es tracta de vapors inflamables",
+      "Simple, perquè no arriba a la velocitat del so (340 m/s)",
+      "Detonant, perquè supera els 10 m/s que limiten la deflagració",
+      "Deflagrant, perquè supera 1 m/s sense arribar a la velocitat del so"
+     ],
+     "a": 3,
+     "e": "La combustió simple té una propagació inferior a 1 m/s; la deflagrant, superior a 1 m/s (exemples: vapors inflamables o pols combustibles), i la detonant, superior a la velocitat del so (340 m/s). A 50 m/s se supera 1 m/s però no 340 m/s, per tant és deflagrant. No hi ha cap límit de 10 m/s, i el tipus de combustible no determina per si sol la detonació.",
+     "p": "36",
+     "res": 1
+    },
+    {
+     "id": "prp1-077",
+     "n": 77,
+     "tema": 28,
+     "q": "Durant una reanimació cardiopulmonar en què s'utilitza un DEA, en quin moment s'han d'interrompre les compressions toràciques?",
+     "o": [
+      "Mentre es col·loquen els pegats i s'eixuga o es rasura el tòrax de la víctima",
+      "Només quan el DEA ho indica per analitzar el ritme o administrar la descàrrega",
+      "Després de cada descàrrega, per comprovar el pols de la víctima durant un minut",
+      "Quan el DEA indica que la descàrrega no està recomanada, fins que arribi el suport avançat"
+     ],
+     "a": 1,
+     "e": "Cal iniciar la RCP immediatament i instal·lar el DEA tan aviat com sigui possible, sense aturar les compressions mentre es col·loquen els pegats, es rasura o s'eixuga el tòrax. Només s'interrompen quan el DEA ho indica per analitzar o descarregar. Després de la descàrrega, o si no està recomanada, cal reprendre immediatament la RCP començant per les compressions durant uns 2 minuts.",
+     "p": "25",
+     "res": 1
+    }
+   ]
   }
  ]
 }
