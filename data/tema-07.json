@@ -2071,6 +2071,108 @@
    "a": 0,
    "e": "L'abast de l'àmbit de suport i les seves posicions es fixen per instrucció del director general de la DGPEIS; després, la SCB les activa a petició dels comandaments. L'ordre del conseller s'utilitza per a l'habilitació de comandaments i l'ordre interna del SGO per al lloc de disponibilitat del cap operatiu.",
    "p": "134"
+  },
+  {
+   "id": "t07-d018",
+   "tema": 7,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el SISCOM, quins són els cinc nivells de comandament, de menys a més gravetat?",
+   "o": [
+    "Cap de sortida, cap territorial, sotscap territorial, cap operatiu i subdirector general operatiu (SGO).",
+    "Cap de torn, sotscap territorial, cap territorial, cap operatiu i subdirector general operatiu (SGO).",
+    "Cap de sortida, sotscap territorial, cap territorial, cap operatiu i subdirector general operatiu (SGO).",
+    "Cap de sortida, sotscap territorial, cap territorial, cap de coordinació de la SCB i subdirector general operatiu (SGO)."
+   ],
+   "a": 2,
+   "e": "Apartat 1.2, Sistema de comandament (SISCOM): cinc nivells, de menys a més gravetat:\n· 1 Cap de sortida\n· 2 Sotscap territorial\n· 3 Cap territorial\n· 4 Cap operatiu\n· 5 SGO (subdirector general operatiu)\nFalla: una opció intercanvia el cap territorial i el sotscap territorial; el cap de torn és una posició de l'àmbit de coordinació (parcs), no un nivell del SISCOM; i el cap de coordinació de la SCB també és de l'àmbit de coordinació, no el nivell 4.",
+   "p": "135"
+  },
+  {
+   "id": "t07-d019",
+   "tema": 7,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari del Decret 276/2016, quins són els objectius de la gestió de guàrdia?",
+   "o": [
+    "Mobilitzar els recursos humans i materials i protegir persones i béns, fer-ne una mobilització selectiva i estratègica, donar suport logístic o operatiu als equips actuants i investigar les causes dels sinistres.",
+    "Mobilitzar els recursos humans i materials i protegir persones i béns, donar suport logístic o operatiu als equips actuants i garantir el nivell de comandament adequat.",
+    "Mobilitzar els recursos i protegir persones i béns, fer-ne una mobilització selectiva i estratègica, donar suport als equips actuants, garantir el nivell de comandament adequat i elaborar la TRI.",
+    "Mobilitzar els recursos humans i materials i protegir persones i béns, fer-ne una mobilització selectiva i estratègica, donar suport logístic o operatiu als equips actuants i garantir el nivell de comandament adequat."
+   ],
+   "a": 3,
+   "e": "Apartat 1.1, Objectiu de la gestió de guàrdia:\n· Mobilitzar els recursos humans i materials, protegir persones i béns\n· Mobilització selectiva i estratègica dels recursos\n· Suport logístic o operatiu als equips actuants al sinistre\n· Garantir el nivell de comandament adequat\nFalla: investigar les causes dels sinistres és una funció de les posicions (col·laborar en la investigació), no un objectiu de la gestió de guàrdia; falta la mobilització selectiva i estratègica; i elaborar la TRI és una funció pròpia de la SCB.",
+   "p": "130"
+  },
+  {
+   "id": "t07-d020",
+   "tema": 7,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el SISCOM, en funció de què determina el cap de coordinació territorial el nivell de comandament d'una intervenció?",
+   "o": [
+    "De la informació rebuda, de l'escenari de la situació i de les instruccions establertes.",
+    "De la informació rebuda, de l'escenari de la situació i dels comandaments disponibles al parc.",
+    "De la informació rebuda i de l'escenari de la situació, segons el criteri del mateix cap.",
+    "De la informació rebuda, de l'escenari de la situació, de les instruccions establertes i de la petició del CECAT."
+   ],
+   "a": 0,
+   "e": "Apartat 1.2 (SISCOM): el nivell de comandament el determina el cap de coordinació territorial segons:\n· La informació rebuda\n· L'escenari de la situació\n· Les instruccions establertes\n(Després pot variar a petició del cap d'intervenció o del cap de coordinació territorial, per decisió del SGO a través del cap de coordinació de la SCB.)\nFalla: els comandaments disponibles al parc no són un criteri; falten les instruccions establertes; i el CECAT no intervé a fixar el nivell de comandament.",
+   "p": "135"
+  },
+  {
+   "id": "t07-d021",
+   "tema": 7,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari del Decret 276/2016, quines són les especialitats de l'àmbit de suport en assessorament operatiu i de comandament de sectors funcionals?",
+   "o": [
+    "GRAF (actuacions forestals), GRAE (actuacions especials), GRIT (incendis tecnològics) i GROS (operatiu de suport).",
+    "GRAF (actuacions forestals), GRAE (actuacions especials), GRIT (incendis tecnològics) i GREC (estructures col·lapsades).",
+    "GRAF (actuacions forestals), GRAE (actuacions especials), GRIM (incidents marítims) i GREC (estructures col·lapsades).",
+    "GRAF (actuacions forestals), GRIT (incendis tecnològics) i GREC (estructures col·lapsades)."
+   ],
+   "a": 1,
+   "e": "Apartat 1.1.3, Àmbit de suport: les especialitats en assessorament operatiu i de comandament de sectors funcionals són:\n· GRAF: Grup de Recolzament d'Actuacions Forestals\n· GRAE: Grup de Recolzament d'Actuacions Especials\n· GRIT: Grup de Recolzament d'Incendis Tecnològics\n· GREC: Grup de Recolzament d'Estructures Col·lapsades\nA part hi ha el suport logístic: GROS.\nFalla: el GROS és el suport logístic, no una especialitat d'assessorament; el «GRIM» no existeix; i una opció omet el GRAE.",
+   "p": "134"
+  },
+  {
+   "id": "t07-d022",
+   "tema": 7,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el Decret 12/2023, quines divisions integren la Subdirecció General Operativa (SGO)?",
+   "o": [
+    "Divisió de Planificació i Gestió, Divisió d'Emergències Climàtiques i Grups Operatius Especials, Divisió de Mitjans Aeris i Divisió d'Operacions.",
+    "Divisió de Planificació i Gestió, Divisió de Coordinació d'Emergències i Divisió d'Operacions.",
+    "Divisió de Planificació i Gestió, Divisió d'Emergències Climàtiques i Grups Operatius Especials, Divisió de Coordinació d'Emergències i Divisió d'Operacions.",
+    "Divisió de Planificació i Gestió, Divisió d'Emergències Climàtiques i Grups Operatius Especials, Divisió de Coordinació d'Emergències, Divisió d'Operacions i Divisió de Prevenció."
+   ],
+   "a": 2,
+   "e": "Apartat 2.2.1 (esquema de l'SGO, Decret 12/2023): la Subdirecció General Operativa té quatre divisions:\n· Divisió de Planificació i Gestió (DPG)\n· Divisió d'Emergències Climàtiques i Grups Operatius Especials (DECGOE)\n· Divisió de Coordinació d'Emergències (DCE)\n· Divisió d'Operacions (DO)\nFalla: no hi ha cap «Divisió de Mitjans Aeris» (Mitjans Aeris és una àrea de la DO) en lloc de la DCE; falta la DECGOE; i no hi ha cap «Divisió de Prevenció»: dins l'SGO només hi ha la Unitat de Prevenció Operativa, i la prevenció depèn de la Subdirecció General de Suport Tècnic, Avaluació i Prevenció (SGSTAP).",
+   "p": "138"
+  },
+  {
+   "id": "t07-d023",
+   "tema": 7,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari del Decret 276/2016, quines són les posicions de guàrdia de l'àmbit de coordinació?",
+   "o": [
+    "Cap de coordinació de la SCB, caps de coordinació territorial i caps de sortida.",
+    "Cap de coordinació de la SCB, caps territorials i caps de torn.",
+    "Cap de coordinació de la SCB, caps de coordinació territorial, caps de torn i cap operatiu.",
+    "Cap de coordinació de la SCB, caps de coordinació territorial i caps de torn."
+   ],
+   "a": 3,
+   "e": "Apartat 1.1.2, Àmbit de coordinació: tres centres (SCB, SCT i parcs) i tres posicions:\n· Cap de coordinació de la SCB: responsable de la guàrdia de Catalunya\n· Caps de coordinació territorial: responsables de la guàrdia de la seva SCT\n· Caps de torn: màxims responsables de la guàrdia del parc\nFalla: el cap de sortida, el cap territorial i el cap operatiu són posicions de l'àmbit operatiu, no de l'àmbit de coordinació.",
+   "p": "131"
   }
  ]
 }

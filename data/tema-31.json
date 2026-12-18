@@ -1969,6 +1969,125 @@
    "a": 2,
    "e": "El manual cita tres factors: la vulnerabilitat de la víctima, les especificitats de l'escenari i les condicions meteorològiques. Cada distractor en conserva un o dos i en substitueix un altre per un element plausible (efectius, temps transcorregut, mitjans aeris).",
    "p": "18"
+  },
+  {
+   "id": "t31-d018",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "En quins grans tipus classifica el manual de salvaments en el medi natural terrestre les intervencions al medi natural?",
+   "o": [
+    "Rescats; evacuacions; guiatges i acompanyaments; recerques de persones",
+    "Rescats; evacuacions; salvaments aquàtics; recerques de persones",
+    "Rescats; evacuacions; recerques de persones",
+    "Rescats; evacuacions; recerca extensiva; recerca intensiva"
+   ],
+   "a": 0,
+   "e": "Apartat 2.2 (Tipologia d'intervencions), quatre grans tipus:\n· Rescats\n· Evacuacions\n· Guiatges i acompanyaments\n· Recerques de persones\nEls salvaments aquàtics no són un dels quatre tipus (el manual se centra en el medi terrestre) i substitueixen els guiatges. Una altra opció omet els guiatges i acompanyaments. Recerca extensiva i intensiva són maniobres de recerca (apartat 5), no tipus d'intervenció.",
+   "p": "10"
+  },
+  {
+   "id": "t31-d019",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el recurs físic emprat, quins tipus d'evacuació diferencia el manual de salvaments en el medi natural terrestre?",
+   "o": [
+    "Una única persona; petits grups de persones; col·lectius; helicòpter",
+    "Autònoma o assistida; llitera; vehicles terrestres; helicòpter",
+    "Autònoma o assistida; llitera; tirolina; helicòpter",
+    "Autònoma o assistida; llitera; helicòpter"
+   ],
+   "a": 1,
+   "e": "Apartat 2.2.2 b) (Evacuacions segons el recurs físic emprat):\n· Autònoma o assistida\n· Llitera\n· Vehicles terrestres\n· Helicòpter\nLa classificació per una única persona, petits grups i col·lectius és la de l'apartat a) (en funció del nombre de persones). La tirolina és una maniobra amb cordes (4.2.5), no un tipus d'evacuació. Una altra opció omet els vehicles terrestres.",
+   "p": "12"
+  },
+  {
+   "id": "t31-d020",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "En funció del nombre de persones, quins tipus d'evacuació diferencia el manual de salvaments en el medi natural terrestre?",
+   "o": [
+    "Una única persona; petits grups de persones; col·lectius; poblacions senceres",
+    "Autònoma o assistida; llitera; col·lectius",
+    "Una única persona; petits grups de persones; col·lectius",
+    "Una única persona; parelles o cordades; col·lectius"
+   ],
+   "a": 2,
+   "e": "Apartat 2.2.2 a) (Evacuacions en funció del nombre de persones):\n· Una única persona\n· Petits grups de persones\n· Col·lectius (desenes de persones)\nLes «poblacions senceres» no hi figuren. Autònoma o assistida i llitera són tipus segons el recurs físic emprat (apartat b). «Parelles o cordades» no és cap categoria del manual i substitueix els petits grups.",
+   "p": "12"
+  },
+  {
+   "id": "t31-d021",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de salvaments en el medi natural terrestre, quins elements inclou l'esquema habitual de l'estructura operativa del dispositiu de rescat?",
+   "o": [
+    "Sales de coordinació; cèl·lula d'avaluació; equips d'intervenció; altres suports",
+    "Sales de coordinació; equips d'intervenció; altres suports",
+    "Sales de coordinació; GRAE; GEM; Grup caní de recerca (GRCR)",
+    "Sales de coordinació; comandament; equips d'intervenció; altres suports"
+   ],
+   "a": 3,
+   "e": "Apartat 1.3 (Estructura operativa del dispositiu de rescat):\n· Sales de coordinació (SCT i SCB)\n· Comandament (Bombers assumeix el comandament operatiu)\n· Equips d'intervenció (GRAE amb el GEM, reforçats si cal)\n· Altres suports (drons, unitats canines, logística...)\nLa cèl·lula d'avaluació és pròpia dels incidents de múltiples víctimes. Una altra opció omet el comandament. GRAE, GEM i GRCR són unitats que poden formar part dels equips d'intervenció o dels suports, no els elements de l'esquema.",
+   "p": "4-5"
+  },
+  {
+   "id": "t31-d022",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus d'accés possibles en entorns naturals recull el manual de salvaments en el medi natural terrestre?",
+   "o": [
+    "Camins no pavimentats o pistes forestals; aproximació a peu; accés amb helicòpter; mitjans especialitzats (quad, moto de neu, animals de càrrega...)",
+    "Camins no pavimentats o pistes forestals; ascens per corda fixa; accés amb helicòpter; mitjans especialitzats (quad, moto de neu, animals de càrrega...)",
+    "Camins no pavimentats o pistes forestals; aproximació a peu; accés amb helicòpter",
+    "Observació visual des de punts elevats; aproximació a peu; consulta de mapes i GPS; accés amb helicòpter"
+   ],
+   "a": 0,
+   "e": "Apartat 2.1.3 (Accés), tipus d'accés possibles:\n· Camins no pavimentats o pistes forestals\n· Aproximació a peu\n· Accés amb helicòpter\n· Mitjans especialitzats (quad, moto de neu, animals de càrrega...)\nL'ascens per corda fixa és una maniobra bàsica amb cordes (4.2.4) i substitueix l'aproximació a peu. Una altra opció omet els mitjans especialitzats. L'observació des de punts elevats i la consulta de mapes i GPS formen part del reconeixement i valoració inicial (3.2).",
+   "p": "9"
+  },
+  {
+   "id": "t31-d023",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins passos estableix el manual de salvaments en el medi natural terrestre per a l'organització de la intervenció en recerques, en l'ordre en què els presenta?",
+   "o": [
+    "Establir el Centre de Comandament; establir i protegir l'Últim Punt d'Albirament (UPA); definir l'àrea de la recerca; assignar recursos i constituir equips de recerca; coordinació multidisciplinària; comunicació i registre de dades",
+    "Establir i protegir l'Últim Punt d'Albirament (UPA); establir el Centre de Comandament; definir l'àrea de la recerca; assignar recursos i constituir equips de recerca; coordinació multidisciplinària; comunicació i registre de dades",
+    "Establir i protegir l'Últim Punt d'Albirament (UPA); establir el Centre de Comandament; assignar recursos i constituir equips de recerca; coordinació multidisciplinària; comunicació i registre de dades",
+    "Establir i protegir l'Últim Punt d'Albirament (UPA); establir el Centre de Comandament; definir l'àrea de la recerca; activar el Grup caní de recerca; coordinació multidisciplinària; comunicació i registre de dades"
+   ],
+   "a": 1,
+   "e": "Apartat 6 (Organització de la intervenció en recerques):\n6.1 Establir i protegir l'UPA\n6.2 Establir el Centre de Comandament\n6.3 Definir l'àrea de la recerca\n6.4 Assignar recursos i constituir equips de recerca\n6.5 Coordinació multidisciplinària\n6.6 Comunicació i registre de dades\nUna opció inverteix els dos primers passos; l'UPA s'ha de localitzar i protegir de manera immediata. Una altra omet la definició de l'àrea de recerca, que es determina a partir de l'UPA. Activar el Grup caní no és un dels passos i substitueix l'assignació de recursos i equips.",
+   "p": "23-24"
+  },
+  {
+   "id": "t31-d024",
+   "tema": 31,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de salvaments en el medi natural terrestre, en què es basen els fonaments de la seguretat operativa?",
+   "o": [
+    "En la previsió, la formació i la capacitat d'improvisació",
+    "En la previsió, la formació, l'autoprotecció i la rapidesa d'execució",
+    "En la previsió, la formació i l'autoprotecció",
+    "En la zonificació, els ancoratges certificats i la gestió de cordes"
+   ],
+   "a": 2,
+   "e": "Apartat 7.1 (Principis bàsics de seguretat): «Els fonaments de la seguretat operativa es basen en la previsió, la formació i l'autoprotecció».\nLa improvisació no hi figura i substitueix l'autoprotecció. La rapidesa d'execució no és un dels fonaments. Zonificació, sistemes d'ancoratge certificats i gestió de cordes formen part del resum de mesures del mateix apartat, no dels tres fonaments.",
+   "p": "24"
   }
  ]
 }

@@ -2295,6 +2295,125 @@
    "a": 3,
    "e": "Davant fuites i risc d'incendi, el manual recull la inspecció visual i detecció de fuites, la instal·lació d'extinció preventiva (mànega, escuma o extintors) i la desconnexió de bateries sempre que sigui possible. La identificació de components d'alta tensió i els guants aïllants són mesures de l'apartat de risc elèctric (vehicles híbrids o elèctrics).",
    "p": "36-37"
+  },
+  {
+   "id": "t32-d014",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'accidents de mobilitat viària, quins són els moviments simples possibles d'un vehicle en ordre de marxa?",
+   "o": [
+    "Desplaçament longitudinal, balanceig, capcineig i bolcada lateral",
+    "Desplaçament longitudinal, balanceig i capcineig",
+    "Desplaçament lateral, balanceig, capcineig i guinyada",
+    "Desplaçament longitudinal, balanceig, capcineig i guinyada"
+   ],
+   "a": 3,
+   "e": "Apartat 2.1.3 (Moviments possibles d'un vehicle en ordre de marxa):\n· Desplaçament longitudinal: endavant i endarrere en el sentit de la marxa\n· Balanceig: pivotant a dreta i esquerra\n· Capcineig: pivotant endavant i endarrere\n· Guinyada: a dreta o esquerra sobre un eix vertical\nLa bolcada lateral és un moviment complex, no simple, i substitueix la guinyada. Una altra opció omet la guinyada. El desplaçament simple és longitudinal, no lateral.",
+   "p": "8-9"
+  },
+  {
+   "id": "t32-d015",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins són els grans tipus de seguretat dels vehicles, segons el manual d'accidents de mobilitat viària amb la correcció de la Guia orientativa?",
+   "o": [
+    "Seguretat primària o activa; seguretat secundària o passiva; seguretat terciària",
+    "Seguretat primària o passiva; seguretat secundària o activa; seguretat terciària",
+    "Seguretat primària o activa; seguretat secundària o passiva",
+    "Seguretat primària o activa; seguretat secundària o passiva; seguretat estructural (ECE R66)"
+   ],
+   "a": 0,
+   "e": "Apartat 2.1.4 (Seguretat dels vehicles), amb la correcció de la Guia (on deia «b. Seguretat primària o activa» ha de dir «b. Seguretat secundària o passiva»):\n· Seguretat primària o activa: prevé l'accident (ABS, ESP...)\n· Seguretat secundària o passiva: minimitza les lesions (cinturons, airbags...)\n· Seguretat terciària: actua després de l'accident (eCall...)\nUna opció intercanvia activa i passiva. Una altra deixa fora la seguretat terciària. La normativa ECE R66 tracta la resistència de la superestructura dels autobusos en bolcada, no és un dels tres tipus.",
+   "p": "9-10"
+  },
+  {
+   "id": "t32-d016",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'accidents de mobilitat viària, amb la correcció de la Guia orientativa, quins tipus de maniobres es distingeixen en les intervencions de rescat?",
+   "o": [
+    "Maniobres d'estabilització, d'abordatge i d'excarceració",
+    "Maniobres d'estabilització, d'abordatge, d'excarceració i complementàries",
+    "Maniobres d'estabilització, d'abordatge, d'excarceració i de desmunt de sostre",
+    "Maniobres d'estabilització, d'alliberament immediat, d'excarceració i complementàries"
+   ],
+   "a": 1,
+   "e": "Apartat 4: la Guia orientativa corregeix «tres tipus de maniobres» per «quatre tipus de maniobres»:\n· Maniobres d'estabilització\n· Maniobres d'abordatge\n· Maniobres d'excarceració\n· Maniobres complementàries\nL'opció de tres tipus és el text sense corregir i oblida les complementàries. El desmunt de sostre és una maniobra d'abordatge, no un tipus propi. L'alliberament immediat és un tipus d'alliberament de les víctimes (3.2.5), no de maniobra.",
+   "p": "24"
+  },
+  {
+   "id": "t32-d017",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines són les maniobres d'abordatge més habituals, segons el manual d'accidents de mobilitat viària?",
+   "o": [
+    "Gestió dels vidres; obertura de portes laterals i porta del darrere; desplaçament de muntant B; desmunts de sostre",
+    "Gestió dels vidres; obertura de portes laterals i porta del darrere; desmunts de sostre",
+    "Gestió dels vidres; obertura de portes laterals i porta del darrere; desmunts laterals; desmunts de sostre",
+    "Gestió dels vidres; abatiment de seient (catalana); tall de volant; desmunts de sostre"
+   ],
+   "a": 2,
+   "e": "Apartat 4.2 (Maniobres d'abordatge), les més habituals:\n· Gestió dels vidres\n· Obertura de portes laterals i porta del darrere\n· Desmunts laterals\n· Desmunts de sostre\nEl desplaçament de muntant B és una maniobra d'excarceració (4.3). Una altra opció omet els desmunts laterals. L'abatiment de seient i el tall de volant són maniobres complementàries (4.4).",
+   "p": "27"
+  },
+  {
+   "id": "t32-d018",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines són les maniobres d'excarceració més habituals, segons el manual d'accidents de mobilitat viària?",
+   "o": [
+    "Desplaçament de volant i columna de direcció; desplaçament de davantal; desplaçament de muntant B; desplaçament de sostre; tall de volant",
+    "Desplaçament de volant i columna de direcció; desplaçament de muntant B; desplaçament de sostre; elevació de volant",
+    "Desplaçament de volant i columna de direcció; desmunt lateral; desplaçament de muntant B; desmunt total de sostre; elevació de volant",
+    "Desplaçament de volant i columna de direcció; desplaçament de davantal; desplaçament de muntant B; desplaçament de sostre; elevació de volant"
+   ],
+   "a": 3,
+   "e": "Apartat 4.3 (Maniobres d'excarceració), per alliberar víctimes en atrapament físic 2:\n· Desplaçament de volant i columna de direcció\n· Desplaçament de davantal\n· Desplaçament de muntant B\n· Desplaçament de sostre\n· Elevació de volant\nEl tall de volant és una maniobra complementària (4.4). Una altra opció omet el desplaçament de davantal. El desmunt lateral i el desmunt total de sostre són maniobres d'abordatge (4.2).",
+   "p": "31"
+  },
+  {
+   "id": "t32-d019",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines són les maniobres complementàries més habituals, segons el manual d'accidents de mobilitat viària amb la correcció de la Guia orientativa?",
+   "o": [
+    "Desplaçament o tall de pedals; desplaçament o tall del seient; abatiment de seient (catalana); tall de volant; elevació de sostre amb separador (tenda)",
+    "Desplaçament o tall de pedals; desplaçament o tall del seient (catalana); abatiment de seient; tall de volant; elevació de sostre amb separador (tenda)",
+    "Desplaçament o tall de pedals; desplaçament o tall del seient; abatiment de seient (catalana); desplaçament de davantal; elevació de sostre amb separador (tenda)",
+    "Desplaçament o tall de pedals; desplaçament o tall del seient; abatiment de seient (catalana); tall de volant"
+   ],
+   "a": 0,
+   "e": "Apartat 4.4 (Maniobres complementàries), amb la correcció de la Guia:\n· Desplaçament o tall de pedals\n· Desplaçament o tall del seient\n· Abatiment de seient (catalana)\n· Tall de volant\n· Elevació de sostre amb separador (tenda)\nL'opció que posa «catalana» al desplaçament del seient reprodueix el text sense corregir: la catalana és l'abatiment de seient. El desplaçament de davantal és una maniobra d'excarceració (4.3). Una altra opció omet l'elevació de sostre amb separador (tenda).",
+   "p": "33"
+  },
+  {
+   "id": "t32-d020",
+   "tema": 32,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins mecanismes generals de lesió descriu el manual d'accidents de mobilitat viària en la biomecànica de l'accident de trànsit?",
+   "o": [
+    "Flexió, extensió, tracció, compressió i cisallament",
+    "Flexió, extensió, tracció, compressió i torsió",
+    "Flexió, extensió, compressió i torsió",
+    "Flexió, extensió, capcineig, balanceig i torsió"
+   ],
+   "a": 1,
+   "e": "Apartat 3.2.6 b) (Mecanismes generals de lesió):\n· Flexió: fractures transversals\n· Extensió: fractures transversals i luxacions\n· Tracció: estrips cutanis i musculars i luxacions\n· Compressió: fractures comminutes\n· Torsió: fractures espiroides\nEl cisallament no figura entre els mecanismes i substitueix la torsió. Una altra opció omet la tracció. Capcineig i balanceig són moviments del vehicle en ordre de marxa (2.1.3), no mecanismes de lesió.",
+   "p": "23-24"
   }
  ]
 }

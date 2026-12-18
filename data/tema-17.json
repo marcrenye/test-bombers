@@ -1939,6 +1939,108 @@
    "a": 0,
    "e": "El pla de comunicacions, responsabilitat del cap d'intervenció i proporcional a l'incident, ha de respectar l'estructura jeràrquica i preveure canals diferenciats si cal segmentar l'escenari per sectors geogràfics o funcionals. No depèn de la presència d'altres cossos ni d'un centre de comandament, i no és obligatori sempre.",
    "p": "13"
+  },
+  {
+   "id": "t17-d018",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.COMU.000, quins són els elements bàsics que s'han d'identificar en tot procés de comunicació?",
+   "o": [
+    "Emissor, receptor, canal, codi, missatge i retroalimentació.",
+    "Emissor, receptor, canal, codi, missatge i situació o context.",
+    "Emissor, receptor, canal, missatge i situació o context.",
+    "Emissor, receptor, canal, codi, soroll i situació o context."
+   ],
+   "a": 1,
+   "e": "Apartat 2.1 (Elements bàsics de la comunicació). El manual hi enumera sis elements:\n· Emissor: qui emet el missatge\n· Receptor: qui el rep\n· Canal: mitjà físic pel qual es transmet\n· Codi: conjunt de signes i regles\n· Missatge: contingut que es vol transmetre\n· Situació o context: situació en què es desenvolupa l'acte comunicatiu\nLa «retroalimentació» no és cap dels elements de la llista (ocupa el lloc de la situació o context); el «soroll» tampoc no hi figura (substitueix el missatge); i la llista de cinc elements s'ha deixat el codi.",
+   "p": "6"
+  },
+  {
+   "id": "t17-d019",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.COMU.000, quines característiques compleix una bona comunicació operativa?",
+   "o": [
+    "És clara, precisa, breu, disciplinada i confirmada.",
+    "És clara, precisa, breu, estructurada i confirmada.",
+    "És clara, precisa, breu i confirmada.",
+    "És clara, precisa, breu, estructurada i repetida."
+   ],
+   "a": 1,
+   "e": "Apartat 2.4 (Com és una bona comunicació operativa?). Les cinc característiques són:\n· Clara: evita ambigüitats\n· Precisa: transmet exactament el que es vol dir, amb dades concretes\n· Breu: mínim de paraules per al màxim d'informació útil\n· Estructurada: segueix una pauta coneguda per emissor i receptor\n· Confirmada: el receptor entén i respon («Rebut», «Afirmatiu»...)\n«Disciplinada» prové dels principis de la introducció (brevetat, claredat i disciplina), però no és una de les cinc característiques; «repetida» no hi figura (la repetició de dades és una pauta per a entorns difícils, apartat 2.6.7); i la llista de quatre s'ha deixat «estructurada».",
+   "p": "7"
+  },
+  {
+   "id": "t17-d020",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.COMU.000, com s'organitzen les comunicacions per ràdio en les intervencions habituals (apartat 4.2)?",
+   "o": [
+    "Canal de treball d'agrupació, canal en mode directe i grups especials (mitjans aeris o marítims).",
+    "Canal de treball d'agrupació, canal del sector i grups especials (mitjans aeris o marítims).",
+    "Canal de trànsit, canal en mode directe i grups especials (mitjans aeris o marítims).",
+    "Canal de treball d'agrupació, canal de trànsit, canal en mode directe i grups especials (mitjans aeris o marítims)."
+   ],
+   "a": 0,
+   "e": "Apartat 4.2 (Organització de les comunicacions en intervencions habituals). Els subapartats són:\n· 4.2.1 Canal de treball d'agrupació (canal principal de la intervenció ordinària)\n· 4.2.2 Canal en mode directe\n· 4.2.3 Grups especials (mitjans aeris o marítims)\nEl canal del sector i el canal de trànsit pertanyen a l'organització en gran emergència (apartat 4.3), no a la de les intervencions habituals; per això són intrusos tant si substitueixen un element com si s'afegeixen a la llista.",
+   "p": "14-15"
+  },
+  {
+   "id": "t17-d021",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.COMU.000, en quins canals o grups de treball es divideix el sistema de comunicacions per ràdio en una gran emergència?",
+   "o": [
+    "Canal de trànsit, canal del servei (general o de comandament), canal del sector i canal directe.",
+    "Canal de trànsit, canal del servei (general o de comandament), canal de treball d'agrupació i canal directe.",
+    "Canal de trànsit, canal del servei (general o de comandament) i canal del sector.",
+    "Canal de trànsit, canal del servei (general o de comandament), canal del sector i canal de grups especials."
+   ],
+   "a": 0,
+   "e": "Apartat 4.3 (Organització de les comunicacions en gran emergència). Els quatre canals són:\n· 4.3.1 Canal de trànsit: unitats que es desplacen cap al servei\n· 4.3.2 Canal del servei (general o de comandament): «columna vertebral» del comandament\n· 4.3.3 Canal del sector: coordinació interna de cada sector\n· 4.3.4 Canal directe: comunicació per proximitat\nEl canal de treball d'agrupació i els grups especials són propis de les intervencions habituals (apartat 4.2); i la llista de tres canals s'ha deixat el canal directe.",
+   "p": "15-16"
+  },
+  {
+   "id": "t17-d022",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.COMU.000, quines són les particularitats de la comunicació per ràdio?",
+   "o": [
+    "No hi ha comunicació visual; la informació pot ser escoltada per tercers; només un emissor pot parlar alhora; el missatge sempre arriba a la sala de control.",
+    "No hi ha comunicació visual; només un emissor pot parlar alhora; el canal és un recurs compartit.",
+    "No hi ha comunicació visual; la informació pot ser escoltada per tercers; només un emissor pot parlar alhora; el canal és un recurs compartit.",
+    "No hi ha comunicació visual; la informació és confidencial i no la poden escoltar tercers; només un emissor pot parlar alhora; el canal és un recurs compartit."
+   ],
+   "a": 2,
+   "e": "Apartat 2.2 (Particularitats de la comunicació per ràdio). Les quatre particularitats són:\n· No hi ha comunicació visual (cal ser més explícits i precisos)\n· La informació pot ser escoltada per tercers (cal mantenir la professionalitat)\n· Només un emissor pot parlar alhora (s'han d'evitar interferències)\n· El canal és un recurs compartit (cal ser breu i rellevant)\nQue el missatge «sempre arriba a la sala de control» no és cap particularitat (en mode directe, per exemple, no hi arriba); dir que la informació és confidencial contradiu el manual, que avisa que la poden escoltar tercers; i la llista de tres s'ha deixat que la informació pot ser escoltada per tercers.",
+   "p": "6"
+  },
+  {
+   "id": "t17-d023",
+   "tema": 17,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines recomanacions operatives recull l'apartat 5.5 del MAN.COMU.000 per a l'ús del transceptor durant les intervencions?",
+   "o": [
+    "Conèixer les funcionalitats del transceptor; utilitzar trucades individuals per transmetre les ordres de maniobra; comprovar el mode i la cobertura abans d'iniciar la intervenció; revisar l'estat de la bateria abans i durant la intervenció; mantenir el micròfon a la distància i posició correctes.",
+    "Conèixer les funcionalitats del transceptor; evitar trucades individuals o telefòniques durant la maniobra; comprovar el mode i la cobertura abans d'iniciar la intervenció; mantenir el micròfon a la distància i posició correctes.",
+    "Conèixer les funcionalitats del transceptor; evitar trucades individuals o telefòniques durant la maniobra; comprovar el mode i la cobertura abans d'iniciar la intervenció; revisar l'estat de la bateria abans i durant la intervenció; mantenir el micròfon a la distància i posició correctes.",
+    "Conèixer les funcionalitats del transceptor; evitar trucades individuals o telefòniques durant la maniobra; activar el mode repetidor en entrar en interiors; revisar l'estat de la bateria abans i durant la intervenció; mantenir el micròfon a la distància i posició correctes."
+   ],
+   "a": 2,
+   "e": "Apartat 5.5 (Recomanacions operatives). Les cinc recomanacions són:\n· Conèixer les funcionalitats del transceptor\n· Evitar trucades individuals o telefòniques durant la maniobra\n· Comprovar el mode i la cobertura abans d'iniciar una intervenció\n· Revisar l'estat de bateria abans i durant la intervenció\n· Mantenir el micròfon a la distància i posició correctes (2–3 cm)\nUtilitzar trucades individuals per a les ordres de maniobra és just el contrari del que es recomana (aïllen el terminal de les comunicacions de grup); activar el mode repetidor no és cap recomanació de l'apartat (és una funció avançada que s'activa amb autorització del comandament) i ocupa el lloc de la comprovació del mode i la cobertura; i la llista de quatre s'ha deixat la revisió de la bateria.",
+   "p": "24-25"
   }
  ]
 }

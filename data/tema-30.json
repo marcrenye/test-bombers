@@ -1982,6 +1982,108 @@
    "a": 0,
    "e": "La crida i escolta consisteix a aturar completament l'activitat i fer silenci absolut. Per als geòfons, que detecten vibracions, els equips s'han de retirar del perímetre immediat i aturar qualsevol activitat. Retirar els equips de la zona calenta és una pauta de la recerca canina.",
    "p": "10-12"
+  },
+  {
+   "id": "t30-d016",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "En quins grans tipus classifica habitualment Bombers els col·lapses estructurals, segons el manual d'estructures col·lapsades?",
+   "o": [
+    "Col·lapse total, col·lapse parcial i col·lapse progressiu",
+    "Col·lapse total, col·lapse parcial, col·lapse secundari i col·lapse diferit",
+    "Col·lapse total, col·lapse parcial i col·lapse secundari",
+    "Col·lapse vertical, col·lapse horitzontal i col·lapse inclinat"
+   ],
+   "a": 2,
+   "e": "Apartat 2.1 (Tipus de col·lapses): en l'àmbit de Bombers es classifiquen en col·lapse total, col·lapse parcial i col·lapse secundari.\nEl «progressiu» no és cap dels tipus (el manual parla de fallida sobtada o progressiva en la definició). «Diferit» és una forma en què es pot produir el col·lapse total, no un quart tipus. Vertical, horitzontal i inclinat són els grups d'apuntalaments segons la direcció de la càrrega.",
+   "p": "7"
+  },
+  {
+   "id": "t30-d017",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'estructures col·lapsades, quins elements formen un apuntalament vertical bàsic?",
+   "o": [
+    "Sotapont, tornapuntes i jaç de taulons",
+    "Tornapuntes, punts d'ancoratge ferms i falques",
+    "Sotapont, puntals, jaç de taulons i eslingues de tensió",
+    "Sotapont, puntals i jaç de taulons"
+   ],
+   "a": 3,
+   "e": "Apartat 4.1 (Apuntalaments verticals), elements d'un apuntalament vertical bàsic:\n· Sotapont: tauló que recull i reparteix la càrrega de l'element danyat\n· Puntals: elements regulables que transfereixen la càrrega cap avall\n· Jaç de taulons: taulons a la base que distribueixen el pes\nLes tornapuntes són els elements oblics dels apuntalaments inclinats; en una opció substitueixen els puntals. La llista de tornapuntes, punts d'ancoratge ferms i falques correspon als components dels apuntalaments inclinats (4.3). Les eslingues de tensió no formen part de l'apuntalament vertical bàsic.",
+   "p": "13"
+  },
+  {
+   "id": "t30-d018",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins criteris de seguretat destaca el manual d'estructures col·lapsades en l'emplaçament i el desplegament de la intervenció (apartat 6.1)?",
+   "o": [
+    "Establir control d'accessos; identificar els riscos principals; posicionament d'un guaita; equip SOS",
+    "Establir control d'accessos; identificar els riscos principals; posicionament d'un guaita; control de circulació",
+    "Establir control d'accessos; identificar els riscos principals; equip SOS",
+    "Look (guaita); ancoratge; comunicacions; escapament"
+   ],
+   "a": 0,
+   "e": "Apartat 6.1 (Emplaçament de vehicles i criteris de seguretat):\n· Establir control d'accessos\n· Identificar els riscos principals\n· Posicionament d'un guaita\n· Equip SOS\nEl control de circulació és una mesura bàsica per a la població afectada (6.2) i substitueix l'equip SOS. Una altra opció omet el guaita. Look, ancoratge, comunicacions i escapament són part del protocol LACES (6.4), que a més té la S de seguretat.",
+   "p": "20"
+  },
+  {
+   "id": "t30-d019",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins riscos específics en escenaris d'estructures col·lapsades recull el manual a l'apartat 6.6?",
+   "o": [
+    "Col·lapse secundari; caigudes a diferent nivell; atmosferes tòxiques; risc elèctric; fuites i acumulacions d'aigua; risc biològic",
+    "Col·lapse secundari; caigudes a diferent nivell; atmosferes tòxiques; risc elèctric; fuites i acumulacions d'aigua; incendis latents",
+    "Col·lapse secundari; caigudes a diferent nivell; atmosferes tòxiques; risc elèctric; incendis latents",
+    "Col·lapse secundari; caigudes a diferent nivell; atmosferes tòxiques; risc de BLEVE; fuites i acumulacions d'aigua; incendis latents"
+   ],
+   "a": 1,
+   "e": "Apartat 6.6 (Riscos específics en escenaris d'estructures col·lapsades):\n· Col·lapse secundari\n· Caigudes a diferent nivell\n· Riscos per atmosferes tòxiques\n· Risc elèctric\n· Risc de fuites i acumulacions d'aigua\n· Incendis latents\nEl risc biològic no és cap dels riscos d'aquest apartat i substitueix els incendis latents. Una altra opció sembla completa però hi falten les fuites i acumulacions d'aigua. El risc de BLEVE no hi figura i substitueix el risc elèctric.",
+   "p": "24"
+  },
+  {
+   "id": "t30-d020",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'estructures col·lapsades, quins són els objectius de la valoració tècnica inicial abans d'intervenir (apartat 3.1)?",
+   "o": [
+    "Determinar si és segur accedir; identificar els riscos estructurals o ambientals immediats; localitzar les víctimes amb geòfons i càmeres; establir les zones a evitar i els possibles espais segurs o refugis",
+    "Determinar si és segur accedir; identificar els riscos estructurals o ambientals immediats; establir les zones a evitar i els possibles espais segurs o refugis",
+    "Determinar si és segur accedir; identificar els riscos estructurals o ambientals immediats; planificar punts d'entrada, rutes de treball i zones d'evacuació; establir les zones a evitar i els possibles espais segurs o refugis",
+    "Determinar si és segur accedir; mantenir el màxim silenci possible; reduir el nombre d'intervinents dins la zona calenta; evitar moure la runa innecessàriament"
+   ],
+   "a": 2,
+   "e": "Apartat 3.1 (Recerca física), objectius de la valoració:\n· Determinar si és segur accedir a l'estructura o zona col·lapsada\n· Identificar els riscos estructurals o ambientals immediats\n· Planificar punts d'entrada, rutes de treball i zones d'evacuació\n· Establir les zones a evitar i els potencials espais segurs o refugis\nLocalitzar víctimes amb geòfons i càmeres és la recerca instrumentalitzada (3.2), posterior a la recerca física. Una altra opció omet la planificació d'entrades i rutes. Mantenir silenci, reduir intervinents i no moure runa són condicions d'eficàcia de la recerca física, no objectius de la valoració.",
+   "p": "10"
+  },
+  {
+   "id": "t30-d021",
+   "tema": 30,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'estructures col·lapsades, quins són els components principals dels apuntalaments inclinats?",
+   "o": [
+    "Sotapont; puntals; jaç de taulons",
+    "Tornapuntes; punts d'ancoratge ferms a la base i a la zona superior; jaç de taulons",
+    "Tornapuntes; punts d'ancoratge ferms a la base i a la zona superior; falques i reforços addicionals, si cal; cables d'acer tensats",
+    "Tornapuntes; punts d'ancoratge ferms a la base i a la zona superior; falques i reforços addicionals, si cal"
+   ],
+   "a": 3,
+   "e": "Apartat 4.3 (Apuntalaments inclinats), components principals:\n· Tornapuntes: elements oblics que fan de puntal inclinat\n· Punts d'ancoratge ferms a la base i a la zona superior\n· Falques i reforços addicionals, si cal\nSotapont, puntals i jaç de taulons són els elements de l'apuntalament vertical bàsic (4.1). El jaç de taulons hi substitueix les falques. Els cables d'acer tensats no hi figuren.",
+   "p": "16"
   }
  ]
 }

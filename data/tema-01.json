@@ -3148,6 +3148,91 @@
    "a": 2,
    "e": "Les condicions són la nacionalitat, la majoria d'edat i no estar apartat de la funció pública per sentència ferma. No cal ser diputat ni s'esmenta el veïnatge administratiu, que és el criteri de la condició política de catalans de l'article 7 de l'EAC.",
    "p": "20"
+  },
+  {
+   "id": "t01-d021",
+   "tema": 1,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari (apartat 3.1), quins són els principis de l'organització de l'Administració de la Generalitat?",
+   "o": [
+    "Objectivitat, legalitat, coordinació, transparència, desconcentració i descentralització.",
+    "Objectivitat, legalitat, jerarquia, transparència, desconcentració i descentralització.",
+    "Objectivitat, legalitat, coordinació, transparència i descentralització.",
+    "Eficàcia, legalitat, coordinació, transparència, desconcentració i descentralització."
+   ],
+   "a": 0,
+   "e": "Apartat 3.1 del tema 1: els principis de l'organització de l'Administració de la Generalitat són sis:\n· Objectivitat\n· Legalitat\n· Coordinació\n· Transparència\n· Desconcentració\n· Descentralització\nFalla: posar «jerarquia» en lloc de coordinació (és un principi de l'art. 103 CE, no d'aquesta llista); ometre la desconcentració; i posar «eficàcia» (també de l'art. 103 CE) en lloc d'objectivitat.",
+   "p": "25"
+  },
+  {
+   "id": "t01-d022",
+   "tema": 1,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari, quines són les «altres institucions de la Generalitat» que regula el capítol V del títol II de l'Estatut d'autonomia?",
+   "o": [
+    "Consell de Garanties Estatutàries, Síndic de Greuges, Sindicatura de Comptes i Comissió Jurídica Assessora.",
+    "Consell de Garanties Estatutàries, Síndic de Greuges, Sindicatura de Comptes i Consell de l'Audiovisual de Catalunya.",
+    "Consell de Garanties Estatutàries, Síndic de Greuges, Tribunal Superior de Justícia i Consell de l'Audiovisual de Catalunya.",
+    "Consell de Garanties Estatutàries, Síndic de Greuges, Sindicatura de Comptes, Consell de l'Audiovisual de Catalunya i Consell de Treball, Econòmic i Social."
+   ],
+   "a": 1,
+   "e": "Apartat 2.2.3 (capítol 5) i art. 2 EAC: les altres institucions de la Generalitat són quatre:\n· Consell de Garanties Estatutàries\n· Síndic de Greuges\n· Sindicatura de Comptes\n· Consell de l'Audiovisual de Catalunya\nFalla: la Comissió Jurídica Assessora i el Consell de Treball, Econòmic i Social són òrgans consultius del Govern, no institucions del capítol V (un hi substitueix la Sindicatura i l'altre hi sobra); el TSJC és poder judicial (títol III).",
+   "p": "21"
+  },
+  {
+   "id": "t01-d023",
+   "tema": 1,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari, quins són els principis bàsics del Govern de la Generalitat?",
+   "o": [
+    "Direcció presidencial, col·legialitat, organització en departaments, jerarquia i transversalitat, i desconcentració i descentralització.",
+    "Direcció presidencial, col·legialitat, organització en departaments, coordinació i transversalitat, i objectivitat i legalitat.",
+    "Direcció presidencial, col·legialitat, organització en departaments, coordinació i transversalitat, i desconcentració i descentralització.",
+    "Direcció presidencial, organització en departaments, coordinació i transversalitat, i desconcentració i descentralització."
+   ],
+   "a": 2,
+   "e": "Apartat 2.2.3, El Govern (capítol 3, secció 1a): els principis bàsics del Govern són:\n· Direcció presidencial\n· Col·legialitat\n· Organització en conselleries/departaments\n· Coordinació i transversalitat\n· Desconcentració i descentralització\nFalla: canviar «coordinació» per «jerarquia»; substituir el darrer parell per «objectivitat i legalitat» (que són principis de l'organització de l'Administració, apartat 3.1); i ometre la col·legialitat.",
+   "p": "20"
+  },
+  {
+   "id": "t01-d024",
+   "tema": 1,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari (títol VI de l'EAC), per quins principis es regeixen les finances dels governs locals?",
+   "o": [
+    "Suficiència de recursos, solidaritat, autonomia i responsabilitat fiscal.",
+    "Autonomia financera, coordinació, solidaritat i transparència.",
+    "Suficiència de recursos, equitat, autonomia, responsabilitat fiscal i lleialtat institucional.",
+    "Suficiència de recursos, equitat, autonomia i responsabilitat fiscal."
+   ],
+   "a": 3,
+   "e": "Apartat 2.2.7, Les finances dels governs locals (capítol 3): es regeixen pels principis de:\n· Suficiència de recursos\n· Equitat\n· Autonomia\n· Responsabilitat fiscal\nFalla: la «solidaritat» substitueix l'equitat; «autonomia financera, coordinació, solidaritat i transparència» són els principis del finançament de la Generalitat (capítol 1), no dels governs locals; i la «lleialtat institucional» hi sobra.",
+   "p": "24"
+  },
+  {
+   "id": "t01-d025",
+   "tema": 1,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el títol VIII de la Constitució espanyola, en quines entitats s'organitza territorialment l'Estat?",
+   "o": [
+    "En municipis, en províncies i en les comunitats autònomes que es constitueixin.",
+    "En municipis, en comarques i en les comunitats autònomes que es constitueixin.",
+    "En municipis, en vegueries i en les comunitats autònomes que es constitueixin.",
+    "En municipis, en províncies, en comarques i en les comunitats autònomes que es constitueixin."
+   ],
+   "a": 0,
+   "e": "Apartat 1.2.9 (títol VIII CE): l'Estat s'organitza territorialment en:\n· Municipis\n· Províncies\n· Comunitats autònomes que es constitueixin\nTotes gaudeixen d'autonomia per gestionar els seus interessos.\nFalla: les comarques i les vegueries pertanyen a l'organització territorial de Catalunya (EAC), no a la de l'Estat; una opció les hi posa en lloc de les províncies i una altra hi afegeix les comarques.",
+   "p": "13"
   }
  ]
 }

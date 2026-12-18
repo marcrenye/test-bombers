@@ -1929,6 +1929,125 @@
    "a": 0,
    "e": "Les conques petites amb pendents acusades i el pas de cabal nul a onada destructiva en minuts són propis de les inundacions per avinguda sobtada (flash floods); les fluvials són habituals en conques grans i rius principals. Les altres tres afirmacions reprodueixen el manual.",
    "p": "9"
+  },
+  {
+   "id": "t34-d014",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'intervenció en inundacions, quines parts d'un riu i punts crítics cal conèixer?",
+   "o": [
+    "Llera, marge, terrasses fluvials, meandre i aiguabarreig",
+    "Llera, marge, terrasses fluvials, meandre i con de dejecció",
+    "Llera, marge, meandre i aiguabarreig",
+    "Capçalera, tram mitjà, terrasses fluvials, meandre i desembocadura"
+   ],
+   "a": 0,
+   "e": "Apartat 2.2 (Parts d'un riu i punts crítics):\n· Llera: canal per on circula normalment l'aigua\n· Marge: zones contigües a la llera\n· Terrasses fluvials: elevacions al costat del riu\n· Meandre: corba del riu\n· Aiguabarreig: confluència de dos rius o rieres\nEl con de dejecció s'esmenta com a element detectable al mapa interactiu de Protecció Civil (3.2), no com a part del riu, i substitueix l'aiguabarreig. Una altra opció omet les terrasses fluvials. Capçalera, tram mitjà i desembocadura són trams fluvials (2.1.1).",
+   "p": "8"
+  },
+  {
+   "id": "t34-d015",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus d'inundacions descriu el manual d'intervenció en inundacions?",
+   "o": [
+    "Fluvials, per avinguda sobtada (flash floods), costaneres i per desglaç",
+    "Fluvials, per avinguda sobtada (flash floods), costaneres i urbanes",
+    "Fluvials, per avinguda sobtada (flash floods) i urbanes",
+    "D'inundació freqüent, ocasional, excepcional i urbanes"
+   ],
+   "a": 1,
+   "e": "Apartat 2.3 (Tipus d'inundacions):\n· Inundacions fluvials\n· Inundacions per avinguda sobtada (flash floods)\n· Inundacions costaneres\n· Inundacions urbanes\nLes inundacions per desglaç no hi figuren i substitueixen les urbanes. Una altra opció omet les costaneres. Freqüent, ocasional i excepcional no són tipus d'inundació: recorden la manera de qualificar els episodis segons el període de retorn (2.4), i aquella opció deixa fora les fluvials, les sobtades i les costaneres.",
+   "p": "9"
+  },
+  {
+   "id": "t34-d016",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el règim hídric, en quins tipus classifica els rius el manual d'intervenció en inundacions?",
+   "o": [
+    "Rius permanents, rius intermitents i rius canalitzats",
+    "Tram alt (capçalera), tram mitjà i tram baix",
+    "Rius permanents, rius intermitents i torrents i rieres",
+    "Rius permanents, rius intermitents, rius efímers i torrents i rieres"
+   ],
+   "a": 2,
+   "e": "Apartat 2.1.2 (Classificació dels rius segons el règim hídric):\n· Rius permanents: aigua tot l'any\n· Rius intermitents: només en determinades èpoques\n· Torrents i rieres: normalment secs, risc molt alt de flash floods\nEls «rius canalitzats» no són una categoria (el manual parla de rieres urbanes canalitzades com a falsa sensació de seguretat). Tram alt, mitjà i baix és la classificació per trams fluvials (2.1.1). Els «rius efímers» no hi figuren.",
+   "p": "8"
+  },
+  {
+   "id": "t34-d017",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins factors que augmenten el risc d'inundació recull el manual a l'apartat 3.3?",
+   "o": [
+    "Saturació del sòl; urbanització de la llera o del marge; construcció de basses de laminació; manca de manteniment dels cursos d'aigua; coincidència amb marees altes; embotellament d'un pont o canalització",
+    "Saturació del sòl; urbanització de la llera o del marge; pèrdua de vegetació a la conca; manca de manteniment dels cursos d'aigua; embotellament d'un pont o canalització",
+    "Reforestació de la conca; urbanització de la llera o del marge; pèrdua de vegetació a la conca; manca de manteniment dels cursos d'aigua; coincidència amb marees altes; embotellament d'un pont o canalització",
+    "Saturació del sòl; urbanització de la llera o del marge; pèrdua de vegetació a la conca; manca de manteniment dels cursos d'aigua; coincidència amb marees altes; embotellament d'un pont o canalització"
+   ],
+   "a": 3,
+   "e": "Apartat 3.3 (Factors que augmenten el risc):\n· Saturació del sòl després de dies de pluja\n· Urbanització de la llera o del marge del riu\n· Pèrdua de vegetació a la conca\n· Manca de manteniment dels cursos d'aigua\n· Coincidència d'un episodi intens amb marees altes\n· Embotellament d'un pont o canalització urbana (efecte represa)\nLes basses de laminació són una mesura estructural per reduir el risc (1.4), no un factor que l'augmenti. Una altra opció omet la coincidència amb marees altes. La reforestació és una pràctica de gestió de conques que redueix l'escorrentia.",
+   "p": "13"
+  },
+  {
+   "id": "t34-d018",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins equips recull el manual d'intervenció en inundacions per al buidatge i l'extracció d'aigües i fangs?",
+   "o": [
+    "Autobombes, motobombes, electrobombes i bombes especials per a llots i aigües greixoses",
+    "Autobombes, motobombes, electrobombes i bombes de transvasament de productes químics",
+    "Autobombes, motobombes i bombes especials per a llots i aigües greixoses",
+    "Autobombes, dics de sacs terrers, gabions modulars i barreres temporals"
+   ],
+   "a": 0,
+   "e": "Apartat 4.1 (Buidatge i extracció d'aigües i fangs):\n· Autobombes: aigües clares o lleugerament brutes\n· Motobombes: llocs de difícil accés\n· Electrobombes: interiors o espais amb accés elèctric\n· Bombes especials per a llots i aigües greixoses\nLes bombes de transvasament de productes químics no hi figuren. Una altra opció omet les electrobombes. Sacs terrers, gabions i barreres temporals són eines de contenció i canalització (4.2).",
+   "p": "14"
+  },
+  {
+   "id": "t34-d019",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins altres riscos habituals en les intervencions per inundacions recull el manual a l'apartat 5.4?",
+   "o": [
+    "Hipotèrmia i hidrocució; risc elèctric; col·lapse estructural; contaminació de l'aigua; arrossegament i atrapament; risc d'allaus",
+    "Hipotèrmia i hidrocució; risc elèctric; col·lapse estructural; contaminació de l'aigua; arrossegament i atrapament; presència d'animals perillosos",
+    "Hipotèrmia i hidrocució; risc elèctric; contaminació de l'aigua; arrossegament i atrapament; presència d'animals perillosos",
+    "Hipotèrmia i hidrocució; risc elèctric; col·lapse estructural; risc de BLEVE; arrossegament i atrapament; presència d'animals perillosos"
+   ],
+   "a": 1,
+   "e": "Apartat 5.4 (Altres riscos habituals i mesures de prevenció):\n· Hipotèrmia i hidrocució per immersió en aigua freda\n· Risc elèctric\n· Col·lapse estructural\n· Contaminació de l'aigua\n· Arrossegament i atrapament\n· Presència d'animals de considerable envergadura o perillosos\nEl risc d'allaus no hi figura i substitueix els animals perillosos. Una altra opció omet el col·lapse estructural. El risc de BLEVE no hi figura i substitueix la contaminació de l'aigua.",
+   "p": "25-26"
+  },
+  {
+   "id": "t34-d020",
+   "tema": 34,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines maniobres de suport a la població i restabliment de serveis descriu el manual d'intervenció en inundacions?",
+   "o": [
+    "Retirada d'arbres, branques i obstacles; obertura de vies de comunicació; potabilització d'aigua; retirada de vehicles afectats; acompanyament i assistència a persones vulnerables",
+    "Retirada d'arbres, branques i obstacles; neteja de calçada i espais públics; retirada de vehicles afectats; acompanyament i assistència a persones vulnerables",
+    "Retirada d'arbres, branques i obstacles; obertura de vies de comunicació; neteja de calçada i espais públics; retirada de vehicles afectats; acompanyament i assistència a persones vulnerables",
+    "Retirada d'arbres, branques i obstacles; obertura de vies de comunicació; neteja de calçada i espais públics; valoració de l'afectació estructural; acompanyament i assistència a persones vulnerables"
+   ],
+   "a": 2,
+   "e": "Apartat 4.11 (Maniobres de suport a la població i restabliment de serveis):\n· Retirada d'arbres, branques i obstacles\n· Obertura de vies de comunicació\n· Neteja de calçada i espais públics\n· Retirada de vehicles afectats\n· Acompanyament i assistència a persones vulnerables\nLa potabilització d'aigua és una maniobra pròpia (4.3) i substitueix la neteja de calçada. Una altra opció omet l'obertura de vies de comunicació. La valoració de l'afectació estructural la fa el GREC (4.10) i substitueix la retirada de vehicles.",
+   "p": "21-22"
   }
  ]
 }

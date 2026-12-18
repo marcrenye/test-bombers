@@ -2253,6 +2253,125 @@
    "a": 3,
    "e": "El pla d'acció defineix l'estratègia, els objectius i els recursos, i ha de preveure els punts crítics. L'anàlisi de riscos globals i els sectors corresponen a la seguretat global de l'incident, les maniobres amb mètodes segurs a l'aplicació tàctica, i l'EPI i el LACES a la responsabilitat individual.",
    "p": "35"
+  },
+  {
+   "id": "t25-d017",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, en quines parts es pot identificar tot incendi forestal?",
+   "o": [
+    "Cap, flancs, cua, eix de propagació, perímetre de l'incendi i punt d'ancoratge.",
+    "Cap, flancs, cua, perímetre de l'incendi i focus secundaris.",
+    "Cap, flancs, cua, eix de propagació, perímetre de l'incendi i focus secundaris.",
+    "Cap, flancs, cua, eix de propagació, sectors parells i senars i focus secundaris."
+   ],
+   "a": 2,
+   "e": "Apartat 2.1 (Parts de l'incendi forestal):\n· 2.1.1 Cap\n· 2.1.2 Flancs\n· 2.1.3 Cua\n· 2.1.4 Eix de propagació\n· 2.1.5 Perímetre de l'incendi\n· 2.1.6 Focus secundaris\nEl punt d'ancoratge és un paràmetre del protocol LACES (apartat 5.4) i els sectors parells i senars són el criteri de denominació dels sectors (apartat 2.2), no parts de l'incendi; i la llista de cinc s'ha deixat l'eix de propagació.",
+   "p": "9-10"
+  },
+  {
+   "id": "t25-d018",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, com es classifiquen els incendis segons l'entorn on es produeixen?",
+   "o": [
+    "Incendi agrícola, incendi forestal, incendi d'interfície urbà-forestal (IUF) i incendi de capçades.",
+    "Incendi agrícola, incendi forestal i incendi d'interfície urbà-forestal (IUF).",
+    "Incendi agrícola, incendi forestal, incendi d'interfície urbà-forestal (IUF), incendi de vegetació urbana i incendi industrial.",
+    "Incendi agrícola, incendi forestal, incendi d'interfície urbà-forestal (IUF) i incendi de vegetació urbana."
+   ],
+   "a": 3,
+   "e": "Apartat 2.3 (Classificació segons l'entorn de l'incendi):\n· 2.3.1 Incendi agrícola\n· 2.3.2 Incendi forestal\n· 2.3.3 Incendi d'interfície urbà-forestal (IUF)\n· 2.3.4 Incendi de vegetació urbana\nEl foc de capçades pertany a la classificació segons l'estructura del combustible (apartat 2.4); l'incendi industrial no forma part d'aquesta classificació; i la llista de tres s'ha deixat l'incendi de vegetació urbana.",
+   "p": "12-13"
+  },
+  {
+   "id": "t25-d019",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, en quins tipus es classifiquen els incendis forestals segons l'estructura del combustible (l'estrat de vegetació que crema)?",
+   "o": [
+    "Focs de subsòl, focs de superfície i focs d'interfície.",
+    "Focs de superfície, focs de capçades i focs convectius.",
+    "Focs de subsòl, focs de superfície i focs de capçades.",
+    "Focs de subsòl, focs de superfície, focs d'antorxeig i focs de capçades."
+   ],
+   "a": 2,
+   "e": "Apartat 2.4 (Classificació segons l'estructura del combustible). Hi ha tres tipus:\n· 2.4.1 Focs de subsòl (o sotabosc latent)\n· 2.4.2 Focs de superfície (de baixa, mitjana o alta intensitat)\n· 2.4.3 Focs de capçades (antorxeig, passiu i actiu)\nL'interfície urbà-forestal és una classificació segons l'entorn (apartat 2.3) i el foc convectiu és un patró de propagació (apartat 3.1.3); l'antorxeig no és un tipus independent, sinó una modalitat dels focs de capçades.",
+   "p": "14-15"
+  },
+  {
+   "id": "t25-d020",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, quines són les etapes consecutives de l'extinció d'un incendi forestal, en ordre?",
+   "o": [
+    "Etapa d'atac, etapa de rereguarda i etapa de remat.",
+    "Etapa d'atac, etapa d'estabilització, etapa de remat i etapa de rereguarda.",
+    "Etapa d'atac, etapa de control i etapa de rereguarda.",
+    "Etapa d'atac, etapa de remat i etapa de rereguarda."
+   ],
+   "a": 3,
+   "e": "Apartat 4.4 (Etapes en l'extinció d'incendis forestals). Tres etapes consecutives:\n· 4.4.1 Etapa d'atac: frenar la propagació (estabilitzar) i aconseguir punts d'ancoratge\n· 4.4.2 Etapa de remat: un cop controlat, eliminar focus calents dins el perímetre\n· 4.4.3 Etapa de rereguarda: vigilància fins que l'incendi es dona per extingit\nLa rereguarda és l'últim pas, de manera que no pot anar abans del remat; «estabilitzat» i «controlat» són fases de l'estat de l'incendi (Pla INFOCAT, apartat 4.5), que descriuen com es troba el foc, no etapes de l'extinció.",
+   "p": "33-34"
+  },
+  {
+   "id": "t25-d021",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, quins són els 5 passos del procés de valoració del Campbell Prediction System (CPS), en ordre?",
+   "o": [
+    "Identificar la tipologia d'incendi; localitzar els punts de canvi d'alineació; determinar l'alineació de forces actual; interpretar l'efecte del canvi (a millor o a pitjor); planificar l'actuació en funció del comportament previst.",
+    "Identificar la tipologia d'incendi; determinar l'alineació de forces actual; localitzar els punts de canvi d'alineació; calcular la superfície afectada en hectàrees; planificar l'actuació en funció del comportament previst.",
+    "Llegir la columna de fum; determinar l'alineació de forces actual; localitzar els punts de canvi d'alineació; interpretar l'efecte del canvi (a millor o a pitjor); planificar l'actuació en funció del comportament previst.",
+    "Identificar la tipologia d'incendi; determinar l'alineació de forces actual; localitzar els punts de canvi d'alineació; interpretar l'efecte del canvi (a millor o a pitjor); planificar l'actuació en funció del comportament previst."
+   ],
+   "a": 3,
+   "e": "Apartat 3.3.3 (Procés de valoració en 5 passos):\n· 1) Identificar la tipologia d'incendi (de vent, topogràfic o convectiu)\n· 2) Determinar l'alineació de forces actual (0/3 a 3/3)\n· 3) Localitzar els punts de canvi d'alineació\n· 4) Interpretar l'efecte del canvi (a millor/pitjor)\n· 5) Planificar l'actuació en funció del comportament previst\nPrimer cal determinar l'alineació actual i després localitzar on canviarà, de manera que l'ordre que els intercanvia és incorrecte; calcular la superfície afectada no és cap pas del CPS; i la lectura de la columna de fum és una eina d'anàlisi diferent (apartat 3.2), no el primer pas del CPS.",
+   "p": "25-27"
+  },
+  {
+   "id": "t25-d022",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, quins paràmetres de seguretat estableix el protocol LACES (OACEL en castellà)?",
+   "o": [
+    "Lookout (guaita); Anchor point i Awareness (punt d'ancoratge i consciència de situació); Command (comandament únic); Escape routes (rutes d'escapament); Safety zones (zones de seguretat o refugi).",
+    "Lookout (guaita); Anchor point i Awareness (punt d'ancoratge i consciència de situació); Communications (comunicacions); Safety zones (zones de seguretat o refugi).",
+    "Lookout (guaita); Anchor point i Awareness (punt d'ancoratge i consciència de situació); Communications (comunicacions); Escape routes (rutes d'escapament); Safety zones (zones de seguretat o refugi).",
+    "Lookout (guaita); Anchor point i Awareness (punt d'ancoratge i consciència de situació); Communications (comunicacions); Escape routes (rutes d'escapament); Sectors (sectorització de l'incendi)."
+   ],
+   "a": 2,
+   "e": "Apartat 5.4 (El protocol LACES). Els 5 paràmetres de seguretat són:\n· L – Lookout (guaita o observador permanent)\n· A – Anchor point (punt d'ancoratge) i Awareness (consciència de situació)\n· C – Communications (comunicacions)\n· E – Escape routes (rutes d'escapament)\n· S – Safety zones (zones de seguretat o refugi)\nLa C correspon a Communications, no a Command; la S correspon a Safety zones, no a la sectorització de l'incendi; i la llista de quatre s'ha deixat les rutes d'escapament (E).",
+   "p": "38"
+  },
+  {
+   "id": "t25-d023",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INVE.000, quines maniobres d'extinció es classifiquen com a atac directe?",
+   "o": [
+    "Línia d'aigua amb estesa de mànegues, eines manuals i maquinària pesada.",
+    "Línia d'aigua amb estesa de mànegues, eines manuals i extinció amb mitjans aeris.",
+    "Línia d'aigua amb estesa de mànegues, foc tècnic i extinció amb mitjans aeris.",
+    "Línia d'aigua amb estesa de mànegues, eines manuals, extinció amb mitjans aeris i ús de retardants o escumes."
+   ],
+   "a": 1,
+   "e": "Apartats 4.1 (Maniobres d'atac directe) i 4.2 (Maniobres d'atac indirecte):\n· Atac directe: 4.1.1 Línia d'aigua amb estesa de mànegues; 4.1.2 Eines manuals; 4.1.3 Extinció amb mitjans aeris\n· Atac indirecte: 4.2.1 Maquinària pesada; 4.2.2 Foc tècnic; 4.2.3 Ús de retardants o escumes\nLa maquinària pesada, el foc tècnic i els retardants o escumes són maniobres d'atac paral·lel o indirecte (actuen sobre el combustible no cremat), de manera que les opcions que els inclouen barregen les dues llistes.",
+   "p": "27-32"
   }
  ]
 }

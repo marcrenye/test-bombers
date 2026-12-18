@@ -1949,6 +1949,108 @@
    "a": 0,
    "e": "El START no exigeix coneixements mèdics avançats i el poden aplicar bombers o policies formats. El META es fa a l'Àrea Sanitària, és responsabilitat del personal mèdic i té en compte diagnòstics, valoracions detallades i necessitats terapèutiques. Els distractors inverteixen el lloc o el contingut de cada triatge.",
    "p": "9 i 11-12"
+  },
+  {
+   "id": "t29-d013",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines tipologies principals d'incidents de múltiples víctimes (IMV) recull el manual en la classificació segons la causa?",
+   "o": [
+    "Accidents en mitjans de transport col·lectiu; emergències en àrees de pública concurrència i via pública; emergències estructurals i tecnològiques; catàstrofes naturals amb afectació humana directa; incidents intencionats (il·lícit penal)",
+    "Accidents en mitjans de transport col·lectiu; emergències en àrees de pública concurrència i via pública; catàstrofes naturals amb afectació humana directa; incidents intencionats (il·lícit penal)",
+    "Accidents en mitjans de transport col·lectiu; emergències en àrees de pública concurrència i via pública; emergències estructurals i tecnològiques; emergències sanitàries per pandèmia; incidents intencionats (il·lícit penal)",
+    "Accidents en mitjans de transport col·lectiu; emergències en àrees de pública concurrència i via pública; emergències estructurals i tecnològiques; catàstrofes naturals amb afectació humana directa; accidents laborals amb un sol afectat greu"
+   ],
+   "a": 0,
+   "e": "Apartat 1.6 (Classificació dels IMV segons la causa):\na) Accidents en mitjans de transport col·lectiu\nb) Emergències en àrees de pública concurrència i via pública\nc) Emergències estructurals i tecnològiques\nd) Catàstrofes naturals amb afectació humana directa\ne) Incidents intencionats amb finalitats delictives o terroristes (il·lícit penal)\nUna opció sembla completa però hi falten les emergències estructurals i tecnològiques. La pandèmia no és una tipologia d'IMV: el manual diu que en un IMV les estructures es troben en normalitat (no hi ha pandèmia descontrolada). Un accident amb un sol afectat greu no és un IMV i deixa fora els incidents intencionats.",
+   "p": "5-7"
+  },
+  {
+   "id": "t29-d014",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'incidents de múltiples víctimes, quines són les funcions principals de la cèl·lula d'avaluació?",
+   "o": [
+    "Valorar l'escenari i la seva evolució; definir el pla d'acció i les prioritats; fer el triatge avançat (META) de les víctimes; coordinar amb la resta d'operatius i preparar la instal·lació del CCA",
+    "Valorar l'escenari i la seva evolució; definir el pla d'acció i les prioritats; establir criteris de seguretat per als equips intervinents; coordinar amb la resta d'operatius i preparar la instal·lació del CCA",
+    "Valorar l'escenari i la seva evolució; definir el pla d'acció i les prioritats; coordinar amb la resta d'operatius i preparar la instal·lació del CCA",
+    "Valorar l'escenari i la seva evolució; donar atenció mèdica d'urgència a les víctimes; revalorar les víctimes amb el triatge avançat; coordinar amb la resta d'operatius i preparar la instal·lació del CCA"
+   ],
+   "a": 1,
+   "e": "Apartat 3.2 (La cèl·lula d'avaluació), funcions principals:\n· Valorar l'escenari i la seva evolució\n· Definir el pla d'acció i les prioritats de l'actuació\n· Establir criteris de seguretat per als equips intervinents\n· Coordinar amb la resta d'operatius i preparar la instal·lació del CCA\nEl triatge avançat META és responsabilitat del personal mèdic a l'Àrea Sanitària. Una altra opció omet els criteris de seguretat. L'atenció mèdica d'urgència i la revaloració amb triatge avançat són finalitats de l'Àrea Sanitària (3.5).",
+   "p": "16"
+  },
+  {
+   "id": "t29-d015",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'IMV, per a quines finalitats s'agrupen les víctimes a l'Àrea Sanitària?",
+   "o": [
+    "Rebre una primera valoració sanitària; rebre atenció mèdica d'urgència; ser classificades per primera vegada amb el START; ser evacuades a centres hospitalaris segons el seu estat",
+    "Rebre una primera valoració sanitària; ser revalorades amb el triatge avançat (META); ser evacuades a centres hospitalaris segons el seu estat",
+    "Rebre una primera valoració sanitària; rebre atenció mèdica d'urgència; ser revalorades amb el triatge avançat (META); ser evacuades a centres hospitalaris segons el seu estat",
+    "Rebre una primera valoració sanitària; ser filiades per informar els familiars; ser revalorades amb el triatge avançat (META); ser evacuades a centres hospitalaris segons el seu estat"
+   ],
+   "a": 2,
+   "e": "Apartat 3.5 (L'Àrea Sanitària), situada a la zona freda, on s'agrupen les víctimes per:\n· Rebre una primera valoració sanitària\n· Rebre atenció mèdica d'urgència\n· Ser revalorades amb el triatge avançat (META)\n· Ser evacuades a centres hospitalaris en funció del seu estat\nEl START és el triatge bàsic inicial: a l'Àrea Sanitària les víctimes arriben ja classificades. Una altra opció omet l'atenció mèdica d'urgència. La filiació i la informació als familiars són funcions de la filiació (3.8), i aquella opció deixa fora l'atenció mèdica d'urgència.",
+   "p": "18"
+  },
+  {
+   "id": "t29-d016",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'IMV, què permet la filiació de les víctimes?",
+   "o": [
+    "Fer seguiment de les víctimes traslladades; determinar el color de triatge de cada víctima; gestionar la informació amb les autoritats judicials i sanitàries; mantenir un registre ordenat per avaluació posterior",
+    "Fer seguiment de les víctimes traslladades; informar els familiars; mantenir un registre ordenat per avaluació posterior",
+    "Fer seguiment de les víctimes traslladades; distribuir les víctimes entre diversos hospitals; gestionar la informació amb les autoritats judicials i sanitàries; evitar el col·lapse d'un únic hospital",
+    "Fer seguiment de les víctimes traslladades; informar els familiars; gestionar la informació amb les autoritats judicials i sanitàries; mantenir un registre ordenat per avaluació posterior"
+   ],
+   "a": 3,
+   "e": "Apartat 3.8 (Filiació de víctimes), la filiació permet:\n· Fer seguiment de les víctimes traslladades\n· Informar els familiars\n· Gestionar la informació amb les autoritats judicials i sanitàries\n· Mantenir un registre ordenat per avaluació posterior\nEl color de triatge el determina el START, no la filiació. Una altra opció omet la gestió de la informació amb les autoritats. La distribució entre hospitals i evitar el col·lapse d'un únic centre corresponen a l'evacuació i distribució hospitalària (3.7).",
+   "p": "20"
+  },
+  {
+   "id": "t29-d017",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "En quines grans categories agrupa el manual d'IMV els mètodes de triatge segons la seva operativitat?",
+   "o": [
+    "Funcionals, basats en lesions i mixtos",
+    "Funcionals, basats en lesions i hospitalaris",
+    "Bàsics (START), avançats (META) i mixtos",
+    "Funcionals, basats en lesions, mixtos i pediàtrics"
+   ],
+   "a": 0,
+   "e": "Apartat 2.5.1 (Classificació dels mètodes segons la seva operativitat):\n· Mètodes funcionals (START, CareFlight)\n· Mètodes basats en lesions (TSI, RTS)\n· Mètodes mixtos (SALT)\nEls «hospitalaris» no són una categoria: és la fase on s'utilitzen sovint els basats en lesions. Bàsic i avançat és la distinció entre START i META, no aquesta classificació. Els mètodes pediàtrics s'esmenten com a àmbit específic, però no són una quarta categoria.",
+   "p": "13-14"
+  },
+  {
+   "id": "t29-d018",
+   "tema": 29,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'apartat 1.3 del manual d'IMV, quines funcions crítiques tenen els cossos de bombers en la gestió d'un IMV, més enllà del rescat?",
+   "o": [
+    "Garantir la seguretat estructural i operativa de l'escenari; fer la valoració inicial i activar el procediment; liderar la cèl·lula d'avaluació inicial en casos de risc per als intervinents; establir el zonatge operatiu (excepte en il·lícit penal); gestionar l'Àrea Sanitària",
+    "Garantir la seguretat estructural i operativa de l'escenari; fer la valoració inicial i activar el procediment; liderar la cèl·lula d'avaluació inicial en casos de risc per als intervinents; establir el zonatge operatiu (excepte en il·lícit penal); decidir la ubicació del CCA",
+    "Garantir la seguretat estructural i operativa de l'escenari; fer la valoració inicial i activar el procediment; establir el zonatge operatiu (excepte en il·lícit penal); decidir la ubicació del CCA",
+    "Garantir la seguretat estructural i operativa de l'escenari; fer la valoració inicial i activar el procediment; liderar la cèl·lula d'avaluació inicial en casos de risc per als intervinents; assumir el comandament en els casos d'il·lícit penal; decidir la ubicació del CCA"
+   ],
+   "a": 1,
+   "e": "Apartat 1.3 (Rellevància operativa per als bombers):\n· Garantir la seguretat estructural i operativa de l'escenari\n· Fer la valoració inicial de l'escenari i activar el procediment, si escau\n· Liderar la cèl·lula d'avaluació inicial en casos de risc per als intervinents (amb el SEM i cossos de seguretat)\n· Establir el zonatge operatiu (excepte en casos d'il·lícit penal)\n· Decidir la ubicació del CCA\nL'Àrea Sanitària la gestiona el SEM. Una altra opció omet el lideratge de la cèl·lula d'avaluació. En els casos d'il·lícit penal el comandament operatiu correspon als Mossos d'Esquadra.",
+   "p": "3-4"
   }
  ]
 }

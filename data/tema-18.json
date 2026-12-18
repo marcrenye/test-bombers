@@ -1785,6 +1785,91 @@
    "a": 2,
    "e": "Primer es fa la inspecció visual exterior i interior abans d'engegar; després, amb el vehicle en marxa, les comprovacions mecàniques (ralentí, llums d'error, bomba); seguidament, la revisió estructural i de seguretat passiva, i finalment la del material transportat i la neteja.",
    "p": "22-23"
+  },
+  {
+   "id": "t18-d014",
+   "tema": 18,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.000, quines categories inclou la classificació dels vehicles d'emergència segons la seva funció operativa, que és la que adopta el manual?",
+   "o": [
+    "Vehicles d'extinció (autobombes); de salvament i assistència tècnica; de risc químic (NRBQ); de comandament i coordinació; logístics i de transport; sanitaris i de suport vital.",
+    "Vehicles d'extinció (autobombes); de salvament i assistència tècnica; de comandament i coordinació; logístics i de transport; mitjans aeris de suport.",
+    "Vehicles d'extinció (autobombes); de salvament i assistència tècnica; de risc químic (NRBQ); de comandament i coordinació; logístics i de transport; mitjans aquàtics de rescat.",
+    "Vehicles d'extinció (autobombes); de salvament i assistència tècnica; de risc químic (NRBQ); de comandament i coordinació; logístics i de transport; mitjans aeris de suport."
+   ],
+   "a": 3,
+   "e": "Apartat 1.3 (Classificació general dels vehicles i mitjans mòbils), classificació «segons la seva funció». Les categories són:\n· Vehicles d'extinció (autobombes)\n· Vehicles de salvament i assistència tècnica\n· Vehicles de risc químic (NRBQ)\n· Vehicles de comandament i coordinació\n· Vehicles logístics i de transport\n· Mitjans aeris de suport\nEls vehicles sanitaris es descriuen al capítol 5, però no formen part d'aquesta classificació funcional; els mitjans aquàtics pertanyen a l'altra classificació (segons el tipus: terrestres, aeris i aquàtics); i la llista de cinc s'ha deixat els vehicles de risc químic (NRBQ).",
+   "p": "4"
+  },
+  {
+   "id": "t18-d015",
+   "tema": 18,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.000, quines són les maniobres habituals amb autoescala (AEA)?",
+   "o": [
+    "Accés a punts elevats o allunyats; salvament amb cistella; rescat amb llitera; grues; apuntalament de façanes.",
+    "Accés a punts elevats o allunyats; salvament amb cistella; rescat amb llitera; grues; pont.",
+    "Accés a punts elevats o allunyats; salvament amb cistella; grues; pont.",
+    "Accés a punts elevats o allunyats; salvament amb cistella; rescat amb llitera; grues; pont; excarceració."
+   ],
+   "a": 1,
+   "e": "Apartat 4.2.1 (Emplaçament i maniobres amb autoescales), «Maniobres habituals»:\n· Accés a punts elevats o allunyats\n· Salvament amb cistella: recollida i evacuació de persones des d'alçades\n· Rescat amb llitera: transport de ferits immobilitzats\n· Grues: elevació de càrregues mitjançant cordes o eslingues\n· Pont: establir pas entre dues zones (ex. entre terrasses)\nL'apuntalament de façanes no és cap maniobra de l'AEA (ocupa el lloc del pont); l'excarceració és pròpia del furgó de salvament (FSV), no de l'autoescala; i la llista de quatre s'ha deixat el rescat amb llitera.",
+   "p": "14"
+  },
+  {
+   "id": "t18-d016",
+   "tema": 18,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins aspectes desenvolupa el MAN.EQIP.000 a l'apartat 4.2.2, sobre la seguretat en intervencions amb AEA?",
+   "o": [
+    "Conducció, emplaçament, manteniment i riscos externs.",
+    "Conducció, emplaçament, comunicació i riscos externs.",
+    "Conducció, emplaçament i riscos externs.",
+    "Conducció, emplaçament, comunicació, riscos externs i revisió diària."
+   ],
+   "a": 1,
+   "e": "Apartat 4.2.2 (Seguretat en intervencions amb AEA). Els aspectes tractats són:\n· Conducció: centre de gravetat molt alt i voladissos\n· Emplaçament: terreny ferm, estable i planer, amb estabilitzadors\n· Comunicació: entre operador, conductor i comandament, i ús d'EPI anticaigudes\n· Riscos externs: vent fort i risc elèctric\nEl manteniment i la revisió diària es tracten al capítol 7, no en la seguretat amb AEA; i la llista de tres s'ha deixat la comunicació.",
+   "p": "15-16"
+  },
+  {
+   "id": "t18-d017",
+   "tema": 18,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.000, quins factors cal tenir en compte en l'assignació de vehicles segons la tipologia d'emergència?",
+   "o": [
+    "Tipologia del risc; accés al lloc; condicions meteorològiques previstes; durada del servei; tipus d'actuants i especialització.",
+    "Tipologia del risc; accés al lloc; recursos hídrics disponibles; durada del servei; tipus d'actuants i especialització.",
+    "Tipologia del risc; accés al lloc; recursos hídrics disponibles; tipus d'actuants i especialització.",
+    "Tipologia del risc; proximitat del parc més proper; recursos hídrics disponibles; durada del servei; tipus d'actuants i especialització."
+   ],
+   "a": 1,
+   "e": "Apartat 7.1 (Assignació de vehicles segons la tipologia d'emergència). Els factors són:\n· Tipologia del risc: urbà, forestal, químic, tècnic, múltiples víctimes...\n· Accés al lloc: vies, tipus de terreny i condicionants geogràfics\n· Recursos hídrics disponibles: hidrants o punts d'aigua naturals\n· Durada del servei: curts o prolongats, necessitats de suport logístic\n· Tipus d'actuants i especialització: equips bàsics o especialitzats\nLes condicions meteorològiques i la proximitat del parc no figuren entre aquests factors (substitueixen els recursos hídrics i l'accés al lloc, respectivament); i la llista de quatre s'ha deixat la durada del servei.",
+   "p": "22"
+  },
+  {
+   "id": "t18-d018",
+   "tema": 18,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus de vehicles de suport logístic descriu el MAN.EQIP.000 a l'apartat 5.3?",
+   "o": [
+    "Vehicles de transport de personal i càrrega (UPC); vehicles de transport de material; unitats logístiques; unitats de comandament mitjanes (UCM).",
+    "Vehicles de transport de personal i càrrega (UPC); vehicles de transport de material; vehicles de gran càrrega.",
+    "Vehicles de transport de personal i càrrega (UPC); vehicles de transport de material; unitats logístiques; vehicles de gran càrrega; furgons de salvament (FSV).",
+    "Vehicles de transport de personal i càrrega (UPC); vehicles de transport de material; unitats logístiques; vehicles de gran càrrega."
+   ],
+   "a": 3,
+   "e": "Apartat 5.3 (Vehicles de suport logístic). Els tipus són:\n· 5.3.1 Vehicles de transport de personal i càrrega (UPC, segons la guia de correccions)\n· 5.3.2 Vehicles de transport de material\n· 5.3.3 Unitats logístiques\n· 5.3.4 Vehicles de gran càrrega\nLa UCM és un vehicle de comandament (apartat 5.2) i el FSV és un vehicle especial de salvament (apartat 4.3), no vehicles de suport logístic; i la llista de tres s'ha deixat les unitats logístiques.",
+   "p": "19-20"
   }
  ]
 }

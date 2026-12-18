@@ -1861,6 +1861,108 @@
    "a": 0,
    "e": "A l'apartat de combustibles líquids i gasosos el manual diu que un dipòsit de plàstic exposat a temperatura pot vessar benzina i que un dipòsit de gas comprimit pot veure's afectat per un augment de pressió; per això es recomana refredar-los. Els distractors intercanvien els comportaments o atribueixen la BLEVE (pròpia del GLP) al dipòsit de plàstic.",
    "p": "8"
+  },
+  {
+   "id": "t26-d015",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'intervenció bàsica en incendis varis (apartat 2.4.1), quins són els riscos generals habituals en un incendi de vehicle?",
+   "o": [
+    "Gasos tòxics i fums; combustibles líquids i gasosos; sistemes pressuritzats i estructurals; riscos elèctrics; projecció i fractura de components; entorn viari i contextual",
+    "Gasos tòxics i fums; combustibles líquids i gasosos; sistemes pressuritzats i estructurals; riscos elèctrics; projecció i fractura de components; foc en somort",
+    "Gasos tòxics i fums; combustibles líquids i gasosos; sistemes pressuritzats i estructurals; projecció i fractura de components; entorn viari i contextual",
+    "Gasos tòxics i fums; risc biològic; risc de propagació; riscos elèctrics; col·lapse estructural; entorn viari i contextual"
+   ],
+   "a": 0,
+   "e": "Apartat 2.4.1 (Riscos generals habituals) del MAN.INXX.000:\n· Gasos tòxics i fums\n· Combustibles líquids i gasosos\n· Sistemes pressuritzats i estructurals\n· Riscos elèctrics\n· Projecció i fractura de components\n· Entorn viari i contextual\nEl «foc en somort» és un risc dels incendis de contenidors (3.4), no dels vehicles. Una altra opció sembla completa però hi falten els riscos elèctrics. La llista que inclou risc biològic, risc de propagació i col·lapse estructural barreja la de riscos específics dels contenidors (3.4).",
+   "p": "7-8"
+  },
+  {
+   "id": "t26-d016",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins són els riscos específics associats als incendis de contenidors que recull el manual d'incendis varis (apartat 3.4)?",
+   "o": [
+    "Gasos tòxics; risc biològic; risc de propagació; col·lapse estructural; projecció i fractura de components; foc en somort",
+    "Gasos tòxics; risc biològic; risc de propagació; col·lapse estructural; riscos ocults; foc en somort",
+    "Gasos tòxics; risc de propagació; col·lapse estructural; riscos ocults; foc en somort",
+    "Gasos tòxics i fums; combustibles líquids i gasosos; risc de propagació; col·lapse estructural; riscos ocults; foc en somort"
+   ],
+   "a": 1,
+   "e": "Apartat 3.4 (Riscos específics associats als incendis de contenidors):\n· Gasos tòxics\n· Risc biològic\n· Risc de propagació\n· Col·lapse estructural\n· Riscos ocults (aerosols, bateries de liti, recipients a pressió...)\n· Foc en somort\n«Projecció i fractura de components» és un risc general dels incendis de vehicles (2.4.1). Una altra opció omet el risc biològic. La que inclou «combustibles líquids i gasosos» barreja la llista de riscos dels vehicles i deixa fora el risc biològic.",
+   "p": "17-18"
+  },
+  {
+   "id": "t26-d017",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'incendis varis, quines són les maniobres estàndard que s'apliquen sempre en un incendi de vehicle, independentment del tipus de vehicle (apartat 2.7.1)?",
+   "o": [
+    "Aproximació segura; protecció individual i de l'equip; delimitació de la zona d'operacions; col·locació dels vehicles d'intervenció; tècniques bàsiques d'extinció; refredament previ del dipòsit",
+    "Aproximació segura; protecció individual i de l'equip; col·locació dels vehicles d'intervenció; tècniques bàsiques d'extinció; gestió de vessaments; vigilància de la temperatura durant una hora",
+    "Aproximació segura; protecció individual i de l'equip; delimitació de la zona d'operacions; col·locació dels vehicles d'intervenció; tècniques bàsiques d'extinció; gestió de vessaments",
+    "Aproximació segura; reconeixement inicial del vehicle i de l'entorn; valoració dels riscos segons la propulsió; delimitació de la zona d'operacions; tècniques bàsiques d'extinció; gestió de vessaments"
+   ],
+   "a": 2,
+   "e": "Apartat 2.7.1 (Maniobres estàndard):\n· Aproximació segura\n· Protecció individual i de l'equip\n· Delimitació de la zona d'operacions\n· Col·locació dels vehicles d'intervenció\n· Tècniques bàsiques d'extinció\n· Gestió de vessaments\nEl refredament del dipòsit abans de l'aproximació és una maniobra específica dels vehicles de benzina (2.7.2) i substitueix la gestió de vessaments. La vigilància de la temperatura durant una hora és pròpia dels vehicles elèctrics i híbrids, i en aquella opció falta la delimitació de la zona d'operacions. El reconeixement inicial i la valoració dels riscos segons la propulsió són passos de la sistemàtica de l'apartat 2.3, no maniobres estàndard.",
+   "p": "12-13"
+  },
+  {
+   "id": "t26-d018",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'incendis varis (apartat 3.3), quines fraccions de residus es descriuen pel seu comportament en cas d'incendi de contenidor?",
+   "o": [
+    "Rebuig, orgànica, envasos, paper i cartró, i tèxtil",
+    "Rebuig, envasos, paper i cartró, i vidre",
+    "Rebuig, orgànica, envasos, plàstic (polietilè) i metàl·lic",
+    "Rebuig, orgànica, envasos, paper i cartró, i vidre"
+   ],
+   "a": 3,
+   "e": "Apartat 3.3 (Identificació de tipus de contenidors), segons el contingut:\n· Rebuig: combustió irregular i imprevisible, fum dens\n· Orgànica: menys intensitat però molt fum\n· Envasos: inflamabilitat molt elevada\n· Paper i cartró: alta facilitat d'ignició\n· Vidre: no és combustible, però es pot trencar per xoc tèrmic\nEl tèxtil no figura a la llista. Una altra opció omet la fracció orgànica. La que esmenta plàstic (polietilè) i metàl·lic barreja la classificació dels contenidors pel material (contenidors metàl·lics i de plàstic).",
+   "p": "17"
+  },
+  {
+   "id": "t26-d019",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus d'incendis inclou el manual d'incendis varis a l'apartat «Intervenció en altres tipus d'incendis urbans»?",
+   "o": [
+    "Concentracions de material sòlid a l'exterior; pneumàtics; plàstics i gomes; abocadors i escombraries",
+    "Concentracions de material sòlid a l'exterior; pneumàtics; plàstics i gomes; contenidors semisoterrats",
+    "Concentracions de material sòlid a l'exterior; pneumàtics; plàstics i gomes; abocadors i escombraries; vegetació urbana",
+    "Concentracions de material sòlid a l'exterior; bateries de liti; plàstics i gomes; abocadors i escombraries"
+   ],
+   "a": 0,
+   "e": "Apartat 4 (Intervenció en altres tipus d'incendis urbans):\n· 4.1 Concentracions de material sòlid a l'exterior\n· 4.2 Pneumàtics\n· 4.3 Plàstics i gomes\n· 4.4 Abocadors i escombraries\nEls contenidors semisoterrats es tracten a l'apartat 3 (incendis de contenidors). La vegetació urbana no és cap subapartat. Les bateries de liti s'esmenten com a risc ocult dins dels contenidors, no com a tipus d'incendi; en aquella opció hi falten els pneumàtics.",
+   "p": "20-21"
+  },
+  {
+   "id": "t26-d020",
+   "tema": 26,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'incendis varis, quins són els models de recollida de residus urbans més utilitzats a Catalunya?",
+   "o": [
+    "Contenidors de superfície, soterrats, semisoterrats i deixalleries mòbils",
+    "Contenidors de superfície, soterrats, semisoterrats i sistema porta a porta",
+    "Contenidors de superfície, soterrats i semisoterrats",
+    "Contenidors de superfície, metàl·lics, de plàstic i sistema porta a porta"
+   ],
+   "a": 1,
+   "e": "Apartat 3.1: entre els models més utilitzats hi ha els contenidors de superfície, els soterrats, els semisoterrats i el sistema porta a porta.\nLes deixalleries mòbils no hi figuren. L'opció de tres elements oblida el sistema porta a porta (coincideix amb els tipus de contenidors que poden patir incendis, apartat 3.2). Metàl·lics i de plàstic és la classificació pel material del contenidor, no un model de recollida.",
+   "p": "15"
   }
  ]
 }

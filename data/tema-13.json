@@ -3676,6 +3676,125 @@
    "a": 2,
    "e": "La turbina motora treballa a l'inrevés que el rodet: l'aigua hi entra per la perifèria i surt pel centre. El rodet d'impulsió rep l'aigua pel centre i l'expulsa per centrifugació cap a la perifèria. Tots dos van units per un eix comú.",
    "p": "30"
+  },
+  {
+   "id": "t13-d021",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'hidràulica, bombes i instal·lacions, quins tipus de raig pot fer la llança?",
+   "o": [
+    "Raig tens, con d'atac i escuma de baixa expansió.",
+    "Raig tens, con d'atac i cortina de protecció.",
+    "Raig tens, raig pulsat i cortina de protecció.",
+    "Raig tens, con d'atac, cortina de protecció i posició FLUSH."
+   ],
+   "a": 1,
+   "e": "Apartat 6.3.1. La llança pot fer aquests tipus de raig:\n· Raig tens: màxima distància i força d'impacte\n· Con d'atac: el raig s'eixampla i absorbeix més calor\n· Cortina de protecció: protegeix de la radiació\nL'escuma de baixa expansió correspon a les llances d'escuma (apartat 6.3.5), no a un tipus de raig. El «raig pulsat» no apareix en aquesta llista. La posició FLUSH és una posició de màxima obertura per expulsar la brutícia de l'interior de la llança, no un tipus de raig.",
+   "p": "43-44"
+  },
+  {
+   "id": "t13-d022",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual, per a una mateixa llança, de quins factors depèn la força de reacció del raig que ha de suportar el bomber?",
+   "o": [
+    "De la pressió, del cabal i del diàmetre de la mànega.",
+    "De la pressió, del cabal i de la forma del raig.",
+    "De la pressió, del cabal, de la forma del raig i de la longitud de la instal·lació.",
+    "De la pressió, de la velocitat de l'aigua a la mànega i de la forma del raig."
+   ],
+   "a": 1,
+   "e": "Apartat 6.3.2. Per a una mateixa llança, la força de reacció depèn de:\n· La pressió (més pressió, més força de reacció)\n· El cabal (més massa d'aigua en moviment, més reacció)\n· La forma del raig (amb un con molt obert la reacció és menor)\nEl diàmetre de la mànega i la velocitat de l'aigua dins la mànega no figuren com a factors (substitueixen la forma del raig i el cabal). La longitud de la instal·lació és un element de més: afecta les pèrdues de càrrega, no la reacció.",
+   "p": "44"
+  },
+  {
+   "id": "t13-d023",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el seu sistema de regulació del cabal, quins són els principals tipus de llances que descriu el manual?",
+   "o": [
+    "Llança de cabal variable, llança selectora de cabal i monitor portàtil.",
+    "Llança de cabal variable, llança selectora de cabal i llança automàtica.",
+    "Llança de cabal variable, llança d'escuma i llança automàtica.",
+    "Llança de cabal variable, llança selectora de cabal, llança automàtica i llança d'escuma."
+   ],
+   "a": 1,
+   "e": "Apartat 6.3.3. Els principals tipus de llances segons el sistema de regulació del cabal són:\n· Llança de cabal variable (un únic mecanisme modifica alhora cabal i forma del raig)\n· Llança selectora de cabal (comandaments independents)\n· Llança automàtica (manté constant la pressió a la punta)\nEls monitors (apartat 6.3.4) i les llances d'escuma (apartat 6.3.5) són casos especials que el manual tracta a part. Per això sobren tant si substitueixen un tipus com si s'hi afegeixen.",
+   "p": "45-47"
+  },
+  {
+   "id": "t13-d024",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins són els tres comandaments de què disposa habitualment una llança selectora de cabal?",
+   "o": [
+    "Una vàlvula de bola amb maneta per obrir o tancar, un capçal giratori per seleccionar la forma del raig i un regulador automàtic de pressió.",
+    "Una vàlvula de bola amb maneta per obrir o tancar, un manòmetre de pressió a la punta i un selector de cabal.",
+    "Una vàlvula de bola amb maneta per obrir o tancar, un capçal giratori per seleccionar la forma del raig i un selector de cabal.",
+    "Una vàlvula de bola amb maneta per obrir o tancar, un capçal giratori per seleccionar el cabal i un selector de la forma del raig."
+   ],
+   "a": 2,
+   "e": "Apartat 6.3.3 b). La llança selectora de cabal disposa habitualment de tres comandaments:\n· Vàlvula de bola amb maneta per obrir o tancar el pas de l'aigua\n· Capçal giratori per seleccionar la forma del raig (tens o polvoritzat)\n· Selector de cabal, generalment un anell giratori amb diverses posicions\nEl regulador automàtic de pressió és el que caracteritza la llança automàtica. El manòmetre a la punta no és cap dels comandaments. En una opció s'han intercanviat les funcions: el capçal selecciona la forma del raig i el selector, el cabal.",
+   "p": "46"
+  },
+  {
+   "id": "t13-d025",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins accessoris que es poden acoblar als ràcords de les mànegues cita el manual d'hidràulica?",
+   "o": [
+    "Vàlvules de bola, derivacions en T, reduccions, bifurcacions i trifurcacions, manòmetres i llances.",
+    "Vàlvules de bola, derivacions en T, bifurcacions i trifurcacions, peus d'hidrant i llances.",
+    "Vàlvules de bola, derivacions en T, reduccions, bifurcacions i trifurcacions, peus d'hidrant i manegots.",
+    "Vàlvules de bola, derivacions en T, reduccions, bifurcacions i trifurcacions, peus d'hidrant i llances."
+   ],
+   "a": 3,
+   "e": "Apartat 6.1.4. Els accessoris per acoblar a les mànegues són:\n· Vàlvules de bola\n· Derivacions en T\n· Reduccions\n· Bifurcacions i trifurcacions\n· Peus d'hidrant\n· Llances (apartat 6.3)\nEls manòmetres no figuren en aquesta llista (substitueixen els peus d'hidrant). La llista de cinc elements omet les reduccions. Els manegots són conductes d'aspiració que el manual tracta a l'apartat 6.2, no accessoris de la llista (substitueixen les llances).",
+   "p": "41"
+  },
+  {
+   "id": "t13-d026",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual, com s'anomenen les instal·lacions o línies d'aigua segons des d'on i cap a on porten l'aigua?",
+   "o": [
+    "D'alimentació (del punt de subministrament a la bomba o cisterna), d'atac o extinció (de la bomba al foc) i d'esgotament (de la bomba a un desguàs).",
+    "D'alimentació (de la bomba al foc), d'atac o extinció (del punt de subministrament a la bomba o cisterna) i d'esgotament (de la bomba a un desguàs).",
+    "D'alimentació (del punt de subministrament a la bomba o cisterna), d'atac o extinció (de la bomba al foc) i d'aspiració (de la bomba a un desguàs).",
+    "De circulació lliure (per gravetat), de circulació forçada (impulsada per una bomba) i d'esgotament (de la bomba a un desguàs)."
+   ],
+   "a": 0,
+   "e": "Apartat 6. Segons el recorregut de l'aigua, les instal·lacions o línies són:\n· D'alimentació: des d'un punt de subministrament (dipòsit, bassa, hidrant...) cap a la bomba o cisterna\n· D'atac o extinció: des de la bomba cap al foc\n· D'esgotament: des de la bomba cap a un desguàs (clavegueram, riera...)\nEn una opció s'han intercanviat els recorreguts de l'alimentació i de l'atac. El nom correcte de la línia cap al desguàs és esgotament, no aspiració. Circulació lliure i forçada és la classificació del moviment dels fluids (apartat 4.1.1).",
+   "p": "39"
+  },
+  {
+   "id": "t13-d027",
+   "tema": 13,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'hidràulica, què poden provocar els impactes i les oscil·lacions de pressió que produeix la cavitació?",
+   "o": [
+    "Arrancar material de les superfícies, generar vibracions i soroll, i reduir el rendiment hidràulic.",
+    "Arrancar material de les superfícies, generar vibracions i soroll, i desplaçar les mànegues.",
+    "Trencar canonades o unions, generar vibracions i soroll, i reduir el rendiment hidràulic.",
+    "Arrancar material de les superfícies, generar vibracions i soroll, i augmentar l'alçada d'aspiració."
+   ],
+   "a": 0,
+   "e": "Apartat 4.7. Quan les bombolles de vapor col·lapsen, la cavitació pot:\n· Arrancar material de les superfícies, danyant components de la instal·lació\n· Generar vibracions i soroll\n· Reduir el rendiment hidràulic\nEl desplaçament de mànegues i la ruptura de canonades són danys del cop d'ariet (apartat 4.6). La cavitació no augmenta l'alçada d'aspiració: per evitar-la cal no treballar amb alçades d'aspiració elevades.",
+   "p": "28"
   }
  ]
 }

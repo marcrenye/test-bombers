@@ -2530,6 +2530,108 @@
    "a": 0,
    "e": "Si R no varia, duplicar V duplica la intensitat (I = V / R); com que P = V × I, la potència es multiplica per 2 · 2 = 4. L'error habitual és pensar només en la tensió i respondre que es duplica.",
    "p": "9-10"
+  },
+  {
+   "id": "t11-d021",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'electricitat, quins són els quatre components essencials d'un circuit elèctric simple?",
+   "o": [
+    "Font de tensió, conductors, receptor o càrrega i fusible o element de protecció.",
+    "Tensió, intensitat, resistència i interruptor o element de control.",
+    "Font de tensió, conductors, receptor o càrrega i interruptor o element de control.",
+    "Font de tensió, presa de terra, receptor o càrrega i interruptor o element de control."
+   ],
+   "a": 2,
+   "e": "Apartat 5.1. Tot circuit elèctric simple consta d'almenys quatre components essencials:\n· Font de tensió (genera l'energia i crea la diferència de potencial)\n· Conductors (transporten el corrent amb mínima resistència)\n· Receptor o càrrega (converteix l'energia elèctrica en llum, calor, moviment...)\n· Interruptor o element de control (obre o tanca el circuit)\nEl fusible i la presa de terra són elements de protecció de les instal·lacions, no components essencials del circuit simple. Tensió, intensitat i resistència són magnituds elèctriques (apartat 3), no components del circuit.",
+   "p": "11-12"
+  },
+  {
+   "id": "t11-d022",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'electricitat, quins tres tipus de potència es distingeixen en corrent altern i en quines unitats es mesuren?",
+   "o": [
+    "Activa (P) en W; reactiva (Q) en VA; aparent (S) en var.",
+    "Activa (P) en W; reactiva (Q) en var; elèctrica (E) en kWh.",
+    "Activa (P) en W; resistiva (R) en Ω; aparent (S) en VA.",
+    "Activa (P) en W; reactiva (Q) en var; aparent (S) en VA."
+   ],
+   "a": 3,
+   "e": "Apartat 7.2.4. En corrent altern es distingeixen:\n· Potència activa o real (P): watts (W) o kW\n· Potència reactiva (Q): volt-ampere reactius (var) o kvar\n· Potència aparent (S): volt-amperes (VA) o kVA\nEn una de les opcions les unitats de la reactiva i l'aparent estan intercanviades. L'energia (kWh) és la potència consumida al llarg del temps, no un tipus de potència. «Resistiva» és un tipus de càrrega en corrent altern (apartat 7.2.3) i l'ohm és la unitat de resistència.",
+   "p": "20"
+  },
+  {
+   "id": "t11-d023",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'electricitat, de quins factors depèn la resistència del cos humà, que la fan variar molt?",
+   "o": [
+    "La humitat de la pell, el recorregut del corrent pel cos i la freqüència del corrent.",
+    "La humitat de la pell, el temps de contacte i la tensió aplicada.",
+    "La humitat de la pell, el recorregut del corrent pel cos, la tensió aplicada i el pes corporal.",
+    "La humitat de la pell, el recorregut del corrent pel cos i la tensió aplicada."
+   ],
+   "a": 3,
+   "e": "Apartat 9.1.1. La resistència del cos humà depèn de:\n· La humitat de la pell (la pell humida o suada la baixa moltíssim)\n· El recorregut del corrent pel cos (els que inclouen el cor són els més perillosos)\n· La tensió aplicada (a més tensió, la resistència tendeix a disminuir)\nLa freqüència del corrent i el temps de contacte no figuren com a factors de la resistència del cos (substitueixen la tensió aplicada i el recorregut). El pes corporal és un element de més que no apareix a la llista.",
+   "p": "24"
+  },
+  {
+   "id": "t11-d024",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'electricitat, quins són els efectes més perillosos de l'electricitat quan travessa el cos humà?",
+   "o": [
+    "Fibril·lació ventricular, cremades i arc elèctric.",
+    "Fibril·lació ventricular, cremades i contraccions musculars.",
+    "Fibril·lació ventricular, cremades i hipotèrmia.",
+    "Fibril·lació ventricular, sobretensions i contraccions musculars."
+   ],
+   "a": 1,
+   "e": "Apartat 9.1. Els efectes més perillosos sobre el cos humà són:\n· Fibril·lació ventricular (llindar crític de 30 mA a 50 Hz)\n· Cremades (efecte Joule, internes i externes)\n· Contraccions musculars (impedeixen deixar anar l'element en tensió o provoquen parada respiratòria)\nL'arc elèctric i les sobretensions són efectes sobre les instal·lacions i els materials (apartat 9.2). La hipotèrmia no és cap dels efectes descrits.",
+   "p": "24"
+  },
+  {
+   "id": "t11-d025",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'electricitat, quins efectes de l'electricitat sobre les instal·lacions i els materials s'hi descriuen?",
+   "o": [
+    "Arc elèctric, calor (incendi), explosions i cremades.",
+    "Arc elèctric, calor (incendi) i sobretensions.",
+    "Arc elèctric, calor (incendi), explosions i sobretensions.",
+    "Arc elèctric, calor (incendi), explosions i corrosió."
+   ],
+   "a": 2,
+   "e": "Apartat 9.2. Els efectes sobre les instal·lacions i els materials són:\n· Arc elèctric\n· Calor (incendi) per efecte Joule\n· Explosions en ambients amb gasos, vapors o pols inflamables\n· Sobretensions\nLes cremades són un efecte sobre el cos humà (apartat 9.1). La llista de tres elements omet les explosions. La corrosió no figura entre aquests efectes.",
+   "p": "26-27"
+  },
+  {
+   "id": "t11-d026",
+   "tema": 11,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'electricitat, quines són les tres situacions principals segons com el nostre cos interactua amb el circuit elèctric?",
+   "o": [
+    "No formem part del circuit; som el circuit (en sèrie); som part del circuit (en paral·lel).",
+    "No formem part del circuit; som el circuit (en paral·lel); som part del circuit (en sèrie).",
+    "No formem part del circuit; som el circuit (en sèrie); tensió de pas (en paral·lel).",
+    "Contacte directe; contacte indirecte; som part del circuit (en paral·lel)."
+   ],
+   "a": 0,
+   "e": "Apartat 9.1.2. Les tres situacions principals són:\n· No formem part del circuit (tocar un sol element energitzat sense tancar el circuit, com l'ocell al cable)\n· Som el circuit, en sèrie (el cos és l'únic camí: màxim risc)\n· Som part del circuit, en paral·lel (el cos és un camí addicional, com qui toca un camió grua en contacte amb una línia)\nEn una opció s'han intercanviat sèrie i paral·lel. La tensió de pas és un fenomen que el manual explica a continuació, no una de les tres situacions. Contacte directe i indirecte són conceptes d'una altra classificació, no d'aquesta.",
+   "p": "25"
   }
  ]
 }

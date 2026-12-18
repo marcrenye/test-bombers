@@ -2917,6 +2917,125 @@
    "a": 0,
    "e": "En la sospita d'intoxicació per CO la saturació del pulsioxímetre no és fiable i cal un pulsicooxímetre; en la hipotèrmia les lectures no són fiables per la baixa temperatura. En el cop de calor, al contrari, el manual indica monitorar la saturació d'oxigen.",
    "p": "26-28"
+  },
+  {
+   "id": "t28-d012",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins esglaons formen la cadena assistencial descrita al manual d'intervenció bàsica en assistència sanitària, en ordre?",
+   "o": [
+    "Serveis d'emergència; testimonis o primers intervinents; equips especialitzats; atenció hospitalària",
+    "Testimonis o primers intervinents; serveis d'emergència; equips especialitzats; atenció hospitalària",
+    "Reconeixement precoç i demanda d'ajuda; RCP i desfibril·lació precoces; suport vital avançat; atenció hospitalària",
+    "Testimonis o primers intervinents; serveis d'emergència; centre coordinador del 112; atenció hospitalària"
+   ],
+   "a": 1,
+   "e": "Apartat 1.3, la cadena assistencial va des de la identificació in situ fins a l'atenció hospitalària:\n· Testimonis o primers intervinents\n· Serveis d'emergència\n· Equips especialitzats\n· Atenció hospitalària (últim esglaó)\nUna opció inverteix l'ordre dels dos primers esglaons. La que comença amb el reconeixement precoç barreja les baules de l'exemple de l'aturada cardiorespiratòria. El centre coordinador del 112 no és cap esglaó: els testimonis hi alerten, però l'esglaó que falta són els equips especialitzats.",
+   "p": "5-6"
+  },
+  {
+   "id": "t28-d013",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "En l'exemple de cadena assistencial en una aturada cardiorespiratòria que recull el manual, quines són les quatre baules, en ordre?",
+   "o": [
+    "RCP i desfibril·lació precoces; prevenció, reconeixement precoç i demanda d'ajuda; suport vital avançat i cures postressuscitació; supervivència i recuperació",
+    "Prevenció, reconeixement precoç i demanda d'ajuda; RCP i desfibril·lació precoces; suport vital avançat i cures postressuscitació; trasllat a l'atenció hospitalària",
+    "Prevenció, reconeixement precoç i demanda d'ajuda; RCP i desfibril·lació precoces; suport vital avançat i cures postressuscitació; supervivència i recuperació",
+    "Testimonis o primers intervinents; RCP i desfibril·lació precoces; equips especialitzats; supervivència i recuperació"
+   ],
+   "a": 2,
+   "e": "Apartat 1.3, exemple de l'aturada cardiorespiratòria:\n1) Prevenció de l'aturada, reconeixement precoç i demanda d'ajuda\n2) RCP i desfibril·lació precoces\n3) Suport vital avançat i cures postressuscitació\n4) Supervivència i recuperació\nLes dues primeres baules, on participen principalment els bombers, no poden anar invertides. La quarta baula és la supervivència i recuperació, no el trasllat hospitalari. L'opció amb testimonis i equips especialitzats barreja els esglaons de la cadena assistencial general.",
+   "p": "6"
+  },
+  {
+   "id": "t28-d014",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'apartat 1.4 del manual d'assistència sanitària, quines actuacions inclou el paper dels bombers dins de la cadena assistencial?",
+   "o": [
+    "Valoració inicial i classificació de la víctima; intubació i maneig avançat de la via aèria; mobilització i evacuació segura; comunicació i transferència d'informació als equips sanitaris",
+    "Valoració inicial i classificació de la víctima; suport vital bàsic i tècniques d'immobilització; comunicació i transferència d'informació als equips sanitaris",
+    "Valoració inicial i classificació de la víctima; suport vital bàsic i tècniques d'immobilització; triatge avançat (META) de les víctimes; comunicació i transferència d'informació als equips sanitaris",
+    "Valoració inicial i classificació de la víctima; suport vital bàsic i tècniques d'immobilització; mobilització i evacuació segura; comunicació i transferència d'informació als equips sanitaris"
+   ],
+   "a": 3,
+   "e": "Apartat 1.4 (El paper dels bombers en l'assistència sanitària):\n· Valoració inicial i classificació de la víctima\n· Suport vital bàsic i tècniques d'immobilització de lesions\n· Mobilització i evacuació segura cap a punts d'assistència especialitzada\n· Comunicació i transferència d'informació als equips sanitaris\nLa intubació és una tècnica del personal sanitari del GEM amb autorització prèvia (2.2 c), no del paper general dels bombers. Una altra opció omet la mobilització i evacuació. El triatge avançat META és responsabilitat del personal mèdic.",
+   "p": "7"
+  },
+  {
+   "id": "t28-d015",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la terminologia del manual d'assistència sanitària, en quines categories es pot classificar la víctima després de la valoració inicial?",
+   "o": [
+    "Lleu (menys urgent); greu (urgent); molt greu (emergència); molt greu (reanimació)",
+    "Lleu (menys urgent); greu (urgent); molt greu (emergència)",
+    "Lleu (menys urgent); greu (urgent); molt greu (emergència); crítica (risc vital diferit)",
+    "Lleu (menys urgent); greu (emergència); molt greu (urgent); molt greu (reanimació)"
+   ],
+   "a": 0,
+   "e": "Apartat 2.1 h) (Classificació de la víctima):\n· Lleu (menys urgent): estable, sense risc vital\n· Greu (urgent): lesions importants, atenció ràpida\n· Molt greu (emergència): alteracions que comprometen la vida\n· Molt greu (reanimació): no respon i no respira o no respira amb normalitat\nL'opció de tres categories oblida la de reanimació. La categoria «crítica» no existeix. L'opció que diu greu (emergència) i molt greu (urgent) intercanvia els qualificatius.",
+   "p": "10-11"
+  },
+  {
+   "id": "t28-d016",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins són els paràmetres bàsics a mesurar en la presa de constants vitals, segons l'apartat 4.8 del manual d'assistència sanitària?",
+   "o": [
+    "Freqüència respiratòria, freqüència cardíaca, saturació d'oxigen (SpO₂) i pressió arterial",
+    "Freqüència respiratòria, freqüència cardíaca i saturació d'oxigen (SpO₂)",
+    "Freqüència respiratòria, freqüència cardíaca i temperatura corporal",
+    "Freqüència respiratòria, pols, pressió arterial, saturació d'oxigen, temperatura i estat de consciència (AVDN)"
+   ],
+   "a": 1,
+   "e": "Apartat 4.8 (Presa de constants vitals), paràmetres bàsics:\n· Freqüència respiratòria (FR)\n· Freqüència cardíaca (FC)\n· Saturació d'oxigen (SpO₂), amb pulsioxímetre\nLa pressió arterial habitualment la valora el personal sanitari i no és una mesura rutinària dels bombers. La temperatura no és un paràmetre bàsic de l'apartat 4.8. La llista de sis constants és la de la valoració secundària (3.2), si es disposa de material.",
+   "p": "26"
+  },
+  {
+   "id": "t28-d017",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'assistència sanitària, on s'estableix l'actuació sanitària de Bombers (marc legal a Catalunya)?",
+   "o": [
+    "Llei 5/1994; Llei 31/1995 de prevenció de riscos laborals; plans de protecció civil (Procicat, Infocat...); protocols de coordinació SEM-Bombers",
+    "Llei 5/1994; plans de protecció civil (Procicat, Infocat...); protocols de coordinació SEM-Bombers",
+    "Llei 5/1994; carta de serveis; plans de protecció civil (Procicat, Infocat...); protocols de coordinació SEM-Bombers",
+    "Llei 5/1994; carta de serveis; protocol APCAT d'emergències greus; protocols de coordinació SEM-Bombers"
+   ],
+   "a": 2,
+   "e": "Apartat 1.2 (Marc legal a Catalunya), l'actuació sanitària de Bombers s'estableix a:\n· La Llei 5/1994, reguladora dels serveis de prevenció, extinció d'incendis i salvaments\n· La carta de serveis\n· Els plans de protecció civil (Procicat, Infocat...)\n· Els protocols de coordinació SEM-Bombers\nLa Llei 31/1995 de prevenció de riscos laborals no és a la llista i hi substitueix la carta de serveis. Una altra opció omet la carta de serveis. El protocol APCAT és propi dels incidents de múltiples víctimes i hi substitueix els plans de protecció civil.",
+   "p": "5"
+  },
+  {
+   "id": "t28-d018",
+   "tema": 28,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la classificació d'edat de la víctima vigent (correcció de la Guia orientativa de continguts al punt 2.1 d), quines categories s'estableixen?",
+   "o": [
+    "Nadó o nounat (immediatament després del part); lactant (de 0 a 12 mesos); nen/a (d'1 any fins a la pubertat, 12-14 anys); adult/a (a partir de la pubertat)",
+    "Nadó o nounat (fins a 1 mes); lactant (fins a 2 anys); nen/a (de 2 a 12 anys); adolescent (de 13 a 18 anys); adult/a (a partir dels 18 anys)",
+    "Lactant (fins a 1 any); nen/a (d'1 a 12 anys); adolescent (de 13 a 16 anys); jove (de 16 a 18 anys); adult/a (a partir dels 18 anys)",
+    "Nadó o nounat (immediatament després del part); lactant (fins a 1 any); nen/a (d'1 a 12 anys); adolescent (de 13 a 18 anys); adult/a (a partir dels 18 anys)"
+   ],
+   "a": 3,
+   "e": "La Guia orientativa substitueix la classificació del punt 2.1 d) per:\n· Nadó o nounat: immediatament després del part\n· Lactant: fins a 1 any\n· Nen/a: d'1 a 12 anys\n· Adolescent: de 13 a 18 anys\n· Adult/a: a partir dels 18 anys o persona considerada adulta pel reanimador\nL'opció de quatre categories és el text original del manual, ja corregit (no té la categoria d'adolescent). Les franges «fins a 1 mes» i «fins a 2 anys» no corresponen al nadó ni al lactant. La categoria «jove» no existeix i aquella opció omet el nadó.",
+   "p": "9"
   }
  ]
 }

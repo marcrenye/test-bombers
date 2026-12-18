@@ -2842,6 +2842,91 @@
    "a": 0,
    "e": "CaO + H2O → Ca(OH)2 és una reacció de síntesi, i el manual diu que aquest hidròxid s'utilitza en pastes extintores per neutralitzar gasos àcids i calor. Una base com aquesta no serviria per neutralitzar la sosa càustica, que també és una base.",
    "p": "11"
+  },
+  {
+   "id": "t10-d021",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el Manual operatiu bàsic de Química, quins són els camps de la química més rellevants que s'hi esmenten?",
+   "o": [
+    "Química general, inorgànica, orgànica, física i bioquímica.",
+    "Química general, inorgànica, orgànica i analítica.",
+    "Química general, inorgànica, orgànica, industrial i analítica.",
+    "Química general, inorgànica, orgànica, física i analítica."
+   ],
+   "a": 3,
+   "e": "Apartat 1 (Introducció). Els camps més rellevants són:\n· Química general: fonaments de la matèria i els seus canvis\n· Química inorgànica: compostos no basats principalment en carboni\n· Química orgànica: compostos de carboni i les seves reaccions\n· Química física: principis teòrics del comportament de les substàncies\n· Química analítica: tècniques per identificar i quantificar components\nLa bioquímica i la química industrial no figuren a la llista (substitueixen la química analítica i la química física, respectivament). La llista de quatre camps omet la química física.",
+   "p": "5"
+  },
+  {
+   "id": "t10-d022",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de Química, quins són els tres tipus principals d'enllaç interatòmic?",
+   "o": [
+    "Enllaç iònic, enllaç covalent i pont d'hidrogen.",
+    "Enllaç iònic, enllaç covalent i enllaç metàl·lic.",
+    "Enllaç covalent, enllaç metàl·lic i forces de Van der Waals.",
+    "Enllaç iònic, enllaç covalent i enllaç polar."
+   ],
+   "a": 1,
+   "e": "Apartat 3.1. Segons com es produeix la transferència o compartició d'electrons de valència, hi ha tres tipus d'enllaç interatòmic:\n· Iònic (metall que cedeix electrons i no metall que en capta)\n· Covalent (no metalls que comparteixen electrons)\n· Metàl·lic (núvol electrònic entre àtoms metàl·lics)\nEl pont d'hidrogen i les forces de Van der Waals són forces intermoleculars (apartat 3.2), no enllaços interatòmics. L'«enllaç polar» no és cap tipus de la classificació: la polaritat és una característica de les molècules (apartat 2.2).",
+   "p": "8-9"
+  },
+  {
+   "id": "t10-d023",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de Química, quines són les principals forces intermoleculars?",
+   "o": [
+    "Interaccions iòniques, enllaç metàl·lic i forces de Van der Waals.",
+    "Interaccions iòniques, pont d'hidrogen i forces de cohesió.",
+    "Enllaç covalent, pont d'hidrogen i forces de Van der Waals.",
+    "Interaccions iòniques, pont d'hidrogen i forces de Van der Waals."
+   ],
+   "a": 3,
+   "e": "Apartat 3.2. Les principals forces intermoleculars són:\n· Interaccions iòniques\n· Pont d'hidrogen\n· Forces de Van der Waals (o de dispersió o de London)\nL'enllaç metàl·lic i l'enllaç covalent són enllaços interatòmics (apartat 3.1), molt més forts que les forces intermoleculars. Les «forces de cohesió» s'esmenten quan es parla dels estats de la matèria, però no són un dels tipus de la llista.",
+   "p": "10"
+  },
+  {
+   "id": "t10-d024",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de Química, quines tres lleis dels gasos es combinen per obtenir la llei general dels gasos (P·V = n·R·T)?",
+   "o": [
+    "Llei de Boyle-Mariotte, llei de Gay-Lussac i llei de Lavoisier.",
+    "Llei de Boyle-Mariotte, llei de Gay-Lussac i llei de Charles.",
+    "Llei de Boyle-Mariotte, llei de Proust i llei de Charles.",
+    "Llei de Boyle-Mariotte, llei de Gay-Lussac i llei de Pascal."
+   ],
+   "a": 1,
+   "e": "Apartats 6.3.2 a 6.3.5. La llei general dels gasos combina:\n· Llei de Boyle-Mariotte: P·V = constant (T constant)\n· Llei de Gay-Lussac: P/T = constant (V constant)\n· Llei de Charles: V/T = constant (P constant)\nLes lleis de Lavoisier (conservació de la massa) i de Proust (proporcions constants) són lleis de les reaccions químiques (apartat 4), no lleis dels gasos. El principi de Pascal és de la hidrostàtica i no forma part de la llei general dels gasos.",
+   "p": "19-20"
+  },
+  {
+   "id": "t10-d025",
+   "tema": 10,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de Química (apartat 9), quins exemples de propietats físiques d'un material s'hi esmenten?",
+   "o": [
+    "Punt de fusió, densitat, color, estat físic, corrosió i solubilitat.",
+    "Punt de fusió, densitat, color, estat físic, reactivitat amb àcids i bases i solubilitat.",
+    "Punt de fusió, densitat, color, estat físic, conductivitat i solubilitat.",
+    "Punt de fusió, densitat, oxidació, estat físic, conductivitat i combustió."
+   ],
+   "a": 2,
+   "e": "Apartat 9. Les propietats físiques es poden observar o mesurar sense alterar la composició del material i inclouen, entre d'altres:\n· Punt de fusió\n· Densitat\n· Color\n· Estat físic\n· Conductivitat\n· Solubilitat\nLa corrosió, l'oxidació, la combustió i la reactivitat amb àcids i bases són propietats químiques: es manifesten mitjançant reaccions que modifiquen la composició del material.",
+   "p": "26"
   }
  ]
 }

@@ -3170,6 +3170,125 @@
    "a": 0,
    "e": "La ventilació natural funciona per forces de flotació i es compon de barreres de fums, obertures en coberta, obertures d'aportació a la part baixa i un control de les obertures lligat a la detecció. Els ventiladors i els conductes són propis de la ventilació forçada.",
    "p": "18"
+  },
+  {
+   "id": "t23-d019",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SP.000, quines són les fases del cicle de la FOER, en ordre?",
+   "o": [
+    "Preparació de la visita; visita a l'establiment; elaboració i introducció de dades; validació; distribució; manteniment.",
+    "Preparació de la visita; visita a l'establiment; validació; elaboració i introducció de dades; distribució; manteniment.",
+    "Preparació de la visita; visita a l'establiment; elaboració i introducció de dades; homologació; distribució; manteniment.",
+    "Preparació de la visita; visita a l'establiment; elaboració i introducció de dades; distribució; manteniment."
+   ],
+   "a": 0,
+   "e": "Apartat 5.2.1 (Cicle de la FOER). El procés s'estructura en sis fases:\n· 1. Preparació de la visita\n· 2. Visita a l'establiment\n· 3. Elaboració i introducció de dades (al SIG)\n· 4. Validació (per un responsable de la Regió d'Emergències)\n· 5. Distribució (suport digital i paper)\n· 6. Manteniment\nLa validació no pot anar abans d'elaborar i introduir les dades, ja que consisteix a verificar el contingut de la fitxa abans de distribuir-la; l'«homologació» no és cap fase (el terme correcte és validació); i la llista de cinc fases s'ha deixat la validació.",
+   "p": "29-30"
+  },
+  {
+   "id": "t23-d020",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SP.000, en quins blocs s'agrupen els camps de la informació escrita de la caràtula de la FOER?",
+   "o": [
+    "Dades generals; dades CI; riscos principals a destacar; dades intervenció.",
+    "Dades generals; dades CI; plantes i seccions; dades intervenció.",
+    "Dades generals; dades CI; riscos principals a destacar; ruta d'aproximació.",
+    "Dades generals; riscos principals a destacar; dades intervenció."
+   ],
+   "a": 0,
+   "e": "Apartat 5.2.2 (Parts de la FOER), c) Informació escrita: 18 camps agrupats en 4 blocs:\n· Dades generals (tipus d'activitat, persona de contacte, adreça, superfície, ocupació)\n· Dades CI (tipus d'estructura, plantes soterrani i pis, veïnatge i sectorització)\n· Riscos principals a destacar\n· Dades intervenció (instal·lacions, espai autoescala, cobertura rescat, pla d'autoprotecció)\nLes plantes i les seccions són informació gràfica de la FOER (no informació escrita de la caràtula), i la ruta d'aproximació és un element del plànol d'aproximació, no blocs de la informació escrita; i la llista de tres s'ha deixat les dades CI.",
+   "p": "32"
+  },
+  {
+   "id": "t23-d021",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el glossari del MAN.SP.000, quins elements formen el tetraedre del foc?",
+   "o": [
+    "Combustible, comburent, energia d'activació i temperatura de combustió.",
+    "Combustible, comburent, energia d'activació i reacció en cadena.",
+    "Combustible, comburent i energia d'activació.",
+    "Combustible, comburent, reacció en cadena i inhibició."
+   ],
+   "a": 1,
+   "e": "Apartat 7 (Glossari), «El tetraedre del foc». Els quatre elements són:\n· El combustible\n· El comburent (normalment l'oxigen)\n· L'energia d'activació\n· La reacció en cadena\nEl manual adverteix que l'energia d'activació no s'ha de confondre amb la temperatura generada per la combustió, que no és cap element del tetraedre; la inhibició és un mecanisme d'extinció (actua sobre la reacció en cadena), no un element del foc; i la llista de tres correspon al triangle del foc, sense la reacció en cadena.",
+   "p": "35"
+  },
+  {
+   "id": "t23-d022",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SP.000, com es classifiquen les combustions segons la velocitat i el mecanisme de propagació de la reacció?",
+   "o": [
+    "Combustió lenta, combustió simple, combustió deflagrant i combustió detonant.",
+    "Combustió lenta, combustió simple, combustió deflagrant i combustió explosiva.",
+    "Combustió lenta, combustió deflagrant i combustió detonant.",
+    "Combustió lenta, combustió simple, combustió latent, combustió deflagrant i combustió detonant."
+   ],
+   "a": 0,
+   "e": "Apartat 7 (Glossari), «Classes de foc», segons la velocitat i el mecanisme de propagació:\n· Combustió lenta: sense augment local de temperatura apreciable, generalment sense flama\n· Combustió simple: augment considerable de temperatura, propagació inferior a 1 m/s\n· Combustió deflagrant: propagació superior a 1 m/s\n· Combustió detonant: propagació superior a la velocitat del so (340 m/s)\nEl terme del manual és «detonant», no «explosiva»; la «combustió latent» no és cap classe d'aquesta classificació; i la llista de tres s'ha deixat la combustió simple.",
+   "p": "36"
+  },
+  {
+   "id": "t23-d023",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SP.000, quins són els mecanismes bàsics d'extinció?",
+   "o": [
+    "Refredament, sufocació, dilució i dispersió, i inhibició.",
+    "Refredament, sufocació, dilució i dispersió, i ventilació.",
+    "Refredament, sufocació i inhibició.",
+    "Refredament, sufocació, dilució i dispersió, inhibició i compartimentació."
+   ],
+   "a": 0,
+   "e": "Apartat 7 (Glossari), «Mecanismes bàsics d'extinció i agents extintors»:\n· Refredament: reduir la temperatura del combustible\n· Sufocació: eliminar el comburent o impedir-ne el contacte\n· Dilució i dispersió: eliminar, retirar, separar o interrompre l'aportació de combustible\n· Inhibició: interrompre les reaccions químiques en cadena\nLa ventilació no és cap mecanisme d'extinció (substitueix la inhibició); la compartimentació és un mètode de protecció passiva, no un mecanisme d'extinció; i la llista de tres s'ha deixat la dilució i dispersió.",
+   "p": "37"
+  },
+  {
+   "id": "t23-d024",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SP.000, de quins elements es compon, segons el disseny, un sistema de ventilació natural de fums d'incendi?",
+   "o": [
+    "Barreres de fums; obertures en la coberta; obertures d'aportació d'aire en la part baixa; sistema de control de les obertures lligat a la detecció automàtica d'incendis.",
+    "Ventiladors d'extracció i aportació; obertures en la coberta; obertures d'aportació d'aire en la part baixa; sistema de control de les obertures lligat a la detecció automàtica d'incendis.",
+    "Barreres de fums; obertures en la coberta; sistema de control de les obertures lligat a la detecció automàtica d'incendis.",
+    "Barreres de fums; obertures en la coberta; obertures d'aportació d'aire en la part baixa; sistema de pressió diferencial a les escales."
+   ],
+   "a": 0,
+   "e": "Apartat 4.1.2 (Sistema de ventilació natural). Segons el disseny, el sistema es compon de:\n· Barreres de fums, per aconseguir dipòsits de fums en alçada\n· Obertures en la coberta en nombre i disposició suficient\n· Obertures d'aportació en la part baixa per a l'entrada d'aire\n· Sistema de control de les obertures lligat a la detecció automàtica d'incendis\nEls ventiladors d'extracció i aportació són propis de la ventilació forçada (apartat 4.1.3); el sistema de pressió diferencial és una de les proteccions contra el fum de les vies protegides (apartat 2.2); i la llista de tres s'ha deixat les obertures d'aportació en la part baixa.",
+   "p": "18"
+  },
+  {
+   "id": "t23-d025",
+   "tema": 23,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SP.000, quins sistemes d'extinció automàtica es distingeixen segons l'element extintor que utilitzen?",
+   "o": [
+    "Sistemes fixos d'aigua, sistemes fixos d'agents gasosos i columnes seques.",
+    "Sistemes fixos d'aigua, sistemes fixos d'agents gasosos, sistemes fixos de pols i boques d'incendi equipades.",
+    "Sistemes fixos d'aigua, sistemes fixos d'agents gasosos i sistemes fixos de pols.",
+    "Sistemes fixos d'aigua, sistemes fixos d'escuma física i sistemes fixos de pols."
+   ],
+   "a": 2,
+   "e": "Apartat 4.2.6 (Sistemes d'extinció automàtica). Segons l'element extintor:\n· Sistemes fixos d'aigua (ruixadors, aigua polvoritzada, nebulitzada i aigua-escuma)\n· Sistemes fixos d'agents gasosos (CO2, agents inerts i agents nets)\n· Sistemes fixos de pols (pols polivalent)\nLa columna seca i les boques d'incendi equipades són instal·lacions de protecció contra incendis d'ús manual (la columna seca, per als bombers), no sistemes d'extinció automàtica; i l'aigua-escuma s'inclou dins dels sistemes fixos d'aigua, de manera que l'escuma no constitueix un grup propi i no pot substituir els agents gasosos.",
+   "p": "25"
   }
  ]
 }

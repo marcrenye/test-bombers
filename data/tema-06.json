@@ -2836,6 +2836,108 @@
    "a": 0,
    "e": "Bomber/a de primera és del grup C1 i s'hi accedeix per convocatòria lliure en format oposició o concurs-oposició, amb curs selectiu i pràctiques. El grup C2 és el de l'EPAF, i l'accés per promoció interna amb 2 anys d'antiguitat és el de sergent i oficial.",
    "p": "118"
+  },
+  {
+   "id": "t06-d021",
+   "tema": 6,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 5 de la Llei 5/1994, per qui estan integrats els serveis de prevenció i extinció d'incendis i de salvaments (SPEIS) de Catalunya?",
+   "o": [
+    "Pel cos de Bombers de la Generalitat, el personal dels SPEIS de les entitats locals, els bombers voluntaris, els bombers d'empresa i el personal tècnic laboral especialitzat.",
+    "Pel cos de Bombers de la Generalitat, el personal dels SPEIS de les entitats locals, els bombers voluntaris, el voluntariat de protecció civil i el personal tècnic laboral especialitzat.",
+    "Pel cos de Bombers de la Generalitat, el personal dels SPEIS de les entitats locals, els bombers d'empresa i el personal tècnic laboral especialitzat.",
+    "Pel cos de Bombers de la Generalitat, el personal dels SPEIS de les entitats locals, els bombers voluntaris, els bombers d'empresa, el personal tècnic laboral especialitzat i el cos d'Agents Rurals."
+   ],
+   "a": 0,
+   "e": "Apartat 1.2.3 (art. 5, capítol III): els SPEIS de Catalunya estan integrats per:\n· El cos de Bombers de la Generalitat\n· El personal dels SPEIS de les entitats locals (Ajuntament de Barcelona)\n· Els bombers voluntaris\n· Els bombers d'empresa\n· El personal tècnic laboral especialitzat\nFalla: el voluntariat de protecció civil pertany a l'estructura de protecció civil (Llei 4/1997), no als SPEIS; falten els bombers voluntaris; i el cos d'Agents Rurals no en forma part.",
+   "p": "117"
+  },
+  {
+   "id": "t06-d022",
+   "tema": 6,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la Llei 4/1997, quines són les autoritats de protecció civil?",
+   "o": [
+    "El president del consell comarcal; el conseller o consellera d'Interior; i els directors dels plans dels respectius àmbits territorials, o en qui deleguin.",
+    "L'alcalde, en l'àmbit municipal; el conseller o consellera d'Interior; i els directors dels plans dels respectius àmbits territorials, o en qui deleguin.",
+    "L'alcalde, en l'àmbit municipal; i el conseller o consellera d'Interior, com a autoritat superior de protecció civil de Catalunya.",
+    "L'alcalde, en l'àmbit municipal; el conseller o consellera d'Interior; el director general de Protecció Civil; i els directors dels plans dels respectius àmbits territorials."
+   ],
+   "a": 1,
+   "e": "Apartat 2.4.1, Autoritats de protecció civil:\n· L'alcalde, en l'àmbit municipal\n· El conseller o consellera d'Interior (sens perjudici de les funcions del president en emergències d'interès nacional)\n· Els directors dels plans dels respectius àmbits territorials, o en qui deleguin\nFalla: els consells comarcals només presten suport i assistència als municipis; falten els directors dels plans; i el director general de Protecció Civil no hi figura com a autoritat.",
+   "p": "128"
+  },
+  {
+   "id": "t06-d023",
+   "tema": 6,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el capítol III de la Llei 4/1997, quines són les actuacions bàsiques de protecció civil, en l'ordre en què les recull el temari?",
+   "o": [
+    "Previsió, prevenció, planificació, intervenció, preparació i informació i formació.",
+    "Prevenció, previsió, planificació, intervenció, rehabilitació i informació i formació.",
+    "Previsió, prevenció, planificació, intervenció, rehabilitació i informació i formació.",
+    "Previsió, prevenció, planificació, intervenció i rehabilitació."
+   ],
+   "a": 2,
+   "e": "Apartats 2.1.2 i 2.3 (capítol III): les actuacions bàsiques de protecció civil són, per aquest ordre:\n· Previsió\n· Prevenció\n· Planificació\n· Intervenció\n· Rehabilitació\n· Informació i formació\nFalla: la «preparació» és una de les finalitats bàsiques de l'art. 3, però no una actuació bàsica del capítol III; una opció inverteix previsió i prevenció; i una altra omet la informació i formació.",
+   "p": "122"
+  },
+  {
+   "id": "t06-d024",
+   "tema": 6,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 9 de la Llei 4/1997, a banda de les altres que es considerin necessàries d'acord amb el pla, quines són les mesures d'emergència de protecció civil per a la població?",
+   "o": [
+    "Evacuar o allunyar les persones dels llocs de perill, requisar els béns necessaris, restringir l'accés a zones de perill o d'operació i limitar i condicionar l'ús de serveis i el consum de béns.",
+    "Evacuar o allunyar les persones dels llocs de perill, recomanar-ne el confinament i limitar i condicionar l'ús de serveis i el consum de béns.",
+    "Evacuar o allunyar les persones, recomanar-ne el confinament, restringir l'accés a zones de perill o d'operació, limitar l'ús de serveis i el consum de béns i imposar prestacions personals.",
+    "Evacuar o allunyar les persones dels llocs de perill, recomanar-ne el confinament, restringir l'accés a zones de perill o d'operació i limitar i condicionar l'ús de serveis i el consum de béns."
+   ],
+   "a": 3,
+   "e": "Apartat 2.2.4 (art. 9): les mesures d'emergència per a la població són:\n· Evacuar o allunyar les persones dels llocs de perill\n· Recomanar el confinament en els domicilis o en llocs segurs\n· Restringir l'accés a zones de perill o d'operació\n· Limitar i condicionar l'ús de serveis públics i privats i el consum de béns\n· (Les altres que prevegi el pla)\nFalla: la requisició de béns i les prestacions personals són potestats de l'art. 10, no mesures de l'art. 9; i una opció omet la restricció d'accés.",
+   "p": "123"
+  },
+  {
+   "id": "t06-d025",
+   "tema": 6,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la Llei 4/1997, què comporta la declaració d'activació d'un pla de protecció civil?",
+   "o": [
+    "La transmissió dels avisos, la constitució del comitè d'emergència i l'ordre de mobilització dels grups d'actuació (si escau), la comunicació al CECAT i l'avís a la població.",
+    "La transmissió dels avisos, la constitució del comitè d'emergència i l'ordre de mobilització dels grups d'actuació (si escau), la comunicació a la Comissió Nacional de Protecció Civil i l'avís a la població.",
+    "La transmissió dels avisos, la constitució del comitè d'emergència i l'ordre de mobilització dels grups d'actuació (si escau) i la comunicació al CECAT.",
+    "La transmissió dels avisos, la constitució del comitè d'emergència i la mobilització dels grups (si escau), la comunicació al CECAT, l'avís a la població i la declaració d'emergència d'interès de Catalunya."
+   ],
+   "a": 0,
+   "e": "Apartat 2.3.4, Activació dels plans de protecció civil: la declaració d'activació comporta:\n· La transmissió dels avisos pertinents\n· La constitució immediata del comitè d'emergència, si escau\n· L'ordre de mobilització dels grups d'actuació, si escau\n· La comunicació de l'activació al CECAT\n· L'avís a la població\nFalla: la comunicació es fa al CECAT, no a la Comissió Nacional; falta l'avís a la població; i la declaració d'interès de Catalunya no és automàtica: la fa el conseller d'Interior si l'emergència no es pot combatre amb el pla activat.",
+   "p": "127"
+  },
+  {
+   "id": "t06-d026",
+   "tema": 6,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la Llei 4/1997, què ha de contenir el Pla de protecció civil de Catalunya (PROCICAT)?",
+   "o": [
+    "La previsió d'emergències del país, el catàleg de recursos humans i materials, el règim d'infraccions i sancions i les directrius bàsiques per restablir els serveis i recuperar la normalitat.",
+    "La previsió d'emergències del país, el catàleg de recursos humans i materials, els protocols d'actuació per afrontar-les i les directrius bàsiques per restablir els serveis i recuperar la normalitat.",
+    "La previsió d'emergències del país, els protocols d'actuació per afrontar-les i les directrius bàsiques per restablir els serveis i recuperar la normalitat.",
+    "La previsió d'emergències, el catàleg de recursos humans i materials, els protocols d'actuació, les directrius per recuperar la normalitat i el reglament de la Comissió de Protecció Civil."
+   ],
+   "a": 1,
+   "e": "Apartat 2.3.3.1, PROCICAT: ha de contenir:\n· La previsió d'emergències del país\n· El catàleg de recursos humans i materials\n· Els protocols d'actuació per afrontar-les\n· Les directrius bàsiques per restablir els serveis i recuperar la normalitat\nFalla: el règim d'infraccions i sancions és al capítol VI de la Llei, no al PROCICAT; falta el catàleg de recursos; i el reglament de la CPCC l'aprova el Govern a banda, no forma part del Pla.",
+   "p": "124"
   }
  ]
 }

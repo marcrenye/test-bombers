@@ -3238,6 +3238,125 @@
    "a": 3,
    "e": "Seguint l'alimentació, el manual enumera l'ICP (si n'hi ha), l'IGA, la protecció contra sobretensions, els diferencials i, finalment, els PIA de cada circuit. També diu que les sobretensions s'instal·len a l'entrada del quadre, al costat de l'IGA.",
    "p": "20, 25"
+  },
+  {
+   "id": "t12-d021",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines són les 5 regles d'or per preparar una instal·lació elèctrica per treballar-hi sense tensió, en l'ordre establert?",
+   "o": [
+    "Desconnectar la font d'alimentació; verificar l'absència de tensió; prevenir qualsevol possible realimentació; posar a terra i en curtcircuit; protegir i senyalitzar la zona de treball.",
+    "Desconnectar la font d'alimentació; prevenir qualsevol possible realimentació; verificar l'absència de tensió; comprovar el diferencial amb el botó de test; protegir i senyalitzar la zona de treball.",
+    "Desconnectar la font d'alimentació; prevenir qualsevol possible realimentació; posar a terra i en curtcircuit; verificar l'absència de tensió; protegir i senyalitzar la zona de treball.",
+    "Desconnectar la font d'alimentació; prevenir qualsevol possible realimentació; verificar l'absència de tensió; posar a terra i en curtcircuit; protegir i senyalitzar la zona de treball."
+   ],
+   "a": 3,
+   "e": "Apartat 2.5. Les 5 regles d'or s'han d'aplicar estrictament i en l'ordre establert:\n· 1) Desconnectar la font d'alimentació\n· 2) Prevenir qualsevol possible realimentació\n· 3) Verificar l'absència de tensió\n· 4) Posar a terra i en curtcircuit\n· 5) Protegir i senyalitzar la zona de treball\nEn una opció s'ha avançat la verificació de l'absència de tensió davant de la prevenció de la realimentació, i en una altra s'ha posat a terra abans de verificar l'absència de tensió: l'ordre és part de la regla. Comprovar el diferencial amb el botó de test no és cap de les 5 regles d'or (substitueix la posada a terra i en curtcircuit).",
+   "p": "28-29"
+  },
+  {
+   "id": "t12-d022",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'instal·lacions, quins trucs permeten distingir si una línia elèctrica aèria és d'alta tensió o de mitja tensió?",
+   "o": [
+    "Alçada de la torre, separació entre els cables, color dels aïlladors, cables de protecció o guarda, plaques d'identificació i disposició en l'espai.",
+    "Alçada de la torre, separació entre els cables, llargada dels aïlladors, plaques d'identificació i disposició en l'espai.",
+    "Alçada de la torre, nombre de cables (sempre quatre), llargada dels aïlladors, cables de protecció o guarda, plaques d'identificació i disposició en l'espai.",
+    "Alçada de la torre, separació entre els cables, llargada dels aïlladors, cables de protecció o guarda, plaques d'identificació i disposició en l'espai."
+   ],
+   "a": 3,
+   "e": "Apartat 2.2.4 a). Per distingir una línia d'alta tensió d'una de mitja tensió el manual dona aquests trucs:\n· L'alçada de la torre\n· La separació entre els cables\n· La llargada dels aïlladors (regla aproximada d'11 kV per disc)\n· Els cables de protecció o guarda\n· Les plaques d'identificació\n· La disposició en l'espai (les de transport passen per sobre)\nEl color dels aïlladors no és cap criteri (el que compta és la seva llargada). La llista de cinc elements omet els cables de protecció o guarda. Els quatre cables (tres fases i neutre) són propis de la xarxa de baixa tensió; l'AT i la MT van en trifàsica sense neutre.",
+   "p": "13-14"
+  },
+  {
+   "id": "t12-d023",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el paper que tenen en l'equilibri entre generació i demanda, quins tipus de centrals distingeix el manual d'instal·lacions?",
+   "o": [
+    "Centrals de fons, centrals de cicle combinat i centrals de punta.",
+    "Centrals de fons, centrals de reserva i centrals de punta.",
+    "Centrals de fons, centrals de regulació i centrals de punta.",
+    "Centrals de fons, centrals de regulació i centrals no rotatives."
+   ],
+   "a": 2,
+   "e": "Apartat 2.2.2. Per garantir l'equilibri entre generació i demanda:\n· Centrals de fons: funcionen contínuament per cobrir la demanda mínima (sobretot nuclears)\n· Centrals de regulació: ajusten la potència a les variacions previstes (hidràuliques i cicle combinat)\n· Centrals de punta: s'activen i s'aturen ràpidament davant pics sobtats\nEl cicle combinat és un tipus particular de central (apartat 2.2.1 c), que fa funcions de regulació, però no és una de les tres categories. Les «centrals de reserva» no apareixen al manual. Les centrals no rotatives pertanyen a la classificació segons la tecnologia de generació.",
+   "p": "11"
+  },
+  {
+   "id": "t12-d024",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la seva ubicació, quines claus de pas de gas descriu el manual d'instal·lacions?",
+   "o": [
+    "Clau d'escomesa, clau d'edifici, clau de muntant col·lectiu, clau de tall exterior, clau de comptador i clau de connexió d'aparell.",
+    "Clau d'escomesa, clau de muntant col·lectiu, clau d'usuari, clau de comptador i clau de connexió d'aparell.",
+    "Clau d'escomesa, clau d'edifici, clau de muntant col·lectiu, clau d'usuari, clau de comptador i clau de connexió d'aparell.",
+    "Clau d'escomesa, clau d'edifici, clau de muntant col·lectiu, clau d'usuari, clau de comptador i clau de sortida."
+   ],
+   "a": 2,
+   "e": "Apartat 4.2.1 b). Segons la ubicació, les claus de pas de gas són:\n· Clau d'escomesa\n· Clau d'edifici (no sempre existeix)\n· Clau de muntant col·lectiu\n· Clau d'usuari\n· Clau de comptador\n· Clau de connexió d'aparell\nLa clau de tall exterior i la clau de sortida són elements de la instal·lació d'aigua (escomesa i armari del comptador general), no claus de gas. La llista de cinc elements omet la clau d'edifici.",
+   "p": "44-45"
+  },
+  {
+   "id": "t12-d025",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins aparells de mesura descriu el manual d'instal·lacions per detectar la presència de tensió o mesurar magnituds elèctriques?",
+   "o": [
+    "Detector sense contacte, tornavís buscapols, discriminador de tensió, voltímetre/tester i explosímetre.",
+    "Detector sense contacte, tornavís buscapols, voltímetre/tester i pinça amperimètrica.",
+    "Detector sense contacte, tornavís buscapols, discriminador de tensió, voltímetre/tester i perxa de salvament.",
+    "Detector sense contacte, tornavís buscapols, discriminador de tensió, voltímetre/tester i pinça amperimètrica."
+   ],
+   "a": 3,
+   "e": "Apartat 2.4. Els aparells de mesura que descriu el manual són:\n· Detector sense contacte\n· Tornavís buscapols\n· Discriminador de tensió\n· Voltímetre/tester (multímetre)\n· Pinça amperimètrica\nL'explosímetre no és un aparell de mesura elèctric i no surt en aquest apartat. La llista de quatre elements omet el discriminador de tensió. La perxa de salvament és una eina dielèctrica de protecció (apartat 2.6.2), no un aparell de mesura.",
+   "p": "26-28"
+  },
+  {
+   "id": "t12-d026",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'instal·lacions, quins són els tipus particulars de centrals de generació?",
+   "o": [
+    "Cicle combinat, cogeneració i solar-tèrmiques.",
+    "Cicle combinat, centrals de punta i hidràuliques reversibles.",
+    "Cicle combinat, cogeneració i hidràuliques reversibles.",
+    "Cicle combinat, cogeneració, hidràuliques reversibles i piles d'hidrogen."
+   ],
+   "a": 2,
+   "e": "Apartat 2.2.1 c). Els tipus particulars de centrals de generació són:\n· Cicle combinat (turbina de gas i de vapor aprofitant la calor residual)\n· Cogeneració (aprofiten la calor per a processos industrials)\n· Hidràuliques reversibles (generen o bomben aigua entre dos embassaments)\nLes solar-tèrmiques són un tipus de central tèrmica amb màquines rotatives. Les centrals de punta pertanyen a la classificació segons l'equilibri entre generació i demanda. Les piles d'hidrogen són un element de més: el manual les esmenta com a sistemes no rotatius en desenvolupament.",
+   "p": "10-11"
+  },
+  {
+   "id": "t12-d027",
+   "tema": 12,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'instal·lacions, com poden ser les xarxes d'evacuació d'aigües residuals i pluvials, segons el municipi?",
+   "o": [
+    "Separatives (una per a aigües negres i grises i una per a pluvials), unitàries (totes juntes) o només per a aigües negres i grises.",
+    "Separatives (una per a aigües negres i una per a grises i pluvials), unitàries (totes juntes) o només per a aigües negres i grises.",
+    "Separatives (una per a aigües negres i grises i una per a pluvials), unitàries (totes juntes) o només per a aigües pluvials.",
+    "Separatives (una per a aigües negres i grises i una per a pluvials), mallades (totes interconnectades) o ramificades (un únic camí)."
+   ],
+   "a": 0,
+   "e": "Apartat 3.2. Segons el municipi, les xarxes poden ser:\n· Separatives: una per a aigües negres i grises i una altra per a pluvials\n· Unitàries: totes juntes\n· Només per a aigües negres i grises\nEn una opció la xarxa separativa està mal repartida (les grises van amb les negres, no amb les pluvials). Una altra canvia la tercera modalitat per «només pluvials». Mallades i ramificades és la classificació de les xarxes de distribució de gas.",
+   "p": "37"
   }
  ]
 }

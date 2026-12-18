@@ -3400,6 +3400,57 @@
    "a": 0,
    "e": "Només la component en la direcció del moviment (1.000 · cos 60º = 500 N) fa treball. La component transversal existeix, la contraresta el fregament de les rodes perquè el cotxe no es desviï, però no fa treball útil.",
    "p": "23"
+  },
+  {
+   "id": "t09-d021",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el Manual operatiu bàsic de Física, quins són els camps d'estudi de la física que s'esmenten a la introducció?",
+   "o": [
+    "Mecànica; termodinàmica; electromagnetisme; física nuclear i quàntica.",
+    "Mecànica; termodinàmica; òptica; física nuclear i quàntica.",
+    "Mecànica; electromagnetisme; física nuclear i quàntica.",
+    "Cinemàtica; dinàmica; estàtica; termodinàmica."
+   ],
+   "a": 0,
+   "e": "Apartat 1 (Introducció). Els camps d'estudi esmentats són:\n· Mecànica (moviment, forces i energia)\n· Termodinàmica (la calor i els seus efectes)\n· Electromagnetisme (interacció entre camps elèctrics i magnètics)\n· Física nuclear i quàntica (l'àtom i les partícules)\nL'òptica no figura a la llista (substitueix l'electromagnetisme). La llista de tres elements omet la termodinàmica. Cinemàtica, dinàmica i estàtica són parts de la mecànica clàssica (apartat 4), no camps de la física de la introducció.",
+   "p": "5"
+  },
+  {
+   "id": "t09-d022",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de Física (apartat 4.1.1), quins són els conceptes bàsics de la cinemàtica?",
+   "o": [
+    "Posició, temps, distància, velocitat i força.",
+    "Posició, temps, velocitat i acceleració.",
+    "Posició, temps, distància, velocitat, acceleració i massa.",
+    "Posició, temps, distància, velocitat i acceleració."
+   ],
+   "a": 3,
+   "e": "Apartat 4.1.1. Els conceptes bàsics de la cinemàtica són:\n· Posició (x)\n· Temps (t)\n· Distància (d)\n· Velocitat (v)\n· Acceleració (a)\nLa cinemàtica descriu el moviment sense tenir en compte les causes, per això la força (pròpia de la dinàmica) és un intrús. La llista de quatre elements omet la distància. La massa és un element de més: no forma part dels conceptes bàsics de la cinemàtica.",
+   "p": "14-15"
+  },
+  {
+   "id": "t09-d023",
+   "tema": 9,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de Física, quines són les magnituds pròpies del moviment circular?",
+   "o": [
+    "Velocitat angular, acceleració angular i força centrífuga.",
+    "Velocitat angular, acceleració centrípeta i moment d'inèrcia.",
+    "Velocitat tangencial, acceleració i acceleració centrípeta.",
+    "Velocitat angular, acceleració angular i acceleració centrípeta."
+   ],
+   "a": 3,
+   "e": "Apartat 4.1.5. Les magnituds pròpies del moviment circular són:\n· Velocitat angular (ω)\n· Acceleració angular (α), només en el MCUA\n· Acceleració centrípeta (ac), que apunta al centre\nLa «força centrífuga» és una força mal anomenada (el que percebem és la reacció a la força centrípeta), no una magnitud pròpia. El moment d'inèrcia apareix a l'energia cinètica de rotació i aquí substitueix l'acceleració angular. La velocitat i l'acceleració lineals són magnituds del moviment rectilini, que tenen la seva analogia en el circular, però no en són pròpies.",
+   "p": "17-18"
   }
  ]
 }

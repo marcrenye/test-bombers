@@ -2215,6 +2215,108 @@
    "a": 1,
    "e": "L'article 31 de la Llei 19/2020 encarrega a les administracions determinar els àmbits en què les bases de les subvencions han d'incloure la valoració d'actuacions per a la igualtat de tracte i la no-discriminació de les entitats sol·licitants. L'article 11 de la Llei 17/2015 obliga a denegar els ajuts a les empreses i entitats sancionades o condemnades per exercir o tolerar la discriminació, sense excepcions per plans de millora i no només en cas de condemna penal.",
    "p": "9, 29"
+  },
+  {
+   "id": "t04-d021",
+   "tema": 4,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el Protocol d'assetjament de l'Administració de la Generalitat, quins tipus d'assetjament es distingeixen en funció de la direcció de les interaccions entre la persona assetjadora i la que el pateix?",
+   "o": [
+    "Vertical descendent, vertical ascendent i transversal.",
+    "Vertical descendent, vertical ascendent i horitzontal.",
+    "Vertical descendent i horitzontal.",
+    "Vertical descendent, vertical ascendent, horitzontal i mixt."
+   ],
+   "a": 1,
+   "e": "Apartat 2.5 del Protocol, Tipus d'assetjament:\n· Vertical descendent: l'exerceix una persona amb superioritat jeràrquica\n· Vertical ascendent: l'exerceix una persona o un grup sobre una altra amb superioritat jeràrquica\n· Horitzontal: entre persones de la mateixa categoria o grup de treball\nFalla: «transversal» i «mixt» no hi figuren (un substitueix l'horitzontal i l'altre hi sobra); i una opció omet el vertical ascendent.",
+   "p": "12"
+  },
+  {
+   "id": "t04-d022",
+   "tema": 4,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la definició de discriminació de l'article 4 de la Llei 19/2020, de quines maneres es pot produir la discriminació?",
+   "o": [
+    "De manera directa, indirecta, per associació o per omissió, i també es poden donar discriminacions múltiples.",
+    "De manera directa, indirecta o per error, i també es poden donar discriminacions múltiples.",
+    "De manera directa, indirecta, per associació o per error, i també es poden donar discriminacions múltiples.",
+    "De manera directa, indirecta, per associació, per error o per acció positiva, i també es poden donar discriminacions múltiples."
+   ],
+   "a": 2,
+   "e": "Annex 1 (art. 4 de la Llei 19/2020), definició de discriminació: es pot produir\n· de manera directa\n· indirecta\n· per associació\n· per error\ni també es poden donar discriminacions múltiples.\nFalla: «per omissió» no és cap de les formes definides; falta la discriminació per associació; i les accions positives són diferències de tracte per prevenir i compensar la discriminació, no una forma de discriminar.",
+   "p": "19"
+  },
+  {
+   "id": "t04-d023",
+   "tema": 4,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 28 de la Llei 19/2020, què determina el Pla per a la igualtat de tracte i la no-discriminació per prevenir, erradicar i corregir tota forma de discriminació?",
+   "o": [
+    "Els eixos, les línies estratègiques, els objectius, les mesures i el règim sancionador.",
+    "Els eixos, els objectius, les mesures i el pressupost necessari.",
+    "Els eixos, les línies estratègiques, els objectius, les mesures, els indicadors d'igualtat i el pressupost necessari.",
+    "Els eixos, les línies estratègiques, els objectius, les mesures i el pressupost necessari."
+   ],
+   "a": 3,
+   "e": "Art. 28 (apartat 1.3.2): el Pla per a la igualtat de tracte i la no-discriminació és el document que determina:\n· Els eixos\n· Les línies estratègiques\n· Els objectius\n· Les mesures\n· El pressupost necessari\nFalla: el règim sancionador no forma part d'aquesta definició; falten les línies estratègiques; i els «indicadors d'igualtat» hi sobren (apareixen a l'art. 6 per al sector públic i privat).",
+   "p": "8"
+  },
+  {
+   "id": "t04-d024",
+   "tema": 4,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el Protocol d'assetjament, quins continguts ha de recollir l'informe que elabora la Subdirecció General d'Ordenació Jurídica i d'Inspecció General de Serveis de Personal?",
+   "o": [
+    "Fets, metodologia, valoració, resultats i mesures.",
+    "Fets, metodologia, valoració, resultats i sancions.",
+    "Fets, valoració, resultats i mesures.",
+    "Fets, testimonis, metodologia, valoració, resultats i mesures."
+   ],
+   "a": 0,
+   "e": "Apartat 2.8.2, fase d'Informe: l'informe (presentat en un màxim de 15 dies hàbils) recull:\n· Fets\n· Metodologia\n· Valoració\n· Resultats\n· Mesures\nFalla: l'informe proposa mesures, no imposa sancions (les decisions disciplinàries corresponen a la secretaria general en la resolució); falta la metodologia; i els «testimonis» no figuren com a apartat de l'informe.",
+   "p": "17"
+  },
+  {
+   "id": "t04-d025",
+   "tema": 4,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 10 de la Llei 17/2015, què han de fer les clàusules socials incloses en les bases de la contractació del sector públic?",
+   "o": [
+    "Incorporar la perspectiva de gènere en les ofertes, incloure condicions d'execució perquè l'adjudicatari adopti mesures d'igualtat i exigir que la plantilla de l'adjudicatari sigui paritària.",
+    "Incorporar la perspectiva de gènere en les ofertes, incloure condicions d'execució perquè l'adjudicatari adopti mesures d'igualtat i indicar barems de puntuació addicional per a empreses amb plans d'igualtat.",
+    "Incloure condicions d'execució perquè l'adjudicatari adopti mesures d'igualtat i indicar barems de puntuació addicional per a empreses amb plans d'igualtat.",
+    "Incorporar la perspectiva de gènere en les ofertes, incloure condicions d'execució d'igualtat, indicar barems addicionals per a empreses amb plans d'igualtat i excloure les empreses sense distintiu d'igualtat."
+   ],
+   "a": 1,
+   "e": "Art. 10 de la Llei 17/2015: les clàusules socials han de:\n· Incorporar la perspectiva de gènere en les ofertes de contractació pública\n· Incloure condicions d'execució perquè l'adjudicatari adopti mesures per promoure la igualtat\n· Indicar en els plecs els barems de puntuació addicional per a les empreses que disposin de plans d'igualtat\nFalla: la llei no exigeix plantilles paritàries; falta incorporar la perspectiva de gènere; i el distintiu d'excel·lència (art. 35) pot ser un criteri d'adjudicació, no un requisit d'exclusió.",
+   "p": "29"
+  },
+  {
+   "id": "t04-d026",
+   "tema": 4,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el Protocol d'assetjament, a més de l'assetjament sexual, quins altres conceptes d'assetjament es defineixen?",
+   "o": [
+    "L'assetjament per raó del sexe, per raó de l'orientació sexual i per raó de l'edat.",
+    "L'assetjament per raó del sexe i per raó de la identitat sexual.",
+    "L'assetjament per raó del sexe, per raó de l'orientació sexual i per raó de la identitat sexual.",
+    "L'assetjament per raó del sexe, per raó de l'orientació sexual, per raó de la identitat sexual i per raó de l'origen."
+   ],
+   "a": 2,
+   "e": "Apartat 2.4, Conceptes sobre l'assetjament (a més de l'assetjament sexual):\n· Per raó del sexe: en l'accés, la promoció o la formació en el lloc de treball\n· Per raó de l'orientació sexual\n· Per raó de la identitat sexual: envers les persones transsexuals o en procés de reassignació\nFalla: l'edat i l'origen no són conceptes d'aquest Protocol (són motius de la Llei 19/2020); una opció substitueix l'orientació sexual per l'edat, una altra l'omet i una altra hi afegeix l'origen.",
+   "p": "11"
   }
  ]
 }

@@ -2495,6 +2495,108 @@
    "a": 1,
    "e": "El manual inclou els envans i els falsos sostres entre les divisions interiors. Els tancaments són façanes, cobertes, soleres i parets exteriors, i els elements auxiliars són revestiments, acabats, aïllaments i impermeabilitzacions.",
    "p": "24-25"
+  },
+  {
+   "id": "t15-d016",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins són els principals tipus d'esforç que enumera el manual de construcció?",
+   "o": [
+    "Tracció, compressió, flexió, torsió, tallant o cisallament i vinclament.",
+    "Tracció, compressió, flexió, torsió, tallant o cisallament i dilatació.",
+    "Tracció, compressió, flexió, tallant o cisallament i vinclament.",
+    "Tracció, compressió, flexió, torsió, tallant o cisallament, vinclament i fatiga."
+   ],
+   "a": 0,
+   "e": "Apartat 2.4. Els principals tipus d'esforç són:\n· Tracció\n· Compressió\n· Flexió\n· Torsió\n· Tallant o cisallament\n· Vinclament\nLa dilatació no és un esforç (substitueix el vinclament). La llista de cinc elements omet la torsió. La fatiga és un element de més que el manual no inclou.",
+   "p": "7-8"
+  },
+  {
+   "id": "t15-d017",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus de fonamentació distingeix el manual de construcció?",
+   "o": [
+    "Sabatilles aïllades, sabates corregudes, jàsseres de fonamentació, encepats i bigues de lligam, pilots o micropilots i mur de contenció o pantalles.",
+    "Sabatilles aïllades, sabates corregudes, llosa de fonamentació, encepats i bigues de lligam, pilots o micropilots i mur de contenció o pantalles.",
+    "Sabatilles aïllades, sabates corregudes, llosa de fonamentació, pilots o micropilots i mur de contenció o pantalles.",
+    "Sabatilles aïllades, sabates corregudes, llosa de fonamentació, encepats i bigues de lligam, pilastres i mur de contenció o pantalles."
+   ],
+   "a": 1,
+   "e": "Apartat 4.1. Els tipus de fonamentació són:\n· Sabatilles aïllades\n· Sabates corregudes\n· Llosa de fonamentació\n· Encepats i bigues de lligam\n· Pilots o micropilots\n· Mur de contenció o pantalles\nLes jàsseres són elements horitzontals, no fonaments (substitueixen la llosa de fonamentació). La llista de cinc elements omet els encepats i les bigues de lligam. Les pilastres són elements verticals (apartat 4.2.4).",
+   "p": "16-17"
+  },
+  {
+   "id": "t15-d018",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins són els principals tipus d'elements verticals que descriu el manual de construcció a l'apartat 4.2?",
+   "o": [
+    "Murs de càrrega, pilars, jàsseres i pilastres.",
+    "Murs de càrrega, pilars, pantalles estructurals i pilastres.",
+    "Murs de càrrega, pilars, pantalles estructurals i envans.",
+    "Murs de càrrega, pilars, pantalles estructurals, pilastres i pilots."
+   ],
+   "a": 1,
+   "e": "Apartat 4.2. Els principals elements verticals són:\n· Murs de càrrega\n· Pilars\n· Pantalles estructurals\n· Pilastres\nLes jàsseres són elements horitzontals (apartat 4.3.3). Els envans són divisions interiors no estructurals. Els pilots són un tipus de fonamentació, per tant és un element de més.",
+   "p": "18-20"
+  },
+  {
+   "id": "t15-d019",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins elements horitzontals classifica el manual de construcció a l'apartat 4.3?",
+   "o": [
+    "Forjats, bigues, jàsseres i lloses de formigó.",
+    "Forjats, bigues, jàsseres i pilastres.",
+    "Forjats, bigues, jàsseres i falsos sostres.",
+    "Forjats, bigues i lloses de formigó."
+   ],
+   "a": 0,
+   "e": "Apartat 4.3. Els elements horitzontals són:\n· Forjats\n· Bigues\n· Jàsseres (bigues principals)\n· Lloses de formigó\nLes pilastres són elements verticals. Els falsos sostres són divisions interiors no estructurals. La llista de tres elements omet les jàsseres.",
+   "p": "21-23"
+  },
+  {
+   "id": "t15-d020",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "En quins tres grans blocs agrupa el manual de construcció les parts principals d'un edifici?",
+   "o": [
+    "Els tancaments, les divisions interiors i els elements auxiliars.",
+    "L'estructura, els tancaments i les instal·lacions.",
+    "L'estructura, els tancaments i les divisions internes.",
+    "Els fonaments, els elements verticals i els elements horitzontals."
+   ],
+   "a": 2,
+   "e": "Apartat 5.2. Les parts principals d'un edifici s'agrupen en tres blocs:\n· L'estructura (fonaments, pilars, murs de càrrega, bigues i forjats)\n· Els tancaments (façanes, cobertes, soleres i parets exteriors)\n· Les divisions internes (envans, falsos sostres i altres elements lleugers)\nTancaments, divisions interiors i elements auxiliars és la classificació dels elements no estructurals (apartat 4.4). Les instal·lacions no són un d'aquests blocs. Fonaments, elements verticals i elements horitzontals és la classificació dels elements estructurals (apartat 4).",
+   "p": "25"
+  },
+  {
+   "id": "t15-d021",
+   "tema": 15,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus principals d'elements no estructurals inclou el manual de construcció?",
+   "o": [
+    "Tancaments, divisions interiors i pilastres de reforç.",
+    "Tancaments, divisions interiors i instal·lacions (electricitat, aigua i gas).",
+    "Tancaments, divisions interiors i altres elements auxiliars (revestiments, acabats, aïllaments i impermeabilitzacions).",
+    "Estructura, divisions interiors i altres elements auxiliars (revestiments, acabats, aïllaments i impermeabilitzacions)."
+   ],
+   "a": 2,
+   "e": "Apartat 4.4. Els principals tipus d'elements no estructurals són:\n· Tancaments (façanes, cobertes, soleres i parets exteriors no portants)\n· Divisions interiors (envans i falsos sostres)\n· Altres elements auxiliars (revestiments, acabats, aïllaments i impermeabilitzacions)\nLes pilastres són elements verticals de reforç (apartat 4.2.4). Les instal·lacions no figuren en aquesta llista. L'estructura és, precisament, la part resistent de l'edifici: barreja els elements no estructurals amb els blocs de l'apartat 5.2.",
+   "p": "24"
   }
  ]
 }

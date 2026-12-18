@@ -2089,6 +2089,91 @@
    "a": 1,
    "e": "Entre les situacions típiques per bloquejar-los el manual cita pujades o baixades amb risc de perdre contacte amb el terra, encreuament de ponts, superfícies amb molt poca adherència i camins desconeguts amb pendents. En canvi, diu expressament que en carreteres normals o mullades no s'han de bloquejar: sobre un ferm adherent poden trencar paliers i augmentar el radi de gir.",
    "p": "18"
+  },
+  {
+   "id": "t19-d015",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de conducció i mecànica (MAN.EQIP.002), quins elements formen la suspensió del vehicle?",
+   "o": [
+    "Amortidors, molls i barres estabilitzadores.",
+    "Amortidors, molls i bloquejadors de diferencial.",
+    "Amortidors, molls, barres estabilitzadores i caixa de transferència.",
+    "Amortidors, reductora i barres estabilitzadores."
+   ],
+   "a": 0,
+   "e": "Apartat 5.3.2 (Suspensió). La suspensió està formada per:\n· Amortidors (treballen amb oli o gas comprimit)\n· Molls (de fulla o ballestes, helicoïdals i pneumàtics)\n· Barres estabilitzadores\nEls bloquejadors de diferencial (5.5.2) i la caixa de transferència (5.4) formen part de la transmissió, no de la suspensió; i la reductora (apartat 5.4) tampoc no és un element de la suspensió.",
+   "p": "14-16"
+  },
+  {
+   "id": "t19-d016",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.002, quins són els angles principals que indiquen fins a quin punt un vehicle pot superar obstacles?",
+   "o": [
+    "Angle d'atac (frontal), angle de sortida (posterior) i angle ventral o de panxa.",
+    "Angle d'atac (frontal), angle de sortida (posterior) i angle de bolcada lateral.",
+    "Angle d'atac (frontal), angle de gir (direcció) i angle ventral o de panxa.",
+    "Angle d'atac (frontal), angle de sortida (posterior), angle ventral o de panxa i angle de bolcada lateral."
+   ],
+   "a": 0,
+   "e": "Apartat 5.6 (Angles d'atac). Els tres angles principals són:\n· Angle d'atac (frontal)\n· Angle de sortida (posterior)\n· Angle ventral o de panxa (obstacle central, com una cresta)\nL'angle de bolcada lateral i l'angle de gir no figuren entre els tres angles del manual (el primer substitueix o s'afegeix a la llista, i el segon ocupa el lloc de l'angle de sortida).",
+   "p": "18-19"
+  },
+  {
+   "id": "t19-d017",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.002, en quines zones amb risc cal extremar la precaució en la conducció per camins forestals?",
+   "o": [
+    "Trams de fang, gel o sorra; pendents molt pronunciades; travessa de guals o torrents; carreteres amb boira densa.",
+    "Trams de fang, gel o sorra; pendents molt pronunciades; travessa de guals o torrents; talussos amb poca consistència.",
+    "Trams de fang, gel o sorra; pendents molt pronunciades; talussos amb poca consistència.",
+    "Trams de fang, gel o sorra; ponts i túnels exposats al vent; travessa de guals o torrents; talussos amb poca consistència."
+   ],
+   "a": 1,
+   "e": "Apartat 4.1.5 (Zones amb risc) de la conducció en camins forestals:\n· Trams de fang, gel o sorra: més distància de seguretat i suavitat\n· Pendents molt pronunciades: reductora i bloquejadors si cal\n· Travessa de guals o torrents: verificar profunditat i força de l'aigua\n· Talussos amb poca consistència: risc de bolcada si falla el terreny\nLa boira (apartat 4.3) i els ponts o túnels amb vent (apartat 4.5) són situacions de conducció adversa d'altres apartats, no zones amb risc dels camins forestals; i la llista de tres s'ha deixat la travessa de guals o torrents.",
+   "p": "10"
+  },
+  {
+   "id": "t19-d018",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.002, a més de l'ABS, l'ESP i el control de tracció, quines ajudes a la conducció cita com a part de la seguretat activa dels vehicles actuals?",
+   "o": [
+    "Avisador de canvi involuntari de carril; detecció de circulació en sentit contrari; detecció d'angle mort; fars adaptatius; assistència a la frenada d'emergència.",
+    "Avisador de canvi involuntari de carril; detecció de circulació en sentit contrari; detecció d'angle mort; sistema eCall; assistència a la frenada d'emergència.",
+    "Avisador de canvi involuntari de carril; detecció d'angle mort; fars adaptatius; assistència a la frenada d'emergència.",
+    "Avisador de canvi involuntari de carril; detecció de circulació en sentit contrari; detecció d'angle mort; fars adaptatius; pretensors dels cinturons de seguretat."
+   ],
+   "a": 0,
+   "e": "Apartat 6.1 (Elements de seguretat activa i passiva), ajudes a la conducció de la seguretat activa:\n· Avisador de canvi involuntari de carril\n· Detecció de circulació en sentit contrari\n· Detecció d'angle mort\n· Fars adaptatius\n· Assistència a la frenada d'emergència\nEl sistema eCall i els pretensors dels cinturons són elements de seguretat passiva (actuen un cop l'accident ja s'ha produït); i la llista de quatre s'ha deixat la detecció de circulació en sentit contrari.",
+   "p": "21"
+  },
+  {
+   "id": "t19-d019",
+   "tema": 19,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.EQIP.002, quins són els símptomes més habituals que poden indicar una avaria imminent?",
+   "o": [
+    "Sons estranys (cops o grinyols); vibracions o canvis en la resposta del volant; fum de color anòmal; pèrdua sobtada de potència; temperatura del motor més alta del normal; consum de combustible més baix del normal.",
+    "Sons estranys (cops o grinyols); vibracions o canvis en la resposta del volant; fum de color anòmal; temperatura del motor més alta del normal; olor de cremat.",
+    "Sons estranys (cops o grinyols); vibracions o canvis en la resposta del volant; fum de color anòmal; pèrdua sobtada de potència; temperatura del motor més alta del normal; olor de cremat.",
+    "Sons estranys (cops o grinyols); vibracions o canvis en la resposta del volant; fum de color anòmal; pèrdua sobtada de potència; temperatura del motor més baixa del normal; olor de cremat."
+   ],
+   "a": 2,
+   "e": "Apartat 5.8 (Manteniment mínim i detecció d'avaries). Els símptomes més habituals són:\n· Sons estranys com cops o grinyols\n· Vibracions o canvis en la resposta del volant\n· Fum de color anòmal (blau, blanc o negre)\n· Pèrdua sobtada de potència\n· Temperatura del motor més alta del normal\n· Olor de cremat\nUn consum de combustible més baix no figura entre els símptomes (substitueix l'olor de cremat); el símptoma és una temperatura del motor més ALTA del normal, no més baixa; i la llista de cinc s'ha deixat la pèrdua sobtada de potència.",
+   "p": "20"
   }
  ]
 }

@@ -1210,6 +1210,40 @@
    "a": 0,
    "e": "L'ICS es va desenvolupar als anys setanta als Estats Units després d'una sèrie d'incendis catastròfics a la interfície urbana de Califòrnia, els danys dels quals es van atribuir a una gestió i coordinació inadequades. El manual esmenta inundacions, terratrèmols i terrorisme com a exemples d'emergències en general, no com a origen de l'ICS.",
    "p": "4"
+  },
+  {
+   "id": "t22-d013",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.COMD.001, quins són els principis de comandament que s'han de seguir per instaurar correctament el SISCOM?",
+   "o": [
+    "Comandament únic; cadena i línia de comandament; Pla d'Acció de la Intervenció (PAI); planificació per objectius; estructura modular i escalable; terminologia comuna.",
+    "Comandament únic; cadena i línia de comandament; Pla d'Acció de la Intervenció (PAI); estructura modular i escalable; tram de control.",
+    "Comandament únic; cadena i línia de comandament; Pla d'Acció de la Intervenció (PAI); planificació per objectius; estructura modular i escalable; tram de control.",
+    "Comandament unificat; cadena i línia de comandament; Pla d'Acció de la Intervenció (PAI); planificació per objectius; estructura modular i escalable; tram de control."
+   ],
+   "a": 2,
+   "e": "Apartat 4 (Principis de comandament). Els principis són:\n· 4.1 Comandament únic (principi essencial del SISCOM)\n· 4.2 Cadena i línia de comandament\n· 4.3 El Pla d'Acció de la Intervenció (PAI)\n· 4.4 Planificació per objectius\n· 4.5 Estructura modular i escalable\n· 4.6 Tram de control\nLa terminologia comuna forma part de l'estandardització (apartat 3.1), no dels principis de comandament; el principi és el comandament ÚNIC (el comandament unificat és una modalitat per a grans emergències amb territoris limítrofs, apartat 4.1.3); i la llista de cinc s'ha deixat la planificació per objectius.",
+   "p": "5-9"
+  },
+  {
+   "id": "t22-d014",
+   "tema": 22,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'apartat 5.1 del MAN.COMD.001, quines són les àrees principals en què s'organitzen les funcions primàries als Bombers de la Generalitat (sense comptar el «suport», que n'engloba dues)?",
+   "o": [
+    "Comandament, operacions, planificació i seguretat.",
+    "Comandament, operacions, planificació, logística i finances i administració.",
+    "Comandament, operacions, planificació i logística.",
+    "Comandament, operacions, logística i finances i administració."
+   ],
+   "a": 2,
+   "e": "Apartat 5.1 (Funcions i àrees funcionals). Les funcions primàries s'organitzen en quatre àrees principals:\n· Comandament: estableix l'estratègia, els objectius tàctics i les prioritats\n· Operacions: executa el PAI\n· Planificació: recopila, avalua i difon la informació; prepara i documenta el PAI\n· Logística: instal·lacions, avituallament, transport, comunicacions...\nA l'organigrama SISCOM també apareix el «Suport», però no és una cinquena àrea: engloba la planificació i la logística (dispositiu d'assessorament i suport al comandament). La cinquena àrea de l'ICS, finances i administració, NO s'ha implementat a Bombers: per això és incorrecta tant si substitueix la planificació com si s'afegeix a la llista. La seguretat no és cap de les àrees funcionals del manual (substitueix la logística).",
+   "p": "9-10"
   }
  ]
 }

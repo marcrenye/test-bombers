@@ -1800,6 +1800,91 @@
    "a": 2,
    "e": "El manual inclou dins del risc mediambiental i meteorològic tant les condicions climàtiques extremes (fred, calor, pluja, vent) com situacions ambientals adverses com el treball nocturn o els entorns amb molt soroll; els complements busquen el confort tèrmic i evitar cops de calor, hipotèrmies o fatiga prematura. El risc mecànic es refereix a impactes, talls, caigudes o atrapaments.",
    "p": "15"
+  },
+  {
+   "id": "t20-d011",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SEGU.000, quins són els criteris generals de manteniment dels EPI (apartat 4.1.2)?",
+   "o": [
+    "Neteja i higiene; inspecció visual; proves funcionals; traçabilitat i registre.",
+    "Neteja i higiene; inspecció visual; emmagatzematge adequat.",
+    "Regularitat i disciplina; inspecció visual; proves funcionals; emmagatzematge adequat.",
+    "Neteja i higiene; inspecció visual; proves funcionals; emmagatzematge adequat."
+   ],
+   "a": 3,
+   "e": "Apartat 4.1.2 (Criteris generals de manteniment dels EPI):\n· Neteja i higiene: després de cada ús, nets i secs\n· Inspecció visual: desgasts, trencaments, cremades o deformacions\n· Proves funcionals: en equips actius (ERA, detectors, emissores, llanternes)\n· Emmagatzematge adequat: temperatura, ventilació i protecció\n«Traçabilitat i registre» i «Regularitat i disciplina» són principis bàsics de la revisió diària (apartat 4.1.1), una llista veïna; i la llista de tres s'ha deixat les proves funcionals.",
+   "p": "23-24"
+  },
+  {
+   "id": "t20-d012",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SEGU.000, per quins motius és important la revisió diària dels EPI (apartat 4.1.3)?",
+   "o": [
+    "Garantir la seguretat personal i del company; evitar fallades en servei; complir un tràmit administratiu de control; fomentar la cultura de seguretat.",
+    "Garantir la seguretat personal i del company; allargar la vida útil dels equips; fomentar la cultura de seguretat.",
+    "Garantir la seguretat personal i del company; evitar fallades en servei; allargar la vida útil dels equips; garantir la traçabilitat entre torns.",
+    "Garantir la seguretat personal i del company; evitar fallades en servei; allargar la vida útil dels equips; fomentar la cultura de seguretat."
+   ],
+   "a": 3,
+   "e": "Apartat 4.1.3 (Importància de la revisió diària):\n· Garantir la seguretat personal i del company\n· Evitar fallades en servei\n· Allargar la vida útil dels equips\n· Fomentar la cultura de seguretat\nEl manual remarca que la revisió diària «no és només una rutina administrativa», de manera que el tràmit administratiu és un intrús; la traçabilitat és un principi bàsic de la revisió (apartat 4.1.1), no un dels motius de la seva importància; i la llista de tres s'ha deixat evitar fallades en servei.",
+   "p": "24"
+  },
+  {
+   "id": "t20-d013",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SEGU.000, quines són les etapes del procés de gestió dels contaminants dels EPI i dels equips de treball, en ordre?",
+   "o": [
+    "Gestió in situ, gestió en trànsit i gestió a parc.",
+    "Gestió a parc, gestió in situ i gestió avançada o fora de parc.",
+    "Gestió in situ, gestió a parc i gestió avançada o fora de parc.",
+    "Gestió preventiva, gestió in situ, gestió a parc i gestió avançada o fora de parc."
+   ],
+   "a": 2,
+   "e": "Apartat 4.2 (Gestió dels contaminants en les activitats operatives). El procés comprèn les etapes següents:\n· 4.2.2 Gestió in situ: inspecció bàsica i, si cal, assistida, al lloc\n· 4.2.3 Gestió a parc: a la zona bruta del parc\n· 4.2.4 Gestió avançada o fora de parc: quan cal maquinària o coneixements que no hi ha al parc\nNo hi ha cap etapa de «gestió en trànsit» (l'equip s'encapsula i es transporta, però no és una etapa) ni de «gestió preventiva»; i la gestió a parc no és la primera: el procés comença amb la gestió in situ, en acabar la intervenció.",
+   "p": "25-26"
+  },
+  {
+   "id": "t20-d014",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.SEGU.000, quins factors s'han de considerar en el càlcul del consum d'aire de l'ERA?",
+   "o": [
+    "El consum personal del bomber; la capacitat total de l'ampolla i la pressió de càrrega; la reserva mínima establerta per normativa; el temps operatiu real abans d'haver de sortir de la zona de risc.",
+    "El consum personal del bomber; la capacitat total de l'ampolla i la pressió de càrrega; la temperatura de l'aire comprimit de l'ampolla; el temps operatiu real abans d'haver de sortir de la zona de risc.",
+    "El consum personal del bomber; la capacitat total de l'ampolla i la pressió de càrrega; la reserva mínima establerta per normativa.",
+    "El consum personal del bomber; el pes de l'equip i de l'espatllera; la reserva mínima establerta per normativa; el temps operatiu real abans d'haver de sortir de la zona de risc."
+   ],
+   "a": 0,
+   "e": "Apartat 3.4 (Càlcul de consums). En el càlcul s'han de considerar:\n· El consum personal del bomber segons la seva condició física i l'esforç\n· La capacitat total de l'ampolla i la pressió de càrrega\n· La reserva mínima establerta per normativa\n· El temps operatiu real abans d'haver de sortir de la zona de risc\nLa temperatura de l'aire de l'ampolla i el pes de l'equip no figuren entre aquests factors (substitueixen la reserva mínima i la capacitat de l'ampolla, respectivament); i la llista de tres s'ha deixat el temps operatiu real.",
+   "p": "20"
+  },
+  {
+   "id": "t20-d015",
+   "tema": 20,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'esquema de l'apartat 3.2 del MAN.SEGU.000, quines són les parts principals d'un equip de respiració autònoma (ERA)?",
+   "o": [
+    "Màscara facial, regulador de pressió, ampolla d'aire comprimit respirable, manòmetre, manoreductor i caputxa de rescat.",
+    "Màscara facial, regulador de pressió, ampolla d'aire comprimit respirable, manòmetre, manoreductor i espatllera.",
+    "Màscara facial, ampolla d'aire comprimit respirable, manòmetre, manoreductor i espatllera.",
+    "Màscara facial, regulador de pressió, ampolla d'aire comprimit respirable, filtre combinat, manoreductor i espatllera."
+   ],
+   "a": 1,
+   "e": "Apartat 3.2 (Parts d'un equip de respiració autònoma). L'esquema de parts principals inclou:\n· Màscara facial\n· Regulador de pressió\n· Ampolla d'aire comprimit respirable\n· Manòmetre\n· Manoreductor (reductor de pressió)\n· Espatllera (arnès o suport dorsal)\nLa caputxa de rescat és un element per a l'evacuació de víctimes que es connecta a l'ERA (apartat 3.5), no una part de l'equip; el filtre és propi de les màscares filtrants, no de l'ERA (substitueix el manòmetre); i la llista de cinc s'ha deixat el regulador de pressió.",
+   "p": "17"
   }
  ]
 }

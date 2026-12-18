@@ -2103,6 +2103,108 @@
    "a": 1,
    "e": "La retenció evita l'entrada involuntària a l'àrea de perill i protegeix davant un desequilibri o moviment sobtat; no està pensada per parar caigudes. Parar la caiguda és funció de l'anticaigudes, posicionar-se en suspensió és del sistema de suspensió, i la progressió autònoma per estructures correspon a l'MGO.",
    "p": "8, 11"
+  },
+  {
+   "id": "t33-d014",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de rescat urbà, quins sistemes de protecció individual contra caigudes es distingeixen en funció de la seva finalitat?",
+   "o": [
+    "Sistema de retenció, sistema de suspensió i sistema d'ancoratge de seguretat (SAS)",
+    "Sistema de retenció, sistema de suspensió, sistema anticaigudes i sistema de salvament",
+    "Sistema de retenció, sistema de suspensió i sistema anticaigudes",
+    "Sistema de politges (polispast), sistema de suspensió i sistema anticaigudes"
+   ],
+   "a": 2,
+   "e": "Apartat 2.4.1 (Sistemes de protecció individual contra caigudes), en funció de la finalitat:\n· Sistema de retenció: impedeix entrar a la zona amb risc de caiguda\n· Sistema de suspensió: subjecta l'usuari en suspensió (sempre amb anticaigudes)\n· Sistema anticaigudes: para la caiguda limitant la força de xoc\nEl SAS és un sistema d'instal·lació de cordes amb dos punts d'ancoratge (2.2.5), no un sistema de protecció individual, i substitueix l'anticaigudes. El «sistema de salvament» no hi figura. El sistema de politges (polispast) serveix per reduir l'esforç en moure càrregues (2.3.7) i substitueix el de retenció.",
+   "p": "11"
+  },
+  {
+   "id": "t33-d015",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines modalitats de sistema d'ancoratge de seguretat (SAS) recull el manual de rescat urbà?",
+   "o": [
+    "SAS simple, en línia, triangulat, de corda, utilitzant un vehicle i en paral·lel",
+    "SAS simple, en línia, triangulat, utilitzant un vehicle i amb bomber",
+    "SAS simple, en línia, triangulat, de corda, amb MGO i amb bomber",
+    "SAS simple, en línia, triangulat, de corda, utilitzant un vehicle i amb bomber"
+   ],
+   "a": 3,
+   "e": "Apartat 2.2.5 (Sistemes d'ancoratge de seguretat): el SAS té un mínim de dos punts d'ancoratge i les modalitats són SAS simple, SAS en línia, SAS triangulat, SAS de corda, SAS utilitzant un vehicle i SAS amb bomber.\nEl SAS «en paral·lel» no hi figura i substitueix el SAS amb bomber. Una altra opció omet el SAS de corda. L'MGO (mosquetons de gran obertura) s'utilitza per a la progressió i l'assegurament (2.3.5), no és una modalitat de SAS.",
+   "p": "7"
+  },
+  {
+   "id": "t33-d016",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de rescat urbà, quines són les tipologies principals d'ascensors instal·lats a Catalunya?",
+   "o": [
+    "Electromecànics d'adherència, hidràulics i sense cambra de màquines",
+    "Electromecànics d'adherència, hidràulics i pneumàtics de buit",
+    "Verticals, inclinats (funiculars) i hidràulics",
+    "Electromecànics d'adherència, hidràulics, sense cambra de màquines i de cremallera"
+   ],
+   "a": 0,
+   "e": "Apartat 3.1 (Tipus d'ascensors), tres tipologies principals:\n· Ascensors electromecànics d'adherència (verticals o inclinats/funiculars)\n· Ascensors hidràulics\n· Ascensors sense cambra de màquines\nEls pneumàtics de buit no hi figuren i substitueixen els sense cambra de màquines. Verticals i inclinats són variants dels electromecànics d'adherència, i en aquella opció falten els sense cambra de màquines. Els de cremallera no s'esmenten.",
+   "p": "14"
+  },
+  {
+   "id": "t33-d017",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines són les causes més freqüents d'intervenció en ascensors segons el manual de rescat urbà?",
+   "o": [
+    "Avaries elèctriques o mecàniques; talls de subministrament elèctric; actes vandàlics a la botonera; usuaris amb crisi d'angoixa o situacions de risc mèdic",
+    "Avaries elèctriques o mecàniques; talls de subministrament elèctric; errors de funcionament dels sistemes de control; usuaris amb crisi d'angoixa o situacions de risc mèdic",
+    "Avaries elèctriques o mecàniques; talls de subministrament elèctric; usuaris amb crisi d'angoixa o situacions de risc mèdic",
+    "Avaries elèctriques o mecàniques; excés de càrrega a la cabina; errors de funcionament dels sistemes de control; usuaris amb crisi d'angoixa o situacions de risc mèdic"
+   ],
+   "a": 1,
+   "e": "Apartat 3 (Intervencions en ascensors), causes més freqüents:\n· Avaries elèctriques o mecàniques\n· Talls de subministrament elèctric\n· Errors de funcionament dels sistemes de control\n· Usuaris amb crisi d'angoixa o situacions de risc mèdic\nEls actes vandàlics no hi figuren i substitueixen els errors dels sistemes de control. Una altra opció omet aquests errors. L'excés de càrrega no s'esmenta i substitueix els talls de subministrament elèctric.",
+   "p": "13"
+  },
+  {
+   "id": "t33-d018",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de rescat urbà, amb quines accions sobre les sèries de seguretat es pot garantir la desconnexió del subministrament elèctric al motor de l'ascensor?",
+   "o": [
+    "Activar la vàlvula de descàrrega manual; prémer el polsador elèctric d'emergència del fossat; prémer el polsador elèctric d'aturada d'emergència sobre la cabina",
+    "Obrir la porta de qualsevol planta; prémer el polsador elèctric d'emergència del fossat; prémer el polsador elèctric d'aturada d'emergència sobre la cabina; desbloquejar el fre del motor",
+    "Obrir la porta de qualsevol planta; prémer el polsador elèctric d'emergència del fossat; prémer el polsador elèctric d'aturada d'emergència sobre la cabina",
+    "Bloquejar l'armari de comandament; senyalitzar la situació de rescat; prémer el polsador elèctric d'aturada d'emergència sobre la cabina"
+   ],
+   "a": 2,
+   "e": "Apartat 3.3 (Tall de subministrament elèctric), accions sobre les sèries de seguretat:\n1. Obrir la porta de qualsevol planta\n2. Prémer el polsador elèctric d'emergència del fossat\n3. Prémer el polsador elèctric d'aturada d'emergència sobre la cabina\nCal activar com a mínim dues d'aquestes funcions abans del rescat. La vàlvula de descàrrega manual forma part de la maniobra en ascensors hidràulics i substitueix l'obertura de la porta. Desbloquejar el fre del motor no desconnecta el subministrament. Bloquejar l'armari i senyalitzar són pautes posteriors al tall de tensió.",
+   "p": "19"
+  },
+  {
+   "id": "t33-d019",
+   "tema": 33,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de rescat urbà, quines modalitats de rescat es poden fer amb el mode de gruatge lleuger de l'autoescala (AEA)?",
+   "o": [
+    "Gruatge simple, gruatge complex, punt fix i rescat amb la víctima en llitera a la cistella",
+    "Gruatge simple, gruatge complex i salvament urgent amb triangle de rescat",
+    "Gruatge simple, gruatge complex, punt fix i polispast 6:1",
+    "Gruatge simple, gruatge complex, punt fix i salvament urgent amb triangle de rescat"
+   ],
+   "a": 3,
+   "e": "Apartat 2.3.8 (Maniobra de rescat amb autoescala): amb el mode de gruatge lleuger de l'AEA es pot fer un gruatge simple, un gruatge complex, un punt fix o un salvament urgent amb triangle de rescat.\nEl rescat amb la víctima en llitera a la cistella és una altra forma de rescat amb AEA, no una modalitat del gruatge lleuger, i substitueix el salvament urgent. Una altra opció omet el punt fix. El polispast 6:1 és un sistema de politges (2.3.7).",
+   "p": "10"
   }
  ]
 }

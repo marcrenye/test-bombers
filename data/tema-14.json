@@ -2509,6 +2509,108 @@
    "a": 1,
    "e": "La llegenda genèrica descriu els símbols de base de l'ICGC i altres elements que s'hi han afegit perquè són importants per als bombers, com les subestacions o els punts de cobertura 112. L'operativa recull camins, punts d'aigua, hidrants i la xarxa de carreteres.",
    "p": "29-30"
+  },
+  {
+   "id": "t14-d021",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de cartografia i orientació, en quins segments es basa l'arquitectura d'un GNSS?",
+   "o": [
+    "Segment espacial, segment de control i segment de comunicacions.",
+    "Segment espacial, segment de control i segment d'usuari.",
+    "Segment espacial, segment terrestre de correcció i segment d'usuari.",
+    "Segment espacial, segment de control i segment atmosfèric (ionosfera i troposfera)."
+   ],
+   "a": 1,
+   "e": "Apartat 4.1. L'arquitectura d'un GNSS té tres segments:\n· Segment espacial: constel·lació de satèl·lits que transmeten posició i hora exacta\n· Segment de control: bases terrestres que monitoritzen els satèl·lits i n'ajusten les dades\n· Segment d'usuari: els receptors (mòbils o dispositius dedicats)\nEl «segment de comunicacions» i el «segment terrestre de correcció» no existeixen en aquesta arquitectura. La ionosfera i la troposfera apareixen com a font d'error (propagació atmosfèrica), no com a segment.",
+   "p": "22"
+  },
+  {
+   "id": "t14-d022",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quines fonts d'error d'un GNSS recull el manual de cartografia i orientació?",
+   "o": [
+    "Propagació atmosfèrica, geometria dels satèl·lits, ocultació del senyal, rebots (efecte multicamí), errors del receptor i error intencionat.",
+    "Propagació atmosfèrica, geometria dels satèl·lits, ocultació del senyal, rebots (efecte multicamí), errors del receptor i declinació magnètica.",
+    "Propagació atmosfèrica, geometria dels satèl·lits, ocultació del senyal, errors del receptor i error intencionat.",
+    "Propagació atmosfèrica, nombre de satèl·lits del sistema, ocultació del senyal, rebots (efecte multicamí), errors del receptor i error intencionat."
+   ],
+   "a": 0,
+   "e": "Apartat 4.2. Les fonts d'error del GNSS són:\n· Errors de propagació atmosfèrica (ionosfera i troposfera)\n· Geometria dels satèl·lits\n· Ocultació del senyal\n· Rebots (efecte multicamí)\n· Errors del receptor (calibratge, programari o datum incorrecte)\n· Error intencionat (degradació en zones de conflicte)\nLa declinació magnètica afecta la brúixola, no el GNSS. La llista de cinc elements omet els rebots (efecte multicamí). El que influeix en la precisió és la geometria (la disposició) dels satèl·lits, no el nombre total de satèl·lits del sistema.",
+   "p": "22"
+  },
+  {
+   "id": "t14-d023",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Com classifica la xarxa de camins la Cartografia Operativa d'Emergències (COE)?",
+   "o": [
+    "Primaris, secundaris, terciaris, no accessibles a BRP i no classificats.",
+    "Primaris, secundaris, no accessibles a BRP i no classificats.",
+    "Primaris, secundaris, terciaris, pavimentats i no classificats.",
+    "Primaris, secundaris, terciaris, no accessibles a BRP i pistes forestals."
+   ],
+   "a": 0,
+   "e": "Apartat 5.2.1. La frase introductòria cita primaris, secundaris, terciaris o no accessibles a BRP, i la llista que segueix hi afegeix els no classificats. La COE classifica els camins en:\n· Primaris (creuament segur de dos BRP en tot el recorregut)\n· Secundaris (creuament en alguns punts)\n· Terciaris (sense creuament segur, d'un sol sentit operativament)\n· No accessibles a BRP\n· No classificats (no se'n coneixen les característiques)\nLa llista de quatre elements omet els terciaris. «Pavimentat» és una característica que es distingeix dins dels camins (vores del traç), no una categoria pròpia. Les «pistes forestals» no són cap de les categories de la COE.",
+   "p": "27-28"
+  },
+  {
+   "id": "t14-d024",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual, quines funcions del GNSS són clau de seguretat i automatització en els drons i altres vehicles autònoms?",
+   "o": [
+    "Rutes programades, retorn automàtic al punt de sortida (RTH o RTL) i gravació de la ruta o track.",
+    "Rutes programades, aterratge d'emergència per bateria baixa i límits geogràfics d'operació.",
+    "Rutes programades, retorn automàtic al punt de sortida (RTH o RTL) i límits geogràfics d'operació.",
+    "Recàlcul de la ruta, retorn automàtic al punt de sortida (RTH o RTL) i límits geogràfics d'operació."
+   ],
+   "a": 2,
+   "e": "Apartat 4.4.3. En drons i altres vehicles autònoms, el GNSS permet:\n· Rutes programades\n· Retorn automàtic al punt de sortida (RTH o RTL) si es perd el senyal\n· Límits geogràfics d'operació (geofence o gàbia i àrees restringides)\nLa gravació de la ruta o track és una funció general dels aparells GNSS (apartat 4.5), i el recàlcul de la ruta és pròpia dels navegadors. L'aterratge d'emergència per bateria baixa no figura al manual.",
+   "p": "24"
+  },
+  {
+   "id": "t14-d025",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de cartografia i orientació, quines són les eines principals per orientar-se?",
+   "o": [
+    "El mapa, la brúixola, el GPS, els mapes digitals i l'altímetre.",
+    "El mapa, la brúixola, el GPS i els navegadors.",
+    "El mapa, la brúixola, el sol, els estels i els navegadors.",
+    "El mapa, la brúixola, el GPS, els mapes digitals i els navegadors."
+   ],
+   "a": 3,
+   "e": "Apartat 3. Les eines principals d'orientació són:\n· El mapa\n· La brúixola\n· El GPS\n· Els mapes digitals\n· Els navegadors\nL'altímetre no apareix a la llista. La llista de quatre elements omet els mapes digitals. El sol i els estels són «altres formes d'orientació» (apartat 3.2), no les eines principals.",
+   "p": "16"
+  },
+  {
+   "id": "t14-d026",
+   "tema": 14,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual, quins són els elements més habituals que trobem en un mapa topogràfic?",
+   "o": [
+    "Relleu i altituds, elements puntuals, elements lineals, àrees i toponímia.",
+    "Relleu i altituds, elements naturals, infraestructures, límits administratius i toponímia.",
+    "Relleu i altituds, elements naturals, infraestructures, límits administratius i coordenades SOC.",
+    "Relleu i altituds, elements naturals, infraestructures i toponímia."
+   ],
+   "a": 1,
+   "e": "Apartat 2.3.4. Els elements més habituals d'un mapa topogràfic són:\n· Relleu i altituds (corbes de nivell)\n· Elements naturals (cims, rius, llacs, boscos)\n· Infraestructures (carreteres, camins, ferrocarrils, edificacions)\n· Límits administratius (municipis, comarques)\n· Toponímia\nPuntuals, lineals, àrees i text és la classificació dels elements segons la seva naturalesa, una altra llista del mateix apartat. Les coordenades SOC són pròpies de la COE, no un element habitual de qualsevol mapa topogràfic. La llista de quatre elements omet els límits administratius.",
+   "p": "14"
   }
  ]
 }

@@ -2379,6 +2379,108 @@
    "a": 2,
    "e": "El manual cita com a exemples què fer davant una fuita química o un incendi forestal proper, com confinar-se a casa, què ha de contenir una motxilla d'emergència i què és el 112 i com utilitzar-lo. L'ús de l'extintor és una mesura d'autoprotecció raonable, però no figura entre els exemples del manual.",
    "p": "33"
+  },
+  {
+   "id": "t21-d020",
+   "tema": 21,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de gestió d'emergències i protecció civil, quins aspectes defineixen els plans de protecció civil?",
+   "o": [
+    "Els escenaris de risc que poden activar el pla; els grups actuants i la seva organització; els procediments d'actuació; el pressupost i el finançament del pla; els mecanismes de comunicació i activació.",
+    "Els escenaris de risc que poden activar el pla; els grups actuants i la seva organització; els procediments d'actuació; els recursos disponibles; els mecanismes de comunicació i activació.",
+    "Els escenaris de risc que poden activar el pla; els grups actuants i la seva organització; els recursos disponibles; els mecanismes de comunicació i activació.",
+    "Els escenaris de risc que poden activar el pla; el règim sancionador per incompliments; els procediments d'actuació; els recursos disponibles; els mecanismes de comunicació i activació."
+   ],
+   "a": 1,
+   "e": "Apartat 4 (Els plans de protecció civil). Els plans defineixen:\n· Els escenaris de risc que poden activar el pla\n· Els grups actuants i la seva organització\n· Els procediments d'actuació\n· Els recursos disponibles\n· Els mecanismes de comunicació i activació\nEl pressupost i el finançament no figuren entre els continguts dels plans (substitueixen els recursos disponibles); el règim sancionador no forma part dels plans (substitueix els grups actuants); i la llista de quatre s'ha deixat els procediments d'actuació.",
+   "p": "18"
+  },
+  {
+   "id": "t21-d021",
+   "tema": 21,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'apartat 5.5 del manual de gestió d'emergències i protecció civil, quins són els grups actuants que defineixen els plans de protecció civil?",
+   "o": [
+    "Grup d'intervenció, grup sanitari, grup d'ordre, grup logístic, grup d'experts i grup de voluntariat.",
+    "Grup d'intervenció, grup sanitari, grup d'ordre, grup logístic i grup judicial.",
+    "Grup d'intervenció, grup sanitari, grup d'ordre, grup logístic, grup d'experts i grup judicial.",
+    "Grup d'intervenció, grup sanitari, grup d'ordre, grup d'informació, grup d'experts i grup judicial."
+   ],
+   "a": 2,
+   "e": "Apartat 5.5 (Els grups actuants):\n· 5.5.1 Grup d'intervenció (coordina Bombers)\n· 5.5.2 Grup sanitari (coordina el SEM)\n· 5.5.3 Grup d'ordre (coordinen els Mossos d'Esquadra)\n· 5.5.4 Grup logístic (coordina la DG de Protecció Civil)\n· 5.5.5 Grup d'experts i grup judicial\nEl voluntariat de protecció civil (apartat 5.7) no constitueix un grup actuant propi; la informació a la població correspon al Gabinet d'informació del Comitè d'Emergències, no a cap grup actuant (ocupa el lloc del grup logístic); i la llista de cinc s'ha deixat el grup d'experts.",
+   "p": "24-26"
+  },
+  {
+   "id": "t21-d022",
+   "tema": 21,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de gestió d'emergències i protecció civil, quines són les funcions principals del grup d'intervenció?",
+   "o": [
+    "Extinció d'incendis; salvament i rescat; contenció o neutralització del risc; realització d'evacuacions.",
+    "Extinció d'incendis; salvament i rescat; inspecció tècnica i control de danys estructurals.",
+    "Extinció d'incendis; transport sanitari; contenció o neutralització del risc; inspecció tècnica i control de danys estructurals.",
+    "Extinció d'incendis; salvament i rescat; contenció o neutralització del risc; inspecció tècnica i control de danys estructurals."
+   ],
+   "a": 3,
+   "e": "Apartat 5.5.1 (Grup d'intervenció), funcions principals:\n· Extinció d'incendis\n· Salvament i rescat\n· Contenció o neutralització del risc\n· Inspecció tècnica i control de danys estructurals\nLa realització d'evacuacions és funció del grup d'ordre i el transport sanitari, del grup sanitari (llistes veïnes); i la llista de tres s'ha deixat la contenció o neutralització del risc.",
+   "p": "24"
+  },
+  {
+   "id": "t21-d023",
+   "tema": 21,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de gestió d'emergències i protecció civil, quines són les funcions principals del grup sanitari?",
+   "o": [
+    "Assistència sanitària als afectats, transport sanitari i instal·lació de punts d'acollida.",
+    "Assistència sanitària als afectats, transport sanitari, atenció psicològica i control de perímetres.",
+    "Assistència sanitària als afectats, transport sanitari i atenció psicològica.",
+    "Assistència sanitària als afectats, salvament i rescat i atenció psicològica."
+   ],
+   "a": 2,
+   "e": "Apartat 5.5.2 (Grup sanitari), funcions principals:\n· Assistència sanitària als afectats\n· Transport sanitari\n· Atenció psicològica\nLa instal·lació de refugis o punts d'acollida és funció del grup logístic; el control de perímetres és del grup d'ordre; i el salvament i rescat és del grup d'intervenció.",
+   "p": "25"
+  },
+  {
+   "id": "t21-d024",
+   "tema": 21,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de gestió d'emergències i protecció civil, què implica la resiliència aplicada a la gestió d'emergències?",
+   "o": [
+    "Autonomia i capacitat local de resposta; adaptació i aprenentatge continu; cultura d'autoprotecció i coresponsabilitat; dependència dels suports externs; recuperació ràpida i sostenibilitat postemergència.",
+    "Autonomia i capacitat local de resposta; cultura d'autoprotecció i coresponsabilitat; xarxa de cooperació i confiança mútua; recuperació ràpida i sostenibilitat postemergència.",
+    "Autonomia i capacitat local de resposta; adaptació i aprenentatge continu; centralització de la resposta en l'Estat; xarxa de cooperació i confiança mútua; recuperació ràpida i sostenibilitat postemergència.",
+    "Autonomia i capacitat local de resposta; adaptació i aprenentatge continu; cultura d'autoprotecció i coresponsabilitat; xarxa de cooperació i confiança mútua; recuperació ràpida i sostenibilitat postemergència."
+   ],
+   "a": 3,
+   "e": "Apartat 1.2 (La resiliència com a eix transversal). Aplicada a la gestió d'emergències, implica:\n· Autonomia i capacitat local de resposta\n· Adaptació i aprenentatge continu\n· Cultura d'autoprotecció i coresponsabilitat\n· Xarxa de cooperació i confiança mútua\n· Recuperació ràpida i sostenibilitat postemergència\nLa resiliència busca precisament reduir la dependència de suports externs, de manera que aquesta opció hi és contrària; la centralització en l'Estat no figura a la llista (substitueix la cultura d'autoprotecció); i la llista de quatre s'ha deixat l'adaptació i l'aprenentatge continu.",
+   "p": "8"
+  },
+  {
+   "id": "t21-d025",
+   "tema": 21,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual de gestió d'emergències i protecció civil, quins són els canals habituals d'informació a la població en una emergència?",
+   "o": [
+    "Alertes via SMS (ES-Alert); ràdio i televisió; sirenes d'alarma aèria; altaveus municipals o megafonia mòbil; missatgeria instantània de cossos de seguretat.",
+    "Alertes via SMS (ES-Alert); xarxes socials oficials; altaveus municipals o megafonia mòbil; missatgeria instantània de cossos de seguretat.",
+    "Alertes via SMS (ES-Alert); ràdio i televisió; xarxes socials oficials; altaveus municipals o megafonia mòbil; trucades individuals del 112 a cada domicili.",
+    "Alertes via SMS (ES-Alert); ràdio i televisió; xarxes socials oficials; altaveus municipals o megafonia mòbil; missatgeria instantània de cossos de seguretat."
+   ],
+   "a": 3,
+   "e": "Apartat 5.8.3 (Missatges d'alerta i consells d'autoprotecció). Canals habituals d'informació a la població:\n· Alertes via SMS (sistema ES-Alert)\n· Ràdio i televisió\n· Xarxes socials oficials\n· Altaveus municipals o megafonia mòbil\n· Missatgeria instantània de cossos de seguretat\nLes sirenes d'alarma aèria i les trucades individuals del 112 a cada domicili no figuren entre els canals del manual (substitueixen les xarxes socials oficials i la missatgeria dels cossos de seguretat, respectivament); i la llista de quatre s'ha deixat la ràdio i la televisió.",
+   "p": "29"
   }
  ]
 }

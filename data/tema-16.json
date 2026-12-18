@@ -1998,6 +1998,91 @@
    "a": 2,
    "e": "Els vessaments més freqüents són de combustibles, lubricants, líquids de frens o refrigerants, i també petites quantitats de productes transportats. Els àcids apareixen com a exemple d'«altres líquids perillosos», amb un procediment anàleg.",
    "p": "25"
+  },
+  {
+   "id": "t16-d017",
+   "tema": 16,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'assistències tècniques, com ha de ser, en resum, l'actuació en una intervenció amb animals?",
+   "o": [
+    "Silenciosa, ràpida, tranquil·la i segura.",
+    "Silenciosa, gradual i segura.",
+    "Silenciosa, gradual, tranquil·la i segura.",
+    "Discreta, gradual, tranquil·la i segura."
+   ],
+   "a": 2,
+   "e": "Apartat 2.2. En resum, l'actuació ha de ser:\n· Silenciosa (per reduir estímuls)\n· Gradual (per guanyar confiança)\n· Tranquil·la (serenitat i llenguatge corporal no amenaçador)\n· Segura (fermesa per evitar errors en el moment crític de la captura)\n«Ràpida» contradiu la gradualitat que demana el manual. La llista de tres elements omet «tranquil·la». «Discreta» no és el terme del manual: l'actuació ha de ser silenciosa.",
+   "p": "5"
+  },
+  {
+   "id": "t16-d018",
+   "tema": 16,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins escenaris habituals d'emergència veterinària recull el manual d'assistències tècniques?",
+   "o": [
+    "Animals atrapats, animals intoxicats per fums, rescats en altura o paret, politraumatismes, rescats aquàtics i picades d'himenòpters.",
+    "Animals atrapats, animals intoxicats per fums, rescats en altura o paret, politraumatismes, rescats aquàtics i cops de calor.",
+    "Animals atrapats, animals intoxicats per fums, rescats en altura o paret, rescats aquàtics i cops de calor.",
+    "Animals atrapats, animals electrocutats, rescats en altura o paret, politraumatismes, rescats aquàtics i cops de calor."
+   ],
+   "a": 1,
+   "e": "Apartat 2.5. Els escenaris habituals d'emergència veterinària són:\n· Animals atrapats\n· Animals intoxicats per fums\n· Rescats en altura o paret\n· Politraumatismes\n· Rescats aquàtics (risc principal: hipotèrmia)\n· Cops de calor (ruixats d'aigua, ombra i hidratació progressiva, segons la correcció de la guia)\nLes picades d'himenòpters i els animals electrocutats no figuren entre aquests escenaris. La llista de cinc elements omet els politraumatismes.",
+   "p": "11"
+  },
+  {
+   "id": "t16-d019",
+   "tema": 16,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus de porta distingeix el manual d'assistències tècniques a l'apartat de tipologia de portes?",
+   "o": [
+    "Fullola, fusta massissa, blindada i cuirassada.",
+    "Fullola, fusta massissa, blindada i metàl·lica de doble fulla.",
+    "Fullola, blindada i cuirassada.",
+    "Fullola, fusta massissa, encastada i sobreposada."
+   ],
+   "a": 0,
+   "e": "Apartat 4.3. La tipologia de portes és:\n· Fullola: porta interior poc resistent\n· Fusta massissa: porta exterior robusta, amb diversos punts de tancament\n· Blindada: fusta massissa amb reforços metàl·lics puntuals\n· Cuirassada: estructura interior totalment metàl·lica, de gran resistència\nLa porta «metàl·lica de doble fulla» no és cap tipus de la llista (la doble fulla amb pestells surt entre altres sistemes de bloqueig). La llista de tres elements omet la fusta massissa. Encastat i sobreposat és la classificació dels panys segons la instal·lació (apartat 4.3.1).",
+   "p": "21"
+  },
+  {
+   "id": "t16-d020",
+   "tema": 16,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'ús previst, quins tipus de motoserra descriu el manual d'assistències tècniques?",
+   "o": [
+    "Estàndard d'ús general, compactes o d'arboricultura i de gran espasa.",
+    "Estàndard d'ús general, de benzina i elèctriques o de bateria.",
+    "Estàndard d'ús general, compactes o d'arboricultura i de pal (podadores telescòpiques).",
+    "Estàndard d'ús general, compactes o d'arboricultura, de gran espasa i de rescat per a vehicles."
+   ],
+   "a": 0,
+   "e": "Apartat 3.2.1. Segons l'ús previst, hi ha:\n· Estàndard d'ús general (tala i trossejament d'arbres de mida mitjana)\n· Compactes o d'arboricultura (lleugeres, per a altura o espais reduïts)\n· De gran espasa (troncs de gran diàmetre)\nBenzina o bateria és la classificació segons el motor, no segons l'ús. Les podadores de pal no apareixen al manual. La motoserra «de rescat per a vehicles» és un element de més.",
+   "p": "13"
+  },
+  {
+   "id": "t16-d021",
+   "tema": 16,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Com classifica el manual d'assistències tècniques l'actuació d'obertura d'un habitatge segons la urgència?",
+   "o": [
+    "Salvament urgent, rescat i treball.",
+    "Salvament urgent, rescat i prevenció.",
+    "Salvament urgent, obertura destructiva i obertura no destructiva.",
+    "Salvament urgent, rescat, treball i verificació d'alarma."
+   ],
+   "a": 0,
+   "e": "Apartat 4.2 (Classificació de l'actuació segons la urgència):\n· Salvament urgent: persona inconscient o en risc imminent; obertura immediata, destructiva si cal\n· Rescat: persona atrapada o amb símptomes, però conscient; tècnica ràpida amb dany mínim\n· Treball: cal accedir, però sense risc immediat per a les persones; tècniques no destructives o accés alternatiu\n«Prevenció» no és cap de les categories. Destructiva o no destructiva és el tipus d'obertura que es decideix, no la classificació per urgència. La verificació d'alarma és un element de més.",
+   "p": "21"
   }
  ]
 }

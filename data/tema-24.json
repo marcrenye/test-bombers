@@ -1867,6 +1867,91 @@
    "a": 3,
    "e": "El manual indica que les AEA s'han d'emplaçar, si es pot, de manera que puguin treballar en les dues façanes pròximes a l'incendi. Els 15 m i el doble de l'alçada són els criteris de delimitació de la zona calenta, no d'emplaçament de l'AEA.",
    "p": "32"
+  },
+  {
+   "id": "t24-d018",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INES.000, quins són els mecanismes de propagació dels incendis en estructures?",
+   "o": [
+    "Propagació per flames (radiació i contacte directe), per fums calents (convecció) i per degoteig (conducció vertical descendent).",
+    "Propagació per flames (radiació i contacte directe), per fums calents (convecció) i per projecció de brases (focus secundaris).",
+    "Propagació per flames (radiació i contacte directe), per fums calents (conducció vertical descendent) i per degoteig (convecció).",
+    "Propagació per flames (radiació i contacte directe) i per fums calents (convecció)."
+   ],
+   "a": 0,
+   "e": "Apartat 3.4 (Mecanismes de propagació dels incendis en estructures):\n· 3.4.1 Propagació per flames (radiació i contacte directe): per façana, buits tècnics i falsos sostres\n· 3.4.2 Propagació per fums calents (convecció): escales obertes, patis i celoberts, acumulació\n· 3.4.3 Propagació per degoteig (conducció vertical descendent): plàstics fosos, forats estructurals\nLa projecció de brases i els focus secundaris són propis dels incendis forestals, no d'aquest apartat; els fums calents es propaguen per convecció i el degoteig és la conducció vertical descendent (l'opció que els intercanvia és incorrecta); i la llista de dos s'ha deixat el degoteig.",
+   "p": "13-14"
+  },
+  {
+   "id": "t24-d019",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INES.000, quins són els objectius principals de les maniobres de recerca en incendis estructurals?",
+   "o": [
+    "Assegurar la localització i extracció de víctimes; extingir el motor de l'incendi abans d'iniciar cap recerca; recórrer i revisar l'espai de forma sistemàtica i eficient; detectar condicions perilloses com deflagracions potencials o caigudes a diferents nivells.",
+    "Assegurar la localització i extracció de víctimes; evitar la pèrdua d'orientació del personal; detectar condicions perilloses com deflagracions potencials o caigudes a diferents nivells.",
+    "Assegurar la localització i extracció de víctimes; evitar la pèrdua d'orientació del personal; recórrer i revisar l'espai de forma sistemàtica i eficient; ventilar totes les estances a mesura que es revisen.",
+    "Assegurar la localització i extracció de víctimes; evitar la pèrdua d'orientació del personal; recórrer i revisar l'espai de forma sistemàtica i eficient; detectar condicions perilloses com deflagracions potencials o caigudes a diferents nivells."
+   ],
+   "a": 3,
+   "e": "Apartat 4.3.3 (Objectius principals) de les maniobres de recerca:\n· Assegurar la localització i extracció de víctimes\n· Evitar la pèrdua d'orientació del personal\n· Recórrer i revisar l'espai de forma sistemàtica i eficient\n· Detectar condicions perilloses com deflagracions potencials o caigudes a diferents nivells\nExtingir el motor abans de qualsevol recerca no és un objectiu de la maniobra (només es prioritza el motor quan no hi ha coneixement de víctimes, apartat 4.3.8); ventilar totes les estances no hi figura i la ventilació s'ha de fer de manera controlada; i la llista de tres s'ha deixat recórrer i revisar l'espai de forma sistemàtica.",
+   "p": "23"
+  },
+  {
+   "id": "t24-d020",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INES.000, què garanteix el treball en binomi, criteri bàsic de seguretat per a totes les accions en interiors?",
+   "o": [
+    "Possibilitat de formar equips de tres quan calgui; control i seguretat; comunicació senzilla i directa; aplicació immediata de maniobres de rescat si un dels membres pateix una emergència.",
+    "Corresponsabilitat entre membres; control i seguretat; comunicació senzilla i directa; aplicació immediata de maniobres de rescat si un dels membres pateix una emergència.",
+    "Corresponsabilitat entre membres; comunicació senzilla i directa; aplicació immediata de maniobres de rescat si un dels membres pateix una emergència.",
+    "Corresponsabilitat entre membres; control i seguretat; rotació lliure de parella segons la tasca; aplicació immediata de maniobres de rescat si un dels membres pateix una emergència."
+   ],
+   "a": 1,
+   "e": "Apartat 5.5 (Equip de treball en binomi). El sistema garanteix:\n· Corresponsabilitat entre membres: cada bomber vetlla pel seu binomi\n· Control i seguretat: detecció de situacions de risc o emergència\n· Comunicació senzilla i directa, sense dispersió de responsabilitats\n· Aplicació immediata de maniobres de rescat si un dels membres pateix una emergència\nEl manual prohibeix expressament formar equips de tres i canviar el binomi sense autorització, de manera que la possibilitat de formar equips de tres i la rotació lliure de parella hi són contràries; i la llista de tres s'ha deixat el control i la seguretat.",
+   "p": "34"
+  },
+  {
+   "id": "t24-d021",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la tècnica d'avanç i seguretat interior del MAN.INES.000, quins patrons de polvorització s'adapten a la situació?",
+   "o": [
+    "Raig tens, con d'atac i pintat de parets.",
+    "Raig tens, con d'atac, con de protecció i cortina d'aigua.",
+    "Raig tens, moviment en forma d'«O» i con de protecció.",
+    "Raig tens, con d'atac i con de protecció."
+   ],
+   "a": 3,
+   "e": "Apartat 5.6 (Tècnica d'avanç i seguretat interior). El patró de polvorització s'adapta a la situació:\n· Raig tens: per arribar a distància\n· Con d'atac: extinció a curta distància i refredament de gasos\n· Con de protecció: pantalla entre l'incendi i el binomi\nEl pintat de parets és una tècnica de refredament de superfícies i el moviment en «O» és un moviment de llança per al control de gasos (apartat 4.1.5), no patrons de polvorització; i la cortina d'aigua no figura entre els patrons del manual.",
+   "p": "35"
+  },
+  {
+   "id": "t24-d022",
+   "tema": 24,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el MAN.INES.000, quins protocols cal aplicar per al control d'accessos i control ERA dels efectius que treballen en entorns amb baixa visibilitat o atmosferes tòxiques?",
+   "o": [
+    "Autocontrol i revisió mútua; punt de control d'accés; activació de l'equip SOS.",
+    "Autocontrol i revisió mútua; punt de control d'accés; control d'accés i control d'equips ERA.",
+    "Autocontrol i revisió mútua; control d'accés i control d'equips ERA.",
+    "Autocontrol i revisió mútua; punt de control d'accés; control d'accés i control d'equips ERA; delimitació de la zona calenta."
+   ],
+   "a": 1,
+   "e": "Apartat 5.3 (Control d'accessos i control ERA). Cal aplicar els protocols següents:\n· Autocontrol i revisió mútua de l'EPI i l'ERA (especialment el nivell d'aire)\n· Punt de control d'accés: un responsable controla l'entrada i sortida de la zona calenta\n· Control d'accés i control d'equips ERA: registre de l'hora d'entrada, el binomi, la zona i la tasca\nL'activació de l'equip SOS forma part del procediment d'emergència (codi vermell, apartat 5.4); la delimitació de la zona calenta pertany a l'establiment del zonatge (apartat 5.2); i la llista de dos s'ha deixat el punt de control d'accés.",
+   "p": "33"
   }
  ]
 }

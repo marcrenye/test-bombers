@@ -3186,6 +3186,125 @@
    "a": 0,
    "e": "Els materials contaminats es recullen en contenidors específics i identificats, es classifiquen segons el Codi Europeu de Residus i es traslladen per transportistes autoritzats. El manual destaca la importància de l'Agència Catalana de Residus, però no diu que la classificació sigui segons un catàleg propi.",
    "p": "31"
+  },
+  {
+   "id": "t27-d020",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual d'intervenció bàsica en riscos NRBQ, quines tipologies principals d'incidents per manipulació de productes químics es diferencien?",
+   "o": [
+    "Barreges o reaccions químiques descontrolades; incendis químics; efecte dòmino; fuites o vessaments de substàncies perilloses",
+    "Barreges o reaccions químiques descontrolades; incendis químics; accidents amb afectació de la càrrega; accidents sense afectació de la càrrega",
+    "Barreges o reaccions químiques descontrolades; incendis químics; explosions; fuites o vessaments de substàncies perilloses",
+    "Radiació tèrmica; ones de sobrepressió; projecció de fragments; fuites secundàries"
+   ],
+   "a": 2,
+   "e": "Apartat 1.7.2, accidents per manipulació de productes químics:\n· Barreges o reaccions químiques descontrolades\n· Incendis químics\n· Explosions\n· Fuites o vessaments de substàncies perilloses\nL'efecte dòmino és un fenomen de propagació (1.8), no una tipologia, i en aquella opció falten les explosions. Els accidents amb o sense afectació de la càrrega són la classificació dels accidents en el transport de matèries perilloses. Radiació tèrmica, ones de sobrepressió, projecció de fragments i fuites secundàries són les causes de propagació de l'efecte dòmino.",
+   "p": "9"
+  },
+  {
+   "id": "t27-d021",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins tipus de descontaminació descriu el manual NRBQ a l'apartat 5.3?",
+   "o": [
+    "A l'aire (venteig); amb aigua (baix o alt cabal); química/biològica; per absorció amb sepiolita",
+    "A l'aire (venteig); amb aigua sense recollida; amb aigua i recollida; per encapsulament",
+    "Seca; amb aigua (baix o alt cabal); química/biològica; de víctima contaminada",
+    "A l'aire (venteig); amb aigua (baix o alt cabal); química/biològica; per encapsulament"
+   ],
+   "a": 3,
+   "e": "Apartat 5.3 (Tipus de descontaminació):\n· Descontaminació a l'aire (venteig)\n· Descontaminació amb aigua (baix o alt cabal)\n· Descontaminació química/biològica\n· Descontaminació per encapsulament\nL'absorció amb sepiolita és una maniobra de mitigació (4.2.8.2), no un tipus de descontaminació. L'opció que separa l'aigua «sense recollida» i «amb recollida» desdobla l'aigua com a la llista de mètodes de l'ABD i hi falta la química/biològica. «Seca» i «de víctima contaminada» provenen del procediment general (selecció del tipus de descontaminació) i dels mètodes de l'ABD; a més, aquella opció deixa fora la descontaminació a l'aire.",
+   "p": "31-32"
+  },
+  {
+   "id": "t27-d022",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual NRBQ, quins mètodes de descontaminació es poden aplicar a l'Àrea Bàsica de Descontaminació (ABD)?",
+   "o": [
+    "A l'aire; amb aigua sense recollida (alt cabal); amb aigua i recollida (baix cabal); per encapsulament (en sec); biològica; de víctima contaminada (química o radiològica)",
+    "A l'aire; amb aigua sense recollida (alt cabal); amb aigua i recollida (baix cabal); per encapsulament (en sec); de víctima contaminada (química o radiològica)",
+    "A l'aire; amb aigua sense recollida (alt cabal); amb aigua i recollida (baix cabal); per encapsulament (en sec); biològica; per dilució del producte amb aigua",
+    "A l'aire; amb aigua sense recollida (baix cabal); amb aigua i recollida (alt cabal); per encapsulament (en sec); biològica; de víctima contaminada (química o radiològica)"
+   ],
+   "a": 0,
+   "e": "Apartat 5.4 (ABD), mètodes aplicables:\n· Descontaminació a l'aire\n· Amb aigua sense recollida (alt cabal)\n· Amb aigua i recollida (baix cabal)\n· Per encapsulament (en sec)\n· Biològica\n· De víctima contaminada (química o radiològica)\nUna opció sembla completa però hi falta la biològica. La dilució del producte amb aigua és una maniobra de mitigació (4.2.8.1), no un mètode de l'ABD. L'opció que associa la recollida amb l'alt cabal inverteix els cabals: en baix cabal és quan cal recollir l'aigua.",
+   "p": "32"
+  },
+  {
+   "id": "t27-d023",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins equips de detecció radiològica i nuclear recull el manual NRBQ (apartat 2.3.2)?",
+   "o": [
+    "Dosímetres individuals, radiòmetre i espectròmetre portàtil (Raman, FTIR)",
+    "Dosímetres individuals, radiòmetre i detector d'isòtops",
+    "Dosímetres individuals, radiòmetre, detector d'isòtops i tubs colorimètrics",
+    "Dosímetres individuals, sensors d'aire i superfície i detector d'isòtops"
+   ],
+   "a": 1,
+   "e": "Apartat 2.3.2 (Detecció radiològica i nuclear):\n· Dosímetres individuals: exposició acumulada del personal\n· Radiòmetre: nivell de radiació ambiental\n· Detector d'isòtops: tipus de material radioactiu\nL'espectròmetre portàtil (Raman, FTIR) i els tubs colorimètrics són detectors químics (2.3.1); en un cas substitueix el detector d'isòtops i en l'altre s'hi afegeix. Els sensors d'aire i superfície són de detecció biològica (2.3.3).",
+   "p": "15"
+  },
+  {
+   "id": "t27-d024",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Quins detectors químics esmenta el manual NRBQ com a sistemes de detecció habituals per a Bombers (apartat 2.3.1)?",
+   "o": [
+    "Tires o reactius líquids de pH; detector amb sensors catalítics i/o electroquímics; espectròmetres portàtils (Raman, FTIR); detector d'isòtops",
+    "Tires o reactius líquids de pH; detector amb sensors catalítics i/o electroquímics; tubs colorimètrics",
+    "Tires o reactius líquids de pH; detector amb sensors catalítics i/o electroquímics; espectròmetres portàtils (Raman, FTIR); tubs colorimètrics",
+    "Tires o reactius líquids de pH; detector amb sensors catalítics i/o electroquímics; espectròmetres portàtils (Raman, FTIR); proves ràpides de PCR"
+   ],
+   "a": 2,
+   "e": "Apartat 2.3.1 (Detectors químics):\n· Tires reactives o reactius líquids de pH\n· Detector amb sensors catalítics i/o electroquímics\n· Espectròmetres portàtils (Raman, FTIR)\n· Tubs colorimètrics\nEl detector d'isòtops és de detecció radiològica (2.3.2). Una altra opció omet els espectròmetres portàtils. Les proves ràpides de PCR són de detecció biològica (2.3.3).",
+   "p": "14"
+  },
+  {
+   "id": "t27-d025",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual NRBQ, quina documentació complementària s'ha de sol·licitar o recopilar, quan sigui possible, a la instal·lació afectada?",
+   "o": [
+    "Fitxa de seguretat (MSDS o FDS) del producte; projectes o registres industrials; plànols actualitzats de la instal·lació; llibre de manteniment dels equips",
+    "Fitxa de seguretat (MSDS o FDS) del producte; plànols actualitzats de la instal·lació; contactes tècnics de l'empresa",
+    "Fitxa de seguretat (MSDS o FDS) del producte; número ONU de la placa taronja; rombe NFPA 704; contactes tècnics de l'empresa",
+    "Fitxa de seguretat (MSDS o FDS) del producte; projectes o registres industrials; plànols actualitzats de la instal·lació; contactes tècnics de l'empresa"
+   ],
+   "a": 3,
+   "e": "Apartat 2.4 (Importància de la documentació complementària):\n· Fitxa de seguretat (MSDS o FDS) del producte\n· Projectes o registres industrials (SEVESO, magatzems, reactors...)\n· Plànols actualitzats de la instal·lació\n· Contactes tècnics de l'empresa o personal responsable\nEl llibre de manteniment dels equips no hi figura. Una altra opció omet els projectes o registres industrials. El número ONU i el rombe NFPA 704 són sistemes d'identificació visibles (2.2), no documentació complementària.",
+   "p": "15"
+  },
+  {
+   "id": "t27-d026",
+   "tema": 27,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual NRBQ, quins són els objectius de delimitar les àrees de treball (zonificació) en una emergència amb risc NRBQ?",
+   "o": [
+    "Reduir l'exposició al risc; evitar la propagació de la contaminació; organitzar els recursos operatius de forma eficient; assegurar el pas obligat per a la descontaminació",
+    "Reduir l'exposició al risc; evitar la propagació de la contaminació; organitzar els recursos operatius de forma eficient; identificar la substància implicada",
+    "Reduir l'exposició al risc; valorar la naturalesa del risc; tenir en compte les condicions ambientals; assegurar el pas obligat per a la descontaminació",
+    "Reduir l'exposició al risc; evitar la propagació de la contaminació; assegurar el pas obligat per a la descontaminació"
+   ],
+   "a": 0,
+   "e": "Apartat 5.1 (Zonificació), objectius:\n· Reduir l'exposició al risc\n· Evitar la propagació de la contaminació\n· Organitzar els recursos operatius de forma eficient\n· Assegurar el pas obligat per a la descontaminació\nIdentificar la substància és una prioritat de la identificació (2.1), no un objectiu del zonatge. La naturalesa del risc i les condicions ambientals són criteris per definir el zonatge (5.1.4), no objectius. Una altra opció omet l'organització eficient dels recursos.",
+   "p": "28"
   }
  ]
 }

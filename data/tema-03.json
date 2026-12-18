@@ -2172,6 +2172,108 @@
    "a": 0,
    "e": "Les mesures poden incloure no fer treball nocturn ni a torns. Si la treballadora passa a un lloc no corresponent al seu grup, conserva el conjunt de retribucions d'origen; i la figura prevista és la suspensió del contracte per risc durant l'embaràs, no l'excedència forçosa.",
    "p": "9"
+  },
+  {
+   "id": "t03-d020",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 16 de la Llei 31/1995, quins elements ha d'incloure el pla de prevenció de riscos laborals?",
+   "o": [
+    "L'estructura organitzativa, les responsabilitats, les funcions, l'auditoria externa, els procediments i processos i els recursos.",
+    "L'estructura organitzativa, les funcions, les pràctiques, els procediments i processos i els recursos.",
+    "L'estructura organitzativa, les responsabilitats, les funcions, l'avaluació de riscos, la planificació de l'activitat preventiva i els recursos.",
+    "L'estructura organitzativa, les responsabilitats, les funcions, les pràctiques, els procediments i processos i els recursos."
+   ],
+   "a": 3,
+   "e": "Apartat 1.4.1 (art. 16): el pla de prevenció ha d'incloure:\n· L'estructura organitzativa\n· Les responsabilitats\n· Les funcions\n· Les pràctiques\n· Els procediments i processos\n· Els recursos\nFalla: l'auditoria externa no hi figura (és un control que s'exigeix si no hi ha servei de prevenció aliè); falten les responsabilitats; i l'avaluació de riscos i la planificació de l'activitat preventiva són els dos instruments essencials per gestionar i aplicar el pla, no elements del seu contingut.",
+   "p": "6"
+  },
+  {
+   "id": "t03-d021",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 18 de la Llei 31/1995, sobre quins aspectes ha d'informar l'empresari els treballadors?",
+   "o": [
+    "Sobre els riscos per a la seguretat i la salut, generals i de cada lloc de treball; les mesures i activitats de protecció i prevenció existents; i les mesures adoptades en cas d'emergència.",
+    "Sobre els riscos per a la seguretat i la salut, generals i de cada lloc de treball; les mesures i activitats de protecció i prevenció existents; i el calendari de la vigilància de la salut.",
+    "Sobre els riscos per a la seguretat i la salut, generals i de cada lloc de treball; i les mesures adoptades en cas d'emergència.",
+    "Sobre els riscos per a la seguretat i la salut, generals i de cada lloc de treball; les mesures i activitats de protecció i prevenció existents; les mesures en cas d'emergència; i els resultats de les auditories."
+   ],
+   "a": 0,
+   "e": "Apartat 1.4.1 (art. 18, Informació, consulta i participació): l'empresari ha d'informar els treballadors sobre:\n· Els riscos per a la seguretat i la salut, tant generals com específics de cada lloc de treball\n· Les mesures i activitats de protecció i prevenció existents\n· Les mesures adoptades en cas d'emergència\nFalla: el calendari de vigilància de la salut no és un dels tres aspectes; falten les mesures i activitats de protecció i prevenció; i els resultats de les auditories hi sobren.",
+   "p": "6"
+  },
+  {
+   "id": "t03-d022",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 23 de la Llei 31/1995, quina documentació ha d'elaborar i conservar l'empresari a disposició de l'autoritat laboral?",
+   "o": [
+    "El pla de PRL, l'avaluació de riscos, la planificació de l'activitat preventiva, la pràctica dels controls de l'estat de salut i la relació d'accidents i malalties professionals amb incapacitat superior a tres dies.",
+    "El pla de PRL, l'avaluació de riscos, la planificació de l'activitat preventiva, la pràctica dels controls de l'estat de salut i la relació d'accidents i malalties professionals amb incapacitat superior a un dia.",
+    "El pla de PRL, l'avaluació de riscos, la pràctica dels controls de l'estat de salut i la relació d'accidents i malalties professionals amb incapacitat superior a un dia.",
+    "El pla de PRL, l'avaluació de riscos, la planificació de l'activitat preventiva, les actes del comitè de seguretat i salut i la relació d'accidents i malalties professionals amb incapacitat superior a un dia."
+   ],
+   "a": 1,
+   "e": "Apartat 1.4.1 (art. 23, Documentació): l'empresari ha d'elaborar i conservar:\n· El pla de PRL\n· L'avaluació de riscos per a la seguretat i la salut\n· La planificació de l'activitat preventiva\n· La pràctica dels controls de l'estat de salut dels treballadors\n· La relació d'accidents de treball i malalties professionals que hagin causat una incapacitat laboral superior a un dia de feina\nFalla: el termini és d'un dia, no de tres; falta la planificació de l'activitat preventiva; i les actes del comitè de seguretat i salut no hi figuren en lloc dels controls de salut.",
+   "p": "8"
+  },
+  {
+   "id": "t03-d023",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari, quines són les obligacions generals de l'empresari en relació amb els equips de protecció individual?",
+   "o": [
+    "Determinar els llocs on cal la protecció individual, triar els EPI que s'han d'utilitzar, proporcionar-los a preu de cost, vetllar per la seva utilització i assegurar-ne el manteniment.",
+    "Determinar els llocs on cal la protecció individual, proporcionar-los gratuïtament, vetllar per la seva utilització i assegurar-ne el manteniment.",
+    "Determinar els llocs on cal la protecció individual, triar els EPI que s'han d'utilitzar, proporcionar-los gratuïtament, vetllar per la seva utilització i assegurar-ne el manteniment.",
+    "Determinar els llocs on cal la protecció individual, triar els EPI que s'han d'utilitzar, proporcionar-los gratuïtament, vetllar per la seva utilització i col·locar-hi el marcatge CE."
+   ],
+   "a": 2,
+   "e": "Apartat 2.5, Obligacions generals de l'empresari:\n· Determinar els llocs de treball on s'hagi de recórrer a la protecció individual\n· Triar els EPI que s'han d'utilitzar\n· Proporcionar-los gratuïtament als treballadors\n· Vetllar per la seva utilització\n· Assegurar que se'n faci el manteniment\nFalla: els EPI s'han de proporcionar gratuïtament, no a preu de cost; falta triar els equips; i col·locar el marcatge CE correspon al fabricant (o a l'organisme notificat), no a l'empresari que els utilitza.",
+   "p": "23"
+  },
+  {
+   "id": "t03-d024",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el temari, què ha de fer l'empresari per escollir els equips de protecció individual?",
+   "o": [
+    "Analitzar i avaluar els riscos que no es puguin evitar per altres mitjans, definir les característiques que han de reunir els EPI i sotmetre'ls a un examen UE de tipus.",
+    "Analitzar i avaluar els riscos que no es puguin evitar per altres mitjans i comparar les característiques dels EPI existents al mercat.",
+    "Analitzar i avaluar els riscos que no es puguin evitar per altres mitjans, definir les característiques dels EPI, comparar-les amb les del mercat i obtenir-ne l'homologació de la ITSS.",
+    "Analitzar i avaluar els riscos que no es puguin evitar per altres mitjans, definir les característiques que han de reunir els EPI i comparar-les amb les dels EPI existents al mercat."
+   ],
+   "a": 3,
+   "e": "Apartat 2.5, Elecció dels EPI: l'empresari ha de:\n· Analitzar i avaluar els riscos existents que no es puguin evitar per altres mitjans\n· Definir les característiques que han de reunir els EPI per garantir-ne la funció\n· Comparar les característiques dels EPI existents al mercat\nFalla: l'examen UE de tipus és un procediment d'avaluació de la conformitat que fa l'organisme notificat amb el fabricant (apartat 2.4.1); falta definir les característiques; i la ITSS no homologa EPI.",
+   "p": "23"
+  },
+  {
+   "id": "t03-d025",
+   "tema": 3,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons l'article 30 de la Llei 31/1995, de quines maneres pot organitzar l'empresari la protecció i prevenció de riscos professionals?",
+   "o": [
+    "Designant un o diversos treballadors, constituint un servei de prevenció o concertant-lo amb una entitat especialitzada aliena.",
+    "Designant un o diversos treballadors, constituint un servei de prevenció o delegant-la al comitè de seguretat i salut.",
+    "Designant un o diversos treballadors o concertant-lo amb una entitat especialitzada aliena.",
+    "Designant un o diversos treballadors, constituint un servei de prevenció, concertant-lo amb una entitat especialitzada aliena o encarregant-la a la Inspecció de Treball."
+   ],
+   "a": 0,
+   "e": "Apartat 1.5 (art. 30): l'empresari ha de complir amb una d'aquestes modalitats:\n· Designar un o diversos treballadors\n· Constituir un servei de prevenció\n· Concertar una entitat especialitzada aliena\nFalla: el comitè de seguretat i salut és un òrgan paritari de consulta, no una modalitat d'organització preventiva; falta constituir un servei de prevenció; i la Inspecció de Treball controla, però no assumeix la prevenció de l'empresa.",
+   "p": "10"
   }
  ]
 }

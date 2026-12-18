@@ -3895,6 +3895,125 @@
    "a": 2,
    "e": "L'alliberament de gasos inflamables (com l'hidrogen amb el magnesi) és la limitació de l'aigua en focs de metalls (classe D), no en líquids inflamables. Les altres tres són les raons que dona el manual per a la classe B.",
    "p": "28-29"
+  },
+  {
+   "id": "t08-d021",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual MAN.GRAL.008, com es classifiquen les reaccions d'oxidació per la seva rapidesa i el seu alliberament d'energia?",
+   "o": [
+    "Oxidació lenta, combustió i reacció termita.",
+    "Oxidació lenta, combustió i detonació.",
+    "Oxidació lenta i combustió (amb flama o sense).",
+    "Oxidació lenta, combustió, reacció termita i piròlisi."
+   ],
+   "a": 0,
+   "e": "Apartat 2, Reaccions d'oxidació: es classifiquen per la rapidesa i l'alliberament d'energia en:\n· Oxidació lenta (p. ex., el rovell del ferro)\n· Combustió (p. ex., la fusta d'una foguera)\n· Reacció termita (pols d'alumini amb un òxid metàl·lic; soldadura de vies)\nFalla: la detonació és un tipus d'explosió (classificació de les combustions per velocitat); una opció omet la reacció termita; i la piròlisi és la descomposició tèrmica dels sòlids, no un tipus de reacció d'oxidació.",
+   "p": "5"
+  },
+  {
+   "id": "t08-d022",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual MAN.GRAL.008, com es classifiquen les combustions segons la velocitat de propagació?",
+   "o": [
+    "Combustió lenta, combustió ràpida i combustió incompleta.",
+    "Combustió lenta, combustió ràpida i explosió (deflagració o detonació).",
+    "Oxidació lenta, combustió ràpida i explosió (deflagració o detonació).",
+    "Combustió lenta, combustió ràpida, combustió viva i explosió (deflagració o detonació)."
+   ],
+   "a": 1,
+   "e": "Apartat 3.1.1, Segons la velocitat de propagació:\n· Combustió lenta (sense flama visible: una brasa, una cigarreta)\n· Combustió ràpida (el foc: flama, calor i llum intenses)\n· Explosió, que pot ser deflagració (subsònica) o detonació (supersònica)\nFalla: la combustió incompleta pertany a la classificació segons la quantitat de comburent (3.1.2); l'oxidació lenta és una reacció d'oxidació que no és combustió (apartat 2); i la «combustió viva» no hi figura.",
+   "p": "6"
+  },
+  {
+   "id": "t08-d023",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons la classificació bàsica de reacció al foc dels materials del manual MAN.GRAL.008, en quines categories es classifiquen?",
+   "o": [
+    "Materials no combustibles, combustibles, inflamables i explosius.",
+    "Materials no combustibles, inflamables i molt inflamables.",
+    "Materials no combustibles, combustibles, inflamables i molt inflamables.",
+    "Materials no combustibles, poc combustibles, combustibles, inflamables i molt inflamables."
+   ],
+   "a": 2,
+   "e": "Apartat 5.2, Classificació segons la reacció al foc (classificació bàsica):\n· No combustibles o incombustibles (roca, vidre, ceràmica)\n· Combustibles (fusta, cartró, plàstics, gasoil)\n· Inflamables (alcohol, acetona)\n· Molt inflamables (gasolina, gas natural, cel·luloide, porexpan)\nFalla: «explosius» no és una categoria d'aquesta classificació; una opció omet els combustibles; i «poc combustibles» no hi figura (les classificacions més detallades són les Euroclasses EN 13501-1).",
+   "p": "10"
+  },
+  {
+   "id": "t08-d024",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual MAN.GRAL.008, en quins grups es classifiquen les fonts d'ignició?",
+   "o": [
+    "Fonts tèrmiques, mecàniques, elèctriques i biològiques.",
+    "Fonts tèrmiques, elèctriques i químiques.",
+    "Fonts tèrmiques, mecàniques, elèctriques, químiques i nuclears.",
+    "Fonts tèrmiques, mecàniques, elèctriques i químiques."
+   ],
+   "a": 3,
+   "e": "Apartat 7, Fonts d'ignició:\n· Tèrmiques (flames obertes, materials incandescents, superfícies calentes, soldadura, fenòmens naturals)\n· Mecàniques (fricció i fregament, guspires per impacte)\n· Elèctriques (sobrecàrregues i curtcircuits, guspires i arcs)\n· Químiques (reaccions exotèrmiques, combustió espontània)\nFalla: no hi ha cap grup de fonts «biològiques» (els processos bacterians s'inclouen en la combustió espontània, dins les químiques) ni «nuclears»; i una opció omet les mecàniques.",
+   "p": "15"
+  },
+  {
+   "id": "t08-d025",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el capítol 8 del manual MAN.GRAL.008, quins són els condicionants que afecten la combustió?",
+   "o": [
+    "La concentració d'oxigen, la superfície de contacte combustible-comburent, la humitat del combustible, la ventilació i la temperatura del combustible.",
+    "La concentració d'oxigen, la superfície de contacte combustible-comburent, el poder calorífic, la ventilació i la temperatura del combustible.",
+    "La concentració d'oxigen, la superfície de contacte combustible-comburent, la humitat del combustible i la temperatura del combustible.",
+    "La concentració d'oxigen, la superfície de contacte, la humitat del combustible, la ventilació, la temperatura del combustible i la densitat relativa dels vapors."
+   ],
+   "a": 0,
+   "e": "Capítol 8, Condicionants que afecten la combustió (apartats 8.1 a 8.5):\n· Concentració d'oxigen\n· Superfície de contacte combustible-comburent\n· Humitat del combustible\n· Ventilació\n· Temperatura del combustible\nFalla: el poder calorífic i la densitat relativa dels vapors són propietats fisicoquímiques dels combustibles (apartat 5.3), no condicionants del capítol 8; i una opció omet la ventilació.",
+   "p": "16"
+  },
+  {
+   "id": "t08-d026",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual MAN.GRAL.008, de què és una barreja el resultat de la combustió en un incendi real?",
+   "o": [
+    "De gasos, fum visible, flama i calor, i aigua d'extinció.",
+    "De gasos, fum visible, flama i calor, i residus sòlids.",
+    "De gasos, fum visible, sutge i altres residus sòlids.",
+    "De gasos, fum visible, flama i calor, residus sòlids i ones de xoc."
+   ],
+   "a": 1,
+   "e": "Apartat 12, Productes de la combustió: el resultat és una barreja de:\n· Gasos (alguns tòxics, asfixiants o contaminants)\n· Fum visible\n· Flama i calor\n· Residus sòlids (cendres, sutge i restes cremades)\nFalla: l'aigua d'extinció no és un producte de la combustió (es contamina amb els productes, apartat 12.4); una opció omet la flama i la calor; i les ones de xoc són pròpies de la detonació, no un producte general de la combustió.",
+   "p": "24"
+  },
+  {
+   "id": "t08-d027",
+   "tema": 8,
+   "of": null,
+   "d": 1,
+   "enum": 1,
+   "q": "Segons el manual MAN.GRAL.008, quins tipus d'additius es poden afegir a l'aigua per millorar-ne l'eficàcia o adaptar-la a diferents situacions?",
+   "o": [
+    "Agents humectants o tensioactius, espesseïdors, agents escumògens i agents saponificants.",
+    "Agents humectants o tensioactius, agents escumògens i agents encapsulants.",
+    "Agents humectants o tensioactius, espesseïdors, agents escumògens i agents encapsulants.",
+    "Agents humectants o tensioactius, espesseïdors, agents escumògens, agents encapsulants i fosfat monoamònic."
+   ],
+   "a": 2,
+   "e": "Apartat 13.2.1 (aigua), Additius:\n· Agents humectants/tensioactius: redueixen la tensió superficial\n· Espesseïdors: augmenten la viscositat i l'adherència\n· Agents escumògens: generen escuma amb aigua i aire\n· Agents encapsulants: encapsulen partícules i vapors (F-500, eFP-600)\nFalla: la saponificació és el mecanisme dels agents per a focs de classe F, no un additiu de l'aigua; una opció omet els espesseïdors; i el fosfat monoamònic és el component de la pols ABC.",
+   "p": "29"
   }
  ]
 }
