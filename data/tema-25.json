@@ -2372,6 +2372,54 @@
    "a": 1,
    "e": "Apartats 4.1 (Maniobres d'atac directe) i 4.2 (Maniobres d'atac indirecte):\n· Atac directe: 4.1.1 Línia d'aigua amb estesa de mànegues; 4.1.2 Eines manuals; 4.1.3 Extinció amb mitjans aeris\n· Atac indirecte: 4.2.1 Maquinària pesada; 4.2.2 Foc tècnic; 4.2.3 Ús de retardants o escumes\nLa maquinària pesada, el foc tècnic i els retardants o escumes són maniobres d'atac paral·lel o indirecte (actuen sobre el combustible no cremat), de manera que les opcions que els inclouen barregen les dues llistes.",
    "p": "27-32"
+  },
+  {
+   "id": "t25-d024",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula comparativa de patrons de propagació del manual d'intervenció bàsica en incendis forestals, quin és el risc principal d'un incendi amb patró convectiu?",
+   "o": [
+    "Acceleració sobtada del foc en vessant ascendent.",
+    "Foc que genera les seves pròpies condicions meteorològiques, amb alta intensitat fora de la capacitat d'extinció i col·lapse de la columna.",
+    "Focs secundaris generats per les paveses transportades pel vent.",
+    "Canvi sobtat de la direcció i de la intensitat del foc a causa d'una tempesta propera."
+   ],
+   "a": 1,
+   "e": "El patró convectiu (de combustible acumulat) té com a risc principal un foc que genera les seves pròpies condicions meteorològiques, d'alta intensitat i fora de la capacitat d'extinció, amb possibilitat de col·lapse de la columna. Els focs secundaris són el risc del patró de vent, l'acceleració en vessant és del topogràfic i el canvi sobtat de direcció, del patró amb tempesta.\nTaula comparativa de patrons de propagació (risc principal):\n· Topogràfic: acceleració sobtada en vessant ascendent.\n· De vent: focs secundaris.\n· Convectiu: el foc genera les seves condicions meteorològiques pròpies, alta intensitat fora de capacitat d'extinció, col·lapse de la columna.\n· Tempesta: canvi sobtat de la direcció i intensitat.",
+   "p": "21"
+  },
+  {
+   "id": "t25-d025",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula comparativa de patrons de propagació del manual d'intervenció bàsica en incendis forestals, quin és el risc principal d'un incendi amb patró de vent?",
+   "o": [
+    "Canvi sobtat de la direcció i de la intensitat del foc a causa d'una tempesta propera.",
+    "Acceleració sobtada del foc en vessant ascendent.",
+    "Foc que genera les seves pròpies condicions meteorològiques, amb alta intensitat fora de la capacitat d'extinció i col·lapse de la columna.",
+    "Focs secundaris generats per les paveses transportades pel vent."
+   ],
+   "a": 3,
+   "e": "El patró de vent (factor dominant: vent general; propagació ràpida i extensa) té com a risc principal els focs secundaris. El canvi sobtat de direcció és propi del patró amb tempesta, l'acceleració en vessant del topogràfic i el foc que genera les seves pròpies condicions, del convectiu.\nTaula comparativa de patrons de propagació (risc principal):\n· Topogràfic: acceleració sobtada en vessant ascendent.\n· De vent: focs secundaris.\n· Convectiu: el foc genera les seves condicions meteorològiques pròpies, alta intensitat fora de capacitat d'extinció, col·lapse de la columna.\n· Tempesta: canvi sobtat de la direcció i intensitat.",
+   "p": "21"
+  },
+  {
+   "id": "t25-d026",
+   "tema": 25,
+   "of": null,
+   "d": 1,
+   "q": "Segons la taula comparativa de patrons de propagació del manual d'intervenció bàsica en incendis forestals, quin és el risc principal d'un incendi amb patró de tempesta?",
+   "o": [
+    "Focs secundaris generats per les paveses transportades pel vent.",
+    "Canvi sobtat de la direcció i de la intensitat del foc a causa d'una tempesta propera.",
+    "Acceleració sobtada del foc en vessant ascendent.",
+    "Foc que genera les seves pròpies condicions meteorològiques, amb alta intensitat fora de la capacitat d'extinció i col·lapse de la columna."
+   ],
+   "a": 1,
+   "e": "Quan hi ha una tempesta propera, el risc principal és el canvi sobtat de la direcció i de la intensitat del foc (propagació amb canvis sobtats de direcció). Els focs secundaris són el risc del patró de vent, l'acceleració en vessant del topogràfic i les condicions meteorològiques pròpies, del convectiu.\nTaula comparativa de patrons de propagació (risc principal):\n· Topogràfic: acceleració sobtada en vessant ascendent.\n· De vent: focs secundaris.\n· Convectiu: el foc genera les seves condicions meteorològiques pròpies, alta intensitat fora de capacitat d'extinció, col·lapse de la columna.\n· Tempesta: canvi sobtat de la direcció i intensitat.",
+   "p": "21"
   }
  ]
 }
