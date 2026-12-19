@@ -1900,15 +1900,15 @@
    "id": "t12-g096",
    "tema": 12,
    "of": null,
-   "q": "Segons el manual, la distribució de gas natural pot arribar fins a ______, i per això calen reguladors de pressió:",
+   "q": "Segons l'apartat de reguladors del manual d'instal·lacions, la distribució de gas natural pot arribar fins a ______, i per això calen reguladors de pressió:",
    "o": [
-    "16 bar",
+    "25 bar",
     "60 bar",
     "4 bar",
     "0,02 bar"
    ],
    "a": 2,
-   "e": "Pressions de les xarxes de gas natural:\n• Distribució: fins a 4 bar; per això calen reguladors. ✔\n• 16 bar: màxim dels trams principals de distribució (i límit inferior del transport secundari).\n• 60 bar: límit entre transport secundari i bàsic.\n• 0,02 bar (20 mbar): pressió dels aparells domèstics.",
+   "e": "A l'apartat de reguladors, el manual diu literalment que la distribució de gas natural pot arribar fins a 4 bar i que per això cal reduir la pressió fins a la de servei dels aparells:\n• 4 bar: pressió màxima de distribució que esmenta l'apartat de reguladors. ✔\n• 60 bar: límit entre el transport secundari (16-60 bar) i el transport bàsic (més de 60 bar).\n• 25 bar: és dins del rang del transport secundari (16-60 bar), no de la distribució.\n• 0,02 bar (20 mbar): pressió de servei dels aparells domèstics.\n⚠ El mateix manual, en descriure les xarxes, diu que la distribució «pot operar a pressions de fins a 16 bar en trams principals». Per això el 16 bar s'ha tret de les opcions: la pregunta es refereix a la frase de l'apartat de reguladors.",
    "p": "46"
   },
   {
