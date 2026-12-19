@@ -36,7 +36,7 @@
     "La disponibilitat d’extintors cada 15 metres en un edifici de pública concurrència."
    ],
    "a": 3,
-   "e": "Els extintors portàtils són protecció activa. Limitar la propagació, protegir l'estructura i facilitar l'evacuació i l'accés són finalitats de la protecció passiva.",
+   "e": "Els extintors són protecció activa; les altres tres opcions són finalitats de la protecció passiva.\n• Protecció activa: detectar, donar l'alarma i extingir; necessita la interacció dels ocupants o dels equips. Ex.: detecció automàtica, polsadors, extintors, ruixadors, hidrants, control de temperatura i evacuació de fums. ✔\n• Protecció passiva: limitar la propagació, protegir l'estructura, facilitar l'evacuació i l'accés dels bombers; l'edifici la té per si mateix. Ex.: escales protegides, sectorització, protecció estructural, escales d'emergència exteriors, portes resistents al foc.",
    "p": "4-5"
   },
   {
@@ -54,7 +54,7 @@
     "Ha de ser capaç de subministrar el cabal de menor demanda respecte a totes les instal·lacions de protecció contra incendis instal·lades."
    ],
    "a": 2,
-   "e": "La bomba jockey manté automàticament la pressió de la instal·lació i compensa petites pèrdues; no subministra el cabal de demanda. L'aturada manual és pròpia de la bomba principal, no de la jockey.",
+   "e": "No confonguis la bomba jockey amb la principal:\n• Bomba jockey: arrencada i parada automàtiques; manté la pressió i compensa petites fuites. ✔\n• Bomba principal: arrenca quan la pressió baixa per sota de la mínima i s'atura sempre manualment.\nLa jockey no ha de donar el cabal de demanda (ni el màxim ni el mínim): només manté la pressió.",
    "p": "24"
   },
   {
@@ -72,7 +72,7 @@
     "L’aturada del sistema de bombeig principal es farà sempre de forma automàtica."
    ],
    "a": 1,
-   "e": "Els components bàsics són font de subministrament, sistema d'impulsió i xarxa de distribució. El bombeig pot ser únic o doble, la bomba principal arrenca quan la pressió baixa per sota de la mínima i s'atura sempre manualment.",
+   "e": "Un sistema d'abastament d'aigua contra incendis té tres components bàsics: font de subministrament, sistema d'impulsió i xarxa de distribució.\n• Font, impulsió i distribució: correcta. ✔\n• Bombeig principal «sempre doble»: fals, pot ser únic o doble.\n• Arrencada en pujar la pressió: fals, arrenca quan la pressió baixa per sota de la mínima.\n• Aturada automàtica: fals, l'aturada de la principal és sempre manual.",
    "p": "24"
   },
   {
@@ -126,7 +126,7 @@
     "D’acció prèvia, amb canonada buida d’aigua després de la vàlvula de control i sistema de detecció automàtica"
    ],
    "a": 3,
-   "e": "Els d'acció prèvia són de canonada seca (buida d'aigua només DESPRÉS de la vàlvula de control) i incorporen un sistema de detecció automàtica que fa actuar la vàlvula i omple la xarxa abans que es disparin els ruixadors. La de canonada seca és incorrecta perquè diu «buida abans i després» de la vàlvula: abans de la vàlvula sempre hi ha aigua, i només les canonades de després són buides (plenes d'aire a pressió). La de canonada mullada és plena d'aigua abans i després de la vàlvula, però l'accionament és automàtic (en obrir-se un ruixador), no manual; i l'acció prèvia tampoc no és d'accionament manual.",
+   "e": "Tipus de sistemes de ruixadors automàtics (totes tres d'accionament automàtic):\n• Canonada mullada: xarxa plena d'aigua a pressió abans i després de la vàlvula; s'usa si no hi ha risc de glaçada.\n• Canonada seca: després de la vàlvula la xarxa és buida d'aigua i plena d'aire a pressió; quan s'obre un ruixador s'omple d'aigua.\n• Acció prèvia: de canonada seca, però amb un sistema de detecció que actua abans que es disparin els ruixadors i omple la xarxa. ✔\nQuè falla als distractors:\n• Mullada «d'accionament manual»: fals, s'activa sola en obrir-se un ruixador.\n• Seca «buida abans i després de la vàlvula»: fals, abans de la vàlvula sempre hi ha aigua.\n• Acció prèvia «d'accionament manual»: fals, l'activa la detecció automàtica.",
    "p": "26"
   },
   {
@@ -144,7 +144,7 @@
     "Mantenir la sobrepressió al recinte de l’incendi."
    ],
    "a": 0,
-   "e": "Un dels objectius del sistema de control de temperatura i evacuació de fums és mantenir una capa inferior lliure de fums per a l'evacuació i la intervenció.",
+   "e": "Els exutoris formen part del sistema de control de temperatura i evacuació de fums.\n• Mantenir una capa lliure de fums: objectiu del sistema d'exutoris. ✔\n• Detectar fum i enviar l'alarma: és la funció del sistema de detecció.\n• Activar els ruixadors: els ruixadors s'activen pel seu fusible.\n• Mantenir sobrepressió al recinte de l'incendi: és al revés, el sistema el despressuritza.",
    "p": "17"
   },
   {
@@ -180,7 +180,7 @@
     "La pols química."
    ],
    "a": 1,
-   "e": "Les portes resistents al foc formen part de la protecció passiva (escales protegides, sectorització); aigua, escuma i pols són agents d'extinció activa.",
+   "e": "La porta tallafocs és protecció passiva; aigua, escuma i pols són agents d'extinció activa.\n• Protecció activa: detectar, donar l'alarma i extingir; necessita la interacció dels ocupants o dels equips. Ex.: detecció automàtica, polsadors, extintors, ruixadors, hidrants, control de temperatura i evacuació de fums.\n• Protecció passiva: limitar la propagació, protegir l'estructura, facilitar l'evacuació i l'accés dels bombers; l'edifici la té per si mateix. Ex.: escales protegides, sectorització, protecció estructural, escales d'emergència exteriors, portes resistents al foc. ✔",
    "p": "5 i 37"
   },
   {
@@ -306,7 +306,7 @@
     "La instal·lació d’exutoris de fums"
    ],
    "a": 3,
-   "e": "Els sistemes de control de temperatura i evacuació de fums limiten l'acció tèrmica sobre els elements constructius, especialment la coberta.",
+   "e": "Cada instal·lació de les opcions té una funció diferent:\n• Exutoris de fums (control de temperatura i evacuació de fums): limiten l'acció tèrmica sobre els elements constructius, sobretot la coberta. ✔\n• Extintors i hidrants: extinció.\n• Detecció automàtica: detectar i donar l'alarma.",
    "p": "17"
   },
   {
@@ -324,7 +324,7 @@
     "El ruixador més proper al lloc del foc"
    ],
    "a": 2,
-   "e": "En els sistemes d'acció prèvia el sistema de detecció actua abans que es disparin els ruixadors i fa omplir d'aigua la xarxa.",
+   "e": "Tipus de sistemes de ruixadors automàtics (totes tres d'accionament automàtic):\n• Canonada mullada: xarxa plena d'aigua a pressió abans i després de la vàlvula; s'usa si no hi ha risc de glaçada.\n• Canonada seca: després de la vàlvula la xarxa és buida d'aigua i plena d'aire a pressió; quan s'obre un ruixador s'omple d'aigua.\n• Acció prèvia: de canonada seca, però amb un sistema de detecció que actua abans que es disparin els ruixadors i omple la xarxa. ✔\nPer això, en l'acció prèvia el primer a reaccionar és la detecció, no els ruixadors.",
    "p": "26"
   },
   {
@@ -342,7 +342,7 @@
     "No podem saber la reacció al foc amb aquesta classificació."
    ],
    "a": 0,
-   "e": "B (contribució molt limitada), s1 (fum baix) i d0 (sense gotes) és millor en tots tres paràmetres que D, s2 i d1.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "Segons les Euroclasses (UNE-EN 13501-1), B-s1,d0 és millor que D-s2,d1 en els tres paràmetres:\n• Contribució al foc: B (molt limitada) és millor que D (mitjana).\n• Fums: s1 (baixa) és millor que s2 (mitjana).\n• Gotes inflamades: d0 (cap en 600 s) és millor que d1 (cap durant més de 10 s).\nPer tant, el material 1 té millor reacció al foc. Com més baixa és la lletra i el número, millor.",
    "p": "11"
   },
   {
@@ -360,7 +360,7 @@
     "Capacitat d’autoignició i capacitat portant de l'estructura."
    ],
    "a": 2,
-   "e": "La reacció al foc es descompon en classificació, opacitat dels fums (s) i caiguda de gotes o partícules inflamades (d).\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "Les Euroclasses de reacció al foc tenen tres parts:\n• Classe (A1 a F): la contribució al foc.\n• s1, s2, s3 i d0, d1, d2: la producció de fums i la caiguda de gotes o partícules inflamades. ✔\nL'alçada de flama, la temperatura d'ignició o la capacitat portant no són paràmetres de les Euroclasses (la capacitat portant és de resistència al foc).",
    "p": "11"
   },
   {
@@ -378,7 +378,7 @@
     "És la seva resposta mesurada segons la seva integritat i funció portant, davant l’acció del foc, sota condicions específiques d’assaig."
    ],
    "a": 2,
-   "e": "Reacció al foc: resposta del material segons la seva contribució al desenvolupament del foc per la seva pròpia combustió. L'opció que parla de mantenir la funció portant, la integritat i/o l'aïllament tèrmic durant un temps és la definició de resistència al foc.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "No confonguis reacció i resistència al foc:\n• Reacció al foc: resposta del material segons la seva contribució al desenvolupament del foc per la seva pròpia combustió (Euroclasses A1-F). ✔\n• Resistència al foc: capacitat d'un element de construcció de mantenir durant un temps la funció portant (R), la integritat (E) i/o l'aïllament tèrmic (I).\nLes opcions que parlen de capacitat portant, integritat o aïllament descriuen la resistència, no la reacció.",
    "p": "11 i 38"
   },
   {
@@ -414,7 +414,7 @@
     "R-120."
    ],
    "a": 1,
-   "e": "Forjats i parets portants entre sectors han de garantir capacitat portant, integritat i aïllament tèrmic: REI-t.",
+   "e": "Resistència al foc que s'exigeix a cada element:\n• Forjats i parets portants entre sectors: REI-t. ✔\n• Parets no portants entre sectors: EI-t.\n• Portes de pas entre sectors: EI2-t-C5 (amb tancament automàtic).\n• Portes d'ascensor entre sectors: només E-t.\n• Elements de sosteniment que no compartimenten (pilars, bigues, encavallades): R-t.",
    "p": "12"
   },
   {
@@ -432,7 +432,7 @@
     "És la resposta dels elements constructius mesurada segons la seva integritat i funció portant, davant l’acció del foc, sota condicions específiques d’assaig."
    ],
    "a": 1,
-   "e": "Resistència al foc: capacitat de mantenir durant un temps determinat la funció portant (R) i la integritat (E) i/o l'aïllament tèrmic (I). La c és la definició de reacció al foc.",
+   "e": "No confonguis reacció i resistència al foc:\n• Reacció al foc: resposta del material segons la seva contribució al desenvolupament del foc per la seva pròpia combustió (Euroclasses A1-F).\n• Resistència al foc: capacitat d'un element de construcció de mantenir durant un temps la funció portant (R), la integritat (E) i/o l'aïllament tèrmic (I). ✔\nL'opció de la «contribució al desenvolupament del foc per la seva pròpia combustió» és la definició de reacció al foc.",
    "p": "11-12"
   },
   {
@@ -450,7 +450,7 @@
     "Disposarà sempre d’un sistema de detecció automàtica d’incendis per protegir-la contra els incendis."
    ],
    "a": 1,
-   "e": "El recinte de la via protegida està compartimentat respecte de la resta de l'edifici amb elements EI-120 i portes resistents al foc. El vestíbul d'independència és propi de l'escala especialment protegida.",
+   "e": "Diferència entre els dos tipus d'escala:\n• Escala protegida: sempre compartimentada de la resta de l'edifici amb elements i portes resistents al foc. ✔\n• Escala especialment protegida: a més, té vestíbul d'independència a cada accés.\nLa pressió positiva i la detecció automàtica no són requisits que tingui «sempre».",
    "p": "10 i 40"
   },
   {
@@ -468,7 +468,7 @@
     "La contribució al foc."
    ],
    "a": 1,
-   "e": "Les euroclasses valoren la contribució al foc, l'opacitat dels fums (s) i la caiguda de gotes (d); la toxicitat no.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "Les Euroclasses avaluen tres coses, i la toxicitat no n'és cap:\n• La contribució al foc (A1 a F).\n• L'opacitat dels fums (s).\n• El degoteig de gotes o partícules inflamades (d).\n• La toxicitat dels fums: NO l'avaluen. ✔",
    "p": "11"
   },
   {
@@ -486,7 +486,7 @@
     "REI 120."
    ],
    "a": 3,
-   "e": "Un forjat entre sectors d'incendi és un element portant i separador: REI-t.",
+   "e": "Resistència al foc que s'exigeix a cada element:\n• Forjats i parets portants entre sectors: REI-t. ✔\n• Parets no portants entre sectors: EI-t.\n• Portes de pas entre sectors: EI2-t-C5 (amb tancament automàtic).\n• Portes d'ascensor entre sectors: només E-t.\n• Elements de sosteniment que no compartimenten (pilars, bigues, encavallades): R-t.",
    "p": "12"
   },
   {
@@ -522,7 +522,7 @@
     "Classe A2: sense contribució en grau menor al foc."
    ],
    "a": 3,
-   "e": "A2: equivalent a no combustible, sense contribució en grau menor al foc. C és contribució limitada, F comportament no determinat i B contribució molt limitada.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "Euroclasses de reacció al foc (UNE-EN 13501-1):\n• A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n• A2: equivalent a no combustible, sense contribució al foc en grau menor. ✔\n• B: combustible, contribució molt limitada.\n• C: combustible, contribució limitada.\n• D: combustible, contribució mitjana.\n• E: combustible, contribució alta.\n• F: comportament no determinat o no classificat.\nEls distractors desplacen les definicions: C no és mitjana (és la D), F no és alta (és la E) i B no és sense contribució (és molt limitada).",
    "p": "11"
   },
   {
@@ -540,7 +540,7 @@
     "Integritat al pas de les flames i gasos calents"
    ],
    "a": 2,
-   "e": "I correspon a l'aïllament tèrmic: capacitat d'impedir el pas de la calor. R és capacitat portant i E integritat.",
+   "e": "Cada lletra de la resistència al foc correspon a una propietat:\n• R (capacitat portant): l'element manté la seva funció mecànica, és resistent un temps determinat (abans «estabilitat al foc»).\n• E (integritat): impedeix el pas de flames i gasos calents a la cara no exposada.\n• I (aïllament tèrmic): impedeix el pas de la calor. ✔",
    "p": "12"
   },
   {
@@ -558,7 +558,7 @@
     "Cap de les respostes proposades és correcta"
    ],
    "a": 2,
-   "e": "La R indica la capacitat portant: el REI la té i l'EI no.",
+   "e": "Cada lletra de la resistència al foc correspon a una propietat:\n• R (capacitat portant): l'element manté la seva funció mecànica, és resistent un temps determinat (abans «estabilitat al foc»). ✔\n• E (integritat): impedeix el pas de flames i gasos calents a la cara no exposada.\n• I (aïllament tèrmic): impedeix el pas de la calor.\nEI i REI comparteixen integritat i aïllament; la diferència és la R, la capacitat portant.",
    "p": "12"
   },
   {
@@ -576,7 +576,7 @@
     "Estable i resistent al foc"
    ],
    "a": 0,
-   "e": "La reacció al foc es classifica en set classes: A1, A2, B, C, D, E i F.",
+   "e": "Segons el CTE DB SI, la reacció al foc es classifica en set classes: A1, A2, B, C, D, E i F.\n• A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n• A2: equivalent a no combustible, sense contribució al foc en grau menor.\n• B: combustible, contribució molt limitada.\n• C: combustible, contribució limitada.\n• D: combustible, contribució mitjana.\n• E: combustible, contribució alta.\n• F: comportament no determinat o no classificat.\nM0-M4 era la classificació antiga; «resistent» o «estable al foc» són conceptes de resistència al foc.",
    "p": "11"
   },
   {
@@ -594,7 +594,7 @@
     "És estable al foc, paraflames i estanc al pas de les flames i el fum"
    ],
    "a": 0,
-   "e": "Té capacitat portant quan és capaç de mantenir les accions resistents (estabilitat mecànica) durant un temps determinat d'assaig.",
+   "e": "Cada lletra de la resistència al foc correspon a una propietat:\n• R (capacitat portant): l'element manté la seva funció mecànica, és resistent un temps determinat (abans «estabilitat al foc»). ✔\n• E (integritat): impedeix el pas de flames i gasos calents a la cara no exposada.\n• I (aïllament tèrmic): impedeix el pas de la calor.\nEls distractors hi afegeixen aïllament, integritat o estanquitat, que són altres lletres.",
    "p": "12"
   },
   {
@@ -612,7 +612,7 @@
     "EF"
    ],
    "a": 1,
-   "e": "Els elements entre sectors han de ser EI-t (no portants) o REI-t (portants).",
+   "e": "Els tancaments d'un sector d'incendi han de ser EI o REI segons si són portants o no:\n• Parets no portants entre sectors: EI-t.\n• Forjats i parets portants entre sectors: REI-t.\nPAF i EF són denominacions antigues, no les del CTE DB SI.",
    "p": "12"
   },
   {
@@ -630,7 +630,7 @@
     "Combustible, amb contribució mitja al foc"
    ],
    "a": 2,
-   "e": "Classe B: combustible, amb contribució molt limitada al foc.\nTotes les euroclasses de reacció al foc:\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nA més, s'hi afegeix l'opacitat dels fums (s1 baixa, s2 mitjana, s3 elevada) i la caiguda de gotes inflamades (d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat). Exemple: sostres i parets de zones ocupables, C-s2,d0.",
+   "e": "Euroclasses de reacció al foc (UNE-EN 13501-1):\n• A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n• A2: equivalent a no combustible, sense contribució al foc en grau menor.\n• B: combustible, contribució molt limitada. ✔\n• C: combustible, contribució limitada.\n• D: combustible, contribució mitjana.\n• E: combustible, contribució alta.\n• F: comportament no determinat o no classificat.",
    "p": "11"
   },
   {
@@ -666,7 +666,7 @@
     "F"
    ],
    "a": 2,
-   "e": "Classe D: metalls combustibles (magnesi, sodi, potassi...).",
+   "e": "La UNE-EN 2 estableix cinc classes de foc:\n• Classe A: sòlids que poden formar brasa (fusta, paper, teixits…).\n• Classe B: líquids inflamables o sòlids liquables (benzina, petroli, vernissos…).\n• Classe C: gasos inflamables (gas natural, hidrogen, butà, acetilè…).\n• Classe D: metalls combustibles o reduïts a llimadures fines (magnesi, sodi, potassi, alumini en pols…), i el liti metàl·lic. ✔\n• Classe F: olis i greixos vegetals o animals en aparells de cuina.\nK i Me no són classes de la UNE-EN 2.",
    "p": "36"
   },
   {
@@ -684,7 +684,7 @@
     "En les detonacions no fa falta mai aportació d’energia o focus d’ignició, ja que es produeixen sempre per sobrepressió."
    ],
    "a": 0,
-   "e": "La combustió detonant té una velocitat de propagació superior a la del so (340 m/s).",
+   "e": "Segons la velocitat de propagació, la combustió pot ser:\n• Lenta: sense augment local de temperatura apreciable, generalment sense flama.\n• Simple: augment considerable de temperatura, però propagació inferior a 1 m/s.\n• Deflagrant: propagació superior a 1 m/s però inferior a la velocitat del so.\n• Detonant: propagació superior a la velocitat del so (340 m/s). ✔\nLa detonació sí que necessita una energia d'activació, com qualsevol combustió.",
    "p": "36"
   },
   {
@@ -702,7 +702,7 @@
     "La detonació té una velocitat de propagació superior a la velocitat del so."
    ],
    "a": 1,
-   "e": "La deflagració supera 1 m/s però no la velocitat del so, que és pròpia de la detonació.",
+   "e": "Segons la velocitat de propagació, la combustió pot ser:\n• Lenta: sense augment local de temperatura apreciable, generalment sense flama.\n• Simple: augment considerable de temperatura, però propagació inferior a 1 m/s.\n• Deflagrant: propagació superior a 1 m/s però inferior a la velocitat del so.\n• Detonant: propagació superior a la velocitat del so (340 m/s).\nPer tant, l'afirmació FALSA és que la deflagració supera la velocitat del so: això només passa en la detonació.",
    "p": "36"
   },
   {
@@ -720,7 +720,7 @@
     "Classes A, B, C, D."
    ],
    "a": 1,
-   "e": "La UNE-EN 2 estableix les classes A, B, C, D i F; la classe E ja no es considera.",
+   "e": "La UNE-EN 2 estableix cinc classes de foc:\n• Classe A: sòlids que poden formar brasa (fusta, paper, teixits…).\n• Classe B: líquids inflamables o sòlids liquables (benzina, petroli, vernissos…).\n• Classe C: gasos inflamables (gas natural, hidrogen, butà, acetilè…).\n• Classe D: metalls combustibles o reduïts a llimadures fines (magnesi, sodi, potassi, alumini en pols…), i el liti metàl·lic.\n• Classe F: olis i greixos vegetals o animals en aparells de cuina.\nLa classe E (focs elèctrics) ja no es considera classe específica, perquè l'electricitat no crema.",
    "p": "36-37"
   },
   {
@@ -738,7 +738,7 @@
     "C."
    ],
    "a": 2,
-   "e": "Els metalls combustibles o reduïts a llimadures fines són focs de classe D.",
+   "e": "La UNE-EN 2 estableix cinc classes de foc:\n• Classe A: sòlids que poden formar brasa (fusta, paper, teixits…).\n• Classe B: líquids inflamables o sòlids liquables (benzina, petroli, vernissos…).\n• Classe C: gasos inflamables (gas natural, hidrogen, butà, acetilè…).\n• Classe D: metalls combustibles o reduïts a llimadures fines (magnesi, sodi, potassi, alumini en pols…), i el liti metàl·lic. ✔\n• Classe F: olis i greixos vegetals o animals en aparells de cuina.",
    "p": "36"
   },
   {
@@ -756,7 +756,7 @@
     "F"
    ],
    "a": 3,
-   "e": "Classe F: olis i greixos vegetals o animals en aparells de cuina.",
+   "e": "La UNE-EN 2 estableix cinc classes de foc:\n• Classe A: sòlids que poden formar brasa (fusta, paper, teixits…).\n• Classe B: líquids inflamables o sòlids liquables (benzina, petroli, vernissos…).\n• Classe C: gasos inflamables (gas natural, hidrogen, butà, acetilè…).\n• Classe D: metalls combustibles o reduïts a llimadures fines (magnesi, sodi, potassi, alumini en pols…), i el liti metàl·lic.\n• Classe F: olis i greixos vegetals o animals en aparells de cuina. ✔",
    "p": "36"
   },
   {
@@ -792,7 +792,7 @@
     "La reacció en cadena és l’energia mínima perquè s’iniciï la reacció de combustió."
    ],
    "a": 1,
-   "e": "El comburent és l'agent oxidant, normalment l'oxigen, però no necessàriament; a més calen energia d'activació i reacció en cadena.",
+   "e": "El comburent és l'agent oxidant; normalment és l'oxigen, però no necessàriament.\n• Combustió sense oxigen: possible, si hi ha un altre comburent. ✔\n• Combustió sense comburent: impossible, és un element del tetraedre.\n• Només combustible i comburent: no n'hi ha prou, calen també energia d'activació i reacció en cadena.\n• La reacció en cadena com a energia mínima: fals, l'energia mínima és l'energia d'activació.",
    "p": "35"
   },
   {
@@ -810,7 +810,7 @@
     "Pot ser de classe A, B o C"
    ],
    "a": 2,
-   "e": "Els gasos inflamables (gas natural, hidrogen, butà, acetilè) són focs de classe C.",
+   "e": "La UNE-EN 2 estableix cinc classes de foc:\n• Classe A: sòlids que poden formar brasa (fusta, paper, teixits…).\n• Classe B: líquids inflamables o sòlids liquables (benzina, petroli, vernissos…).\n• Classe C: gasos inflamables (gas natural, hidrogen, butà, acetilè…). ✔\n• Classe D: metalls combustibles o reduïts a llimadures fines (magnesi, sodi, potassi, alumini en pols…), i el liti metàl·lic.\n• Classe F: olis i greixos vegetals o animals en aparells de cuina.\nLa classe E ja no existeix com a classe específica.",
    "p": "36"
   },
   {
@@ -828,7 +828,7 @@
     "L’eliminació actua sobre el combustible."
    ],
    "a": 3,
-   "e": "L'eliminació (dilució i dispersió) actua sobre el combustible; el refredament sobre la calor, la sufocació sobre el comburent i la inhibició sobre la reacció en cadena.",
+   "e": "Cada mecanisme d'extinció actua sobre un element del tetraedre del foc:\n• Refredament: actua sobre la calor (redueix la temperatura del combustible).\n• Sufocació: actua sobre el comburent (ex.: tapar una paella).\n• Dilució i dispersió (eliminació): actua sobre el combustible (el retira o n'interromp l'aportació). ✔\n• Inhibició: actua sobre la reacció en cadena, amb compostos químics.\nEls distractors creuen mecanismes i elements.",
    "p": "37"
   },
   {
@@ -846,7 +846,7 @@
     "Inhibició."
    ],
    "a": 1,
-   "e": "La dilució i dispersió consisteix a eliminar, retirar o interrompre l'aportació de combustible.",
+   "e": "Cada mecanisme d'extinció actua sobre un element del tetraedre del foc:\n• Refredament: actua sobre la calor (redueix la temperatura del combustible).\n• Sufocació: actua sobre el comburent (ex.: tapar una paella).\n• Dilució i dispersió (eliminació): actua sobre el combustible (el retira o n'interromp l'aportació). ✔\n• Inhibició: actua sobre la reacció en cadena, amb compostos químics.\nLa inertització no és cap dels mecanismes bàsics del manual.",
    "p": "37"
   },
   {
@@ -861,7 +861,7 @@
     "RD 314/2006"
    ],
    "a": 2,
-   "e": "El RSCIEI vigent és el RD 164/2025, que substitueix el RD 2267/2004. El RD 513/2017 és el RIPCI i el RD 314/2006 el CTE.",
+   "e": "Cada reial decret que cita el manual:\n• RD 164/2025: RSCIEI vigent (substitueix el RD 2267/2004); en vigor des del 10/05/2025. ✔\n• RD 513/2017: RIPCI (instal·lacions de protecció contra incendis).\n• RD 314/2006: Codi tècnic de l'edificació (CTE).\n• RD 842/2013: classificació de reacció i resistència al foc dels productes de construcció.\n• RD 130/2017: Reglament d'explosius.\nEl RD 2267/2004 era l'anterior RSCIEI.",
    "p": "2 i 6"
   },
   {
@@ -876,7 +876,7 @@
     "Eficiència energètica de les instal·lacions"
    ],
    "a": 3,
-   "e": "Les exigències són propagació interior i exterior, evacuació, instal·lacions de protecció, intervenció de bombers i resistència al foc de l'estructura.",
+   "e": "Les exigències bàsiques de seguretat en cas d'incendi dels edificis són:\n• Propagació interior.\n• Propagació exterior.\n• Evacuació dels ocupants.\n• Instal·lacions de protecció contra incendis.\n• Intervenció de bombers.\n• Resistència al foc de l'estructura.\nL'eficiència energètica NO n'és cap.",
    "p": "4"
   },
   {
@@ -891,7 +891,7 @@
     "Evitar les causes que puguin originar un incendi"
    ],
    "a": 3,
-   "e": "La prevenció té per finalitat evitar les causes que puguin originar un incendi; reduir el risc a límits acceptables és la finalitat de la seguretat en cas d'incendi.",
+   "e": "No confonguis la finalitat de la prevenció amb la de la seguretat en cas d'incendi:\n• Prevenció: evitar les causes que puguin originar un incendi. ✔\n• Seguretat en cas d'incendi: reduir a límits acceptables el risc que els usuaris pateixin danys.\nLimitar la propagació i facilitar la intervenció són objectius de les mesures de protecció.",
    "p": "4"
   },
   {
@@ -906,7 +906,7 @@
     "Només limiten la propagació de l'incendi"
    ],
    "a": 0,
-   "e": "Les mesures actives actuen de forma activa a l'edifici, és a dir, precisen de la interacció dels ocupants o dels equips intervinents.",
+   "e": "Cada tipus de protecció té una característica pròpia:\n• Protecció activa: detectar, donar l'alarma i extingir; necessita la interacció dels ocupants o dels equips. Ex.: detecció automàtica, polsadors, extintors, ruixadors, hidrants, control de temperatura i evacuació de fums. ✔\n• Protecció passiva: limitar la propagació, protegir l'estructura, facilitar l'evacuació i l'accés dels bombers; l'edifici la té per si mateix. Ex.: escales protegides, sectorització, protecció estructural, escales d'emergència exteriors, portes resistents al foc.",
    "p": "4"
   },
   {
@@ -921,7 +921,7 @@
     "Els sistemes de control de temperatura i evacuació de fums"
    ],
    "a": 2,
-   "e": "Les escales d'emergència exteriors són protecció passiva; polsadors, hidrants i sistemes de control de fums són exemples de protecció activa.",
+   "e": "Les escales d'emergència exteriors són protecció passiva; polsadors, hidrants i control de fums són activa.\n• Protecció activa: detectar, donar l'alarma i extingir; necessita la interacció dels ocupants o dels equips. Ex.: detecció automàtica, polsadors, extintors, ruixadors, hidrants, control de temperatura i evacuació de fums.\n• Protecció passiva: limitar la propagació, protegir l'estructura, facilitar l'evacuació i l'accés dels bombers; l'edifici la té per si mateix. Ex.: escales protegides, sectorització, protecció estructural, escales d'emergència exteriors, portes resistents al foc. ✔",
    "p": "4-5"
   },
   {
@@ -951,7 +951,7 @@
     "Sis mesos"
    ],
    "a": 3,
-   "e": "Es va permetre optar per l'anterior reglament durant els sis mesos posteriors; els nou mesos fan referència al termini per començar les obres.",
+   "e": "Règim transitori del RD 164/2025:\n• 6 mesos després de l'entrada en vigor: es podia optar per l'anterior reglament en les llicències sol·licitades. ✔\n• 9 mesos des de l'atorgament de la llicència (si no fixa termini): per començar les obres.\n• 4 anys des de l'entrada en vigor del RD 164/2025: per acabar i posar en servei les obres.",
    "p": "6"
   },
   {
@@ -981,7 +981,7 @@
     "SI 6"
    ],
    "a": 2,
-   "e": "El DB SI regula la intervenció dels bombers a la secció SI 5; el RSCIEI ho fa a la secció 4 de l'annex II.",
+   "e": "Cada norma regula la intervenció dels bombers en una secció diferent:\n• CTE DB SI: secció SI 5. ✔\n• RSCIEI: secció 4 de l'annex II.",
    "p": "7"
   },
   {
@@ -1071,7 +1071,7 @@
     "Gotes no classificades"
    ],
    "a": 2,
-   "e": "d0: sense caiguda de gotes i partícules inflamades en 600 s; d1: no durant més de 10 s; d2: no classificat.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "La lletra d indica la caiguda de gotes o partícules inflamades:\n• d0: sense caiguda de gotes en 600 s. ✔\n• d1: sense caiguda de gotes durant més de 10 s.\n• d2: no classificat.\nLa velocitat i quantitat de fum s'indica amb s1, s2 i s3, no amb la d.",
    "p": "11"
   },
   {
@@ -1086,7 +1086,7 @@
     "A2-s1,d0"
    ],
    "a": 1,
-   "e": "En general s'exigeix C-s2,d0 als sostres i parets de les zones ocupables.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "Als sostres i parets de les zones ocupables s'exigeix, en general, C-s2,d0:\n• C: combustible, contribució limitada.\n• s2: emissió de fum mitjana.\n• d0: sense caiguda de gotes inflamades en 600 s.\nÉs l'exemple de referència que dona el manual.",
    "p": "11"
   },
   {
@@ -1101,7 +1101,7 @@
     "REI-t"
    ],
    "a": 1,
-   "e": "Les portes entre sectors han de garantir integritat i aïllament, especificar el tipus d'aïllament i tenir tancament automàtic: EI2-t-C5.",
+   "e": "Resistència al foc que s'exigeix a cada element:\n• Forjats i parets portants entre sectors: REI-t.\n• Parets no portants entre sectors: EI-t.\n• Portes de pas entre sectors: EI2-t-C5 (amb tancament automàtic). ✔\n• Portes d'ascensor entre sectors: només E-t.\n• Elements de sosteniment que no compartimenten (pilars, bigues, encavallades): R-t.",
    "p": "12"
   },
   {
@@ -1116,7 +1116,7 @@
     "EI2-t-C5"
    ],
    "a": 1,
-   "e": "Les portes d'ascensors i muntacàrregues entre sectors només han de garantir la integritat (E-t).",
+   "e": "Resistència al foc que s'exigeix a cada element:\n• Forjats i parets portants entre sectors: REI-t.\n• Parets no portants entre sectors: EI-t.\n• Portes de pas entre sectors: EI2-t-C5 (amb tancament automàtic).\n• Portes d'ascensor entre sectors: només E-t. ✔\n• Elements de sosteniment que no compartimenten (pilars, bigues, encavallades): R-t.",
    "p": "12"
   },
   {
@@ -1236,7 +1236,7 @@
     "SP-106"
    ],
    "a": 2,
-   "e": "Les característiques dels hidrants de la via pública es troben a la ITC SP-120, sens perjudici del RIPCI.",
+   "e": "Documents tècnics que cita el manual:\n• SP113: vials d'accés sense sortida.\n• SP-120: hidrants per a l'omplerta de camions de bombers. ✔\n• SP133: compartimentació de les escales a la planta de sortida.\n• DT-12: document de la TINSCI sobre vials d'aproximació i espais de maniobra.",
    "p": "20"
   },
   {
@@ -1266,7 +1266,7 @@
     "Superior a 1.000 kPa (10 bar)"
    ],
    "a": 1,
-   "e": "La pressió de sortida per cada boca ha de ser superior a 100 kPa (1 bar). Els 500 kPa són dels hidrants d'impulsió directa industrials.",
+   "e": "Els dos tipus d'hidrant tenen pressions diferents:\n• Hidrants per a l'omplerta de camions: més de 100 kPa (1 bar) per boca. ✔\n• Hidrants propis d'impulsió directa: 500 kPa (uns 5 bar).",
    "p": "20"
   },
   {
@@ -1326,7 +1326,7 @@
     "Tipus D"
    ],
    "a": 0,
-   "e": "Tipus C: aïllat; tipus B: adossat; tipus A: compartint edifici; tipus D: àrea exterior.",
+   "e": "Tipus d'establiment industrial segons el RSCIEI:\n• Tipus A: compartint edifici.\n• Tipus B: adossat a d'altres.\n• Tipus C: aïllat. ✔\n• Tipus D: àrea exterior.",
    "p": "21"
   },
   {
@@ -1356,7 +1356,7 @@
     "Més de 15 metres"
    ],
    "a": 3,
-   "e": "Els edificis hospitalaris l'han de tenir si l'alçada d'evacuació supera 15 m; en ús residencial, administratiu, docent, comercial o de pública concurrència, si supera 24 m.",
+   "e": "Quan cal columna seca segons l'ús:\n• Ús hospitalari: alçada d'evacuació de més de 15 m. ✔\n• Residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència: més de 24 m.\n• Establiments industrials: 15 m o més.\n• Aparcaments: més de 3 plantes sota rasant o més de 4 sobre rasant.",
    "p": "22"
   },
   {
@@ -1371,7 +1371,7 @@
     "UNE-EN 12845"
    ],
    "a": 3,
-   "e": "El sistema ha de complir la UNE 23500 i, si abasteix ruixadors, la UNE-EN 12845.",
+   "e": "Normes UNE que cita el manual:\n• UNE 23585: disseny dels sistemes de control de temperatura i evacuació de fums (SCTiEF).\n• UNE 23500: sistemes d'abastament d'aigua contra incendis.\n• UNE-EN 12845: sistemes de ruixadors automàtics. ✔\n• UNE-EN 2: classes de foc.\nLa UNE-EN 671 no surt en aquest tema.",
    "p": "24"
   },
   {
@@ -1401,7 +1401,7 @@
     "D'aigua-escuma"
    ],
    "a": 2,
-   "e": "En el sistema de canonada seca la xarxa després de la vàlvula està plena d'aire a pressió; quan s'obre un ruixador, la pressió baixa i s'omple d'aigua.",
+   "e": "Tipus de sistemes de ruixadors automàtics (totes tres d'accionament automàtic):\n• Canonada mullada: xarxa plena d'aigua a pressió abans i després de la vàlvula; s'usa si no hi ha risc de glaçada.\n• Canonada seca: després de la vàlvula la xarxa és buida d'aigua i plena d'aire a pressió; quan s'obre un ruixador s'omple d'aigua. ✔\n• Acció prèvia: de canonada seca, però amb un sistema de detecció que actua abans que es disparin els ruixadors i omple la xarxa.\nL'aigua nebulitzada i l'aigua-escuma són altres sistemes fixos d'aigua.",
    "p": "26"
   },
   {
@@ -1566,7 +1566,7 @@
     "Perquè l'electricitat no crema, sinó que cremen els materials dels equips o instal·lacions"
    ],
    "a": 3,
-   "e": "No es consideren classe específica perquè l'electricitat no crema; la classe serà A, B, C, D o F segons els materials implicats.",
+   "e": "Els focs en equips elèctrics no són una classe específica perquè l'electricitat no crema, sinó els materials dels equips:\n• Classe A: sòlids que poden formar brasa (fusta, paper, teixits…).\n• Classe B: líquids inflamables o sòlids liquables (benzina, petroli, vernissos…).\n• Classe C: gasos inflamables (gas natural, hidrogen, butà, acetilè…).\n• Classe D: metalls combustibles o reduïts a llimadures fines (magnesi, sodi, potassi, alumini en pols…), i el liti metàl·lic.\n• Classe F: olis i greixos vegetals o animals en aparells de cuina.\nPer tant, la classe serà A, B, C, D o F segons el que cremi. Sempre que es pugui, cal tallar la tensió abans d'extingir.",
    "p": "36"
   },
   {
@@ -1581,7 +1581,7 @@
     "Classe D"
    ],
    "a": 3,
-   "e": "La classe L (ISO) correspon a bateries d'ió liti sense liti metàl·lic; els incendis amb liti metàl·lic es continuen classificant com a classe D.",
+   "e": "Amb el liti cal distingir dos casos:\n• Liti metàl·lic: classe D. ✔\n• Bateries d'ió liti sense liti metàl·lic: classe L (classificació ISO, no recollida a la UNE-EN 2).\nLa classe E no existeix com a classe específica i la B és de líquids.",
    "p": "36-37"
   },
   {
@@ -1596,7 +1596,7 @@
     "Inhibició"
    ],
    "a": 1,
-   "e": "El manual posa l'exemple de la paella tapada per il·lustrar la sufocació: impedir el contacte dels gasos amb l'oxigen.",
+   "e": "Cada mecanisme d'extinció actua sobre un element del tetraedre del foc:\n• Refredament: actua sobre la calor (redueix la temperatura del combustible).\n• Sufocació: actua sobre el comburent (ex.: tapar una paella). ✔\n• Dilució i dispersió (eliminació): actua sobre el combustible (el retira o n'interromp l'aportació).\n• Inhibició: actua sobre la reacció en cadena, amb compostos químics.",
    "p": "37"
   },
   {
@@ -1611,7 +1611,7 @@
     "Segellat de penetracions"
    ],
    "a": 1,
-   "e": "Els mètodes passius són protecció d'estructures, segellat de penetracions, compartimentació i reacció al foc dels materials; la detecció és protecció activa.",
+   "e": "El manual cita quatre mètodes de protecció passiva:\n• Protecció d'estructures.\n• Segellat de penetracions.\n• Compartimentació.\n• Reacció al foc dels materials.\nLa detecció automàtica NO hi és: és protecció activa.",
    "p": "37"
   },
   {
@@ -1641,7 +1641,7 @@
     "L'ocupació només s'aplica a establiments industrials"
    ],
    "a": 2,
-   "e": "L'ocupació es calcula amb les densitats normatives per determinar els elements d'evacuació; l'aforament és el límit que fixa l'Administració en determinats establiments.",
+   "e": "No són sinònims:\n• Ocupació: es calcula amb densitats normatives per dimensionar l'evacuació. ✔\n• Aforament: el màxim de persones que autoritza l'Administració.",
    "p": "40"
   },
   {
@@ -1656,7 +1656,7 @@
     "Ventilació forçada obligatòria"
    ],
    "a": 1,
-   "e": "Les escales especialment protegides reuneixen les condicions de les protegides i disposen d'un vestíbul d'independència en cada accés des de les plantes.",
+   "e": "Diferència entre els dos tipus d'escala:\n• Escala protegida: compartimentada de la resta de l'edifici amb elements EI-120 i portes resistents al foc.\n• Escala especialment protegida: el mateix, més un vestíbul d'independència a cada accés des de les plantes. ✔",
    "p": "40"
   },
   {
@@ -1671,7 +1671,7 @@
     "Assegurar que l'estructura no col·lapsi mai, sigui quina sigui la durada de l'incendi"
    ],
    "a": 0,
-   "e": "La seguretat en cas d'incendi busca reduir, a límits acceptables, el risc que els usuaris pateixin danys per incendi. Evitar les causes que poden originar un incendi és la finalitat de la prevenció, no de la seguretat.",
+   "e": "No confonguis la finalitat de la seguretat en cas d'incendi amb la de la prevenció:\n• Seguretat en cas d'incendi: reduir a límits acceptables el risc que els usuaris pateixin danys. ✔\n• Prevenció: evitar les causes que puguin originar un incendi.\nGarantir que el foc no surti mai del sector o que l'estructura no col·lapsi mai són objectius absoluts que el manual no planteja.",
    "p": "4"
   },
   {
@@ -1701,7 +1701,7 @@
     "La Llei 3/2010 de prevenció i seguretat en matèria d'incendis en establiments i edificis"
    ],
    "a": 2,
-   "e": "El CTE (RD 314/2006) va derogar les anteriors NBE-CPI. El RIPCI i el RSCIEI són reglaments vigents que el manual cita com a normativa aplicable.",
+   "e": "El CTE (RD 314/2006) va derogar les NBE-CPI:\n• NBE-CPI: derogades pel CTE. ✔\n• RIPCI (RD 513/2017), RSCIEI (RD 164/2025) i Llei 3/2010: són normativa vigent, no derogada.",
    "p": "6"
   },
   {
@@ -1716,7 +1716,7 @@
     "El 10 de maig de 2025"
    ],
    "a": 3,
-   "e": "El RD 164/2025 (de 4 de març) va entrar en vigor el 10/05/2025. El 7/01/2025 és l'entrada en vigor del Reglament (UE) 2024/3110 i el 3/09/2025 és la darrera actualització del RIPCI consolidat.",
+   "e": "Dates que surten al manual i que és fàcil confondre:\n• 10/05/2025: entrada en vigor del RD 164/2025 (RSCIEI). ✔\n• 4/03/2025: data d'aprovació del RD 164/2025, no d'entrada en vigor.\n• 7/01/2025: entrada en vigor del Reglament (UE) 2024/3110.\n• 3/09/2025: darrera actualització del RIPCI consolidat.",
    "p": "2 i 6"
   },
   {
@@ -1731,7 +1731,7 @@
     "Dins dels dos anys següents a la sol·licitud de la llicència d'obres"
    ],
    "a": 0,
-   "e": "Les obres han de començar dins del termini d'eficàcia de la llicència (o dins dels nou mesos següents a l'atorgament) i han de finalitzar i posar-se en servei dins dels quatre anys següents a l'entrada en vigor del RD 164/2025.",
+   "e": "Règim transitori del RD 164/2025:\n• 6 mesos després de l'entrada en vigor: es podia optar per l'anterior reglament en les llicències sol·licitades.\n• 9 mesos des de l'atorgament de la llicència (si no fixa termini): per començar les obres.\n• 4 anys des de l'entrada en vigor del RD 164/2025: per acabar i posar en servei les obres. ✔",
    "p": "6"
   },
   {
@@ -1746,7 +1746,7 @@
     "El Ministeri d'Habitatge a través del seu Consell Superior de l'Edificació"
    ],
    "a": 2,
-   "e": "Les ITC s'elaboren des de l'Àrea de Prevenció i Inspecció d'Incendis de Bombers i s'aproven per Ordres del Departament d'Interior i Seguretat Pública. La TINSCI elabora documents com el DT-12.",
+   "e": "Qui elabora cada document:\n• ITC de seguretat contra incendis: l'Àrea de Prevenció i Inspecció d'Incendis de Bombers (s'aproven per ordre del Departament d'Interior). ✔\n• DT-12: la Taula d'Interpretació de la Normativa de Seguretat Contra Incendis (TINSCI).\n• Autorització d'empreses instal·ladores i mantenidores: l'òrgan competent en matèria d'indústria.",
    "p": "6"
   },
   {
@@ -1761,7 +1761,7 @@
     "DT-12"
    ],
    "a": 1,
-   "e": "La SP113 regula els vials d'accés sense sortida. La SP-120 tracta els hidrants per a l'omplerta de camions, la SP133 la compartimentació d'escales a la planta de sortida i el DT-12 és un document de la TINSCI.",
+   "e": "Documents tècnics que cita el manual:\n• SP113: vials d'accés sense sortida. ✔\n• SP-120: hidrants per a l'omplerta de camions de bombers.\n• SP133: compartimentació de les escales a la planta de sortida.\n• DT-12: document de la TINSCI sobre vials d'aproximació i espais de maniobra.",
    "p": "8"
   },
   {
@@ -1806,7 +1806,7 @@
     "Els vehicles mal estacionats a la via d'accés"
    ],
    "a": 1,
-   "e": "Com a elements que dificulten el desplegament de l'autoescala el manual cita la ubicació inadequada del cablejat i el manteniment inadequat de l'arbrat. Les pilones, festes i vehicles mal estacionats dificulten l'accés per les vies d'intervenció.",
+   "e": "El manual separa dos tipus d'obstacles:\n• Per desplegar l'autoescala un cop emplaçada: el cablejat mal ubicat i l'arbrat mal mantingut. ✔\n• Per arribar per les vies d'intervenció: pilones, talls per festes, vehicles mal estacionats.",
    "p": "8"
   },
   {
@@ -1866,7 +1866,7 @@
     "Material equivalent a no combustible"
    ],
    "a": 2,
-   "e": "s3 correspon a velocitat i quantitat d'emissió de fum elevades (ni s1 ni s2); s1 és baixa i s2 mitjana. La caiguda de gotes es classifica amb d0, d1 i d2.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "La lletra s indica la velocitat i quantitat d'emissió de fum:\n• s1: baixa.\n• s2: mitjana.\n• s3: elevada. ✔\nLes gotes s'indiquen amb d0-d2, i «equivalent a no combustible» són les classes A1 i A2.",
    "p": "11"
   },
   {
@@ -1941,7 +1941,7 @@
     "Controlar la temperatura dels gasos i fums d'incendi"
    ],
    "a": 2,
-   "e": "El SCTiEF serveix per despressuritzar (no pressuritzar) el recinte de l'incendi, a més de protegir recorreguts d'evacuació, controlar la temperatura i protegir els béns no afectats.",
+   "e": "Funcions d'un SCTiEF segons el manual:\n• Protegir els recorreguts d'evacuació.\n• Protegir els béns no afectats per l'incendi.\n• Controlar la temperatura dels gasos i fums.\n• Despressuritzar el recinte de l'incendi.\nPer tant, «pressuritzar» el recinte de l'incendi és la INCORRECTA: el SCTiEF el despressuritza.",
    "p": "17"
   },
   {
@@ -1956,7 +1956,7 @@
     "UNE 23585"
    ],
    "a": 3,
-   "e": "La UNE 23585 és la norma de referència per al disseny dels SCTiEF. La UNE 23500 i la UNE-EN 12845 regulen l'abastament d'aigua i els ruixadors, i la UNE-EN 2 les classes de foc.",
+   "e": "Normes UNE que cita el manual:\n• UNE 23585: disseny dels sistemes de control de temperatura i evacuació de fums (SCTiEF). ✔\n• UNE 23500: sistemes d'abastament d'aigua contra incendis.\n• UNE-EN 12845: sistemes de ruixadors automàtics.\n• UNE-EN 2: classes de foc.",
    "p": "17"
   },
   {
@@ -1971,7 +1971,7 @@
     "La pressió diferencial creada a les escales protegides de l'edifici"
    ],
    "a": 0,
-   "e": "La ventilació natural és provocada per les forces de flotació derivades de la diferència de densitat i temperatura dels gasos. El desplaçament a pressió positiva amb ventiladors correspon a la ventilació forçada.",
+   "e": "Els dos tipus de ventilació de fums es diferencien pel que els mou:\n• Ventilació natural: per forces de flotació (diferència de densitat i temperatura). Es compon de barreres de fums, obertures en coberta, obertures d'aportació a la part baixa i control lligat a la detecció. ✔\n• Ventilació forçada: per desplaçament a pressió positiva amb conductes i ventiladors d'extracció i aportació.",
    "p": "18"
   },
   {
@@ -1986,7 +1986,7 @@
     "Qualsevol punt de façana accessible ha d'estar a menys de 60 m d'un hidrant"
    ],
    "a": 2,
-   "e": "Els hidrants per a l'omplerta de camions s'han de situar de manera que qualsevol punt d'una façana accessible a nivell de rasant estigui a menys de 100 m. Els 40 m i els 5-15 m corresponen als hidrants propis industrials, i els 60 m a la columna seca.",
+   "e": "Cada instal·lació té la seva distància de referència:\n• Hidrants per a camions: qualsevol punt de façana accessible a nivell de rasant a menys de 100 m. ✔\n• Hidrants propis industrials: radi de cobertura de 40 m i distància de 5-15 m a la façana.\n• Columna seca: recorregut màxim fins a ella menor de 60 m.",
    "p": "20"
   },
   {
@@ -2016,7 +2016,7 @@
     "Entre 1.500 i 3.000 l/min i entre 60 i 90 minuts"
    ],
    "a": 3,
-   "e": "El cabal i l'autonomia depenen de la configuració i del risc intrínsec, amb valors entre 1.500 i 3.000 l/min i entre 60 i 90 minuts. Els 1.000 l/min durant 2 hores són dels hidrants per a l'omplerta de camions.",
+   "e": "Els dos tipus d'hidrant tenen exigències diferents:\n• Hidrants propis d'impulsió directa (industrials): 1.500-3.000 l/min durant 60-90 min; 500 kPa; cobreixen un radi de 40 m; a 5-15 m de la façana. ✔\n• Hidrants per a l'omplerta de camions: 1.000 l/min a dos hidrants alhora durant 2 h; més de 100 kPa per boca; a menys de 100 m de qualsevol punt de façana accessible; reserva pròpia mínima de 240 m³.",
    "p": "21"
   },
   {
@@ -2076,7 +2076,7 @@
     "15 metres o superior"
    ],
    "a": 3,
-   "e": "Els establiments industrials amb alçada d'evacuació de 15 m o superior han de tenir columna seca. Els 24 m són per a residencial habitatge, administratiu, docent, etc.",
+   "e": "Quan cal columna seca segons l'ús:\n• Ús hospitalari: alçada d'evacuació de més de 15 m.\n• Residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència: més de 24 m.\n• Establiments industrials: 15 m o més. ✔\n• Aparcaments: més de 3 plantes sota rasant o més de 4 sobre rasant.",
    "p": "22"
   },
   {
@@ -2091,7 +2091,7 @@
     "Si és igual o superior a 50 metres"
    ],
    "a": 0,
-   "e": "En edificis d'ús residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència cal columna seca si l'alçada d'evacuació supera els 24 m.",
+   "e": "Quan cal columna seca segons l'ús:\n• Ús hospitalari: alçada d'evacuació de més de 15 m.\n• Residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència: més de 24 m. ✔\n• Establiments industrials: 15 m o més.\n• Aparcaments: més de 3 plantes sota rasant o més de 4 sobre rasant.",
    "p": "22"
   },
   {
@@ -2106,7 +2106,7 @@
     "Si l'alçada d'evacuació supera els 24 metres"
    ],
    "a": 2,
-   "e": "Els aparcaments necessiten columna seca si hi ha més de 3 plantes sota rasant o més de 4 sobre rasant, amb sortides a totes les plantes.",
+   "e": "Quan cal columna seca segons l'ús:\n• Ús hospitalari: alçada d'evacuació de més de 15 m.\n• Residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència: més de 24 m.\n• Establiments industrials: 15 m o més.\n• Aparcaments: més de 3 plantes sota rasant o més de 4 sobre rasant. ✔",
    "p": "22"
   },
   {
@@ -2136,7 +2136,7 @@
     "Sempre de forma manual"
    ],
    "a": 3,
-   "e": "L'aturada del bombeig principal ha de ser sempre manual; és la bomba jockey la que té arrencada i parada automàtiques.",
+   "e": "No confonguis la bomba jockey amb la principal:\n• Bomba jockey: arrencada i parada automàtiques; manté la pressió i compensa petites fuites.\n• Bomba principal: arrenca quan la pressió baixa per sota de la mínima i s'atura sempre manualment. ✔",
    "p": "24"
   },
   {
@@ -2181,7 +2181,7 @@
     "Petits magatzems tancats"
    ],
    "a": 2,
-   "e": "L'actuació local s'aplica sobre equips amb risc (cuines, transformadors amb oli refrigerant). Arxius, petits magatzems i centres de dades són exemples d'inundació total.",
+   "e": "Els sistemes d'agents gasosos poden actuar de dues maneres:\n• Actuació local: sobre equips amb risc, com cuines o transformadors amb oli refrigerant. ✔\n• Inundació total: de tot el recinte, com arxius, petits magatzems o centres de dades.",
    "p": "27"
   },
   {
@@ -2196,7 +2196,7 @@
     "400 metres"
    ],
    "a": 3,
-   "e": "El CER inclou els túnels de carretera i ferroviaris a partir de 400 m de longitud. Els 500 m són la distància a terreny forestal dels càmpings.",
+   "e": "Alguns criteris del Catàleg d'elements de risc (CER):\n• Edificis amb alçada d'evacuació igual o superior a 50 m (EGA 50).\n• Residencial públic: més de 20 places.\n• Túnels de carretera i ferroviaris: a partir de 400 m. ✔\n• Càmpings: a menys de 500 m de terreny forestal i/o en zona inundable, amb dificultats d'intervenció.\n• Ús docent: sense cap condició afegida.\n• Estacions sota rasant, aparcaments i activitats recreatives: només si tenen dificultats d'intervenció.\nEls 500 m són la distància a terreny forestal dels càmpings.",
    "p": "28"
   },
   {
@@ -2226,7 +2226,7 @@
     "Establiments d'activitats recreatives"
    ],
    "a": 2,
-   "e": "Els establiments d'ús docent s'inclouen sense més condició. Estacions (sota rasant), aparcaments i activitats recreatives s'hi inclouen només si presenten dificultats d'intervenció.",
+   "e": "Alguns criteris del Catàleg d'elements de risc (CER):\n• Edificis amb alçada d'evacuació igual o superior a 50 m (EGA 50).\n• Residencial públic: més de 20 places.\n• Túnels de carretera i ferroviaris: a partir de 400 m.\n• Càmpings: a menys de 500 m de terreny forestal i/o en zona inundable, amb dificultats d'intervenció.\n• Ús docent: sense cap condició afegida. ✔\n• Estacions sota rasant, aparcaments i activitats recreatives: només si tenen dificultats d'intervenció.",
    "p": "29"
   },
   {
@@ -2256,7 +2256,7 @@
     "18 camps agrupats en 4 blocs"
    ],
    "a": 3,
-   "e": "La informació escrita es distribueix en 18 camps agrupats en 4 grans blocs: dades generals, dades CI, riscos principals a destacar i dades d'intervenció.",
+   "e": "La informació escrita de la caràtula de la FOER té 18 camps en 4 blocs:\n• Dades generals: activitat, persona de contacte, adreça, superfície, ocupació.\n• Dades CI: tipus d'estructura, plantes soterrani i pis, veïnatge i sectorització.\n• Riscos principals a destacar.\n• Dades intervenció: instal·lacions, espai autoescala, cobertura rescat, pla d'autoprotecció.",
    "p": "32"
   },
   {
@@ -2271,7 +2271,7 @@
     "Riscos principals a destacar"
    ],
    "a": 0,
-   "e": "El bloc Dades intervenció inclou instal·lacions, espai autoescala, cobertura rescat i pla d'autoprotecció. Dades CI inclou estructura, plantes i veïnatge/sectorització.",
+   "e": "La informació escrita de la caràtula de la FOER té 18 camps en 4 blocs:\n• Dades generals: activitat, persona de contacte, adreça, superfície, ocupació.\n• Dades CI: tipus d'estructura, plantes soterrani i pis, veïnatge i sectorització.\n• Riscos principals a destacar.\n• Dades intervenció: instal·lacions, espai autoescala, cobertura rescat, pla d'autoprotecció. ✔",
    "p": "32"
   },
   {
@@ -2286,7 +2286,7 @@
     "Sense augment apreciable de temperatura i sense flama"
    ],
    "a": 1,
-   "e": "En la combustió simple hi ha un augment considerable de temperatura però la propagació és inferior a 1 m/s. Més d'1 m/s és deflagrant, més de 340 m/s detonant, i sense augment apreciable ni flama és la combustió lenta.",
+   "e": "Segons la velocitat de propagació, la combustió pot ser:\n• Lenta: sense augment local de temperatura apreciable, generalment sense flama.\n• Simple: augment considerable de temperatura, però propagació inferior a 1 m/s. ✔\n• Deflagrant: propagació superior a 1 m/s però inferior a la velocitat del so.\n• Detonant: propagació superior a la velocitat del so (340 m/s).",
    "p": "36"
   },
   {
@@ -2301,7 +2301,7 @@
     "A incendis d'olis i greixos en aparells de cuina"
    ],
    "a": 2,
-   "e": "La classe L, incorporada a la classificació ISO, correspon a bateries d'ió liti que no contenen liti metàl·lic; la UNE-EN 2 manté A, B, C, D i F i el liti metàl·lic és classe D.",
+   "e": "Amb el liti cal distingir dos casos:\n• Bateries d'ió liti sense liti metàl·lic: classe L (classificació ISO). ✔\n• Liti metàl·lic i magnesi: classe D.\nEls focs en tensió elèctrica no són cap classe específica, i els olis de cuina són classe F.",
    "p": "36-37"
   },
   {
@@ -2316,7 +2316,7 @@
     "Inhibició"
    ],
    "a": 3,
-   "e": "La inhibició interromp les reaccions en cadena mitjançant compostos químics. El refredament redueix la temperatura, la sufocació actua sobre el comburent i la dilució/dispersió sobre el combustible.",
+   "e": "Cada mecanisme d'extinció actua sobre un element del tetraedre del foc:\n• Refredament: actua sobre la calor (redueix la temperatura del combustible).\n• Sufocació: actua sobre el comburent (ex.: tapar una paella).\n• Dilució i dispersió (eliminació): actua sobre el combustible (el retira o n'interromp l'aportació).\n• Inhibició: actua sobre la reacció en cadena, amb compostos químics. ✔",
    "p": "37"
   },
   {
@@ -2436,7 +2436,7 @@
     "Dins dels quatre anys següents a la sol·licitud"
    ],
    "a": 2,
-   "e": "Les obres han de començar dins del termini d'eficàcia de la llicència o, si no n'hi ha, dins dels nou mesos següents al seu atorgament. Els quatre anys són el termini per acabar-les i posar-les en servei, comptat des de l'entrada en vigor del RD 164/2025.",
+   "e": "Règim transitori del RD 164/2025:\n• 6 mesos després de l'entrada en vigor: es podia optar per l'anterior reglament en les llicències sol·licitades.\n• 9 mesos des de l'atorgament de la llicència (si no fixa termini): per començar les obres. ✔\n• 4 anys des de l'entrada en vigor del RD 164/2025: per acabar i posar en servei les obres.",
    "p": "6"
   },
   {
@@ -2481,7 +2481,7 @@
     "La comissió redactora del Codi tècnic de l'edificació"
    ],
    "a": 2,
-   "e": "El DT-12 l'ha elaborat la Taula d'Interpretació de la Normativa de Seguretat Contra Incendis (TINSCI); la DGPEIS hi aporta, a més, la ITC SP113 per als vials sense sortida.",
+   "e": "Qui elabora cada document:\n• DT-12: la Taula d'Interpretació de la Normativa de Seguretat Contra Incendis (TINSCI). ✔\n• ITC (com la SP113 de vials sense sortida): l'Àrea de Prevenció i Inspecció d'Incendis de la DGPEIS.",
    "p": "8"
   },
   {
@@ -2511,7 +2511,7 @@
     "Un sistema de ruixadors automàtics dins del recinte de l'escala"
    ],
    "a": 3,
-   "e": "El sistema de protecció contra el fum de la via protegida consisteix en ventilació natural (1 m² per planta), ventilació forçada per conductes o pressió diferencial. Els ruixadors no s'hi esmenten.",
+   "e": "Les vies protegides es protegeixen del fum de tres maneres:\n• Ventilació natural amb finestres practicables (1 m² per planta).\n• Ventilació forçada amb conductes d'entrada i sortida.\n• Pressió diferencial respecte de la resta de l'edifici.\nEls ruixadors dins l'escala NO hi són.",
    "p": "10"
   },
   {
@@ -2526,7 +2526,7 @@
     "Integritat, aïllament i tancament automàtic (EI2-t-C5)"
    ],
    "a": 0,
-   "e": "Les parets no portants entre sectors només han de garantir integritat i aïllament tèrmic (EI-t). REI-t és per a forjats i parets portants, E-t per a portes d'ascensor i EI2-t-C5 per a portes de pas.",
+   "e": "Resistència al foc que s'exigeix a cada element:\n• Forjats i parets portants entre sectors: REI-t.\n• Parets no portants entre sectors: EI-t. ✔\n• Portes de pas entre sectors: EI2-t-C5 (amb tancament automàtic).\n• Portes d'ascensor entre sectors: només E-t.\n• Elements de sosteniment que no compartimenten (pilars, bigues, encavallades): R-t.",
    "p": "12"
   },
   {
@@ -2541,7 +2541,7 @@
     "El Reial decret 314/2006 (CTE)"
    ],
    "a": 1,
-   "e": "El Reglament (UE) 2024/3110, en vigor des del 7/01/2025, substitueix progressivament el Reglament (UE) 305/2011, i durant el període transitori poden coexistir obligacions d'ambdós.",
+   "e": "Reglaments europeus de productes de construcció:\n• Reglament (UE) 305/2011: l'anterior, que se substitueix progressivament. ✔\n• Reglament (UE) 2024/3110: el nou, en vigor des del 7/01/2025.\nEls reials decrets de les altres opcions són normativa estatal (RSCIEI, RIPCI, CTE).",
    "p": "13"
   },
   {
@@ -2556,7 +2556,7 @@
     "El RD 842/2013"
    ],
    "a": 3,
-   "e": "La classificació s'ha de justificar d'acord amb el RD 842/2013, de 31 d'octubre, mentre sigui aplicable, les normes europees de classificació i el règim transitori del Reglament (UE) 2024/3110.",
+   "e": "Cada reial decret que cita el manual:\n• RD 164/2025: RSCIEI vigent (substitueix el RD 2267/2004); en vigor des del 10/05/2025.\n• RD 513/2017: RIPCI (instal·lacions de protecció contra incendis).\n• RD 314/2006: Codi tècnic de l'edificació (CTE).\n• RD 842/2013: classificació de reacció i resistència al foc dels productes de construcció. ✔\n• RD 130/2017: Reglament d'explosius.",
    "p": "13"
   },
   {
@@ -2586,7 +2586,7 @@
     "Per desplaçament a pressió positiva amb ventiladors"
    ],
    "a": 3,
-   "e": "La ventilació forçada es produeix pel desplaçament a pressió positiva dels gasos a través dels airejadors, mitjançant conductes i ventiladors d'extracció i aportació. Les forces de flotació són pròpies de la ventilació natural.",
+   "e": "Els dos tipus de ventilació de fums es diferencien pel que els mou:\n• Ventilació natural: per forces de flotació (diferència de densitat i temperatura). Es compon de barreres de fums, obertures en coberta, obertures d'aportació a la part baixa i control lligat a la detecció.\n• Ventilació forçada: per desplaçament a pressió positiva amb conductes i ventiladors d'extracció i aportació. ✔",
    "p": "18"
   },
   {
@@ -2661,7 +2661,7 @@
     "Quan hi ha risc de gelades fortes"
    ],
    "a": 0,
-   "e": "En el sistema de canonada mullada la xarxa és permanentment plena d'aigua a pressió, i es fa servir si no hi ha risc de glaçada; amb risc de gelades s'usa la canonada seca.",
+   "e": "Tipus de sistemes de ruixadors automàtics (totes tres d'accionament automàtic):\n• Canonada mullada: xarxa plena d'aigua a pressió abans i després de la vàlvula; s'usa si no hi ha risc de glaçada. ✔\n• Canonada seca: després de la vàlvula la xarxa és buida d'aigua i plena d'aire a pressió; quan s'obre un ruixador s'omple d'aigua.\n• Acció prèvia: de canonada seca, però amb un sistema de detecció que actua abans que es disparin els ruixadors i omple la xarxa.\nSi els equips no toleren l'aigua, el sistema adequat és d'agents gasosos.",
    "p": "26"
   },
   {
@@ -2676,7 +2676,7 @@
     "Set"
    ],
    "a": 2,
-   "e": "El cicle de la FOER té sis fases: preparació de la visita, visita, elaboració i introducció de dades, validació, distribució i manteniment.",
+   "e": "El cicle de la FOER té sis fases:\n• Preparació de la visita.\n• Visita a l'establiment.\n• Elaboració i introducció de dades (al SIG).\n• Validació (per un responsable de la Regió d'Emergències).\n• Distribució (digital i paper).\n• Manteniment.",
    "p": "29-30"
   },
   {
@@ -2706,7 +2706,7 @@
     "Combustió lenta"
    ],
    "a": 3,
-   "e": "En la combustió lenta l'energia despresa es dissipa en el medi sense augment local de temperatura apreciable, generalment sense flama. En la simple hi ha augment considerable de temperatura, en la deflagrant la propagació supera 1 m/s i en la detonant supera la velocitat del so.",
+   "e": "Segons la velocitat de propagació, la combustió pot ser:\n• Lenta: sense augment local de temperatura apreciable, generalment sense flama. ✔\n• Simple: augment considerable de temperatura, però propagació inferior a 1 m/s.\n• Deflagrant: propagació superior a 1 m/s però inferior a la velocitat del so.\n• Detonant: propagació superior a la velocitat del so (340 m/s).",
    "p": "36"
   },
   {
@@ -2754,7 +2754,7 @@
     "Amb una pressió de treball de 30 bar."
    ],
    "a": 1,
-   "e": "El manual cita els extintors portàtils com a exemple de mesures de protecció activa, juntament amb la detecció automàtica, els polsadors, els ruixadors o els hidrants. Són mesures que precisen la interacció dels ocupants o dels equips intervinents, a diferència de la protecció passiva.",
+   "e": "Els extintors són protecció activa.\n• Protecció activa: detectar, donar l'alarma i extingir; necessita la interacció dels ocupants o dels equips. Ex.: detecció automàtica, polsadors, extintors, ruixadors, hidrants, control de temperatura i evacuació de fums. ✔\n• Protecció passiva: limitar la propagació, protegir l'estructura, facilitar l'evacuació i l'accés dels bombers; l'edifici la té per si mateix. Ex.: escales protegides, sectorització, protecció estructural, escales d'emergència exteriors, portes resistents al foc.\nEls altres distractors (personal autoritzat, 30 bar) no surten al manual.",
    "p": "4"
   },
   {
@@ -2808,7 +2808,7 @@
     "Detecten el foc, el controlen o extingeixen però no donen l’alarma"
    ],
    "a": 1,
-   "e": "Els ruixadors automàtics actuen per l'efecte de la temperatura sobre el fusible, de manera que combinen en el mateix sistema la detecció i l'extinció automàtica; a més, el pas de l'aigua per la vàlvula de control i alarma dona l'alarma. Per tant detecten, alarmen i controlen o extingeixen el foc.",
+   "e": "Un sistema de ruixadors fa tres coses:\n• Detecta: l'augment de temperatura trenca el fusible.\n• Dona l'alarma: el pas de l'aigua per la vàlvula de control i alarma.\n• Controla o extingeix el foc.\nEls distractors s'hi deixen alguna de les tres etapes.",
    "p": "26"
   },
   {
@@ -2826,7 +2826,7 @@
     "La seva estabilitat al foc"
    ],
    "a": 2,
-   "e": "La reacció al foc mesura la contribució d'un material al desenvolupament del foc mitjançant la seva pròpia combustió; per classificar-la s'avalua la inflamabilitat i la combustibilitat (A1 i A2 equivalen a no combustible; B a E, combustibles). No s'ha de confondre amb la resistència al foc, que és pròpia dels elements constructius (R, E, I).\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "La reacció al foc mesura la contribució del material al foc per la seva pròpia combustió, és a dir, la seva combustibilitat.\n• Combustibilitat: és el que mesura la reacció al foc (A1 i A2 equivalen a no combustible; de B a E, combustibles). ✔\n• Resistència al foc i estabilitat al foc: són propietats dels elements constructius (R, E, I), un concepte diferent.",
    "p": "11"
   },
   {
@@ -2844,7 +2844,7 @@
     "Té un tractament retardador de la flama que supera els 20 minuts d’exposició al foc"
    ],
    "a": 2,
-   "e": "REI vol dir capacitat portant (R, l'antiga estabilitat al foc), integritat (E: impedeix el pas de flames i gasos calents cap a la cara no exposada) i aïllament tèrmic (I: impedeix el pas de la calor), tot durant un temps determinat. No té res a veure amb tractaments ignifugants ni retardants.",
+   "e": "REI suma les tres propietats de resistència al foc durant un temps determinat:\n• R (capacitat portant): l'element manté la seva funció mecànica, és resistent un temps determinat (abans «estabilitat al foc»).\n• E (integritat): impedeix el pas de flames i gasos calents a la cara no exposada.\n• I (aïllament tèrmic): impedeix el pas de la calor.\nNo té res a veure amb tractaments ignifugants o retardants de la flama.",
    "p": "12"
   },
   {
@@ -2862,7 +2862,7 @@
     "Assegura l’estabilitat, l’estanquitat i la no emissió de gasos inflamables per la cara no exposada al foc"
    ],
    "a": 3,
-   "e": "RE combina la capacitat portant (R, estabilitat) i la integritat (E), que impedeix el pas de flames i gasos calents o l'aparició de flames a la cara no exposada. No inclou l'aïllament tèrmic (I), que és el que afegiria la classificació REI.",
+   "e": "RE (antic paraflames) suma dues propietats de resistència al foc, R i E, però no la I:\n• R (capacitat portant): l'element manté la seva funció mecànica, és resistent un temps determinat (abans «estabilitat al foc»).\n• E (integritat): impedeix el pas de flames i gasos calents a la cara no exposada.\n• I (aïllament tèrmic): impedeix el pas de la calor.\nPer tant, RE assegura l'estabilitat, l'estanquitat i la no emissió de gasos inflamables per la cara no exposada, sense aïllament tèrmic (això seria REI).",
    "p": "12"
   },
   {
@@ -2880,7 +2880,7 @@
     "R 30."
    ],
    "a": 3,
-   "e": "La capacitat portant (R) s'aplica als elements de sosteniment de l'edifici, com pilars, jàsseres, bigues i encavallades. Una encavallada no compartimenta, de manera que no li cal integritat (E) ni aïllament (I): és R 30.",
+   "e": "Resistència al foc que s'exigeix a cada element:\n• Forjats i parets portants entre sectors: REI-t.\n• Parets no portants entre sectors: EI-t.\n• Portes de pas entre sectors: EI2-t-C5 (amb tancament automàtic).\n• Portes d'ascensor entre sectors: només E-t.\n• Elements de sosteniment que no compartimenten (pilars, bigues, encavallades): R-t. ✔\nL'encavallada sosté la coberta però no separa sectors, per això només li cal R.",
    "p": "12"
   },
   {
@@ -2896,7 +2896,7 @@
     "Aparcament amb 3 plantes sota rasant"
    ],
    "a": 2,
-   "e": "Els establiments industrials necessiten columna seca amb una alçada d'evacuació de 15 m «o superior», de manera que amb 15 m exactes ja és exigible. En canvi, l'hospital l'ha de superar (més de 15 m), l'administratiu ha de superar els 24 m i l'aparcament ha de tenir més de 3 plantes sota rasant: tots tres casos es queden just al límit sense arribar-hi.",
+   "e": "Quan cal columna seca segons l'ús:\n• Ús hospitalari: alçada d'evacuació de més de 15 m.\n• Residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència: més de 24 m.\n• Establiments industrials: 15 m o més. ✔\n• Aparcaments: més de 3 plantes sota rasant o més de 4 sobre rasant.\nParany: «15 m o més» inclou els 15 m justos; en canvi, 15 m a l'hospital, 24 m a l'administratiu o 3 plantes sota rasant es queden al límit sense superar-lo.",
    "p": "22"
   },
   {
@@ -2912,7 +2912,7 @@
     "Hidrants per a l'omplerta de camions: més de 200 kPa per boca; hidrants propis d'impulsió directa: 500 kPa"
    ],
    "a": 0,
-   "e": "Els hidrants per omplir camions han de donar més de 100 kPa (1 bar) per boca, i els d'impulsió directa dels establiments industrials, 500 kPa (uns 5 bar) mentre descarreguen el cabal mínim. Els 8-12 bar són la pressió a la qual el manual avisa que es pot malmetre la bomba, no un requisit.",
+   "e": "Les pressions dels dos tipus d'hidrant no s'han de creuar:\n• Hidrants per a l'omplerta de camions: 1.000 l/min a dos hidrants alhora durant 2 h; més de 100 kPa per boca; a menys de 100 m de qualsevol punt de façana accessible; reserva pròpia mínima de 240 m³.\n• Hidrants propis d'impulsió directa (industrials): 1.500-3.000 l/min durant 60-90 min; 500 kPa; cobreixen un radi de 40 m; a 5-15 m de la façana.\nEls 8-12 bar són la pressió a què el manual avisa que es pot malmetre la bomba del vehicle, no un requisit.",
    "p": "20-21"
   },
   {
@@ -2928,7 +2928,7 @@
     "Combustible amb contribució molt limitada al foc, emissió de fum elevada i sense caiguda de gotes en 600 s"
    ],
    "a": 2,
-   "e": "La C és combustible amb contribució limitada (la B és molt limitada i la D mitjana); s3 vol dir velocitat i quantitat d'emissió de fum elevades (s1 és baixa), i d2 vol dir no classificat (ni d0 ni d1). Els 10 s corresponen a d1 i els 600 s a d0.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "C-s3,d2 es llegeix per parts:\n• C: combustible amb contribució limitada (B és molt limitada i D mitjana).\n• s3: emissió de fum elevada (s1 és baixa).\n• d2: caiguda de gotes no classificada (d0 = cap en 600 s; d1 = cap durant més de 10 s).",
    "p": "11"
   },
   {
@@ -2944,7 +2944,7 @@
     "Forjats entre sectors d'incendi: EI-t"
    ],
    "a": 3,
-   "e": "Els forjats i les parets portants entre sectors han de garantir capacitat portant, integritat i aïllament (REI-t), no només EI-t. La resta d'associacions són correctes: EI-t per a parets no portants, EI2-t-C5 per a portes de pas i E-t per a portes d'ascensor.",
+   "e": "Associacions entre element i resistència al foc exigida:\n• Parets no portants entre sectors: EI-t. Correcta.\n• Portes de pas entre sectors: EI2-t-C5. Correcta.\n• Portes d'ascensor entre sectors: E-t. Correcta.\n• Forjats entre sectors: EI-t. INCORRECTA: un forjat és portant i ha de ser REI-t. ✔",
    "p": "12"
   },
   {
@@ -2960,7 +2960,7 @@
     "S'ordena l'arrencada de la bomba jockey, baixa la pressió per sota de la mínima de manteniment i el sistema rep una demanda superior a la capacitat de la principal"
    ],
    "a": 1,
-   "e": "L'ordre és: 1) demanda superior a la capacitat de la bomba jockey, 2) baixada de pressió per sota de la mínima de manteniment, 3) arrencada de la bomba principal (i, si escau, de la segona). L'aturada de la principal és sempre manual. Els distractors canvien l'ordre dels mateixos passos.",
+   "e": "La posada en marxa del bombeig segueix aquest ordre:\n• Pas 1: el sistema rep una demanda superior a la capacitat de la jockey.\n• Pas 2: la pressió baixa per sota de la mínima de manteniment.\n• Pas 3: s'ordena l'arrencada de la bomba principal (i, si escau, la segona).\nL'aturada de la principal és sempre manual. Els distractors tenen els mateixos passos en un altre ordre.",
    "p": "24"
   },
   {
@@ -2976,7 +2976,7 @@
     "Als establiments industrials del RSCIEI, les sortides són a les plantes parells fins a la vuitena"
    ],
    "a": 3,
-   "e": "En els establiments industrials subjectes al RSCIEI vigent, les columnes seques han de tenir boques de sortida a totes les plantes. La regla de les plantes parells fins a la vuitena és la del RIPCI per a les columnes ascendents en general, i aquí s'aplica a un àmbit que no li correspon.",
+   "e": "Sobre la columna seca:\n• Vàlvula de seccionament cada 4 plantes: correcta.\n• Columnes descendents amb sortida a totes les plantes: correcta.\n• Prova d'estanqueïtat i resistència de 2 hores abans de posar-la en servei: correcta.\n• Industrials del RSCIEI amb sortides a plantes parells fins a la vuitena: INCORRECTA, als industrials les sortides són a totes les plantes. ✔\nLa regla de les plantes parells fins a la vuitena és la del RIPCI per a les columnes ascendents en general.",
    "p": "22"
   },
   {
@@ -2992,7 +2992,7 @@
     "Un càmping amb dificultats d'intervenció situat a 400 m de terreny forestal"
    ],
    "a": 0,
-   "e": "Els túnels de carretera i ferroviaris s'inclouen a partir de 400 m de longitud, i 300 m no hi arriba. La resta compleixen els criteris: residencial públic amb més de 20 places, EGA 50 (alçada d'evacuació igual o superior a 50 m) i càmpings a menys de 500 m de terreny forestal amb dificultats d'intervenció.",
+   "e": "Alguns criteris del Catàleg d'elements de risc (CER):\n• Edificis amb alçada d'evacuació igual o superior a 50 m (EGA 50).\n• Residencial públic: més de 20 places.\n• Túnels de carretera i ferroviaris: a partir de 400 m.\n• Càmpings: a menys de 500 m de terreny forestal i/o en zona inundable, amb dificultats d'intervenció.\n• Ús docent: sense cap condició afegida.\n• Estacions sota rasant, aparcaments i activitats recreatives: només si tenen dificultats d'intervenció.\nEl túnel de 300 m NO hi entra (cal arribar a 400 m). Les altres opcions compleixen els criteris (25 places > 20; 50 m = EGA 50; càmping a 400 m < 500 m).",
    "p": "28-29"
   },
   {
@@ -3008,7 +3008,7 @@
     "El manteniment"
    ],
    "a": 1,
-   "e": "Les sis fases són: preparació de la visita, visita, elaboració i introducció de dades al SIG, validació, distribució i manteniment. La validació la fa un responsable de la Regió d'Emergències precisament abans que la fitxa es distribueixi.",
+   "e": "El cicle de la FOER té sis fases, en aquest ordre:\n• Preparació de la visita.\n• Visita a l'establiment.\n• Elaboració i introducció de dades (al SIG).\n• Validació (per un responsable de la Regió d'Emergències). ✔\n• Distribució (digital i paper).\n• Manteniment.",
    "p": "30"
   },
   {
@@ -3024,7 +3024,7 @@
     "Superfície"
    ],
    "a": 3,
-   "e": "El bloc Dades CI inclou el tipus d'estructura, el nombre de plantes soterrani i pis i el veïnatge i la sectorització. La superfície, encara que sembli una dada constructiva, és del bloc Dades generals, juntament amb l'activitat, la persona de contacte, l'adreça i l'ocupació.",
+   "e": "La informació escrita de la caràtula de la FOER té 18 camps en 4 blocs:\n• Dades generals: activitat, persona de contacte, adreça, superfície, ocupació.\n• Dades CI: tipus d'estructura, plantes soterrani i pis, veïnatge i sectorització.\n• Riscos principals a destacar.\n• Dades intervenció: instal·lacions, espai autoescala, cobertura rescat, pla d'autoprotecció.\nLa superfície és de Dades generals, no de Dades CI, encara que sembli una dada constructiva.",
    "p": "32"
   },
   {
@@ -3040,7 +3040,7 @@
     "Incendi en què intervé liti metàl·lic: classe L"
    ],
    "a": 3,
-   "e": "Els incendis en què intervé liti metàl·lic es continuen classificant com a classe D. La classe L, incorporada a la ISO, correspon a les bateries d'ió liti que no contenen liti metàl·lic, i no figura a la UNE-EN 2.",
+   "e": "Associacions entre combustible i classe de foc:\n• Acetilè: classe C. Correcta.\n• Olis i greixos de cuina: classe F. Correcta.\n• Magnesi en llimadures fines: classe D. Correcta.\n• Liti metàl·lic: classe L. INCORRECTA: el liti metàl·lic és classe D; la L és per a bateries d'ió liti sense liti metàl·lic. ✔",
    "p": "36-37"
   },
   {
@@ -3056,7 +3056,7 @@
     "Reglament d'explosius: RD 164/2025"
    ],
    "a": 1,
-   "e": "El RIPCI s'aprova pel RD 513/2017. El RSCIEI vigent és el RD 164/2025, que substitueix el RD 2267/2004; el CTE és el RD 314/2006; el RD 842/2013 regula la classificació de reacció i resistència al foc, i el Reglament d'explosius és el RD 130/2017.",
+   "e": "Cada reial decret que cita el manual:\n• RD 164/2025: RSCIEI vigent (substitueix el RD 2267/2004); en vigor des del 10/05/2025.\n• RD 513/2017: RIPCI (instal·lacions de protecció contra incendis). ✔\n• RD 314/2006: Codi tècnic de l'edificació (CTE).\n• RD 842/2013: classificació de reacció i resistència al foc dels productes de construcció.\n• RD 130/2017: Reglament d'explosius.\nEls distractors creuen els reglaments i els decrets.",
    "p": "2, 6, 13, 28"
   },
   {
@@ -3072,7 +3072,7 @@
     "Els equips de control"
    ],
    "a": 2,
-   "e": "Els elements bàsics d'un sistema d'extinció automàtica són l'emmagatzematge de l'agent, el dispositiu d'activació, les línies de distribució, els difusors o broquets de descàrrega i els equips de control. La bomba jockey forma part del sistema d'abastament d'aigua contra incendis (manté la pressió de la instal·lació), no dels elements bàsics del sistema d'extinció automàtica.",
+   "e": "Elements bàsics d'un sistema d'extinció automàtica:\n• Emmagatzematge de l'agent.\n• Dispositiu d'activació.\n• Línies de distribució.\n• Difusors o broquets de descàrrega.\n• Equips de control.\nLa bomba jockey NO hi és: pertany al sistema d'abastament d'aigua i manté la pressió de la instal·lació.",
    "p": "22, 25-26"
   },
   {
@@ -3088,7 +3088,7 @@
     "Quan estan situades a menys de 500 m de terreny forestal"
    ],
    "a": 2,
-   "e": "Dins els establiments amb condicions especials d'evacuació, les escoles bressol s'inclouen al CER si presenten dificultats d'intervenció especials o estan situades en un emplaçament de risc. Les 20 places són el llindar dels establiments residencials públics i els 500 m de terreny forestal, el dels càmpings.",
+   "e": "Les escoles bressol entren al CER si tenen dificultats d'intervenció especials o són en un emplaçament de risc. No confonguis amb altres llindars:\n• Escoles bressol: dificultats d'intervenció especials o emplaçament de risc. ✔\n• Més de 20 places: és el llindar del residencial públic.\n• Menys de 500 m de terreny forestal: és el criteri dels càmpings.",
    "p": "28"
   },
   {
@@ -3104,7 +3104,7 @@
     "L'annex III"
    ],
    "a": 0,
-   "e": "Les condicions d'accessibilitat des de l'exterior les regulen la secció SI 5 del DB SI del CTE i, per als establiments industrials, la secció 4 de l'annex II del RSCIEI. La trampa és confondre el número de la secció del CTE (5) amb el del RSCIEI (4).",
+   "e": "Cada norma regula l'accessibilitat des de l'exterior en una secció diferent:\n• RSCIEI (establiments industrials): secció 4 de l'annex II. ✔\n• CTE DB SI (edificis): secció SI 5.\nParany: no confonguis el número del CTE (5) amb el del RSCIEI (4).",
    "p": "7"
   },
   {
@@ -3120,7 +3120,7 @@
     "Els establiments d'ús docent"
    ],
    "a": 3,
-   "e": "El manual inclou al CER els establiments d'ús docent sense cap condició addicional. En canvi, les estacions de ferrocarril i metro (a més de ser sota rasant), els aparcaments i les activitats recreatives només hi entren si presenten dificultats d'intervenció.",
+   "e": "Alguns criteris del Catàleg d'elements de risc (CER):\n• Edificis amb alçada d'evacuació igual o superior a 50 m (EGA 50).\n• Residencial públic: més de 20 places.\n• Túnels de carretera i ferroviaris: a partir de 400 m.\n• Càmpings: a menys de 500 m de terreny forestal i/o en zona inundable, amb dificultats d'intervenció.\n• Ús docent: sense cap condició afegida. ✔\n• Estacions sota rasant, aparcaments i activitats recreatives: només si tenen dificultats d'intervenció.",
    "p": "29"
   },
   {
@@ -3136,7 +3136,7 @@
     "Del tipus d'agent extintor, del muntatge i del sistema de detecció associat"
    ],
    "a": 0,
-   "e": "El manual diferencia els ruixadors pel tipus de fusible (ampolla o termofusible), pel muntatge (paret, sostre muntant o sostre penjant) i pel cabal i la pressió de funcionament. El tipus de canonada (mullada, seca o d'acció prèvia) classifica els sistemes de ruixadors, no els ruixadors en si.",
+   "e": "El manual diferencia els ruixadors per tres criteris:\n• Tipus de fusible: ampolla o termofusible.\n• Muntatge: paret, sostre muntant o sostre penjant.\n• Cabal i pressió de funcionament.\nLa canonada (mullada, seca o d'acció prèvia) classifica els sistemes, no els ruixadors.",
    "p": "26"
   },
   {
@@ -3168,7 +3168,7 @@
     "Un sistema de control de les obertures lligat a la detecció automàtica"
    ],
    "a": 0,
-   "e": "La ventilació natural funciona per forces de flotació i es compon de barreres de fums, obertures en coberta, obertures d'aportació a la part baixa i un control de les obertures lligat a la detecció. Els ventiladors i els conductes són propis de la ventilació forçada.",
+   "e": "La ventilació natural funciona per flotació, sense ventiladors. Es compon de:\n• Barreres de fums (dipòsits de fums en alçada).\n• Obertures en la coberta.\n• Obertures d'aportació d'aire a la part baixa.\n• Control de les obertures lligat a la detecció automàtica.\nEls ventiladors d'extracció i els conductes NO en formen part: són de la ventilació forçada.",
    "p": "18"
   },
   {
@@ -3185,7 +3185,7 @@
     "Preparació de la visita; visita a l'establiment; elaboració i introducció de dades; distribució; manteniment."
    ],
    "a": 0,
-   "e": "Apartat 5.2.1 (Cicle de la FOER). El procés s'estructura en sis fases:\n· 1. Preparació de la visita\n· 2. Visita a l'establiment\n· 3. Elaboració i introducció de dades (al SIG)\n· 4. Validació (per un responsable de la Regió d'Emergències)\n· 5. Distribució (suport digital i paper)\n· 6. Manteniment\nLa validació no pot anar abans d'elaborar i introduir les dades, ja que consisteix a verificar el contingut de la fitxa abans de distribuir-la; l'«homologació» no és cap fase (el terme correcte és validació); i la llista de cinc fases s'ha deixat la validació.",
+   "e": "Segons l'apartat 5.2.1, el cicle de la FOER té sis fases, en aquest ordre:\n• Preparació de la visita.\n• Visita a l'establiment.\n• Elaboració i introducció de dades (al SIG).\n• Validació (per un responsable de la Regió d'Emergències).\n• Distribució (digital i paper).\n• Manteniment.\nQuè falla als distractors:\n• Validació abans d'introduir dades: impossible, es valida la fitxa ja feta.\n• «Homologació»: no és cap fase; el terme és validació.\n• La llista de cinc s'ha deixat la validació.",
    "p": "29-30"
   },
   {
@@ -3202,7 +3202,7 @@
     "Dades generals; riscos principals a destacar; dades intervenció."
    ],
    "a": 0,
-   "e": "Apartat 5.2.2 (Parts de la FOER), c) Informació escrita: 18 camps agrupats en 4 blocs:\n· Dades generals (tipus d'activitat, persona de contacte, adreça, superfície, ocupació)\n· Dades CI (tipus d'estructura, plantes soterrani i pis, veïnatge i sectorització)\n· Riscos principals a destacar\n· Dades intervenció (instal·lacions, espai autoescala, cobertura rescat, pla d'autoprotecció)\nLes plantes i les seccions són informació gràfica de la FOER (no informació escrita de la caràtula), i la ruta d'aproximació és un element del plànol d'aproximació, no blocs de la informació escrita; i la llista de tres s'ha deixat les dades CI.",
+   "e": "Segons l'apartat 5.2.2, els 18 camps de la informació escrita s'agrupen en 4 blocs:\n• Dades generals: activitat, persona de contacte, adreça, superfície, ocupació.\n• Dades CI: tipus d'estructura, plantes soterrani i pis, veïnatge i sectorització.\n• Riscos principals a destacar.\n• Dades intervenció: instal·lacions, espai autoescala, cobertura rescat, pla d'autoprotecció.\nQuè falla als distractors:\n• Plantes i seccions: són informació gràfica, no escrita.\n• Ruta d'aproximació: també és informació gràfica.\n• La llista de tres s'ha deixat les Dades CI.",
    "p": "32"
   },
   {
@@ -3219,7 +3219,7 @@
     "Combustible, comburent, reacció en cadena i inhibició."
    ],
    "a": 1,
-   "e": "Apartat 7 (Glossari), «El tetraedre del foc». Els quatre elements són:\n· El combustible\n· El comburent (normalment l'oxigen)\n· L'energia d'activació\n· La reacció en cadena\nEl manual adverteix que l'energia d'activació no s'ha de confondre amb la temperatura generada per la combustió, que no és cap element del tetraedre; la inhibició és un mecanisme d'extinció (actua sobre la reacció en cadena), no un element del foc; i la llista de tres correspon al triangle del foc, sense la reacció en cadena.",
+   "e": "Segons el glossari, el tetraedre del foc té quatre elements:\n• Combustible.\n• Comburent (normalment l'oxigen).\n• Energia d'activació.\n• Reacció en cadena.\nQuè falla als distractors:\n• Temperatura de combustió: no s'ha de confondre amb l'energia d'activació; no és cap element.\n• Inhibició: és un mecanisme d'extinció, no un element del foc.\n• La llista de tres és el triangle del foc, sense la reacció en cadena.",
    "p": "35"
   },
   {
@@ -3236,7 +3236,7 @@
     "Combustió lenta, combustió simple, combustió latent, combustió deflagrant i combustió detonant."
    ],
    "a": 0,
-   "e": "Apartat 7 (Glossari), «Classes de foc», segons la velocitat i el mecanisme de propagació:\n· Combustió lenta: sense augment local de temperatura apreciable, generalment sense flama\n· Combustió simple: augment considerable de temperatura, propagació inferior a 1 m/s\n· Combustió deflagrant: propagació superior a 1 m/s\n· Combustió detonant: propagació superior a la velocitat del so (340 m/s)\nEl terme del manual és «detonant», no «explosiva»; la «combustió latent» no és cap classe d'aquesta classificació; i la llista de tres s'ha deixat la combustió simple.",
+   "e": "Segons el glossari, les combustions es classifiquen en quatre tipus:\n• Lenta: sense augment local de temperatura apreciable, generalment sense flama.\n• Simple: augment considerable de temperatura, però propagació inferior a 1 m/s.\n• Deflagrant: propagació superior a 1 m/s però inferior a la velocitat del so.\n• Detonant: propagació superior a la velocitat del so (340 m/s).\nQuè falla als distractors:\n• «Explosiva»: el terme del manual és «detonant».\n• «Latent»: no és cap classe d'aquesta classificació.\n• La llista de tres s'ha deixat la combustió simple.",
    "p": "36"
   },
   {
@@ -3253,7 +3253,7 @@
     "Refredament, sufocació, dilució i dispersió, inhibició i compartimentació."
    ],
    "a": 0,
-   "e": "Apartat 7 (Glossari), «Mecanismes bàsics d'extinció i agents extintors»:\n· Refredament: reduir la temperatura del combustible\n· Sufocació: eliminar el comburent o impedir-ne el contacte\n· Dilució i dispersió: eliminar, retirar, separar o interrompre l'aportació de combustible\n· Inhibició: interrompre les reaccions químiques en cadena\nLa ventilació no és cap mecanisme d'extinció (substitueix la inhibició); la compartimentació és un mètode de protecció passiva, no un mecanisme d'extinció; i la llista de tres s'ha deixat la dilució i dispersió.",
+   "e": "Segons el glossari, els mecanismes bàsics d'extinció són quatre:\n• Refredament: actua sobre la calor (redueix la temperatura del combustible).\n• Sufocació: actua sobre el comburent (ex.: tapar una paella).\n• Dilució i dispersió (eliminació): actua sobre el combustible (el retira o n'interromp l'aportació).\n• Inhibició: actua sobre la reacció en cadena, amb compostos químics.\nQuè falla als distractors:\n• Ventilació: no és cap mecanisme d'extinció.\n• Compartimentació: és protecció passiva, no extinció.\n• La llista de tres s'ha deixat la dilució i dispersió.",
    "p": "37"
   },
   {
@@ -3270,7 +3270,7 @@
     "Barreres de fums; obertures en la coberta; obertures d'aportació d'aire en la part baixa; sistema de pressió diferencial a les escales."
    ],
    "a": 0,
-   "e": "Apartat 4.1.2 (Sistema de ventilació natural). Segons el disseny, el sistema es compon de:\n· Barreres de fums, per aconseguir dipòsits de fums en alçada\n· Obertures en la coberta en nombre i disposició suficient\n· Obertures d'aportació en la part baixa per a l'entrada d'aire\n· Sistema de control de les obertures lligat a la detecció automàtica d'incendis\nEls ventiladors d'extracció i aportació són propis de la ventilació forçada (apartat 4.1.3); el sistema de pressió diferencial és una de les proteccions contra el fum de les vies protegides (apartat 2.2); i la llista de tres s'ha deixat les obertures d'aportació en la part baixa.",
+   "e": "Segons l'apartat 4.1.2, la ventilació natural de fums es compon de quatre elements:\n• Barreres de fums (dipòsits de fums en alçada).\n• Obertures en la coberta.\n• Obertures d'aportació d'aire a la part baixa.\n• Control de les obertures lligat a la detecció automàtica.\nQuè falla als distractors:\n• Ventiladors d'extracció i aportació: són de la ventilació forçada.\n• Pressió diferencial a les escales: és una protecció contra el fum de les vies protegides.\n• La llista de tres s'ha deixat les obertures d'aportació a la part baixa.",
    "p": "18"
   },
   {
@@ -3287,7 +3287,7 @@
     "Sistemes fixos d'aigua, sistemes fixos d'escuma física i sistemes fixos de pols."
    ],
    "a": 2,
-   "e": "Apartat 4.2.6 (Sistemes d'extinció automàtica). Segons l'element extintor:\n· Sistemes fixos d'aigua (ruixadors, aigua polvoritzada, nebulitzada i aigua-escuma)\n· Sistemes fixos d'agents gasosos (CO2, agents inerts i agents nets)\n· Sistemes fixos de pols (pols polivalent)\nLa columna seca i les boques d'incendi equipades són instal·lacions de protecció contra incendis d'ús manual (la columna seca, per als bombers), no sistemes d'extinció automàtica; i l'aigua-escuma s'inclou dins dels sistemes fixos d'aigua, de manera que l'escuma no constitueix un grup propi i no pot substituir els agents gasosos.",
+   "e": "Segons l'apartat 4.2.6, els sistemes d'extinció automàtica es distingeixen per l'agent:\n• Sistemes fixos d'aigua: ruixadors, aigua polvoritzada, nebulitzada i aigua-escuma.\n• Sistemes fixos d'agents gasosos: CO2, agents inerts i agents nets.\n• Sistemes fixos de pols: pols polivalent.\nQuè falla als distractors:\n• Columna seca i BIE: són instal·lacions d'ús manual, no extinció automàtica.\n• Escuma física com a grup propi: l'aigua-escuma ja és dins dels sistemes d'aigua.",
    "p": "25"
   }
  ]

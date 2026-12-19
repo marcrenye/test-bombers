@@ -36,7 +36,7 @@
     "Ha saltat el PIA ja que han caigut llamps a certa distància."
    ],
    "a": 1,
-   "e": "Un allargador mullat provoca una fuita de corrent a terra, que és el que detecta el diferencial. El PIA actua davant sobrecàrregues i curtcircuits.",
+   "e": "Cada protecció del quadre actua davant d'una fallada diferent:\n• Diferencial: detecta fuites de corrent a terra, com la d'un allargador que es mulla. ✔\n• PIA: protegeix cada circuit contra sobrecàrregues i curtcircuits, no contra fuites.\n• ICP: limitava la potència contractada (avui ho fa el comptador intel·ligent).\n• Els pics de tensió per llamps els deriven a terra els protectors de sobretensions, no el PIA.",
    "p": "23"
   },
   {
@@ -72,7 +72,7 @@
     "Reduir la tensió que arriba de la xarxa de transport."
    ],
    "a": 1,
-   "e": "La xarxa de baixa tensió comença als CT, on es redueix la tensió de la línia d'alta (mitja) als 400 V trifàsics d'ús final.",
+   "e": "Cada infraestructura fa un canvi de tensió diferent:\n• Centre de transformació (CT): redueix la tensió que arriba d'una línia d'alta (mitja) tensió als 400 V trifàsics d'ús final. ✔\n• Transformadors de sortida de les centrals: eleven la tensió per al transport.\n• Subestacions de transformació: adapten la tensió entre línies de transport i de distribució (elevadores o reductores).",
    "p": "15"
   },
   {
@@ -90,7 +90,7 @@
     "Contra sobreintensitats i fuites de corrent"
    ],
    "a": 1,
-   "e": "El magnetotèrmic protegeix contra sobrecàrregues (part tèrmica) i curtcircuits (part magnètica). Les fuites a terra les detecta el diferencial.",
+   "e": "Cada dispositiu protegeix d'una cosa:\n• Magnetotèrmic: sobrecàrregues (part tèrmica) i curtcircuits o sobreintensitats (part magnètica). ✔\n• Diferencial: fuites de corrent a terra.\nLes opcions que inclouen les fuites barregen el magnetotèrmic amb el diferencial.",
    "p": "21-22"
   },
   {
@@ -108,7 +108,7 @@
     "Protegeix la instal·lació d'enllaç de les sobretensions."
    ],
    "a": 2,
-   "e": "El quadre general de comandament i protecció permet tallar i protegir el conjunt de la instal·lació i els diferents circuits interiors. La mesura la fa el comptador.",
+   "e": "Segons el manual:\n• Quadre general de comandament i protecció: permet tallar i protegir el conjunt de la instal·lació i els diferents circuits interiors. ✔\n• La mesura del consum la fa el comptador, no el quadre.\n• No protegeix la instal·lació d'enllaç: és a l'inici de la instal·lació interior, on acaba la derivació individual.\n• És un element imprescindible de la instal·lació interior.",
    "p": "19-20"
   },
   {
@@ -126,7 +126,7 @@
     "Dependrà en funció del grau d'electrificació de l'habitatge"
    ],
    "a": 2,
-   "e": "El diferencial de 30 mA (0,03 A) és obligatori als habitatges; els de 300 mA són per a indústries i enllumenat públic.",
+   "e": "Sensibilitats de diferencial segons el manual:\n• 30 mA (0,03 A): obligatori a habitatges, protecció per a persones. ✔\n• 100 o 300 mA: indústries i enllumenat públic.\n• 10 mA: ambients especialment humits o de risc alt.\n• 30 A no és una sensibilitat de diferencial (és 1.000 vegades més).",
    "p": "23"
   },
   {
@@ -144,7 +144,7 @@
     "Línia general d’alimentació."
    ],
    "a": 1,
-   "e": "L'escomesa és el tram final de la xarxa de distribució, que arriba a la CGP; les instal·lacions d'enllaç comencen a la CGP (CGP, LGA, centralització de comptadors, derivació individual).",
+   "e": "Les instal·lacions d'enllaç comencen a la CGP:\n• Connexió de servei (escomesa): tram final de la xarxa de distribució que arriba a la CGP; no és instal·lació d'enllaç. ✔\n• Caixa general de protecció (CGP): inici de la instal·lació d'enllaç.\n• Línia general d'alimentació (LGA): instal·lació d'enllaç.\n• Derivació individual: instal·lació d'enllaç.",
    "p": "17-18"
   },
   {
@@ -162,7 +162,7 @@
     "Quan convingui identificar tres fases diferents, s’usarà el color gris."
    ],
    "a": 1,
-   "e": "El conductor de protecció (PE) és el cable groc i verd, no el vermell.",
+   "e": "Colors dels conductors:\n• Conductor de protecció (PE): groc i verd, no vermell. ✔ És l'afirmació incorrecta.\n• Les altres tres (marró i gris per a fases, blau per al neutre) són correctes segons el REBT; el manual només esmenta el groc i verd.",
    "p": "20"
   },
   {
@@ -180,7 +180,7 @@
     "Contra sobrecàrregues en el circuit."
    ],
    "a": 1,
-   "e": "El diferencial detecta fuites de corrent a terra (contactes indirectes i també directes cap a terra). Curtcircuits i sobrecàrregues són funció dels magnetotèrmics; limitar la potència, de l'ICP.",
+   "e": "Dispositius del quadre i la seva funció:\n• Diferencial: desconnecta quan detecta una fuita de corrent a terra (contactes indirectes i directes cap a terra). ✔\n• Magnetotèrmics (IGA, PIA): curtcircuits i sobrecàrregues.\n• ICP o comptador intel·ligent: limita la potència contractada.",
    "p": "20 i 23-24"
   },
   {
@@ -198,7 +198,7 @@
     "Cada comptador incorpora internament el fusible de seguretat."
    ],
    "a": 1,
-   "e": "Les derivacions individuals s'inicien a l'embarrat general a través dels fusibles de seguretat, i després hi ha l'equip de mesura.",
+   "e": "Ordre dels elements de la centralització de comptadors:\n• Embarrat general: d'aquí surt cada derivació individual, a través dels seus fusibles de seguretat. ✔\n• Després dels fusibles hi ha l'equip de mesura (comptador) i els conductors.\nPer tant, els fusibles són a l'embarrat, abans de cada comptador, i no dins del comptador ni després.",
    "p": "18"
   },
   {
@@ -216,7 +216,7 @@
     "Cap dispositiu de protecció obrirà el circuit."
    ],
    "a": 3,
-   "e": "El diferencial compara el corrent que entra i el que surt: si passa de fase a neutre a través del cos, aïllats de terra, no hi ha fuita i no dispara. El corrent pel cos tampoc és una sobrecàrrega per al PIA o l'IGA.",
+   "e": "El diferencial compara el corrent que entra i el que surt:\n• Cap dispositiu obrirà el circuit: aïllats de terra, el corrent va de fase a neutre a través del cos i no hi ha fuita. ✔\n• Diferencial: no dispara, perquè no hi ha diferència entre entrada i sortida.\n• IGA i PIA: el corrent que passa pel cos no és cap sobrecàrrega ni curtcircuit per a ells.",
    "p": "23"
   },
   {
@@ -234,7 +234,7 @@
     "Verificar la qualitat de la intensitat elèctrica que arriba al domicili."
    ],
    "a": 2,
-   "e": "La funció de l'antic ICP (limitar la potència contractada) avui la fa el comptador intel·ligent.",
+   "e": "Segons el manual, la funció de l'antic ICP (limitar la potència contractada) avui la fa el comptador intel·ligent.\n• Tallar el subministrament si se supera la potència contractada: correcta. ✔\n• Avisar els bombers: no és una funció del comptador.\n• La comunicació amb la companyia o la qualitat del corrent no són la seva mesura de seguretat principal.",
    "p": "20 i 22"
   },
   {
@@ -252,7 +252,7 @@
     "Reduir el corrent de 380 volts a 230 volts"
    ],
    "a": 2,
-   "e": "En cas de fallada d'aïllament, el corrent de defecte es desvia cap a terra i evita que les carcasses quedin electrificades; és imprescindible perquè funcioni el diferencial (no l'IGA).",
+   "e": "El conductor de terra (groc i verd) connecta les carcasses metàl·liques a la presa de terra:\n• Desvia el corrent de defecte a terra i evita que les carcasses quedin electrificades. ✔\n• És imprescindible perquè funcionin els diferencials (no l'IGA).\n• No estabilitza el corrent.\n• No redueix la tensió: això ho fan els transformadors.",
    "p": "20"
   },
   {
@@ -270,7 +270,7 @@
     "L'interruptor protector de sobretensions"
    ],
    "a": 1,
-   "e": "Els diferencials són la protecció més important per a la seguretat de les persones, ja que detecten fuites de corrent a terra.",
+   "e": "Dispositius del quadre:\n• Diferencial: la protecció més important per a les persones; detecta fuites a terra. ✔\n• IGA (magnetotèrmic general): protegeix la instal·lació de sobrecàrregues i curtcircuits.\n• Protector de sobretensions: protegeix la instal·lació i els aparells de pics de tensió.",
    "p": "23"
   },
   {
@@ -288,7 +288,7 @@
     "Comptador analògic o digital, interruptor general automàtic de tall omnipolar (IGA), interruptor de control de potència (ICP), interruptor diferencial (ID), petits interruptors automàtics (PIA)"
    ],
    "a": 1,
-   "e": "Al quadre hi trobem l'ICP (quan n'hi hagi), l'IGA, els protectors de sobretensions, els diferencials i els PIA. El comptador no forma part del quadre i l'opció sense IGA està incompleta.",
+   "e": "Al quadre general de comandament i protecció hi trobem:\n• ICP (quan n'hi hagi).\n• IGA.\n• Protectors de sobretensions.\n• Diferencials (ID).\n• PIA.\nL'opció correcta és la que inclou IGA, ICP, ID i PIA. ✔ El comptador no forma part del quadre i els fusibles són a la CGP i a la centralització.",
    "p": "20"
   },
   {
@@ -324,7 +324,7 @@
     "Quan es tall un cable amb unes estisores i el ferro toca els dos fils de coure"
    ],
    "a": 0,
-   "e": "Si el corrent que entra no és igual al que surt, part del corrent fuig per un altre camí (terra) i el diferencial desconnecta. Un curtcircuit entre pols és cosa del magnetotèrmic.",
+   "e": "El diferencial compara el corrent que entra i el que surt:\n• Desconnecta quan detecta una derivació (fuita) de corrent. ✔\n• Dos pols que es toquen (també amb unes tisores): és un curtcircuit, que fa saltar el magnetotèrmic.\n• Superar la potència contractada: és cosa de l'ICP o del comptador intel·ligent.",
    "p": "23"
   },
   {
@@ -342,7 +342,7 @@
     "Tenen quatre conductors per fase"
    ],
    "a": 2,
-   "e": "El transport i la distribució en mitja tensió es fan en trifàsica sense neutre: 3 cables (o 6 si hi ha dos circuits). Les de BT porten 4 (3 fases + neutre).",
+   "e": "Nombre de cables segons la xarxa:\n• Mitja tensió: 3 conductors (un per fase), en trifàsica sense neutre; 6 si hi ha dos circuits. ✔\n• Baixa tensió: 4 cables (3 fases + neutre), o 2 si ja és monofàsica.\n• Els cables de protecció de la part alta de les torres són de les línies de transport, no fases.",
    "p": "13"
   },
   {
@@ -360,7 +360,7 @@
     "Un accident inevitable"
    ],
    "a": 0,
-   "e": "Contacte directe: amb una part activa del circuit (fase). L'indirecte és tocar una carcassa posada en tensió per un defecte d'aïllament; electrocució implica la mort.",
+   "e": "Conceptes del manual:\n• Contacte directe: amb una part activa del circuit (fase). ✔\n• Contacte indirecte: tocar una carcassa que s'ha posat en tensió per un defecte d'aïllament.\n• Electrocució: quan el dany del xoc causa la mort (aquí no hi ha efecte greu).",
    "p": "24"
   },
   {
@@ -378,7 +378,7 @@
     "Buscarem la clau de l’aparell defectuós i tancarem aquesta clau."
    ],
    "a": 0,
-   "e": "La clau d'escomesa, al límit de propietat i accessible des de l'exterior, interromp el pas de gas a tota la instal·lació receptora; la clau d'edifici sovint no existeix.",
+   "e": "Claus de tall del gas segons el manual:\n• Clau d'escomesa: al límit de propietat i accessible des de l'exterior; talla tota la instal·lació receptora de l'edifici. ✔\n• Clau d'abonat: només talla un abonat.\n• Clau d'habitatge: només l'habitatge.\n• Clau d'aparell: només un aparell.",
    "p": "44"
   },
   {
@@ -396,7 +396,7 @@
     "Aquests tipus d’aparells ja no es fabriquen."
    ],
    "a": 2,
-   "e": "En el circuit estanc l'aire d'entrada i els fums no es barregen amb l'ambient interior. Agafar l'aire del recinte és propi del circuit obert.",
+   "e": "Tipus d'aparells segons el circuit de combustió:\n• Circuit estanc: l'entrada d'aire i la sortida de fums no tenen comunicació amb el recinte. ✔\n• Circuit obert: agafa l'aire de combustió del recinte on és.\n• Els fums no van al recinte: en el circuit estanc, aire i fums no es barregen amb l'ambient interior.",
    "p": "47"
   },
   {
@@ -414,7 +414,7 @@
     "Acer, poliestirè, coure."
    ],
    "a": 1,
-   "e": "Els més utilitzats són l'acer, el polietilè i el coure (l'acer galvanitzat només en instal·lacions antigues). PVC i poliestirè no figuren.",
+   "e": "Materials de les canonades de gas segons el manual:\n• Acer, polietilè i coure: els més utilitzats. ✔\n• Acer galvanitzat: només en instal·lacions antigues.\n• PVC i poliestirè: no hi figuren.\n• Ferro: no hi figura com a tal.",
    "p": "43"
   },
   {
@@ -432,7 +432,7 @@
     "Clau d’usuari."
    ],
    "a": 0,
-   "e": "És la definició de la clau d'escomesa, situada al límit de propietat. La clau d'edifici interromp la instal·lació comuna i sovint no existeix.",
+   "e": "Claus de gas segons el manual:\n• Clau d'escomesa (connexió de servei): accessible des de l'exterior de la propietat; interromp el pas a tota la instal·lació receptora. ✔\n• Clau d'edifici: talla la instal·lació comuna; sovint no existeix.\n• Clau de comptador i clau d'usuari: tallen només un abonat.",
    "p": "44"
   },
   {
@@ -450,7 +450,7 @@
     "Accés des del soterrani i des de l'ascensor."
    ],
    "a": 0,
-   "e": "Grau 1: sense obrir panys i accés directe; grau 2: amb armari o pany normalitzat; grau 3: amb escales o mitjans mecànics o per zona privada.",
+   "e": "Graus d'accessibilitat de les claus de gas:\n• Grau 1: sense obrir panys i amb accés directe. ✔\n• Grau 2: protegida per un armari, registre o pany normalitzat.\n• Grau 3: calen escales o mitjans mecànics, o passar per zona privada.",
    "p": "44"
   },
   {
@@ -498,7 +498,7 @@
     "Només amb guants dielèctrics de classe 0"
    ],
    "a": 0,
-   "e": "La presència de la companyia és indispensable per fer les maniobres de tall de manera controlada.",
+   "e": "Segons el manual, depèn de l'etapa de la xarxa:\n• Alta tensió, subestacions i centres de transformació: sempre acompanyats de personal de la companyia elèctrica. ✔\n• Instal·lacions finals de consum: podem tallar de forma autònoma, seguint els procediments.\nLes 5 regles d'or no substitueixen la presència de la companyia a la xarxa.",
    "p": "6-7"
   },
   {
@@ -528,7 +528,7 @@
     "Els vaixells amb plaques solars"
    ],
    "a": 2,
-   "e": "Es basen en grups electrògens sota demanda; autocaravanes, vaixells i habitatges aïllats solen ser fotovoltaics amb acumulació.",
+   "e": "Tipus d'instal·lacions aïllades:\n• Generadors sense acumulació (grups electrògens sota demanda): obres, fires i esdeveniments. ✔\n• Fotovoltaiques amb acumulació (plaques i bateries): habitatges aïllats, autocaravanes, vaixells.",
    "p": "7"
   },
   {
@@ -543,7 +543,7 @@
     "Les bateries alimenten les càrregues essencials"
    ],
    "a": 2,
-   "e": "La protecció anti-illa atura l'inversor, però la part DC sempre està en tensió amb llum, encara que sigui poca.",
+   "e": "Autoconsum sense acumulació (on-grid) quan cau la xarxa:\n• L'inversor s'atura (protecció anti-illa) i no alimenta la instal·lació.\n• Però la part DC (plaques i cables fins a l'inversor) continua en tensió mentre hi hagi llum. ✔\n• Les bateries que mantenen les càrregues essencials són de l'autoconsum amb acumulació (híbrid).",
    "p": "8"
   },
   {
@@ -558,7 +558,7 @@
     "12 V AC"
    ],
    "a": 2,
-   "e": "Les domèstiques solen ser de 48 V DC; a les indústries hi pot haver bateries d'alta tensió de fins a 800 V DC.",
+   "e": "Tensions de bateries d'autoconsum segons el manual:\n• Domèstiques: solen ser de 48 V DC. ✔\n• Industrials: poden ser d'alta tensió, fins a 800 V DC.\nLes bateries són de corrent continu, no altern.",
    "p": "8"
   },
   {
@@ -573,7 +573,7 @@
     "Formen part d'una instal·lació completa i protegida"
    ],
    "a": 2,
-   "e": "Sovint només tenen protecció contra sobrecàrregues i, en cas d'avaria, poden provocar descàrregues molt greus.",
+   "e": "Tipus de grups electrògens:\n• Portàtils: proteccions molt limitades (sovint només sobrecàrregues) i sense diferencial. ✔\n• Fixos: formen part d'una instal·lació completa i protegida, però poden arrencar sols quan falla la xarxa.",
    "p": "8"
   },
   {
@@ -588,7 +588,7 @@
     "Poden arrencar automàticament quan falla la xarxa i tornar a posar la instal·lació en tensió"
    ],
    "a": 3,
-   "e": "Encara que desconnectem l'alimentació principal, la instal·lació pot tornar a quedar en tensió sense avís.",
+   "e": "Tipus de grups electrògens:\n• Fixos: poden arrencar automàticament quan falla la xarxa i tornar a posar la instal·lació en tensió. ✔\n• Portàtils: tenen proteccions molt limitades i sovint no tenen diferencial.\nEls grups electrògens generen corrent altern.",
    "p": "8"
   },
   {
@@ -603,7 +603,7 @@
     "25.000 V AC"
    ],
    "a": 1,
-   "e": "Tramvia 750 V DC; metro i FGC 1.500 V DC; ADIF convencional 3.000 V DC; AVE 25.000 V AC.",
+   "e": "Tensions ferroviàries segons el manual:\n• Tramvia: 750 V DC.\n• Metro i FGC: 1.500 V DC. ✔\n• ADIF convencional: 3.000 V DC.\n• AVE: 25.000 V AC.",
    "p": "9"
   },
   {
@@ -618,7 +618,7 @@
     "400.000 V AC"
    ],
    "a": 1,
-   "e": "És l'únic dels sistemes ferroviaris citats que funciona en corrent altern.",
+   "e": "Tensions ferroviàries segons el manual:\n• AVE: 25.000 V AC, l'únic en corrent altern. ✔\n• ADIF convencional: 3.000 V DC.\n• Metro i FGC: 1.500 V DC.\n• 400.000 V és la tensió màxima de la xarxa de transport.",
    "p": "9"
   },
   {
@@ -633,7 +633,7 @@
     "Pantògraf"
    ],
    "a": 3,
-   "e": "Tot tren amb algun pantògraf aixecat té instal·lacions d'alta tensió que també suposen un risc.",
+   "e": "Elements ferroviaris segons el manual:\n• Pantògraf: aparell del tren que capta el corrent de la catenària. ✔\n• Feeder: cable auxiliar paral·lel a la catenària que l'alimenta.\n• Tercer carril: carril addicional que alimenta alguns trens (Tren Groc).\n• Seccionador: element de maniobra de subestacions, no del tren.",
    "p": "9"
   },
   {
@@ -648,7 +648,7 @@
     "És un cable de color vermell"
    ],
    "a": 0,
-   "e": "Si el cable no té aïlladors pot ser un cable de terra o de comunicacions.",
+   "e": "Cables paral·lels a la catenària:\n• Feeder: porta aïlladors a la subjecció al pal. ✔\n• Si el cable no té aïlladors, pot ser un cable de terra o de comunicacions.\nEl manual no el distingeix per colors ni diu que vagi soterrat.",
    "p": "9"
   },
   {
@@ -663,7 +663,7 @@
     "La nuclear"
    ],
    "a": 0,
-   "e": "La fotovoltaica no té parts mòbils; eòliques, hidràuliques i nuclears fan girar un alternador.",
+   "e": "Tipus de centrals segons el manual:\n• Màquines no rotatives (sense parts mòbils): fotovoltaica. ✔\n• Rotatives no tèrmiques: eòlica i hidràulica.\n• Rotatives tèrmiques: nuclear (la fissió produeix vapor per a la turbina).",
    "p": "10"
   },
   {
@@ -678,7 +678,7 @@
     "Fa servir la fissió de l'urani per produir vapor"
    ],
    "a": 0,
-   "e": "Així se'n millora l'eficiència.",
+   "e": "Tipus particulars de centrals:\n• Cicle combinat: turbina de gas + turbina de vapor que aprofita la calor residual. ✔\n• Hidràulica reversible: bomba aigua entre dos embassaments.\n• Nuclear: la fissió de l'urani produeix vapor.\n• Solar i eòlica combinades: no és cap tipus del manual.",
    "p": "10"
   },
   {
@@ -693,7 +693,7 @@
     "La de turbina de gas"
    ],
    "a": 2,
-   "e": "Pot generar o bombar aigua entre dos embassaments.",
+   "e": "Tipus particulars de centrals:\n• Hidràulica reversible: genera o bomba aigua entre dos embassaments, com una «bateria» a gran escala. ✔\n• Cogeneració: turbines de gas que aprofiten la calor per a processos industrials.\n• Nuclear: central de fons.\n• Turbina de gas: tèrmica rotativa.",
    "p": "11"
   },
   {
@@ -708,7 +708,7 @@
     "De motors de combustió interna"
    ],
    "a": 2,
-   "e": "Són molt estables però poc flexibles. Hidràuliques i cicle combinat són de regulació.",
+   "e": "Paper de les centrals en l'equilibri generació-demanda:\n• De fons (demanda mínima contínua): sobretot nuclears. ✔\n• De regulació: hidràuliques i cicle combinat.\n• De punta: algunes hidràuliques i motors de combustió interna.",
    "p": "11"
   },
   {
@@ -723,7 +723,7 @@
     "Centrals de cogeneració"
    ],
    "a": 0,
-   "e": "En són exemples algunes hidràuliques i les de motors de combustió interna.",
+   "e": "Paper de les centrals en l'equilibri generació-demanda:\n• De punta: s'activen i s'aturen ràpidament per als pics sobtats. ✔\n• De fons: funcionen de manera contínua (nuclears).\n• De regulació: s'ajusten a les variacions previstes (hidràuliques, cicle combinat).\n• Cogeneració: és un tipus de central, no un paper en l'equilibri.",
    "p": "11"
   },
   {
@@ -738,7 +738,7 @@
     "Els centres de transformació"
    ],
    "a": 2,
-   "e": "Comença a la sortida dels centres de transformació de les centrals i acaba a les CGP, on es connecten els consumidors.",
+   "e": "Límits de la xarxa de transport i distribució:\n• Comença: a la sortida dels centres de transformació de les centrals.\n• Acaba: a les caixes generals de protecció (CGP), on es connecten els consumidors. ✔\nComptadors i quadres ja són de la instal·lació de l'usuari.",
    "p": "11"
   },
   {
@@ -753,7 +753,7 @@
     "1.000 V en altern i 1.500 V en continu"
    ],
    "a": 3,
-   "e": "És fàcil intercanviar les xifres: 1.000 V AC i 1.500 V DC.",
+   "e": "Segons el REBT, baixa tensió és fins a:\n• 1.000 V en corrent altern. ✔\n• 1.500 V en corrent continu. ✔\nParany: és fàcil intercanviar les dues xifres.",
    "p": "11"
   },
   {
@@ -768,7 +768,7 @@
     "1 kV i 36 kV"
    ],
    "a": 3,
-   "e": "El límit superior pot variar segons l'empresa distribuïdora; la frontera amb l'alta és difusa.",
+   "e": "Nivells de tensió de les xarxes:\n• Baixa tensió (BT): fins a 1.000 V AC.\n• Mitja tensió (MT): generalment entre 1 kV i 36 kV. ✔\n• Alta tensió (AT): per sobre; el transport funciona sobretot a 220 i 400 kV.",
    "p": "11-12"
   },
   {
@@ -798,7 +798,7 @@
     "Red Eléctrica de España (REE)"
    ],
    "a": 3,
-   "e": "La distribució (MT i BT) l'operen les empreses distribuïdores; a Catalunya, majoritàriament e-distribución.",
+   "e": "Qui opera cada xarxa:\n• Xarxa de transport: Red Eléctrica de España (REE), en exclusiva. ✔\n• Xarxa de distribució (MT i BT): empreses distribuïdores; a Catalunya, majoritàriament e-distribución (Endesa) i algunes de petites.",
    "p": "12"
   },
   {
@@ -813,7 +813,7 @@
     "Peusa"
    ],
    "a": 2,
-   "e": "N'hi ha algunes de petites (Peusa, Bassols, Electra Caldense, Electra del Cardener) d'abast molt localitzat.",
+   "e": "Qui opera cada xarxa:\n• Distribució a Catalunya: majoritàriament e-distribución (Endesa). ✔\n• Peusa, Electra Caldense, Bassols o Electra del Cardener: distribuïdores petites d'abast molt localitzat.\n• REE: opera la xarxa de transport.",
    "p": "12-13"
   },
   {
@@ -858,7 +858,7 @@
     "Són línies d'alimentació (feeder) amb aïlladors"
    ],
    "a": 0,
-   "e": "Les línies de MT normalment no en porten, per una raó econòmica.",
+   "e": "Cables de protecció o guarda:\n• Són a la part alta de les torres de transport, connectats a terra, i les protegeixen dels llamps. ✔\n• Les línies de MT normalment no en porten (per raó econòmica).\n• La MT no té neutre.\n• El feeder és el cable amb aïlladors que alimenta la catenària.",
    "p": "14"
   },
   {
@@ -903,7 +903,7 @@
     "El terra és un camí de retorn del corrent al transformador en cas de contacte amb un element en tensió"
    ],
    "a": 3,
-   "e": "Garanteix una referència de les tensions i que funcionin els aparells de detecció de fuites, però el terra passa a ser camí de retorn.",
+   "e": "Connectar el neutre a terra al CT té dues cares:\n• Avantatge: dona una referència de les tensions i permet que funcionin els aparells de detecció de fuites (diferencials).\n• Conseqüència: el terra esdevé un camí de retorn del corrent cap al transformador si es toca un element en tensió. ✔\nPer això no desapareix la tensió de pas ni el terra queda aïllat.",
    "p": "15-16"
   },
   {
@@ -918,7 +918,7 @@
     "2 (fase i neutre)"
    ],
    "a": 0,
-   "e": "En BT es distribueixen tres fases més neutre; si ja s'ha separat a monofàsica, en veurem 2.",
+   "e": "Nombre de cables segons la xarxa:\n• Baixa tensió trifàsica: 4 (tres fases + neutre). ✔\n• Baixa tensió ja monofàsica: 2 (fase i neutre).\n• Mitja tensió: 3 (sense neutre), o 6 amb dos circuits.",
    "p": "16"
   },
   {
@@ -933,7 +933,7 @@
     "Reparteixen diversos circuits amb els seus fusibles de protecció i tall"
    ],
    "a": 3,
-   "e": "Es troben entre els CT i les CGP.",
+   "e": "Elements de la xarxa de baixa tensió:\n• ADU (armaris de distribució urbana): reparteixen circuits amb els seus fusibles de protecció i tall. ✔\n• CT: conté el transformador que redueix la tensió a 400/230 V.\n• Centralització de comptadors: conté els comptadors.\n• La xarxa de distribució no utilitza diferencials.",
    "p": "16-17"
   },
   {
@@ -948,7 +948,7 @@
     "La caixa general de protecció (CGP)"
    ],
    "a": 3,
-   "e": "L'escomesa arriba a la CGP, que assenyala l'inici de la instal·lació propietat dels usuaris.",
+   "e": "Segons el manual:\n• Caixa general de protecció (CGP): punt frontera entre la distribució i la instal·lació del client. ✔\n• Centre de transformació: inici de la xarxa de baixa tensió.\n• Comptador i IGA: ja són dins la instal·lació de l'usuari.",
    "p": "17-18"
   },
   {
@@ -963,7 +963,7 @@
     "Red Eléctrica de España, com a operador del sistema"
    ],
    "a": 0,
-   "e": "Uneixen la xarxa de distribució amb els dispositius generals de comandament i protecció dels usuaris.",
+   "e": "De qui és cada part de la xarxa:\n• Instal·lacions d'enllaç: de l'usuari o abonat, que les ha de conservar i mantenir. ✔\n• Xarxa de distribució: de les empreses distribuïdores.\n• Xarxa de transport: operada per REE.",
    "p": "17"
   },
   {
@@ -993,7 +993,7 @@
     "Un embarrat general"
    ],
    "a": 2,
-   "e": "En aquesta configuració no hi ha LGA ni centralització de comptadors.",
+   "e": "Elements de les instal·lacions d'enllaç:\n• Caixa de protecció i mesura (CPM): agrupa CGP i equip de mesura quan hi ha un únic usuari. ✔\n• LGA: uneix la CGP amb la centralització de comptadors (amb un sol usuari no n'hi ha).\n• IGM: deixa fora de servei la centralització.\n• Embarrat general: distribueix l'alimentació entre els subministraments.",
    "p": "18"
   },
   {
@@ -1008,7 +1008,7 @@
     "L'embarrat general amb els PIA"
    ],
    "a": 0,
-   "e": "D'una mateixa LGA es poden fer derivacions per a diferents centralitzacions.",
+   "e": "Elements de les instal·lacions d'enllaç i on comencen i acaben:\n• LGA: de la CGP a la centralització de comptadors. ✔\n• Escomesa: tram final de la xarxa de distribució que arriba a la CGP.\n• Derivació individual: de l'embarrat general fins als dispositius de comandament i protecció de l'usuari.",
    "p": "18"
   },
   {
@@ -1023,7 +1023,7 @@
     "Al centre de transformació"
    ],
    "a": 1,
-   "e": "S'inicia a l'embarrat general i finalitza als dispositius generals de comandament i protecció de la instal·lació interior.",
+   "e": "La derivació individual:\n• Comença a l'embarrat general (amb els fusibles de seguretat i l'equip de mesura).\n• Acaba al quadre general de comandament i protecció de l'usuari. ✔\nLa CGP és l'inici de la instal·lació d'enllaç, i el CT és de la xarxa de distribució.",
    "p": "18-19"
   },
   {
@@ -1038,7 +1038,7 @@
     "Les instal·lacions comunitàries d'un edifici"
    ],
    "a": 1,
-   "e": "Les receptores tenen com a finalitat utilitzar l'energia; el CT forma part de la xarxa de distribució.",
+   "e": "Les instal·lacions receptores tenen com a finalitat utilitzar l'energia:\n• Centre de transformació: és de la xarxa de distribució, no receptor. ✔\n• Enllumenat públic: receptora.\n• Semàfors: receptora.\n• Instal·lacions comunitàries d'un edifici: receptora.",
    "p": "15 i 19"
   },
   {
@@ -1083,7 +1083,7 @@
     "Perquè en retirar-lo es pot generar un arc elèctric, més perillós en DC"
    ],
    "a": 3,
-   "e": "L'arc és més fàcil d'extingir en AC, perquè el corrent passa per zero.",
+   "e": "Fusibles segons el manual:\n• No es manipulen sota càrrega: en retirar-los es pot generar un arc elèctric, més perillós en DC (en AC el corrent passa per zero). ✔\n• El fusible es fon per efecte Joule quan el corrent supera el nominal, no a les mans.\n• No té relació amb el diferencial ni amb la presa de terra.",
    "p": "21"
   },
   {
@@ -1098,7 +1098,7 @@
     "Incorporen un diferencial que detecta les fuites de corrent a terra"
    ],
    "a": 0,
-   "e": "Cada vegada s'empren més a les xarxes.",
+   "e": "Fusibles segons el manual:\n• Ganiveta tipus BUC: la tapa del portafusibles fa d'extractor i facilita una manipulació més segura. ✔\n• Els fusibles no es rearmen: quan actuen s'han de substituir.\n• No són exclusius de la fotovoltaica.\n• No detecten fuites a terra: això ho fa el diferencial.",
    "p": "21"
   },
   {
@@ -1113,7 +1113,7 @@
     "El botó de test"
    ],
    "a": 2,
-   "e": "El tèrmic actua davant sobrecàrregues mantingudes en el temps.",
+   "e": "Mecanismes interns d'un magnetotèrmic:\n• Magnètic (electroimant): actua gairebé instantàniament en cas de curtcircuit. ✔\n• Tèrmic (bimetàl·lic): actua davant sobrecàrregues mantingudes en el temps.\n• Cambra d'extinció d'arc: permet obrir circuits sota càrrega amb seguretat.\n• El botó de test és dels diferencials.",
    "p": "22"
   },
   {
@@ -1128,7 +1128,7 @@
     "25 kA de poder de tall, corba C i desconnexió només de la fase"
    ],
    "a": 0,
-   "e": "C és la corba d'actuació i 25 el corrent nominal en amperes.",
+   "e": "Designació C25 1P+N d'un magnetotèrmic:\n• C: corba d'actuació (rapidesa de la desconnexió magnètica).\n• 25: corrent nominal en amperes.\n• 1P+N: protecció en un pol, però desconnexió simultània de fase i neutre.\nL'opció correcta recull aquests tres elements. ✔ Els mA són de la sensibilitat dels diferencials, no dels magnetotèrmics.",
    "p": "22"
   },
   {
@@ -1158,7 +1158,7 @@
     "Un dispositiu que limita la potència contractada"
    ],
    "a": 0,
-   "e": "Limitar la potència era funció de l'ICP; avui la fa el comptador intel·ligent.",
+   "e": "Dispositius del quadre:\n• IGA: magnetotèrmic al principi del quadre que protegeix tota la instal·lació (sobrecàrregues i curtcircuits). ✔\n• Diferencial: protegeix les persones (fuites a terra).\n• Fusibles de la CGP: protegeixen la LGA.\n• Limitar la potència: ICP o comptador intel·ligent.",
    "p": "22"
   },
   {
@@ -1173,7 +1173,7 @@
     "Protector de sobretensions + IGA + PIA de cada circuit de la instal·lació"
    ],
    "a": 1,
-   "e": "Perquè el diferencial funcioni cal que el corrent tingui camí de retorn cap al generador.",
+   "e": "Segons el manual, la protecció de les persones davant fuites depèn del conjunt:\n• Neutre connectat a terra (perquè el corrent tingui camí de retorn al generador).\n• Diferencial.\n• Presa de terra de les masses.\nAquesta és l'opció correcta. ✔ IGA, PIA, fusibles i sobretensions protegeixen la instal·lació, no les persones davant fuites.",
    "p": "23"
   },
   {
@@ -1203,7 +1203,7 @@
     "En indústries i enllumenat públic"
    ],
    "a": 3,
-   "e": "Un de 30 mA hi provocaria dispars massa freqüents; en ambients molt humits o de risc alt, 10 mA.",
+   "e": "Sensibilitats de diferencial segons el manual:\n• 100 o 300 mA: indústries i enllumenat públic (un de 30 mA hi dispararia massa sovint). ✔\n• 30 mA: obligatori a habitatges.\n• 10 mA: ambients especialment humits o de risc alt.",
    "p": "23"
   },
   {
@@ -1233,7 +1233,7 @@
     "Actua el PIA del circuit per sobrecàrrega"
    ],
    "a": 1,
-   "e": "Amb bona presa de terra el diferencial dispara abans; sense, el corrent de defecte és massa petit fins que la persona tanca el camí.",
+   "e": "Escenaris del diferencial segons el manual:\n• Defecte sense bona presa de terra: el diferencial actua quan la persona fa de camí a terra, amb un xoc d'uns 30 mA durant un instant. ✔\n• Defecte amb bona presa de terra: el diferencial dispara abans que ningú toqui la carcassa.\n• Contacte directe: el cos tanca el circuit cap a terra i el diferencial dispara.\nEl PIA no hi actua: no hi ha sobrecàrrega.",
    "p": "24"
   },
   {
@@ -1248,7 +1248,7 @@
     "Rep un arc elèctric a distància en apropar-se a una línia en tensió"
    ],
    "a": 1,
-   "e": "El contacte directe és amb una part activa del circuit (fase).",
+   "e": "Conceptes del manual:\n• Contacte indirecte: tocar una carcassa o part metàl·lica posada en tensió per un defecte d'aïllament. ✔\n• Contacte directe: tocar una part activa del circuit (fase).\n• Tensió de pas: diferència de potencial entre els peus prop d'un cable caigut.\n• Arc elèctric: el corrent salta per l'aire.",
    "p": "24"
   },
   {
@@ -1263,7 +1263,7 @@
     "Deriven l'excés de tensió cap a terra i tenen una vida limitada amb indicador visual"
    ],
    "a": 3,
-   "e": "Els de sobretensions permanents obren el circuit; per a impactes directes de llamp calen parallamps.",
+   "e": "Tipus de protectors de sobretensions:\n• Transitòries: deriven a terra els pics breus (llamps, maniobres); vida limitada i indicador visual. ✔\n• Permanents: obren el circuit davant increments sostinguts de tensió.\n• Cap dels dos protegeix d'un impacte directe de llamp: calen parallamps.\n• Limitar la potència és cosa de l'ICP o el comptador.",
    "p": "25"
   },
   {
@@ -1278,7 +1278,7 @@
     "Un protector de sobretensions i l'IGA"
    ],
    "a": 0,
-   "e": "En indústries els quadres són més complexos però la topologia és la mateixa.",
+   "e": "Segons el manual, en un quadre elèctric com a mínim sempre hi ha d'haver:\n• L'IGA. ✔\n• Un diferencial. ✔\nL'ICP pot no existir (avui ho fa el comptador), i els protectors de sobretensions encara falten en moltes instal·lacions antigues.",
    "p": "26"
   },
   {
@@ -1293,7 +1293,7 @@
     "No podem assegurar al 100% que no hi hagi tensió i cal comprovar-ho amb un voltímetre"
    ],
    "a": 3,
-   "e": "Si pita, raonablement hi ha tensió; si no pita, la posició o la distància poden impedir la detecció.",
+   "e": "Detector de tensió sense contacte:\n• Si pita: raonablement hi ha tensió.\n• Si no pita: no podem assegurar al 100% que no n'hi hagi (posició, distància); cal confirmar-ho amb un voltímetre. ✔\nEl manual no diu que no detecti el corrent continu ni que el silenci indiqui bateria descarregada.",
    "p": "27"
   },
   {
@@ -1308,7 +1308,7 @@
     "Línies de mitja tensió"
    ],
    "a": 1,
-   "e": "Fora d'aquest rang no és útil ni segur.",
+   "e": "Segons el manual:\n• Tornavís buscapols: només per a les tensions usuals de la xarxa, 230 V entre fase i terra; fora d'aquest rang no és útil ni segur. ✔\n• Per a continu o altres tensions s'usen el discriminador o el voltímetre.\n• Mitja tensió: cal la companyia elèctrica.",
    "p": "27"
   },
   {
@@ -1323,7 +1323,7 @@
     "Perquè deriva tot el corrent a terra a través de la punta metàl·lica"
    ],
    "a": 1,
-   "e": "El corrent és prou alt per encendre el llumet però el cos ni el nota.",
+   "e": "El circuit del buscapols es tanca a través del nostre cos:\n• Porta una resistència molt gran en sèrie que limita el corrent a dècimes de mA: encén el llumet i el cos ni ho nota. ✔\n• Sí que passa corrent pel cos, tot i que és insignificant.\n• Està dissenyat per a 230 V de la xarxa (altern), no per a continu.\n• No deriva el corrent a terra per la punta.",
    "p": "27"
   },
   {
@@ -1338,7 +1338,7 @@
     "El tornavís buscapols"
    ],
    "a": 0,
-   "e": "Sovint també detecta corrent continu (amb polaritat) i continuïtat.",
+   "e": "Aparells de mesura del manual:\n• Discriminador de tensió: puntes de prova i escala lluminosa del nivell aproximat de voltatge. ✔\n• Detector sense contacte: s'il·lumina i sona només apropant-lo.\n• Buscapols: tornavís amb un llum al mànec.\n• Pinça amperimètrica: mesura la intensitat abraçant el cable.",
    "p": "27"
   },
   {
@@ -1353,7 +1353,7 @@
     "200 V AC"
    ],
    "a": 1,
-   "e": "Cal un rang superior a la tensió (24 V): la de 20 V DC es queda curta. Per a tensions de xarxa, 500 V AC.",
+   "e": "Al multímetre cal triar un rang superior a la tensió que es vol mesurar:\n• Bateries d'un camió (24 V DC): 200 V DC, perquè la de 20 V DC es queda curta. ✔\n• Tensions de xarxa: 500 V AC.\nLes bateries són de corrent continu, per això no s'usa cap posició AC.",
    "p": "28"
   },
   {
@@ -1368,7 +1368,7 @@
     "Posar a terra i en curtcircuit una instal·lació"
    ],
    "a": 1,
-   "e": "La majoria mesuren AC; algunes també DC, útils en fotovoltaica.",
+   "e": "Aparells de mesura del manual:\n• Pinça amperimètrica: mesura la intensitat d'un cable sense tallar-lo, abraçant-lo. ✔\n• Detector sense contacte: detecta tensió només apropant-lo.\n• Verificar l'absència de tensió es fa amb discriminador o voltímetre (en AT, amb la companyia).\n• Posar a terra i en curtcircuit és la 4a regla d'or, amb elements específics.",
    "p": "28"
   },
   {
@@ -1383,7 +1383,7 @@
     "Prevenir qualsevol possible realimentació"
    ],
    "a": 3,
-   "e": "Ordre: 1) desconnectar, 2) prevenir realimentació, 3) verificar absència de tensió, 4) posar a terra i en curtcircuit, 5) protegir i senyalitzar.",
+   "e": "Les 5 regles d'or, en ordre:\n• 1. Desconnectar totes les fonts d'alimentació.\n• 2. Prevenir qualsevol possible realimentació (cadenats, bloquejos, senyals). ✔\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar la zona de treball.",
    "p": "29"
   },
   {
@@ -1398,7 +1398,7 @@
     "Només respecte a terra"
    ],
    "a": 2,
-   "e": "Abans cal verificar que l'aparell funciona i és l'adequat a la tensió i al tipus de corrent.",
+   "e": "Tercera regla d'or (verificar l'absència de tensió):\n• S'ha de fer en tots els conductors (fases i neutre) i respecte a terra. ✔\n• Abans, cal comprovar que l'aparell funciona i és adequat a la tensió i al tipus de corrent.\nFer-ho només en la fase, entre fase i neutre o només respecte a terra és incomplet.",
    "p": "29"
   },
   {
@@ -1443,7 +1443,7 @@
     "No tenen la consideració de dielèctriques i no s'han d'utilitzar amb presència de tensió"
    ],
    "a": 3,
-   "e": "Les dielèctriques van marcades amb els símbols d'aïllament, voltatge màxim i normativa.",
+   "e": "Eines per treballar amb tensió:\n• Eines «normals» amb mànecs de goma o plàstic: no són dielèctriques i no s'han d'usar amb tensió. ✔\n• Eines dielèctriques: marcades amb els símbols d'aïllament, voltatge màxim i normativa.\n• Els guants de cuir no són aïllants, i molt menys si estan molls.",
    "p": "30-31"
   },
   {
@@ -1458,7 +1458,7 @@
     "Perquè reduïm la distància a l'element en tensió i la resistència que ens proporciona la perxa"
    ],
    "a": 3,
-   "e": "També sortim de les condicions per a les quals ha estat dissenyada i testada.",
+   "e": "Perxa de salvament:\n• S'agafa només pel mànec, delimitat per l'anell de guarda.\n• Agafar-la fora del mànec redueix la distància a l'element en tensió i la resistència que ens dona la perxa, i surt de les condicions de disseny i assaig. ✔\nLa perxa és dielèctrica: no deriva el corrent a terra.",
    "p": "31"
   },
   {
@@ -1473,7 +1473,7 @@
     "Tenen la mateixa classe que els guants dielèctrics"
    ],
    "a": 2,
-   "e": "Els guants dielèctrics han de ser d'una classe adequada al voltatge i s'han de revisar abans d'usar-los.",
+   "e": "Equips de protecció de les mans:\n• Guants d'intervenció de cuir: no són aïllants, i molt menys si estan molls. ✔\n• Guants dielèctrics: aïllen; cal una classe adequada al voltatge i revisar-los abans d'usar-los.\n• Els 440 V són de l'aïllament del casc d'intervenció pesant.",
    "p": "31"
   },
   {
@@ -1503,7 +1503,7 @@
     "La xarxa d'aigua sanitària (potable) i la xarxa de sanejament (residuals i pluvials)"
    ],
    "a": 3,
-   "e": "Distribueixen l'aigua potable i evacuen les aigües residuals i pluvials.",
+   "e": "Segons el manual, les instal·lacions d'aigua d'un edifici es divideixen en:\n• Xarxa d'aigua sanitària (potable): la distribueix. ✔\n• Xarxa de sanejament: evacua les aigües residuals i pluvials. ✔\nFreda i calenta són parts de la xarxa sanitària, i la fossa sèptica és un sistema de sanejament.",
    "p": "32"
   },
   {
@@ -1518,7 +1518,7 @@
     "La clau de tall exterior"
    ],
    "a": 2,
-   "e": "L'escomesa és la connexió amb la xarxa exterior; els comptadors divisionaris són a les zones comunes de l'edifici.",
+   "e": "L'escomesa d'aigua és la connexió amb la xarxa exterior. En formen part:\n• La clau o collet de presa.\n• El tub d'escomesa.\n• La clau de tall exterior.\nEl comptador divisionari no: és a les zones comunes de l'edifici. ✔",
    "p": "33 i 35"
   },
   {
@@ -1548,7 +1548,7 @@
     "La clau de tall general"
    ],
    "a": 2,
-   "e": "Ordre: clau de tall general, filtre, comptador, aixeta o ràcord de prova, vàlvula de retenció i clau de sortida.",
+   "e": "Ordre dels elements dins l'armari del comptador general d'aigua:\n• 1. Clau de tall general.\n• 2. Filtre.\n• 3. Comptador.\n• 4. Aixeta o ràcord de prova. ✔ (just després del comptador)\n• 5. Vàlvula de retenció.\n• 6. Clau de sortida.",
    "p": "34"
   },
   {
@@ -1578,7 +1578,7 @@
     "Dispositius de purga automàtics o manuals"
    ],
    "a": 3,
-   "e": "A la base hi va la vàlvula de retenció, la clau de tall de manteniment i la clau de pas amb aixeta de buidatge.",
+   "e": "Elements dels ascendents o muntants d'aigua:\n• A dalt: dispositius de purga automàtics o manuals. ✔\n• A la base: vàlvula de retenció, clau de tall de manteniment i clau de pas amb aixeta de buidatge.\nComptadors divisionaris i filtres no van als muntants.",
    "p": "35"
   },
   {
@@ -1593,7 +1593,7 @@
     "Han d'estar en zones comunes però no necessiten cap clau de tall pròpia"
    ],
    "a": 0,
-   "e": "Situats en zones comunes, accessibles i amb lectura a distància.",
+   "e": "Comptadors divisionaris d'aigua:\n• Davant: una clau de tall.\n• Darrere: una vàlvula de retenció. ✔\n• Situació: zones comunes, accessibles i amb lectura a distància (no dins de l'habitatge).",
    "p": "35"
   },
   {
@@ -1608,7 +1608,7 @@
     "Aigües grises"
    ],
    "a": 3,
-   "e": "Les negres són les dels vàters i les pluvials, les de cobertes, terrasses, patis i carrers.",
+   "e": "Tipus d'aigües residuals segons el manual:\n• Grises: piques, dutxes, banyeres, cuines i rentadores. ✔\n• Negres: vàters.\n• Pluvials: cobertes, terrasses, patis i carrers.\n«Aigües blanques» no és cap tipus del manual.",
    "p": "36"
   },
   {
@@ -1623,7 +1623,7 @@
     "Té una xarxa per a les aigües negres i grises i una altra per a les pluvials"
    ],
    "a": 3,
-   "e": "En les unitàries totes les aigües van juntes.",
+   "e": "Tipus de xarxes de sanejament:\n• Separativa: una xarxa per a negres i grises, i una altra per a pluvials. ✔\n• Unitària: totes les aigües van juntes en un mateix col·lector.\n• Hi ha xarxes que només recullen negres i grises.",
    "p": "37"
   },
   {
@@ -1638,7 +1638,7 @@
     "Sobreeixidors"
    ],
    "a": 0,
-   "e": "Els pous de registre permeten l'accés i els sobreeixidors deriven l'excés d'aigua de pluja.",
+   "e": "Elements del clavegueram:\n• Embornals: recullen l'aigua de calçades i voreres i la porten a la claveguera. ✔\n• Pous de registre: permeten l'accés.\n• Sobreeixidors: deriven l'excés d'aigua de pluja.\n• Càmeres de neteja: no són les que recullen l'aigua del carrer.",
    "p": "37"
   },
   {
@@ -1653,7 +1653,7 @@
     "Càmeres de neteja, per acumular aigua"
    ],
    "a": 1,
-   "e": "Els sobreeixidors s'utilitzen en xarxes unitàries per derivar l'excés de pluja a un curs natural.",
+   "e": "Elements del clavegueram:\n• Ràpids: s'intercalen en pendents massa pronunciats per controlar la velocitat de l'aigua i evitar erosions. ✔\n• Sobreeixidors: en xarxes unitàries, deriven l'excés de pluja a un curs natural.\n• Sifons i càmeres de neteja no són la solució per als pendents.",
    "p": "37-38"
   },
   {
@@ -1728,7 +1728,7 @@
     "35 kg"
    ],
    "a": 2,
-   "e": "És un recipient d'acer que conté el butà a pressió en estat líquid.",
+   "e": "Segons el manual:\n• Bombona domèstica UD-125: conté 12,5 kg de butà. ✔\n• És un recipient d'acer que conté el butà a pressió en estat líquid.",
    "p": "40"
   },
   {
@@ -1743,7 +1743,7 @@
     "Subministra el gas a una pressió baixa i constant i porta incorporada una clau de pas"
    ],
    "a": 3,
-   "e": "L'autotall en cas de despreniment és propi dels tubs flexibles de seguretat.",
+   "e": "Elements de la instal·lació domèstica de butà:\n• Regulador: subministra el gas a pressió baixa i constant i porta una clau de pas. ✔\n• Tub flexible de seguretat: talla el gas si es desprèn.\n• El regulador redueix la pressió, no l'augmenta, i no mesura el consum.",
    "p": "40 i 43"
   },
   {
@@ -1773,7 +1773,7 @@
     "Té una olor característica pròpia"
    ],
    "a": 1,
-   "e": "És menys dens que l'aire i inodor; s'hi afegeix un odoritzant per detectar fuites.",
+   "e": "Propietats del gas natural segons el manual:\n• No és tòxic, però pot causar asfíxia si desplaça l'oxigen. ✔\n• És menys dens que l'aire (no s'acumula a terra).\n• És inodor: s'hi afegeix un odoritzant per detectar fuites.",
    "p": "41"
   },
   {
@@ -1788,7 +1788,7 @@
     "Entre 16 i 60 bar"
    ],
    "a": 3,
-   "e": "La xarxa bàsica supera els 60 bar i la de distribució pot arribar fins a 16 bar en trams principals.",
+   "e": "Pressions de les xarxes de gas natural:\n• Transport bàsic: més de 60 bar.\n• Transport secundari: entre 16 i 60 bar. ✔\n• Distribució: fins a 16 bar en trams principals.\n• Aparells domèstics: uns 20 mbar.",
    "p": "42"
   },
   {
@@ -1803,7 +1803,7 @@
     "4 bar"
    ],
    "a": 0,
-   "e": "20 mbar = 0,020 bar, tot i que depèn del gas, l'aparell i la instal·lació.",
+   "e": "Pressions de gas natural segons el manual:\n• Aparells domèstics: uns 20 mbar (0,020 bar). ✔\n• Distribució: fins a 4 bar (16 bar en trams principals).\n• 200 mbar o 2 bar: no són la pressió d'utilització habitual.",
    "p": "42"
   },
   {
@@ -1818,7 +1818,7 @@
     "No s'instal·la en els trams interiors dels edificis"
    ],
    "a": 3,
-   "e": "S'usa en xarxes enterrades i escomeses, amb unions per electrofusió o termofusió. A l'interior el més habitual és el coure.",
+   "e": "Materials de les canonades de gas:\n• Polietilè: xarxes enterrades i escomeses, unit per electrofusió o termofusió; no s'instal·la als trams interiors dels edificis. ✔\n• Coure: el més habitual a l'interior dels habitatges.\n• El polietilè s'uneix per electrofusió o termofusió (no roscat), i el que requereix protecció contra la corrosió és l'acer.",
    "p": "43"
   },
   {
@@ -1863,7 +1863,7 @@
     "És accessible des de la via pública sense cap mitjà"
    ],
    "a": 1,
-   "e": "Grau 1: accés directe sense panys; grau 2: armari o pany normalitzat.",
+   "e": "Graus d'accessibilitat de les claus de gas:\n• Grau 3: calen escales o mitjans mecànics, o passar per zona privada. ✔\n• Grau 2: protegida per armari, registre o pany normalitzat.\n• Grau 1: accés directe sense panys.",
    "p": "44"
   },
   {
@@ -1878,7 +1878,7 @@
     "La clau de muntant col·lectiu"
    ],
    "a": 2,
-   "e": "Ha de ser accessible de grau 2 per a la subministradora, des de zones de propietat comuna.",
+   "e": "Claus de gas segons el manual:\n• Clau d'usuari: separa la instal·lació comuna de la individual; talla només un abonat. ✔\n• Clau d'escomesa: talla tota la instal·lació receptora de l'edifici.\n• Clau d'edifici: talla la instal·lació comuna (sovint no existeix).\n• Clau de muntant col·lectiu: talla un muntant.",
    "p": "45"
   },
   {
@@ -1908,7 +1908,7 @@
     "0,02 bar"
    ],
    "a": 2,
-   "e": "Cada regulador ha de tenir una clau de pas pròpia just abans, accessible amb grau 1 o 2.",
+   "e": "Pressions de les xarxes de gas natural:\n• Distribució: fins a 4 bar; per això calen reguladors. ✔\n• 16 bar: màxim dels trams principals de distribució (i límit inferior del transport secundari).\n• 60 bar: límit entre transport secundari i bàsic.\n• 0,02 bar (20 mbar): pressió dels aparells domèstics.",
    "p": "46"
   },
   {
@@ -1953,7 +1953,7 @@
     "Combustió hermètica"
    ],
    "a": 0,
-   "e": "Capten l'aire de combustió de l'ambient i requereixen ventilació adequada.",
+   "e": "Tipus d'aparells segons el circuit de combustió:\n• Circuit obert: capten l'aire de l'ambient (cuines de gas i estufes mòbils) i necessiten ventilació. ✔\n• Circuit estanc: l'entrada d'aire i la sortida de fums no comuniquen amb el recinte.",
    "p": "47"
   },
   {
@@ -1983,7 +1983,7 @@
     "Obres, fires i esdeveniments temporals"
    ],
    "a": 2,
-   "e": "Les fotovoltaiques aïllades amb acumulació (panells i bateries + inversor) es troben en habitatges aïllats, autocaravanes i vaixells. Obres, fires i esdeveniments són l'exemple d'instal·lacions amb generadors sense acumulació.",
+   "e": "Tipus d'instal·lacions segons el manual:\n• Fotovoltaiques aïllades amb acumulació: habitatges aïllats, autocaravanes i vaixells. ✔\n• Generadors sense acumulació: obres, fires i esdeveniments.\n• Enllumenat públic i semàfors: instal·lacions receptores.\n• Subestacions, CT i ADU: infraestructures de la xarxa.",
    "p": "7"
   },
   {
@@ -1998,7 +1998,7 @@
     "Protecció de sobretensions"
    ],
    "a": 1,
-   "e": "En cas de tall de la xarxa, l'inversor s'atura per protecció anti-illa, tot i que la part DC (plaques i cables fins a l'inversor) continua en tensió mentre hi hagi llum.",
+   "e": "Proteccions que surten al manual:\n• Anti-illa: atura l'inversor on-grid quan cau la xarxa. ✔\n• Autorearmament: mecanisme motoritzat d'alguns diferencials.\n• Diferencial: detecta fuites a terra.\n• Sobretensions: protegeix de pics de tensió.",
    "p": "8"
   },
   {
@@ -2013,7 +2013,7 @@
     "48 V DC"
    ],
    "a": 2,
-   "e": "Les bateries domèstiques solen ser de 48 V DC, però en indústries hi pot haver bateries d'alta tensió de fins a 800 V DC.",
+   "e": "Tensions de bateries d'autoconsum:\n• Indústries: fins a 800 V DC. ✔\n• Domèstiques: solen ser de 48 V DC.\n1.500 V DC és el límit de baixa tensió en continu del REBT.",
    "p": "8"
   },
   {
@@ -2028,7 +2028,7 @@
     "Injectar tota l'energia de les bateries a la xarxa de distribució del barri afectat pel tall"
    ],
    "a": 1,
-   "e": "Les híbrides poden mantenir les càrregues essencials en funcionament, mentre que les no essencials es desconnecten per seguretat.",
+   "e": "Autoconsum segons si té bateries:\n• Amb acumulació (híbrid): si cau la xarxa, manté les càrregues essencials i desconnecta les no essencials. ✔\n• Sense acumulació (on-grid): l'inversor s'atura (anti-illa).\n• Els grups electrògens fixos són els que poden arrencar sols quan falla la xarxa.",
    "p": "8"
   },
   {
@@ -2043,7 +2043,7 @@
     "25.000 V AC"
    ],
    "a": 1,
-   "e": "TRAM: 750 V DC; metro i FGC: 1.500 V DC; ADIF convencional: 3.000 V DC; alta velocitat: 25.000 V AC.",
+   "e": "Tensions ferroviàries segons el manual:\n• Tramvia (TRAM): 750 V DC. ✔\n• Metro i FGC: 1.500 V DC.\n• ADIF convencional: 3.000 V DC.\n• AVE: 25.000 V AC.",
    "p": "9"
   },
   {
@@ -2058,7 +2058,7 @@
     "Bateries que es recarreguen a cada estació"
    ],
    "a": 1,
-   "e": "El Tren Groc és un exemple de ferrocarril electrificat sense catenària: rep l'electricitat per un tercer carril addicional, separat dels rails ordinaris.",
+   "e": "Sistemes d'alimentació ferroviària:\n• Tercer carril, al costat de la via: el Tren Groc de la Catalunya Nord. ✔\n• Catenària a 25.000 V AC: AVE.\n• Catenària amb feeder: línies amb molta demanda o trams llargs sense subestacions.",
    "p": "9"
   },
   {
@@ -2073,7 +2073,7 @@
     "Centrals de cogeneració industrial"
    ],
    "a": 0,
-   "e": "Les hidràuliques i eòliques fan girar un alternador (rotatives) aprofitant directament l'energia mecànica, sense calor: són no tèrmiques.",
+   "e": "Classificació de les centrals segons el manual:\n• Rotatives no tèrmiques: hidràuliques i eòliques (energia mecànica directa). ✔\n• Rotatives tèrmiques: nuclears, tèrmiques convencionals, turbines de gas...\n• No rotatives: fotovoltaica.\n• Cogeneració: tipus particular (turbines de gas).",
    "p": "10"
   },
   {
@@ -2088,7 +2088,7 @@
     "Una central que funciona de manera contínua per cobrir la demanda mínima del sistema"
    ],
    "a": 0,
-   "e": "La cogeneració són principalment turbines de gas que aprofiten la calor per a processos industrials; l'electricitat es consumeix a la planta i els excedents van a la xarxa. Gas + vapor és el cicle combinat.",
+   "e": "Tipus particulars de centrals i papers:\n• Cogeneració: turbines de gas que aprofiten la calor per a processos industrials; els excedents van a la xarxa. ✔\n• Hidràulica reversible: genera o bomba aigua entre embassaments.\n• Cicle combinat: turbina de gas + turbina de vapor.\n• Central de fons: cobreix la demanda mínima de manera contínua.",
    "p": "10"
   },
   {
@@ -2118,7 +2118,7 @@
     "Les hidràuliques i les de cicle combinat"
    ],
    "a": 3,
-   "e": "Centrals de regulació: hidràuliques i cicle combinat. Les nuclears són de fons, i algunes hidràuliques i els motors de combustió interna fan de punta.",
+   "e": "Paper de les centrals en l'equilibri generació-demanda:\n• De regulació: hidràuliques i cicle combinat. ✔\n• De fons: nuclears (estables però poc flexibles).\n• De punta: algunes hidràuliques i motors de combustió interna.",
    "p": "11"
   },
   {
@@ -2163,7 +2163,7 @@
     "Perquè la mitja tensió es distribueix en corrent continu i no l'afecten els llamps"
    ],
    "a": 2,
-   "e": "Val la pena protegir les línies de transport perquè una descàrrega hi té conseqüències molt greus; en distribució l'afectació és menor i hi ha molts més km a protegir.",
+   "e": "Cables de guarda segons el manual:\n• Transport: sí que en porten, perquè una descàrrega hi té conseqüències molt greus.\n• Distribució de MT: normalment no, per raons econòmiques (molts més km i menys afectació). ✔\nLa MT és trifàsica sense neutre i en altern.",
    "p": "14"
   },
   {
@@ -2178,7 +2178,7 @@
     "Per evitar que el terra pugui fer de camí de retorn del corrent cap al transformador"
    ],
    "a": 2,
-   "e": "El neutre es connecta a terra al CT per tenir una referència de tensions i perquè funcionin els detectors de fuites; la conseqüència és que el terra SÍ que esdevé camí de retorn.",
+   "e": "Connectar el neutre a terra al CT:\n• Motiu: garantir una referència de les tensions i que funcionin els aparells de detecció de fuites. ✔\n• Conseqüència: el terra SÍ que esdevé camí de retorn cap al transformador.\n• La BT es distribueix amb 4 cables (3 fases + neutre).",
    "p": "15-16"
   },
   {
@@ -2193,7 +2193,7 @@
     "Aïllats, tot i que la normativa permet cables nus en aplicacions especials justificades"
    ],
    "a": 3,
-   "e": "En les instal·lacions aèries de BT s'han d'utilitzar cables aïllats; la normativa permet nus en casos especials justificats, i encara se'n troben en instal·lacions antigues (guitarra).",
+   "e": "Cables aeris segons la xarxa:\n• Baixa tensió aèria: aïllats; la normativa permet nus en aplicacions especials justificades (encara n'hi ha en instal·lacions antigues, «guitarra»). ✔\n• Alta i mitja tensió: cables nus suspesos per torres.\n• Els cables de guarda són de les línies de transport.",
    "p": "16"
   },
   {
@@ -2208,7 +2208,7 @@
     "Els comptadors i el diferencial general de l'edifici"
    ],
    "a": 0,
-   "e": "La CGP conté els fusibles que protegeixen la LGA i assenyala l'inici de la instal·lació propietat dels usuaris.",
+   "e": "Elements de les instal·lacions d'enllaç:\n• CGP: conté els fusibles que protegeixen la LGA. ✔\n• IGM: a la centralització de comptadors.\n• IGA: al quadre de cada usuari.\n• La xarxa no fa servir diferencials, i els comptadors són a la centralització.",
    "p": "18"
   },
   {
@@ -2223,7 +2223,7 @@
     "Entre cada comptador i la seva derivació individual"
    ],
    "a": 0,
-   "e": "L'IGM és una unitat funcional de la centralització que permet deixar-la fora de servei, i se situa entre la LGA i l'embarrat general.",
+   "e": "Ordre dels elements de la centralització:\n• CGP → LGA → IGM → embarrat general → fusibles → comptador → derivació individual.\n• IGM: entre la LGA i l'embarrat general. ✔",
    "p": "18"
   },
   {
@@ -2238,7 +2238,7 @@
     "Són instal·lacions aïllades alimentades amb grups electrògens sense acumulació"
    ],
    "a": 1,
-   "e": "L'enllumenat públic i els semàfors són instal·lacions receptores, amb comptadors, quadres i dispositius propis, connectades a BT i gestionades per ajuntaments o altres administracions.",
+   "e": "Segons el manual:\n• Enllumenat públic i semàfors: instal·lacions receptores connectades a la BT, amb comptadors i quadres propis, gestionades per ajuntaments o altres administracions. ✔\n• No formen part de la xarxa de distribució.\n• No són instal·lacions aïllades amb grups electrògens (aquestes són obres, fires i esdeveniments).",
    "p": "19"
   },
   {
@@ -2253,7 +2253,7 @@
     "El corrent nominal a partir del qual el fil es fon"
    ],
    "a": 0,
-   "e": "Les dades d'un fusible són tensió i corrent nominals, poder de tall (corrent màxim que pot interrompre amb seguretat), tipus d'ús i si és per a AC o DC.",
+   "e": "Dades principals d'un fusible:\n• Poder de tall: corrent màxim que pot interrompre de manera segura. ✔\n• Corrent nominal: valor a partir del qual el fil es fon.\n• Tensió nominal.\n• Tipus d'ús i si és per a AC o DC.",
    "p": "21"
   },
   {
@@ -2268,7 +2268,7 @@
     "El botó de prova (Test/T)"
    ],
    "a": 0,
-   "e": "Els magnetotèrmics inclouen una cambra d'extinció d'arc, que els permet obrir circuits sota càrrega amb seguretat.",
+   "e": "Elements d'un magnetotèrmic i d'altres proteccions:\n• Cambra d'extinció d'arc: permet obrir circuits sota càrrega amb seguretat. ✔\n• Bimetàl·lic tèrmic: actua davant sobrecàrregues.\n• Visor: indica si un fusible està fos.\n• Botó Test/T: és dels diferencials.",
    "p": "22"
   },
   {
@@ -2283,7 +2283,7 @@
     "El nombre de pols que protegeix l'aparell"
    ],
    "a": 0,
-   "e": "Dades del magnetotèrmic: tensió màxima, corrent nominal, poder de tall, corba d'actuació (rapidesa de la desconnexió magnètica) i nombre de pols.",
+   "e": "Dades principals d'un magnetotèrmic:\n• Corba d'actuació: rapidesa de la desconnexió magnètica. ✔\n• Poder de tall: corrent màxim que pot tallar amb seguretat.\n• Tensió màxima.\n• Nombre de pols (1P, 1P+N, 2P...).",
    "p": "22"
   },
   {
@@ -2313,7 +2313,7 @@
     "En ambients especialment humits o de risc alt"
    ],
    "a": 3,
-   "e": "10 mA: ambients especialment humits o de risc alt; 30 mA: obligatori a habitatges; 100 o 300 mA: indústries i enllumenat públic.",
+   "e": "Sensibilitats de diferencial segons el manual:\n• 10 mA: ambients especialment humits o de risc alt. ✔\n• 30 mA: obligatori a habitatges.\n• 100 o 300 mA: indústries i enllumenat públic.\n• La xarxa de distribució no utilitza diferencials.",
    "p": "23"
   },
   {
@@ -2328,7 +2328,7 @@
     "Totes dues parts protegeixen només contra les sobretensions transitòries"
    ],
    "a": 1,
-   "e": "El magnetotèrmic protegeix la instal·lació (sobrecàrregues i curtcircuits) i el diferencial les persones (fuites a terra); segons quin dispari s'identifica l'origen de la fallada.",
+   "e": "Aparell combinat diferencial + magnetotèrmic:\n• Magnetotèrmic: protegeix la instal·lació (sobrecàrregues i curtcircuits).\n• Diferencial: protegeix les persones (fuites a terra).\nL'opció correcta és la que fa aquesta associació. ✔ Segons quin dels dos dispari, s'identifica l'origen de la fallada.",
    "p": "24"
   },
   {
@@ -2343,7 +2343,7 @@
     "El diferencial dispara abans que algú toqui la carcassa i no hi ha risc per a les persones"
    ],
    "a": 3,
-   "e": "Amb bona connexió a terra, el corrent de defecte va de seguida a terra, el diferencial detecta la fuita i dispara abans que ningú toqui la carcassa.",
+   "e": "Escenaris del diferencial segons el manual:\n• Defecte amb bona presa de terra: el corrent va de seguida a terra, el diferencial dispara abans que ningú toqui la carcassa i no hi ha risc. ✔\n• Defecte sense bona presa de terra: el corrent és petit i el diferencial no actua fins que una persona fa de camí a terra.\n• Sí que hi ha fuita a terra: és el diferencial qui actua, no el magnetotèrmic.",
    "p": "24"
   },
   {
@@ -2358,7 +2358,7 @@
     "Problemes de la xarxa que mantenen la tensió alta de manera sostinguda"
    ],
    "a": 1,
-   "e": "Les transitòries són pics molt elevats i molt breus (mil·lisegons) causats per llamps o maniobres a la xarxa. Els increments sostinguts són sobretensions permanents.",
+   "e": "Tipus de sobretensions:\n• Transitòries: pics molt elevats i breus (mil·lisegons) per llamps o maniobres a la xarxa. ✔\n• Permanents: increments sostinguts de tensió per problemes de la xarxa.\n• Les fuites a terra les detecta el diferencial i les sobrecàrregues, el magnetotèrmic.",
    "p": "25"
   },
   {
@@ -2373,7 +2373,7 @@
     "Sí, sempre que estiguin instal·lats a l'entrada del quadre, al costat de l'IGA"
    ],
    "a": 1,
-   "e": "Les proteccions DC als cables de les plaques protegeixen l'inversor dels pics induïts pels llamps, però no d'un impacte directe: calen parallamps específics, més complexos i costosos.",
+   "e": "Protecció contra llamps en fotovoltaica:\n• Protectors de sobretensions transitòries en DC: protegeixen l'inversor dels pics induïts pels llamps.\n• Impacte directe: no en protegeixen; calen parallamps específics, més complexos i costosos. ✔",
    "p": "25"
   },
   {
@@ -2403,7 +2403,7 @@
     "Corrent continu (amb indicació de polaritat) i continuïtat"
    ],
    "a": 3,
-   "e": "Els discriminadors habitualment també detecten corrent continu, amb indicació de polaritat, i continuïtat. Mesurar intensitat sense tocar és propi de la pinça amperimètrica.",
+   "e": "Aparells de mesura del manual:\n• Discriminador de tensió: a més de la tensió alterna, detecta corrent continu (amb polaritat) i continuïtat. ✔\n• Detector sense contacte: detecta tensió a distància.\n• Pinça amperimètrica: mesura intensitat sense tocar el conductor.\n• Multímetre: mesura també resistència, freqüència, temperatura...",
    "p": "27"
   },
   {
@@ -2433,7 +2433,7 @@
     "Perquè, si hi ha una realimentació accidental, la descàrrega vagi a terra i saltin les proteccions"
    ],
    "a": 3,
-   "e": "La quarta regla busca que, en cas de realimentació accidental, la descàrrega es produeixi a terra, no arribi al personal i saltin les proteccions.",
+   "e": "Les 5 regles d'or i la funció de cadascuna:\n• 2a, prevenir la realimentació: cadenats, bloquejos i senyals.\n• 3a, verificar l'absència de tensió: amb discriminador o voltímetre.\n• 4a, posar a terra i en curtcircuit: si hi ha una realimentació accidental, la descàrrega va a terra i salten les proteccions. ✔\n• 1a, desconnectar: amb atenció especial a bateries i condensadors.",
    "p": "29"
   },
   {
@@ -2478,7 +2478,7 @@
     "Després de la clau general, preferentment dins l'armari del comptador"
    ],
    "a": 3,
-   "e": "El filtre reté impureses que podrien provocar corrosió i va situat després de la clau general, preferentment dins l'armari del comptador.",
+   "e": "Ordre a l'armari del comptador general d'aigua: clau de tall general → filtre → comptador → aixeta de prova → vàlvula de retenció → clau de sortida.\n• Filtre: després de la clau general, preferentment dins l'armari del comptador. ✔\n• Davant de cada comptador divisionari: clau de tall (i darrere, vàlvula de retenció).\n• Part superior dels muntants: purga.",
    "p": "34"
   },
   {
@@ -2493,7 +2493,7 @@
     "Permet fer proves de pressió i de cabal sense haver de desmuntar el comptador"
    ],
    "a": 0,
-   "e": "La clau de sortida permet tallar el subministrament a l'edifici i facilita el muntatge i desmuntatge del comptador. Evitar retorns és funció de la vàlvula de retenció.",
+   "e": "Elements de l'armari del comptador general d'aigua:\n• Clau de sortida: talla el subministrament a l'edifici i facilita muntar i desmuntar el comptador. ✔\n• Vàlvula de retenció: evita que l'aigua retorni a la xarxa pública.\n• Aixeta o ràcord de prova: permet fer proves sense desmuntar el comptador.\n• Buidar els muntants: clau de pas amb aixeta de buidatge a la seva base.",
    "p": "34"
   },
   {
@@ -2553,7 +2553,7 @@
     "Dipòsits que acumulen petites aportacions d'aigua i les alliberen de cop per netejar les canonades"
    ],
    "a": 3,
-   "e": "Les càmeres de neteja acumulen petites aportacions d'aigua i les alliberen de forma sobtada; el buidatge ràpid facilita la neteja. Els altres són embornals, ràpids i ventilació.",
+   "e": "Elements del clavegueram:\n• Càmeres de neteja: acumulen petites aportacions d'aigua i les alliberen de cop per netejar les canonades. ✔\n• Ventilació: evita l'acumulació de gasos.\n• Embornals: recullen l'aigua de calçades i voreres.\n• Ràpids: controlen la velocitat en pendents pronunciats.",
    "p": "37"
   },
   {
@@ -2568,7 +2568,7 @@
     "El ramal que connecta l'edifici amb la claveguera municipal, del pou de registre al col·lector general"
    ],
    "a": 3,
-   "e": "L'escomesa de sanejament és el ramal principal que connecta l'edifici amb la claveguera municipal, des del pou de registre fins al col·lector general.",
+   "e": "Elements de sanejament segons el manual:\n• Escomesa de sanejament: ramal que connecta l'edifici amb la claveguera municipal, del pou de registre al col·lector general. ✔\n• Collet de presa i clau exterior: escomesa d'aigua potable.\n• Fossa sèptica: s'usa on no hi ha clavegueram.\n• Conducte vertical de pluvials: baixant.",
    "p": "38"
   },
   {
@@ -2583,7 +2583,7 @@
     "15 m"
    ],
    "a": 3,
-   "e": "La connexió dels baixants es fa amb una arqueta de peu de baixant no sifònica i cal preveure registres cada 15 metres.",
+   "e": "Xifres de sanejament i clavegueram segons el manual:\n• Registres als col·lectors soterrats: cada 15 m. ✔\n• Ventilació de clavegueres: cada 250 m (alçada mínima de 9 m).\n• Pendent mínim dels col·lectors soterrats: 2%.",
    "p": "39"
   },
   {
@@ -2598,7 +2598,7 @@
     "La clau d'edifici, la clau d'usuari i el muntant"
    ],
    "a": 1,
-   "e": "Els elements principals de la instal·lació de butà són la bombona (UD-125), el regulador de pressió i el tub flexible homologat.",
+   "e": "Instal·lacions de gas segons el manual:\n• Butà domèstic: bombona (UD-125), regulador de pressió i tub flexible. ✔\n• Comptador, clau d'escomesa, clau d'edifici, d'usuari i muntant: són de les instal·lacions de gas canalitzat.",
    "p": "40"
   },
   {
@@ -2628,7 +2628,7 @@
     "Entre 16 i 60 bar, com a màxim"
    ],
    "a": 2,
-   "e": "Xarxa bàsica: més de 60 bar; transport secundari: 16-60 bar; distribució: fins a 16 bar en trams principals.",
+   "e": "Pressions de les xarxes de gas natural:\n• Xarxa bàsica (transport primari): més de 60 bar. ✔\n• Transport secundari: 16-60 bar.\n• Distribució: fins a 16 bar en trams principals.",
    "p": "42"
   },
   {
@@ -2643,7 +2643,7 @@
     "Opera sempre a pressions superiors a 60 bar per evitar talls de subministrament"
    ],
    "a": 0,
-   "e": "Les xarxes de distribució poden ser ramificades (un únic camí) o mallades (més d'un itinerari, millorant la continuïtat i reduint talls).",
+   "e": "Tipus de xarxes de distribució de gas:\n• Mallada: el gas pot arribar per més d'un itinerari; millor continuïtat i menys talls. ✔\n• Ramificada: un únic camí.\nLes pressions superiors a 60 bar són de la xarxa bàsica de transport.",
    "p": "42"
   },
   {
@@ -2658,7 +2658,7 @@
     "El polietilè"
    ],
    "a": 1,
-   "e": "El coure és el més habitual a l'interior dels habitatges. El polietilè, com a criteri general, no s'instal·la en trams interiors, i l'acer galvanitzat està en desús.",
+   "e": "Materials de les canonades de gas segons el manual:\n• Coure: el més habitual a l'interior dels habitatges. ✔\n• Polietilè: xarxes enterrades i escomeses; no s'instal·la als trams interiors.\n• Acer galvanitzat: en desús, només en instal·lacions antigues.\n• PVC: no és material de gas (el PVC gris és de desguassos).",
    "p": "43"
   },
   {
@@ -2673,7 +2673,7 @@
     "Només quan l'edifici no té clau d'escomesa"
    ],
    "a": 1,
-   "e": "La clau de muntant col·lectiu talla el gas als usuaris d'un mateix muntant o sector, s'instal·la quan hi ha més d'un muntant col·lectiu i ha de ser accessible de grau 2 o 3.",
+   "e": "Claus de gas segons el manual:\n• Clau de muntant col·lectiu: s'instal·la quan hi ha més d'un muntant col·lectiu; talla els usuaris d'un muntant o sector (grau 2 o 3). ✔\n• Clau d'escomesa: al límit de propietat, talla tota la instal·lació.\n• Clau d'usuari: talla un sol abonat.",
    "p": "44"
   },
   {
@@ -2688,7 +2688,7 @@
     "Al costat de cada aparell, i no s'ha de confondre amb la vàlvula de l'aparell"
    ],
    "a": 1,
-   "e": "La clau de comptador està immediatament a l'entrada del comptador (o del regulador si es connecta directament al comptador) i en algunes instal·lacions coincideix amb la clau d'usuari.",
+   "e": "Claus de gas segons el manual:\n• Clau de comptador: immediatament a l'entrada del comptador; pot coincidir amb la clau d'usuari. ✔\n• Clau d'escomesa: al límit de la propietat, accessible des de l'exterior.\n• Clau d'aparell: al costat de cada aparell (no confondre amb la vàlvula de l'aparell).",
    "p": "45"
   },
   {
@@ -2718,7 +2718,7 @@
     "Barrejar el gas amb l'aire (comburent) per garantir una combustió correcta"
    ],
    "a": 3,
-   "e": "L'element distintiu dels gasodomèstics és el cremador, que barreja el gas amb l'aire (comburent). Reduir pressió és funció del regulador i evacuar fums, dels conductes d'evacuació.",
+   "e": "Elements de les instal·lacions de gas:\n• Cremador: barreja el gas amb l'aire (comburent) per a una combustió correcta. ✔\n• Conductes d'evacuació: treuen a l'exterior els productes de la combustió.\n• Tub flexible de seguretat: talla el gas si es desprèn.\n• Regulador: redueix la pressió a la de servei.",
    "p": "47"
   },
   {
@@ -2736,7 +2736,7 @@
     "Utilització de casc, guants i calçat de seguretat aïllant."
    ],
    "a": 3,
-   "e": "Les 5 regles d’or són: desconnectar, prevenir la realimentació, verificar l’absència de tensió, posar a terra i en curtcircuit, i protegir i senyalitzar la zona. Els EPI aïllants són recomanables, però no són cap de les cinc etapes.",
+   "e": "Les 5 regles d'or per treballar sense tensió són:\n• 1. Desconnectar.\n• 2. Prevenir la realimentació.\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar la zona.\nL'ús de casc, guants i calçat aïllant no és cap de les cinc etapes. ✔",
    "p": "28 i 29"
   },
   {
@@ -2754,7 +2754,7 @@
     "El PIA hauria de desconnectar el circuit, per tant segurament hauràs d’anar a buscar una altra manta."
    ],
    "a": 3,
-   "e": "I = P/V = 5.000/230 ≈ 21,7 A, per sobre dels 16 A del PIA. El magnetotèrmic protegeix cada circuit davant de sobrecàrregues i saltarà. L’ICP limita la potència de tota la instal·lació i no substitueix la protecció de cada circuit.",
+   "e": "Càlcul i protecció:\n• Pas 1: I = P/V = 5.000 / 230 ≈ 21,7 A.\n• Pas 2: el PIA del circuit és de 16 A, i 21,7 A el superen.\n• Resultat: el PIA desconnectarà el circuit. ✔\nL'ICP limita la potència de tota la instal·lació i no substitueix la protecció de cada circuit.",
    "p": "20 i 21"
   },
   {
@@ -2772,7 +2772,7 @@
     "Per tornar a donar tensió a la instal·lació amb seguretat s’han de desfer els cinc passos, però en ordre invers."
    ],
    "a": 3,
-   "e": "L’ordre és: 1) desconnectar, 2) prevenir la realimentació, 3) verificar l’absència de tensió, 4) posar a terra i en curtcircuit, 5) protegir i senyalitzar. Desconnectar va primer, la verificació va abans de la posada a terra i la realimentació és el pas 2. Per reposar la tensió es desfan en ordre invers.",
+   "e": "Ordre de les 5 regles d'or:\n• 1. Desconnectar.\n• 2. Prevenir la realimentació.\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar.\nPer reposar la tensió es desfan en ordre invers. ✔ Els distractors posen la senyalització primer, la posada a terra abans de verificar o la realimentació al final.",
    "p": "28 i 29"
   },
   {
@@ -2790,7 +2790,7 @@
     "De sobrevoltatges perquè, en cas de donar-se, es fongui i desconnecti el circuit i eviti contactes indirectes que podrien causar danys als usuaris."
    ],
    "a": 1,
-   "e": "Els fusibles es fonen quan el corrent supera el valor nominal i protegeixen cables i equips contra sobrecàrregues i curtcircuits (sobreintensitats), no contra sobretensions. Protegeixen el que alimenten, és a dir, el cablejat aigües avall (per exemple, els fusibles de la CGP protegeixen la línia general d'alimentació).",
+   "e": "Segons el manual, els fusibles:\n• Es fonen quan el corrent supera el nominal i protegeixen contra sobreintensitats (sobrecàrregues i curtcircuits).\n• Protegeixen el que alimenten, el cablejat aigües avall (els de la CGP protegeixen la LGA). ✔\n• No protegeixen de sobrevoltatges (això ho fan els protectors de sobretensions) ni de contactes indirectes (el diferencial).",
    "p": "21"
   },
   {
@@ -2808,7 +2808,7 @@
     "L’interruptor general de maniobra i el fusible de seguretat."
    ],
    "a": 0,
-   "e": "La derivació individual comença a l'embarrat general amb els fusibles de seguretat, comprèn l'equip de mesura (comptador) i acaba als dispositius generals de comandament i protecció de l'habitatge, el primer dels quals és l'ICP (quan n'hi ha). Per tant, el comptador queda entre el fusible de seguretat i l'ICP.",
+   "e": "Ordre de la derivació individual:\n• 1. Embarrat general amb els fusibles de seguretat.\n• 2. Equip de mesura (comptador).\n• 3. Quadre de l'usuari, el primer element del qual és l'ICP (quan n'hi ha), i després l'IGA.\nPer tant, el comptador queda entre el fusible de seguretat i l'ICP. ✔",
    "p": "18"
   },
   {
@@ -2826,7 +2826,7 @@
     "L ’interruptor diferencial general i també l’interruptor de control de potència (ICP)."
    ],
    "a": 1,
-   "e": "La CGP conté els fusibles que protegeixen la línia general d'alimentació, que es posen als conductors de fase. Els diferencials i l'ICP formen part del quadre interior de cada usuari (la xarxa de distribució no utilitza diferencials), i el conductor de terra no s'ha d'interrompre mai.",
+   "e": "Segons el manual:\n• CGP: fusibles als conductors de fase, que protegeixen la LGA. ✔\n• El conductor de terra no s'interromp mai amb fusibles.\n• Diferencials i ICP són al quadre interior de cada usuari; la xarxa no fa servir diferencials.",
    "p": "18"
   },
   {
@@ -2844,7 +2844,7 @@
     "El trobarem ubicat preferentment sobre façanes exteriors dels edificis, en llocs d'accés lliure i permanent."
    ],
    "a": 3,
-   "e": "Els interruptors diferencials són al quadre general de comandament i protecció, a l'inici de la instal·lació interior de cada usuari, no a la façana. La resta és correcta: hi pot haver un o diversos diferencials, el de 30 mA és el dels habitatges i el botó Test provoca una fuita interna per comprovar-ne el funcionament.",
+   "e": "Sobre l'interruptor diferencial:\n• Situat a les façanes exteriors: FALSA, és al quadre general de comandament i protecció de cada usuari. ✔\n• Pot haver-hi un diferencial per circuit en lloc d'un de general: certa.\n• 30 mA com a protecció complementària en habitatges: certa.\n• El botó de test provoca una fuita interna per comprovar-lo: certa.",
    "p": "20"
   },
   {
@@ -2862,7 +2862,7 @@
     "Assegurar que la presa de terra està dins dels 500 ohms."
    ],
    "a": 1,
-   "e": "El diferencial és la protecció més important per a les persones: detecta fuites de corrent a terra i desconnecta. El de 30 mA dels habitatges correspon al llindar crític de fibril·lació ventricular. No limita el consum (això ho fa l'ICP o el comptador).",
+   "e": "Dispositius i funcions:\n• Diferencial: detecta fuites a terra i desconnecta; el de 30 mA dels habitatges correspon al llindar crític de fibril·lació ventricular. ✔\n• Limitar el consum: ICP o comptador intel·ligent.\n• La resistència de la presa de terra no la verifica el diferencial.",
    "p": "23"
   },
   {
@@ -2880,7 +2880,7 @@
     "És un magnetotèrmic"
    ],
    "a": 3,
-   "e": "L'IGA és un magnetotèrmic situat al principi del quadre que protegeix tota la instal·lació i antigament es coneixia com a ICP, que a més limitava la potència contractada (avui ho fa el comptador intel·ligent).",
+   "e": "Segons el manual:\n• ICP: el nom antic de l'IGA, un magnetotèrmic, que a més limitava la potència contractada (avui ho fa el comptador intel·ligent). ✔\n• Diferencial: és un altre dispositiu (fuites a terra).\nLes altres opcions no tenen relació amb el material elèctric.",
    "p": "22"
   },
   {
@@ -2898,7 +2898,7 @@
     "Totes les respostes són incorrectes"
    ],
    "a": 1,
-   "e": "L'ICP limita la potència a la contractada: P = V·I = 220 V × 50 A = 11.000 W = 11 kW. No hi poden circular 60 A perquè l'ICP talla abans, i cada PIA només protegeix el seu circuit, no actua segons el corrent total.",
+   "e": "Funcions de l'ICP i dels PIA:\n• ICP: limita la potència contractada: P = 220 V × 50 A = 11.000 W = 11 kW. ✔\n• No hi poden circular 60 A: l'ICP talla abans.\n• Cada PIA protegeix el seu circuit; no actua segons el corrent total.",
    "p": "20"
   },
   {
@@ -2932,7 +2932,7 @@
     "Alta velocitat (AVE): 25.000 V DC."
    ],
    "a": 2,
-   "e": "El manual dona: TRAM 750 V DC, metro i FGC 1.500 V DC, ADIF convencional 3.000 V DC i AVE 25.000 V AC. Els distractors intercanvien les tensions del tramvia i el metro, o canvien el tipus de corrent de l'AVE.",
+   "e": "Tensions ferroviàries segons el manual:\n• Tramvia (TRAM): 750 V DC.\n• Metro i FGC: 1.500 V DC.\n• ADIF convencional: 3.000 V DC. ✔\n• AVE: 25.000 V AC (altern, no continu).\nEls distractors intercanvien tramvia i metro, o canvien el tipus de corrent de l'AVE.",
    "p": "9"
   },
   {
@@ -2948,7 +2948,7 @@
     "Un tipus particular de central, com la cogeneració."
    ],
    "a": 0,
-   "e": "A la solar-tèrmica, la calor concentrada del sol escalfa un fluid que produeix vapor i fa girar turbines; per això és una central rotativa tèrmica. La trampa és associar-la a la fotovoltaica, que és no rotativa perquè no té parts mòbils.",
+   "e": "Classificació de centrals segons el manual:\n• Solar-tèrmica: rotativa tèrmica (la calor del sol produeix vapor que fa girar turbines). ✔\n• No rotativa: fotovoltaica (sense parts mòbils).\n• Rotativa no tèrmica: eòlica i hidràulica.\n• Tipus particulars: cicle combinat, cogeneració i hidràulica reversible.",
    "p": "10"
   },
   {
@@ -2964,7 +2964,7 @@
     "Les centrals nuclears."
    ],
    "a": 1,
-   "e": "Com a centrals de punta, el manual cita algunes hidràuliques i les de motors de combustió interna; com a centrals de regulació, les hidràuliques i les de cicle combinat. Les hidràuliques surten en tots dos grups i les nuclears són centrals de fons.",
+   "e": "Paper de les centrals en l'equilibri generació-demanda:\n• Motors de combustió interna: només de punta. ✔\n• Hidràuliques: de regulació i també (algunes) de punta.\n• Cicle combinat: de regulació.\n• Nuclears: de fons.",
    "p": "11"
   },
   {
@@ -2980,7 +2980,7 @@
     "Porta dos circuits trifàsics sense neutre."
    ],
    "a": 3,
-   "e": "El manual explica que el transport i la distribució en mitja tensió es fan en corrent altern trifàsic sense neutre: sempre hi ha 3 conductors, o 6 si hi ha dos circuits. No parla de conductors duplicats per fase ni de neutre en aquestes línies, i l'HVDC només l'esmenta per a una interconnexió soterrada amb França.",
+   "e": "El transport i la distribució en MT es fan en trifàsica sense neutre:\n• 3 cables: un circuit trifàsic.\n• 6 cables: dos circuits trifàsics. ✔\nEl manual no parla de conductors duplicats per fase ni de neutre en aquestes línies, i l'HVDC només surt per a una interconnexió soterrada amb França.",
    "p": "13"
   },
   {
@@ -2996,7 +2996,7 @@
     "220 kV."
    ],
    "a": 0,
-   "e": "La regla és d'uns 11 kV per peça o disc: 12 · 11 = 132 kV. El 120 kV surt de comptar 10 kV per disc i el 220 kV correspon a l'exemple de 20 peces del manual.",
+   "e": "Regla aproximada del manual: uns 11 kV per peça o disc.\n• 12 discos · 11 kV = 132 kV. ✔\n• 120 kV: surt de comptar 10 kV per disc.\n• 220 kV: és l'exemple del manual, amb 20 peces.",
    "p": "14"
   },
   {
@@ -3012,7 +3012,7 @@
     "CGP, LGA, embarrat general, interruptor general de maniobra i derivació individual."
    ],
    "a": 1,
-   "e": "La CGP marca l'inici de la instal·lació de l'usuari; la LGA la uneix amb la centralització; l'IGM se situa entre la LGA i l'embarrat general, i d'aquest surten les derivacions individuals. Els distractors canvien la posició de l'IGM o de la LGA.",
+   "e": "Ordre de la instal·lació d'enllaç amb comptadors centralitzats:\n• 1. CGP: inici de la instal·lació de l'usuari.\n• 2. LGA: uneix la CGP amb la centralització.\n• 3. IGM: entre la LGA i l'embarrat general.\n• 4. Embarrat general.\n• 5. Derivacions individuals.\nAquest és l'ordre correcte. ✔ Els distractors canvien la posició de l'IGM o de la LGA.",
    "p": "18"
   },
   {
@@ -3028,7 +3028,7 @@
     "ICP: limita la potència demandada segons la potència contractada."
    ],
    "a": 2,
-   "e": "Els PIA protegeixen individualment cada circuit davant de sobrecàrregues i curtcircuits, però no detecten fuites a terra: aquesta és la funció del diferencial (ID). Les altres tres associacions són literals del manual.",
+   "e": "Dispositius del quadre interior i funcions:\n• PIA: protegeix el seu circuit de sobrecàrregues i curtcircuits; NO detecta fuites a terra. ✔ És l'associació incorrecta.\n• IGA: talla tota la instal·lació i la protegeix de sobrecàrregues i curtcircuits.\n• ID (diferencial): contactes indirectes i fuites a terra.\n• ICP: limita la potència contractada.",
    "p": "20"
   },
   {
@@ -3044,7 +3044,7 @@
     "És bimetàl·lic i actua quan hi circula massa corrent durant un temps."
    ],
    "a": 3,
-   "e": "El mecanisme tèrmic és bimetàl·lic i actua davant de sobrecàrregues, quan hi circula massa corrent durant un temps. El magnètic (electroimant) actua gairebé instantàniament en cas de curtcircuit. Les fuites a terra les detecta el diferencial.",
+   "e": "Mecanismes d'un magnetotèrmic:\n• Tèrmic: bimetàl·lic; actua quan circula massa corrent durant un temps (sobrecàrrega). ✔\n• Magnètic: electroimant; actua gairebé instantàniament en un curtcircuit.\n• Les fuites a terra les detecta el diferencial.\nEls distractors intercanvien les característiques dels dos mecanismes.",
    "p": "21-22"
   },
   {
@@ -3060,7 +3060,7 @@
     "Només es produeix en DC, perquè en AC el corrent s'inverteix 100 vegades per segon."
    ],
    "a": 0,
-   "e": "El manual explica que l'arc és més fàcil d'extingir en AC, perquè el corrent passa per zero, i més perillós en DC i a tensions elevades. En AC també hi pot haver arc: simplement s'extingeix amb més facilitat.",
+   "e": "Arc en retirar un fusible sota càrrega:\n• En AC: més fàcil d'extingir, perquè el corrent passa per zero.\n• En DC (i a tensions elevades): més perillós. ✔\nEn AC també hi pot haver arc; simplement s'extingeix amb més facilitat.",
    "p": "21"
   },
   {
@@ -3076,7 +3076,7 @@
     "El diferencial només actua si la carcassa de l'aparell està connectada a terra."
    ],
    "a": 1,
-   "e": "En el contacte directe, el cos tanca el circuit cap a terra i el diferencial dispara: hi ha xoc, però limitat en durada i intensitat. Disparar abans que algú toqui res és el que passa en el defecte d'aïllament amb una bona presa de terra.",
+   "e": "Escenaris del diferencial segons el manual:\n• Contacte directe: el cos tanca el circuit cap a terra; hi ha xoc, però el diferencial en redueix la durada i la intensitat. ✔\n• Defecte d'aïllament amb bona presa de terra: el diferencial dispara abans que algú toqui la carcassa.\n• Defecte sense bona presa de terra: actua quan la persona fa de camí a terra (uns 30 mA un instant).",
    "p": "24"
   },
   {
@@ -3092,7 +3092,7 @@
     "El detector sense contacte."
    ],
    "a": 2,
-   "e": "El manual diu que, a diferència de les altres eines, el multímetre o tester dona un valor precís. El discriminador només indica, sobre una escala lluminosa, al voltant de quin nivell de tensió som; el buscapols i el detector sense contacte només avisen de si hi ha tensió.",
+   "e": "Aparells de mesura segons el manual:\n• Voltímetre o tester (multímetre): dona un valor precís de la magnitud. ✔\n• Discriminador: indica sobre una escala lluminosa el nivell aproximat.\n• Buscapols: només s'encén si hi ha tensió.\n• Detector sense contacte: només avisa (llum i so).",
    "p": "27-28"
   },
   {
@@ -3108,7 +3108,7 @@
     "500 V AC."
    ],
    "a": 3,
-   "e": "Per a tensions de xarxa el manual indica 500 V AC: corrent altern i un rang d'escala superior al valor esperat (230/400 V). Els 200 V DC són la posició per a les bateries d'un camió, i 200 V AC es quedaria curt.",
+   "e": "Posicions del multímetre segons el manual (rang superior al valor esperat):\n• Tensió de xarxa (230/400 V AC): 500 V AC. ✔\n• Bateries d'un camió (24 V DC): 200 V DC.\n• 200 V AC es quedaria curt per a la xarxa.\n• 500 V DC és corrent continu, i la xarxa és alterna.",
    "p": "28"
   },
   {
@@ -3124,7 +3124,7 @@
     "Els embornals."
    ],
    "a": 2,
-   "e": "Els sobreeixidors deriven l'excés d'aigua de pluja cap a un curs natural quan la topografia ho permet. Els ràpids s'intercalen en pendents massa pronunciats per controlar la velocitat de l'aigua, les càmeres de neteja acumulen aigua i l'alliberen de cop per netejar les canonades, i els embornals recullen l'aigua de calçades i voreres.",
+   "e": "Elements del clavegueram:\n• Sobreeixidors: en xarxes unitàries, deriven l'excés de pluja a un curs natural. ✔\n• Ràpids: controlen la velocitat en pendents pronunciats.\n• Càmeres de neteja: acumulen aigua i l'alliberen de cop per netejar.\n• Embornals: recullen l'aigua de calçades i voreres.",
    "p": "37-38"
   },
   {
@@ -3140,7 +3140,7 @@
     "S'han de preveure registres cada 25 metres per a la inspecció i el manteniment."
    ],
    "a": 1,
-   "e": "Cada arqueta només pot rebre un col·lector per cada cara. L'angle entre l'entrada i la sortida ha de ser superior a 90°, l'arqueta de peu de baixant ha de ser no sifònica i els registres s'han de preveure cada 15 metres.",
+   "e": "Arquetes i col·lectors de sanejament segons el manual:\n• Cada arqueta només pot rebre un col·lector per cada cara: correcta. ✔\n• L'angle entre entrada i sortida ha de ser superior a 90° (no inferior).\n• L'arqueta de peu de baixant ha de ser no sifònica.\n• Els registres van cada 15 m (no 25).",
    "p": "39"
   },
   {
@@ -3156,7 +3156,7 @@
     "Un filtre de tipus Y, una vàlvula de retenció, el comptador general i una clau de sortida."
    ],
    "a": 2,
-   "e": "A la base dels muntants cal una vàlvula de retenció, una clau de tall de manteniment i una clau de pas amb aixeta o tap de buidatge. Els dispositius de purga van a la part superior, i el filtre i la clau de sortida són a l'armari del comptador general.",
+   "e": "Elements dels muntants d'aigua i de l'armari del comptador:\n• Base del muntant: vàlvula de retenció, clau de tall de manteniment i clau de pas amb aixeta o tap de buidatge. ✔\n• Part superior del muntant: dispositius de purga.\n• Davant de cada comptador divisionari: clau de tall (i darrere, vàlvula de retenció).\n• Filtre i clau de sortida: a l'armari del comptador general.",
    "p": "35"
   },
   {
@@ -3172,7 +3172,7 @@
     "La clau d'usuari."
    ],
    "a": 3,
-   "e": "La clau d'usuari ha de ser accessible amb grau 2 per a la subministradora des de zones comunes. La clau d'escomesa ho ha de ser amb grau 1 o 2 des de zona pública, la d'edifici habitualment amb grau 2 o 3, i la de connexió d'aparell, amb grau 1 per a l'usuari.",
+   "e": "Accessibilitat de les claus de gas segons el manual:\n• Clau d'usuari: grau 2 per a la subministradora, des de zones comunes. ✔\n• Clau d'escomesa: grau 1 o 2 des de zona pública.\n• Clau d'edifici: habitualment grau 2 o 3.\n• Clau de connexió d'aparell: grau 1 per a l'usuari.",
    "p": "44-45"
   },
   {
@@ -3188,7 +3188,7 @@
     "La clau d'usuari."
    ],
    "a": 0,
-   "e": "El manual diu que la clau d'edifici no sempre existeix: en instal·lacions domèstiques sovint no es col·loca perquè aquesta funció la fa la clau d'escomesa. La clau de muntant col·lectiu s'instal·la quan hi ha més d'un muntant, i la de comptador pot coincidir amb la d'usuari.",
+   "e": "Claus de gas segons el manual:\n• Clau d'edifici: sovint no es col·loca en instal·lacions domèstiques perquè la seva funció ja la fa la clau d'escomesa. ✔\n• Clau de muntant col·lectiu: s'instal·la quan hi ha més d'un muntant.\n• Clau de comptador: pot coincidir amb la clau d'usuari.\n• Clau d'usuari: separa la instal·lació comuna de la individual.",
    "p": "44"
   },
   {
@@ -3204,7 +3204,7 @@
     "Directament a les subestacions elevadores de les centrals."
    ],
    "a": 1,
-   "e": "A la xarxa de mitja tensió s'hi connecten les centrals mitjanes i petites i els consumidors mitjans (ferrocarril, grans indústries). La xarxa de transport només connecta excepcionalment grans consumidors, com indústries metal·lúrgiques, químiques o refineries.",
+   "e": "Qui es connecta a cada xarxa:\n• Mitja tensió: centrals mitjanes i petites, i consumidors mitjans (ferrocarril, grans indústries). ✔\n• Transport (REE): grans centrals i, excepcionalment, grans consumidors (metal·lúrgiques, químiques, refineries).\n• Baixa tensió: llars, comerços i indústries petites.",
    "p": "12"
   },
   {
@@ -3220,7 +3220,7 @@
     "Acer: termofusió."
    ],
    "a": 2,
-   "e": "El polietilè s'uneix per electrofusió o termofusió. L'acer té unions soldades o embridades, el coure es solda o s'uneix amb accessoris mecànics homologats i l'acer galvanitzat sol tenir unions roscades.",
+   "e": "Materials de canonada de gas i tipus d'unió:\n• Polietilè: electrofusió o termofusió. ✔\n• Acer: unions soldades o embridades.\n• Coure: soldat o amb accessoris mecànics homologats.\n• Acer galvanitzat: sol tenir unions roscades.",
    "p": "43"
   },
   {
@@ -3236,7 +3236,7 @@
     "IGA, protecció contra sobretensions, diferencials i PIA."
    ],
    "a": 3,
-   "e": "Seguint l'alimentació, el manual enumera l'ICP (si n'hi ha), l'IGA, la protecció contra sobretensions, els diferencials i, finalment, els PIA de cada circuit. També diu que les sobretensions s'instal·len a l'entrada del quadre, al costat de l'IGA.",
+   "e": "Recorregut de l'alimentació al quadre general, segons el manual:\n• 1. ICP (si n'hi ha).\n• 2. IGA.\n• 3. Protecció contra sobretensions (al costat de l'IGA, a l'entrada).\n• 4. Diferencials.\n• 5. PIA de cada circuit.\nOrdre correcte: IGA, sobretensions, diferencials i PIA. ✔",
    "p": "20, 25"
   },
   {
@@ -3253,7 +3253,7 @@
     "Desconnectar la font d'alimentació; prevenir qualsevol possible realimentació; verificar l'absència de tensió; posar a terra i en curtcircuit; protegir i senyalitzar la zona de treball."
    ],
    "a": 3,
-   "e": "Apartat 2.5. Les 5 regles d'or s'han d'aplicar estrictament i en l'ordre establert:\n· 1) Desconnectar la font d'alimentació\n· 2) Prevenir qualsevol possible realimentació\n· 3) Verificar l'absència de tensió\n· 4) Posar a terra i en curtcircuit\n· 5) Protegir i senyalitzar la zona de treball\nEn una opció s'ha avançat la verificació de l'absència de tensió davant de la prevenció de la realimentació, i en una altra s'ha posat a terra abans de verificar l'absència de tensió: l'ordre és part de la regla. Comprovar el diferencial amb el botó de test no és cap de les 5 regles d'or (substitueix la posada a terra i en curtcircuit).",
+   "e": "Apartat 2.5. Les 5 regles d'or, en l'ordre establert:\n• 1. Desconnectar la font d'alimentació.\n• 2. Prevenir qualsevol possible realimentació.\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar la zona de treball.\nErrors dels distractors: una opció avança la verificació, una altra posa a terra abans de verificar, i el botó de test del diferencial no és cap regla.",
    "p": "28-29"
   },
   {
@@ -3270,7 +3270,7 @@
     "Alçada de la torre, separació entre els cables, llargada dels aïlladors, cables de protecció o guarda, plaques d'identificació i disposició en l'espai."
    ],
    "a": 3,
-   "e": "Apartat 2.2.4 a). Per distingir una línia d'alta tensió d'una de mitja tensió el manual dona aquests trucs:\n· L'alçada de la torre\n· La separació entre els cables\n· La llargada dels aïlladors (regla aproximada d'11 kV per disc)\n· Els cables de protecció o guarda\n· Les plaques d'identificació\n· La disposició en l'espai (les de transport passen per sobre)\nEl color dels aïlladors no és cap criteri (el que compta és la seva llargada). La llista de cinc elements omet els cables de protecció o guarda. Els quatre cables (tres fases i neutre) són propis de la xarxa de baixa tensió; l'AT i la MT van en trifàsica sense neutre.",
+   "e": "Apartat 2.2.4 a). Trucs per distingir alta i mitja tensió:\n• L'alçada de la torre.\n• La separació entre els cables.\n• La llargada dels aïlladors (uns 11 kV per disc).\n• Els cables de protecció o guarda.\n• Les plaques d'identificació.\n• La disposició en l'espai (les de transport passen per sobre).\nErrors dels distractors: el color dels aïlladors no és cap criteri; la llista de cinc omet els cables de guarda; els quatre cables són de la baixa tensió.",
    "p": "13-14"
   },
   {
@@ -3287,7 +3287,7 @@
     "Centrals de fons, centrals de regulació i centrals no rotatives."
    ],
    "a": 2,
-   "e": "Apartat 2.2.2. Per garantir l'equilibri entre generació i demanda:\n· Centrals de fons: funcionen contínuament per cobrir la demanda mínima (sobretot nuclears)\n· Centrals de regulació: ajusten la potència a les variacions previstes (hidràuliques i cicle combinat)\n· Centrals de punta: s'activen i s'aturen ràpidament davant pics sobtats\nEl cicle combinat és un tipus particular de central (apartat 2.2.1 c), que fa funcions de regulació, però no és una de les tres categories. Les «centrals de reserva» no apareixen al manual. Les centrals no rotatives pertanyen a la classificació segons la tecnologia de generació.",
+   "e": "Apartat 2.2.2. Segons el seu paper en l'equilibri generació-demanda:\n• Centrals de fons: cobreixen la demanda mínima de manera contínua (sobretot nuclears).\n• Centrals de regulació: s'ajusten a les variacions previstes (hidràuliques i cicle combinat).\n• Centrals de punta: s'activen i s'aturen ràpidament davant pics sobtats.\nErrors dels distractors: el cicle combinat és un tipus particular de central; les «de reserva» no hi surten; les no rotatives són una altra classificació.",
    "p": "11"
   },
   {
@@ -3304,7 +3304,7 @@
     "Clau d'escomesa, clau d'edifici, clau de muntant col·lectiu, clau d'usuari, clau de comptador i clau de sortida."
    ],
    "a": 2,
-   "e": "Apartat 4.2.1 b). Segons la ubicació, les claus de pas de gas són:\n· Clau d'escomesa\n· Clau d'edifici (no sempre existeix)\n· Clau de muntant col·lectiu\n· Clau d'usuari\n· Clau de comptador\n· Clau de connexió d'aparell\nLa clau de tall exterior i la clau de sortida són elements de la instal·lació d'aigua (escomesa i armari del comptador general), no claus de gas. La llista de cinc elements omet la clau d'edifici.",
+   "e": "Apartat 4.2.1 b). Segons la ubicació, les claus de pas de gas són:\n• Clau d'escomesa.\n• Clau d'edifici (no sempre existeix).\n• Clau de muntant col·lectiu.\n• Clau d'usuari.\n• Clau de comptador.\n• Clau de connexió d'aparell.\nErrors dels distractors: la clau de tall exterior i la clau de sortida són de la instal·lació d'aigua; la llista de cinc omet la clau d'edifici.",
    "p": "44-45"
   },
   {
@@ -3321,7 +3321,7 @@
     "Detector sense contacte, tornavís buscapols, discriminador de tensió, voltímetre/tester i pinça amperimètrica."
    ],
    "a": 3,
-   "e": "Apartat 2.4. Els aparells de mesura que descriu el manual són:\n· Detector sense contacte\n· Tornavís buscapols\n· Discriminador de tensió\n· Voltímetre/tester (multímetre)\n· Pinça amperimètrica\nL'explosímetre no és un aparell de mesura elèctric i no surt en aquest apartat. La llista de quatre elements omet el discriminador de tensió. La perxa de salvament és una eina dielèctrica de protecció (apartat 2.6.2), no un aparell de mesura.",
+   "e": "Apartat 2.4. Els aparells de mesura del manual són:\n• Detector sense contacte.\n• Tornavís buscapols.\n• Discriminador de tensió.\n• Voltímetre/tester (multímetre).\n• Pinça amperimètrica.\nErrors dels distractors: l'explosímetre no és un aparell elèctric d'aquest apartat; la llista de quatre omet el discriminador; la perxa de salvament és una eina de protecció.",
    "p": "26-28"
   },
   {
@@ -3338,7 +3338,7 @@
     "Cicle combinat, cogeneració, hidràuliques reversibles i piles d'hidrogen."
    ],
    "a": 2,
-   "e": "Apartat 2.2.1 c). Els tipus particulars de centrals de generació són:\n· Cicle combinat (turbina de gas i de vapor aprofitant la calor residual)\n· Cogeneració (aprofiten la calor per a processos industrials)\n· Hidràuliques reversibles (generen o bomben aigua entre dos embassaments)\nLes solar-tèrmiques són un tipus de central tèrmica amb màquines rotatives. Les centrals de punta pertanyen a la classificació segons l'equilibri entre generació i demanda. Les piles d'hidrogen són un element de més: el manual les esmenta com a sistemes no rotatius en desenvolupament.",
+   "e": "Apartat 2.2.1 c). Els tipus particulars de centrals són:\n• Cicle combinat: turbina de gas i de vapor aprofitant la calor residual.\n• Cogeneració: aprofiten la calor per a processos industrials.\n• Hidràuliques reversibles: generen o bomben aigua entre dos embassaments.\nErrors dels distractors: les solar-tèrmiques són rotatives tèrmiques; les de punta són d'una altra classificació; les piles d'hidrogen són sistemes no rotatius en desenvolupament.",
    "p": "10-11"
   },
   {
@@ -3355,7 +3355,7 @@
     "Separatives (una per a aigües negres i grises i una per a pluvials), mallades (totes interconnectades) o ramificades (un únic camí)."
    ],
    "a": 0,
-   "e": "Apartat 3.2. Segons el municipi, les xarxes poden ser:\n· Separatives: una per a aigües negres i grises i una altra per a pluvials\n· Unitàries: totes juntes\n· Només per a aigües negres i grises\nEn una opció la xarxa separativa està mal repartida (les grises van amb les negres, no amb les pluvials). Una altra canvia la tercera modalitat per «només pluvials». Mallades i ramificades és la classificació de les xarxes de distribució de gas.",
+   "e": "Apartat 3.2. Segons el municipi, les xarxes de sanejament poden ser:\n• Separatives: una per a aigües negres i grises, i una altra per a pluvials.\n• Unitàries: totes juntes.\n• Només per a aigües negres i grises.\nErrors dels distractors: les grises van amb les negres (no amb les pluvials); no hi ha la modalitat «només pluvials»; mallades i ramificades són xarxes de gas.",
    "p": "37"
   }
  ]

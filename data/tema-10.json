@@ -18,7 +18,7 @@
     "Nombre atòmic (Z) és el nombre de protons que té."
    ],
    "a": 3,
-   "e": "El nombre atòmic (Z) és el nombre de protons del nucli; el nombre màssic és A (protons + neutrons). Les altres opcions intercanvien les lletres o les partícules.",
+   "e": "Segons el manual, cada nombre té la seva lletra i la seva partícula:\n• Nombre atòmic (Z): nombre de protons. ✔\n• Nombre màssic (A): protons + neutrons (A = Z + N).\n• Nombre neutrònic (N): nombre de neutrons.\nEls distractors intercanvien les lletres (A per Z) o les partícules (electrons, neutrons).",
    "p": "7"
   },
   {
@@ -36,7 +36,7 @@
     "Una reacció de neutralització."
    ],
    "a": 1,
-   "e": "La reacció endotèrmica absorbeix energia (generalment calor) de l'entorn; l'exotèrmica, com la combustió, l'allibera.",
+   "e": "Segons el balanç d'energia de la reacció:\n• Endotèrmica: absorbeix energia (generalment calor) de l'entorn. ✔\n• Exotèrmica: allibera energia cap a l'entorn.\n• Combustió: allibera calor, CO₂ i H₂O (és exotèrmica).\n• Neutralització: àcid + base → sal + aigua; no es defineix per absorbir energia.",
    "p": "21"
   },
   {
@@ -54,7 +54,7 @@
     "La pressió que exerceix una substància en estat d’equilibri és constant."
    ],
    "a": 2,
-   "e": "Segons el manual, cada substància té la seva pròpia pressió de vapor, que augmenta amb la temperatura; per tant no és la mateixa per a totes.",
+   "e": "Segons el manual, la pressió de vapor és pròpia de cada substància:\n• La mateixa per a qualsevol substància: INCORRECTA, cada substància té la seva. ✔\n• Augmenta amb la temperatura: correcta.\n• En equilibri (atmosfera saturada) té un valor constant: correcta.\n• Que varia amb l'alçada és una afirmació que el manual no desenvolupa; la clau és que no és igual per a totes.",
    "p": "17"
   },
   {
@@ -90,7 +90,7 @@
     "La fusió és un procés pel qual els sòlids passen a gas."
    ],
    "a": 3,
-   "e": "La fusió és el pas de sòlid a líquid; el pas directe de sòlid a gas és la sublimació.",
+   "e": "Noms dels canvis d'estat segons el manual:\n• Fusió: sòlid → líquid (no sòlid → gas). ✔ És l'afirmació incorrecta.\n• Ebullició: vaporització ràpida a tota la massa del líquid.\n• Evaporació: vaporització progressiva a la superfície.\n• Condensació: gas → líquid.\nEl pas sòlid → gas és la sublimació.",
    "p": "16-17"
   },
   {
@@ -108,7 +108,7 @@
     "La calor específica de l’aigua en estat sòlid té el mateix valor que en estat líquid."
    ],
    "a": 0,
-   "e": "La calor latent de vaporització de l'aigua és 539 cal/g (≈540). La calor específica del gel i del vapor és 0,5 cal/g°C, la meitat que la de l'aigua líquida, i la de fusió és 79,7 cal/g.",
+   "e": "Dades de l'aigua segons el manual:\n• Calor latent de vaporització: 539 cal/g (≈ 540). ✔\n• Calor específica: 1 cal/g°C en estat líquid; 0,5 cal/g°C en gel i en vapor (el vapor no la té més gran).\n• Calor latent de fusió: 79,7 cal/g, molt menor que la de vaporització.\n• Gel i aigua líquida no tenen la mateixa calor específica (0,5 enfront d'1).",
    "p": "23-24"
   },
   {
@@ -144,7 +144,7 @@
     "És una de les set magnituds fonamentals del Sistema Internacional."
    ],
    "a": 2,
-   "e": "La massa molar de l'aigua és 2·1,008 + 16,00 ≈ 18 g/mol, no 12 g (12 g correspon al carboni).",
+   "e": "Sobre el mol:\n• Un mol d'aigua pesa 12 g: INCORRECTA; M(H₂O) = 2·1,008 + 16,00 ≈ 18 g/mol. ✔\n• 1 mol = nombre d'Avogadro (6,022·10²³ entitats): correcta.\n• És la unitat SI de la quantitat de substància: correcta.\n• La quantitat de substància és una de les 7 magnituds fonamentals: correcta.",
    "p": "14"
   },
   {
@@ -180,7 +180,7 @@
     "Condensació."
    ],
    "a": 1,
-   "e": "Sublimació: sòlid → gas sense passar per líquid. La vaporització és líquid → gas i la fusió sòlid → líquid.",
+   "e": "Noms dels canvis d'estat:\n• Sublimació: sòlid → gas sense passar per líquid. ✔\n• Vaporització: líquid → gas.\n• Fusió: sòlid → líquid.\n• Condensació: gas → líquid.",
    "p": "16"
   },
   {
@@ -288,7 +288,7 @@
     "El metà té menys densitat que l’aire."
    ],
    "a": 3,
-   "e": "El gas natural (metà) té densitat relativa inferior a 1 i puja; el butà i els GLP són més pesants que l'aire.",
+   "e": "Un gas amb densitat relativa inferior a 1 és més lleuger que l'aire i puja; si és superior a 1, baixa.\n• Metà (gas natural): ≈ 0,55, més lleuger que l'aire. ✔\n• Propà: ≈ 1,55, més pesant que l'aire.\n• Butà: ≈ 2,0, més pesant que l'aire.\n• Heli: és un gas més lleuger que l'aire, no més dens.\nValors de densitat de vapor del Tema 8.",
    "p": "27"
   },
   {
@@ -306,7 +306,7 @@
     "Un líquid volàtil té una pressió de vapor alta a temperatura ambient."
    ],
    "a": 2,
-   "e": "Els canvis GAS → LÍQUID → SÒLID són exotèrmics; la sublimació inversa (gas → sòlid) allibera calor.",
+   "e": "Els canvis SÒLID → LÍQUID → GAS són endotèrmics i els contraris (GAS → LÍQUID → SÒLID), exotèrmics.\n• Sublimació inversa endotèrmica: INCORRECTA, el pas gas → sòlid allibera calor (exotèrmic). ✔\n• Calor latent: calor necessària perquè una unitat de massa canviï d'estat: correcta.\n• Punt triple: es dona a una pressió i una temperatura determinades: correcta.\n• Líquid volàtil: té una pressió de vapor alta (s'evapora amb facilitat): correcta.",
    "p": "16 i 24"
   },
   {
@@ -342,7 +342,7 @@
     "La llei de Boyle."
    ],
    "a": 1,
-   "e": "La llei dels gasos ideals P·V = n·R·T inclou n, el nombre de mols; Boyle i Gay-Lussac es refereixen a una mateixa massa de gas.",
+   "e": "Lleis dels gasos del manual:\n• Llei dels gasos ideals (P·V = n·R·T): inclou n, el nombre de mols. ✔\n• Boyle-Mariotte (P·V = constant, a T constant): per a una mateixa massa de gas.\n• Gay-Lussac (P/T = constant, a V constant): per a una mateixa massa de gas.\n• Llei de Dalton: no apareix al manual.",
    "p": "19-20"
   },
   {
@@ -360,7 +360,7 @@
     "S’absorbeix energia tèrmica quan passa a estat líquid i en cedeix quan passa a estat gasós."
    ],
    "a": 2,
-   "e": "Els canvis SÒLID → LÍQUID → GAS són endotèrmics: necessiten calor. També la sublimació absorbeix energia.",
+   "e": "Els canvis SÒLID → LÍQUID → GAS són endotèrmics: necessiten calor.\n• S'absorbeix energia tèrmica: correcta, tant en la sublimació com passant per líquid. ✔\n• Sense transmissió d'energia: tot canvi d'estat intercanvia calor (calor latent).\n• Cedeix energia: això passa en els canvis inversos (gas → líquid → sòlid).\n• Absorbeix i després cedeix: no, el pas de líquid a gas també absorbeix calor.",
    "p": "24"
   },
   {
@@ -396,7 +396,7 @@
     "Vaporització."
    ],
    "a": 0,
-   "e": "El pas gas → sòlid sense passar per líquid és la condensació a sòlid o sublimació inversa (regressiva). La solidificació és líquid → sòlid.",
+   "e": "Noms dels canvis d'estat:\n• Sublimació regressiva (inversa) o condensació a sòlid: gas → sòlid sense passar per líquid. ✔\n• Solidificació: líquid → sòlid.\n• Liqüefacció: pas a líquid (com la condensació, gas → líquid).\n• Vaporització: líquid → gas.",
    "p": "16"
   },
   {
@@ -414,7 +414,7 @@
     "És de 539,4 cal/g."
    ],
    "a": 3,
-   "e": "La calor latent de vaporització de l'aigua és d'uns 539 cal/g; 79,7 cal/g és la de fusió i 100 °C és la temperatura d'ebullició, no una calor.",
+   "e": "Dades de l'aigua segons el manual:\n• Calor latent de vaporització: 539 cal/g (2253 kJ/kg). ✔\n• 79,7 cal/g: és la calor latent de fusió.\n• 100 ºC: és la temperatura d'ebullició, no una calor.\n• No és inferior a la de fusió: és unes 6,8 vegades més gran.",
    "p": "24"
   },
   {
@@ -558,7 +558,7 @@
     "A la pressió constant, el volum d’un gas varia de forma directament proporcional al canvi de la temperatura absoluta"
    ],
    "a": 2,
-   "e": "Boyle-Mariotte: a T constant, P i V són inversament proporcionals. «A volum constant, P proporcional a T» és Gay-Lussac i «a pressió constant, V proporcional a T» és Charles.",
+   "e": "Lleis dels gasos del manual:\n• Boyle-Mariotte: a temperatura constant, V inversament proporcional a P (P·V = constant). ✔\n• Gay-Lussac: a volum constant, P proporcional a T absoluta (P/T = constant).\n• Charles: a pressió constant, V proporcional a T absoluta (V/T = constant).\n• «A pressió constant, T proporcional a la pressió atmosfèrica» no és cap llei.",
    "p": "19-20"
   },
   {
@@ -576,7 +576,7 @@
     "Determina la capacitat o tendència de les substàncies a evaporar-se"
    ],
    "a": 1,
-   "e": "La pressió de vapor de cada substància augmenta amb la temperatura; no disminueix en escalfar.",
+   "e": "La pressió de vapor és pròpia de cada substància i augmenta amb la temperatura.\n• Disminueix en escalfar per la viscositat: INCORRECTA, augmenta en escalfar (i no depèn de la viscositat). ✔\n• Constant per a una mateixa temperatura: correcta.\n• Pressió del vapor en equilibri amb el líquid: correcta (atmosfera saturada).\n• Indica la tendència a evaporar-se: correcta.",
    "p": "17"
   },
   {
@@ -594,7 +594,7 @@
     "Els líquids estan constituïts per molècules i els gasos no"
    ],
    "a": 0,
-   "e": "Un gas no té forma ni volum propis i ocupa sempre tot el volum possible.",
+   "e": "Segons els estats de la matèria del manual:\n• Els gasos ocupen tot el volum possible (no tenen forma ni volum propis): correcta. ✔\n• Tant líquids com gasos són fluids (no tenen forma pròpia).\n• Els incompressibles són els líquids (tenen volum propi), no els gasos.\n• Tant líquids com gasos estan formats per molècules.",
    "p": "15"
   },
   {
@@ -612,7 +612,7 @@
     "A una pressió inferior a 5 mca (metres columna d’aigua)"
    ],
    "a": 1,
-   "e": "A pressions més altes la temperatura d'ebullició augmenta; a pressions més baixes disminueix. A 1 atm bull a 100 °C.",
+   "e": "El punt d'ebullició depèn de la pressió:\n• A més de 5 atm: més pressió, temperatura d'ebullició més alta (> 100 ºC). ✔\n• A pressió atmosfèrica (1 atm): bull a 100 ºC.\n• A pressió inferior a l'atmosfèrica: bull per sota de 100 ºC.\n• 5 mca ≈ 0,5 bar és inferior a l'atmosfèrica: també bull per sota de 100 ºC.",
    "p": "17"
   },
   {
@@ -630,7 +630,7 @@
     "Neutrons"
    ],
    "a": 1,
-   "e": "Quan hi ha més o menys electrons del normal parlem d'ions; si varien els neutrons parlem d'isòtops.",
+   "e": "Segons el manual, la partícula que varia determina el nom:\n• Electrons de més o de menys: ió. ✔\n• Neutrons diferents del normal: isòtop.\n• Protons diferents: és un altre element.\n• Neutrins: no apareixen al manual.",
    "p": "6"
   },
   {
@@ -648,7 +648,7 @@
     "Neutrons més protons més electrons"
    ],
    "a": 1,
-   "e": "Z és el nombre de protons del nucli; protons + neutrons és el nombre màssic A.",
+   "e": "El nombre atòmic (Z) és el nombre de protons del nucli.\n• Protons: Z = 26. ✔\n• Neutrons: és el nombre neutrònic (N).\n• Neutrons + protons: és el nombre màssic (A).\n• Sumar-hi els electrons no correspon a cap nombre (en un àtom neutre, electrons = Z).",
    "p": "7"
   },
   {
@@ -666,7 +666,7 @@
     "Sublimació"
    ],
    "a": 0,
-   "e": "Condensació: gas → líquid. La vaporització és el canvi contrari.",
+   "e": "Noms dels canvis d'estat:\n• Condensació: gas → líquid. ✔\n• Solidificació: líquid → sòlid.\n• Vaporització: líquid → gas (el canvi contrari).\n• Sublimació: sòlid → gas.",
    "p": "16"
   },
   {
@@ -756,7 +756,7 @@
     "L’isòtop"
    ],
    "a": 2,
-   "e": "Els electrons tenen càrrega negativa i giren al voltant del nucli; protons i neutrons estan fixos al nucli i el neutró no té càrrega.",
+   "e": "Partícules de l'àtom segons el manual:\n• Electró: càrrega negativa i gira al voltant del nucli (és el mòbil). ✔\n• Protó: càrrega positiva, però és fix al nucli.\n• Neutró: és al nucli i no té càrrega.\n• Isòtop: no és una partícula, és un àtom amb un nombre diferent de neutrons.",
    "p": "6"
   },
   {
@@ -771,7 +771,7 @@
     "La química orgànica"
    ],
    "a": 3,
-   "e": "La química orgànica estudia els compostos de carboni; la inorgànica, els que no es basen principalment en carboni.",
+   "e": "Camps de la química que cita el manual:\n• Química orgànica: compostos de carboni i les seves reaccions. ✔\n• Química inorgànica: compostos que no es basen principalment en carboni.\n• Química analítica: tècniques per identificar i quantificar components.\n• Química física: principis teòrics que expliquen el comportament de les substàncies.",
    "p": "5"
   },
   {
@@ -786,7 +786,7 @@
     "Isòtops"
    ],
    "a": 3,
-   "e": "Variar els neutrons dona isòtops; variar els electrons dona ions (trampa habitual).",
+   "e": "Segons el manual:\n• Nombre de neutrons diferent del normal: isòtops. ✔\n• Electrons de més o de menys: ions.\n• Catió: ió positiu (metall que ha cedit electrons).\n• Molècula polar: té càrregues en parts diferents de la molècula.",
    "p": "6"
   },
   {
@@ -801,7 +801,7 @@
     "Perquè l'aigua és una substància no polar com l'oli"
    ],
    "a": 2,
-   "e": "El manual remarca que no és l'oli que no es vol barrejar, sinó l'aigua (polar) que no el deixa barrejar-s'hi.",
+   "e": "Segons el manual, no és l'oli que no es vol barrejar, sinó l'aigua que no el deixa.\n• L'aigua és polar i les seves molècules s'atreuen com imants, sense deixar espai a l'oli: correcta. ✔\n• L'oli no és més dens que l'aigua (0,92 g/cm³): sura.\n• L'oli és no polar: no repel·leix l'aigua per càrrega.\n• L'aigua és polar, no no polar.",
    "p": "7"
   },
   {
@@ -816,7 +816,7 @@
     "Els hidrocarburs"
    ],
    "a": 3,
-   "e": "L'aigua és polar i els hidrocarburs són no polars; la sal i l'alcohol són polars i es dissolen en aigua.",
+   "e": "Segons el manual:\n• Hidrocarburs: no polars. ✔\n• Aigua: polar.\n• Sal: polar (es dissol en aigua).\n• Alcohol: polar (es dissol en aigua).",
    "p": "7"
   },
   {
@@ -861,7 +861,7 @@
     "Deuteri"
    ],
    "a": 3,
-   "e": "H-1 és el proti (el més abundant), H-2 el deuteri (D) i H-3 el triti (T).",
+   "e": "Isòtops de l'hidrogen segons el manual:\n• H-1: proti (el més abundant).\n• H-2: deuteri o hidrogen pesant (D). ✔\n• H-3: triti (T).\nL'heli és un altre element, no un isòtop de l'hidrogen.",
    "p": "8"
   },
   {
@@ -876,7 +876,7 @@
     "La massa de l'isòtop més pesant de l'element"
    ],
    "a": 0,
-   "e": "La massa atòmica és la mitjana ponderada segons l'abundància de cada isòtop.",
+   "e": "La massa atòmica de la taula periòdica és la mitjana ponderada de les masses dels isòtops segons la seva abundància.\n• Mitjana ponderada segons l'abundància: correcta. ✔\n• No és la massa de l'isòtop més abundant ni la del més pesant: es tenen en compte tots.\n• Protons + neutrons és el nombre màssic d'un àtom concret; protons + electrons no és cap magnitud del manual.",
    "p": "8"
   },
   {
@@ -906,7 +906,7 @@
     "Un metall que cedeix electrons i un no metall que en capta"
    ],
    "a": 3,
-   "e": "En l'enllaç iònic el metall passa a catió i el no metall a anió; la compartició entre no metalls és covalent.",
+   "e": "Tipus d'enllaç interatòmic segons el manual:\n• Iònic: un metall cedeix electrons i un no metall en capta (catió + anió). ✔\n• Covalent: dos no metalls comparteixen electrons de valència.\n• Metàl·lic: entre metalls, amb un núvol d'electrons lliures.\n• Atracció entre dipols: és una força intermolecular, no un enllaç iònic.",
    "p": "8-9"
   },
   {
@@ -921,7 +921,7 @@
     "L'enllaç metàl·lic"
    ],
    "a": 3,
-   "e": "El núvol d'electrons lliures de l'enllaç metàl·lic explica aquestes propietats.",
+   "e": "Segons la taula d'enllaços del manual:\n• Enllaç metàl·lic: el núvol d'electrons lliures dona conductivitat elèctrica i tèrmica, ductilitat, mal·leabilitat i duresa. ✔\n• Enllaç iònic: metall + no metall per transferència d'electrons (xarxes iòniques).\n• Enllaç covalent: dos no metalls comparteixen electrons.\n• Pont d'hidrogen: força intermolecular (explica, p. ex., que el gel suri).",
    "p": "9"
   },
   {
@@ -936,7 +936,7 @@
     "Només existeixen en les substàncies iòniques i en els metalls sòlids"
    ],
    "a": 0,
-   "e": "Les forces intermoleculars actuen entre molècules (no a dins) i són molt més febles que els enllaços iònics, covalents i metàl·lics.",
+   "e": "Les forces intermoleculars actuen entre molècules:\n• Són considerablement més febles que els enllaços interatòmics: correcta. ✔\n• No són més fortes que els covalents: són més febles.\n• No actuen a dins la molècula, sinó entre molècules.\n• Existeixen en totes les substàncies moleculars (p. ex. les forces de Van der Waals).",
    "p": "10"
   },
   {
@@ -951,7 +951,7 @@
     "El gel suri sobre l'aigua"
    ],
    "a": 3,
-   "e": "Els ponts d'hidrogen expliquen l'alt punt d'ebullició de l'aigua, que el gel suri i el seu poder dissolvent. La cohesió dels gasos nobles es deu a les forces de Van der Waals.",
+   "e": "Segons el manual:\n• Ponts d'hidrogen: expliquen que el gel suri, l'alt punt d'ebullició de l'aigua i el seu poder dissolvent. ✔\n• Conductivitat dels metalls: enllaç metàl·lic (electrons lliures).\n• Cohesió dels gasos nobles: forces de Van der Waals.\n• Insolubilitat dels hidrocarburs: són no polars.",
    "p": "10"
   },
   {
@@ -966,7 +966,7 @@
     "Proust"
    ],
    "a": 3,
-   "e": "Lavoisier: conservació de la massa; Proust: relació constant entre masses.",
+   "e": "Lleis que cita el manual:\n• Proust: relació constant entre les masses de les substàncies d'una reacció. ✔\n• Lavoisier: conservació de la massa.\n• Boyle(-Mariotte): P·V = constant a temperatura constant.\n• Charles: V/T = constant a pressió constant.",
    "p": "11"
   },
   {
@@ -981,7 +981,7 @@
     "Síntesi"
    ],
    "a": 3,
-   "e": "És la unió de substàncies per formar un compost més complex (A + B → AB).",
+   "e": "Tipus de reaccions i exemples del manual:\n• Síntesi (A + B → AB): calç viva + aigua → hidròxid de calci. ✔\n• Descomposició (AB → A + B): piròlisi de la cel·lulosa.\n• Substitució simple (A + BC → AC + B): Zn + CuSO₄ → ZnSO₄ + Cu.\n• Substitució doble (AB + CD → AD + CB): aigua dura + escumogen.",
    "p": "11"
   },
   {
@@ -996,7 +996,7 @@
     "Descomposició (piròlisi)"
    ],
    "a": 3,
-   "e": "Un compost es divideix en substàncies més simples per acció de la calor: piròlisi.",
+   "e": "Tipus de reaccions i exemples del manual:\n• Descomposició o piròlisi (AB → A + B): degradació tèrmica de la cel·lulosa. ✔\n• Síntesi (A + B → AB): formació d'hidròxid de calci.\n• Neutralització (àcid + base → sal + aigua): HCl + NaOH.\n• Substitució doble (AB + CD → AD + CB): aigua dura + escumogen.",
    "p": "12"
   },
   {
@@ -1011,7 +1011,7 @@
     "Substitució doble"
    ],
    "a": 3,
-   "e": "És un intercanvi d'ions entre dos compostos (AB + CD → AD + CB) que redueix la qualitat de l'escuma i pot obstruir canonades.",
+   "e": "Tipus de reaccions i exemples del manual:\n• Substitució doble (AB + CD → AD + CB): aigua dura + concentrat escumogen, que precipita sals insolubles. ✔\n• Substitució simple (A + BC → AC + B): Zn + CuSO₄ → ZnSO₄ + Cu.\n• Combustió: hidrocarbur + O₂ → CO₂ + H₂O + energia.\n• Redox: transferència d'electrons, p. ex. l'oxidació del ferro (4Fe + 3O₂ → 2Fe₂O₃).",
    "p": "12"
   },
   {
@@ -1026,7 +1026,7 @@
     "Un metall i una sal"
    ],
    "a": 0,
-   "e": "HA + BOH → BA + H2O, per exemple HCl + NaOH → NaCl + H2O. CO2 i aigua són productes de la combustió.",
+   "e": "Productes segons el tipus de reacció:\n• Neutralització (HA + BOH → BA + H₂O): una sal i aigua. ✔\n• Combustió: CO₂ i aigua (i energia).\n• Substitució simple: un metall i una sal (Zn + CuSO₄ → ZnSO₄ + Cu).\n• «Un òxid i hidrogen» no és el producte de cap reacció del manual.",
    "p": "12-13"
   },
   {
@@ -1041,7 +1041,7 @@
     "Perd neutrons"
    ],
    "a": 2,
-   "e": "S'oxida qui perd electrons i es redueix qui en guanya.",
+   "e": "En una reacció redox hi ha transferència d'electrons:\n• S'oxida: perd electrons. ✔\n• Es redueix: guanya electrons.\nProtons i neutrons no intervenen en les reaccions químiques.",
    "p": "13"
   },
   {
@@ -1086,7 +1086,7 @@
     "6,022·10²³ entitats"
    ],
    "a": 3,
-   "e": "1 mol = nombre d'Avogadro, 6,022·10²³ entitats. 22,4 és el volum molar en litres i 0,0821 la constant R.",
+   "e": "Xifres del manual que s'acostumen a confondre:\n• 6,022·10²³ entitats: 1 mol (nombre d'Avogadro). ✔\n• 22,4: volum molar en litres (1 mol de gas a 0 °C i 1 atm).\n• 0,0821: constant R dels gasos (L·atm/mol·K).\n• 6,022·10²²: té l'exponent equivocat.",
    "p": "14"
   },
   {
@@ -1131,7 +1131,7 @@
     "Té la massa molar més elevada"
    ],
    "a": 0,
-   "e": "El que resta després de la reacció és el reactiu en excés.",
+   "e": "Segons el manual:\n• Reactiu limitant: s'esgota primer i determina la quantitat màxima de producte. ✔\n• Reactiu en excés: el que resta després de la reacció.\n• Es troba dividint els mols de cada reactiu pel seu coeficient: el valor més petit és el limitant, no el coeficient ni la massa molar més grans.",
    "p": "15"
   },
   {
@@ -1161,7 +1161,7 @@
     "L'evaporació és el pas de gas a líquid"
    ],
    "a": 2,
-   "e": "L'evaporació és progressiva, a la superfície i a qualsevol temperatura; l'ebullició és ràpida, a tota la massa i a la temperatura d'ebullició.",
+   "e": "Totes dues són vaporitzacions (líquid → gas), però:\n• Evaporació: progressiva, a la superfície i a qualsevol temperatura. ✔\n• Ebullició: ràpida, a tota la massa i a la temperatura d'ebullició. ✔\n• El pas de gas a líquid és la condensació.",
    "p": "16-17"
   },
   {
@@ -1176,7 +1176,7 @@
     "La temperatura del líquid arriba a 0 °C"
    ],
    "a": 2,
-   "e": "El líquid bull quan la seva pressió de vapor iguala la pressió externa (habitualment l'atmosfèrica).",
+   "e": "Segons el manual:\n• Ebullició: quan la pressió de vapor del líquid s'iguala a la pressió externa. ✔\n• Temperatura crítica: per sobre, la substància és gas i no es pot liquar; no és l'ebullició.\n• Si la pressió externa supera la pressió de vapor, el líquid no bull.\n• 0 °C és la temperatura de fusió del gel.",
    "p": "17"
   },
   {
@@ -1191,7 +1191,7 @@
     "Una humitat ambiental elevada"
    ],
    "a": 3,
-   "e": "Afavoreixen l'evaporació la gran superfície, la temperatura alta, la ventilació i la BAIXA humitat ambiental.",
+   "e": "Segons el manual, afavoreixen l'evaporació:\n• Una gran superfície de líquid.\n• Les temperatures altes.\n• La ventilació.\n• La BAIXA humitat ambiental.\nPer això una humitat elevada NO l'afavoreix. ✔",
    "p": "17"
   },
   {
@@ -1236,7 +1236,7 @@
     "A la qual coexisteixen sòlid, líquid i gas"
    ],
    "a": 0,
-   "e": "Per sobre de la temperatura crítica la substància és gas i no es pot liquar per pressió.",
+   "e": "Segons el manual:\n• Punt crític: temperatura per sobre de la qual la substància és gas i no es pot liquar per molta pressió que hi posem. ✔\n• Per sota del punt crític sí que es pot liquar augmentant la pressió (és el contrari).\n• Temperatura a la qual bull a pressió atmosfèrica: punt d'ebullició.\n• Coexistència de sòlid, líquid i gas: punt triple.",
    "p": "18"
   },
   {
@@ -1251,7 +1251,7 @@
     "374,4 °C"
    ],
    "a": 0,
-   "e": "CO2: Tc = 30,1 °C (Pc 72,9 atm). -82,1 °C és el metà, 152 °C el butà i 374,4 °C l'aigua.",
+   "e": "Segons la taula de temperatures crítiques:\n• Diòxid de carboni: 30,1 °C (Pc 72,9 atm). ✔\n• Metà: −82,1 °C.\n• Butà: 152,0 °C.\n• Aigua: 374,4 °C.",
    "p": "18"
   },
   {
@@ -1266,7 +1266,7 @@
     "Gas criogènic"
    ],
    "a": 2,
-   "e": "Gasos liquats: temperatura crítica (Tc) entre -10 i 70 °C. Gasos comprimits: Tc inferior a -10 °C.\nEl punt crític és la temperatura per sobre de la qual una substància és sempre gas i no es pot liquar per molt que s'augmenti la pressió.\n· Si la Tc és molt baixa (per sota de -10 °C), a temperatura ambient el gas està per sobre del seu punt crític: per molta pressió que hi posis no es liqua, només es pot comprimir. Per això són gasos comprimits (oxigen -118,4 °C, nitrogen -146,8 °C, metà -82,1 °C, hidrogen -239,9 °C).\n· Si la Tc és entre -10 i 70 °C, a temperatura ambient és per sota del punt crític i, amb pressió, passa a líquid dins l'envàs. Per això són gasos liquats (diòxid de carboni 30,1 °C, acetilè 35,2 °C).\nTruc: Tc baixa → comprimit; Tc «normal» → liquat.\nCriogènic i dissolt no són categories d'aquesta classificació per punt crític. El manual avisa que aquesta classificació divergeix de la de l'ADR.",
+   "e": "El punt crític és la temperatura per sobre de la qual una substància és sempre gas i no es pot liquar per molta pressió que s'hi posi. Segons la Tc:\n• Tc entre −10 i 70 °C: gas liquat. A temperatura ambient és per sota del punt crític i amb pressió passa a líquid dins l'envàs (diòxid de carboni 30,1 °C, acetilè 35,2 °C). ✔\n• Tc inferior a −10 °C: gas comprimit. A temperatura ambient és per sobre del punt crític i només es pot comprimir (oxigen −118,4 °C, nitrogen −146,8 °C, metà −82,1 °C, hidrogen −239,9 °C).\n• Criogènic i dissolt: no són categories d'aquesta classificació.\nTruc: Tc baixa → comprimit; Tc «normal» → liquat.",
    "p": "19"
   },
   {
@@ -1281,7 +1281,7 @@
     "-82,1 °C"
    ],
    "a": 0,
-   "e": "La Tc del nitrogen és -146,8 °C. -118,4 °C és l'oxigen, -239,9 °C l'hidrogen i -82,1 °C el metà.",
+   "e": "Segons la taula de temperatures crítiques:\n• Nitrogen: −146,8 °C. ✔\n• Oxigen: −118,4 °C.\n• Hidrogen: −239,9 °C.\n• Metà: −82,1 °C.",
    "p": "18-19"
   },
   {
@@ -1296,7 +1296,7 @@
     "Possibles només amb les parets del recipient"
    ],
    "a": 0,
-   "e": "És un dels postulats: col·lisions perfectament elàstiques, entre partícules i amb les parets.",
+   "e": "Postulats de la teoria cinètico-molecular:\n• Les col·lisions (entre partícules i amb les parets) són perfectament elàstiques, sense pèrdua neta d'energia cinètica. ✔\n• Les partícules es mouen constantment, en línia recta i en totes direccions.\n• La seva grandària és negligible respecte al volum que ocupen.\n• No hi ha forces d'atracció ni repulsió significatives, excepte en la col·lisió.",
    "p": "19"
   },
   {
@@ -1311,7 +1311,7 @@
     "El producte de pressió i volum es manté constant"
    ],
    "a": 1,
-   "e": "Gay-Lussac: P/T = constant (V constant), amb T en kelvin. P·V constant és Boyle i V/T, Charles.",
+   "e": "Lleis dels gasos (per a una mateixa massa de gas, T en kelvin):\n• Gay-Lussac (V constant): P directament proporcional a T, P/T = constant. ✔\n• Charles (P constant): V directament proporcional a T, V/T = constant.\n• Boyle-Mariotte (T constant): P·V = constant.\nP inversament proporcional a T no és cap de les lleis.",
    "p": "20"
   },
   {
@@ -1341,7 +1341,7 @@
     "q = 0 perquè no hi ha treball"
    ],
    "a": 2,
-   "e": "q > 0: el sistema absorbeix calor (endotèrmic); q < 0: el cedeix (exotèrmic).",
+   "e": "Convenció de signes de la calor (q):\n• q < 0: el sistema cedeix calor, procés exotèrmic. ✔\n• q > 0: el sistema absorbeix calor, procés endotèrmic.\nEls distractors barregen el signe i el tipus de procés, o confonen calor i treball.",
    "p": "21"
   },
   {
@@ -1401,7 +1401,7 @@
     "840 J/kg°C"
    ],
    "a": 1,
-   "e": "4.180 J/kg°C (1 cal/g°C). 2.100 és el gel, 460 el ferro i 840 la sorra.",
+   "e": "Segons la taula de calors específiques (J/kg°C):\n• Aigua líquida: 4.180 (1 cal/g°C). ✔\n• Gel: 2.100.\n• Ferro: 460.\n• Sorra: 840.",
    "p": "23"
   },
   {
@@ -1431,7 +1431,7 @@
     "La seva densitat d'1 g/cm3"
    ],
    "a": 0,
-   "e": "L'elevada calor específica hi contribueix, però el motiu principal és la calor latent de vaporització.",
+   "e": "El manual explica per què l'aigua és un bon agent extintor:\n• Calor latent de vaporització (539 cal/g): és el motiu principal; en evaporar-se roba molta calor. ✔\n• Calor específica elevada: hi contribueix, però no és el motiu principal.\n• L'aigua té una tensió superficial molt elevada, no baixa (per això s'hi afegeixen humectants).\n• La densitat no és el que explica l'extinció.",
    "p": "23-24"
   },
   {
@@ -1476,7 +1476,7 @@
     "CnHn"
    ],
    "a": 2,
-   "e": "Els alcans són saturats (CnH2n+2); els alquens, amb un doble enllaç, són CnH2n.",
+   "e": "Fórmules generals dels hidrocarburs:\n• Alcans (saturats, enllaços senzills): CₙH₂ₙ₊₂. ✔\n• Alquens (un doble enllaç C=C): CₙH₂ₙ (correcció de la guia orientativa).\nCₙH₂ₙ₋₂ i CₙHₙ no són les fórmules que dona el manual.",
    "p": "25"
   },
   {
@@ -1491,7 +1491,7 @@
     "Tenen un doble enllaç C=C i són altament reactius"
    ],
    "a": 3,
-   "e": "Els alquens són insaturats, acaben en –è i són lleugerament més polars i densos que els alcans.",
+   "e": "Segons el manual, alcans i alquens es diferencien en:\n• Enllaç: alquens, un doble enllaç C=C i altament reactius ✔; alcans, saturats amb enllaços senzills.\n• Nom: alquens acaben en –è (etè, propè); alcans en –à (metà, propà).\n• Polaritat i densitat: els alquens són lleugerament MÉS polars i més densos que els alcans.",
    "p": "25"
   },
   {
@@ -1506,7 +1506,7 @@
     "La reactivitat amb àcids i bases"
    ],
    "a": 3,
-   "e": "Les propietats químiques es manifesten mitjançant reaccions (combustió, oxidació, corrosió, reactivitat); les altres es mesuren sense alterar la composició.",
+   "e": "Segons el manual:\n• Propietats químiques: es manifesten amb reaccions (combustió, oxidació, corrosió, reactivitat amb àcids i bases). ✔\n• Propietats físiques: es mesuren sense alterar la composició, com la densitat, el punt de fusió o la conductivitat.",
    "p": "26"
   },
   {
@@ -1521,7 +1521,7 @@
     "0,72"
    ],
    "a": 3,
-   "e": "Gasolina 0,72; alcohol 0,79; oli 0,92; aigua 1.",
+   "e": "Segons la taula de densitats relatives respecte de l'aigua:\n• Gasolina: 0,72. ✔\n• Alcohol: 0,79.\n• Oli: 0,92.\n• Aigua: 1.",
    "p": "26"
   },
   {
@@ -1536,7 +1536,7 @@
     "Es repartirà a mitja altura"
    ],
    "a": 0,
-   "e": "Si és menys dens que l'aigua sura, i com que és insoluble manté la posició.",
+   "e": "Segons el manual, el comportament depèn de la densitat relativa i de la solubilitat:\n• Densitat < 1 i insoluble: sura sobre l'aigua i hi manté la posició. ✔\n• Densitat > 1: s'enfonsa.\n• Soluble: s'acaba dissolent.\nNo hi ha cap cas en què es quedi a mitja altura.",
    "p": "26"
   },
   {
@@ -1596,7 +1596,7 @@
     "Que a -18 °C es comporta com un SAE 10 i a 99 °C com un SAE 50"
    ],
    "a": 3,
-   "e": "L'índex SAE no és una unitat de viscositat sinó un indicatiu del comportament en fred i en calent.",
+   "e": "L'índex SAE no és una unitat de viscositat, sinó un indicatiu del comportament de l'oli en fred i en calent.\n• 10W: a −18 °C es comporta com un SAE 10.\n• 50: a 99 °C es comporta com un SAE 50. ✔\nLa viscositat es mesura en centipoises, i la densitat no hi té res a veure.",
    "p": "29"
   },
   {
@@ -1611,7 +1611,7 @@
     "Augmenta la densitat de l'aigua"
    ],
    "a": 2,
-   "e": "L'aigua té una tensió superficial molt elevada; els tensioactius (com els detergents) la redueixen.",
+   "e": "L'aigua té una tensió superficial molt elevada.\n• Tensioactius o humectants: disminueixen la tensió superficial i l'aigua mulla més (com els detergents). ✔\n• Augmentar la tensió superficial faria que l'aigua mullés menys (com el mercuri, que no mulla).\n• Els que augmenten la viscositat són els espessants.\n• La densitat no és el que modifiquen.",
    "p": "29"
   },
   {
@@ -1641,7 +1641,7 @@
     "La química analítica"
    ],
    "a": 3,
-   "e": "El manual defineix la química analítica com la que desenvolupa tècniques per identificar i quantificar components; la química física analitza els principis teòrics del comportament de les substàncies.",
+   "e": "Camps de la química que cita el manual:\n• Química analítica: tècniques per identificar i quantificar components. ✔\n• Química física: principis teòrics que expliquen el comportament de les substàncies.\n• Química general: fonaments sobre la naturalesa de la matèria i els seus canvis.\n• Química inorgànica: compostos que no es basen principalment en carboni.",
    "p": "5"
   },
   {
@@ -1671,7 +1671,7 @@
     "Només en dissolvents no polars"
    ],
    "a": 3,
-   "e": "Les substàncies polars (sal, alcohol...) es dissolen en aigua i altres dissolvents polars, mentre que les no polars només es dissolen en dissolvents no polars.",
+   "e": "Segons el manual, la polaritat determina la solubilitat:\n• Substàncies no polars (hidrocarburs): només es dissolen en dissolvents no polars. ✔\n• Substàncies polars (sal, alcohol): es dissolen en aigua i altres dissolvents polars.\nL'aigua polar no deixa espai a les molècules no polars.",
    "p": "7"
   },
   {
@@ -1686,7 +1686,7 @@
     "Nucleons"
    ],
    "a": 3,
-   "e": "El nucli està format per protons i neutrons, coneguts conjuntament com a nucleons.",
+   "e": "Segons el manual:\n• Nucleons: els protons i els neutrons del nucli, conjuntament. ✔\n• Electrons de valència: els de la capa més externa.\n• Isòtops: àtoms d'un element amb diferent nombre de neutrons.\n• Anions: ions de càrrega negativa.",
    "p": "7"
   },
   {
@@ -1716,7 +1716,7 @@
     "La massa atòmica mitjana"
    ],
    "a": 0,
-   "e": "Els isòtops s'identifiquen habitualment amb una notació abreujada que indica únicament el nombre màssic a continuació del símbol (O-16, U-235...).",
+   "e": "En la notació abreujada (O-16, U-235), el nombre que segueix el símbol és:\n• El nombre màssic (A = protons + neutrons). ✔\n• No és el nombre atòmic (Z): tots els isòtops d'un element tenen el mateix.\n• No són només els neutrons.\n• La massa atòmica mitjana és la de la taula periòdica (mitjana ponderada).",
    "p": "8"
   },
   {
@@ -1731,7 +1731,7 @@
     "Triti, de símbol H₃"
    ],
    "a": 2,
-   "e": "L'isòtop H-3 és el triti (la guia de correccions esmena 'trici' per 'triti') i es representa amb el símbol T; el deuteri (H-2) és D i el proti (H-1) és el més abundant.",
+   "e": "Isòtops de l'hidrogen segons el manual:\n• H-1: proti, el més abundant (no té símbol propi).\n• H-2: deuteri, símbol D.\n• H-3: triti, símbol T. ✔\nLa guia de correccions esmena «trici» per «triti».",
    "p": "8"
   },
   {
@@ -1761,7 +1761,7 @@
     "Entre ions de càrrega oposada de molècules diferents"
    ],
    "a": 1,
-   "e": "L'enllaç covalent es produeix quan dos àtoms no metàl·lics comparteixen un o més electrons de valència; la transferència metall-no metall és l'iònic i el núvol electrònic, el metàl·lic.",
+   "e": "Tipus d'enllaç segons el manual:\n• Covalent: dos àtoms no metàl·lics comparteixen electrons. ✔\n• Iònic: un metall i un no metall es transfereixen electrons.\n• Metàl·lic: àtoms metàl·lics amb un núvol d'electrons.\n• Atracció entre ions de molècules diferents: interacció iònica (força intermolecular).",
    "p": "9"
   },
   {
@@ -1776,7 +1776,7 @@
     "Les forces de London"
    ],
    "a": 2,
-   "e": "Les interaccions iòniques (atracció entre cations i anions de molècules diferents) fan que moltes substàncies iòniques siguin sòlides i tinguin punts de fusió alts. Van der Waals, dispersió i London són la mateixa força, més dèbil.",
+   "e": "Forces intermoleculars segons el manual:\n• Interaccions iòniques: atracció catió-anió; fan que moltes substàncies siguin sòlides amb punts de fusió alts. ✔\n• Forces de Van der Waals, de dispersió o de London: són la mateixa força (tres noms), i més dèbil.\n• Pont d'hidrogen: atracció forta quan l'H està unit a O, N o F.",
    "p": "10"
   },
   {
@@ -1821,7 +1821,7 @@
     "Descomposició"
    ],
    "a": 0,
-   "e": "En la substitució simple un element reemplaça un altre en un compost (A + BC → AC + B); la doble és AB + CD → AD + CB, la síntesi A + B → AB i la descomposició AB → A + B.",
+   "e": "Esquemes dels tipus de reacció:\n• Substitució simple: A + BC → AC + B. ✔\n• Substitució doble: AB + CD → AD + CB.\n• Síntesi: A + B → AB.\n• Descomposició: AB → A + B.",
    "p": "12"
   },
   {
@@ -1896,7 +1896,7 @@
     "6,022 L·atm/mol·K"
    ],
    "a": 1,
-   "e": "El manual dona R = 0,0821 L·atm/mol·K; 22,4 L és el volum molar en condicions normals i 6,022·10²³ el nombre d'Avogadro.",
+   "e": "Xifres del manual que s'acostumen a confondre:\n• 0,0821 L·atm/mol·K: constant R dels gasos. ✔\n• 22,4 L: volum molar en condicions normals.\n• 6,022·10²³: nombre d'Avogadro (entitats en 1 mol).\n• 8,21: té la coma desplaçada.",
    "p": "14"
   },
   {
@@ -1956,7 +1956,7 @@
     "L'aigua"
    ],
    "a": 3,
-   "e": "La taula dona Tc: aigua 374,4 °C, butà 152,0 °C, acetilè 35,2 °C i metà -82,1 °C; la més alta és la de l'aigua.",
+   "e": "Segons la taula de temperatures crítiques:\n• Aigua: 374,4 °C, la més alta. ✔\n• Butà: 152,0 °C.\n• Acetilè: 35,2 °C.\n• Metà: −82,1 °C.",
    "p": "18"
   },
   {
@@ -1971,7 +1971,7 @@
     "L'hidrogen"
    ],
    "a": 0,
-   "e": "Per sobre de la temperatura crítica no es pot liquar per molt que augmenti la pressió. El butà (Tc 152 °C) està per sota a 20 °C; el metà (-82,1), l'oxigen (-118,4) i l'hidrogen (-239,9) no.",
+   "e": "Només es pot liquar per pressió si la temperatura és inferior a la crítica (Tc):\n• Butà: Tc 152 °C; a 20 °C és per sota i es pot liquar. ✔\n• Metà: Tc −82,1 °C; a 20 °C és per sobre, no es pot liquar.\n• Oxigen: Tc −118,4 °C; no es pot liquar.\n• Hidrogen: Tc −239,9 °C; no es pot liquar.",
    "p": "18"
   },
   {
@@ -1986,7 +1986,7 @@
     "Com a gas refrigerat"
    ],
    "a": 1,
-   "e": "Els gasos amb temperatura crítica inferior a -10 °C es classifiquen com a gasos comprimits; l'oxigen té Tc = -118,4 °C.",
+   "e": "Classificació física dels gasos segons la temperatura crítica:\n• Tc inferior a −10 °C: gas comprimit (l'oxigen, amb −118,4 °C). ✔\n• Tc entre −10 i 70 °C: gas liquat.\nDissolt i refrigerat no són categories d'aquesta classificació.",
    "p": "18-19"
   },
   {
@@ -2151,7 +2151,7 @@
     "4.180 J/kg°C"
    ],
    "a": 1,
-   "e": "La taula dona: aigua 4180, ferro 460, coure 400, sorra 840 i gel 2100 J/kg°C.",
+   "e": "Segons la taula de calors específiques (J/kg°C):\n• Ferro: 460. ✔\n• Sorra: 840.\n• Gel: 2.100.\n• Aigua líquida: 4.180.\nEl coure, amb 400, és el valor més proper al del ferro.",
    "p": "23"
   },
   {
@@ -2181,7 +2181,7 @@
     "-à (metà, età, propà...)"
    ],
    "a": 3,
-   "e": "Els alcans acaben en -à (metà, età, propà, butà...), mentre que els alquens acaben en -è (etè, propè, butè...).",
+   "e": "Terminacions de la nomenclatura segons el manual:\n• Alcans: –à (metà, età, propà, butà). ✔\n• Alquens: –è (etè, propè, butè).\n–í i –ol no són terminacions de cap dels dos grups.",
    "p": "25"
   },
   {
@@ -2196,7 +2196,7 @@
     "Plasma"
    ],
    "a": 0,
-   "e": "Els alcans són gasos de C₁ a C₄, líquids de C₅ a C₁₇ i sòlids a partir de C₁₈ a temperatura ambient.",
+   "e": "Estat dels alcans a temperatura ambient segons el nombre de carbonis:\n• C₁–C₄: gasos.\n• C₅–C₁₇: líquids. ✔\n• C₁₈ o més: sòlids.",
    "p": "25"
   },
   {
@@ -2211,7 +2211,7 @@
     "CₙH₂ₙ"
    ],
    "a": 3,
-   "e": "Segons la guia de correccions, la fórmula general dels alquens és CₙH₂ₙ (al manual hi havia la errata CnH2). CₙH₂ₙ₊₂ correspon als alcans.",
+   "e": "Fórmules generals dels hidrocarburs:\n• Alquens (un doble enllaç C=C): CₙH₂ₙ. ✔ La guia de correccions esmena l'errata «CnH2» del manual.\n• Alcans (saturats): CₙH₂ₙ₊₂.\nCₙH₂ₙ₋₂ i CₙHₙ no són fórmules que doni el manual.",
    "p": "25"
   },
   {
@@ -2226,7 +2226,7 @@
     "Piròlisi"
    ],
    "a": 0,
-   "e": "Els alquens són altament reactius al doble enllaç: addició d'hidrogen (hidrogenació), d'halògens o de vapor d'aigua (hidròlisi). La piròlisi és la descomposició per calor.",
+   "e": "Segons el manual, al doble enllaç dels alquens s'hi poden afegir:\n• Hidrogen: hidrogenació. ✔\n• Halògens: addició d'halògens (als alcans, la substitució d'un H per un halogen és l'halogenació).\n• Vapor d'aigua: hidròlisi.\nLa piròlisi és la descomposició d'un compost per la calor.",
    "p": "25"
   },
   {
@@ -2241,7 +2241,7 @@
     "Acabarà dissolent-se en l'aigua"
    ],
    "a": 3,
-   "e": "Un líquid insoluble mantindrà la seva posició respecte l'aigua (sura si és menys dens); en canvi, si és soluble, s'acabarà dissolent.",
+   "e": "Segons el manual, el comportament depèn de la densitat relativa i de la solubilitat:\n• Soluble: s'acaba dissolent, sigui més o menys dens. ✔\n• Insoluble i menys dens (densitat < 1): sura i manté la posició.\n• Insoluble i més dens (densitat > 1): s'enfonsa.",
    "p": "26"
   },
   {
@@ -2331,7 +2331,7 @@
     "La suor humana"
    ],
    "a": 0,
-   "e": "Els plàstics, el vidre, les ceràmiques o la fusta seca són bons aïllants; els metalls i l'aigua amb sals dissoltes (de mar, suor) són conductors.",
+   "e": "Segons el manual:\n• Fusta seca: bon aïllant elèctric, com els plàstics, el vidre o les ceràmiques. ✔\n• Aigua de mar: conductora per les sals dissoltes.\n• Acer (metall): molt bon conductor, perquè els electrons externs es mouen fàcilment.\n• Suor humana: conductora per les sals dissoltes.",
    "p": "28"
   },
   {
@@ -2361,7 +2361,7 @@
     "2.000 cp"
    ],
    "a": 0,
-   "e": "La viscositat de l'aigua a 20 °C és baixa, d'1 cp; la de l'oli d'oliva és de 84 cp i hi ha olis de més de 2000 cp.",
+   "e": "Viscositats que dona el manual:\n• Aigua a 20 °C: 1 cp. ✔\n• Oli d'oliva: 84 cp.\n• Alguns olis: més de 2.000 cp.\nEl 20 és la temperatura de referència de l'aigua, no una viscositat.",
    "p": "29"
   },
   {
@@ -2430,7 +2430,7 @@
     "L’energia calorífica és un tipus d’energia que tenen tots els cossos"
    ],
    "a": 1,
-   "e": "La calor es mesura en joules o calories, però la temperatura es mesura en graus Celsius, Fahrenheit o kelvin. Incloure les calories com a unitat de temperatura és l'afirmació incorrecta.",
+   "e": "Cal distingir la calor (energia) de la temperatura:\n• Les calories com a unitat de temperatura: INCORRECTA, la calor es mesura en joules o calories i la temperatura en ºC, ºF o K. ✔\n• La calor sempre va del cos calent al fred: correcta.\n• Dos cossos en contacte tendeixen a igualar les temperatures: correcta.\n• Tots els cossos tenen energia calorífica (només al zero absolut no hi ha moviment): correcta.",
    "p": "22"
   },
   {
@@ -2466,7 +2466,7 @@
     "El volum d’un gas és inversament proporcional a la seva pressió"
    ],
    "a": 3,
-   "e": "Llei de Boyle-Mariotte: per a una mateixa massa de gas a temperatura constant, pressió i volum són inversament proporcionals (P·V = constant). La llei de Charles relaciona volum i temperatura, no la pressió.",
+   "e": "Lleis dels gasos del manual:\n• Boyle-Mariotte (T constant): el volum és inversament proporcional a la pressió (P·V = constant). ✔\n• P i V no són directament proporcionals: quan una puja, l'altra baixa.\n• Charles relaciona volum i temperatura (V/T constant, a P constant), no diu res de la pressió.",
    "p": "19"
   },
   {
@@ -2536,7 +2536,7 @@
     "En el pont d'hidrogen."
    ],
    "a": 1,
-   "e": "En l'enllaç covalent dos no metalls comparteixen electrons, i aquesta compartició pot ser desigual: llavors apareixen dipols. En l'iònic hi ha transferència d'electrons (no compartició), en el metàl·lic es forma un núvol electrònic i el pont d'hidrogen és una força intermolecular, no un enllaç interatòmic.",
+   "e": "Tipus d'enllaç i la manera com tracten els electrons:\n• Covalent: dos no metalls comparteixen electrons; si la compartició és desigual, apareixen dipols. ✔\n• Iònic: transferència d'electrons (metall → no metall), no compartició.\n• Metàl·lic: núvol d'electrons lliures entre metalls.\n• Pont d'hidrogen: és una força intermolecular, no un enllaç interatòmic.",
    "p": "9"
   },
   {
@@ -2552,7 +2552,7 @@
     "Són atraccions entre dipols induïts temporalment i són més intenses que els ponts d'hidrogen."
    ],
    "a": 2,
-   "e": "Les forces de Van der Waals es donen en totes les substàncies moleculars entre dipols induïts temporalment en molècules no polars, i són més dèbils que les interaccions dipol-dipol permanents. Els distractors les confonen amb el pont d'hidrogen o amb les interaccions iòniques.",
+   "e": "Forces intermoleculars segons el manual:\n• Van der Waals (dispersió, London): dipols induïts temporalment en molècules no polars, més dèbils que les dipol-dipol permanents. ✔\n• Pont d'hidrogen: H unit a O, N o F; és la més intensa.\n• Interaccions iòniques: entre ions; expliquen els punts de fusió alts de les substàncies iòniques.\nEls distractors atribueixen a Van der Waals les propietats del pont d'hidrogen o de les interaccions iòniques.",
    "p": "10"
   },
   {
@@ -2568,7 +2568,7 @@
     "Una substitució simple, rellevant en l'anàlisi forense de residus metàl·lics."
    ],
    "a": 3,
-   "e": "És una substitució simple (A + BC → AC + B): el zinc reemplaça el coure. El manual la relaciona amb l'anàlisi forense de residus metàl·lics després d'un incendi. Les pastes extintores corresponen a la síntesi de Ca(OH)2 i la neutralització, a la reacció àcid-base.",
+   "e": "Tipus de reaccions i aplicacions del manual:\n• Substitució simple (Zn + CuSO₄ → ZnSO₄ + Cu): anàlisi forense de residus metàl·lics després d'un incendi. ✔\n• Substitució doble: aigua dura + escumogen.\n• Síntesi (Ca(OH)₂): pastes extintores.\n• Neutralització (àcid-base): vessaments abans de transvasar.",
    "p": "12"
   },
   {
@@ -2584,7 +2584,7 @@
     "128 g."
    ],
    "a": 2,
-   "e": "Per la llei de Proust la relació entre masses és constant: si es dobla la massa de metà (de 16 a 32 g), també es dobla la de CO2 (de 44 a 88 g). Els 72 g serien l'aigua formada, els 128 g l'oxigen necessari i els 44 g corresponen a només 16 g de metà.",
+   "e": "Per la llei de Proust, la relació entre masses és constant: si es dobla el metà, es dobla tot.\n• CO₂: 44 g × 2 = 88 g. ✔\n• 72 g: seria l'aigua (36 × 2).\n• 128 g: seria l'oxigen necessari (64 × 2).\n• 44 g: és el CO₂ de només 16 g de metà.",
    "p": "13"
   },
   {
@@ -2600,7 +2600,7 @@
     "Cap dels dos: reaccionen exactament en proporció."
    ],
    "a": 1,
-   "e": "Mols: 44 / 44 = 1 mol de propà i 192 / 32 = 6 mol d'O2. Dividint pels coeficients: propà 1 / 1 = 1 i oxigen 6 / 5 = 1,2; el valor més petit indica que el propà és el limitant. 1 mol de propà consumeix 5 mol d'O2 i, per tant, en sobra 1 mol. El 0,2 és la diferència entre quocients, no els mols sobrants.",
+   "e": "Mètode del manual per al reactiu limitant:\n• Pas 1, mols: propà 44 / 44 = 1 mol; oxigen 192 / 32 = 6 mol.\n• Pas 2, dividir pels coeficients: propà 1 / 1 = 1; oxigen 6 / 5 = 1,2.\n• Pas 3, el valor més petit és el limitant: el propà.\n• Pas 4, excés: 1 mol de propà consumeix 5 mol d'O₂; en sobra 6 − 5 = 1 mol. ✔\nEl 0,2 és la diferència entre quocients, no els mols que sobren.",
    "p": "14-15"
   },
   {
@@ -2616,7 +2616,7 @@
     "Calcular els mols de cada reactiu, multiplicar-los pels coeficients estequiomètrics i triar el valor més petit."
    ],
    "a": 2,
-   "e": "El manual estableix: 1) calcular els mols de cada reactiu a partir de masses i masses molars; 2) dividir-los pels coeficients de l'equació ajustada; 3) el valor més petit indica el limitant. Els distractors canvien un pas o el criteri final.",
+   "e": "Passos del manual per trobar el reactiu limitant:\n• Pas 1: calcular els mols de cada reactiu (massa / massa molar).\n• Pas 2: dividir-los pels coeficients de l'equació ajustada.\n• Pas 3: el valor més petit indica el limitant. ✔\nEls distractors divideixen masses en lloc de mols, multipliquen pels coeficients o trien el valor més gran.",
    "p": "15"
   },
   {
@@ -2632,7 +2632,7 @@
     "400 bar."
    ],
    "a": 3,
-   "e": "Cal treballar en kelvin: 27 °C = 300 K i 327 °C = 600 K. Si P/T és constant, P2 = 200 · 600 / 300 = 400 bar. El valor de 2.422 bar surt de fer el càlcul en graus Celsius, que és l'error que el manual adverteix.",
+   "e": "Gay-Lussac (V constant): P/T = constant, amb T en kelvin.\n• Pas 1: 27 °C = 300 K i 327 °C = 600 K.\n• Pas 2: P₂ = 200 · 600 / 300 = 400 bar. ✔\nEl valor de 2.422 bar surt de fer el càlcul en graus Celsius, l'error que el manual adverteix.",
    "p": "20"
   },
   {
@@ -2648,7 +2648,7 @@
     "ΔU = +300 J."
    ],
    "a": 3,
-   "e": "ΔU = q + w. La calor absorbida és positiva (q = +500 J) i el treball que fa el sistema en expandir-se és negatiu (w = −200 J): ΔU = +300 J. El +700 J surt de considerar positiu el treball que fa el sistema.",
+   "e": "Primera Llei: ΔU = q + w.\n• Calor absorbida: q = +500 J.\n• Treball que fa el sistema en expandir-se: w = −200 J.\n• ΔU = 500 − 200 = +300 J. ✔\nEl +700 J surt de considerar positiu el treball que fa el sistema.",
    "p": "21"
   },
   {
@@ -2664,7 +2664,7 @@
     "Aigua, gel, coure, ferro."
    ],
    "a": 1,
-   "e": "Valors de la taula: aigua 4.180, gel 2.100, sorra 840, ferro 460 i coure 400 J/kg°C. Els distractors intercanvien el gel amb la sorra o amb l'aigua, o posen el coure per davant del ferro.",
+   "e": "Valors de la taula (J/kg°C), de més a menys:\n• Aigua: 4.180.\n• Gel: 2.100.\n• Sorra: 840.\n• Ferro: 460.\n• Coure: 400.\nOrdre correcte: aigua, gel, sorra, ferro. ✔",
    "p": "23"
   },
   {
@@ -2680,7 +2680,7 @@
     "La calor transferida depèn només de la diferència de temperatures inicial entre els dos cossos."
    ],
    "a": 2,
-   "e": "Els casos del ferro arriben tots dos a 21,8 °C, però un transfereix 8.836,6 cal i l'altre 8,8 cal. Amb aigua a 100 °C la mescla arriba a 33,3 °C. El manual conclou que la calor transferida depèn de la diferència de temperatures, del material i de la quantitat.",
+   "e": "Resultats de les tres mescles del manual:\n• 1 kg de ferro a 100 °C + 5 L d'aigua a 20 °C: 8.836,6 cal; final 21,8 °C.\n• 1 kg d'aigua a 100 °C + 5 L d'aigua a 20 °C: 66.700 cal; final 33,3 °C.\n• 1 g de ferro a 100 °C + 5 g d'aigua a 20 °C: 8,8 cal; final 21,8 °C.\nEls dos casos del ferro arriben a la mateixa temperatura però transfereixen calors molt diferents. ✔\nConclusió del manual: la calor depèn de la diferència de temperatures, del material i de la quantitat.",
    "p": "22-23"
   },
   {
@@ -2696,7 +2696,7 @@
     "Alliberen 1.078 cal."
    ],
    "a": 3,
-   "e": "La calor latent de vaporització és 539 cal/g: 2 · 539 = 1.078 cal. La condensació (gas → líquid) és exotèrmica, per tant s'alliberen. El 159,4 cal correspon a la calor latent de fusió (2 · 79,7), i els distractors també inverteixen el sentit de l'intercanvi.",
+   "e": "Calor latent de vaporització de l'aigua: 539 cal/g.\n• Quantitat: 2 g · 539 cal/g = 1.078 cal.\n• Sentit: la condensació (gas → líquid) és exotèrmica, per tant s'alliberen.\nResultat: alliberen 1.078 cal. ✔\nEls 159,4 cal serien la calor latent de fusió (2 · 79,7), i els distractors també inverteixen el sentit.",
    "p": "24"
   },
   {
@@ -2712,7 +2712,7 @@
     "Lleugerament més polars i menys densos, i tenen un punt d'ebullició més alt."
    ],
    "a": 0,
-   "e": "El manual atribueix als alquens tres propietats físiques: lleugerament més polars, lleugerament més densos i un punt d'ebullició baix respecte dels alcans de nombre de carbonis similar. Cada distractor canvia una o dues d'aquestes propietats.",
+   "e": "Respecte als alcans amb un nombre de carbonis similar, els alquens són:\n• Lleugerament més polars.\n• Lleugerament més densos.\n• Amb un punt d'ebullició més baix.\nL'opció correcta recull les tres propietats. ✔ Cada distractor en canvia una o dues.",
    "p": "25"
   },
   {
@@ -2728,7 +2728,7 @@
     "Perquè són hidrocarburs saturats amb enllaços senzills."
    ],
    "a": 1,
-   "e": "El manual atribueix la combustió més ràpida i calòrica dels alquens a la major densitat d'enllaços. Els altres motius són propietats que el manual sí que esmenta (polaritat, punt d'ebullició), però no les relaciona amb la combustió; i els saturats són els alcans.",
+   "e": "Segons el manual:\n• Combustió més ràpida i més calòrica dels alquens: per la major densitat d'enllaços. ✔\n• Més polars: és cert, però el manual no ho relaciona amb la combustió.\n• Punt d'ebullició més baix: també és cert, però tampoc no explica la combustió.\n• Saturats amb enllaços senzills: són els alcans, no els alquens.",
    "p": "25"
   },
   {
@@ -2744,7 +2744,7 @@
     "Oli, aigua, alcohol, gasolina."
    ],
    "a": 2,
-   "e": "Valors de la taula: aigua 1, oli 0,92, alcohol 0,79 i gasolina 0,72. Tots tres líquids són menys densos que l'aigua, per això l'oli no pot anar per davant de l'aigua.",
+   "e": "Valors de la taula de densitats relatives:\n• Aigua: 1.\n• Oli: 0,92.\n• Alcohol: 0,79.\n• Gasolina: 0,72.\nOrdre correcte: aigua, oli, alcohol, gasolina. ✔ Tots tres són menys densos que l'aigua, i per això l'oli no hi pot anar davant.",
    "p": "26"
   },
   {
@@ -2760,7 +2760,7 @@
     "84 cp."
    ],
    "a": 3,
-   "e": "El manual dona 1 cp per a l'aigua a 20 °C i 84 cp per a l'oli d'oliva, i diu que alguns olis superen els 2.000 cp. El 20 és la temperatura de referència de l'aigua, no una viscositat.",
+   "e": "Viscositats que dona el manual:\n• Oli d'oliva: 84 cp. ✔\n• Aigua a 20 °C: 1 cp.\n• Alguns olis: més de 2.000 cp.\n• 20: és la temperatura de referència de l'aigua, no una viscositat.",
    "p": "29"
   },
   {
@@ -2792,7 +2792,7 @@
     "Només en presència de vapor d'aigua."
    ],
    "a": 0,
-   "e": "Els alcans són molt poc reactius a temperatura moderada, però poden substituir un hidrogen per un halogen a alta temperatura o amb llum UV. L'addició d'halògens al doble enllaç és pròpia dels alquens, igual que l'addició de vapor d'aigua.",
+   "e": "Reactivitat dels hidrocarburs segons el manual:\n• Halogenació dels alcans (substituir un H per un halogen): a alta temperatura o amb llum UV. ✔\n• A temperatura moderada els alcans són molt poc reactius (només reaccionen ràpidament amb l'oxigen).\n• Addició d'halògens o de vapor d'aigua al doble enllaç: és pròpia dels alquens.",
    "p": "25"
   },
   {
@@ -2824,7 +2824,7 @@
     "Alquens purs, amb combustió més ràpida que els alcans per la densitat d'enllaços."
    ],
    "a": 0,
-   "e": "El manual descriu la benzina i el gasoil com a mescles d'alcans i alquens, amb un comportament de combustió ràpida i un poder calorífic elevat. Que els alcans de C5 a C17 siguin líquids no vol dir que aquests combustibles siguin alcans purs, i la combustió més ràpida per densitat d'enllaços és una propietat dels alquens.",
+   "e": "Segons el manual:\n• Benzina i gasoil: mescles d'alcans i alquens, amb combustió ràpida i elevat poder calorífic. ✔\n• Que els alcans de C₅ a C₁₇ siguin líquids no vol dir que aquests combustibles siguin alcans purs.\n• Els alquins no hi apareixen.\n• La combustió més ràpida per densitat d'enllaços és una propietat dels alquens, no la definició d'aquests combustibles.",
    "p": "25"
   },
   {
@@ -2840,7 +2840,7 @@
     "S'obté per neutralització i s'empra com a additiu escumogen per a aigües dures."
    ],
    "a": 0,
-   "e": "CaO + H2O → Ca(OH)2 és una reacció de síntesi, i el manual diu que aquest hidròxid s'utilitza en pastes extintores per neutralitzar gasos àcids i calor. Una base com aquesta no serviria per neutralitzar la sosa càustica, que també és una base.",
+   "e": "CaO + H₂O → Ca(OH)₂:\n• Tipus de reacció: síntesi (A + B → AB), no descomposició ni neutralització.\n• Ús: pastes extintores per neutralitzar gasos àcids i calor. ✔\n• No serveix per neutralitzar la sosa càustica: totes dues són bases.\n• Els additius escumògens i l'aigua dura són l'exemple de la substitució doble.",
    "p": "11"
   },
   {
@@ -2857,7 +2857,7 @@
     "Química general, inorgànica, orgànica, física i analítica."
    ],
    "a": 3,
-   "e": "Apartat 1 (Introducció). Els camps més rellevants són:\n· Química general: fonaments de la matèria i els seus canvis\n· Química inorgànica: compostos no basats principalment en carboni\n· Química orgànica: compostos de carboni i les seves reaccions\n· Química física: principis teòrics del comportament de les substàncies\n· Química analítica: tècniques per identificar i quantificar components\nLa bioquímica i la química industrial no figuren a la llista (substitueixen la química analítica i la química física, respectivament). La llista de quatre camps omet la química física.",
+   "e": "Apartat 1 (Introducció). Els camps més rellevants són:\n• Química general: fonaments de la matèria i els seus canvis.\n• Química inorgànica: compostos no basats principalment en carboni.\n• Química orgànica: compostos de carboni i les seves reaccions.\n• Química física: principis teòrics del comportament de les substàncies.\n• Química analítica: tècniques per identificar i quantificar components.\nErrors dels distractors: la bioquímica i la química industrial no hi figuren, i la llista de quatre omet la química física.",
    "p": "5"
   },
   {
@@ -2874,7 +2874,7 @@
     "Enllaç iònic, enllaç covalent i enllaç polar."
    ],
    "a": 1,
-   "e": "Apartat 3.1. Segons com es produeix la transferència o compartició d'electrons de valència, hi ha tres tipus d'enllaç interatòmic:\n· Iònic (metall que cedeix electrons i no metall que en capta)\n· Covalent (no metalls que comparteixen electrons)\n· Metàl·lic (núvol electrònic entre àtoms metàl·lics)\nEl pont d'hidrogen i les forces de Van der Waals són forces intermoleculars (apartat 3.2), no enllaços interatòmics. L'«enllaç polar» no és cap tipus de la classificació: la polaritat és una característica de les molècules (apartat 2.2).",
+   "e": "Apartat 3.1. Segons com es transfereixen o comparteixen els electrons de valència:\n• Iònic: un metall cedeix electrons i un no metall en capta.\n• Covalent: no metalls que comparteixen electrons.\n• Metàl·lic: núvol electrònic entre àtoms metàl·lics.\nErrors dels distractors: el pont d'hidrogen i les forces de Van der Waals són forces intermoleculars (3.2), i l'«enllaç polar» no és cap tipus (la polaritat és una característica de les molècules).",
    "p": "8-9"
   },
   {
@@ -2891,7 +2891,7 @@
     "Interaccions iòniques, pont d'hidrogen i forces de Van der Waals."
    ],
    "a": 3,
-   "e": "Apartat 3.2. Les principals forces intermoleculars són:\n· Interaccions iòniques\n· Pont d'hidrogen\n· Forces de Van der Waals (o de dispersió o de London)\nL'enllaç metàl·lic i l'enllaç covalent són enllaços interatòmics (apartat 3.1), molt més forts que les forces intermoleculars. Les «forces de cohesió» s'esmenten quan es parla dels estats de la matèria, però no són un dels tipus de la llista.",
+   "e": "Apartat 3.2. Les principals forces intermoleculars són:\n• Interaccions iòniques.\n• Pont d'hidrogen.\n• Forces de Van der Waals (o de dispersió o de London).\nErrors dels distractors: l'enllaç metàl·lic i el covalent són enllaços interatòmics (3.1), i les «forces de cohesió» surten als estats de la matèria, no en aquesta llista.",
    "p": "10"
   },
   {
@@ -2908,7 +2908,7 @@
     "Llei de Boyle-Mariotte, llei de Gay-Lussac i llei de Pascal."
    ],
    "a": 1,
-   "e": "Apartats 6.3.2 a 6.3.5. La llei general dels gasos combina:\n· Llei de Boyle-Mariotte: P·V = constant (T constant)\n· Llei de Gay-Lussac: P/T = constant (V constant)\n· Llei de Charles: V/T = constant (P constant)\nLes lleis de Lavoisier (conservació de la massa) i de Proust (proporcions constants) són lleis de les reaccions químiques (apartat 4), no lleis dels gasos. El principi de Pascal és de la hidrostàtica i no forma part de la llei general dels gasos.",
+   "e": "Apartats 6.3.2 a 6.3.5. La llei general dels gasos combina:\n• Boyle-Mariotte: P·V = constant (T constant).\n• Gay-Lussac: P/T = constant (V constant).\n• Charles: V/T = constant (P constant).\nErrors dels distractors: Lavoisier (conservació de la massa) i Proust (proporcions constants) són lleis de les reaccions; Pascal és d'hidrostàtica.",
    "p": "19-20"
   },
   {
@@ -2925,7 +2925,7 @@
     "Punt de fusió, densitat, oxidació, estat físic, conductivitat i combustió."
    ],
    "a": 2,
-   "e": "Apartat 9. Les propietats físiques es poden observar o mesurar sense alterar la composició del material i inclouen, entre d'altres:\n· Punt de fusió\n· Densitat\n· Color\n· Estat físic\n· Conductivitat\n· Solubilitat\nLa corrosió, l'oxidació, la combustió i la reactivitat amb àcids i bases són propietats químiques: es manifesten mitjançant reaccions que modifiquen la composició del material.",
+   "e": "Apartat 9. Les propietats físiques es mesuren sense alterar la composició. El manual en cita:\n• Punt de fusió.\n• Densitat.\n• Color.\n• Estat físic.\n• Conductivitat.\n• Solubilitat.\nCorrosió, oxidació, combustió i reactivitat amb àcids i bases són propietats químiques (impliquen reaccions).",
    "p": "26"
   }
  ]

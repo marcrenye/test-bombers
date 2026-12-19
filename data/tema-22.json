@@ -45,7 +45,7 @@
     "2010"
    ],
    "a": 3,
-   "e": "El SISCOM s'instaura a partir del 2010 com a adaptació de l'ICS. El 2015 és l'any en què l'instaura el cos de Bombers de l'Ajuntament de Barcelona (trampa).",
+   "e": "Dues dates del SISCOM que és fàcil confondre:\n• 2010: el SISCOM s'instaura als Bombers de la Generalitat. ✔\n• 2015: l'instaura el cos de Bombers de l'Ajuntament de Barcelona.",
    "p": "4"
   },
   {
@@ -135,7 +135,7 @@
     "El nombre de línies de supervisió que reporten a un comandament"
    ],
    "a": 1,
-   "e": "El comandament únic és la concentració en un únic comandament de la responsabilitat i autoritat per planificar, dirigir i coordinar. Les altres opcions descriuen el comandament unificat, la línia de comandament i el tram de control.",
+   "e": "Cada opció descriu un concepte diferent del SISCOM:\n• Concentració en un únic comandament de la responsabilitat i l'autoritat: comandament únic. ✔\n• Direcció compartida entre agències: comandament unificat.\n• Cada unitat reporta a un únic superior: línia de comandament.\n• Nombre de línies de supervisió que reporten a un comandament: tram de control.",
    "p": "5"
   },
   {
@@ -180,7 +180,7 @@
     "Establir un comandament directe i visible des de l'inici"
    ],
    "a": 0,
-   "e": "Compartir l'autoritat entre agències és propi del comandament unificat; les altres tres són les possibilitats que ofereix el comandament únic.",
+   "e": "Segons el manual, el comandament únic permet tres coses:\n• Establir un comandament directe i visible des de l'inici.\n• Establir la màxima responsabilitat en una única persona.\n• Definir un únic Pla d'Acció per a tot l'operatiu.\nCompartir l'autoritat entre agències NO és del comandament únic: és propi del comandament unificat.",
    "p": "5"
   },
   {
@@ -210,7 +210,7 @@
     "El MAN.SUPT.001"
    ],
    "a": 1,
-   "e": "La INT.COMD.000 estableix el relleu dels nivells de comandament i la GUI.ORGO.001 en defineix les pautes per als Bombers de la Generalitat.",
+   "e": "El manual remet a altres documents, cadascun amb un contingut:\n• MAN.COMD.002: posicions i estructura del SISCOM.\n• MAN.COMD.003: el PAI i el procés de planificació.\n• INT.COMD.000: relleu dels nivells de comandament en l'àmbit operatiu. ✔\n• GUI.ORGO.001: pautes del relleu per als Bombers de la Generalitat.\n• MAN.SUPT.001: instal·lacions de suport al comandament.",
    "p": "6"
   },
   {
@@ -225,7 +225,7 @@
     "Quan diferents agències operen conjuntament en un mateix incident, sota la direcció del comandament que té assignada la responsabilitat"
    ],
    "a": 3,
-   "e": "El comandament integrat s'aplica quan diferents agències operen conjuntament en un mateix incident sota la direcció del comandament que té assignada la responsabilitat. Els territoris limítrofs corresponen al comandament unificat.",
+   "e": "Les tres modalitats de comandament del manual:\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat. ✔\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat.\nEls relleus entre guàrdies o la delegació en operacions no defineixen cap modalitat.",
    "p": "6"
   },
   {
@@ -240,7 +240,7 @@
     "Des del CECAT"
    ],
    "a": 2,
-   "e": "En el comandament integrat, els comandaments de les agències gestionen la resposta des d'un únic lloc, el Centre de Comandament Avançat. El Centre de Comandament Unificat és propi del comandament unificat.",
+   "e": "Cada modalitat té el seu lloc de comandament:\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat. ✔\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat.\nLa Sala Central i el CECAT no són el lloc de comandament d'aquestes modalitats.",
    "p": "6"
   },
   {
@@ -255,7 +255,7 @@
     "Quan l'incident és de baixa complexitat (SISCOM 1)"
    ],
    "a": 2,
-   "e": "El comandament unificat s'instaura en grans emergències amb afectació important de territoris limítrofs en què cal compartir responsabilitat i decisions estratègiques entre agències.",
+   "e": "Les tres modalitats de comandament del manual:\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat.\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat. ✔",
    "p": "6"
   },
   {
@@ -270,7 +270,7 @@
     "El principi d'estructura modular"
    ],
    "a": 1,
-   "e": "La cadena de comandament crea una línia ordenada d'autoritat i assegura que cada comandament dirigeix únicament el que té a càrrec seu. La línia de comandament estableix que cada unitat respon davant d'un únic comandament.",
+   "e": "Cadena i línia de comandament s'assemblen, però no diuen el mateix:\n• Cadena de comandament: línia ordenada d'autoritat; cada comandament dirigeix només el que té a càrrec seu. ✔\n• Línia de comandament: cada unitat respon davant d'un únic comandament, de qui rep ordres i a qui informa.\n• Tram de control: nombre de línies de supervisió que reporten a cada comandament.\n• Estructura modular: l'organització s'expandeix i es contrau segons l'incident.",
    "p": "7"
   },
   {
@@ -285,7 +285,7 @@
     "La planificació per objectius"
    ],
    "a": 2,
-   "e": "El principi de la línia de comandament estableix que cada unitat respon davant d'un únic comandament i crea una dependència jeràrquica entre nivells.",
+   "e": "Cadena i línia de comandament s'assemblen, però no diuen el mateix:\n• Línia de comandament: cada unitat respon davant d'un únic comandament, de qui rep ordres i a qui informa. ✔\n• Cadena de comandament: línia ordenada d'autoritat; cada comandament dirigeix només el que té a càrrec seu.\n• Comandament integrat: diverses agències sota un comandament responsable.\n• Planificació per objectius: fixar objectius i delegar-ne l'assoliment.",
    "p": "7",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -301,7 +301,7 @@
     "Concepte «+1/-1»"
    ],
    "a": 3,
-   "e": "Cadena i línia de comandament aclareixen les relacions de subordinació i les línies de comunicació; és el concepte «+1/-1».",
+   "e": "La cadena i la línia de comandament formen el concepte «+1/-1»:\n• Cada comandament controla el personal sota la seva directa supervisió, a qui dona ordres.\n• Cada unitat té un únic superior jeràrquic definit, a qui reporta.\n«3-5» recorda el tram de control habitual (de tres a cinc línies), no aquest concepte.",
    "p": "7"
   },
   {
@@ -346,7 +346,7 @@
     "MAN.SUPT.001"
    ],
    "a": 2,
-   "e": "El PAI i el procés de planificació estan definits al MAN.COMD.003. El MAN.COMD.002 defineix posicions i estructura i el MAN.SUPT.001 les instal·lacions.",
+   "e": "El manual remet a altres documents, cadascun amb un contingut:\n• MAN.COMD.002: posicions i estructura del SISCOM.\n• MAN.COMD.003: el PAI i el procés de planificació. ✔\n• INT.COMD.000: relleu dels nivells de comandament en l'àmbit operatiu.\n• GUI.ORGO.001: pautes del relleu per als Bombers de la Generalitat.\n• MAN.SUPT.001: instal·lacions de suport al comandament.",
    "p": "7"
   },
   {
@@ -376,7 +376,7 @@
     "Només es despleguen les posicions necessàries"
    ],
    "a": 1,
-   "e": "El manual diu que cada funció ha de tenir un responsable i que un mateix comandament pot assumir diferents funcions; a més, el CI assumeix les funcions no desplegades.",
+   "e": "L'estructura modular i escalable té quatre característiques:\n• El cap d'intervenció determina l'estructura a desplegar.\n• Només es despleguen les posicions necessàries; el CI assumeix les que no s'han desplegat.\n• S'expandeix i es contrau segons l'evolució de l'incident.\n• Cada funció té un responsable, i un mateix comandament POT assumir diverses funcions.\nPer tant, l'afirmació «un comandament no pot assumir mai més d'una funció» és la INCORRECTA.",
    "p": "8"
   },
   {
@@ -436,7 +436,7 @@
     "MAN.COMD.002"
    ],
    "a": 3,
-   "e": "Les posicions i l'estructura del SISCOM estan definides a la MAN.COMD.002.",
+   "e": "El manual remet a altres documents, cadascun amb un contingut:\n• MAN.COMD.002: posicions i estructura del SISCOM. ✔\n• MAN.COMD.003: el PAI i el procés de planificació.\n• INT.COMD.000: relleu dels nivells de comandament en l'àmbit operatiu.\n• GUI.ORGO.001: pautes del relleu per als Bombers de la Generalitat.\n• MAN.SUPT.001: instal·lacions de suport al comandament.",
    "p": "9"
   },
   {
@@ -451,7 +451,7 @@
     "Operacions"
    ],
    "a": 2,
-   "e": "El SISCOM organitza les funcions en quatre àrees principals; la cinquena àrea de l'ICS, finances i administració, no s'ha implementat a Bombers.",
+   "e": "L'ICS té cinc àrees; Bombers n'ha implementat quatre:\n• Comandament, Operacions, Planificació i Logística: implementades.\n• Finances i administració: NO implementada a Bombers. ✔",
    "p": "9"
   },
   {
@@ -466,7 +466,7 @@
     "Suport"
    ],
    "a": 1,
-   "e": "Operacions dirigeix i supervisa les operacions per establir el control de la situació i és qui executa el PAI. Planificació el prepara i documenta.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI. ✔\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic.\nParany: Planificació prepara el PAI, però qui l'executa és Operacions.",
    "p": "10"
   },
   {
@@ -481,7 +481,7 @@
     "Comandament"
    ],
    "a": 0,
-   "e": "Planificació recopila, avalua i difon la informació operativa, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes. ✔\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic.\nParany: Planificació prepara el PAI, però qui l'executa és Operacions.",
    "p": "10"
   },
   {
@@ -496,7 +496,7 @@
     "Coordinació"
    ],
    "a": 2,
-   "e": "L'àrea de Suport assumeix l'anàlisi i el suport tècnic o logístic i engloba la planificació i la logística.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic. ✔\n«Coordinació» no és cap àrea funcional.",
    "p": "10"
   },
   {
@@ -511,7 +511,7 @@
     "Comandament"
    ],
    "a": 0,
-   "e": "Logística dona resposta a les necessitats vinculades a l'incident: instal·lacions, avituallament, transport, subministraments, combustible, manteniment d'equips i comunicacions.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions. ✔\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic.",
    "p": "10"
   },
   {
@@ -541,7 +541,7 @@
     "L'equip"
    ],
    "a": 3,
-   "e": "L'equip és l'entitat més bàsica i es refereix a un sol recurs (un binomi, un vehicle...).",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes. ✔\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -557,7 +557,7 @@
     "La maniobra"
    ],
    "a": 0,
-   "e": "La zona s'utilitza per gestionar operacions dins d'una àrea funcional més àmplia i inclou diversos sectors.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors. ✔\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -573,7 +573,7 @@
     "El sector"
    ],
    "a": 0,
-   "e": "El Comandament de la Intervenció és l'entitat més alta i és responsable de les decisions estratègiques i la gestió global de l'emergència.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global. ✔",
    "p": "11"
   },
   {
@@ -588,7 +588,7 @@
     "La Sala Central de Bombers"
    ],
    "a": 0,
-   "e": "Les instal·lacions mòbils són unitats de comandament, àrees de treball...; sales de control i parcs són instal·lacions fixes.",
+   "e": "El SISCOM té instal·lacions fixes (sales de control, parcs…) i mòbils (unitats de comandament, àrees de treball…):\n• Unitats de comandament: instal·lació mòbil. ✔\n• Parcs de bombers: instal·lació fixa.\n• Sales de control: instal·lació fixa.\n• Sala Central de Bombers: és una sala de control, per tant fixa.",
    "p": "12"
   },
   {
@@ -618,7 +618,7 @@
     "2012"
    ],
    "a": 1,
-   "e": "El SISCOM es va instaurar als Bombers de la Generalitat a partir del 2010; el cos de Bombers de l'Ajuntament de Barcelona el té instaurat des del 2015.",
+   "e": "Dues dates del SISCOM que és fàcil confondre:\n• 2015: el té instaurat el cos de Bombers de l'Ajuntament de Barcelona. ✔\n• 2010: s'instaura als Bombers de la Generalitat.",
    "p": "4"
   },
   {
@@ -708,7 +708,7 @@
     "La MAN.COMD.002"
    ],
    "a": 1,
-   "e": "La INT.COMD.000 estableix el relleu dels nivells de comandament en l'àmbit operatiu i la GUI.ORGO.001 en defineix les pautes per als Bombers de la Generalitat. El MAN.COMD.003 tracta el PAI, el MAN.COMD.002 les posicions i el MAN.SUPT.001 les instal·lacions.",
+   "e": "El manual remet a altres documents, cadascun amb un contingut:\n• MAN.COMD.002: posicions i estructura del SISCOM.\n• MAN.COMD.003: el PAI i el procés de planificació.\n• INT.COMD.000: relleu dels nivells de comandament en l'àmbit operatiu.\n• GUI.ORGO.001: pautes del relleu per als Bombers de la Generalitat. ✔\n• MAN.SUPT.001: instal·lacions de suport al comandament.",
    "p": "6"
   },
   {
@@ -723,7 +723,7 @@
     "Compartint l'autoritat i la presa de decisions estratègiques entre totes elles"
    ],
    "a": 1,
-   "e": "El comandament integrat permet treballar junts sense afectar l'autoritat, la responsabilitat o la rendició de comptes de cada agència, amb un Pla d'Acció compartit. Compartir l'autoritat és propi del comandament unificat.",
+   "e": "La diferència clau entre integrat i unificat és si es comparteix o no l'autoritat:\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat. ✔\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat.",
    "p": "6"
   },
   {
@@ -738,7 +738,7 @@
     "Gestionen la resposta cadascuna des de la seva pròpia sala de control"
    ],
    "a": 2,
-   "e": "En el comandament unificat les agències comparteixen l'autoritat i treballen conjuntament per establir un conjunt comú d'estratègies i objectius.",
+   "e": "La diferència clau entre integrat i unificat és si es comparteix o no l'autoritat:\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat.\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat. ✔",
    "p": "6"
   },
   {
@@ -828,7 +828,7 @@
     "La distància a què estan desplegades les unitats"
    ],
    "a": 1,
-   "e": "Influeixen sobre el tram de control el tipus d'incident, les característiques del risc, els factors de seguretat i perill associat i la distància a què estan desplegades les unitats o sectors. L'antiguitat no s'esmenta.",
+   "e": "Segons el manual, influeixen sobre el tram de control quatre factors:\n• El tipus d'incident.\n• Les característiques del risc.\n• Els factors de seguretat i el perill associat.\n• La distància a què estan desplegades les unitats o sectors.\nL'antiguitat del comandament NO hi apareix.",
    "p": "8"
   },
   {
@@ -873,7 +873,7 @@
     "Suport"
    ],
    "a": 2,
-   "e": "El Comandament estableix l'estratègia, els objectius tàctics i les prioritats i té la responsabilitat general. Operacions executa el PAI i Planificació el prepara.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general. ✔\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic.",
    "p": "10"
   },
   {
@@ -888,7 +888,7 @@
     "Les especialitats i el suport logístic"
    ],
    "a": 3,
-   "e": "Suport assumeix l'anàlisi i el suport tècnic o logístic i es desplega mitjançant les especialitats i el suport logístic; engloba la planificació i la logística.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic. ✔",
    "p": "10",
    "eimg": "img/t22-organigrama-siscom.jpg"
   },
@@ -904,7 +904,7 @@
     "Comandament"
    ],
    "a": 0,
-   "e": "Planificació recopila, avalua i difon la informació operativa i manté les dades de la situació actual i prevista i l'estat dels recursos assignats.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes. ✔\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic.",
    "p": "10"
   },
   {
@@ -919,7 +919,7 @@
     "Les accions pràctiques, específiques i concretes per implementar les maniobres"
    ],
    "a": 3,
-   "e": "L'equip, entitat més bàsica (un binomi, un vehicle...), té assignades tasques: accions pràctiques, específiques i concretes per implementar les maniobres.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes. ✔\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.\nLes tasques de l'equip són les accions pràctiques, específiques i concretes per implementar les maniobres.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -935,7 +935,7 @@
     "L'organització més alta de les funcions principals de la intervenció"
    ],
    "a": 0,
-   "e": "Maniobra: conjunt coordinat d'accions tàctiques específiques dissenyades per aconseguir els objectius tàctics. La subdivisió és el sector, el recurs únic és l'equip i l'organització més alta de funcions són les àrees funcionals.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics. ✔\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -951,7 +951,7 @@
     "Correspon a un sol recurs, com un binomi o un vehicle"
    ],
    "a": 1,
-   "e": "El grup s'organitza entorn d'una maniobra i està format per diversos equips amb funcions o tasques específiques. La zona inclou diversos sectors i l'equip és un sol recurs.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips. ✔\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -967,7 +967,7 @@
     "És l'entitat més alta de l'estructura del SISCOM"
    ],
    "a": 0,
-   "e": "El sector és una subdivisió de l'incident per gestionar àrees geogràfiques o funcions especialitzades; cada sector té un comandament i pot tenir comunicacions específiques. És la zona la que inclou diversos sectors.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies. ✔\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -983,7 +983,7 @@
     "Les instal·lacions fixes i mòbils de suport al comandament"
    ],
    "a": 2,
-   "e": "Les àrees funcionals són l'organització més alta de les funcions principals (operacions, planificació i logística); per sobre només hi ha el Comandament de la Intervenció.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals. ✔\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organigrama-siscom.jpg"
   },
@@ -999,7 +999,7 @@
     "Els centres de comandament avançat"
    ],
    "a": 0,
-   "e": "Les instal·lacions fixes són sales de control, parcs de bombers...; les mòbils, unitats de comandament, àrees de treball...",
+   "e": "El SISCOM té instal·lacions fixes (sales de control, parcs…) i mòbils (unitats de comandament, àrees de treball…):\n• Sales de control: instal·lació fixa. ✔\n• Àrees de treball: instal·lació mòbil.\n• Unitats de comandament: instal·lació mòbil.\n• Centres de comandament avançat: no surten entre els exemples d'instal·lació fixa del manual.",
    "p": "12"
   },
   {
@@ -1014,7 +1014,7 @@
     "INT.COMD.000"
    ],
    "a": 2,
-   "e": "Les instal·lacions de suport al comandament estan definides al MAN.SUPT.001. El MAN.COMD.002 defineix posicions i estructura, el MAN.COMD.003 el PAI i la INT.COMD.000 el relleu.",
+   "e": "El manual remet a altres documents, cadascun amb un contingut:\n• MAN.COMD.002: posicions i estructura del SISCOM.\n• MAN.COMD.003: el PAI i el procés de planificació.\n• INT.COMD.000: relleu dels nivells de comandament en l'àmbit operatiu.\n• GUI.ORGO.001: pautes del relleu per als Bombers de la Generalitat.\n• MAN.SUPT.001: instal·lacions de suport al comandament. ✔",
    "p": "12"
   },
   {
@@ -1030,7 +1030,7 @@
     "Comandament compartit."
    ],
    "a": 1,
-   "e": "El comandament integrat s'aplica quan diverses agències operen en un mateix incident sota la direcció del comandament que té assignada la responsabilitat, amb un Pla d'Acció compartit i des del CCA. El unificat és per a grans emergències amb territoris limítrofs, on les agències comparteixen l'autoritat i es treballa des d'un Centre de Comandament Unificat.",
+   "e": "Diverses agències, des del CCA, sota un sol comandament responsable i amb un únic Pla d'Acció: és comandament integrat.\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat. ✔\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat.\nEl relleu és el canvi de cap d'intervenció, i «comandament compartit» no és cap modalitat del manual.",
    "p": "6"
   },
   {
@@ -1046,7 +1046,7 @@
     "No afecta l'autoritat ni la rendició de comptes de cada agència."
    ],
    "a": 2,
-   "e": "Compartir l'autoritat i la presa de decisions estratègiques és propi del comandament unificat. En el comandament integrat les agències treballen en equip sota la direcció del comandament que té assignada la responsabilitat, des del CCA i amb un Pla d'Acció comú, sense perdre cadascuna la seva autoritat.",
+   "e": "En el comandament integrat cada agència conserva la seva autoritat:\n• Gestionen la resposta des del Centre de Comandament Avançat: correcte.\n• Comparteixen un mateix Pla d'Acció: correcte.\n• No afecta l'autoritat ni la rendició de comptes de cada agència: correcte.\n• Comparteixen l'autoritat i les decisions estratègiques: INCORRECTA, això és el comandament unificat. ✔",
    "p": "6"
   },
   {
@@ -1062,7 +1062,7 @@
     "Grup, equip, sector, zona, comandament de la intervenció, àrees funcionals."
    ],
    "a": 0,
-   "e": "L'equip és l'entitat més bàsica; diversos equips formen un grup entorn d'una maniobra; el sector és una subdivisió de l'incident; la zona inclou diversos sectors; les àrees funcionals són l'organització més alta de les funcions principals, i el comandament de la intervenció és l'entitat més alta. Els distractors intercanvien grup i sector, o zona i sector.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies.\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.\nEls distractors intercanvien grup i sector, o zona i sector, o posen les àrees funcionals per sobre del Comandament de la Intervenció.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -1079,7 +1079,7 @@
     "Depèn exclusivament del nombre d'unitats operatives desplegades."
    ],
    "a": 1,
-   "e": "El manual demana mantenir el tram de control tan curt i simple com sigui possible, habitualment entre tres i cinc línies directes. En incidents ràpids o complexos s'ha de reduir al mínim (no ampliar), i hi influeixen el tipus d'incident, el risc, la seguretat i la distància de les unitats, no només el seu nombre.",
+   "e": "El tram de control s'ha de mantenir tan curt i simple com sigui possible.\n• Tan curt i simple com sigui possible: correcte. ✔\n• Ampliar-lo en incidents ràpids: fals, en incidents ràpids o complexos cal reduir-lo al mínim.\n• Entre cinc i set línies: fals, normalment és entre tres i cinc.\n• Només depèn del nombre d'unitats: fals, hi influeixen el tipus d'incident, el risc, la seguretat i la distància.",
    "p": "8-9"
   },
   {
@@ -1095,7 +1095,7 @@
     "Preparar i documentar el PAI i els mapes de l'incident."
    ],
    "a": 3,
-   "e": "Preparar i documentar el PAI i els mapes és tasca de l'àrea de Planificació. La Logística dona resposta a les necessitats de l'incident i preveu les futures: instal·lacions, avituallament, transport, subministraments, combustible, manteniment d'equips i infraestructura de comunicacions.",
+   "e": "Preparar i documentar el PAI i els mapes és de Planificació, no de Logística.\n• Preveure les necessitats logístiques futures: Logística.\n• Muntar instal·lacions i infraestructura de comunicacions: Logística.\n• Avituallament, transport i combustible: Logística.\n• Preparar i documentar el PAI i els mapes: NO és de Logística, és de Planificació. ✔",
    "p": "10"
   },
   {
@@ -1111,7 +1111,7 @@
     "Comandament."
    ],
    "a": 2,
-   "e": "L'àrea de Suport assumeix l'anàlisi i el suport tècnic o logístic, forma part del dispositiu d'assessorament i suport al comandament en els àmbits de coordinació i operatiu, i engloba la planificació i la logística. Planificació n'és una part, però no és l'àrea que el manual defineix així.",
+   "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic. ✔\nPlanificació forma part del Suport, però la definició d'«assessorament i suport al comandament» és la de l'àrea de Suport.",
    "p": "10"
   },
   {
@@ -1127,7 +1127,7 @@
     "MAN.SUPT.001: el relleu dels nivells de comandament en l'àmbit operatiu."
    ],
    "a": 2,
-   "e": "La GUI.ORGO.001 defineix les pautes del relleu per als Bombers de la Generalitat. El PAI és al MAN.COMD.003, les posicions i l'estructura al MAN.COMD.002, el relleu dels nivells de comandament a la INT.COMD.000 i les instal·lacions de suport al MAN.SUPT.001: els distractors intercanvien els documents.",
+   "e": "Correspondència correcta entre document i contingut:\n• MAN.COMD.002: posicions i estructura del SISCOM.\n• MAN.COMD.003: el PAI i el procés de planificació.\n• INT.COMD.000: relleu dels nivells de comandament en l'àmbit operatiu.\n• GUI.ORGO.001: pautes del relleu per als Bombers de la Generalitat. ✔\n• MAN.SUPT.001: instal·lacions de suport al comandament.\nEls distractors intercanvien els documents.",
    "p": "6-12"
   },
   {
@@ -1143,7 +1143,7 @@
     "Sector."
    ],
    "a": 3,
-   "e": "El sector és la subdivisió de l'incident per gestionar àrees geogràfiques o funcions especialitzades, amb un comandament i comunicacions específiques. La zona gestiona operacions dins d'una àrea funcional més àmplia i inclou diversos sectors, i el grup s'organitza entorn d'una maniobra.",
+   "e": "L'organització dels recursos del SISCOM, de menor a major (apartat 6):\n• Equip: l'entitat més bàsica, un sol recurs (un binomi, un vehicle…); fa tasques concretes.\n• Maniobra: conjunt coordinat d'accions tàctiques per assolir objectius tàctics.\n• Grup: s'organitza entorn d'una maniobra i el formen diversos equips.\n• Sector: subdivisió de l'incident per àrees geogràfiques o funcions; té un comandament i pot tenir comunicacions pròpies. ✔\n• Zona: gestiona operacions dins una àrea funcional més àmplia i inclou diversos sectors.\n• Àrees funcionals: l'organització més alta de les funcions principals.\n• Comandament de la Intervenció: l'entitat més alta; decisions estratègiques i gestió global.",
    "p": "11",
    "eimg": "img/t22-organitzacio-recursos.jpg"
   },
@@ -1160,7 +1160,7 @@
     "Comandament unificat; al Centre de Comandament Unificat."
    ],
    "a": 3,
-   "e": "En grans emergències amb afectació important de territoris limítrofs es pot instaurar el comandament unificat, i s'envia un alt comandament al Centre de Comandament Unificat per garantir la coordinació general i la petició unificada de mitjans estatals. El Centre de Comandament Avançat és el lloc des d'on es gestiona el comandament integrat.",
+   "e": "Territoris limítrofs i decisions estratègiques compartides: comandament unificat, amb un alt comandament al Centre de Comandament Unificat.\n• Comandament integrat: diverses agències en un mateix incident, sota el comandament que té la responsabilitat, amb un Pla d'Acció comú i des del Centre de Comandament Avançat; cada agència conserva la seva autoritat.\n• Comandament unificat: grans emergències amb territoris limítrofs; les agències comparteixen l'autoritat i les decisions estratègiques, i s'envia un alt comandament al Centre de Comandament Unificat. ✔\nParany: cada modalitat té el seu centre; els distractors els creuen.",
    "p": "6"
   },
   {
@@ -1176,7 +1176,7 @@
     "Planificació, logística i finances."
    ],
    "a": 0,
-   "e": "En aquest apartat el manual concreta les funcions principals com a operacions, planificació i logística. Comandament i suport són àrees de l'organigrama del SISCOM, però no apareixen en aquesta enumeració, i finances i administració és la cinquena àrea de l'ICS, que no s'ha implementat a Bombers.",
+   "e": "En l'apartat 6 el manual defineix les àrees funcionals com l'organització més alta de les funcions principals i n'enumera tres: operacions, planificació i logística.\n• Operacions, planificació i logística: és l'enumeració literal de l'apartat 6. ✔\n• Comandament i suport: són a l'organigrama del SISCOM, però no surten en aquesta enumeració.\n• Finances: és la cinquena àrea de l'ICS, no implementada a Bombers.",
    "p": "11"
   },
   {
@@ -1192,7 +1192,7 @@
     "La planificació per objectius."
    ],
    "a": 1,
-   "e": "La línia de comandament estableix que cada equip, grup, sector o zona respon davant d'un únic comandament, cosa que crea una dependència jeràrquica i un esquema coordinat. La cadena de comandament crea una línia ordenada d'autoritat i assegura la concentració dels esforços per a cada objectiu: tots dos formen el concepte +1/-1.",
+   "e": "Cadena i línia de comandament junts formen el concepte «+1/-1»:\n• Línia de comandament: cada unitat respon davant d'un únic comandament; crea una dependència jeràrquica i un esquema coordinat. ✔\n• Cadena de comandament: línia ordenada d'autoritat; concentra els esforços de cada objectiu sota un comandament.\n• Comandament únic: un sol responsable de tota la intervenció.\n• Planificació per objectius: delegar autoritat assignant objectius.",
    "p": "7"
   },
   {
@@ -1225,7 +1225,7 @@
     "Comandament unificat; cadena i línia de comandament; Pla d'Acció de la Intervenció (PAI); planificació per objectius; estructura modular i escalable; tram de control."
    ],
    "a": 2,
-   "e": "Apartat 4 (Principis de comandament). Els principis són:\n· 4.1 Comandament únic (principi essencial del SISCOM)\n· 4.2 Cadena i línia de comandament\n· 4.3 El Pla d'Acció de la Intervenció (PAI)\n· 4.4 Planificació per objectius\n· 4.5 Estructura modular i escalable\n· 4.6 Tram de control\nLa terminologia comuna forma part de l'estandardització (apartat 3.1), no dels principis de comandament; el principi és el comandament ÚNIC (el comandament unificat és una modalitat per a grans emergències amb territoris limítrofs, apartat 4.1.3); i la llista de cinc s'ha deixat la planificació per objectius.",
+   "e": "Segons l'apartat 4, els principis de comandament són sis:\n• Comandament únic (el principi essencial).\n• Cadena i línia de comandament.\n• Pla d'Acció de la Intervenció (PAI).\n• Planificació per objectius.\n• Estructura modular i escalable.\n• Tram de control.\nQuè falla als distractors:\n• Terminologia comuna: és part de l'estandardització (apartat 3.1), no un principi de comandament.\n• Comandament unificat: el principi és el comandament ÚNIC; l'unificat és una modalitat per a grans emergències.\n• La llista de cinc s'ha deixat la planificació per objectius.",
    "p": "5-9"
   },
   {
@@ -1242,7 +1242,7 @@
     "Comandament, operacions, logística i finances i administració."
    ],
    "a": 2,
-   "e": "Apartat 5.1 (Funcions i àrees funcionals). Les funcions primàries s'organitzen en quatre àrees principals:\n· Comandament: estableix l'estratègia, els objectius tàctics i les prioritats\n· Operacions: executa el PAI\n· Planificació: recopila, avalua i difon la informació; prepara i documenta el PAI\n· Logística: instal·lacions, avituallament, transport, comunicacions...\nA l'organigrama SISCOM també apareix el «Suport», però no és una cinquena àrea: engloba la planificació i la logística (dispositiu d'assessorament i suport al comandament). La cinquena àrea de l'ICS, finances i administració, NO s'ha implementat a Bombers: per això és incorrecta tant si substitueix la planificació com si s'afegeix a la llista. La seguretat no és cap de les àrees funcionals del manual (substitueix la logística).",
+   "e": "Segons l'apartat 5.1, les funcions primàries s'organitzen en quatre àrees principals:\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\nQuè falla als distractors:\n• Finances i administració: és la cinquena àrea de l'ICS i NO s'ha implementat a Bombers.\n• Seguretat: no és cap àrea funcional del manual.\n• El Suport surt a l'organigrama, però no és una cinquena àrea: engloba planificació i logística.",
    "p": "9-10"
   }
  ]

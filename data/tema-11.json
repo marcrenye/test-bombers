@@ -72,7 +72,7 @@
     "Proporció de corrent elèctric que es transfereix en un circuit elèctric per unitat de temps."
    ],
    "a": 0,
-   "e": "La tensió és la «força» que impulsa els electrons; sense tensió no hi ha moviment. El nombre de càrregues per segon defineix la intensitat, i la dificultat al pas del corrent, la resistència.",
+   "e": "Cada definició correspon a una magnitud diferent:\n• Tensió: la «força» que impulsa les càrregues; sense tensió no hi ha moviment d'electrons. ✔\n• Nombre de càrregues que passen per segon: intensitat.\n• Dificultat que posa un material al pas del corrent: resistència.\n• L'última opció no correspon a cap definició del manual (la potència és energia per unitat de temps).",
    "p": "7"
   },
   {
@@ -90,7 +90,7 @@
     "Les càrregues elèctriques circulen sempre en el mateix sentit."
    ],
    "a": 2,
-   "e": "Si el voltatge (diferència de potencial) es manté, no pot haver augmentat. Amb V constant, més I implica menys R (I = V/R) i més potència (P = V·I); en DC el sentit no canvia.",
+   "e": "Amb la tensió (V) constant i la intensitat (I) creixent:\n• Ha augmentat el potencial: INCORRECTA, el voltatge (diferència de potencial) es manté. ✔\n• Ha augmentat la potència: correcta (P = V·I).\n• Ha disminuït la resistència: correcta (I = V/R).\n• En corrent continu les càrregues circulen sempre en el mateix sentit: correcta.",
    "p": "9-10 i 15"
   },
   {
@@ -108,7 +108,7 @@
     "L’ohm (Ω)."
    ],
    "a": 1,
-   "e": "La càrrega elèctrica (quantitat d'electricitat) es mesura en coulombs; l'ampere mesura la intensitat.",
+   "e": "Unitats de les magnituds elèctriques:\n• Coulomb (C): càrrega elèctrica (quantitat d'electricitat). ✔\n• Ampere (A): intensitat (1 C per segon).\n• Volt (V): tensió.\n• Ohm (Ω): resistència.",
    "p": "7"
   },
   {
@@ -162,7 +162,7 @@
     "Efecte Joule."
    ],
    "a": 3,
-   "e": "L'efecte Joule és la transformació d'energia elèctrica en calor quan el corrent circula per un conductor amb resistència.",
+   "e": "L'escalfament d'un conductor pel pas del corrent és l'efecte Joule (Q = I²·R·t).\n• Efecte Joule: transformació d'energia elèctrica en calor en un conductor amb resistència. ✔\n• Coulomb: és la unitat de càrrega, no un efecte.\n• Efecte fotoelèctric i «efecte electromotriu»: no apareixen al manual.",
    "p": "10"
   },
   {
@@ -180,7 +180,7 @@
     "La que marca el comptador elèctric intel·ligent de l'habitatg"
    ],
    "a": 1,
-   "e": "Llei d'Ohm: I = V/R; la intensitat és directament proporcional a la tensió i inversament proporcional a la resistència.",
+   "e": "Llei d'Ohm: I = V/R.\n• Directament proporcional a la tensió i inversament a la resistència: correcta. ✔\n• Al revés (proporcional a R i inversa a V): és una inversió de la llei.\n• El que marca el comptador (mecànic o intel·ligent) és l'energia consumida en kWh, no la intensitat.",
    "p": "9"
   },
   {
@@ -198,7 +198,7 @@
     "És la unitat de resistència elèctrica"
    ],
    "a": 2,
-   "e": "Tensió, voltatge o diferència de potencial són sinònims; es mesura en volts.",
+   "e": "Tensió, voltatge i diferència de potencial són sinònims:\n• Diferència de potencial entre dos pols: és el voltatge (en volts). ✔\n• L'ampere és la unitat d'intensitat.\n• El nivell d'aïllament no és el voltatge.\n• La unitat de resistència és l'ohm.",
    "p": "7"
   },
   {
@@ -216,7 +216,7 @@
     "El temps que triga el corrent a travessar un circuit"
    ],
    "a": 1,
-   "e": "La intensitat és la quantitat de càrrega que passa per un punt en un temps determinat. La «força» que mou els electrons és la tensió.",
+   "e": "Segons el manual:\n• Intensitat: quantitat de càrrega que passa per un punt en un temps determinat. ✔\n• El consum elèctric es calcula amb l'energia (kWh).\n• La «força» amb què circula el corrent és la tensió.\n• El temps que triga a travessar el circuit no és cap magnitud del manual.",
    "p": "7"
   },
   {
@@ -270,7 +270,7 @@
     "Volt (V)"
    ],
    "a": 1,
-   "e": "La resistència es mesura en ohms (Ω).",
+   "e": "Unitats de les magnituds elèctriques:\n• Ohm (Ω): resistència. ✔\n• Ampere (A): intensitat.\n• Volt (V): tensió.\n• El metre és una unitat de longitud.",
    "p": "8"
   },
   {
@@ -288,7 +288,7 @@
     "400 V"
    ],
    "a": 3,
-   "e": "Entre fase i neutre hi ha 230 V i entre dues fases (tensió de línia), 400 V a Europa.",
+   "e": "Tensions de la xarxa europea:\n• Entre dues fases (tensió de línia): 400 V. ✔\n• Entre fase i neutre (o terra): 230 V.\n• El neutre, en condicions normals, no té tensió respecte a terra (0 V).\n• 125 V no és cap tensió de la xarxa europea.",
    "p": "17-18"
   },
   {
@@ -306,7 +306,7 @@
     "El quocient entre la intensitat del corrent que hi circula i la diferència de potencial"
    ],
    "a": 0,
-   "e": "De la llei d'Ohm, R = V/I. El producte V·I és la potència.",
+   "e": "Fórmules de la llei d'Ohm i de la potència:\n• R = V/I: quocient entre la diferència de potencial i la intensitat. ✔\n• V·I: és la potència.\n• I/V: és la inversa de la resistència.\n• Resistivitat per distància: el manual no dona aquesta fórmula (només diu que com més curt i gruixut, més corrent passa).",
    "p": "9"
   },
   {
@@ -324,7 +324,7 @@
     "Com una càrrega inductiva"
    ],
    "a": 3,
-   "e": "Els motors contenen bobines: són càrregues inductives, igual que els transformadors i els solenoides.",
+   "e": "Tipus de càrregues en corrent altern:\n• Inductives (tenen bobines): motors, transformadors, fluorescents amb balast, solenoides. ✔\n• Capacitives: condensadors, fonts d'alimentació, llums LED.\n• Resistives: bombetes incandescents, estufes, torradores.\n• «Càrrega mecànica» no és cap tipus del manual.",
    "p": "19"
   },
   {
@@ -342,7 +342,7 @@
     "Sempre que hi ha corrent altern"
    ],
    "a": 1,
-   "e": "En sèrie hi ha un únic camí i la intensitat és la mateixa per a tots els elements; la mateixa tensió és pròpia del paral·lel.",
+   "e": "Característiques de cada connexió:\n• Sèrie: la intensitat és la mateixa a tots els elements i la tensió es reparteix. ✔\n• Paral·lel: la tensió és la mateixa a tots els receptors i la intensitat es reparteix.\n• La tensió no augmenta a cada element: hi ha caiguda de tensió.\n• El tipus de corrent (altern o continu) no defineix la connexió.",
    "p": "13"
   },
   {
@@ -378,7 +378,7 @@
     "A través del nucli de ferro comú que fa de contacte elèctric entre ambdós debanats"
    ],
    "a": 0,
-   "e": "Les dues bobines comparteixen un camp magnètic: el corrent altern del primari genera un camp variable que indueix corrent al secundari, sense contacte elèctric.",
+   "e": "En un transformador les dues bobines comparteixen un camp magnètic:\n• El corrent altern del primari crea un camp variable que indueix corrent al secundari: correcta. ✔\n• No hi ha contacte directe entre els bobinats.\n• El nucli no fa de contacte elèctric entre els debanats.\n• Histèresi i corrents de Foucault no són el mecanisme que explica el manual.",
    "p": "23"
   },
   {
@@ -396,7 +396,7 @@
     "Quilowattshora (Kwh)"
    ],
    "a": 0,
-   "e": "En generadors, transformadors o inversors és habitual indicar la capacitat màxima en kVA (potència aparent). El kWh és energia.",
+   "e": "Unitats de les magnituds elèctriques:\n• kVA (potència aparent): és com s'indica la capacitat de generadors, transformadors o inversors. ✔\n• Ampere: intensitat.\n• Volt: tensió.\n• kWh: energia, no potència.",
    "p": "20-21"
   },
   {
@@ -414,7 +414,7 @@
     "Transforma l’energia mecànica en energia elèctrica, gràcies a la inducció electromagnètica"
    ],
    "a": 3,
-   "e": "Els generadors fan el procés invers al motor: converteixen energia mecànica en elèctrica per inducció. Passar d'AC a DC és rectificar.",
+   "e": "Màquines i conversions segons el manual:\n• Generador (alternador): energia mecànica → elèctrica, per inducció. ✔\n• Motor: energia elèctrica → mecànica.\n• AC → DC: rectificació (díodes).\n• DC → AC: inversió (inversors).",
    "p": "23"
   },
   {
@@ -459,7 +459,7 @@
     "La xarxa elèctrica industrial"
    ],
    "a": 0,
-   "e": "Piles, bateries i panells solars donen corrent continu; la xarxa domèstica i industrial i els generadors, altern.",
+   "e": "Segons el manual:\n• Corrent continu (sempre en el mateix sentit): piles, bateries i panells solars. ✔\n• Corrent altern (canvia de sentit periòdicament): xarxa elèctrica domèstica i industrial, i generadors.",
    "p": "6"
   },
   {
@@ -474,7 +474,7 @@
     "La goma i la fusta seca"
    ],
    "a": 1,
-   "e": "Els semiconductors tenen una conductivitat intermèdia controlable i són la base dels components electrònics.",
+   "e": "Classificació dels materials segons el manual:\n• Semiconductors (conductivitat intermèdia i controlable): silici i germani. ✔\n• Conductors: coure, alumini, metalls, aigua amb sals.\n• Aïllants (dielèctrics): plàstic, goma, vidre, ceràmica, fusta seca, aire.",
    "p": "6"
   },
   {
@@ -489,7 +489,7 @@
     "Es troba a baixa temperatura"
    ],
    "a": 1,
-   "e": "Els aïllants impedeixen el pas del corrent en condicions normals, però a la tensió de ruptura poden conduir.",
+   "e": "Un aïllant impedeix el pas del corrent en condicions normals.\n• Si s'arriba a la tensió de ruptura, pot comportar-se com a conductor. ✔\n• Estar sec el manté aïllant (l'aigua amb sals és conductora).\n• «Curt i gruixut» és el que fa que un conductor transporti més corrent.\n• La baixa temperatura no el fa conductor.",
    "p": "6"
   },
   {
@@ -504,7 +504,7 @@
     "1.000 electrons"
    ],
    "a": 0,
-   "e": "Més de sis mil milions de milions d'electrons (6,242·10^18). 6,022·10^23 és el nombre d'Avogadro.",
+   "e": "Xifres que s'acostumen a confondre:\n• 6,242·10¹⁸ electrons: 1 coulomb. ✔\n• 6,022·10²³: nombre d'Avogadro (1 mol, tema de química).\n• 6,242·10⁹ o 1.000: tenen l'exponent equivocat.",
    "p": "7"
   },
   {
@@ -519,7 +519,7 @@
     "El treball d'un joule per cada coulomb"
    ],
    "a": 1,
-   "e": "1 A = 1 C/s.",
+   "e": "1 ampere = 1 coulomb per segon (1 A = 1 C/s).\n• Per segon: correcta. ✔\n• Per hora: no, el temps és en segons.\n• Les altres opcions barregen tensió, resistència i treball.",
    "p": "7"
   },
   {
@@ -579,7 +579,7 @@
     "La llei de conservació de Lavoisier"
    ],
    "a": 0,
-   "e": "Les lleis de Kirchhoff (i les equacions de Maxwell per a l'electromagnetisme) queden fora de l'abast del manual bàsic.",
+   "e": "El manual explica només les lleis més bàsiques:\n• Fora de l'abast: les lleis de Kirchhoff (circuits complexos) ✔ i les equacions de Maxwell (electromagnetisme).\n• Sí que s'expliquen: la llei d'Ohm, l'efecte Joule i la potència.\n• La llei de Lavoisier és de química (conservació de la massa).",
    "p": "9 i 14"
   },
   {
@@ -669,7 +669,7 @@
     "L'interruptor o element de control"
    ],
    "a": 2,
-   "e": "Els quatre components són font de tensió, conductors, receptor i interruptor.",
+   "e": "Segons el manual, els quatre components essencials d'un circuit simple són:\n• Font de tensió.\n• Conductors.\n• Receptor o càrrega.\n• Interruptor o element de control.\nEl fusible és un element de protecció, no un component essencial. ✔",
    "p": "11-12"
   },
   {
@@ -714,7 +714,7 @@
     "En sèrie per reduir la resistència del circuit"
    ],
    "a": 0,
-   "e": "Afegir resistència en sèrie fa que el corrent que ens travessi sigui insignificant.",
+   "e": "Per protegir-nos cal augmentar la resistència del camí que passa pel cos:\n• En sèrie amb el cos: guants, botes, perxa i banqueta dielèctrica sumen resistència i el corrent és insignificant. ✔\n• En paral·lel no augmenten la resistència total del nostre camí.\n• En sèrie per reduir la resistència: és el contrari del que es busca.",
    "p": "13"
   },
   {
@@ -729,7 +729,7 @@
     "Depèn de la intensitat de cada branca"
    ],
    "a": 0,
-   "e": "En paral·lel la tensió és comuna i la intensitat total es divideix entre les branques.",
+   "e": "Característiques de cada connexió:\n• Paral·lel: la tensió és la mateixa en tots els receptors i coincideix amb la de la font. ✔\n• Sèrie: la tensió es reparteix entre els receptors.\n• En paral·lel, el que es reparteix entre les branques és la intensitat (segons la resistència de cada una).",
    "p": "14"
   },
   {
@@ -774,7 +774,7 @@
     "El cabal"
    ],
    "a": 3,
-   "e": "Tensió = pressió; intensitat = cabal; resistència = escanyament o rugositat; generador = bomba.",
+   "e": "Símil hidràulic del manual:\n• Intensitat: cabal. ✔\n• Tensió: pressió de l'aigua.\n• Resistència: escanyament o rugositat de la canonada.\n• Generador: bomba d'aigua.",
    "p": "15"
   },
   {
@@ -789,7 +789,7 @@
     "Un circuit tancat"
    ],
    "a": 3,
-   "e": "El manual avisa que és contraintuïtiu: vàlvula oberta = circuit tancat (hi ha circulació), i a l'inrevés.",
+   "e": "Símil hidràulic (atenció, és contraintuïtiu):\n• Vàlvula oberta: hi ha circulació, equival a un circuit tancat. ✔\n• Vàlvula tancada: no hi ha circulació, equival a un circuit obert.\n• Un interruptor obert també talla el corrent: equival a una vàlvula tancada.",
    "p": "15"
   },
   {
@@ -849,7 +849,7 @@
     "566 V"
    ],
    "a": 1,
-   "e": "Els 230 V són el valor eficaç (RMS); el pic és d'uns 325 V. 566 V és el pic de la tensió de línia de 400 V.",
+   "e": "Tensions de pic i eficaces de la xarxa europea:\n• 325 V: pic de la xarxa monofàsica (230 V eficaços). ✔\n• 230 V: valor eficaç (RMS) monofàsic.\n• 400 V: tensió de línia trifàsica (eficaç).\n• 566 V: pic de la tensió de línia de 400 V.",
    "p": "17"
   },
   {
@@ -864,7 +864,7 @@
     "La tensió entre dues fases d'un sistema trifàsic"
    ],
    "a": 0,
-   "e": "RMS = mitjana quadràtica; a la xarxa europea són 230 V.",
+   "e": "Valors de tensió de la xarxa:\n• Tensió eficaç (RMS): la tensió contínua que faria el mateix efecte en calor o treball en una càrrega resistiva (230 V). ✔\n• Valor màxim de pic: uns 325 V.\n• RMS és la mitjana quadràtica, no l'aritmètica.\n• Tensió entre fases: tensió de línia (400 V).",
    "p": "17"
   },
   {
@@ -879,7 +879,7 @@
     "És el que transporta la tensió activa"
    ],
    "a": 2,
-   "e": "El neutre sol estar connectat a terra i serveix de referència; la tensió activa la porta la fase.",
+   "e": "Conductors de la instal·lació monofàsica:\n• Neutre: connectat a terra, en condicions normals no té tensió respecte a terra. ✔\n• Fase: transporta la tensió activa (230 V respecte del neutre).\n• 400 V: és la tensió entre dues fases del trifàsic.",
    "p": "17"
   },
   {
@@ -939,7 +939,7 @@
     "Els transformadors"
    ],
    "a": 2,
-   "e": "Capacitives: condensadors, fonts d'alimentació, LED. Motors i transformadors són inductius i les estufes, resistives.",
+   "e": "Tipus de càrregues en corrent altern:\n• Capacitives: llums LED, condensadors, fonts d'alimentació. ✔\n• Inductives: motors i transformadors.\n• Resistives: estufes, torradores, bombetes incandescents.",
    "p": "19"
   },
   {
@@ -954,7 +954,7 @@
     "Està desfasada 180° respecte a la tensió"
    ],
    "a": 1,
-   "e": "Símil de la molla: inductiva → intensitat endarrerida; capacitiva → avançada; resistiva → en fase.",
+   "e": "Desfasament segons el tipus de càrrega (símil del cotxe i el remolc):\n• Inductiva (molla): intensitat endarrerida. ✔\n• Capacitiva: intensitat avançada.\n• Resistiva (barra rígida): en fase.\nEl manual no parla de desfasaments de 180°.",
    "p": "19"
   },
   {
@@ -969,7 +969,7 @@
     "var o kvar"
    ],
    "a": 3,
-   "e": "Activa: W; reactiva: var; aparent: VA.",
+   "e": "Potències en corrent altern i les seves unitats:\n• Reactiva (Q): var o kvar. ✔\n• Activa (P): W o kW.\n• Aparent (S): VA o kVA.\n• kWh: energia, no potència.",
    "p": "20"
   },
   {
@@ -984,7 +984,7 @@
     "La potència reactiva"
    ],
    "a": 3,
-   "e": "El líquid és la potència activa, l'escuma la reactiva i el volum total del got l'aparent.",
+   "e": "Símil del got de cervesa:\n• Escuma: potència reactiva (ocupa espai però no és útil). ✔\n• Líquid: potència activa (la que serveix).\n• Volum total del got: potència aparent.\nEl factor de potència és la relació entre activa i aparent.",
    "p": "20"
   },
   {
@@ -999,7 +999,7 @@
     "La relació entre la potència activa i la potència aparent"
    ],
    "a": 3,
-   "e": "És el cos φ; proper a 1 en càrregues resistives.",
+   "e": "El factor de potència (cos φ) mesura l'eficiència:\n• Potència activa / potència aparent: correcta. ✔\n• Les altres relacions entre potències no són el factor de potència.\n• Tensió per intensitat (eficaces): és la potència aparent.",
    "p": "20"
   },
   {
@@ -1044,7 +1044,7 @@
     "Commutació, i es fa amb relés"
    ],
    "a": 1,
-   "e": "Rectificació (AC → DC) amb díodes i condensadors; inversió (DC → AC) amb inversors.",
+   "e": "Conversions entre tipus de corrent:\n• Rectificació (AC → DC): amb díodes (i condensadors per suavitzar). ✔\n• Inversió (DC → AC): amb inversors o onduladors.\n• Transformació: el transformador puja o baixa la tensió en AC, no la converteix en continu.\n• Commutació amb relés: no apareix al manual.",
    "p": "22"
   },
   {
@@ -1059,7 +1059,7 @@
     "El transformador"
    ],
    "a": 2,
-   "e": "Els inversors commuten el corrent DC perquè simuli una ona AC; també s'usen en fotovoltaica i SAI.",
+   "e": "Dispositius de conversió segons el manual:\n• Inversor (ondulador): DC → AC; el fa servir el vehicle elèctric per al motor. ✔\n• Rectificador / díode: AC → DC (el contrari).\n• Transformador: canvia la tensió en AC, no converteix DC en AC.",
    "p": "22"
   },
   {
@@ -1119,7 +1119,7 @@
     "Només es poden produir cremades externes"
    ],
    "a": 2,
-   "e": "En DC no hi ha fibril·lació, però una contracció involuntària del cor pot acabar en aturada cardíaca.",
+   "e": "Efectes sobre el cor segons el tipus de corrent:\n• Continu (DC): no hi ha fibril·lació, però a intensitats superiors una contracció involuntària pot aturar el cor. ✔\n• Altern (50 Hz): pot produir fibril·lació; el llindar crític és de 30 mA.\n• En DC sí que hi ha efectes perillosos (aturada cardíaca, cremades, contraccions).",
    "p": "24"
   },
   {
@@ -1134,7 +1134,7 @@
     "50 V AC i 60 V DC"
    ],
    "a": 1,
-   "e": "En ambient sec 50 V AC i 120 V DC; en humit, la meitat.",
+   "e": "Tensions segures segons la normativa internacional que recull el manual:\n• Ambient humit o pell mullada: 25 V AC i 60 V DC. ✔\n• Ambient sec: 50 V AC i 120 V DC.\nEn ambient humit es redueixen a la meitat.",
    "p": "24"
   },
   {
@@ -1164,7 +1164,7 @@
     "Patim una tensió de pas"
    ],
    "a": 1,
-   "e": "Estem al mateix potencial que l'element, però mentre estiguem aïllats de potencials diferents el corrent no circula.",
+   "e": "Les tres situacions del cos en el circuit:\n• No formem part del circuit: l'ocell al cable o el bomber sobre l'estora aïllant. ✔\n• Som el circuit (en sèrie): contacte directe amb dos punts a diferent potencial.\n• Som part del circuit (en paral·lel): qui toca un camió grua en contacte amb una línia.\n• Tensió de pas: gradient de tensió al terreny al voltant d'un cable caigut.",
    "p": "25"
   },
   {
@@ -1179,7 +1179,7 @@
     "Un cas de tensió de pas sense contacte"
    ],
    "a": 2,
-   "e": "La persona ofereix un camí cap a terra amb menys resistència que els pneumàtics, en paral·lel.",
+   "e": "Les tres situacions del cos en el circuit:\n• Som part del circuit (en paral·lel): el cos ofereix un camí cap a terra amb menys resistència que els pneumàtics del camió. ✔\n• Som el circuit (en sèrie): el cos és l'únic camí.\n• No formem part del circuit: l'ocell al cable.\n• Tensió de pas: gradient de tensió al terreny.",
    "p": "25"
   },
   {
@@ -1269,7 +1269,7 @@
     "El germani"
    ],
    "a": 0,
-   "e": "Exemples de conductors: coure, alumini, metalls i aigua amb sals. La fusta seca i la ceràmica són aïllants, i el germani és un semiconductor.",
+   "e": "Classificació dels materials segons el manual:\n• Aigua amb sals: conductor (com el coure, l'alumini i els metalls). ✔\n• Ceràmica: aïllant.\n• Fusta seca: aïllant.\n• Germani: semiconductor.",
    "p": "6"
   },
   {
@@ -1284,7 +1284,7 @@
     "L'aire"
    ],
    "a": 2,
-   "e": "L'alumini és un exemple de conductor. Com a aïllants el manual cita el plàstic, la goma, el vidre, la ceràmica, la fusta seca i l'aire.",
+   "e": "Segons el manual:\n• Alumini: conductor, no aïllant. ✔\n• Vidre: aïllant.\n• Goma: aïllant.\n• Aire: aïllant.",
    "p": "6"
   },
   {
@@ -1299,7 +1299,7 @@
     "Entre 0,02 i 0,1 A"
    ],
    "a": 1,
-   "e": "Una rentadora domèstica consumeix 8-12 A. Una bombeta LED petita, 0,02-0,1 A, i un motor industrial, 50-500 A.",
+   "e": "Intensitats d'exemple del manual:\n• Rentadora domèstica: 8-12 A. ✔\n• Bombeta LED petita: 0,02-0,1 A.\n• Motor industrial: 50-500 A.\n• Línia d'alta tensió: centenars o milers d'amperes.",
    "p": "7"
   },
   {
@@ -1314,7 +1314,7 @@
     "Es mesura en amperes-hora (Ah) i indica directament l'energia que és capaç d'emmagatzemar una bateria"
    ],
    "a": 2,
-   "e": "La càrrega (en coulombs) no es fa servir a la pràctica, però és fonamental per entendre les altres magnituds. La força que impulsa els electrons és la tensió, i l'energia emmagatzemada es mesura en Wh, no en Ah.",
+   "e": "Segons el manual, la càrrega elèctrica (en coulombs):\n• No es fa servir a la pràctica, però és fonamental per entendre les magnituds derivades. ✔\n• La força que impulsa els electrons és la tensió.\n• Els Ah mesuren la capacitat d'una bateria; l'energia emmagatzemada es mesura en Wh.",
    "p": "7"
   },
   {
@@ -1359,7 +1359,7 @@
     "La velocitat a la qual es realitza un treball elèctric, que indica la capacitat de treball d'un equip"
    ],
    "a": 3,
-   "e": "La potència és la velocitat a la qual es fa un treball elèctric (energia per unitat de temps) i es mesura en watts. La quantitat total de treball en un període és l'energia (kWh).",
+   "e": "Definicions del manual:\n• Potència: velocitat a la qual es fa un treball elèctric; capacitat de treball d'un equip (W). ✔\n• Oposició al pas del corrent: resistència.\n• Electrons que passen per un punt en un temps: intensitat.\n• Treball total en un període: energia (kWh).",
    "p": "8"
   },
   {
@@ -1389,7 +1389,7 @@
     "La potència instantània, en kW"
    ],
    "a": 2,
-   "e": "L'energia elèctrica és la potència consumida al llarg del temps, es mesura en Wh o kWh i és el que realment paguem a la factura.",
+   "e": "El que paguem a la factura és l'energia consumida (potència al llarg del temps).\n• Energia, en kWh: correcta. ✔\n• Càrrega (C): no es fa servir a la pràctica.\n• Intensitat (A) i potència (kW): són magnituds instantànies, no el consum acumulat.",
    "p": "8"
   },
   {
@@ -1404,7 +1404,7 @@
     "Entre 400 i 900 kWh"
    ],
    "a": 1,
-   "e": "Un BEV té habitualment entre 40 i 90 kWh. La franja de 10-20 kWh correspon als híbrids endollables (PHEV).",
+   "e": "Energies d'exemple del manual:\n• Bateria d'un BEV (100% elèctric): 40-90 kWh. ✔\n• Bateria d'un PHEV (híbrid endollable): 10-20 kWh.\n• Consum d'un cotxe elèctric per recórrer 100 km: 15-20 kWh.",
    "p": "8"
   },
   {
@@ -1419,7 +1419,7 @@
     "La llei de Joule"
    ],
    "a": 1,
-   "e": "El manual esmenta les lleis de Kirchhoff (circuits complexos) i les equacions de Maxwell (electromagnetisme) com a fora del seu abast. Ohm i Joule sí que s'expliquen.",
+   "e": "El manual explica només les lleis més bàsiques:\n• Equacions de Maxwell: electromagnetisme, fora de l'abast. ✔\n• Lleis de Kirchhoff: circuits complexos, també fora de l'abast.\n• Llei d'Ohm i llei de Joule: sí que s'expliquen.",
    "p": "9"
   },
   {
@@ -1434,7 +1434,7 @@
     "Als xocs entre els electrons i els àtoms del material conductor"
    ],
    "a": 3,
-   "e": "L'efecte Joule transforma energia elèctrica en calor pels xocs entre electrons i àtoms del material. La ionització de l'aire és pròpia de l'arc elèctric.",
+   "e": "Segons el manual:\n• Efecte Joule: calor pels xocs entre els electrons i els àtoms del material. ✔\n• Ionització de l'aire: és l'arc elèctric.\n• Camp elèctric: el que emmagatzemen les càrregues capacitives.\n• Camp magnètic variable: electromagnetisme (inducció).",
    "p": "10"
   },
   {
@@ -1449,7 +1449,7 @@
     "Només es produeix en corrent altern i quan hi ha connectades càrregues inductives"
    ],
    "a": 0,
-   "e": "L'efecte Joule pot ser útil (estufes) o perjudicial (sobreescalfament de cables) i sempre és una pèrdua d'energia. La calor depèn d'I², R i el temps.",
+   "e": "Segons el manual, l'efecte Joule:\n• Pot ser útil (estufes) o perjudicial (sobreescalfament de cables), i sempre és una pèrdua d'energia. ✔\n• No només apareix en curtcircuits.\n• Depèn del temps (Q = I²·R·t).\n• Es produeix en qualsevol conductor amb resistència, en continu o en altern.",
    "p": "10"
   },
   {
@@ -1479,7 +1479,7 @@
     "Només per a càrregues capacitives, com els llums LED o els condensadors de correcció"
    ],
    "a": 2,
-   "e": "P = V × I és vàlida en corrent continu o per a càrregues purament resistives en AC. Si hi ha desfasament, V × I dona la potència aparent.",
+   "e": "Segons el manual, P = V × I:\n• Val en corrent continu o per a càrregues purament resistives en altern. ✔\n• Si hi ha desfasament (inductives o capacitives), V × I dona la potència aparent, no l'activa.",
    "p": "10"
   },
   {
@@ -1524,7 +1524,7 @@
     "És la mateixa en tots els receptors"
    ],
    "a": 0,
-   "e": "En sèrie la intensitat és la mateixa per a tots els elements i la tensió es reparteix entre els receptors (caiguda de tensió Vi = I × Ri). La tensió igual a tots els receptors és pròpia del paral·lel.",
+   "e": "Característiques de cada connexió:\n• Sèrie: la tensió es reparteix entre els receptors (caiguda de tensió Vi = I × Ri). ✔\n• Sèrie: la intensitat és la mateixa a tots els elements.\n• Paral·lel: la tensió és la mateixa a tots els receptors.",
    "p": "13"
   },
   {
@@ -1569,7 +1569,7 @@
     "A la pressió o alçada de la columna d'aigua"
    ],
    "a": 0,
-   "e": "Resistència = escanyament o rugositat de la canonada. La tensió és la pressió, l'energia el volum total circulat i el generador la bomba.",
+   "e": "Símil hidràulic del manual:\n• Resistència: escanyament o rugositat de la canonada. ✔\n• Energia: volum total d'aigua circulat en un temps.\n• Generador: bomba d'aigua.\n• Tensió: pressió (alçada de la columna d'aigua).",
    "p": "15"
   },
   {
@@ -1584,7 +1584,7 @@
     "A la vàlvula tancada"
    ],
    "a": 0,
-   "e": "La caiguda de tensió equival a la pèrdua de càrrega. El cabal és la intensitat, la turbina el motor i la vàlvula tancada un circuit obert.",
+   "e": "Símil hidràulic del manual:\n• Caiguda de tensió: pèrdua de càrrega. ✔\n• Intensitat: cabal.\n• Motor: turbina.\n• Circuit obert: vàlvula tancada.",
    "p": "15"
   },
   {
@@ -1614,7 +1614,7 @@
     "El conductor que tanca el circuit i fa de retorn"
    ],
    "a": 1,
-   "e": "La fase transporta la tensió activa. El neutre és el que tanca el circuit, està connectat a terra i, en condicions normals, no té tensió respecte a terra.",
+   "e": "Conductors de la instal·lació monofàsica:\n• Fase (L): transporta la tensió activa. ✔\n• Neutre (N): tanca el circuit (fa de «retorn»), està connectat a terra al centre de transformació i no té tensió respecte a terra.",
    "p": "17"
   },
   {
@@ -1644,7 +1644,7 @@
     "566 V"
    ],
    "a": 3,
-   "e": "La tensió entre dues fases (tensió de línia) és de 400 V a Europa, amb 566 V de pic. Els 325 V són el pic dels 230 V monofàsics.",
+   "e": "Tensions de pic i eficaces de la xarxa europea:\n• 566 V: pic de la tensió de línia de 400 V (entre fases). ✔\n• 325 V: pic dels 230 V monofàsics.\n• 230 V: tensió eficaç entre fase i neutre.\n• 800 V: és una tensió de vehicles elèctrics, no de la xarxa.",
    "p": "18"
   },
   {
@@ -1659,7 +1659,7 @@
     "Necessita cables més gruixuts que el monofàsic, però redueix les vibracions"
    ],
    "a": 2,
-   "e": "Avantatges del trifàsic: potència uniforme, més potència amb menys conductor i camps magnètics rotatoris que permeten motors robustos i eficients amb arrencades suaus.",
+   "e": "Avantatges del trifàsic segons el manual:\n• Camps magnètics rotatoris: motors més robustos i eficients, amb arrencades suaus. ✔\n• Potència uniforme: la suma de potències instantànies és estable (no varia molt).\n• Més potència amb menys conductor (no cables més gruixuts).\n• El neutre es necessita amb càrregues monofàsiques o sistemes desequilibrats.",
    "p": "18"
   },
   {
@@ -1689,7 +1689,7 @@
     "Una torradora"
    ],
    "a": 3,
-   "e": "Càrregues resistives: bombetes incandescents, estufes, torradores. Motors i fluorescents amb balast són inductives; les fonts d'alimentació, capacitives.",
+   "e": "Tipus de càrregues en corrent altern:\n• Resistives: torradores, estufes, bombetes incandescents. ✔\n• Inductives: motors, transformadors, fluorescents amb balast.\n• Capacitives: fonts d'alimentació, condensadors, LED.",
    "p": "19"
   },
   {
@@ -1704,7 +1704,7 @@
     "Transformen tota l'energia en calor o llum, sense cap emmagatzematge d'energia en camps"
    ],
    "a": 1,
-   "e": "Les inductives (motors, transformadors, solenoides) tenen bobines i s'oposen als canvis de corrent. S'oposar als canvis de tensió és propi de les capacitives.",
+   "e": "Tipus de càrregues en corrent altern:\n• Inductives: bobines que generen camps magnètics i s'oposen als canvis de corrent. ✔\n• Capacitives: emmagatzemen energia en camps elèctrics i s'oposen als canvis de tensió.\n• Resistives: tensió i intensitat en fase; transformen tota l'energia en calor o llum.",
    "p": "19"
   },
   {
@@ -1719,7 +1719,7 @@
     "Tota la potència que la xarxa ha de subministrar, mesurada en VA o kVA"
    ],
    "a": 2,
-   "e": "La potència activa o real és la que es transforma en moviment, calor o llum (W o kW). La reactiva es mesura en var i l'aparent en VA.",
+   "e": "Potències en corrent altern:\n• Activa (P): la que es transforma en moviment, calor o llum; en W. ✔\n• Reactiva (Q): s'intercanvia cíclicament entre font i càrrega; en var.\n• Aparent (S): tota la que ha de subministrar la xarxa; en VA.\n• Les pèrdues per efecte Joule no són cap d'aquestes tres.",
    "p": "20"
   },
   {
@@ -1734,7 +1734,7 @@
     "Amb el quocient entre la potència reactiva i la potència activa de la instal·lació"
    ],
    "a": 1,
-   "e": "El factor de potència es representa amb cos(φ), on φ és l'angle de desfasament entre tensió i intensitat. V × I eficaços dona la potència aparent.",
+   "e": "Segons el manual:\n• Factor de potència: cos φ (cosinus de l'angle de desfasament entre tensió i intensitat). ✔\n• V × I eficaços: potència aparent.\n• És la relació activa / aparent, no reactiva / activa ni el sinus de l'angle.",
    "p": "20"
   },
   {
@@ -1749,7 +1749,7 @@
     "Càrregues resistives, amb la tensió i la intensitat en fase"
    ],
    "a": 3,
-   "e": "FP proper a 1 (ideal): càrregues resistives, tensió i intensitat en fase. Les càrregues inductives o capacitives donen un FP baix.",
+   "e": "Valor del factor de potència segons la càrrega:\n• Proper a 1: càrregues resistives, tensió i intensitat en fase. ✔\n• Baix: càrregues inductives (intensitat endarrerida) o capacitives (intensitat avançada).\n• Molta potència reactiva vol dir un factor de potència baix.",
    "p": "20"
   },
   {
@@ -1764,7 +1764,7 @@
     "Més pèrdues en línies i transformadors"
    ],
    "a": 2,
-   "e": "Un FP baix fa que calgui MÉS intensitat per a la mateixa potència útil, amb més pèrdues (depenen d'I²), sobredimensionament i penalitzacions.",
+   "e": "Conseqüències d'un factor de potència baix:\n• Més pèrdues en línies i transformadors (depenen d'I²).\n• Infraestructura sobredimensionada.\n• Penalitzacions econòmiques.\nL'opció incorrecta diu «menys intensitat»: en realitat cal MÉS intensitat per a la mateixa potència útil. ✔",
    "p": "21"
   },
   {
@@ -1779,7 +1779,7 @@
     "La potència reactiva, en var"
    ],
    "a": 0,
-   "e": "V × I eficaços dona la potència aparent (S). Només si la càrrega és resistiva i el FP proper a 1 s'aproxima a la potència activa.",
+   "e": "Multiplicar V × I eficaços en altern dona:\n• La potència aparent (S), en VA o kVA. ✔\n• L'activa (W) només coincideix si la càrrega és resistiva i el factor de potència és proper a 1.\n• La reactiva es mesura en var, i els kWh són energia.",
    "p": "21"
   },
   {
@@ -1794,7 +1794,7 @@
     "Per deixar passar el corrent en un sol sentit i bloquejar el sentit contrari"
    ],
    "a": 2,
-   "e": "Els díodes deixen passar el corrent en un sol sentit; els condensadors suavitzen la tensió DC resultant com a dipòsits d'energia. Commutar per simular una ona és propi dels inversors.",
+   "e": "Elements de la conversió segons el manual:\n• Condensadors (rectificació): suavitzen la tensió contínua resultant, com a dipòsits d'energia. ✔\n• Díodes: deixen passar el corrent en un sol sentit.\n• Inversors: commuten el corrent per simular una ona sinusoïdal.\n• Convertidors DC/DC: eleven o redueixen la tensió contínua.",
    "p": "22"
   },
   {
@@ -1824,7 +1824,7 @@
     "Els díodes interns deixen passar el corrent en un sol sentit i el converteixen en continu"
    ],
    "a": 2,
-   "e": "El generador fa el procés invers al motor: un camp magnètic que gira és 'vist' com a variable per una bobina quieta, i s'hi indueix corrent elèctric.",
+   "e": "Màquines electromagnètiques segons el manual:\n• Generador: un camp magnètic que gira és «vist» com a variable per una bobina quieta, que hi indueix corrent. ✔\n• Transformador: una bobina primària indueix corrent a la secundària.\n• Rectificador: els díodes deixen passar el corrent en un sol sentit.\n• Càrregues en repòs: camp elèctric, no generació de corrent.",
    "p": "23"
   },
   {
@@ -1884,7 +1884,7 @@
     "60 V DC"
    ],
    "a": 1,
-   "e": "En ambient sec es consideren segures tensions per sota de 50 V AC i 120 V DC; en ambient humit es redueixen a la meitat (25 V AC i 60 V DC).",
+   "e": "Tensions segures segons la normativa internacional que recull el manual:\n• Ambient sec: 50 V AC i 120 V DC (per tant, 120 V DC). ✔\n• Ambient humit: la meitat, 25 V AC i 60 V DC.\nL'opció «50 V DC i 120 V AC» intercanvia els tipus de corrent.",
    "p": "24"
   },
   {
@@ -1899,7 +1899,7 @@
     "Perquè el terra crea un gradient de tensió entre els dos peus de la persona"
    ],
    "a": 0,
-   "e": "Quan som l'únic camí, tot el corrent passa per nosaltres i només el limita la nostra resistència (V = I × R); l'única protecció és afegir resistència amb equips aïllants.",
+   "e": "Les tres situacions del cos en el circuit:\n• Som el circuit (en sèrie): tot el corrent passa per nosaltres i només el limita la nostra resistència (màxim risc). ✔\n• Som part del circuit (en paral·lel): el corrent es reparteix, p. ex. amb els pneumàtics del camió.\n• No formem part del circuit: estem al mateix potencial i no circula corrent.\n• Gradient entre els peus: és la tensió de pas.",
    "p": "25"
   },
   {
@@ -1914,7 +1914,7 @@
     "El risc és alt si som a prop d'elements a un altre potencial, perquè podem tancar el circuit"
    ],
    "a": 3,
-   "e": "Estem al mateix potencial i no circula corrent, però el risc és alt si estem propers a elements amb diferent potencial, ja que accidentalment podem tancar el circuit.",
+   "e": "Quan toquem un sol element energitzat sense tancar el circuit:\n• No circula corrent, però el risc és alt si som a prop d'elements a un altre potencial: podem tancar el circuit accidentalment. ✔\n• No quedem en sèrie (això és «som el circuit»).\n• El corrent no circula pel cos.\n• No és «cap risc»: recordeu que el terra està connectat al neutre i fa de retorn.",
    "p": "25"
   },
   {
@@ -1974,7 +1974,7 @@
     "Provoca una inversió de la polaritat que transforma el corrent altern en continu"
    ],
    "a": 2,
-   "e": "Per efecte Joule, un excés de corrent o un mal contacte (augment de resistència) pot sobreescalfar els conductors, fondre l'aïllament i incendiar materials propers; és una causa freqüent d'incendis.",
+   "e": "Causes d'incendi elèctric segons el manual:\n• Mal contacte: augmenta la resistència i, per efecte Joule, sobreescalfa els conductors fins a fondre l'aïllament. ✔\n• Un mal contacte no redueix la resistència ni fa pujar la tensió.\n• La potència reactiva s'intercanvia entre font i càrrega; no s'acumula a l'aïllament.\n• Cap contacte inverteix la polaritat ni converteix AC en DC.",
    "p": "27"
   },
   {
@@ -2010,7 +2010,7 @@
     "Potència aparent de la xarxa."
    ],
    "a": 3,
-   "e": "La perillositat depèn del corrent que travessa el cos: de la tensió aplicada, la resistència del cos (humitat, recorregut), la durada del contacte i el tipus i freqüència del corrent (el llindar de 30 mA es dona a 50 Hz). La potència aparent de la xarxa no hi intervé directament.",
+   "e": "La perillositat depèn del corrent que travessa el cos:\n• Potència aparent de la xarxa: no hi intervé directament. ✔\n• Durada del contacte: hi influeix.\n• Freqüència del corrent: hi influeix (el llindar de 30 mA és a 50 Hz; en continu no hi ha fibril·lació).\n• Tensió aplicada: hi influeix (I = V/R, i a més tensió la resistència del cos baixa).",
    "p": "24"
   },
   {
@@ -2046,7 +2046,7 @@
     "Igual a la suma de les inverses de les resistències"
    ],
    "a": 1,
-   "e": "En paral·lel, 1/Req = 1/R1 + 1/R2 + … Cada branca afegeix un camí més per al corrent, i per això la resistència equivalent sempre és menor que la més petita de les resistències. És la seva inversa, i no ella mateixa, la que és igual a la suma de les inverses.",
+   "e": "En paral·lel, 1/Req = 1/R1 + 1/R2 + …\n• Menor que qualsevol de les resistències: correcta, cada branca és un camí més per al corrent. ✔\n• Suma de resistències: és la connexió en sèrie.\n• No és igual a la més gran: és més petita que la més petita.\n• La suma de les inverses és igual a 1/Req, no a Req.",
    "p": "14"
   },
   {
@@ -2082,7 +2082,7 @@
     "És indiferent."
    ],
    "a": 0,
-   "e": "En una connexió en sèrie la intensitat és la mateixa per a tots els elements, per tant l'amperímetre s'ha de posar en sèrie perquè hi passi tot el corrent del circuit que es vol mesurar.",
+   "e": "Característiques de cada connexió:\n• Sèrie: la intensitat és la mateixa a tots els elements; per això l'amperímetre va en sèrie. ✔\n• Paral·lel: la tensió és la mateixa a totes les branques (és com es connecta el voltímetre).\n• No és indiferent: en paral·lel, l'amperímetre no mesuraria el corrent del circuit.",
    "p": "13"
   },
   {
@@ -2100,7 +2100,7 @@
     "El voltimetre, en paral·lel i l'amperímetre, en sèrie"
    ],
    "a": 3,
-   "e": "En sèrie la intensitat és la mateixa per a tots els elements (l'amperímetre ha de ser travessat pel corrent que mesura) i en paral·lel la tensió és la mateixa en totes les branques (el voltímetre mesura la diferència de potencial entre els extrems de l'element).",
+   "e": "Cada aparell es connecta segons la magnitud que és igual en aquella connexió:\n• Amperímetre en sèrie: en sèrie la intensitat és la mateixa i hi ha de passar tot el corrent. ✔\n• Voltímetre en paral·lel: en paral·lel la tensió és la mateixa i mesura la diferència de potencial entre els extrems. ✔\nEls distractors els posen tots dos igual o intercanviats.",
    "p": "13"
   },
   {
@@ -2118,7 +2118,7 @@
     "Watts."
    ],
    "a": 2,
-   "e": "La càrrega elèctrica és la quantitat d'electrons que hi ha o que passen per un punt i es mesura en coulombs (C). L'ampere és la unitat d'intensitat (1 C per segon), el volt la de tensió i el watt la de potència.",
+   "e": "Unitats de les magnituds elèctriques:\n• Coulomb: càrrega elèctrica. ✔\n• Ampere: intensitat (1 C per segon).\n• Volt: tensió.\n• Watt: potència.",
    "p": "7"
   },
   {
@@ -2136,7 +2136,7 @@
     "Ohm."
    ],
    "a": 0,
-   "e": "L'efecte Joule és la transformació d'energia elèctrica en calor quan el corrent circula per un conductor amb resistència (Q = I²·R·t).",
+   "e": "La calor que produeix el pas del corrent és l'efecte Joule (Q = I²·R·t).\n• Joule: és l'efecte. ✔\n• Ohm: és la llei que relaciona V, I i R (i la unitat de resistència).\n• Farad i «efecte elèctric»: no apareixen al manual com a efecte de calor.",
    "p": "10"
   },
   {
@@ -2154,7 +2154,7 @@
     "Watt"
    ],
    "a": 1,
-   "e": "La tensió, voltatge o diferència de potencial es mesura en volts (V). L'ohm és la unitat de resistència, el coulomb la de càrrega i el watt la de potència.",
+   "e": "Unitats de les magnituds elèctriques:\n• Volt: tensió o diferència de potencial. ✔\n• Ohm: resistència.\n• Coulomb: càrrega.\n• Watt: potència.",
    "p": "7"
   },
   {
@@ -2190,7 +2190,7 @@
     "kVA (kilovolts amper)"
    ],
    "a": 2,
-   "e": "L'energia elèctrica emmagatzemada en una bateria es mesura en Wh o kWh: un cotxe 100% elèctric sol tenir entre 40 i 90 kWh. Matís: el manual reserva la paraula «capacitat» per als Ah, però entre les opcions l'única unitat d'energia és el kWh (el volt és tensió i el kVA, potència aparent).",
+   "e": "L'energia emmagatzemada en una bateria es mesura en Wh o kWh (un BEV en té entre 40 i 90 kWh).\n• kWh: energia emmagatzemada. ✔\n• Volts: tensió.\n• kVA: potència aparent.\n• kTh: no és cap unitat del manual.\nMatís: el manual reserva «capacitat» per als Ah, però entre les opcions l'única unitat d'energia és el kWh.",
    "p": "8"
   },
   {
@@ -2208,7 +2208,7 @@
     "Joules/s"
    ],
    "a": 1,
-   "e": "L'energia elèctrica és la potència consumida al llarg del temps i es mesura en watt-hora (Wh) o kilowatt-hora (kWh). Trampa: KW/h i W/h són quocients sense sentit i J/s equival al watt, que és unitat de potència, no d'energia.",
+   "e": "L'energia és potència per temps i es mesura en Wh o kWh.\n• kWh (kilowatt-hora): energia. ✔\n• kW/h i W/h: són quocients sense sentit (es multiplica, no es divideix).\n• J/s: equival al watt, que és potència, no energia.",
    "p": "8"
   },
   {
@@ -2224,7 +2224,7 @@
     "La suma de potències instantànies és estable i el treball resultant és constant i uniforme."
    ],
    "a": 3,
-   "e": "El manual fa servir els tres operaris per explicar el desfasament de 120°: cadascun colpeja en un moment diferent i el treball és constant i uniforme, igual que la potència instantània total del trifàsic és estable. En un sistema equilibrat el corrent pel neutre és pràcticament zero, la tensió de línia és de 400 V (no el triple de 230 V) i les ones no estan en fase.",
+   "e": "Símil dels tres operaris que colpegen una estaca (desfasament de 120°):\n• Cadascun colpeja en un moment diferent i el treball és constant: la suma de potències instantànies és estable. ✔\n• Les ones no coincideixen en fase: estan desfasades 120°.\n• En un sistema equilibrat, el corrent pel neutre és pràcticament zero.\n• La tensió de línia és de 400 V, no el triple de 230 V.",
    "p": "18"
   },
   {
@@ -2240,7 +2240,7 @@
     "Entre 2 i 4 MW."
    ],
    "a": 2,
-   "e": "El manual dona una potència de 200 a 400 kW per al Tesla Model 3. Els valors de 40-90 i de 15-20 apareixen al manual, però en kWh: són l'energia emmagatzemada en la bateria d'un BEV i el consum per recórrer 100 km.",
+   "e": "Xifres del manual que s'acostumen a confondre:\n• Tesla Model 3: 200-400 kW de potència. ✔\n• 40-90 kWh: energia de la bateria d'un BEV.\n• 15-20 kWh: consum d'un cotxe elèctric cada 100 km.\n• 2-4 MW: no apareix al manual (Vandellòs II té 1 GW).",
    "p": "8"
   },
   {
@@ -2256,7 +2256,7 @@
     "800 kWh."
    ],
    "a": 1,
-   "e": "L'energia és potència per temps: 4 · 25 W = 100 W; 100 W · 8 h = 800 Wh = 0,8 kWh, igual que l'exemple del manual d'una bombeta de 10 W durant 10 h (100 Wh = 0,1 kWh). Els 800 kWh confonen Wh amb kWh, i 0,2 kWh correspon a una sola bombeta.",
+   "e": "Energia = potència × temps.\n• Pas 1: 4 · 25 W = 100 W.\n• Pas 2: 100 W · 8 h = 800 Wh = 0,8 kWh. ✔\nEls 800 kWh confonen Wh amb kWh, i els 0,2 kWh corresponen a una sola bombeta.",
    "p": "8"
   },
   {
@@ -2272,7 +2272,7 @@
     "Uns 115 Ah."
    ],
    "a": 1,
-   "e": "L'energia emmagatzemada és la tensió per la capacitat: 22 V · 5,2 Ah ≈ 115 Wh. El manual adverteix que no s'ha de confondre l'energia (Wh) amb la capacitat (Ah); 27 Wh surt de sumar els dos valors en lloc de multiplicar-los.",
+   "e": "Energia emmagatzemada = tensió × capacitat:\n• 22 V · 5,2 Ah ≈ 115 Wh. ✔\n• 5,2: és la capacitat (Ah), no l'energia.\n• 27 Wh: surt de sumar (22 + 5,2) en lloc de multiplicar.\n• 115 Ah: la xifra és bona però la unitat és la de la capacitat.",
    "p": "8"
   },
   {
@@ -2288,7 +2288,7 @@
     "Entre 200 i 400 kW."
    ],
    "a": 1,
-   "e": "El manual xifra el consum d'un cotxe elèctric en 15-20 kWh cada 100 km. Els 10-20 kWh corresponen a la bateria d'un híbrid endollable (PHEV), els 40-90 kWh a la bateria d'un BEV i els 200-400 kW són una potència, no una energia.",
+   "e": "Xifres d'energia del manual:\n• Consum d'un cotxe elèctric cada 100 km: 15-20 kWh. ✔\n• Bateria d'un PHEV: 10-20 kWh.\n• Bateria d'un BEV: 40-90 kWh.\n• 200-400 kW: potència del Tesla Model 3 (no és energia).",
    "p": "8"
   },
   {
@@ -2304,7 +2304,7 @@
     "24 V."
    ],
    "a": 2,
-   "e": "Rtotal = 4 + 8 = 12 Ω; I = 24 / 12 = 2 A, igual per a tots els elements en sèrie. La caiguda en el receptor de 8 Ω és Vi = I · Ri = 2 · 8 = 16 V (i 8 V en el de 4 Ω). Els 24 V serien la tensió de cada receptor si estiguessin en paral·lel.",
+   "e": "En sèrie la intensitat és la mateixa a tots els elements i la tensió es reparteix.\n• Pas 1: Rtotal = 4 + 8 = 12 Ω.\n• Pas 2: I = 24 / 12 = 2 A.\n• Pas 3: caiguda al receptor de 8 Ω: 2 · 8 = 16 V. ✔\nEls 8 V són la caiguda del de 4 Ω, i els 24 V serien la tensió de cada receptor en paral·lel.",
    "p": "13"
   },
   {
@@ -2320,7 +2320,7 @@
     "4 Ω."
    ],
    "a": 3,
-   "e": "Primer es calcula el paral·lel: 1/R = 1/6 + 1/3 = 1/2, és a dir, 2 Ω. Després se suma en sèrie: 2 + 2 = 4 Ω. Els 11 Ω surten de posar-ho tot en sèrie i 1 Ω de posar-ho tot en paral·lel.",
+   "e": "Circuit mixt: primer el paral·lel, després la sèrie.\n• Pas 1, paral·lel: 1/R = 1/6 + 1/3 = 1/2 → 2 Ω.\n• Pas 2, sèrie: 2 + 2 = 4 Ω. ✔\nEls 11 Ω surten de posar-ho tot en sèrie, i 1 Ω de posar-ho tot en paral·lel.",
    "p": "13-14"
   },
   {
@@ -2336,7 +2336,7 @@
     "Fa que l'aparell augmenti el corrent per intentar mantenir la potència constant."
    ],
    "a": 2,
-   "e": "Les sobretensions poden destruir l'aïllament (fuites, risc de xoc i curtcircuits) i provocar un increment perillós de la intensitat que escalfa els components. L'augment de corrent per mantenir la potència constant és el risc de la subtensió, que és la trampa; les altres dues opcions no hi tenen relació.",
+   "e": "Riscos de la tensió anormal segons el manual:\n• Sobretensió: pot danyar l'aïllament (fuites, curtcircuits, risc de xoc) i fer pujar la intensitat, amb escalfament per efecte Joule. ✔\n• Subtensió: l'aparell augmenta el corrent per mantenir la potència i es pot sobreescalfar (és la trampa).\n• El factor de potència depèn del tipus de càrrega, no de la sobretensió.\n• Els transformadors no funcionen en continu, però una sobretensió no fa que el camp deixi de variar.",
    "p": "27"
   },
   {
@@ -2352,7 +2352,7 @@
     "Com més grans fa les passes i més a prop del cable es troba."
    ],
    "a": 3,
-   "e": "El gradient de tensió és més gran a prop del cable i la diferència de potencial augmenta com més separats són els punts de contacte; per això la diferència entre peus creix amb la mida de la passa i amb la proximitat al cable, i es recomanen passos petits amb els peus junts.",
+   "e": "Tensió de pas: el gradient de tensió és més gran a prop del cable.\n• Passes grans i a prop del cable: més diferència de potencial entre els peus. ✔\n• Passes petites i lluny: és la situació més segura (per això es recomanen passos petits amb els peus junts).\n• Lluny del cable el gradient és menor, no més gran.\n• El calçat no és el que determina la diferència de potencial.",
    "p": "25-26"
   },
   {
@@ -2368,7 +2368,7 @@
     "Perquè els condensadors de correcció consumeixen una gran quantitat de potència activa."
    ],
    "a": 0,
-   "e": "Amb un factor de potència baix la instal·lació necessita més intensitat per a la mateixa potència útil, i com que les pèrdues depenen de I² augmenten a línies i transformadors. La potència reactiva s'intercanvia cíclicament entre font i càrrega i no fa treball útil directe; els condensadors serveixen precisament per compensar-la.",
+   "e": "Amb un factor de potència baix:\n• Cal més intensitat per a la mateixa potència activa, i les pèrdues depenen d'I²: correcta. ✔\n• La potència reactiva s'intercanvia entre font i càrrega; no es converteix en calor als receptors.\n• Les càrregues inductives no fan pujar la tensió.\n• Els condensadors serveixen per compensar la reactiva, no consumeixen molta activa.",
    "p": "21"
   },
   {
@@ -2384,7 +2384,7 @@
     "Els SAI, que mantenen l'alimentació en caigudes de tensió."
    ],
    "a": 2,
-   "e": "Els carregadors de mòbil o portàtil són una aplicació de la rectificació (AC → DC), igual que les fonts d'alimentació i l'alternador del cotxe. La fotovoltaica, els vehicles elèctrics, els SAI i l'eòlica són aplicacions dels inversors.",
+   "e": "Conversions segons el manual:\n• Carregadors de mòbil o portàtil: rectificació (AC → DC), no inversió. ✔\n• Fotovoltaica cap a la xarxa: inversió (DC → AC).\n• Motor del vehicle elèctric: inversió.\n• SAI: inversió.",
    "p": "22"
   },
   {
@@ -2400,7 +2400,7 @@
     "Genera corrent altern, que carrega directament la bateria sense conversió."
    ],
    "a": 0,
-   "e": "El manual posa l'alternador del cotxe com a exemple de rectificació (AC → DC): genera corrent altern, que es rectifica a continu per carregar la bateria. La inversió (DC → AC) és el procés contrari, propi dels inversors.",
+   "e": "Conversions segons el manual:\n• Alternador del cotxe: genera altern i es rectifica a continu per carregar la bateria (exemple de rectificació). ✔\n• Inversió (DC → AC): és el procés contrari, propi dels inversors.\n• La bateria no es carrega directament amb altern.",
    "p": "22"
   },
   {
@@ -2416,7 +2416,7 @@
     "DC → AC, que commuten el corrent per simular una ona sinusoïdal."
    ],
    "a": 1,
-   "e": "El manual classifica els variadors de velocitat com a conversió AC/AC per modificar voltatge i/o freqüència, sovint mitjançant un procés AC→DC→AC. Els distractors descriuen els convertidors DC/DC, els rectificadors i els inversors.",
+   "e": "Tipus de convertidors segons el manual:\n• AC/AC (variadors de velocitat): modifiquen voltatge i/o freqüència, sovint AC → DC → AC. ✔\n• DC/DC: eleven o redueixen la tensió contínua (step-up / step-down).\n• AC → DC: rectificadors (díodes i condensadors).\n• DC → AC: inversors (simulen una ona sinusoïdal).",
    "p": "22"
   },
   {
@@ -2432,7 +2432,7 @@
     "L'arc elèctric, que atrau la persona cap a l'element en tensió."
    ],
    "a": 0,
-   "e": "Les contraccions musculars incontrolables i violentes fan que la persona no es pugui deixar anar, pateixi caigudes o, si afecten la caixa toràcica, entri en parada respiratòria. La fibril·lació afecta el cor, les cremades són efecte Joule i l'arc elèctric és un efecte sobre les instal·lacions.",
+   "e": "Efectes de l'electricitat sobre el cos segons el manual:\n• Contraccions musculars: impedeixen deixar anar l'element, provoquen caigudes o parada respiratòria. ✔\n• Fibril·lació ventricular: afecta el cor, no les mans.\n• Cremades: efecte Joule, internes i externes.\n• Arc elèctric: és un efecte sobre les instal·lacions, no «atrau» la persona.",
    "p": "24"
   },
   {
@@ -2464,7 +2464,7 @@
     "Només és necessari quan hi ha càrregues trifàsiques desequilibrades."
    ],
    "a": 0,
-   "e": "El neutre és necessari per completar el circuit i permetre l'oscil·lació dels electrons; parlar de «retorn» és una manera de dir, perquè en AC els electrons ni venen per la fase ni tornen físicament pel neutre. La tensió activa la porta la fase, i el neutre, en condicions normals, no té tensió respecte a terra.",
+   "e": "Conductors de la instal·lació monofàsica:\n• Neutre: tanca el circuit i permet l'oscil·lació dels electrons; parlar de «retorn» és una manera de dir. ✔\n• Fase: transporta la tensió activa.\n• El neutre, en condicions normals, no té tensió respecte a terra.\n• En monofàsic el neutre sempre és necessari per tancar el circuit.",
    "p": "17"
   },
   {
@@ -2480,7 +2480,7 @@
     "A 230 o 400 V de corrent altern."
    ],
    "a": 1,
-   "e": "El manual cita els vehicles elèctrics a 400 o 800 V. Els 24 V són dels camions, els 750, 1.500 o 3.000 V DC dels ferrocarrils i els 230/400 V, les tensions de la xarxa monofàsica i trifàsica.",
+   "e": "Tensions d'exemple del manual:\n• Vehicles elèctrics: 400 o 800 V. ✔\n• Camions: 24 V.\n• Ferrocarrils: 750, 1.500 o 3.000 V DC.\n• Xarxa: 230 V (monofàsic) i 400 V (trifàsic).",
    "p": "11"
   },
   {
@@ -2496,7 +2496,7 @@
     "Es redueix a la quarta part."
    ],
    "a": 2,
-   "e": "Reduir I a la meitat divideix la calor per 4 (perquè depèn del quadrat) i duplicar el temps la multiplica per 2: 2/4 = 1/2. Pensar que la intensitat i el temps es compensen és l'error que porta a «es manté igual».",
+   "e": "Q = I²·R·t:\n• Reduir I a la meitat: la calor es divideix per 4 (quadrat).\n• Duplicar t: la calor es multiplica per 2.\n• Resultat: 2/4 = 1/2, es redueix a la meitat. ✔\nPensar que intensitat i temps es compensen porta a «es manté igual».",
    "p": "10"
   },
   {
@@ -2512,7 +2512,7 @@
     "Un de curt i gruixut."
    ],
    "a": 3,
-   "e": "Segons el manual, com més curt i gruixut és el conductor, més corrent pot transportar. Els distractors compleixen només una de les dues condicions o cap.",
+   "e": "Segons el manual, com més curt i gruixut és un conductor, més corrent pot transportar.\n• Curt i gruixut: compleix les dues condicions. ✔\n• Llarg i gruixut / curt i prim: només en compleixen una.\n• Llarg i prim: no en compleix cap.",
    "p": "6"
   },
   {
@@ -2528,7 +2528,7 @@
     "Es redueix a la meitat."
    ],
    "a": 0,
-   "e": "Si R no varia, duplicar V duplica la intensitat (I = V / R); com que P = V × I, la potència es multiplica per 2 · 2 = 4. L'error habitual és pensar només en la tensió i respondre que es duplica.",
+   "e": "Amb R constant:\n• Pas 1: duplicar V duplica la intensitat (I = V/R).\n• Pas 2: P = V × I = 2 · 2 = 4 vegades més. ✔\nL'error habitual és pensar només en la tensió i respondre que es duplica.",
    "p": "9-10"
   },
   {
@@ -2545,7 +2545,7 @@
     "Font de tensió, presa de terra, receptor o càrrega i interruptor o element de control."
    ],
    "a": 2,
-   "e": "Apartat 5.1. Tot circuit elèctric simple consta d'almenys quatre components essencials:\n· Font de tensió (genera l'energia i crea la diferència de potencial)\n· Conductors (transporten el corrent amb mínima resistència)\n· Receptor o càrrega (converteix l'energia elèctrica en llum, calor, moviment...)\n· Interruptor o element de control (obre o tanca el circuit)\nEl fusible i la presa de terra són elements de protecció de les instal·lacions, no components essencials del circuit simple. Tensió, intensitat i resistència són magnituds elèctriques (apartat 3), no components del circuit.",
+   "e": "Apartat 5.1. Tot circuit simple té almenys quatre components:\n• Font de tensió: genera l'energia i crea la diferència de potencial.\n• Conductors: transporten el corrent amb mínima resistència.\n• Receptor o càrrega: converteix l'energia en llum, calor, moviment...\n• Interruptor o element de control: obre o tanca el circuit.\nErrors dels distractors: fusible i presa de terra són elements de protecció; tensió, intensitat i resistència són magnituds (apartat 3).",
    "p": "11-12"
   },
   {
@@ -2562,7 +2562,7 @@
     "Activa (P) en W; reactiva (Q) en var; aparent (S) en VA."
    ],
    "a": 3,
-   "e": "Apartat 7.2.4. En corrent altern es distingeixen:\n· Potència activa o real (P): watts (W) o kW\n· Potència reactiva (Q): volt-ampere reactius (var) o kvar\n· Potència aparent (S): volt-amperes (VA) o kVA\nEn una de les opcions les unitats de la reactiva i l'aparent estan intercanviades. L'energia (kWh) és la potència consumida al llarg del temps, no un tipus de potència. «Resistiva» és un tipus de càrrega en corrent altern (apartat 7.2.3) i l'ohm és la unitat de resistència.",
+   "e": "Apartat 7.2.4. En corrent altern es distingeixen:\n• Potència activa o real (P): W o kW.\n• Potència reactiva (Q): var o kvar.\n• Potència aparent (S): VA o kVA.\nErrors dels distractors: una opció intercanvia les unitats de la reactiva i l'aparent; l'energia (kWh) no és un tipus de potència; «resistiva» és un tipus de càrrega.",
    "p": "20"
   },
   {
@@ -2579,7 +2579,7 @@
     "La humitat de la pell, el recorregut del corrent pel cos i la tensió aplicada."
    ],
    "a": 3,
-   "e": "Apartat 9.1.1. La resistència del cos humà depèn de:\n· La humitat de la pell (la pell humida o suada la baixa moltíssim)\n· El recorregut del corrent pel cos (els que inclouen el cor són els més perillosos)\n· La tensió aplicada (a més tensió, la resistència tendeix a disminuir)\nLa freqüència del corrent i el temps de contacte no figuren com a factors de la resistència del cos (substitueixen la tensió aplicada i el recorregut). El pes corporal és un element de més que no apareix a la llista.",
+   "e": "Apartat 9.1.1. La resistència del cos humà depèn de:\n• La humitat de la pell: la pell humida o suada la baixa moltíssim.\n• El recorregut del corrent: els que inclouen el cor són els més perillosos.\n• La tensió aplicada: a més tensió, menys resistència.\nErrors dels distractors: freqüència, temps de contacte i pes corporal no figuren en aquesta llista.",
    "p": "24"
   },
   {
@@ -2596,7 +2596,7 @@
     "Fibril·lació ventricular, sobretensions i contraccions musculars."
    ],
    "a": 1,
-   "e": "Apartat 9.1. Els efectes més perillosos sobre el cos humà són:\n· Fibril·lació ventricular (llindar crític de 30 mA a 50 Hz)\n· Cremades (efecte Joule, internes i externes)\n· Contraccions musculars (impedeixen deixar anar l'element en tensió o provoquen parada respiratòria)\nL'arc elèctric i les sobretensions són efectes sobre les instal·lacions i els materials (apartat 9.2). La hipotèrmia no és cap dels efectes descrits.",
+   "e": "Apartat 9.1. Els efectes més perillosos sobre el cos humà són:\n• Fibril·lació ventricular (llindar crític de 30 mA a 50 Hz).\n• Cremades (efecte Joule, internes i externes).\n• Contraccions musculars (no es pot deixar anar l'element, caigudes, parada respiratòria).\nErrors dels distractors: arc elèctric i sobretensions són efectes sobre les instal·lacions (9.2); la hipotèrmia no hi és.",
    "p": "24"
   },
   {
@@ -2613,7 +2613,7 @@
     "Arc elèctric, calor (incendi), explosions i corrosió."
    ],
    "a": 2,
-   "e": "Apartat 9.2. Els efectes sobre les instal·lacions i els materials són:\n· Arc elèctric\n· Calor (incendi) per efecte Joule\n· Explosions en ambients amb gasos, vapors o pols inflamables\n· Sobretensions\nLes cremades són un efecte sobre el cos humà (apartat 9.1). La llista de tres elements omet les explosions. La corrosió no figura entre aquests efectes.",
+   "e": "Apartat 9.2. Els efectes sobre les instal·lacions i els materials són:\n• Arc elèctric.\n• Calor (incendi) per efecte Joule.\n• Explosions en ambients amb gasos, vapors o pols inflamables.\n• Sobretensions.\nErrors dels distractors: les cremades són un efecte sobre el cos (9.1); la llista de tres omet les explosions; la corrosió no hi és.",
    "p": "26-27"
   },
   {
@@ -2630,7 +2630,7 @@
     "Contacte directe; contacte indirecte; som part del circuit (en paral·lel)."
    ],
    "a": 0,
-   "e": "Apartat 9.1.2. Les tres situacions principals són:\n· No formem part del circuit (tocar un sol element energitzat sense tancar el circuit, com l'ocell al cable)\n· Som el circuit, en sèrie (el cos és l'únic camí: màxim risc)\n· Som part del circuit, en paral·lel (el cos és un camí addicional, com qui toca un camió grua en contacte amb una línia)\nEn una opció s'han intercanviat sèrie i paral·lel. La tensió de pas és un fenomen que el manual explica a continuació, no una de les tres situacions. Contacte directe i indirecte són conceptes d'una altra classificació, no d'aquesta.",
+   "e": "Apartat 9.1.2. Les tres situacions principals són:\n• No formem part del circuit: toquem un sol element sense tancar el circuit (l'ocell al cable).\n• Som el circuit (en sèrie): el cos és l'únic camí; màxim risc.\n• Som part del circuit (en paral·lel): el cos és un camí addicional (qui toca un camió grua en contacte amb una línia).\nErrors dels distractors: una opció intercanvia sèrie i paral·lel; la tensió de pas és un fenomen a part; contacte directe i indirecte són una altra classificació.",
    "p": "25"
   }
  ]

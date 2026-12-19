@@ -18,7 +18,7 @@
     "Rumb 0°, distància 1 km."
    ],
    "a": 2,
-   "e": "La X no varia i la Y (distància a l'equador, creix cap al nord) disminueix 1000 m: cal anar 1 km cap al sud, rumb 180º. L'escala del mapa no afecta les coordenades.",
+   "e": "En UTM la X creix cap a l'est i la Y cap al nord; l'escala del mapa no afecta les coordenades:\n• Pas 1: la X no varia (428000 → 428000): no hi ha desplaçament est-oest.\n• Pas 2: la Y baixa de 4651000 a 4650000: 1000 m cap al sud.\n• Resultat: rumb 180º (sud) i 1 km. ✔\nParany: les opcions de 10 km apliquen l'escala 1:50.000 a unes coordenades que ja són en metres reals.",
    "p": "8-9"
   },
   {
@@ -72,7 +72,7 @@
     "SGS-1985"
    ],
    "a": 2,
-   "e": "Per unificar criteris es va adoptar l'ETRS89, gairebé idèntic al WGS84, que avui és el datum oficial a Europa (substitueix l'antic ED50). És també el datum de la COE.",
+   "e": "Evolució dels sistemes de referència (datums) segons el manual:\n• ED50: l'antic datum d'Espanya i Europa.\n• WGS84: el de la navegació per satèl·lit; podia diferir fins a 200 m de l'ED50.\n• ETRS89: adoptat per unificar criteris, gairebé idèntic al WGS84; és l'oficial a Europa i el de la COE. ✔",
    "p": "9 i 26"
   },
   {
@@ -108,7 +108,7 @@
     "És la memorització del datum."
    ],
    "a": 1,
-   "e": "Un waypoint és un punt d'interès que l'usuari guarda amb la seva posició per usar-lo de referència o navegar-hi; una successió de posicions és un track.",
+   "e": "Un aparell GNSS treballa amb diversos tipus de dades:\n• Waypoint: punt d'interès que l'usuari guarda amb la seva posició, amb nom i símbol, per tenir-lo de referència o navegar-hi. ✔\n• Track: successió de posicions registrades que formen una línia (el recorregut).\n• Datum: sistema de referència de les coordenades, no un punt guardat.",
    "p": "24-25"
   },
   {
@@ -144,7 +144,7 @@
     "GALILEU."
    ],
    "a": 2,
-   "e": "GIS (SIG) són els sistemes d'informació geogràfica; GPS, GLONASS i Galileo són sistemes GNSS.",
+   "e": "GNSS és el terme que engloba els sistemes de posicionament per satèl·lit:\n• GPS: Estats Units.\n• GLONASS: Rússia.\n• Galileo: Unió Europea.\n• GIS (SIG): sistemes d'informació geogràfica; no és un sistema de posicionament. ✔",
    "p": "23 i 34"
   },
   {
@@ -306,7 +306,7 @@
     "Un mapa mundi"
    ],
    "a": 2,
-   "e": "Una escala gran és un mapa reduït poques vegades: molt de detall però una porció petita del territori (1:10.000 és més gran que 1:50.000).",
+   "e": "L'escala gran o petita indica quantes vegades es redueix el terreny:\n• Escala gran (p. ex. 1:10.000): poca reducció, molt de detall i una extensió petita de territori. ✔\n• Escala petita (p. ex. 1:100.000): molta reducció, poc detall i una extensió gran.\n• La mida del paper no té res a veure amb l'escala.",
    "p": "11"
   },
   {
@@ -396,7 +396,7 @@
     "L’angle que forma la normal d’un punt amb l’Equador"
    ],
    "a": 3,
-   "e": "La latitud és l'angle d'un punt respecte a l'equador (es mesura amb els paral·lels); l'angle respecte al meridià de Greenwich és la longitud.",
+   "e": "Coordenades geogràfiques segons el manual:\n• Latitud: angle d'un punt respecte a l'equador; es mesura amb els paral·lels. ✔\n• Longitud: angle respecte al meridià de Greenwich (meridià 0); es mesura amb els meridians.\nParany: són angles, no distàncies.",
    "p": "7"
   },
   {
@@ -414,7 +414,7 @@
     "La distància horitzontal entre dues corbes de nivell consecutives"
    ],
    "a": 1,
-   "e": "L'equidistància és la separació vertical entre els «talls» del terreny, és a dir, entre dues corbes consecutives.",
+   "e": "Corbes de nivell: conceptes que es confonen sovint:\n• Equidistància: distància vertical entre dues corbes consecutives. ✔\n• Cota: el número que indica l'altitud de cada corba.\n• La distància horitzontal entre corbes no és l'equidistància: indica el pendent (corbes juntes, pendent fort).",
    "p": "12"
   },
   {
@@ -504,7 +504,7 @@
     "Hi ha una carena"
    ],
    "a": 1,
-   "e": "Corbes molt juntes indiquen pendent pronunciat; molt espaiades, pendent suau.",
+   "e": "La separació entre corbes de nivell indica el pendent:\n• Corbes que s'ajunten: el pendent augmenta. ✔\n• Corbes molt espaiades: pendent suau.\n• Valls i carenes es reconeixen per la forma de les corbes (en V o U), no per la separació.",
    "p": "13"
   },
   {
@@ -600,7 +600,7 @@
     "La latitud, angle respecte a l'equador."
    ],
    "a": 3,
-   "e": "Els paral·lels mesuren la latitud; els meridians, que uneixen els pols, la longitud respecte al meridià 0 de Greenwich.",
+   "e": "Coordenades geogràfiques segons el manual:\n• Paral·lels: mesuren la latitud, l'angle respecte a l'equador. ✔\n• Meridians: mesuren la longitud, l'angle respecte al meridià de Greenwich.\n• L'altitud es representa amb les corbes de nivell, i la declinació magnètica és la diferència entre el nord magnètic i el geogràfic.",
    "p": "7"
   },
   {
@@ -630,7 +630,7 @@
     "24 fusos de 15º"
    ],
    "a": 0,
-   "e": "La Terra es divideix en 60 fusos de 6º, numerats de l'1 al 60; cada fus es divideix en 20 zones identificades amb lletres.",
+   "e": "Divisió de la Terra en el sistema UTM:\n• Fusos: 60 franges verticals de 6º de longitud, numerades de l'1 al 60. ✔\n• Zones: cada fus es divideix en 20 franges de 8º de latitud, amb lletres de la C a la X.\nParany: 20 i 8º són de les zones, no dels fusos.",
    "p": "8"
   },
   {
@@ -660,7 +660,7 @@
     "0 m, i decreix cap al sud amb valors negatius"
    ],
    "a": 2,
-   "e": "Per evitar Y negatives, a l'hemisferi sud l'equador té Y = 10.000.000 m i decreix cap al sud; a l'hemisferi nord, Y = 0 i creix cap al nord.",
+   "e": "Valors de la coordenada Y a l'equador segons l'hemisferi:\n• Hemisferi nord: Y = 0 a l'equador i creix cap al nord.\n• Hemisferi sud: Y = 10.000.000 m a l'equador i decreix cap al sud, per evitar valors negatius. ✔\n• 500.000 m és el valor de la X al meridià central de cada fus.",
    "p": "8"
   },
   {
@@ -690,7 +690,7 @@
     "5 xifres per a la X i 7 per a la Y."
    ],
    "a": 2,
-   "e": "Això permet detectar si falta un número, si estan en una altra unitat o si s'han intercanviat X i Y.",
+   "e": "A Catalunya les coordenades UTM en metres tenen sempre:\n• X: 6 xifres (p. ex. 425888).\n• Y: 7 xifres (p. ex. 4594842). ✔\nAixò permet detectar errors: si n'hi ha menys, pot faltar un número o estar en km; si el primer valor en té 7, s'han intercanviat X i Y.",
    "p": "9"
   },
   {
@@ -720,7 +720,7 @@
     "Estan a la mateixa latitud."
    ],
    "a": 1,
-   "e": "Diferència de Y: 4621680 − 4594842 = 26.838 m (Manresa més al nord); diferència de X: 21.348 m (Cerdanyola més a l'est).",
+   "e": "Comparació de les coordenades dels dos parcs (X creix cap a l'est, Y cap al nord):\n• Diferència de Y: 4621680 − 4594842 = 26.838 m → Manresa és uns 26,8 km més al nord. ✔\n• Diferència de X: 425888 − 404540 = 21.348 m → Cerdanyola és uns 21,3 km més a l'est (no Manresa).",
    "p": "9"
   },
   {
@@ -735,7 +735,7 @@
     "El codi que identifica un full del MTN."
    ],
    "a": 2,
-   "e": "Una mateixa coordenada pot situar punts diferents segons el datum, i un mateix punt pot tenir coordenades diferents.",
+   "e": "Conceptes de cartografia que es poden confondre:\n• Datum: sistema de referència que defineix la posició i orientació d'un sistema de coordenades. ✔\n• Equidistància: separació vertical entre dues corbes de nivell consecutives.\n• Waypoint: punt d'interès que guarda un GPS.\nUn mateix punt pot tenir coordenades diferents segons el datum.",
    "p": "9"
   },
   {
@@ -780,7 +780,7 @@
     "Que contenen més informació que els digitals i es poden actualitzar."
    ],
    "a": 2,
-   "e": "No depenen de la tecnologia; com a desavantatge, no es poden modificar ni actualitzar un cop impresos.",
+   "e": "Avantatges i inconvenients segons el suport del mapa:\n• Imprès, avantatge: no necessita cap dispositiu electrònic ni energia. ✔\n• Imprès, inconvenient: no es pot modificar ni actualitzar i pot quedar obsolet.\n• Digital: permet fer zoom i tenir diversos mapes en un dispositiu, però depèn de la tecnologia i de les bateries.",
    "p": "10"
   },
   {
@@ -795,7 +795,7 @@
     "Ocupen menys espai i es modifiquen fàcilment."
    ],
    "a": 1,
-   "e": "Els ràster són imatges (com un escanejat) i es pixel·len; els vectorials es generen a partir d'entitats geomètriques i no es pixel·len.",
+   "e": "Els mapes digitals es classifiquen pel format:\n• Ràster: format d'imatge, ocupen més memòria, es pixel·len en ampliar el zoom i no es modifiquen fàcilment. ✔\n• Vectorials: punts, línies, polígons i text; ocupen menys espai i no es pixel·len, perquè es generen al dispositiu.",
    "p": "10"
   },
   {
@@ -810,7 +810,7 @@
     "Que és més precisa que l'escala numèrica quan es treballa sobre paper imprès."
    ],
    "a": 1,
-   "e": "Si el mapa es fotocopia ampliat o es veu en pantalla, l'escala gràfica manté la relació amb la realitat.",
+   "e": "Tipus d'escala segons el manual:\n• Escala gràfica: línia dibuixada al mapa que es redimensiona amb ell si s'amplia o es redueix (fotocòpia, pantalla). ✔\n• Escala numèrica: només és vàlida a la mida original d'impressió.\nCap de les dues serveix per calcular desnivells: per això calen les corbes de nivell.",
    "p": "11"
   },
   {
@@ -825,7 +825,7 @@
     "1:100.000"
    ],
    "a": 0,
-   "e": "Escala gran = poques reduccions = més detall; 1:10.000 és més gran que 1:50.000.",
+   "e": "Com més petit és el denominador, més gran és l'escala (menys reducció, més detall):\n• 1:10.000: la més gran. ✔\n• 1:25.000\n• 1:50.000\n• 1:100.000: la més petita.",
    "p": "11"
   },
   {
@@ -900,7 +900,7 @@
     "Primaris, secundaris i terciaris."
    ],
    "a": 2,
-   "e": "Puntuals (cims, pous), lineals (rius, camins), àrees (llacs, boscos) i text (topònims).",
+   "e": "El manual classifica els elements del mapa topogràfic de dues maneres:\n• Segons la naturalesa: puntuals (cims, pous), lineals (rius, camins), àrees (llacs, boscos) i text (topònims). ✔\n• Elements habituals: relleu, elements naturals, infraestructures, límits administratius i toponímia.\nRàster i vectorial és la classificació dels mapes digitals pel format.",
    "p": "15"
   },
   {
@@ -1020,7 +1020,7 @@
     "Només el 22 de juny."
    ],
    "a": 0,
-   "e": "Només en els equinoccis; al solstici d'estiu surt pel NE i es pon pel NO, i al d'hivern surt pel SE i es pon pel SO.",
+   "e": "El punt de sortida i posta del sol varia amb l'època de l'any:\n• Equinoccis (21 de març i 23 de setembre): surt exactament per l'est i es pon per l'oest. ✔\n• Solstici d'estiu (22 de juny): surt pel NE i es pon pel NO.\n• Solstici d'hivern (22 de desembre): surt pel SE i es pon pel SO.",
    "p": "19"
   },
   {
@@ -1080,7 +1080,7 @@
     "El sud."
    ],
    "a": 1,
-   "e": "En fase creixent el cantó il·luminat assenyala l'oest; en minvant, l'est.",
+   "e": "Referències d'orientació amb la Lluna segons el manual:\n• Fase creixent: el cantó il·luminat assenyala l'oest. ✔\n• Fase minvant: el cantó il·luminat assenyala l'est.\n• La línia que uneix els extrems de la Lluna, allargada fins a l'horitzó, marca aproximadament el sud.",
    "p": "21"
   },
   {
@@ -1110,7 +1110,7 @@
     "El segment de propagació."
    ],
    "a": 1,
-   "e": "Espacial: satèl·lits; control: xarxa terrestre de monitorització; usuari: receptors.",
+   "e": "L'arquitectura d'un GNSS té tres segments:\n• Espacial: constel·lació de satèl·lits que transmeten posició i hora.\n• Control: bases terrestres que monitoritzen els satèl·lits, ajusten les òrbites i sincronitzen els rellotges. ✔\n• Usuari: els receptors (mòbils o dispositius dedicats).\nEl «segment de propagació» no existeix: la propagació atmosfèrica és una font d'error.",
    "p": "22"
   },
   {
@@ -1125,7 +1125,7 @@
     "L'error intencionat."
    ],
    "a": 2,
-   "e": "Pels rebots el senyal fa un camí més llarg i el receptor calcula més distància a aquell satèl·lit: la posició queda desplaçada.",
+   "e": "Fonts d'error GNSS segons el manual:\n• Efecte multicamí: el senyal rebota en edificis o roques, fa un camí més llarg i la posició queda desplaçada. ✔\n• Propagació atmosfèrica: el senyal s'altera en travessar la ionosfera i la troposfera.\n• Geometria dels satèl·lits: perd precisió si estan tots al mateix costat o cap a l'horitzó.\n• Error intencionat: degradació del senyal en zones de conflicte.",
    "p": "22"
   },
   {
@@ -1140,7 +1140,7 @@
     "Galileo"
    ],
    "a": 3,
-   "e": "Galileo és de la UE; GLONASS de Rússia, BeiDou de la Xina, QZSS del Japó i NavIC de l'Índia.",
+   "e": "Sistemes GNSS segons el manual:\n• GPS: Estats Units.\n• GLONASS: Rússia.\n• Galileo: Unió Europea, dissenyat principalment per a ús civil. ✔\n• BeiDou (BDS): Xina.\n• QZSS: Japó.\n• NavIC: Índia.",
    "p": "23"
   },
   {
@@ -1170,7 +1170,7 @@
     "Gravació de la ruta o «track»."
    ],
    "a": 3,
-   "e": "El track és una seqüència de posicions registrades automàticament, cada cert temps o distància.",
+   "e": "Funcions d'un aparell GNSS:\n• Track (gravació de la ruta): registra contínuament les posicions del recorregut. ✔\n• Waypoint: punt d'interès guardat; l'aparell pot guiar-hi en línia recta.\n• Recàlcul de la ruta: és propi dels navegadors de vehicles.",
    "p": "24"
   },
   {
@@ -1215,7 +1215,7 @@
     "No és accessible a BRP però sí a vehicles lleugers."
    ],
    "a": 0,
-   "e": "Primari: creuament en qualsevol punt, 6 m mínim, línia groga contínua. Secundari: sobreamples cada 100-150 m. Terciari: mínim 3 m, sense creuament.",
+   "e": "La COE classifica els camins segons si hi poden creuar-se dos BRP:\n• Primari: creuament segur en qualsevol punt, amplada mínima de 6 m, línia groga contínua. ✔\n• Secundari: creuament en sobreamples cada 100-150 m, amplada de 3 a 5 m.\n• Terciari: sense creuament segur, mínim 3 m; operativament d'un sol sentit.\n• No accessibles a BRP: en general, sí amb vehicle lleuger.",
    "p": "27"
   },
   {
@@ -1230,7 +1230,7 @@
     "150 m"
    ],
    "a": 3,
-   "e": "Els sobreamples són cada 100-150 m, de manera que cap camió haurà de recular més de 150 m.",
+   "e": "Al camí secundari hi ha sobreamples cada 100-150 m.\n• Per tant, si dos camions es troben de cara, cap no haurà de recular més de 150 m. ✔\n• Primari: no cal recular, perquè s'hi poden creuar en qualsevol punt.\n• Terciari: no té creuament segur; per això es considera d'un sol sentit o amb control per ràdio.",
    "p": "27"
   },
   {
@@ -1245,7 +1245,7 @@
     "D'un sol sentit de circulació o amb control de circulació per ràdio."
    ],
    "a": 3,
-   "e": "No permeten el creuament de dos vehicles pesats; cal considerar-los d'un sol sentit o controlar la circulació per ràdio.",
+   "e": "Ús operatiu dels camins de la COE:\n• Primari: dos BRP s'hi creuen en qualsevol punt.\n• Secundari: s'hi creuen als sobreamples (cada 100-150 m).\n• Terciari: no s'hi poden creuar dos vehicles pesats, i per això es considera d'un sol sentit o amb control de circulació per ràdio. ✔",
    "p": "27"
   },
   {
@@ -1260,7 +1260,7 @@
     "Amb un traç negre continu."
    ],
    "a": 3,
-   "e": "Negre continu: no revisats (no se sap si hi passa un camió). Vermell discontinu: no accessibles a BRP.",
+   "e": "Representació dels camins a la COE:\n• Primari: línia groga contínua.\n• Secundari: groga amb puntejat verd.\n• Terciari: alternança de groc i verd fosc.\n• No accessible a BRP: traç discontinu vermell sobre blanc, amb vores vermelles.\n• No classificat: traç negre continu (no revisat, no se sap si hi passa un camió). ✔",
    "p": "28"
   },
   {
@@ -1290,7 +1290,7 @@
     "Que és d'ús públic."
    ],
    "a": 0,
-   "e": "L'aspa indica que no s'ha revisat fa temps; els hidrants es diferencien en columna, arqueta o no classificat.",
+   "e": "Símbols dels punts d'aigua i hidrants a la COE:\n• Aspa sobre l'hidrant: fa temps que no s'ha revisat i no és garantia de funcionament. ✔\n• Tipus d'hidrant: de columna, d'arqueta o no classificat (segons el símbol, no l'aspa).\n• T sobre el símbol: punt d'aigua accessible per helicòpters.\n• Fons groc: punt d'aigua d'ús públic.",
    "p": "28"
   },
   {
@@ -1335,7 +1335,7 @@
     "Els números i les lletres de nord a sud."
    ],
    "a": 0,
-   "e": "Els números creixen d'oest a est i les lletres de nord a sud; les seccions es numeren de l'1 al 25 d'oest a est i de nord a sud.",
+   "e": "Numeració del codi SOC:\n• Quadrants (5×5 km): els números creixen d'oest a est i les lletres de nord a sud. ✔\n• Seccions (1×1 km): de l'1 al 25, d'oest a est i de nord a sud.",
    "p": "32"
   },
   {
@@ -1350,7 +1350,7 @@
     "L'equidistància de les corbes."
    ],
    "a": 2,
-   "e": "El codi SOC és la unió del quadrant (22AP) i la secció (06) dins del quadrant.",
+   "e": "El codi SOC uneix dues parts:\n• Quadrant (22AP): dos números i dues lletres, reticle de 5×5 km.\n• Secció (06): quadrat d'1×1 km dins del quadrant, numerat de l'1 al 25. ✔\nEl full del mapa segueix la numeració de l'MTN (p. ex. 522-1), que és una altra cosa.",
    "p": "32-33"
   },
   {
@@ -1395,7 +1395,7 @@
     "L'exèrcit dels EUA, en la dècada de 1940."
    ],
    "a": 3,
-   "e": "El manual indica que l'exèrcit dels EUA va definir l'UTM a la dècada de 1940, basant-se en la projecció transversa de Mercator. Mercator (s. XVI) va proposar la projecció cilíndrica normal.",
+   "e": "Orígens de les projeccions i datums segons el manual:\n• UTM: definida per l'exèrcit dels EUA a la dècada de 1940, a partir de la projecció transversa de Mercator. ✔\n• Mercator (segle XVI): va proposar la projecció cilíndrica normal, pensada per a la navegació oceànica.\n• 1989 és l'any de l'ETRS89 (datum), no de l'UTM.",
    "p": "8"
   },
   {
@@ -1530,7 +1530,7 @@
     "Amb una línia fina de color verd fosc."
    ],
    "a": 0,
-   "e": "Normalment són línies fines marrons; cada cert nombre (generalment 5) es dibuixa la corba mestra amb traç més gruixut.",
+   "e": "Representació de les corbes de nivell:\n• Corbes normals: línia fina de color marró. ✔\n• Corba mestra: traç més gruixut, generalment cada 5 corbes.\n• Corbes auxiliars: traç discontinu, en zones planes.",
    "p": "12"
   },
   {
@@ -1545,7 +1545,7 @@
     "Amb corbes auxiliars de traç discontinu."
    ],
    "a": 3,
-   "e": "En zones planes es poden afegir corbes auxiliars amb traç discontinu per representar el relleu entre dues corbes.",
+   "e": "Tipus de corbes de nivell:\n• Auxiliars: traç discontinu; s'afegeixen en zones planes per representar el relleu entre dues corbes. ✔\n• Mestres: traç més gruixut, cada 5 corbes, per facilitar el recompte.\n• Normals: línia fina marró.",
    "p": "12"
   },
   {
@@ -1665,7 +1665,7 @@
     "Coincideixen exactament."
    ],
    "a": 1,
-   "e": "A l'estiu cal restar dues hores a l'hora oficial i a l'hivern, una hora.",
+   "e": "Pas d'hora oficial a hora solar:\n• Horari d'hivern: restar 1 hora. ✔\n• Horari d'estiu (de l'últim diumenge de març a l'últim d'octubre): restar 2 hores.",
    "p": "18"
   },
   {
@@ -1695,7 +1695,7 @@
     "Surt pel NO i es pon pel NE."
    ],
    "a": 2,
-   "e": "A l'estiu el recorregut és llarg: surt pel NE i es pon pel NO. Al solstici d'hivern surt pel SE i es pon pel SO; exactament E-O només als equinoccis.",
+   "e": "Sortida i posta del sol segons l'època de l'any:\n• Solstici d'estiu (22 de juny): surt pel NE i es pon pel NO. ✔\n• Solstici d'hivern (22 de desembre): surt pel SE i es pon pel SO.\n• Equinoccis: surt exactament per l'est i es pon per l'oest.",
    "p": "19"
   },
   {
@@ -1710,7 +1710,7 @@
     "Al sud."
    ],
    "a": 1,
-   "e": "Aproximadament: 6 h a l'est, 9 h al SE, 12 h exactament al sud, 15 h al SO i 18 h a l'oest.",
+   "e": "Posició aproximada del sol segons l'hora solar:\n• 6 h: est.\n• 9 h: sud-est.\n• 12 h: sud.\n• 15 h: sud-oest. ✔\n• 18 h: oest.",
    "p": "19"
   },
   {
@@ -1815,7 +1815,7 @@
     "En l'error intencionat."
    ],
    "a": 0,
-   "e": "Els errors del receptor inclouen problemes de calibratge o programari, o l'ús d'un datum incorrecte, que pot desplaçar la posició final.",
+   "e": "Fonts d'error GNSS segons el manual:\n• Errors del receptor: calibratge, programari o ús d'un datum incorrecte. ✔\n• Multicamí: rebots del senyal en edificis o roques.\n• Propagació atmosfèrica: ionosfera i troposfera.\n• Error intencionat: degradació en zones de conflicte.",
    "p": "22"
   },
   {
@@ -1830,7 +1830,7 @@
     "A l'Índia."
    ],
    "a": 2,
-   "e": "GLONASS és de Rússia, Galileo de la UE, BeiDou de la Xina, QZSS del Japó i NavIC de l'Índia.",
+   "e": "Sistemes GNSS segons el manual:\n• GLONASS: Rússia.\n• QZSS: Japó.\n• BeiDou (BDS): Xina. ✔\n• NavIC: Índia.\n• Galileo: UE; GPS: EUA.",
    "p": "23"
   },
   {
@@ -1845,7 +1845,7 @@
     "Una ruta programada que el dron segueix de forma autònoma."
    ],
    "a": 2,
-   "e": "Els límits geogràfics poden ser geofence o gàbia (no sortir d'una àrea) o àrees restringides (no entrar en zones prohibides).",
+   "e": "Límits geogràfics d'operació dels drons:\n• Geofence o gàbia: el vehicle no pot sortir d'una àrea predefinida. ✔\n• Àrees restringides: el vehicle no pot entrar en zones prohibides (p. ex. un aeroport).\n• El retorn automàtic (RTH) i les rutes programades són altres funcions GNSS dels drons.",
    "p": "24"
   },
   {
@@ -1875,7 +1875,7 @@
     "Només UTM, amb datum ED50."
    ],
    "a": 2,
-   "e": "La COE té doble sistema de coordenades (UTM i geogràfiques), datum ETRS89 i el codi SOC com a sistema complementari.",
+   "e": "Característiques de la COE:\n• Doble sistema de coordenades: UTM i geogràfiques. ✔\n• Datum: ETRS89. ✔\n• Codi SOC com a sistema complementari.\n• Escala 1:25.000 i equidistància de 10 m.\nL'ED50 és l'antic datum, substituït per l'ETRS89.",
    "p": "26"
   },
   {
@@ -1905,7 +1905,7 @@
     "Amb un traç negre continu."
    ],
    "a": 1,
-   "e": "Primari: línia groga contínua; secundari: groga amb puntejat verd; terciari: alternança de groc i verd fosc; no classificats: traç negre continu.",
+   "e": "Representació dels camins a la COE:\n• Primari: línia groga contínua. ✔\n• Secundari: groga amb puntejat verd.\n• Terciari: alternança de groc i verd fosc.\n• No classificat: traç negre continu.",
    "p": "27"
   },
   {
@@ -1920,7 +1920,7 @@
     "Entre 6 i 8 m, amb sobreamples cada 500 m."
    ],
    "a": 0,
-   "e": "El camí secundari té una amplada entre 3 i 5 m i sobreamples de més de 5 m cada 100 a 150 m; el primari té un mínim de 6 m.",
+   "e": "Amplades dels camins de la COE:\n• Primari: mínim 6 m.\n• Secundari: entre 3 i 5 m, amb sobreamples de més de 5 m cada 100-150 m. ✔\n• Terciari: mínim 3 m, sense sobreamples suficients per creuar-se.",
    "p": "27"
   },
   {
@@ -1935,7 +1935,7 @@
     "Amb un traç alternat de groc i verd fosc sense vores."
    ],
    "a": 1,
-   "e": "Els no accessibles a BRP (en general sí amb vehicle lleuger) es representen amb traç discontinu vermell sobre blanc amb vores vermelles.",
+   "e": "Representació dels camins a la COE:\n• No accessible a BRP: traç discontinu vermell sobre blanc, amb vores vermelles. ✔\n• No classificat: traç negre continu.\n• Primari: groc continu; terciari: groc i verd fosc alternats.",
    "p": "28"
   },
   {
@@ -1950,7 +1950,7 @@
     "Que és d'un sol sentit."
    ],
    "a": 1,
-   "e": "Si no estan pavimentats, les vores són verdes (vermelles els no accessibles a BRP); si estan pavimentats, el lateral és negre i les primàries canvien el centre de groc a marró.",
+   "e": "El color de les vores del traç indica el paviment:\n• Vores verdes: camí no pavimentat (vermelles si no és accessible a BRP).\n• Vores negres: camí pavimentat; els primaris, a més, canvien el centre de groc a marró. ✔\n• El camí no classificat es reconeix pel traç negre continu, no per les vores.",
    "p": "28"
   },
   {
@@ -1965,7 +1965,7 @@
     "Que fa temps que no s'ha revisat."
    ],
    "a": 0,
-   "e": "La T indica accés per helicòpters; el fons groc, ús públic; l'aspa sobre un hidrant, que fa temps que no s'ha revisat.",
+   "e": "Símbols dels punts d'aigua a la COE:\n• T sobre el símbol: accessible per helicòpters. ✔\n• Fons groc: d'ús públic.\n• Aspa sobre un hidrant: fa temps que no s'ha revisat.\n• Tipus: bassa o piscina, punt natural o dipòsit cobert.",
    "p": "28"
   },
   {
@@ -1980,7 +1980,7 @@
     "L'hidrant d'ús públic."
    ],
    "a": 2,
-   "e": "Els hidrants es representen segons si són de columna (fàcilment visibles), d'arqueta (més difícils de localitzar) o no classificats.",
+   "e": "La COE representa els hidrants segons el tipus:\n• De columna: fàcilment visibles al terreny.\n• D'arqueta: més difícils de localitzar. ✔\n• No classificat: no se'n sap el tipus.\nL'aspa indica que fa temps que no s'ha revisat, no és un tipus d'hidrant.",
    "p": "28"
   },
   {
@@ -2010,7 +2010,7 @@
     "Marró"
    ],
    "a": 1,
-   "e": "La COE simplifica els colors: blau per a autopistes i autovies i vermell per a nacionals, comarcals i locals, per llegir millor pistes i camins forestals.",
+   "e": "La llegenda operativa de la COE simplifica els colors de les carreteres:\n• Blau: autopistes i autovies.\n• Vermell: carreteres nacionals, comarcals i locals. ✔\nAixí es llegeixen millor les pistes i els camins forestals (grocs).",
    "p": "30"
   },
   {
@@ -2055,7 +2055,7 @@
     "Bombers de la Generalitat, amb el codi SOC dels quadrants."
    ],
    "a": 1,
-   "e": "La col·lecció COE usa el codi de l'IGN per numerar el Mapa Topográfico Nacional (MTN) a escala 1:25.000.",
+   "e": "Cada organisme aporta una part diferent a la COE:\n• IGN: el codi de numeració del Mapa Topográfico Nacional (MTN) 1:25.000, que fa servir la COE. ✔\n• ICGC: la base cartogràfica sobre la qual es desplega la COE.\n• Exèrcit dels EUA: va definir el sistema UTM.\n• El codi SOC numera quadrants i seccions, no els mapes.",
    "p": "31"
   },
   {
@@ -2085,7 +2085,7 @@
     "Blau, a la cantonada inferior esquerra del quadrat."
    ],
    "a": 2,
-   "e": "El quadrant es representa en vermell al centre de la quadrícula de 5 km i la secció en gris al centre de la quadrícula quilomètrica.",
+   "e": "Colors del codi SOC als mapes de la COE:\n• Quadrant: en vermell, al centre de la quadrícula de 5 km. ✔\n• Secció: en gris, al centre de la quadrícula quilomètrica.",
    "p": "32"
   },
   {
@@ -2133,7 +2133,7 @@
     "8º de latitud."
    ],
    "a": 3,
-   "e": "Els fusos UTM són franges verticals de 6º de longitud; cada fus es divideix en 20 zones (franges horitzontals) entre els paral·lels -80º i 84º, identificades amb lletres de la C a la X, i per tant cada zona fa uns 8º de latitud. Trampa: els 6º corresponen a l'amplada del fus, no de la zona.",
+   "e": "Divisió de la Terra en el sistema UTM:\n• Fus: franja vertical de 6º de longitud (60 fusos).\n• Zona: franja horitzontal de 8º de latitud (20 zones per fus, de la C a la X, entre -80º i 84º). ✔\nParany: els 6º són l'amplada del fus, no de la zona.",
    "p": "8"
   },
   {
@@ -2151,7 +2151,7 @@
     "En el mateix sentit que en les coordenades geogràfiques ho fan els meridians"
    ],
    "a": 3,
-   "e": "La coordenada X mesura la distància d'un punt al meridià central del fus en direcció est-oest, igual que la longitud, que es mesura amb els meridians respecte al meridià de Greenwich. Els paral·lels, la latitud i el sentit S-N corresponen a la coordenada Y.",
+   "e": "Correspondència entre coordenades UTM i geogràfiques:\n• X: distància al meridià central en direcció est-oest, com la longitud que es mesura amb els meridians. ✔\n• Y: distància en sentit sud-nord, com la latitud que es mesura amb els paral·lels.\nEls distractors (paral·lels, latitud, sentit S-N) corresponen a la Y.",
    "p": "8"
   },
   {
@@ -2219,7 +2219,7 @@
     "(497.000, 10.002.000)"
    ],
    "a": 2,
-   "e": "Al meridià central se li assigna X = 500.000 m i la X creix cap a l'est: 3 km a l'oest donen 497.000 m. A l'hemisferi sud, l'equador té Y = 10.000.000 m i la Y decreix cap al sud: 2 km al sud donen 9.998.000 m. Y = 2.000 aplicaria el criteri de l'hemisferi nord, i 10.002.000 faria créixer la Y cap al sud.",
+   "e": "En UTM, X = 500.000 m al meridià central i la Y depèn de l'hemisferi:\n• Pas 1 (X): 3 km a l'oest → 500.000 − 3.000 = 497.000 m.\n• Pas 2 (Y): a l'hemisferi sud l'equador és 10.000.000 m i la Y decreix cap al sud → 9.998.000 m.\n• Resultat: (497.000, 9.998.000). ✔\nParanys: 503.000 seria a l'est; Y = 2.000 aplica el criteri de l'hemisferi nord, i 10.002.000 fa créixer la Y cap al sud.",
    "p": "8"
   },
   {
@@ -2235,7 +2235,7 @@
     "Que correspongui a un punt de l'hemisferi sud."
    ],
    "a": 0,
-   "e": "A Catalunya la X té sempre 6 xifres i la Y 7. Si el primer valor en té 7 i el segon 6, ens han donat Y i X girades. En quilòmetres serien valors de 3 i 4 xifres. A la X no li falta cap xifra, i el nombre de xifres no indica l'hemisferi.",
+   "e": "A Catalunya, X té 6 xifres i Y en té 7:\n• Primer 4594842 (7 xifres) i després 425888 (6 xifres): en metres, però amb Y i X girades. ✔\n• En quilòmetres serien valors de 3 i 4 xifres.\n• A la X no li falta cap xifra.\n• El nombre de xifres no indica l'hemisferi.",
    "p": "9"
   },
   {
@@ -2251,7 +2251,7 @@
     "Uns 34,3 km."
    ],
    "a": 3,
-   "e": "Les diferències són 21.348 m en X i 26.838 m en Y; amb el teorema de Pitàgores, √(21.348² + 26.838²) ≈ 34.293 m ≈ 34,3 km. 48,2 km és la suma dels dos catets, i 26,8 i 21,3 km són només les components nord-sud i est-oest.",
+   "e": "Distància en línia recta amb el teorema de Pitàgores:\n• Pas 1: ΔX = 21.348 m i ΔY = 26.838 m.\n• Pas 2: √(21.348² + 26.838²) ≈ 34.293 m ≈ 34,3 km. ✔\nParanys: 48,2 km és la suma dels catets, i 26,8 i 21,3 km són només les components nord-sud i est-oest.",
    "p": "9"
   },
   {
@@ -2267,7 +2267,7 @@
     "No requereixen connexió, però només admeten format vectorial."
    ],
    "a": 0,
-   "e": "Els mapes offline es descarreguen prèviament: són útils sense cobertura, però ocupen emmagatzematge i s'han de tornar a descarregar per actualitzar-los. Descarregar dades mentre ens desplacem és propi dels mapes online. El manual no els limita a cap format.",
+   "e": "Tipus de mapes digitals segons la connexió:\n• Offline: es descarreguen abans; funcionen sense cobertura, però ocupen espai i s'han d'actualitzar tornant-los a descarregar. ✔\n• Online: descarreguen les dades a mesura que ens desplacem o canviem el zoom.\nEl manual no limita els offline a cap format.",
    "p": "11"
   },
   {
@@ -2283,7 +2283,7 @@
     "10 m."
    ],
    "a": 2,
-   "e": "La COE té una equidistància de 10 m i la corba mestra es dibuixa generalment cada 5 corbes, de manera que entre dues mestres hi ha 5 × 10 = 50 m. 10 m és la separació entre dues corbes normals, i 25 o 100 m sortirien d'equidistàncies de 5 o 20 m.",
+   "e": "Entre dues corbes mestres hi ha 5 equidistàncies:\n• Pas 1: equidistància de la COE = 10 m.\n• Pas 2: 5 × 10 m = 50 m. ✔\nParanys: 10 m és entre dues corbes normals; 25 i 100 m sortirien d'equidistàncies de 5 o 20 m.",
    "p": "12 i 26"
   },
   {
@@ -2315,7 +2315,7 @@
     "Girar el limbe fins que la fletxa coincideixi amb el rumb; girar la brúixola fins que l'agulla apunti al nord del limbe; seguir la fletxa."
    ],
    "a": 3,
-   "e": "Primer es gira el limbe fins que la direcció de la fletxa coincideixi amb el rumb buscat; després es gira tota la brúixola fins que l'agulla imantada apunti al nord del limbe, i la fletxa marca la direcció. Els distractors canvien l'ordre o confonen la fletxa amb l'agulla.",
+   "e": "Per seguir un rumb amb la brúixola, l'ordre és:\n• Pas 1: girar el limbe fins que la fletxa de direcció coincideixi amb el rumb.\n• Pas 2: girar tota la brúixola fins que l'agulla imantada apunti al nord del limbe.\n• Pas 3: seguir la fletxa de direcció. ✔\nEls distractors canvien l'ordre dels passos o confonen la fletxa amb l'agulla.",
    "p": "18"
   },
   {
@@ -2331,7 +2331,7 @@
     "Al sud-est."
    ],
    "a": 2,
-   "e": "A l'horari d'estiu cal restar dues hores a l'hora oficial: les 17:00 h oficials són les 15:00 h solars, quan el sol és aproximadament al sud-oest. A les 12:00 h solars és al sud, a les 18:00 h a l'oest i a les 9:00 h al sud-est.",
+   "e": "Cal passar primer a hora solar:\n• Pas 1: juliol és horari d'estiu → 17:00 − 2 h = 15:00 h solars.\n• Pas 2: a les 15 h solars el sol és al sud-oest. ✔\nReferències: 9 h sud-est, 12 h sud, 18 h oest.",
    "p": "18-19"
   },
   {
@@ -2379,7 +2379,7 @@
     "Assenyala el nord geogràfic i és de segona magnitud."
    ],
    "a": 3,
-   "e": "La Polar és l'única estrella que resta fixa i assenyala directament el nord geogràfic. No és gaire brillant (segona magnitud), però es reconeix fàcilment perquè no té altres estels brillants al voltant. El nord magnètic és el que indica la brúixola.",
+   "e": "Cada referència indica un nord diferent:\n• Estrella Polar: assenyala el nord geogràfic; és de segona magnitud (poc brillant), però fàcil de reconèixer perquè no té estels brillants al voltant. ✔\n• Brúixola: indica el nord magnètic.",
    "p": "20"
   },
   {
@@ -2395,7 +2395,7 @@
     "Altar d'esglésies i ermites: normalment orientat cap a l'est."
    ],
    "a": 1,
-   "e": "Amb el desplaçament de l'ombra d'un pal es determina aproximadament l'eix oest-est, i el nord-sud s'obté per la perpendicular. La resta de referències són tal com les descriu el manual.",
+   "e": "Referències aproximatives d'orientació segons el manual:\n• Plaques solars de les carreteres: gairebé sempre cap al sud. Correcta.\n• Mètode de l'ombra: el desplaçament de l'ombra dona l'eix oest-est, i el nord-sud s'obté per la perpendicular. Descrita INCORRECTAMENT. ✔\n• Molsa: creix a les zones ombrívoles, normalment al nord. Correcta.\n• Altar d'esglésies i ermites: normalment cap a l'est. Correcta.",
    "p": "21"
   },
   {
@@ -2411,7 +2411,7 @@
     "Galileo és el sistema de la UE, dissenyat principalment per a ús civil."
    ],
    "a": 2,
-   "e": "QZSS és el sistema del Japó, que millora la precisió a l'Àsia-Pacífic i té previst esdevenir global. El sistema de la Xina és BeiDou (BDS). La resta d'afirmacions són correctes.",
+   "e": "Sistemes GNSS segons el manual:\n• GLONASS: Rússia, cobertura global. Correcta.\n• NavIC: Índia i regions veïnes. Correcta.\n• QZSS: és el del Japó (millora la precisió a l'Àsia-Pacífic i té previst ser global), no el de la Xina. INCORRECTA. ✔\n• Galileo: UE, principalment per a ús civil. Correcta.\nEl sistema de la Xina és BeiDou (BDS).",
    "p": "23"
   },
   {
@@ -2427,7 +2427,7 @@
     "A partir del temps que tarda el senyal de cada satèl·lit a arribar."
    ],
    "a": 1,
-   "e": "El manual indica que la velocitat es calcula a partir de la diferència entre posicions en el temps. El temps de viatge del senyal serveix per calcular la posició per trilateració, no directament la velocitat, i el manual no parla de Doppler ni de sensors inercials.",
+   "e": "El GNSS calcula cada dada d'una manera:\n• Posició: per trilateració, a partir del temps de viatge del senyal dels satèl·lits.\n• Velocitat: a partir de la diferència entre posicions en el temps. ✔\nEl manual no parla de Doppler ni de sensors inercials.",
    "p": "24"
   },
   {
@@ -2443,7 +2443,7 @@
     "La direcció i la distància seguint el track enregistrat."
    ],
    "a": 1,
-   "e": "Navegant cap a un waypoint, l'aparell dona la direcció i la distància en línia recta. La ruta òptima i el recàlcul són funcions dels navegadors de vehicles, i el desnivell acumulat forma part de les estadístiques del track.",
+   "e": "Funcions de navegació segons el manual:\n• Navegació cap a un waypoint: direcció i distància en línia recta fins a la destinació. ✔\n• Ruta òptima amb recàlcul: és pròpia dels navegadors de vehicles.\n• Desnivell acumulat i temps: formen part de les estadístiques del track.",
    "p": "25"
   },
   {
@@ -2475,7 +2475,7 @@
     "Té les vores negres i el traç central passa de groc a marró."
    ],
    "a": 3,
-   "e": "Els camins no pavimentats tenen les vores del traç verdes (vermelles els no accessibles a BRP). Els pavimentats tenen el lateral negre, i els primaris, a més, canvien el traç central de groc a marró.",
+   "e": "El color de les vores del traç indica el paviment:\n• No pavimentat: vores verdes (vermelles si no és accessible a BRP).\n• Pavimentat: vores negres; els primaris, a més, canvien el centre de groc a marró. ✔",
    "p": "28"
   },
   {
@@ -2491,7 +2491,7 @@
     "Mecanismes establerts per al seu manteniment com a xarxa bàsica."
    ],
    "a": 2,
-   "e": "Els PAIF es defineixen per la capacitat (més de 200 m³, o més de 120 m³ amb l'antic criteri), per l'accessibilitat aèria i terrestre i pels mecanismes de manteniment. A la llegenda, el fons groc indica que el punt d'aigua és d'ús públic, no d'ús exclusiu.",
+   "e": "Segons el manual, els punts d'aigua PAIF han de tenir:\n• Capacitat de més de 200 m³ (o més de 120 m³ amb l'antic criteri).\n• Accessibilitat per a helicòpters i mitjans terrestres.\n• Mecanismes de manteniment.\nNO és un requisit l'«ús exclusiu de Bombers»: a més, el fons groc indica ús públic. ✔",
    "p": "28"
   },
   {
@@ -2507,7 +2507,7 @@
     "En cap: només figuren a la capa digital del SIG-Bombers."
    ],
    "a": 1,
-   "e": "La llegenda genèrica descriu els símbols de base de l'ICGC i altres elements que s'hi han afegit perquè són importants per als bombers, com les subestacions o els punts de cobertura 112. L'operativa recull camins, punts d'aigua, hidrants i la xarxa de carreteres.",
+   "e": "La COE té dues llegendes:\n• Genèrica: símbols de base de l'ICGC i elements afegits importants per a bombers, com subestacions o punts de cobertura 112. ✔\n• Operativa: camins, punts d'aigua, hidrants i xarxa de carreteres.",
    "p": "29-30"
   },
   {
@@ -2524,7 +2524,7 @@
     "Segment espacial, segment de control i segment atmosfèric (ionosfera i troposfera)."
    ],
    "a": 1,
-   "e": "Apartat 4.1. L'arquitectura d'un GNSS té tres segments:\n· Segment espacial: constel·lació de satèl·lits que transmeten posició i hora exacta\n· Segment de control: bases terrestres que monitoritzen els satèl·lits i n'ajusten les dades\n· Segment d'usuari: els receptors (mòbils o dispositius dedicats)\nEl «segment de comunicacions» i el «segment terrestre de correcció» no existeixen en aquesta arquitectura. La ionosfera i la troposfera apareixen com a font d'error (propagació atmosfèrica), no com a segment.",
+   "e": "Segons l'apartat 4.1, l'arquitectura d'un GNSS té tres segments:\n• Segment espacial: constel·lació de satèl·lits que transmeten posició i hora exacta.\n• Segment de control: bases terrestres que monitoritzen els satèl·lits i n'ajusten les dades.\n• Segment d'usuari: els receptors (mòbils o dispositius dedicats).\nEl «segment de comunicacions» i el «terrestre de correcció» no existeixen, i la ionosfera i la troposfera són una font d'error, no un segment.",
    "p": "22"
   },
   {
@@ -2541,7 +2541,7 @@
     "Propagació atmosfèrica, nombre de satèl·lits del sistema, ocultació del senyal, rebots (efecte multicamí), errors del receptor i error intencionat."
    ],
    "a": 0,
-   "e": "Apartat 4.2. Les fonts d'error del GNSS són:\n· Errors de propagació atmosfèrica (ionosfera i troposfera)\n· Geometria dels satèl·lits\n· Ocultació del senyal\n· Rebots (efecte multicamí)\n· Errors del receptor (calibratge, programari o datum incorrecte)\n· Error intencionat (degradació en zones de conflicte)\nLa declinació magnètica afecta la brúixola, no el GNSS. La llista de cinc elements omet els rebots (efecte multicamí). El que influeix en la precisió és la geometria (la disposició) dels satèl·lits, no el nombre total de satèl·lits del sistema.",
+   "e": "Segons l'apartat 4.2, les fonts d'error del GNSS són:\n• Propagació atmosfèrica (ionosfera i troposfera)\n• Geometria dels satèl·lits\n• Ocultació del senyal\n• Rebots (efecte multicamí)\n• Errors del receptor (calibratge, programari o datum incorrecte)\n• Error intencionat (degradació en zones de conflicte)\nLa declinació magnètica afecta la brúixola, una opció omet el multicamí i el que compta és la geometria dels satèl·lits, no el nombre total.",
    "p": "22"
   },
   {
@@ -2558,7 +2558,7 @@
     "Primaris, secundaris, terciaris, no accessibles a BRP i pistes forestals."
    ],
    "a": 0,
-   "e": "Apartat 5.2.1. La frase introductòria cita primaris, secundaris, terciaris o no accessibles a BRP, i la llista que segueix hi afegeix els no classificats. La COE classifica els camins en:\n· Primaris (creuament segur de dos BRP en tot el recorregut)\n· Secundaris (creuament en alguns punts)\n· Terciaris (sense creuament segur, d'un sol sentit operativament)\n· No accessibles a BRP\n· No classificats (no se'n coneixen les característiques)\nLa llista de quatre elements omet els terciaris. «Pavimentat» és una característica que es distingeix dins dels camins (vores del traç), no una categoria pròpia. Les «pistes forestals» no són cap de les categories de la COE.",
+   "e": "Segons l'apartat 5.2.1, la COE classifica els camins en:\n• Primaris: creuament segur de dos BRP en tot el recorregut\n• Secundaris: creuament en alguns punts\n• Terciaris: sense creuament segur, d'un sol sentit operativament\n• No accessibles a BRP\n• No classificats: no se'n coneixen les característiques\nUna opció omet els terciaris; «pavimentat» és un tret del traç (vores), no una categoria, i les «pistes forestals» no són cap categoria.",
    "p": "27-28"
   },
   {
@@ -2575,7 +2575,7 @@
     "Recàlcul de la ruta, retorn automàtic al punt de sortida (RTH o RTL) i límits geogràfics d'operació."
    ],
    "a": 2,
-   "e": "Apartat 4.4.3. En drons i altres vehicles autònoms, el GNSS permet:\n· Rutes programades\n· Retorn automàtic al punt de sortida (RTH o RTL) si es perd el senyal\n· Límits geogràfics d'operació (geofence o gàbia i àrees restringides)\nLa gravació de la ruta o track és una funció general dels aparells GNSS (apartat 4.5), i el recàlcul de la ruta és pròpia dels navegadors. L'aterratge d'emergència per bateria baixa no figura al manual.",
+   "e": "Segons l'apartat 4.4.3, en drons i vehicles autònoms el GNSS permet:\n• Rutes programades\n• Retorn automàtic al punt de sortida (RTH o RTL) si es perd el senyal\n• Límits geogràfics d'operació (geofence o gàbia i àrees restringides)\nEl track és una funció general dels aparells GNSS, el recàlcul és propi dels navegadors i l'aterratge per bateria baixa no surt al manual.",
    "p": "24"
   },
   {
@@ -2592,7 +2592,7 @@
     "El mapa, la brúixola, el GPS, els mapes digitals i els navegadors."
    ],
    "a": 3,
-   "e": "Apartat 3. Les eines principals d'orientació són:\n· El mapa\n· La brúixola\n· El GPS\n· Els mapes digitals\n· Els navegadors\nL'altímetre no apareix a la llista. La llista de quatre elements omet els mapes digitals. El sol i els estels són «altres formes d'orientació» (apartat 3.2), no les eines principals.",
+   "e": "Segons l'apartat 3, les eines principals per orientar-se són:\n• El mapa\n• La brúixola\n• El GPS\n• Els mapes digitals\n• Els navegadors\nL'altímetre no hi és, una opció omet els mapes digitals i el sol i els estels són «altres formes d'orientació».",
    "p": "16"
   },
   {
@@ -2609,7 +2609,7 @@
     "Relleu i altituds, elements naturals, infraestructures i toponímia."
    ],
    "a": 1,
-   "e": "Apartat 2.3.4. Els elements més habituals d'un mapa topogràfic són:\n· Relleu i altituds (corbes de nivell)\n· Elements naturals (cims, rius, llacs, boscos)\n· Infraestructures (carreteres, camins, ferrocarrils, edificacions)\n· Límits administratius (municipis, comarques)\n· Toponímia\nPuntuals, lineals, àrees i text és la classificació dels elements segons la seva naturalesa, una altra llista del mateix apartat. Les coordenades SOC són pròpies de la COE, no un element habitual de qualsevol mapa topogràfic. La llista de quatre elements omet els límits administratius.",
+   "e": "Segons l'apartat 2.3.4, els elements més habituals d'un mapa topogràfic són:\n• Relleu i altituds (corbes de nivell)\n• Elements naturals (cims, rius, llacs, boscos)\n• Infraestructures (carreteres, camins, ferrocarrils, edificacions)\n• Límits administratius (municipis, comarques)\n• Toponímia\nPuntuals, lineals, àrees i text és una altra classificació (per naturalesa), les coordenades SOC són pròpies de la COE i una opció omet els límits administratius.",
    "p": "14"
   }
  ]

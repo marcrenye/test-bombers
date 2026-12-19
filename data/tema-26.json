@@ -60,7 +60,7 @@
     "Massa i dimensions, sistema de propulsió o combustible, i ús o càrrega"
    ],
    "a": 3,
-   "e": "La classificació es fa segons massa i dimensions, sistema de propulsió o combustible, i ús o càrrega.",
+   "e": "Els vehicles afectats per un incendi es classifiquen segons tres criteris:\n• Massa i dimensions: lleugers i pesants.\n• Sistema de propulsió o combustible: convencionals (benzina, dièsel) i alternatius (GLP, GNC, GNL, hidrogen).\n• Ús o càrrega: transport de persones, de mercaderies i vehicles especials.\nVia, hora, velocitat, carrosseria, marca o color no són criteris del manual.",
    "p": "4"
   },
   {
@@ -75,7 +75,7 @@
     "Presència de bateries addicionals i sistemes auxiliars de gran capacitat"
    ],
    "a": 0,
-   "e": "Lleugers: combustió ràpida per plàstics, fums tòxics, vessaments i activació d'elements pressuritzats. Les altres opcions són de vehicles pesants.",
+   "e": "Segons la classificació per massa i dimensions (Tema 26, apartat 2.2.1):\n• Lleugers: combustió ràpida per plàstics i escumes, fums densos i tòxics, vessaments i activació d'elements pressuritzats (airbags, amortidors). ✔\n• Pesants: més càrrega de foc i dificultat d'accés, gran volum de combustible, compartiments interns poc accessibles i bateries addicionals i sistemes auxiliars.\nLes tres opcions incorrectes són riscos dels vehicles pesants.",
    "p": "5"
   },
   {
@@ -90,7 +90,7 @@
     "L'hidrogen"
    ],
    "a": 2,
-   "e": "La correcció substitueix «GLP i GNC: risc de BLEVE» per «GLP: risc d'explosions tipus BLEVE».",
+   "e": "Segons la classificació per sistema de propulsió o combustible (apartat 2.2.2, amb la correcció de la guia):\n• GLP: risc d'explosions tipus BLEVE. ✔\n• GNC: flames invisibles a simple vista (la correcció el treu del risc de BLEVE).\n• Hidrogen: flames invisibles a simple vista.\n• GNL: risc de fred criogènic i evaporació sobtada.",
    "p": "5"
   },
   {
@@ -105,7 +105,7 @@
     "GLP i hidrogen"
    ],
    "a": 1,
-   "e": "El manual indica: GNC i hidrogen, flames invisibles a simple vista.",
+   "e": "Segons la classificació per sistema de propulsió o combustible (apartat 2.2.2, amb la correcció de la guia):\n• GNC i hidrogen: flames invisibles a simple vista. ✔\n• GLP: risc d'explosions tipus BLEVE.\n• GNL: risc de fred criogènic i evaporació sobtada.\n• Benzina i dièsel (convencionals): incendis ràpids i intensos, vessaments i fums tòxics.",
    "p": "5"
   },
   {
@@ -120,7 +120,7 @@
     "Risc de fred criogènic i evaporació sobtada"
    ],
    "a": 3,
-   "e": "GNL: risc criogènic (fred extrem) i evaporació sobtada amb formació de núvol inflamable.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GNL: risc criogènic (fred extrem) i evaporació sobtada amb formació de núvol inflamable. ✔\n• Thermal runaway de les bateries: és dels vehicles elèctrics i híbrids.\n• Vapors inflamables a més de 62 ºC: és del dièsel.\n• Electrocució per circuits d'alt voltatge: és dels vehicles elèctrics i híbrids.",
    "p": "5 i 9"
   },
   {
@@ -135,7 +135,7 @@
     "Classificació segons l'entorn d'incendi"
    ],
    "a": 0,
-   "e": "On deia «Classificació segons l'entorn d'incendi» ha de dir «segons sistema de propulsió o combustible».",
+   "e": "L'apartat 2.2 classifica els vehicles en tres subapartats:\n• 2.2.1: segons la massa i dimensions.\n• 2.2.2: segons sistema de propulsió o combustible (títol corregit per la guia). ✔\n• 2.2.3: segons l'ús i la càrrega.\n«Segons l'entorn d'incendi» era el títol erroni que la guia de correccions substitueix.",
    "p": "5"
   },
   {
@@ -150,7 +150,7 @@
     "Absència de dipòsit de combustible"
    ],
    "a": 2,
-   "e": "Transport de mercaderies: càrregues desconegudes o mal etiquetades, reaccions amb agents extintors i dificultat d'identificació.",
+   "e": "Segons la classificació per ús i càrrega (Tema 26, apartat 2.2.3), cada tipus té riscos propis:\n• Transport de mercaderies: càrregues desconegudes o mal etiquetades, reaccions amb agents extintors i dificultat d'identificació. ✔\n• Transport de persones: nombre elevat de passatgers i dificultat d'evacuació de persones amb mobilitat reduïda.\n• Vehicles especials: líquids hidràulics inflamables, dipòsits ocults o dobles i sistemes mecànics amb moviments sobtats.\nL'absència de dipòsit no és cap risc del manual.",
    "p": "6"
   },
   {
@@ -165,7 +165,7 @@
     "Projecció de vidre per xoc tèrmic"
    ],
    "a": 1,
-   "e": "Vehicles especials: líquids hidràulics inflamables, dipòsits ocults o dobles i sistemes mecànics amb risc de moviments sobtats.",
+   "e": "Segons la classificació per ús i càrrega (Tema 26, apartat 2.2.3), cada tipus té riscos propis:\n• Vehicles especials: líquids hidràulics inflamables, dipòsits ocults o dobles i sistemes mecànics no visibles amb moviments sobtats. ✔\n• Transport de persones: dificultat d'evacuació de persones amb mobilitat reduïda.\n• Flames invisibles: són del GNC i l'hidrogen (classificació per propulsió).\n• Projecció de vidre per xoc tèrmic: és el risc dels contenidors de vidre.",
    "p": "6"
   },
   {
@@ -180,7 +180,7 @@
     "Fer una aproximació segura"
    ],
    "a": 1,
-   "e": "Obrir el capó de cop pot agreujar l'incendi per l'entrada d'oxigen; la resta són pautes de la llista.",
+   "e": "Davant d'un incendi de vehicle modern cal treballar amb aquesta sistemàtica (Tema 26, apartat 2.3):\n• Pas 1: fer una aproximació segura.\n• Pas 2: reconeixement inicial del vehicle i de l'entorn.\n• Pas 3: valorar els riscos segons el tipus de propulsió.\n• Pas 4: establir el perímetre i protegir l'escena del trànsit.\n• Pas 5: verificar víctimes i prioritzar-ne el rescat.\n• Pas 6: utilitzar els EPI i ERA de forma estricta.\n• Pas 7: tàctiques adaptades i vigilància després de l'extinció.\nObrir el compartiment motor no hi és ✔: el manual diu que cal evitar obrir-lo de cop, perquè l'entrada d'oxigen pot agreujar l'incendi.",
    "p": "7 i 13"
   },
   {
@@ -195,7 +195,7 @@
     "Dels plàstics de l'habitacle"
    ],
    "a": 1,
-   "e": "El cianur d'hidrogen procedeix de les escumes dels seients i el clorur d'hidrogen, dels plàstics.",
+   "e": "Segons el manual, els fums dels materials interiors del vehicle contenen gasos molt tòxics:\n• Cianur d'hidrogen: procedeix de les escumes dels seients. ✔\n• Clorur d'hidrogen: procedeix dels plàstics.\n• Monòxid de carboni: també hi és present.\nEl manual no atribueix aquests gasos als pneumàtics ni al líquid de frens.",
    "p": "7"
   },
   {
@@ -210,7 +210,7 @@
     "Cianur d'hidrogen"
    ],
    "a": 0,
-   "e": "El manual cita monòxid de carboni, cianur d'hidrogen (escumes) i clorur d'hidrogen (plàstics).",
+   "e": "Segons el manual, els fums dels materials interiors del vehicle contenen gasos molt tòxics:\n• Clorur d'hidrogen: procedeix dels plàstics. ✔\n• Cianur d'hidrogen: procedeix de les escumes dels seients.\n• Monòxid de carboni: també hi és present.\nL'amoníac i el sulfur d'hidrogen no apareixen en aquest apartat.",
    "p": "7"
   },
   {
@@ -255,7 +255,7 @@
     "Dièsel"
    ],
    "a": 3,
-   "e": "La taula assigna al dièsel combustió persistent, fum dens i tòxic i vapors inflamables a més de 62 ºC.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Dièsel: combustió persistent, fum dens i tòxic i vapors inflamables a més de 62 ºC (perill a l'estiu). ✔\n• Gasolina: vapors molt inflamables, incendis ràpids i violents i trencament o fusió del dipòsit.\n• GLP: BLEVE, efecte torxa i gas pesant acumulable en zones baixes.\n• GNL: risc criogènic, núvol inflamable per evaporació i perill en espais poc ventilats.",
    "p": "9"
   },
   {
@@ -270,7 +270,7 @@
     "GNL"
    ],
    "a": 0,
-   "e": "El GLP: risc de BLEVE, efecte torxa i gas pesant acumulable en zones baixes.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GLP: gas pesant, acumulable en zones baixes (a més de BLEVE i efecte torxa). ✔\n• GNC: alta pressió, ruptura violenta, flama invisible en torxa i atmosfera inflamable en espais confinats.\n• Hidrogen: inflamabilitat molt elevada, alta pressió i flama invisible.\n• GNL: risc criogènic i evaporació sobtada amb núvol inflamable.",
    "p": "9"
   },
   {
@@ -285,7 +285,7 @@
     "Elèctric"
    ],
    "a": 0,
-   "e": "L'hidrogen: inflamabilitat molt elevada (rang d'ignició ampli), alta pressió, flama invisible i risc alt en espais confinats.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Hidrogen: inflamabilitat molt elevada (rang d'ignició ampli), alta pressió, flama invisible i risc alt en espais confinats. ✔\n• GNL: risc criogènic i evaporació sobtada.\n• Dièsel: combustió persistent i vapors inflamables a més de 62 ºC.\n• Elèctrics: alt voltatge, thermal runaway, flama persistent i reignició.",
    "p": "9"
   },
   {
@@ -300,7 +300,7 @@
     "Vehicles elèctrics i híbrids amb bateries d'ions de liti"
    ],
    "a": 3,
-   "e": "Elèctrics i híbrids: alt voltatge, bateries d'ions de liti amb thermal runaway, flama persistent i reignició.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Elèctrics i híbrids: bateries d'ions de liti amb risc de thermal runaway, alt voltatge, flama persistent i reignició. ✔\n• Dièsel: combustió persistent i vapors inflamables a més de 62 ºC.\n• GLP: BLEVE, efecte torxa i gas pesant (la doble boca de càrrega és un indicador per identificar-lo).\n• GNC: alta pressió i ruptura violenta (les vàlvules tèrmiques són els dispositius d'alleujament de pressió).",
    "p": "9"
   },
   {
@@ -345,7 +345,7 @@
     "Absència de tub d'escapament"
    ],
    "a": 0,
-   "e": "Gasolina: boca més estreta, etiqueta E5/E10/E85/«unleaded». Dièsel: boca més ampla, B7/B10/XTL.",
+   "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• Gasolina: boca de càrrega més estreta i etiqueta E5, E10, E85 o «unleaded». ✔\n• Dièsel: boca més ampla i etiqueta B7, B10, XTL o «diesel».\n• Gas (GLP, GNC, GNL): doble boca de càrrega i etiqueta LPG, CNG o LNG; adhesiu a la part posterior.\n• Elèctric: absència de tub d'escapament.",
    "p": "10"
   },
   {
@@ -360,7 +360,7 @@
     "E5, E10 o E85"
    ],
    "a": 1,
-   "e": "El dièsel s'identifica amb B7, B10, XTL o «diesel» i boca de càrrega més ampla.",
+   "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• B7, B10 o XTL: dièsel (boca de càrrega més ampla). ✔\n• E5, E10 o E85: gasolina.\n• LPG, CNG o LNG: vehicles de gas.\n• «EV», «Hybrid» o «Plug-in»: inscripcions d'híbrids i elèctrics.",
    "p": "10"
   },
   {
@@ -375,7 +375,7 @@
     "Inscripció «Hybrid» a la carrosseria"
    ],
    "a": 0,
-   "e": "Els vehicles de gas poden tenir doble boca de càrrega, etiqueta LPG/CNG/LNG i adhesiu a la part posterior.",
+   "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• Doble boca de càrrega (benzina i gas): vehicle de gas (GLP o GNC). ✔\n• Boca més ampla i etiqueta B10: dièsel.\n• Absència de tub d'escapament: elèctric.\n• Inscripció «Hybrid»: híbrid.",
    "p": "11"
   },
   {
@@ -420,7 +420,7 @@
     "Risc de BLEVE per fred criogènic"
    ],
    "a": 3,
-   "e": "En espais confinats: gasos tòxics, deflagració per vapors i visibilitat reduïda. El BLEVE no és degut al fred criogènic.",
+   "e": "En espais confinats (aparcaments, túnels, naus industrials), el manual cita aquests riscos:\n• Alt risc de concentració de CO, HCN i altres gasos tòxics.\n• Risc de deflagració per acumulació de vapors inflamables.\n• Visibilitat reduïda i dificultat per localitzar víctimes o accessos.\nEl BLEVE per fred criogènic no hi és ✔: el BLEVE és del GLP i el fred criogènic, del GNL.",
    "p": "12"
   },
   {
@@ -480,7 +480,7 @@
     "Amb pols química aplicada al dipòsit"
    ],
    "a": 2,
-   "e": "La reducció de la intensitat es fa a la màxima distància efectiva amb raig directe; després aproximació i remat.",
+   "e": "Tècnica bàsica d'extinció en un incendi de vehicle, amb línia Ø25 en alta pressió:\n• Pas 1: reduir la intensitat a la màxima distància efectiva, inicialment amb raig directe. ✔\n• Pas 2: un cop baixa la càrrega tèrmica, aproximació progressiva i remat final.\n• Con d'atac: per a l'autoprotecció i el refredament de superfícies i del dipòsit.\nL'escuma de baixa expansió és per als vessaments, no per a l'habitacle, i el manual no parla de pols química.",
    "p": "13"
   },
   {
@@ -600,7 +600,7 @@
     "Contenidors de superfície, soterrats, semisoterrats i porta a porta"
    ],
    "a": 3,
-   "e": "Els models més utilitzats són contenidors de superfície, soterrats, semisoterrats i el porta a porta.",
+   "e": "Segons el manual, els models de recollida de residus més utilitzats a Catalunya són:\n• Contenidors de superfície, soterrats i semisoterrats, i el sistema porta a porta. ✔\n• Metàl·lics i de plàstic: és la classificació dels contenidors pel material.\n• Rebuig, orgànica, envasos i paper: són fraccions de residus (contingut).\n• Abocadors, deixalleries, compostatge i incineradores: no són els models que cita el manual.",
    "p": "15"
   },
   {
@@ -630,7 +630,7 @@
     "Es fonen i col·lapsen ràpidament"
    ],
    "a": 0,
-   "e": "Metàl·lics: resisteixen millor però transmeten calor. Plàstic (polietilè): degoteig incandescent i fums tòxics.",
+   "e": "Pel material, els contenidors es comporten diferent:\n• Metàl·lics: resisteixen millor les flames, però transmeten calor a l'exterior; es poden deformar. ✔\n• De plàstic (polietilè): els més freqüents; es fonen i col·lapsen, amb degoteig incandescent i fums molt tòxics.",
    "p": "16"
   },
   {
@@ -675,7 +675,7 @@
     "Groc"
    ],
    "a": 3,
-   "e": "Marró: orgànica; groc: envasos; blau: paper i cartró; verd: vidre; gris: rebuig.",
+   "e": "Segons la imatge d'identificació de contenidors del manual, cada color correspon a una fracció:\n• Groc: envasos. ✔\n• Marró: orgànica.\n• Blau: paper i cartró.\n• Verd: vidre.\n• Gris: rebuig.",
    "p": "17"
   },
   {
@@ -690,7 +690,7 @@
     "Orgànica"
    ],
    "a": 3,
-   "e": "La fracció orgànica crema amb menys intensitat però produeix molt de fum.",
+   "e": "Segons el contingut del contenidor (Tema 26, apartat 3.3):\n• Orgànica: crema amb menys intensitat, però fa molt de fum i mala visibilitat. ✔\n• Rebuig: combustió irregular i imprevisible, amb fum dens.\n• Envasos: inflamabilitat molt elevada i propagació ràpida.\n• Paper i cartró: alta facilitat d'ignició i combustió molt ràpida.",
    "p": "17"
   },
   {
@@ -705,7 +705,7 @@
     "Té una alta facilitat d'ignició i combustió molt ràpida"
    ],
    "a": 2,
-   "e": "El vidre no és combustible, però pot trencar-se per xoc tèrmic i projectar fragments.",
+   "e": "Segons el contingut del contenidor (Tema 26, apartat 3.3):\n• Vidre: no és combustible, però es pot trencar per xoc tèrmic i projectar fragments tallants. ✔\n• Alta facilitat d'ignició i combustió molt ràpida: és el paper i cartró.\n• Degoteig incandescent: és el plàstic (polietilè) dels contenidors.\n• Gasos tòxics: són propis dels residus amb plàstics, gomes i productes químics.",
    "p": "17"
   },
   {
@@ -735,7 +735,7 @@
     "La combustió del degoteig de plàstic a la calçada, que pot reiniciar-se hores més tard"
    ],
    "a": 0,
-   "e": "El foc en somort és la combustió lenta al fons; cal remoure i refredar bé el contingut.",
+   "e": "Segons els riscos específics dels contenidors (apartat 3.4):\n• Foc en somort: combustió lenta al fons que pot mantenir brases i reiniciar-se hores més tard si no es remou i refreda bé. ✔\n• Explosió d'aerosols: és un risc ocult.\n• Degoteig de plàstic en combustió: també és un risc ocult, que pot encendre elements propers.\nEl foc en somort és al fons del contenidor, no a la tapa ni a la calçada.",
    "p": "18"
   },
   {
@@ -765,7 +765,7 @@
     "Raig directe a màxima pressió dins la bústia"
    ],
    "a": 0,
-   "e": "Atac amb Ø25 en alta pressió, a distància prudent, amb raig difós per controlar radiació i flama.",
+   "e": "El tipus de raig amb la línia Ø25 en alta pressió canvia segons l'escenari:\n• Contenidors: distància prudent i raig difós, per controlar radiació i flama. ✔\n• Vehicles: raig directe a la màxima distància efectiva per reduir la intensitat.\nEl manual no recomana raig directe dins la bústia ni cortina amb monitor.",
    "p": "19"
   },
   {
@@ -810,7 +810,7 @@
     "Raig directe a màxima pressió sobre la base"
    ],
    "a": 2,
-   "e": "Aigua polvoritzada o con d'atac; en grans acumulacions es poden afegir humectants o escuma.",
+   "e": "Segons l'apartat 4 (altres incendis urbans), cada tipus té la seva maniobra:\n• Material sòlid a l'exterior (piles de fusta, mobles): aigua polvoritzada o con d'atac; en grans acumulacions, humectants o escuma. ✔\n• Pneumàtics: controlar la propagació, tallafocs i escuma de baixa o mitja expansió.\n• Plàstics i gomes: aigua polvoritzada i escumògens o humectants.\n• Abocadors: remoure el material aplicant aigua a alta pressió.",
    "p": "20"
   },
   {
@@ -825,7 +825,7 @@
     "La propagació ràpida per radiació i convecció"
    ],
    "a": 3,
-   "e": "El risc principal és la propagació ràpida per radiació i convecció cap a façanes, vehicles o vegetació.",
+   "e": "En concentracions de material sòlid a l'exterior, el risc principal és la propagació ràpida per radiació i convecció cap a façanes, vehicles o vegetació. ✔ Els altres riscos són d'altres escenaris:\n• Electrocució: vehicles elèctrics i híbrids.\n• BLEVE: vehicles de GLP.\n• Risc criogènic: vehicles de GNL.",
    "p": "20"
   },
   {
@@ -840,7 +840,7 @@
     "Apagar-ho completament amb raig directe i remoure els pneumàtics encesos amb maquinària"
    ],
    "a": 1,
-   "e": "En grans acumulacions sovint no és viable apagar-lo; cal controlar la propagació i, si cal, combustió controlada.",
+   "e": "En grans acumulacions de pneumàtics sovint no és viable apagar el foc del tot:\n• Controlar la propagació, establir tallafocs i, si cal, permetre una combustió controlada. ✔\n• Quan sigui possible, escuma de baixa o mitja expansió per sufocar les flames superficials.\n• Valorar retirar el material no cremat.\nRemoure el material aplicant aigua a alta pressió és la tècnica dels abocadors.",
    "p": "21"
   },
   {
@@ -870,7 +870,7 @@
     "La projecció de vidres per xoc tèrmic"
    ],
    "a": 0,
-   "e": "Als abocadors hi ha risc d'enfonsament de la massa de residus.",
+   "e": "Cada escenari té riscos propis segons el manual:\n• Abocadors: enfonsament de la massa de residus, amb perill per als bombers i la maquinària. ✔\n• Activació d'airbags: vehicles.\n• Thermal runaway: vehicles elèctrics i híbrids.\n• Projecció de vidres per xoc tèrmic: contenidors de vidre.",
    "p": "21"
   },
   {
@@ -885,7 +885,7 @@
     "La remoció del material amb eines manuals o maquinària pesada mentre s'aplica aigua a alta pressió"
    ],
    "a": 3,
-   "e": "La remoció del material (eines manuals o maquinària) aplicant aigua a alta pressió als punts calents.",
+   "e": "Segons l'apartat 4 (altres incendis urbans), cada tipus té la seva maniobra:\n• Abocadors: remoure el material (eines manuals o maquinària pesada) aplicant aigua a alta pressió als punts calents. ✔\n• Material sòlid i plàstics: aigua polvoritzada (o con d'atac).\n• Pneumàtics: controlar la propagació i escuma de baixa o mitja expansió.\nAl contrari del que diu un distractor, als abocadors sí que cal remoure el material.",
    "p": "22"
   },
   {
@@ -930,7 +930,7 @@
     "Dificultat d'evacuació de passatgers amb mobilitat reduïda en transport escolar"
    ],
    "a": 1,
-   "e": "Per als vehicles pesants el manual cita més càrrega de foc i dificultat d'accés, gran volum de combustible, compartiments poc accessibles i bateries addicionals i sistemes auxiliars. La combustió ràpida per plàstics i escumes és pròpia dels lleugers.",
+   "e": "Segons la classificació per massa i dimensions (Tema 26, apartat 2.2.1):\n• Pesants: bateries addicionals i sistemes auxiliars (hidràulics, elèctrics, plataformes); també més càrrega de foc i gran volum de combustible. ✔\n• Lleugers: combustió ràpida per plàstics i escumes.\n• Fred criogènic i núvol inflamable: és el GNL (classificació per propulsió).\n• Evacuació de persones amb mobilitat reduïda: és del transport de persones (classificació per ús).",
    "p": "5"
   },
   {
@@ -945,7 +945,7 @@
     "Turismes, furgonetes petites, motocicletes i ciclomotors"
    ],
    "a": 3,
-   "e": "Els vehicles lleugers són turismes, furgonetes petites, motocicletes i ciclomotors. Camions, autobusos, tràilers i maquinària pesada són vehicles pesants.",
+   "e": "Segons la classificació per massa i dimensions (Tema 26, apartat 2.2.1):\n• Lleugers: turismes, furgonetes petites, motocicletes i ciclomotors. ✔\n• Pesants: camions, autobusos, tràilers i maquinària pesada.\nEls distractors hi barregen vehicles pesants (autobusos, tràilers, camions) o especials (tractors agrícoles).",
    "p": "5"
   },
   {
@@ -960,7 +960,7 @@
     "Electrocució per circuits d'alt voltatge i explosió sobtada dels dipòsits d'hidrogen a pressió"
    ],
    "a": 2,
-   "e": "Per als combustibles convencionals el manual cita incendis ràpids i intensos, vessaments de combustible i emissió de fums tòxics. BLEVE, flames invisibles i fred criogènic corresponen als combustibles alternatius.",
+   "e": "Segons la classificació per sistema de propulsió o combustible (apartat 2.2.2, amb la correcció de la guia):\n• Convencionals (benzina, dièsel): incendis ràpids i intensos, vessaments i fums tòxics. ✔\n• Alternatius: BLEVE (GLP), flames invisibles (GNC i hidrogen) i fred criogènic (GNL).\n• Elèctrics i híbrids: thermal runaway, reignició, alt voltatge.\n• Hidrogen: alta pressió amb risc de projecció i explosió.",
    "p": "5"
   },
   {
@@ -975,7 +975,7 @@
     "La presència de líquids hidràulics inflamables al xassís"
    ],
    "a": 0,
-   "e": "Per al transport de persones el manual cita la presència d'un nombre elevat de passatgers i la dificultat d'evacuació de persones amb mobilitat reduïda. Les altres opcions són riscos de vehicles especials o de mercaderies.",
+   "e": "Segons la classificació per ús i càrrega (Tema 26, apartat 2.2.3), cada tipus té riscos propis:\n• Transport de persones: nombre elevat de passatgers i dificultat d'evacuació de persones amb mobilitat reduïda. ✔\n• Dipòsits ocults o dobles: vehicles especials.\n• Reaccions de la càrrega amb els agents extintors: transport de mercaderies.\n• Líquids hidràulics inflamables: vehicles especials.",
    "p": "6"
   },
   {
@@ -990,7 +990,7 @@
     "Presència d'un nombre elevat de passatgers a bord"
    ],
    "a": 3,
-   "e": "Per als vehicles de mercaderies el manual cita càrregues desconegudes o mal etiquetades, risc de reaccions amb agents extintors i dificultat d'identificació immediata de la càrrega. El nombre elevat de passatgers és un risc del transport de persones.",
+   "e": "Segons la classificació per ús i càrrega (Tema 26, apartat 2.2.3), cada tipus té riscos propis:\nTransport de mercaderies:\n• Possibles càrregues desconegudes o mal etiquetades.\n• Risc de reaccions amb els agents extintors.\n• Dificultat d'identificació immediata de la càrrega.\nEl nombre elevat de passatgers és un risc del transport de persones. ✔",
    "p": "6"
   },
   {
@@ -1020,7 +1020,7 @@
     "Valorar els riscos segons la propulsió"
    ],
    "a": 0,
-   "e": "La sistemàtica comença amb fer una aproximació segura; després, reconeixement inicial, valoració dels riscos segons la propulsió, perímetre de seguretat, verificació de víctimes, ús estricte d'EPI i ERA i tàctiques adaptades amb vigilància posterior.",
+   "e": "Davant d'un incendi de vehicle modern cal treballar amb aquesta sistemàtica (Tema 26, apartat 2.3):\n• Pas 1: fer una aproximació segura. ✔\n• Pas 2: reconeixement inicial del vehicle i de l'entorn.\n• Pas 3: valorar els riscos segons la propulsió.\n• Pas 4: establir el perímetre de seguretat.\n• Pas 5: verificar víctimes i prioritzar-ne el rescat.\n• Pas 6 i 7: EPI i ERA estrictes; tàctiques adaptades i vigilància posterior.",
    "p": "7"
   },
   {
@@ -1125,7 +1125,7 @@
     "La identificació del model i la fitxa de seguretat"
    ],
    "a": 1,
-   "e": "El sistema de propulsió s'identifica pels distintius, els adhesius al parabrisa, la configuració del dipòsit, l'endoll de càrrega o boques de recàrrega de gas, o identificant el model i consultant-ne la fitxa de seguretat.",
+   "e": "Segons el manual, el sistema de propulsió s'identifica per:\n• Els distintius del vehicle i els adhesius al parabrisa.\n• La configuració del dipòsit.\n• La presència d'endoll de càrrega o boques de recàrrega de gas.\n• La identificació del model i la consulta de la fitxa de seguretat.\nEl color de la columna de fum no és cap indicador del manual. ✔",
    "p": "9"
   },
   {
@@ -1140,7 +1140,7 @@
     "Hidrogen"
    ],
    "a": 0,
-   "e": "La taula assigna a la gasolina vapors molt inflamables, incendis ràpids i violents i possibilitat de trencament o fusió del dipòsit per calor amb vessament sobtat.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Gasolina: trencament o fusió del dipòsit per calor amb vessament sobtat; vapors molt inflamables i incendis ràpids. ✔\n• Dièsel: combustió persistent i vapors inflamables a més de 62 ºC.\n• GNL: risc criogènic i evaporació sobtada.\n• Hidrogen: alta pressió, inflamabilitat molt elevada i flama invisible.",
    "p": "9"
   },
   {
@@ -1155,7 +1155,7 @@
     "GNC"
    ],
    "a": 2,
-   "e": "Per al dièsel, la taula cita combustió persistent, emissió de fum dens i tòxic i vapors inflamables a més de 62 ºC.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Dièsel: combustió persistent, fum dens i tòxic i vapors inflamables a més de 62 ºC. ✔\n• Gasolina: vapors molt inflamables i incendis ràpids i violents.\n• GLP: BLEVE, efecte torxa i gas pesant.\n• GNC: alta pressió, ruptura violenta i flama invisible en torxa.",
    "p": "9"
   },
   {
@@ -1170,7 +1170,7 @@
     "Dièsel"
    ],
    "a": 1,
-   "e": "La taula assigna al GNC alta pressió dels dipòsits, risc de ruptura violenta sobtada amb projecció de fragments, flama invisible en forma de torxa i atmosfera inflamable en espais confinats.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GNC: alta pressió dels dipòsits, ruptura violenta sobtada amb projecció de fragments, flama invisible en torxa. ✔\n• GLP: BLEVE si s'escalfa el dipòsit, efecte torxa i gas pesant.\n• GNL: risc criogènic i evaporació sobtada.\n• Dièsel: combustió persistent i fum dens.",
    "p": "9"
   },
   {
@@ -1185,7 +1185,7 @@
     "Hores o dies després"
    ],
    "a": 3,
-   "e": "La taula indica per a elèctrics i híbrids la possibilitat de reignició hores o dies després de l'extinció, a més de risc d'electrocució, thermal runaway i flama persistent.",
+   "e": "Per als elèctrics i híbrids, la taula indica:\n• Possibilitat de reignició hores o dies després de l'extinció. ✔\n• Circuits d'alt voltatge amb risc d'electrocució.\n• Bateries d'ions de liti amb risc de thermal runaway.\n• Flama persistent i difícil d'extingir.\nPer això cal refredar i monitoritzar la temperatura almenys una hora, i traslladar el vehicle a una zona segura.",
    "p": "9"
   },
   {
@@ -1230,7 +1230,7 @@
     "LPG, CNG o LNG"
    ],
    "a": 3,
-   "e": "Els vehicles de gas poden dur l'etiqueta LPG, CNG o LNG a l'interior de la tapa del dipòsit de gas. E5/E10/E85 identifiquen gasolina, B7/B10/XTL dièsel i EV/Hybrid/Plug-in són inscripcions d'híbrids o elèctrics.",
+   "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• LPG, CNG o LNG (tapa del dipòsit de gas): vehicles de gas. ✔\n• E5, E10 o E85: gasolina.\n• B7, B10 o XTL: dièsel.\n• «EV», «Hybrid» o «Plug-in»: inscripcions d'híbrids i elèctrics.",
    "p": "11"
   },
   {
@@ -1245,7 +1245,7 @@
     "Una boca de càrrega més ampla de l'habitual"
    ],
    "a": 1,
-   "e": "Els híbrids o elèctrics s'identifiquen per inscripcions com «Hybrid», «EV» o «Plug-in» i, en els elèctrics, per l'absència de tub d'escapament. L'adhesiu posterior i la doble boca són indicadors de vehicles de gas.",
+   "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• Absència de tub d'escapament: vehicle elèctric. ✔\n• Doble boca de càrrega: vehicle de gas.\n• Adhesiu a la part posterior: vehicle de gas.\n• Boca de càrrega més ampla: dièsel.",
    "p": "11"
   },
   {
@@ -1260,7 +1260,7 @@
     "Caiguda de rodes, pneumàtics o altres elements estructurals"
    ],
    "a": 0,
-   "e": "En pendents els riscos són el desplaçament del vehicle, el vessament de combustible cap avall i la caiguda de rodes o elements estructurals. L'acumulació de CO i HCN és un risc dels espais confinats.",
+   "e": "En pendents i desnivells, el manual cita aquests riscos:\n• Desplaçament del vehicle incendiat, si no està estabilitzat.\n• Vessament de combustible o líquids inflamables cap avall.\n• Caiguda de rodes, pneumàtics o altres elements estructurals.\nL'acumulació de CO i HCN és un risc dels espais confinats. ✔",
    "p": "11-12"
   },
   {
@@ -1305,7 +1305,7 @@
     "Per a l'autoprotecció i el refredament de superfícies i del dipòsit"
    ],
    "a": 3,
-   "e": "El con d'atac s'utilitza tant per autoprotecció com per al refredament de superfícies i del dipòsit de combustible. La reducció inicial d'intensitat a la màxima distància es fa amb raig directe.",
+   "e": "Tècnica bàsica d'extinció en vehicles (Ø25 en alta pressió):\n• Con d'atac: autoprotecció i refredament de superfícies i del dipòsit. ✔\n• Raig directe: reduir la intensitat inicial a la màxima distància efectiva.\n• Escuma de baixa expansió o absorbents: gestió de vessaments.\nObrir portes o el compartiment motor de cop s'ha d'evitar.",
    "p": "13"
   },
   {
@@ -1365,7 +1365,7 @@
     "Obrir les vàlvules dels cilindres per buidar el gas abans que s'escalfi"
    ],
    "a": 1,
-   "e": "Amb GNL l'aplicació directa d'aigua sobre els cilindres està desaconsellada; es recomana mantenir una distància adequada, esperar l'estabilització del sistema i controlar la zona amb ventilació i detectors de gasos.",
+   "e": "Actuació en vehicles de gas segons el manual (apartat 2.7.2):\n• GNL: mantenir distància, esperar l'estabilització del sistema i controlar la zona amb ventilació i detectors de gasos. ✔\n• GNL: l'aigua directa sobre els cilindres està desaconsellada; només per protegir exposicions.\nEl manual no diu d'apagar ràpidament la flama amb pols química ni d'obrir les vàlvules dels cilindres.",
    "p": "14"
   },
   {
@@ -1455,7 +1455,7 @@
     "Verd"
    ],
    "a": 0,
-   "e": "Segons la imatge del manual: marró per a orgànica, groc per a envasos, blau per a paper i cartró, verd per a vidre i gris per a rebuig.",
+   "e": "Segons la imatge d'identificació de contenidors del manual, cada color correspon a una fracció:\n• Gris: rebuig. ✔\n• Marró: orgànica.\n• Blau: paper i cartró.\n• Verd: vidre.\n• Groc: envasos.",
    "p": "17"
   },
   {
@@ -1470,7 +1470,7 @@
     "Rebuig"
    ],
    "a": 3,
-   "e": "El rebuig, per la barreja heterogènia de residus, provoca una combustió irregular i imprevisible, amb flames variables i fum dens. El paper i cartró té alta facilitat d'ignició i combustió molt ràpida.",
+   "e": "Segons el contingut del contenidor (Tema 26, apartat 3.3):\n• Rebuig: per la barreja heterogènia, combustió irregular i imprevisible, flames variables i fum dens. ✔\n• Paper i cartró: alta facilitat d'ignició i combustió molt ràpida.\n• Envasos: inflamabilitat molt elevada i propagació ràpida.\n• Vidre: no és combustible; es trenca per xoc tèrmic.",
    "p": "17"
   },
   {
@@ -1485,7 +1485,7 @@
     "Rebuig"
    ],
    "a": 1,
-   "e": "El paper i cartró tenen una alta facilitat d'ignició, generen una combustió molt ràpida i una càrrega de foc considerable. L'orgànica crema amb menys intensitat i el vidre no és combustible.",
+   "e": "Segons el contingut del contenidor (Tema 26, apartat 3.3):\n• Paper i cartró: alta facilitat d'ignició, combustió molt ràpida i càrrega de foc considerable. ✔\n• Orgànica: menys intensitat, però molt de fum.\n• Vidre: no és combustible.\n• Rebuig: combustió irregular i imprevisible.",
    "p": "17"
   },
   {
@@ -1500,7 +1500,7 @@
     "Els de plàstic resisteixen més perquè el polietilè no és inflamable"
    ],
    "a": 0,
-   "e": "En el risc de col·lapse estructural, els contenidors de plàstic es fonen i col·lapsen, mentre que els metàl·lics poden deformar-se i transmetre la calor.",
+   "e": "Risc de col·lapse estructural dels contenidors:\n• De plàstic: es fonen i col·lapsen. ✔\n• Metàl·lics: poden deformar-se i transmetre la calor.\nEl polietilè és altament inflamable, per tant el plàstic no resisteix més.",
    "p": "18"
   },
   {
@@ -1530,7 +1530,7 @@
     "La combustió de l'oli hidràulic"
    ],
    "a": 1,
-   "e": "Als soterrats i semisoterrats el manual cita la fallada mecànica de la plataforma, circuits elèctrics actius, combustió de l'oli hidràulic i atrapament d'operaris quan es manipula el sistema.",
+   "e": "Als contenidors soterrats o semisoterrats, el manual cita aquests riscos:\n• Fallada mecànica de la plataforma.\n• Circuits elèctrics actius.\n• Combustió de l'oli hidràulic.\n• Atrapament de persones o operaris en manipular el sistema.\nEls núvols criogènics no hi són ✔: el risc criogènic és del GNL dels vehicles.",
    "p": "18"
   },
   {
@@ -1651,7 +1651,7 @@
     "Verificar víctimes, valorar els riscos segons la propulsió, establir el perímetre i protegir del trànsit, utilitzar EPI i ERA."
    ],
    "a": 2,
-   "e": "La sistemàtica té 7 passos: aproximació segura, reconeixement inicial, valorar riscos segons la propulsió, establir perímetre i protegir del trànsit, verificar víctimes i prioritzar-ne el rescat, EPI i ERA, i tàctiques d'extinció amb vigilància posterior. La trampa és avançar el perímetre o la verificació de víctimes, que són passos vehins.",
+   "e": "Davant d'un incendi de vehicle modern cal treballar amb aquesta sistemàtica (Tema 26, apartat 2.3):\n• Pas 1: aproximació segura.\n• Pas 2: reconeixement inicial.\n• Pas 3: valorar els riscos segons la propulsió.\n• Pas 4: establir el perímetre i protegir del trànsit.\n• Pas 5: verificar víctimes i prioritzar-ne el rescat.\n• Pas 6: utilitzar EPI i ERA.\n• Pas 7: tàctiques d'extinció i vigilància posterior.\nParany: avançar el perímetre o la verificació de víctimes, que són passos veïns. ✔ L'ordre bo és propulsió → perímetre → víctimes → EPI i ERA.",
    "p": "7"
   },
   {
@@ -1667,7 +1667,7 @@
     "Permet valorar deixar cremar el vehicle si no afecta l'entorn, protegint només les exposicions properes"
    ],
    "a": 0,
-   "e": "Per al dièsel, el manual diu que, tot i que el gasoil és menys volàtil, els vessaments generen flames molt persistents; l'estratègia és similar a la de la benzina i el control dels vessaments amb escuma o absorbents és prioritari. Evitar l'aigua sobre els cilindres és propi del GNC, i el refredament sostingut amb monitorització d'una hora i l'opció de deixar cremar, dels vehicles elèctrics i híbrids.",
+   "e": "Maniobres específiques segons el tipus de vehicle (apartat 2.7.2):\n• Dièsel: estratègia similar a la de la benzina; el control dels vessaments amb escuma o absorbents és prioritari. ✔\n• GNC: no aplicar aigua directa sobre els cilindres, perquè pot desactivar els dispositius d'alleujament de pressió.\n• Elèctrics i híbrids: refredament sostingut i monitorització almenys una hora.\n• Elèctrics i híbrids: es pot valorar deixar cremar si la bateria crema i no afecta l'entorn.",
    "p": "14"
   },
   {
@@ -1683,7 +1683,7 @@
     "Evaporació sobtada amb formació de núvol inflamable."
    ],
    "a": 1,
-   "e": "Al GLP la taula li atribueix risc de BLEVE, possibilitat d'efecte torxa i ser un gas pesant acumulable en zones baixes. L'alta pressió dels dipòsits i l'atmosfera inflamable en espais confinats són del GNC, i l'evaporació sobtada amb núvol inflamable és del GNL.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GLP: BLEVE, possibilitat d'efecte torxa i gas pesant acumulable en zones baixes. ✔\n• Alta pressió dels dipòsits: GNC (i hidrogen).\n• Atmosfera inflamable en espais confinats: GNC.\n• Evaporació sobtada amb núvol inflamable: GNL.",
    "p": "9"
   },
   {
@@ -1699,7 +1699,7 @@
     "GLP (gas liquat del petroli)."
    ],
    "a": 2,
-   "e": "El GNL té risc criogènic, evaporació sobtada amb núvol inflamable i perill en espais poc ventilats. El GNC té «atmosfera inflamable en espais confinats» i l'hidrogen «risc especialment alt en espais confinats», formulacions properes però no idèntiques; el GLP és el gas pesant que s'acumula en zones baixes.",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GNL: risc criogènic, evaporació sobtada amb núvol inflamable i perill en espais poc ventilats. ✔\n• GNC: «atmosfera inflamable en espais confinats».\n• Hidrogen: «risc especialment alt en espais confinats».\n• GLP: gas pesant, acumulable en zones baixes.\nParany: GNC i hidrogen tenen formulacions semblants, però el risc criogènic només el té el GNL.",
    "p": "9"
   },
   {
@@ -1715,7 +1715,7 @@
     "Vehicles amb pila d'hidrogen."
    ],
    "a": 0,
-   "e": "Entre els vehicles de gas, només per al GLP el manual diu que es poden fer servir línies d'aigua per refredar els dipòsits en flames o amb flames que hi incideixin. En GNC l'aigua directa pot desactivar els dispositius d'alleujament de pressió, en GNL està desaconsellada i en hidrogen cal evitar atacar la flama: en tots tres l'aigua només protegeix exposicions properes.",
+   "e": "Ús de l'aigua sobre els dipòsits de vehicles de gas (apartat 2.7.2):\n• GLP: es poden fer servir línies d'aigua per refredar els dipòsits en flames o amb flames que hi incideixin. ✔\n• GNC: l'aigua directa pot desactivar els dispositius d'alleujament de pressió; només per protegir exposicions.\n• GNL: l'aigua directa sobre els cilindres està desaconsellada; només per protegir exposicions.\n• Pila d'hidrogen: evitar atacar la flama; aigua només per protegir exposicions.",
    "p": "14"
   },
   {
@@ -1731,7 +1731,7 @@
     "Tant en vehicles com en contenidors s'inicia l'atac amb raig difós a una distància prudent del focus."
    ],
    "a": 1,
-   "e": "En vehicles la intensitat es redueix a la màxima distància efectiva utilitzant inicialment el raig directe (el con d'atac és per autoprotecció i refredament). En contenidors es treballa a distància prudent amb raig difós per controlar radiació i flama. Els distractors intercanvien o unifiquen els dos criteris.",
+   "e": "El tipus de raig amb la Ø25 en alta pressió depèn de l'escenari:\n• Vehicles: raig directe a la màxima distància efectiva per reduir la intensitat (el con d'atac, per a autoprotecció i refredament).\n• Contenidors: raig difós a distància prudent, per controlar radiació i flama.\nEls distractors intercanvien o unifiquen els dos criteris. ✔ La correcta és directe en vehicles i difós en contenidors.",
    "p": "13 i 19"
   },
   {
@@ -1747,7 +1747,7 @@
     "Vessaments de combustible en incendis de vehicles."
    ],
    "a": 3,
-   "e": "Per a vessaments en incendis de vehicles es prioritza l'escuma de baixa expansió o, en menor mesura, absorbents. En contenidors amb líquids inflamables i en pneumàtics es parla d'escuma de baixa o mitjana expansió, i en material sòlid acumulat d'humectants o escuma sense especificar expansió.",
+   "e": "Agents d'escuma que recomana el manual en cada escenari:\n• Vessaments en vehicles: escuma de baixa expansió o, en menor mesura, absorbents (no esmenta la mitjana). ✔\n• Contenidors amb líquids inflamables: escuma de baixa o mitjana expansió.\n• Grans acumulacions de pneumàtics: escuma de baixa o mitja expansió.\n• Material sòlid a l'exterior: humectants o escuma, sense especificar l'expansió.",
    "p": "13, 19, 20 i 21"
   },
   {
@@ -1763,7 +1763,7 @@
     "L'ús d'escuma de baixa o mitja expansió per sufocar les flames superficials i reduir el fum"
    ],
    "a": 2,
-   "e": "Per a plàstics i gomes, el manual indica l'atac amb aigua polvoritzada per refredar i contenir la combustió i l'ús d'agents escumògens o humectants que ajudin a evitar reignicions. L'aigua a alta pressió amb remoció és la tècnica dels abocadors, i el control amb tallafocs i l'escuma de baixa o mitja expansió són les mesures per a grans acumulacions de pneumàtics.",
+   "e": "Segons l'apartat 4 (altres incendis urbans), cada tipus té la seva maniobra:\n• Plàstics i gomes: aigua polvoritzada i escumògens o humectants que evitin reignicions. ✔\n• Abocadors: aigua a alta pressió mentre es remou el material.\n• Pneumàtics: controlar la propagació amb tallafocs i, si cal, combustió controlada.\n• Pneumàtics: escuma de baixa o mitja expansió per sufocar les flames superficials i reduir el fum.",
    "p": "21"
   },
   {
@@ -1779,7 +1779,7 @@
     "Sistemes pressuritzats i estructurals."
    ],
    "a": 3,
-   "e": "Pels airbags, pretensors, suspensions pneumàtiques i cilindres hidràulics, que poden actuar de manera brusca, s'evita el capó, la porta posterior i les rodes. Per a la projecció i fractura de components la recomanació és diferent: mantenir distància lateral i angular i no situar-se davant o darrere dels eixos.",
+   "e": "Cada risc general dels vehicles té la seva recomanació de posició (apartat 2.4.1):\n• Sistemes pressuritzats i estructurals (airbags, pretensors, suspensions, cilindres): evitar el capó, la porta posterior i les rodes. ✔\n• Projecció i fractura de components (pneumàtics, vidres, taps): distància lateral i angular, sense situar-se davant o darrere dels eixos.\n• Combustibles líquids i gasosos: refredar els dipòsits i controlar les fuites.\n• Riscos elèctrics: gestionar l'alta tensió, vigilància contínua i trasllat segur.",
    "p": "8"
   },
   {
@@ -1795,7 +1795,7 @@
     "Sempre que hi hagi sospita de líquids inflamables a l'interior."
    ],
    "a": 0,
-   "e": "Per als contenidors, normalment n'hi ha prou amb un perímetre bàsic d'autoprotecció i l'AGO complet es reserva per a foc més intens o diversos contenidors afectats o amb riscos associats. Els túnels i les zones urbanes denses són els criteris d'AGO per als incendis de vehicles; els líquids inflamables condicionen l'agent extintor, no el zonatge.",
+   "e": "Criteris per desplegar un AGO complet (calenta, tèbia i freda):\n• Contenidors: foc més intens o diversos contenidors afectats o amb riscos associats. ✔\n• Vehicles: túnels, zones urbanes densament poblades o vehicles pesants amb càrregues especials.\nEls líquids inflamables condicionen l'agent extintor (escuma), no el zonatge, i ser soterrat no implica per si sol un AGO.",
    "p": "10 i 19"
   },
   {
@@ -1811,7 +1811,7 @@
     "La invisibilitat de la flama i l'acumulació en zones baixes."
    ],
    "a": 1,
-   "e": "El manual diu que els vehicles amb pila d'hidrogen presenten risc elevat per la pressió extrema dels dipòsits i la invisibilitat de la flama. El risc criogènic és del GNL, el thermal runaway de les bateries de liti i l'acumulació en zones baixes del GLP, que és un gas pesant.",
+   "e": "Els vehicles amb pila d'hidrogen tenen risc elevat per dos motius:\n• La pressió extrema dels dipòsits i la invisibilitat de la flama. ✔\n• Risc criogènic: és del GNL.\n• Thermal runaway: és de les bateries de liti (elèctrics i híbrids).\n• Acumulació en zones baixes: és del GLP, que és un gas pesant.",
    "p": "14"
   },
   {
@@ -1827,7 +1827,7 @@
     "Abocadors i escombraries."
    ],
    "a": 3,
-   "e": "En abocadors la tècnica més efectiva és la remoció amb eines manuals o maquinària pesada mentre s'aplica aigua a alta pressió. En material sòlid i en plàstics es recomana aigua polvoritzada (o con d'atac), i en pneumàtics controlar la propagació, tallafocs i escuma de baixa o mitja expansió.",
+   "e": "Segons l'apartat 4 (altres incendis urbans), cada tipus té la seva maniobra:\n• Abocadors i escombraries: remoure el material amb eines manuals o maquinària pesada aplicant aigua a alta pressió. ✔\n• Material sòlid a l'exterior: aigua polvoritzada o con d'atac.\n• Plàstics i gomes: aigua polvoritzada i escumògens o humectants.\n• Pneumàtics: controlar la propagació, tallafocs i escuma de baixa o mitja expansió.",
    "p": "20, 21 i 22"
   },
   {
@@ -1843,7 +1843,7 @@
     "Bateries d'ions de liti amb risc de thermal runaway."
    ],
    "a": 2,
-   "e": "Als elèctrics i híbrids la taula els atribueix alt voltatge, thermal runaway, flama persistent i difícil d'extingir i reignició hores o dies després. La flama invisible i difícil detecció és de l'hidrogen (i la flama invisible en torxa, del GNC).",
+   "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2): Elèctrics i híbrids:\n• Circuits d'alt voltatge amb risc d'electrocució.\n• Bateries d'ions de liti amb risc de thermal runaway.\n• Flama persistent i difícil d'extingir.\n• Reignició hores o dies després.\nLa flama invisible i difícil detecció és de l'hidrogen (i la flama invisible en torxa, del GNC). ✔",
    "p": "9"
   },
   {
@@ -1859,7 +1859,7 @@
     "El de plàstic i el de gas comprimit poden fondre's i vessar sobtadament el contingut."
    ],
    "a": 0,
-   "e": "A l'apartat de combustibles líquids i gasosos el manual diu que un dipòsit de plàstic exposat a temperatura pot vessar benzina i que un dipòsit de gas comprimit pot veure's afectat per un augment de pressió; per això es recomana refredar-los. Els distractors intercanvien els comportaments o atribueixen la BLEVE (pròpia del GLP) al dipòsit de plàstic.",
+   "e": "Segons el risc de combustibles líquids i gasosos (apartat 2.4.1):\n• Dipòsit de plàstic exposat a la calor: pot vessar benzina.\n• Dipòsit de gas comprimit: pot patir un augment de pressió.\nPer això cal refredar els dipòsits amb flames properes. ✔ Els distractors intercanvien els comportaments o atribueixen la BLEVE (pròpia del GLP) al dipòsit de plàstic.",
    "p": "8"
   },
   {
@@ -1876,7 +1876,7 @@
     "Gasos tòxics i fums; risc biològic; risc de propagació; riscos elèctrics; col·lapse estructural; entorn viari i contextual"
    ],
    "a": 0,
-   "e": "Apartat 2.4.1 (Riscos generals habituals) del MAN.INXX.000:\n· Gasos tòxics i fums\n· Combustibles líquids i gasosos\n· Sistemes pressuritzats i estructurals\n· Riscos elèctrics\n· Projecció i fractura de components\n· Entorn viari i contextual\nEl «foc en somort» és un risc dels incendis de contenidors (3.4), no dels vehicles. Una altra opció sembla completa però hi falten els riscos elèctrics. La llista que inclou risc biològic, risc de propagació i col·lapse estructural barreja la de riscos específics dels contenidors (3.4).",
+   "e": "Apartat 2.4.1 (Riscos generals habituals dels incendis de vehicles). Són sis:\n• Gasos tòxics i fums.\n• Combustibles líquids i gasosos.\n• Sistemes pressuritzats i estructurals.\n• Riscos elèctrics.\n• Projecció i fractura de components.\n• Entorn viari i contextual.\nEl foc en somort és dels contenidors; la llista de cinc s'ha deixat els riscos elèctrics; i risc biològic, propagació i col·lapse estructural són de la llista dels contenidors.",
    "p": "7-8"
   },
   {
@@ -1893,7 +1893,7 @@
     "Gasos tòxics i fums; combustibles líquids i gasosos; risc de propagació; col·lapse estructural; riscos ocults; foc en somort"
    ],
    "a": 1,
-   "e": "Apartat 3.4 (Riscos específics associats als incendis de contenidors):\n· Gasos tòxics\n· Risc biològic\n· Risc de propagació\n· Col·lapse estructural\n· Riscos ocults (aerosols, bateries de liti, recipients a pressió...)\n· Foc en somort\n«Projecció i fractura de components» és un risc general dels incendis de vehicles (2.4.1). Una altra opció omet el risc biològic. La que inclou «combustibles líquids i gasosos» barreja la llista de riscos dels vehicles i deixa fora el risc biològic.",
+   "e": "Apartat 3.4 (Riscos específics dels incendis de contenidors). Són sis:\n• Gasos tòxics.\n• Risc biològic.\n• Risc de propagació.\n• Col·lapse estructural.\n• Riscos ocults (aerosols, bateries de liti, recipients a pressió...).\n• Foc en somort.\nProjecció i fractura de components i combustibles líquids i gasosos són riscos dels vehicles; la llista de cinc s'ha deixat el risc biològic.",
    "p": "17-18"
   },
   {
@@ -1910,7 +1910,7 @@
     "Aproximació segura; reconeixement inicial del vehicle i de l'entorn; valoració dels riscos segons la propulsió; delimitació de la zona d'operacions; tècniques bàsiques d'extinció; gestió de vessaments"
    ],
    "a": 2,
-   "e": "Apartat 2.7.1 (Maniobres estàndard):\n· Aproximació segura\n· Protecció individual i de l'equip\n· Delimitació de la zona d'operacions\n· Col·locació dels vehicles d'intervenció\n· Tècniques bàsiques d'extinció\n· Gestió de vessaments\nEl refredament del dipòsit abans de l'aproximació és una maniobra específica dels vehicles de benzina (2.7.2) i substitueix la gestió de vessaments. La vigilància de la temperatura durant una hora és pròpia dels vehicles elèctrics i híbrids, i en aquella opció falta la delimitació de la zona d'operacions. El reconeixement inicial i la valoració dels riscos segons la propulsió són passos de la sistemàtica de l'apartat 2.3, no maniobres estàndard.",
+   "e": "Apartat 2.7.1 (Maniobres estàndard, s'apliquen sempre). Són sis:\n• Aproximació segura.\n• Protecció individual i de l'equip.\n• Delimitació de la zona d'operacions.\n• Col·locació dels vehicles d'intervenció.\n• Tècniques bàsiques d'extinció.\n• Gestió de vessaments.\nRefredar el dipòsit abans d'aproximar-se és específic de la benzina; vigilar la temperatura una hora és dels elèctrics; i el reconeixement inicial i la valoració per propulsió són passos de la sistemàtica (2.3).",
    "p": "12-13"
   },
   {
@@ -1927,7 +1927,7 @@
     "Rebuig, orgànica, envasos, paper i cartró, i vidre"
    ],
    "a": 3,
-   "e": "Apartat 3.3 (Identificació de tipus de contenidors), segons el contingut:\n· Rebuig: combustió irregular i imprevisible, fum dens\n· Orgànica: menys intensitat però molt fum\n· Envasos: inflamabilitat molt elevada\n· Paper i cartró: alta facilitat d'ignició\n· Vidre: no és combustible, però es pot trencar per xoc tèrmic\nEl tèxtil no figura a la llista. Una altra opció omet la fracció orgànica. La que esmenta plàstic (polietilè) i metàl·lic barreja la classificació dels contenidors pel material (contenidors metàl·lics i de plàstic).",
+   "e": "Apartat 3.3 (Identificació de contenidors), segons el contingut. Són cinc fraccions:\n• Rebuig: combustió irregular i imprevisible, fum dens.\n• Orgànica: menys intensitat però molt de fum.\n• Envasos: inflamabilitat molt elevada.\n• Paper i cartró: alta facilitat d'ignició.\n• Vidre: no és combustible, però es trenca per xoc tèrmic.\nEl tèxtil no hi figura; la llista de quatre s'ha deixat l'orgànica; i plàstic i metàl·lic és la classificació pel material del contenidor.",
    "p": "17"
   },
   {
@@ -1944,7 +1944,7 @@
     "Concentracions de material sòlid a l'exterior; bateries de liti; plàstics i gomes; abocadors i escombraries"
    ],
    "a": 0,
-   "e": "Apartat 4 (Intervenció en altres tipus d'incendis urbans):\n· 4.1 Concentracions de material sòlid a l'exterior\n· 4.2 Pneumàtics\n· 4.3 Plàstics i gomes\n· 4.4 Abocadors i escombraries\nEls contenidors semisoterrats es tracten a l'apartat 3 (incendis de contenidors). La vegetació urbana no és cap subapartat. Les bateries de liti s'esmenten com a risc ocult dins dels contenidors, no com a tipus d'incendi; en aquella opció hi falten els pneumàtics.",
+   "e": "Apartat 4 (Intervenció en altres tipus d'incendis urbans). Són quatre:\n• 4.1 Concentracions de material sòlid a l'exterior.\n• 4.2 Pneumàtics.\n• 4.3 Plàstics i gomes.\n• 4.4 Abocadors i escombraries.\nEls contenidors semisoterrats són de l'apartat 3; la vegetació urbana no hi és; i les bateries de liti són un risc ocult dels contenidors, no un tipus d'incendi.",
    "p": "20-21"
   },
   {
@@ -1961,7 +1961,7 @@
     "Contenidors de superfície, metàl·lics, de plàstic i sistema porta a porta"
    ],
    "a": 1,
-   "e": "Apartat 3.1: entre els models més utilitzats hi ha els contenidors de superfície, els soterrats, els semisoterrats i el sistema porta a porta.\nLes deixalleries mòbils no hi figuren. L'opció de tres elements oblida el sistema porta a porta (coincideix amb els tipus de contenidors que poden patir incendis, apartat 3.2). Metàl·lics i de plàstic és la classificació pel material del contenidor, no un model de recollida.",
+   "e": "Apartat 3.1: els models de recollida més utilitzats a Catalunya són quatre:\n• Contenidors de superfície.\n• Contenidors soterrats.\n• Contenidors semisoterrats.\n• Sistema porta a porta.\nLes deixalleries mòbils no hi figuren; la llista de tres s'ha deixat el porta a porta; i metàl·lics i de plàstic és la classificació pel material.",
    "p": "15"
   }
  ]

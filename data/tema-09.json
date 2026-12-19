@@ -45,7 +45,7 @@
     "El kelvin"
    ],
    "a": 2,
-   "e": "Quantitat de substància: mol (mol). La candela és la intensitat lluminosa i el kelvin la temperatura.",
+   "e": "A la taula de magnituds fonamentals del SI, cada unitat correspon a una magnitud:\n• Mol: quantitat de substància. ✔\n• Quilogram: massa.\n• Candela: intensitat lluminosa.\n• Kelvin: temperatura.",
    "p": "5"
   },
   {
@@ -180,7 +180,7 @@
     "0,000001 (10⁻⁶)"
    ],
    "a": 3,
-   "e": "Micro = 10⁻⁶; mili = 10⁻³; nano = 10⁻⁹; mega = 10⁶.",
+   "e": "Segons la taula de prefixos del SI, cada prefix indica una potència de 10:\n• Micro (μ): 0,000001 (10⁻⁶). ✔\n• Mili (m): 0,001 (10⁻³).\n• Nano (n): 0,000000001 (10⁻⁹).\n• Mega (M): 1.000.000 (10⁶).",
    "p": "7"
   },
   {
@@ -210,7 +210,7 @@
     "El volum"
    ],
    "a": 2,
-   "e": "La velocitat té mòdul, direcció i sentit (vectorial). Massa, temperatura i volum es defineixen només amb un número i la unitat (escalars).",
+   "e": "Una magnitud vectorial té mòdul, direcció i sentit; una d'escalar es defineix només amb un número i la unitat:\n• Velocitat: vectorial (p. ex. 100 km/h cap a l'est). ✔\n• Massa: escalar.\n• Temperatura: escalar.\n• Volum: escalar.",
    "p": "9"
   },
   {
@@ -225,7 +225,7 @@
     "El punt d'aplicació"
    ],
    "a": 1,
-   "e": "La longitud de la fletxa representa el mòdul; la línia, la direcció; la punta, el sentit, i l'origen, el punt d'aplicació.",
+   "e": "En la fletxa que representa un vector, cada part indica un element:\n• Longitud de la fletxa: el mòdul. ✔\n• Línia sobre la qual actua: la direcció.\n• Punta: el sentit.\n• Origen: el punt d'aplicació.",
    "p": "9"
   },
   {
@@ -315,7 +315,7 @@
     "1,7"
    ],
    "a": 1,
-   "e": "tg 45º = 1. sin 30º = 0,5; sin/cos 45º ≈ 0,7; tg 60º ≈ 1,7.",
+   "e": "Segons la taula de trigonometria bàsica del manual:\n• 1: tg 45º. ✔\n• 0,5: sin 30º (i cos 60º).\n• 0,7: sin 45º i cos 45º (≈ √2/2).\n• 1,7: tg 60º (≈ √3).",
    "p": "13"
   },
   {
@@ -330,7 +330,7 @@
     "La termodinàmica"
    ],
    "a": 0,
-   "e": "La cinemàtica descriu com es mou un cos sense considerar les causes. La dinàmica estudia les forces que el causen.",
+   "e": "El manual distingeix què estudia cada branca:\n• Cinemàtica: el moviment sense tenir en compte les forces que el provoquen. ✔\n• Dinàmica: el moviment a partir de les forces que el causen.\n• Estàtica: els cossos en equilibri (acceleració zero).\n• Termodinàmica: la calor i els seus efectes (no és una branca de la mecànica).",
    "p": "14"
   },
   {
@@ -435,7 +435,7 @@
     "La llei d'inèrcia"
    ],
    "a": 3,
-   "e": "Primera llei (inèrcia): un cos en moviment continua en MRU si no hi actua una força externa.",
+   "e": "Les eines continuen endavant perquè res no les atura: és la inèrcia.\n• Llei d'inèrcia (1a): un cos en moviment continua en MRU si no hi actua cap força externa. ✔\n• Llei fonamental de la dinàmica (2a): F = m·a.\n• Llei d'acció-reacció (3a): a cada acció li correspon una reacció igual i de sentit contrari.\n• Conservació de l'energia: no és una llei de Newton.",
    "p": "18"
   },
   {
@@ -450,7 +450,7 @@
     "J/s"
    ],
    "a": 2,
-   "e": "p = m·v, en kg·m/s. És una magnitud vectorial amb la direcció i el sentit de la velocitat.",
+   "e": "La quantitat de moviment és p = m·v, per tant es mesura en kg·m/s.\n• kg·m/s: quantitat de moviment. ✔\n• kg·m/s²: és el newton (N), unitat de força.\n• N·m: unitat del moment d'una força (parell).\n• J/s: és el watt (W), unitat de potència.",
    "p": "19"
   },
   {
@@ -495,7 +495,7 @@
     "Que el terra sigui capaç de suportar la reacció dels estabilitzadors"
    ],
    "a": 0,
-   "e": "L'autoescala no bolca mentre els estabilitzadors del costat contrari NO es descarreguin completament (R1 = 0 és el límit), a més de les altres tres condicions.",
+   "e": "Segons el manual, l'autoescala no bolcarà mentre:\n• La vertical del centre de masses caigui dins la base de recolzament.\n• Els estabilitzadors del costat contrari a la cistella NO es descarreguin completament (R1 = 0 és el límit).\n• El moment de bolcada no superi el moment d'antibolcada.\n• El terra no cedeixi i suporti la reacció R2.\nL'opció correcta capgira la segona condició: que es descarreguin completament és precisament el que provoca la bolcada. ✔",
    "p": "22"
   },
   {
@@ -525,7 +525,7 @@
     "Quan la força és constant"
    ],
    "a": 2,
-   "e": "Si la força té sentit contrari al moviment el treball és negatiu (es treu energia, p. ex. en frenar). Si és perpendicular o no hi ha desplaçament, el treball és nul.",
+   "e": "El signe del treball depèn de com actua la força respecte del moviment:\n• Força de sentit contrari al moviment: treball negatiu (treu energia, p. ex. en frenar). ✔\n• Força perpendicular al desplaçament: no fa treball (només treballa la component en la direcció del moviment).\n• Sense desplaçament: no hi ha treball.\n• Força constant: no determina el signe; el treball pot ser positiu o negatiu.",
    "p": "23"
   },
   {
@@ -555,7 +555,7 @@
     "La pèrdua de càrrega en una mànega"
    ],
    "a": 1,
-   "e": "Són conservatives la gravetat i la força elàstica d'una molla. El fregament, la resistència aerodinàmica i la pèrdua de càrrega són no conservatives.",
+   "e": "Una força conservativa retorna íntegrament l'energia que se li dona:\n• Força elàstica d'una molla: conservativa. ✔\n• Fregament: no conservativa.\n• Resistència aerodinàmica: no conservativa.\n• Pèrdua de càrrega en una mànega (fregament en líquids): no conservativa.\nL'altra força conservativa que cita el manual és la gravetat.",
    "p": "26"
   },
   {
@@ -675,7 +675,7 @@
     "Quan el fulcre és més a prop de la resistència"
    ],
    "a": 3,
-   "e": "En primer gènere, si el fulcre és més a prop de la resistència AM > 1; més a prop de la força AM < 1; al centre AM = 1.",
+   "e": "En una palanca de primer gènere (fulcre entre la força i la resistència), l'AM depèn d'on és el fulcre:\n• Fulcre més a prop de la resistència: AM > 1. ✔\n• Fulcre més a prop de la força aplicada: AM < 1.\n• Fulcre exactament al centre: AM = 1.\nLa palanca que té l'AM sempre inferior a 1 és la de tercer gènere, no la de primer.",
    "p": "30"
   },
   {
@@ -690,7 +690,7 @@
     "Una pota de cabra"
    ],
    "a": 2,
-   "e": "Segon gènere: perpalina, obreampolles, carretó de mà, trencanous. Alicates i pota de cabra són de primer; la canya de pescar de tercer.",
+   "e": "Segons els exemples del manual:\n• Carretó de mà: segon gènere (com la perpalina, l'obreampolles o el trencanous). ✔\n• Alicates: primer gènere.\n• Pota de cabra: primer gènere.\n• Canya de pescar: tercer gènere.",
    "p": "30"
   },
   {
@@ -765,7 +765,7 @@
     "En el cabestrant elèctric del vehicle"
    ],
    "a": 2,
-   "e": "La politja mòbil pot duplicar el recorregut a canvi del doble de força (AM = 0,5): ascensors hidràulics o extensió telescòpica de l'autoescala.",
+   "e": "La politja mòbil pot duplicar el recorregut de sortida a canvi de fer el doble de força (AM = 0,5).\n• Mecanisme d'extensió telescòpic de l'autoescala: és l'exemple del manual, amb els ascensors hidràulics. ✔\n• Tràctel de tracció manual: el manual el posa com a exemple de potència (força petita, molt de temps).\n• Polispastos: busquen multiplicar la força, no el recorregut.\n• Cabestrant elèctric: és un torn motoritzat.",
    "p": "34"
   },
   {
@@ -870,7 +870,7 @@
     "La quantitat de substància (mol)."
    ],
    "a": 0,
-   "e": "La força (N) és una magnitud derivada; temperatura, longitud i quantitat de substància són fonamentals.",
+   "e": "Les magnituds fonamentals del SI són 7: longitud, massa, temps, temperatura, intensitat de corrent, quantitat de substància i intensitat lluminosa.\n• Força (N): derivada. ✔\n• Temperatura termodinàmica (K): fonamental.\n• Longitud (m): fonamental.\n• Quantitat de substància (mol): fonamental.",
    "p": "5-6"
   },
   {
@@ -906,7 +906,7 @@
     "La densitat."
    ],
    "a": 1,
-   "e": "Una magnitud és una propietat mesurable; la textura no ho és. Massa, superfície i densitat són escalars.",
+   "e": "Una magnitud és una propietat que es pot mesurar; una d'escalar es defineix amb un número i la unitat.\n• Textura: no és una magnitud mesurable. ✔\n• Massa: escalar.\n• Superfície: escalar.\n• Densitat: escalar.",
    "p": "5 i 9"
   },
   {
@@ -942,7 +942,7 @@
     "Intensitat de corrent elèctric."
    ],
    "a": 1,
-   "e": "L'energia és una magnitud derivada (joule); longitud, temperatura i intensitat de corrent són fonamentals.",
+   "e": "Les 7 magnituds fonamentals del SI són longitud, massa, temps, temperatura, intensitat de corrent, quantitat de substància i intensitat lluminosa.\n• Energia: derivada (joule). ✔\n• Longitud: fonamental.\n• Temperatura termodinàmica: fonamental.\n• Intensitat de corrent: fonamental.",
    "p": "5-6"
   },
   {
@@ -996,7 +996,7 @@
     "El Pascal."
    ],
    "a": 2,
-   "e": "La unitat de força del SI és el newton (N); el pascal és de pressió.",
+   "e": "La unitat de força del SI és el newton (N).\n• Newton: força. ✔\n• Pascal: pressió.\n• kg·cm/s² i g·cm/s²: barregen unitats que no són del SI (el newton és kg·m/s²).",
    "p": "6"
   },
   {
@@ -1014,7 +1014,7 @@
     "Newton."
    ],
    "a": 3,
-   "e": "El newton és unitat de força. Pascal i bar (i atmosfera) són unitats de pressió.",
+   "e": "Segons el manual:\n• Newton: força, no pressió. ✔\n• Pascal: unitat de pressió del SI.\n• Bar: pressió (1 bar = 100.000 Pa).\n• Atmosfera: també és una unitat de pressió.",
    "p": "6-7"
   },
   {
@@ -1140,7 +1140,7 @@
     "El sumatori de la seva energia centrípeta i la cinètica."
    ],
    "a": 0,
-   "e": "L'energia mecànica total és la suma de l'energia cinètica i la potencial.",
+   "e": "L'energia mecànica total és Etotal = Ec + Ep.\n• Cinètica + potencial: és l'energia mecànica. ✔\n• «Energia centrífuga» o «centrípeta»: no existeixen; centrípeta és una acceleració (i una força), i la «força centrífuga» és la reacció que percebem en una corba.",
    "p": "25"
   },
   {
@@ -1176,7 +1176,7 @@
     "L'amper."
    ],
    "a": 0,
-   "e": "La unitat SI d'intensitat lluminosa és la candela (cd).",
+   "e": "A la taula de magnituds fonamentals del SI:\n• Candela (cd): intensitat lluminosa. ✔\n• Mol: quantitat de substància.\n• Amper: intensitat de corrent.\n• Lumen: no és cap de les 7 unitats fonamentals del SI.",
    "p": "5"
   },
   {
@@ -1320,7 +1320,7 @@
     "En produir-se en un fluid un corrent estacionari, la suma de la pressió estàtica i de la pressió dinàmica es manté constant al llarg d'una línia de corrent."
    ],
    "a": 2,
-   "e": "Tercera llei de Newton (acció-reacció): força igual en magnitud i oposada.",
+   "e": "Cada enunciat correspon a un principi diferent:\n• Acció-reacció (força igual i de sentit contrari sobre el primer cos): tercera llei de Newton. ✔\n• Empenta cap amunt igual al pes del fluid desallotjat: principi d'Arquímedes.\n• Pressió que es transmet igual en totes direccions: principi de Pascal.\n• Pressió estàtica + dinàmica constant en una línia de corrent: equació de Bernoulli.\nArquímedes, Pascal i Bernoulli són d'hidràulica (Tema 13).",
    "p": "19"
   },
   {
@@ -1428,7 +1428,7 @@
     "Representa el treball efectuat per unitat de temps"
    ],
    "a": 3,
-   "e": "La potència és la rapidesa amb què es fa un treball: P = W/t.",
+   "e": "La potència és la rapidesa amb què es fa un treball: P = W/t (també P = F·v).\n• Treball per unitat de temps: és la potència. ✔\n• Força per unitat de temps: no és la potència.\n• Acceleració per unitat de temps: no és la potència.\n• Sí que hi intervé el temps, i no la massa.",
    "p": "27"
   },
   {
@@ -1446,7 +1446,7 @@
     "Intensitat, superfície, punt d’aplicació i direcció"
    ],
    "a": 1,
-   "e": "La força es defineix pel seu mòdul (intensitat), direcció, sentit i punt d'aplicació.",
+   "e": "La força és vectorial i es defineix per:\n• Mòdul (intensitat).\n• Direcció.\n• Sentit.\n• Punt d'aplicació. ✔\nPes i superfície no són elements d'un vector.",
    "p": "9"
   },
   {
@@ -1482,7 +1482,7 @@
     "El metre, el kilogram i l’hora"
    ],
    "a": 1,
-   "e": "Les unitats SI de longitud, massa i temps són metre, quilogram i segon.",
+   "e": "Les unitats SI de les tres magnituds fonamentals de la mecànica són:\n• Longitud: metre. ✔\n• Massa: quilogram. ✔\n• Temps: segon. ✔\nCentímetre i gram són submúltiples, el quilopond (kgf) és una unitat de força fora del SI i l'hora tampoc és del SI.",
    "p": "5"
   },
   {
@@ -1500,7 +1500,7 @@
     "El quocient entre el treball i el temps és potència"
    ],
    "a": 0,
-   "e": "El treball és força per espai (W = F·d), no el seu quocient.",
+   "e": "Relacions entre treball, força i potència:\n• W = F·d: treball = força per espai.\n• P = W/t: potència = treball entre temps.\n• W = P·t: treball = potència per temps.\n• Força entre espai NO és treball: és l'expressió incorrecta. ✔",
    "p": "22 i 27"
   },
   {
@@ -1518,7 +1518,7 @@
     "El Watt"
    ],
    "a": 3,
-   "e": "El treball per unitat de temps és la potència, que es mesura en watts (W).",
+   "e": "El treball per unitat de temps és la potència.\n• Watt (W): unitat de potència del SI. ✔\n• Joule per segon: equival a un watt, però no és el nom de la unitat.\n• Volt: unitat de tensió elèctrica.\n• Newton: unitat de força.",
    "p": "6 i 27"
   },
   {
@@ -1536,7 +1536,7 @@
     "La desmultiplicació d’un polipast té relació directa amb el nombre de politges que el componen."
    ],
    "a": 2,
-   "e": "Una sola politja mòbil ja duplica la força (AM = 2); no calen dues politges per dividir-la a la meitat.",
+   "e": "Afirmacions sobre politges:\n• La politja fixa no té avantatge mecànic (AM = 1): certa.\n• La politja fixa només canvia la direcció de la força: certa.\n• La desmultiplicació d'un polispast depèn de les politges que el formen: certa.\n• Calen dues politges per dividir la força a la meitat: falsa, n'hi ha prou amb una politja mòbil (AM = 2). ✔",
    "p": "34"
   },
   {
@@ -1788,7 +1788,7 @@
     "12,5 kp en qualsevol cas."
    ],
    "a": 2,
-   "e": "Una politja mòbil duplica la força (AM = 2): 50 kg / 2 = 25 kp. La fixa només canvia la direcció.",
+   "e": "Amb una sola politja:\n• Politja mòbil: AM = 2, cal fer 50 / 2 = 25 kp. ✔\n• Politja fixa: AM = 1, cal fer 50 kp (només canvia la direcció).\n• Els distractors intercanvien fixa i mòbil o divideixen per 4 (caldrien dues politges mòbils).",
    "p": "34"
   },
   {
@@ -1860,7 +1860,7 @@
     "Igual o inferior a 0,5."
    ],
    "a": 1,
-   "e": "En tercer gènere l'avantatge mecànic és sempre inferior a 1 (es guanya distància a costa de força).",
+   "e": "Segons el gènere de la palanca:\n• Tercer gènere (força entre fulcre i resistència): AM sempre inferior a 1. ✔\n• Segon gènere: AM sempre superior a 1.\n• Primer gènere: AM superior, inferior o igual a 1 segons on sigui el fulcre.\nL'opció correcta diu «igual o inferior a 1»: és la que inclou el cas del manual (inferior a 1).",
    "p": "30"
   },
   {
@@ -2004,7 +2004,7 @@
     "Fan únicament el moviment de translació"
    ],
    "a": 2,
-   "e": "La politja fixa no es desplaça respecte al terra: només gira (rotació).",
+   "e": "El manual diferencia dos tipus de politges:\n• Fixa: no es desplaça respecte al terra; només gira (rotació). ✔\n• Mòbil: es desplaça respecte al terra; gira i es trasllada alhora.\nCap politja deixa de girar, i cap fa només translació.",
    "p": "34"
   },
   {
@@ -2094,7 +2094,7 @@
     "Primer gènere"
    ],
    "a": 0,
-   "e": "L'autoescala és una palanca de tercer gènere (la força del pistó és entre el fulcre i la càrrega).",
+   "e": "Segons el manual, els gèneres de palanca es distingeixen per l'element del mig:\n• Tercer gènere (força al mig): l'autoescala, el braç de la retroexcavadora, la canya de pescar. ✔\n• Segon gènere (resistència al mig): carretó de mà, obreampolles, trencanous.\n• Primer gènere (fulcre al mig): alicates, pota de cabra.",
    "p": "30"
   },
   {
@@ -2112,7 +2112,7 @@
     "Tercer gènere"
    ],
    "a": 1,
-   "e": "Com les alicates, les tisores tenen el fulcre entre la força aplicada i la resistència: primer gènere.",
+   "e": "Les tisores funcionen com les alicates: el fulcre és entre la força i la resistència.\n• Primer gènere (fulcre al mig): alicates, pota de cabra, tisores. ✔\n• Segon gènere (resistència al mig): carretó de mà, obreampolles, trencanous.\n• Tercer gènere (força al mig): autoescala, canya de pescar.\n• No existeix el quart gènere.",
    "p": "30"
   },
   {
@@ -2148,7 +2148,7 @@
     "Agafem una politja d’un diàmetre més petit"
    ],
    "a": 1,
-   "e": "Una politja mòbil duplica la força (AM = 2); la fixa (AM = 1) només canvia la direcció i el diàmetre no influeix.",
+   "e": "Amb una corda i una politja:\n• Politja mòbil: AM = 2, cal fer la meitat de força. ✔\n• Politja fixa: AM = 1, només canvia la direcció.\n• El diàmetre de la politja no canvia la força necessària.\n• Que la corda sigui dinàmica no redueix la força.",
    "p": "34"
   },
   {
@@ -2163,7 +2163,7 @@
     "La termodinàmica"
    ],
    "a": 3,
-   "e": "El manual defineix la termodinàmica com la branca que estudia la calor i els seus efectes; l'electromagnetisme descriu la interacció entre camps elèctrics i magnètics i la mecànica analitza moviment, forces i energia.",
+   "e": "A la introducció, el manual descriu els camps d'estudi de la física:\n• Termodinàmica: la calor i els seus efectes. ✔\n• Electromagnetisme: la interacció entre camps elèctrics i magnètics.\n• Mecànica (clàssica): el moviment, les forces i l'energia.\n• Física nuclear i quàntica: el món de l'àtom i les partícules.",
    "p": "5"
   },
   {
@@ -2178,7 +2178,7 @@
     "La relació constant entre dues unitats d'una mateixa propietat"
    ],
    "a": 0,
-   "e": "Una magnitud és qualsevol propietat d'un cos o fenomen que es pot mesurar (massa, distància...); la unitat és la mesura que utilitzem per a aquesta magnitud.",
+   "e": "El manual distingeix magnitud i unitat:\n• Magnitud: qualsevol propietat d'un cos o fenomen que es pot mesurar (massa, distància...). ✔\n• Unitat: la mesura que utilitzem per a aquesta magnitud.\n• Factor de conversió: quocient que relaciona dues unitats diferents (equival a 1).\n• El resultat numèric d'una conversió és el valor de la magnitud, no la magnitud.",
    "p": "5"
   },
   {
@@ -2193,7 +2193,7 @@
     "L'ohm (Ω)"
    ],
    "a": 2,
-   "e": "A la taula de magnituds fonamentals del SI, la intensitat de corrent (I) es mesura en ampere, de símbol A. Els altres no figuren entre les 7 unitats fonamentals.",
+   "e": "A la taula de magnituds fonamentals del SI, la intensitat de corrent (I) es mesura en ampere (A).\n• Ampere (A): intensitat de corrent. ✔\n• Volt (V): tensió.\n• Coulomb (C): càrrega elèctrica.\n• Ohm (Ω): resistència.\nVolt, coulomb i ohm no són cap de les 7 unitats fonamentals.",
    "p": "5"
   },
   {
@@ -2208,7 +2208,7 @@
     "En revolucions (rev)"
    ],
    "a": 1,
-   "e": "La taula de magnituds derivades indica que els angles (α, β) es mesuren en radiants (rad); el grau sexagesimal és una unitat comuna però no del SI (1 rad = 57,3º).",
+   "e": "A la taula de magnituds derivades, els angles (α, β) es mesuren en radiants (rad).\n• Radiants: unitat del SI. ✔\n• Graus sexagesimals: unitat comuna però no del SI (1 rad = 57,3º).\n• Graus centesimals: no apareixen al manual.\n• Revolucions: el manual només cita les rpm per a la velocitat angular (1 rad/s = 9,55 rpm).",
    "p": "6"
   },
   {
@@ -2238,7 +2238,7 @@
     "60 rpm"
    ],
    "a": 2,
-   "e": "Per a la velocitat angular, la taula del manual indica 1 rad/s = 9,55 rpm. El valor 57,3 correspon als graus d'1 radiant.",
+   "e": "Segons la taula d'equivalències del manual:\n• 9,55 rpm: equival a 1 rad/s. ✔\n• 57,3: són els graus d'1 radiant (1 rad = 57,3º).\n• 6,28 (2π): són els radiants d'una volta completa.\n• 60: són els segons d'un minut, no l'equivalència.",
    "p": "7"
   },
   {
@@ -2253,7 +2253,7 @@
     "La milla (mi)"
    ],
    "a": 0,
-   "e": "Entre les unitats anglosaxones citades, el psi (lliures per polzada quadrada) és l'única de pressió; el gpm és de cabal, i el peu i la milla són de longitud.",
+   "e": "De les unitats anglosaxones que cita el manual, cadascuna mesura una magnitud diferent:\n• Lliura per polzada quadrada (psi): pressió. ✔\n• Galó per minut (gpm): cabal.\n• Peu (feet): longitud.\n• Milla (mi): longitud.",
    "p": "7"
   },
   {
@@ -2268,7 +2268,7 @@
     "Centi (c)"
    ],
    "a": 0,
-   "e": "A la taula de prefixos del SI, hecto (h) multiplica per 100; deca (da) per 10, kilo (k) per 1.000 i centi (c) divideix per 100.",
+   "e": "Segons la taula de prefixos del SI:\n• Hecto (h): × 100. ✔\n• Deca (da): × 10.\n• Kilo (k): × 1.000.\n• Centi (c): × 0,01 (divideix per 100).",
    "p": "7"
   },
   {
@@ -2283,7 +2283,7 @@
     "Un quocient que equival a 1, amb la mateixa quantitat en unitats diferents"
    ],
    "a": 3,
-   "e": "El factor de conversió és un quocient o fracció que equival a 1: el numerador és igual al denominador però expressat en una altra unitat o múltiple (p. ex. 100 cm / 1 m). Els prefixos són una altra cosa.",
+   "e": "El factor de conversió és un quocient que equival a 1: dalt i baix hi ha la mateixa quantitat en unitats diferents (p. ex. 100 cm / 1 m).\n• Quocient que equival a 1: és el factor de conversió. ✔\n• Potència de 10 al principi d'una unitat: és un prefix del SI.\n• Relació entre magnituds fonamentals i derivades: les derivades s'obtenen combinant les fonamentals.\n• No hi ha un nombre fix vàlid per a qualsevol unitat: cada conversió té el seu factor.",
    "p": "8"
   },
   {
@@ -2298,7 +2298,7 @@
     "Amb el mòdul i el punt d'aplicació"
    ],
    "a": 1,
-   "e": "Una magnitud escalar es defineix completament amb un número i la unitat; només té valor o mòdul, sense direcció ni sentit (massa, temperatura, temps, volum).",
+   "e": "Segons el manual:\n• Magnitud escalar: un número i la unitat (massa, temperatura, temps, volum). ✔\n• Mòdul, direcció i sentit: és el que defineix una magnitud vectorial.\n• Components x, y, z: són la representació analítica d'un vector.\n• El punt d'aplicació també és un element dels vectors (p. ex. la força).",
    "p": "9"
   },
   {
@@ -2313,7 +2313,7 @@
     "El punt d'aplicació de la magnitud"
    ],
    "a": 3,
-   "e": "Segons el manual, l'origen de la fletxa indica el punt d'aplicació; la punta indica el sentit, la línia la direcció i la longitud el mòdul.",
+   "e": "En la fletxa que representa un vector:\n• Origen: el punt d'aplicació. ✔\n• Punta: el sentit.\n• Línia sobre la qual actua: la direcció.\n• Longitud: el mòdul (valor numèric).",
    "p": "9"
   },
   {
@@ -2328,7 +2328,7 @@
     "Es pot exercir per contacte o a distància, com la gravetat"
    ],
    "a": 3,
-   "e": "La força es mesura en newtons, és vectorial, pot posar en moviment, aturar o desviar un objecte i també deformar-lo, i es pot exercir per contacte o a distància (gravetat, magnetisme).",
+   "e": "Segons el manual, la força:\n• Es pot exercir per contacte o a distància (gravetat, magnetisme). ✔\n• No només actua per contacte: la gravetat actua a distància.\n• Pot canviar l'estat de moviment i també deformar un objecte.\n• És vectorial i es mesura en newtons (N), no en joules.",
    "p": "10"
   },
   {
@@ -2343,7 +2343,7 @@
     "El mòdul de la força i l'angle que forma amb l'eix horitzontal"
    ],
    "a": 0,
-   "e": "Descompondre la força en Fx i Fy sobre uns eixos cartesians dona dues forces perpendiculars que produeixen el mateix efecte que la força F. Dues forces iguals i de sentit contrari en punts diferents formen un parell.",
+   "e": "Descompondre una força sobre uns eixos cartesians dona les components Fx i Fy:\n• Dues forces perpendiculars amb el mateix efecte que F: són les components. ✔\n• Dues forces iguals de sentit contrari en punts diferents: és un parell de forces.\n• Acció i reacció: actuen sobre dos cossos diferents (3a llei de Newton).\n• Mòdul i angle: descriuen la força, però no són les components.",
    "p": "10"
   },
   {
@@ -2418,7 +2418,7 @@
     "0,866"
    ],
    "a": 3,
-   "e": "La taula dona cos 30º = √3/2 = 0,866; 0,5 és el cos de 60º, 0,7 el de 45º i 0,57 la tangent de 30º.",
+   "e": "Segons la taula de trigonometria bàsica:\n• 0,866: cos 30º (= √3/2). ✔\n• 0,5: cos 60º.\n• 0,7: cos 45º.\n• 0,57: tg 30º.",
    "p": "13"
   },
   {
@@ -2433,7 +2433,7 @@
     "El teorema de Pitàgores sol"
    ],
    "a": 2,
-   "e": "A l'exemple de l'autoescala, la distància a la façana és el costat adjacent i s'obté amb el cosinus (cos = adjacent/hipotenusa); l'alçada (costat oposat) s'obté amb el sinus.",
+   "e": "A l'exemple de l'autoescala, el braç és la hipotenusa:\n• Cosinus: dona la distància a la façana (costat adjacent). ✔\n• Sinus: dona l'alçada (costat oposat).\n• Tangent: relaciona els dos catets, i aquí no es coneix cap catet.\n• Pitàgores sol: necessita dos costats, i aquí només es coneix un costat i l'angle.",
    "p": "14"
   },
   {
@@ -2493,7 +2493,7 @@
     "La diferència entre la velocitat final i la inicial dividida pel temps"
    ],
    "a": 0,
-   "e": "La velocitat mitjana és aquella que, si fos constant, faria que el cos recorregués la mateixa distància en el mateix temps (vm = d/t). La diferència de velocitats dividida pel temps és l'acceleració.",
+   "e": "La velocitat mitjana és la que, si fos constant, faria recórrer la mateixa distància en el mateix temps (vm = d/t = (vi + vf)/2).\n• Velocitat constant equivalent: és la definició del manual. ✔\n• Diferència de velocitats dividida pel temps: és l'acceleració.\n• Velocitat màxima dividida pel temps: no té sentit físic (dona una acceleració).\n• Meitat de la velocitat final des del repòs: només és el resultat en aquest cas concret, no la definició.",
    "p": "17"
   },
   {
@@ -2523,7 +2523,7 @@
     "L'acceleració tangencial que apareix quan el vehicle accelera"
    ],
    "a": 2,
-   "e": "El manual diu que és la mal anomenada força centrífuga: la percebem com si ens empenyés cap a fora, però la força real (centrípeta) és cap al centre i nosaltres percebem la reacció.",
+   "e": "Per girar cal una força centrípeta, cap al centre de la corba:\n• Reacció que percebem, quan la força real és cap al centre: és la «mal anomenada» força centrífuga. ✔\n• Força real cap a l'exterior: és la percepció errònia que el manual desmenteix.\n• Fregament dels pneumàtics: és la força centrípeta en un vehicle que agafa una corba.\n• Acceleració tangencial: no té res a veure amb la força centrífuga.",
    "p": "18"
   },
   {
@@ -2538,7 +2538,7 @@
     "En línia recta, en la direcció tangencial a la trajectòria"
    ],
    "a": 3,
-   "e": "Per la llei d'inèrcia, les eines que es deixen anar en una corba segueixen en línia recta en la direcció tangencial a la trajectòria.",
+   "e": "Per la llei d'inèrcia, un objecte que es deixa anar continua en línia recta si no hi actua cap força.\n• En línia recta, tangent a la trajectòria: és l'exemple del manual. ✔\n• Cap al centre: només hi aniria si hi actués una força centrípeta.\n• Cap enrere: no hi ha cap força que l'empenyi enrere.\n• Seguint la corba: el vehicle gira perquè els pneumàtics fan força; les eines deixades anar, no.",
    "p": "18"
   },
   {
@@ -2553,7 +2553,7 @@
     "La inèrcia del vehicle, que el manté sempre en moviment"
    ],
    "a": 0,
-   "e": "Les rodes empenyen el terra cap enrere amb la força de fricció (acció) i el terra reacciona empenyent les rodes cap endavant, que és la força que fa avançar el vehicle.",
+   "e": "Segons l'exemple d'acció-reacció del manual:\n• Acció: les rodes empenyen el terra cap enrere amb la força de fricció.\n• Reacció: el terra empeny les rodes cap endavant, i això fa avançar el vehicle. ✔\n• La inèrcia no fa avançar el vehicle: només el manté en el seu estat si no hi ha forces.\n• Ni el motor empeny el terra cap endavant ni la fricció empeny el vehicle enrere.",
    "p": "19"
   },
   {
@@ -2568,7 +2568,7 @@
     "És escalar i es mesura en joules, igual que l'energia cinètica"
    ],
    "a": 2,
-   "e": "La quantitat de moviment (p = m·v) és una magnitud vectorial amb la mateixa direcció i sentit que la velocitat; es mesura en kg·m/s.",
+   "e": "La quantitat de moviment és p = m·v (en kg·m/s).\n• Vectorial, amb la mateixa direcció i sentit que la velocitat: correcta. ✔\n• Escalar: no, perquè la velocitat és un vector.\n• Sentit contrari a la velocitat: no, té el mateix sentit.\n• En joules: és la unitat de l'energia cinètica, no de la quantitat de moviment.",
    "p": "19"
   },
   {
@@ -2643,7 +2643,7 @@
     "Quan la força té sentit contrari al del moviment"
    ],
    "a": 1,
-   "e": "Si no hi ha força però hi ha desplaçament, o hi ha força però no hi ha desplaçament, no hi ha treball. Si la força és contrària al moviment, el treball és negatiu, però existeix.",
+   "e": "Segons el manual, només fa treball la component de la força en la direcció del moviment:\n• Força sense desplaçament: no hi ha treball. ✔\n• Força i desplaçament en el mateix sentit: treball positiu.\n• Força a 60º del desplaçament: treballa la component F·cos 60º.\n• Força de sentit contrari al moviment: el treball és negatiu, però existeix.",
    "p": "23"
   },
   {
@@ -2658,7 +2658,7 @@
     "És una magnitud escalar que es mesura en newtons"
    ],
    "a": 2,
-   "e": "L'energia és la capacitat de fer treball; és una magnitud escalar (només té valor, sense direcció ni sentit) i la seva unitat del SI és el joule (J). El watt és unitat de potència.",
+   "e": "L'energia és la capacitat de fer treball.\n• Escalar i en joules: correcta (només té valor, sense direcció ni sentit). ✔\n• Vectorial: no, l'energia és escalar.\n• Watts: és la unitat de la potència.\n• Newtons: és la unitat de la força.",
    "p": "23"
   },
   {
@@ -2673,7 +2673,7 @@
     "kg/m²"
    ],
    "a": 2,
-   "e": "En la fórmula de l'energia cinètica de rotació (Er = ½·I·ω²), el moment d'inèrcia I es mesura en kg·m². kg·m/s és la quantitat de moviment i N·m el moment d'una força.",
+   "e": "A la fórmula Er = ½·I·ω², el moment d'inèrcia (I) es mesura en kg·m².\n• kg·m²: moment d'inèrcia. ✔\n• kg·m/s: quantitat de moviment.\n• N·m: moment d'una força (parell).\n• kg/m²: no correspon a cap magnitud del manual.",
    "p": "24"
   },
   {
@@ -2763,7 +2763,7 @@
     "Els amortidors hidràulics"
    ],
    "a": 1,
-   "e": "El manual cita els frens, els pneumàtics i els nusos de les cordes com a aparells que funcionen gràcies a la fricció; els lubricants s'usen justament per minimitzar-la.",
+   "e": "El manual diu que la fricció i l'adherència són necessàries per a molts aparells:\n• Nusos de les cordes: funcionen gràcies a la fricció, com els frens i els pneumàtics. ✔\n• Lubricants: s'usen per minimitzar el fregament a la maquinària.\n• Coixinets: el manual els cita com a punt de pèrdues per fregament.\n• Amortidors: el manual els posa com a exemple de força no conservativa (fregament en líquids).",
    "p": "27"
   },
   {
@@ -2778,7 +2778,7 @@
     "De la densitat de l'aire"
    ],
    "a": 1,
-   "e": "La resistència aerodinàmica depèn de la forma (Cx), de la superfície frontal, de la densitat de l'aire i sobretot de la velocitat; el manual no hi inclou la massa.",
+   "e": "La resistència aerodinàmica depèn de:\n• La forma de l'objecte (coeficient aerodinàmic Cx).\n• La superfície frontal.\n• La densitat de l'aire.\n• I sobretot de la velocitat (augmenta amb el quadrat).\nLa massa de l'objecte no hi apareix. ✔",
    "p": "27"
   },
   {
@@ -2853,7 +2853,7 @@
     "Una canya de pescar"
    ],
    "a": 3,
-   "e": "El manual posa com a palanques de tercer gènere l'autoescala, el braç de la retroexcavadora, la canya de pescar i la pala del kayak; alicates i pota de cabra són de primer gènere i el trencanous de segon.",
+   "e": "Segons els exemples del manual:\n• Canya de pescar: tercer gènere (com l'autoescala, el braç de la retroexcavadora o la pala del kayak). ✔\n• Pota de cabra: primer gènere.\n• Alicates: primer gènere.\n• Trencanous: segon gènere.",
    "p": "30"
   },
   {
@@ -2988,7 +2988,7 @@
     "En l’escala de graus Fahrenheit (ºF) es pren com a valor 0 ºF la temperatura normal corporal humana."
    ],
    "a": 1,
-   "e": "El manual de Física posa la temperatura com a exemple de magnitud escalar: es defineix amb un número i una unitat, sense direcció ni sentit. La unitat SI de temperatura és el kelvin, no el grau Celsius.",
+   "e": "Afirmacions sobre la temperatura:\n• És una magnitud escalar (un número i una unitat, sense direcció ni sentit): certa. ✔\n• La unitat SI és el kelvin (K), no el grau Celsius (T(K) = T(ºC) + 273).\n• No és inversament proporcional a la velocitat de les partícules: com més agitació, més temperatura.\n• El 0 ºF no correspon a la temperatura corporal humana.",
    "p": "9"
   },
   {
@@ -3078,7 +3078,7 @@
     "Potència efectiva i s’expressa en cavalls de vapor (CV) o en watts (W)."
    ],
    "a": 2,
-   "e": "El parell de forces o moment de força (M o T) es mesura en newton-metre (Nm), i el motor transmet un parell de forces a les rodes a través de la transmissió: és el parell motor. Compte amb la redacció: la unitat és el newton-metre (producte), no «newtons per metre».",
+   "e": "El parell o moment de força (M o T) es mesura en newton-metre (Nm), i el motor transmet un parell de forces a les rodes.\n• Parell motor (Nm): moment de torsió de l'eix motor. ✔\n• Potència (indicada o efectiva): es mesura en CV o W; és la rapidesa amb què es fa el treball, no un moment.\n• Treball (J): és força per distància en la direcció del moviment, no un moment de gir.\nCompte: la unitat és el newton-metre (producte), no «newtons per metre».",
    "p": "10"
   },
   {
@@ -3094,7 +3094,7 @@
     "1 bar = 10 mca."
    ],
    "a": 1,
-   "e": "La taula dona 1,02 kg/cm² = 1 bar, 10,2 mca = 1 bar i 1 kgf = 9,8 N. Les equivalències 1 bar ≈ 1 kg/cm² ≈ 10 mca i 1 kgf ≈ 10 N el manual les presenta com a aproximacions que es fan a la pràctica.",
+   "e": "La taula del manual dona valors exactes i, a part, unes aproximacions pràctiques:\n• 1 bar = 1,02 kg/cm²: valor de la taula (exacte). ✔\n• 1 bar ≈ 1 kg/cm²: aproximació pràctica.\n• 1 kgf ≈ 10 N: aproximació pràctica (el valor de la taula és 9,8 N).\n• 1 bar ≈ 10 mca: aproximació pràctica (el valor de la taula és 10,2 mca).",
    "p": "7"
   },
   {
@@ -3110,7 +3110,7 @@
     "10 N, aproximadament 0,1 kgf."
    ],
    "a": 2,
-   "e": "El prefix deca (da) multiplica per 10: 1 daN = 10 N ≈ 1 kgf, perquè 1 kgf ≈ 10 N. El 0,1 correspon al prefix deci (d) i el 100 a hecto (h); l'últim distractor manté els 10 N però s'equivoca en l'equivalència en kgf.",
+   "e": "El prefix deca (da) multiplica per 10, i 1 kgf ≈ 10 N:\n• 10 N ≈ 1 kgf: correcta. ✔\n• 0,1 N: seria deci (d).\n• 100 N: seria hecto (h).\n• 10 N ≈ 0,1 kgf: els newtons són bons, però l'equivalència en kgf és errònia.",
    "p": "8"
   },
   {
@@ -3126,7 +3126,7 @@
     "Potència: joule (J)."
    ],
    "a": 3,
-   "e": "La potència es mesura en watts (W); el joule és la unitat del treball i de l'energia. La trampa és que treball i energia comparteixen unitat, però la potència no.",
+   "e": "Segons la taula de magnituds derivades:\n• Potència: watt (W), no joule. ✔\n• Pressió: pascal (Pa).\n• Treball: joule (J).\n• Acceleració: metre per segon quadrat (m/s²).\nParany: treball i energia comparteixen el joule, però la potència no.",
    "p": "6"
   },
   {
@@ -3142,7 +3142,7 @@
     "Pot ser tant o més gran que tot el pes del vehicle, i el terra ha de ser capaç de suportar-la."
    ],
    "a": 3,
-   "e": "Com que P + Q = R1 + R2, quan R1 tendeix a zero, R2 pot ser tant o més gran que tot el pes del vehicle, i si el terra no ho suporta cedeix i l'autoescala bolca. Que R2 no faci moment respecte del punt 0 no vol dir que no influeixi: és una de les condicions perquè no bolqui (que el terra suporti R2).",
+   "e": "Com que P + Q = R1 + R2, quan R1 tendeix a zero tot el pes va a R2.\n• R2 pot ser tant o més gran que tot el pes del vehicle i el terra l'ha de suportar: correcta. ✔\n• R2 no es fa petita: creix a mesura que R1 es descarrega.\n• Que R2 no faci moment respecte del punt 0 no vol dir que no influeixi: si el terra cedeix, l'autoescala bolca.\n• No es reparteix per igual: el pes es concentra al costat de treball.",
    "p": "22"
   },
   {
@@ -3158,7 +3158,7 @@
     "Iguals en mòdul i direcció, però de sentit contrari, aplicades en el mateix punt."
    ],
    "a": 1,
-   "e": "El parell són dues forces iguals en mòdul i direcció, de sentit contrari i amb punts d'aplicació diferents, que produeixen rotació però no translació. Si s'apliquessin en el mateix punt s'anul·larien i no hi hauria gir.",
+   "e": "Un parell de forces són dues forces:\n• Iguals en mòdul i direcció, de sentit contrari i en punts diferents: correcta (produeixen rotació, no translació). ✔\n• Si fossin del mateix sentit, se sumarien i hi hauria translació.\n• Si s'apliquessin al mateix punt, s'anul·larien i no hi hauria gir.\n• «Direcció contrària» no té sentit: el que és contrari és el sentit.",
    "p": "10"
   },
   {
@@ -3174,7 +3174,7 @@
     "sin 30º = cos 60º = 0,5."
    ],
    "a": 3,
-   "e": "Segons la taula, sin 30º i cos 60º valen 0,5. En canvi, tg 30º ≈ 0,57, tg 60º ≈ 1,7 (sin 60º = 0,866) i cos 45º ≈ 0,7 (només tg 45º = 1). Cada distractor iguala dos valors que a la taula són diferents.",
+   "e": "Segons la taula de trigonometria bàsica:\n• sin 30º = cos 60º = 0,5: correcta. ✔\n• cos 45º ≈ 0,7; només tg 45º = 1.\n• sin 60º = 0,866, però tg 60º ≈ 1,7.\n• cos 60º = 0,5, però tg 30º ≈ 0,57.\nCada distractor iguala dos valors que a la taula són diferents.",
    "p": "13"
   },
   {
@@ -3190,7 +3190,7 @@
     "A 10 m de la façana; arriba a uns 17,3 m."
    ],
    "a": 3,
-   "e": "La distància és el costat adjacent: 20 · cos 60º = 20 · 0,5 = 10 m. L'alçada és el costat oposat: 20 · sin 60º = 20 · 0,866 ≈ 17,3 m. Els distractors intercanvien sinus i cosinus o fan servir 0,7, que correspon a 45º.",
+   "e": "El braç és la hipotenusa (20 m):\n• Distància a la façana (costat adjacent): 20 · cos 60º = 20 · 0,5 = 10 m.\n• Alçada (costat oposat): 20 · sin 60º = 20 · 0,866 ≈ 17,3 m.\nResultat: 10 m de la façana i uns 17,3 m d'alçada. ✔\nEls distractors intercanvien sinus i cosinus, o fan servir 0,7, que és el valor de 45º.",
    "p": "14"
   },
   {
@@ -3238,7 +3238,7 @@
     "La velocitat tangencial."
    ],
    "a": 2,
-   "e": "L'acceleració angular (α) indica com canvia la velocitat angular i, segons el manual, només existeix en el MCUA. L'acceleració centrípeta també hi és en el moviment circular uniforme, perquè canvia la direcció de la velocitat encara que el mòdul sigui constant.",
+   "e": "Magnituds del moviment circular segons el manual:\n• Acceleració angular (α): només existeix en el MCUA. ✔\n• Acceleració centrípeta: també hi és en el moviment circular uniforme (canvia la direcció de la velocitat).\n• Velocitat angular (ω): existeix en tots dos moviments circulars.\n• Velocitat tangencial: també existeix en el moviment uniforme (el mòdul és constant).",
    "p": "18"
   },
   {
@@ -3254,7 +3254,7 @@
     "Perquè el fregament dels pneumàtics del camió és més gran que el del cotxe."
    ],
    "a": 0,
-   "e": "El camió té 100.000 kg·m/s i el cotxe −40.000 kg·m/s; la suma (60.000 kg·m/s) es conserva i el conjunt de 12.000 kg es mou a 5 m/s en el sentit del camió. El signe negatiu sí que compta (resta), el pes per si sol no decideix el resultat (també hi influeix la velocitat) i l'exemple suposa que no hi ha forces externes com el fregament.",
+   "e": "El camió té 10.000 · 10 = 100.000 kg·m/s i el cotxe 2.000 · (−20) = −40.000 kg·m/s; la suma, 60.000 kg·m/s, es conserva (vf = 60.000 / 12.000 = 5 m/s).\n• La quantitat de moviment del camió és més gran: correcta. ✔\n• No és només el pes: també hi compta la velocitat (p = m·v).\n• El signe negatiu sí que compta: resta.\n• L'exemple suposa que no hi ha forces externes, com el fregament.",
    "p": "20-21"
   },
   {
@@ -3270,7 +3270,7 @@
     "La càrrega Q tendeix a bolcar, P i R2 s'hi oposen i R1 no fa moment."
    ],
    "a": 0,
-   "e": "El manual indica que R1 i Q fan moment en sentit horari (de bolcada), P en sentit antihorari (d'antibolcada), i que R2 passa pel punt 0 i, per tant, no fa moment. Els distractors canvien el paper d'alguna força.",
+   "e": "Moments respecte del punt 0 (estabilitzador del costat de treball):\n• R1 i Q: sentit horari, tendeixen a bolcar.\n• P (pes del vehicle): sentit antihorari, s'oposa a la bolcada.\n• R2: passa pel punt 0 i no fa moment.\nL'opció correcta és la que recull aquests tres papers. ✔ Els distractors canvien el paper d'alguna força.",
    "p": "22"
   },
   {
@@ -3318,7 +3318,7 @@
     "Una autoescala."
    ],
    "a": 2,
-   "e": "L'obreampolles és un exemple de palanca de segon gènere, com la perpalina, el carretó de mà o el trencanous. El braç de retroexcavadora, la pala del caiac, l'autoescala i la canya de pescar són palanques de tercer gènere, amb AM sempre inferior a 1.",
+   "e": "Segons els exemples del manual:\n• Obreampolles: segon gènere, no tercer. ✔\n• Braç de la retroexcavadora: tercer gènere.\n• Pala del caiac: tercer gènere.\n• Autoescala: tercer gènere.\nA tercer gènere la força és entre el fulcre i la resistència, i l'AM sempre és inferior a 1.",
    "p": "30"
   },
   {
@@ -3334,7 +3334,7 @@
     "Pèrdues elèctriques en l'alternador, que són les més importants del sistema."
    ],
    "a": 0,
-   "e": "El manual explica que el rendiment global és el producte dels rendiments parcials i que en un motor de combustió, a més de les pèrdues mecàniques (engranatges, coixinets), hi ha pèrdues tèrmiques en la conversió de l'energia química en treball mecànic. Els altres conceptes no apareixen com a causa del baix rendiment.",
+   "e": "El rendiment global és el producte dels rendiments parcials. En un motor de combustió:\n• Pèrdues mecàniques: engranatges i coixinets.\n• Pèrdues tèrmiques (calor) en convertir l'energia química del combustible en treball: és el que afegeix el manual. ✔\nInèrcia de les rodes, energia potencial de les pujades o pèrdues de l'alternador no apareixen al manual com a causa del baix rendiment.",
    "p": "28"
   },
   {
@@ -3350,7 +3350,7 @@
     "Uns 7.500 N."
    ],
    "a": 2,
-   "e": "P = 10.000 N. La component del pes al llarg del talús és 10.000 · sin 30º = 5.000 N; la normal és 10.000 · cos 30º ≈ 8.660 N i el fregament, 0,5 · 8.660 ≈ 4.330 N. Total: 5.000 + 4.330 ≈ 9.330 N. Els 5.000 N i els 4.330 N són només una de les dues components.",
+   "e": "Mètode de l'exemple del talús (P = 1.000 kg · 10 = 10.000 N):\n• Pas 1, component del pes: 10.000 · sin 30º = 5.000 N.\n• Pas 2, normal: 10.000 · cos 30º ≈ 8.660 N.\n• Pas 3, fregament: 0,5 · 8.660 ≈ 4.330 N.\n• Pas 4, total: 5.000 + 4.330 ≈ 9.330 N. ✔\nEls 5.000 N i els 4.330 N són només una de les dues components.",
    "p": "32-33"
   },
   {
@@ -3366,7 +3366,7 @@
     "A una palanca de primer gènere amb el fulcre a prop de la resistència."
    ],
    "a": 2,
-   "e": "El manual diu que la politja mòbil (AM = 2) es pot imaginar com una palanca de segon gènere. La palanca de primer gènere de braços iguals (AM = 1) és l'analogia que fa servir per a la politja fixa.",
+   "e": "Analogies que fa el manual:\n• Politja mòbil (AM = 2): palanca de segon gènere. ✔\n• Politja fixa (AM = 1): palanca de primer gènere de braços iguals.\n• Tercer gènere: AM sempre inferior a 1, no pot duplicar la força.\n• Primer gènere amb el fulcre a prop de la resistència: dona AM > 1, però no és l'analogia del manual.",
    "p": "34"
   },
   {
@@ -3382,7 +3382,7 @@
     "125 m."
    ],
    "a": 1,
-   "e": "d = vi · t + ½ · a · t² = 10 · 5 + ½ · 2 · 5² = 50 + 25 = 75 m. Els 50 m són només el terme de la velocitat inicial (com si fos un MRU) i els 100 m resulten d'oblidar el ½ (50 + 50).",
+   "e": "Fórmula del MUA: d = vi · t + ½ · a · t².\n• Pas 1: vi · t = 10 · 5 = 50 m.\n• Pas 2: ½ · a · t² = ½ · 2 · 25 = 25 m.\n• Pas 3: d = 50 + 25 = 75 m. ✔\nEls 50 m són només el primer terme (com si fos un MRU) i els 100 m surten d'oblidar el ½.",
    "p": "16"
   },
   {
@@ -3398,7 +3398,7 @@
     "No existeix, perquè tota la força es projecta sobre el desplaçament."
    ],
    "a": 0,
-   "e": "Només la component en la direcció del moviment (1.000 · cos 60º = 500 N) fa treball. La component transversal existeix, la contraresta el fregament de les rodes perquè el cotxe no es desviï, però no fa treball útil.",
+   "e": "Amb l'eslinga tibant a 60º, la força es descompon en dues components:\n• Component longitudinal (1.000 · cos 60º = 500 N): és l'única que fa treball.\n• Component transversal: existeix, la contraresta el fregament de les rodes perquè el cotxe no es desviï, i no fa treball útil. ✔\nNo fa treball (ni positiu ni negatiu), perquè és perpendicular al desplaçament.",
    "p": "23"
   },
   {
@@ -3415,7 +3415,7 @@
     "Cinemàtica; dinàmica; estàtica; termodinàmica."
    ],
    "a": 0,
-   "e": "Apartat 1 (Introducció). Els camps d'estudi esmentats són:\n· Mecànica (moviment, forces i energia)\n· Termodinàmica (la calor i els seus efectes)\n· Electromagnetisme (interacció entre camps elèctrics i magnètics)\n· Física nuclear i quàntica (l'àtom i les partícules)\nL'òptica no figura a la llista (substitueix l'electromagnetisme). La llista de tres elements omet la termodinàmica. Cinemàtica, dinàmica i estàtica són parts de la mecànica clàssica (apartat 4), no camps de la física de la introducció.",
+   "e": "Apartat 1 (Introducció). Els camps d'estudi esmentats són:\n• Mecànica: moviment, forces i energia.\n• Termodinàmica: la calor i els seus efectes.\n• Electromagnetisme: interacció entre camps elèctrics i magnètics.\n• Física nuclear i quàntica: l'àtom i les partícules.\nErrors dels distractors: l'òptica no hi figura; la llista de tres omet la termodinàmica; cinemàtica, dinàmica i estàtica són parts de la mecànica clàssica (apartat 4).",
    "p": "5"
   },
   {
@@ -3432,7 +3432,7 @@
     "Posició, temps, distància, velocitat i acceleració."
    ],
    "a": 3,
-   "e": "Apartat 4.1.1. Els conceptes bàsics de la cinemàtica són:\n· Posició (x)\n· Temps (t)\n· Distància (d)\n· Velocitat (v)\n· Acceleració (a)\nLa cinemàtica descriu el moviment sense tenir en compte les causes, per això la força (pròpia de la dinàmica) és un intrús. La llista de quatre elements omet la distància. La massa és un element de més: no forma part dels conceptes bàsics de la cinemàtica.",
+   "e": "Apartat 4.1.1. Els conceptes bàsics de la cinemàtica són:\n• Posició (x).\n• Temps (t).\n• Distància (d).\n• Velocitat (v).\n• Acceleració (a).\nErrors dels distractors: la força és pròpia de la dinàmica; la llista de quatre omet la distància; la massa no hi és.",
    "p": "14-15"
   },
   {
@@ -3449,7 +3449,7 @@
     "Velocitat angular, acceleració angular i acceleració centrípeta."
    ],
    "a": 3,
-   "e": "Apartat 4.1.5. Les magnituds pròpies del moviment circular són:\n· Velocitat angular (ω)\n· Acceleració angular (α), només en el MCUA\n· Acceleració centrípeta (ac), que apunta al centre\nLa «força centrífuga» és una força mal anomenada (el que percebem és la reacció a la força centrípeta), no una magnitud pròpia. El moment d'inèrcia apareix a l'energia cinètica de rotació i aquí substitueix l'acceleració angular. La velocitat i l'acceleració lineals són magnituds del moviment rectilini, que tenen la seva analogia en el circular, però no en són pròpies.",
+   "e": "Apartat 4.1.5. Les magnituds pròpies del moviment circular són:\n• Velocitat angular (ω).\n• Acceleració angular (α), només en el MCUA.\n• Acceleració centrípeta (ac), que apunta al centre.\nErrors dels distractors: la «força centrífuga» és la reacció que percebem, no una magnitud; el moment d'inèrcia és de l'energia de rotació; velocitat i acceleració lineals són del moviment rectilini.",
    "p": "17-18"
   }
  ]

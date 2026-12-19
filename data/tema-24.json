@@ -33,7 +33,7 @@
     "Propagació condicionada principalment pel vent i la vegetació"
    ],
    "a": 3,
-   "e": "El manual cita espais tancats o semioberts, càrrega de foc variable, possibles víctimes i riscos estructurals. La propagació per vent i vegetació és pròpia dels incendis forestals.",
+   "e": "El manual cita quatre característiques dels incendis estructurals:\n• Espais tancats o semioberts.\n• Càrrega de foc variable.\n• Possibles víctimes a l'interior.\n• Riscos estructurals (col·lapses).\nLa propagació pel vent i la vegetació NO hi és: és pròpia dels incendis forestals.",
    "p": "6"
   },
   {
@@ -48,7 +48,7 @@
     "Edifici Windsor (Madrid, 2005)"
    ],
    "a": 3,
-   "e": "L'incendi de l'edifici Windsor (Madrid, 2005), pel col·lapse estructural d'un gratacel, va marcar l'inici de l'atenció sistemàtica al risc d'esfondrament.",
+   "e": "Cada incendi històric que cita el manual va evidenciar una cosa diferent:\n• Windsor (Madrid, 2005): inici de l'atenció sistemàtica al risc d'esfondrament. ✔\n• Discoteca Flying (Saragossa, 1990): millorar els protocols d'evacuació i detecció.\n• Nau de Badalona (2020): dificultats d'accés amb moltes persones atrapades.",
    "p": "5"
   },
   {
@@ -123,7 +123,7 @@
     "Amb punts cardinals"
    ],
    "a": 0,
-   "e": "Les façanes s'anomenen amb lletres i s'ordenen en sentit horari.",
+   "e": "Les façanes es nomenen amb lletres, en sentit horari:\n• Façana A: l'accés principal o la que determini el cap d'intervenció.\n• Façana B: a l'esquerra de la A.\n• Façana C: l'oposada a la A.\n• Façana D: a la dreta de la A.",
    "p": "8"
   },
   {
@@ -138,7 +138,7 @@
     "La de l'accés principal"
    ],
    "a": 2,
-   "e": "Façana B: a l'esquerra respecte de la A; C: oposada a la A; D: a la dreta de la A.",
+   "e": "Les façanes es nomenen amb lletres, en sentit horari:\n• Façana A: l'accés principal o la que determini el cap d'intervenció.\n• Façana B: a l'esquerra de la A. ✔\n• Façana C: l'oposada a la A.\n• Façana D: a la dreta de la A.",
    "p": "8"
   },
   {
@@ -213,7 +213,7 @@
     "La temperatura exterior"
    ],
    "a": 1,
-   "e": "Generalment el volum del fum determina la quantitat de material combustible involucrat; color, densitat i velocitat informen de la fase i la ventilació.",
+   "e": "Cada característica del fum informa d'una cosa:\n• Volum: la quantitat de material combustible involucrat. ✔\n• Color, densitat i velocitat: la fase de l'incendi i la ventilació.",
    "p": "11"
   },
   {
@@ -228,7 +228,7 @@
     "Un incendi ja extingit"
    ],
    "a": 2,
-   "e": "El fum negre indica combustió incompleta, típica de plàstics, sintètics o petroquímics, associada a espais amb deficiència d'oxigen.",
+   "e": "El color del fum (apartat 3.3.1) dona pistes del que crema i de la ventilació:\n• Negre fosc o negre: combustió incompleta de plàstics, sintètics o petroquímics; sovint incendi no ventilat. ✔\n• Gris fosc: materials orgànics (mobles, fusta) amb ventilació parcial o infraventilat.\n• Gris clar o blanc, dens i fred: vapor d'aigua o fase de control/extinció.\n• Gris clar o blanc, calent i turbulent: un foc que tot just comença.",
    "p": "12"
   },
   {
@@ -243,7 +243,7 @@
     "Vapor d'aigua o fase de control/extinció"
    ],
    "a": 3,
-   "e": "Si és dens i fred pot indicar vapor d'aigua o fase de control/extinció; si és calent i turbulent, un foc que comença.",
+   "e": "El color del fum (apartat 3.3.1) dona pistes del que crema i de la ventilació:\n• Negre fosc o negre: combustió incompleta de plàstics, sintètics o petroquímics; sovint incendi no ventilat.\n• Gris fosc: materials orgànics (mobles, fusta) amb ventilació parcial o infraventilat.\n• Gris clar o blanc, dens i fred: vapor d'aigua o fase de control/extinció. ✔\n• Gris clar o blanc, calent i turbulent: un foc que tot just comença.\nParany: el mateix color blanc vol dir coses diferents segons si és fred o calent.",
    "p": "12"
   },
   {
@@ -258,7 +258,7 @@
     "Restes d'un incendi extingit"
    ],
    "a": 2,
-   "e": "Indica alta pressió interna i temperatures elevades; sovint és presagi de flashover o backdraft.",
+   "e": "Densitat i velocitat del fum (apartats 3.3.2 i 3.3.3):\n• Molt dens i opac: gran volum de combustible i/o poca ventilació; més risc de backdraft o flashover.\n• Lleuger i transparent: foc incipient o allunyat, o restes d'un incendi extingit.\n• Sortida lenta i suau: baixa pressió; incendi en fase inicial o en espai obert.\n• Gran velocitat, turbulent i en capes: alta pressió interna, temperatures elevades i possible transició a fenòmens extrems. ✔",
    "p": "12"
   },
   {
@@ -318,7 +318,7 @@
     "Les defensives només s'usen en naus industrials"
    ],
    "a": 1,
-   "e": "Les ofensives actuen directament sobre el focus; les defensives eviten la propagació del foc o del fum i protegeixen persones, estructures o béns.",
+   "e": "Les maniobres es classifiquen per l'objectiu, no pel lloc des d'on es fan ni pel diàmetre de la línia:\n• Ofensives: actuen directament sobre el focus. Ex.: atac interior amb línies d'aigua, atac transicional des de l'exterior, atac pel sostre amb AEA en coberta col·lapsada.\n• Defensives: eviten la propagació del foc o del fum i protegeixen les dianes vulnerables. Ex.: defensa d'escales amb ventiladors, protecció de sectors adjacents amb línies a distància.",
    "p": "16"
   },
   {
@@ -333,7 +333,7 @@
     "Defensa d'escales amb ventiladors per pressuritzar"
    ],
    "a": 3,
-   "e": "La defensa d'escales amb ventiladors és defensiva; les altres opcions són exemples de maniobres ofensives.",
+   "e": "Tipologia de maniobres d'extinció:\n• Ofensives: actuen directament sobre el focus. Ex.: atac interior amb línies d'aigua, atac transicional des de l'exterior, atac pel sostre amb AEA en coberta col·lapsada.\n• Defensives: eviten la propagació del foc o del fum i protegeixen les dianes vulnerables. Ex.: defensa d'escales amb ventiladors, protecció de sectors adjacents amb línies a distància. ✔\nPer tant, la defensa d'escales amb ventiladors és l'única defensiva de les opcions.",
    "p": "16"
   },
   {
@@ -348,7 +348,7 @@
     "500 l/min"
    ],
    "a": 2,
-   "e": "De forma genèrica, les línies de 25 mm aporten 250 l/min i les de 45 mm uns 400 l/min.",
+   "e": "Cada diàmetre de línia té el seu cabal genèric:\n• Línies de 25 mm: uns 250 l/min; alta mobilitat i cabal moderat; per a primers atacs o edificis amb poca càrrega de foc. ✔\n• Línies de 45 mm: uns 400 l/min; més cabal i millor refredament; per a escenaris d'alta càrrega tèrmica o alt potencial.",
    "p": "17"
   },
   {
@@ -363,7 +363,7 @@
     "Que els gasos calents no es refredin i hi hagi risc d'ignició"
    ],
    "a": 3,
-   "e": "Que els gasos no es refredin és conseqüència d'un cabal insuficient; les altres tres són efectes del cabal excessiu.",
+   "e": "El cabal pot fallar per excés o per defecte:\n• Cabal excessiu: desplaça fums a altres zones (efecte pistó), fa malbé l'estructura i els béns, i el binomi maniobra pitjor pel pes i el retrocés.\n• Cabal insuficient: els gasos calents no es refreden i hi ha risc d'ignició. ✔\nPer tant, el que NO és conseqüència d'un cabal excessiu és que els gasos no es refredin.",
    "p": "17"
   },
   {
@@ -393,7 +393,7 @@
     "Contínues fins refredar"
    ],
    "a": 0,
-   "e": "En espais petits es fan pulsacions molt curtes (<1 s); en espais amplis, una mica més llargues (1-5 s).",
+   "e": "La durada de les pulsacions cap al sostre depèn de l'espai:\n• Espais petits o passadissos: pulsacions molt curtes, de menys d'1 s. ✔\n• Espais grans o amplis: pulsacions una mica més llargues, d'1 a 5 s.",
    "p": "19"
   },
   {
@@ -453,7 +453,7 @@
     "Menys de 6 minuts"
    ],
    "a": 1,
-   "e": "Amb la correcció de la guia de continguts: alta, quasi il·limitada; mitja, >10 min; baixa, 6-10 min; mínima, <6 min.",
+   "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida).\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada). ✔\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22"
   },
   {
@@ -468,7 +468,7 @@
     "Separació per una sola porta tancada"
    ],
    "a": 2,
-   "e": "La categoria alta correspon a un espai protegit per dues portes tancades o una porta EI (habitació llunyana i protegida).",
+   "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida). ✔\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22"
   },
   {
@@ -483,7 +483,7 @@
     "Més de 10 minuts"
    ],
    "a": 2,
-   "e": "Segons la correcció de la guia de continguts, la categoria mínima té una supervivència estimada inferior a 6 minuts (el text original deia <5%).",
+   "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida).\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc). ✔\nEl text original deia «<5%»; la Guia el corregeix per «< 6 min».",
    "p": "22"
   },
   {
@@ -498,7 +498,7 @@
     "Espais de mitja probabilitat"
    ],
    "a": 2,
-   "e": "L'ordre és: 1r baixa, 2n mitja, 3r mínima (només si no hi ha altres opcions o indicis), 4t alta.",
+   "e": "Ordre de prioritat de les maniobres de recerca:\n• 1r: espais amb baixa probabilitat de supervivència. ✔\n• 2n: mitja.\n• 3r: mínima (només si no hi ha altres opcions o hi ha indicis clars).\n• 4t: alta.\nParany: no es comença per on hi ha més supervivència, sinó per on la vida corre més perill però encara és possible.",
    "p": "22"
   },
   {
@@ -513,7 +513,7 @@
     "Quan la visibilitat és nul·la i hi ha acumulació de calor o risc elevat"
    ],
    "a": 3,
-   "e": "El rastreig total s'utilitza amb visibilitat nul·la i acumulació de calor o risc elevat; redueix l'exposició tèrmica i el risc de caigudes.",
+   "e": "La manera de progressar depèn de la visibilitat i la calor:\n• Desplaçament a mitja alçada amb el tronc inclinat: quan hi ha certa visibilitat i el risc tèrmic és baix.\n• Rastreig total (tres punts de recolzament): visibilitat nul·la i acumulació de calor o risc elevat. ✔",
    "p": "24"
   },
   {
@@ -573,7 +573,7 @@
     "Quan el foc és latent o no ventilat"
    ],
    "a": 1,
-   "e": "La ventilació natural s'aplica quan hi ha un atac interior actiu o imminent i s'ha de coordinar amb l'equip interior.",
+   "e": "Tipus de ventilació del manual:\n• Ventilació natural: quan hi ha un atac interior actiu o imminent, coordinada amb l'equip interior. ✔\n• Antiventilació: mantenir els espais tancats, sense aportar aire, fins que l'atac interior estigui preparat; útil en foc latent o no ventilat.\n• Ventilació per pressió positiva (VPP): ventiladors que bufen aire; només amb un punt de sortida del fum identificat i mai directament al focus.\n• Ventilació per pressió negativa (VPN): mitjans d'extracció dins del recinte, prop de l'obertura de sortida.",
    "p": "26"
   },
   {
@@ -588,7 +588,7 @@
     "Extreure fums mitjançant pressió negativa"
    ],
    "a": 1,
-   "e": "L'antiventilació és mantenir els espais tancats, evitant aportació d'aire fins que l'atac interior estigui preparat; útil en foc latent o no ventilat.",
+   "e": "Tipus de ventilació del manual:\n• Ventilació natural: quan hi ha un atac interior actiu o imminent, coordinada amb l'equip interior.\n• Antiventilació: mantenir els espais tancats, sense aportar aire, fins que l'atac interior estigui preparat; útil en foc latent o no ventilat. ✔\n• Ventilació per pressió positiva (VPP): ventiladors que bufen aire; només amb un punt de sortida del fum identificat i mai directament al focus.\n• Ventilació per pressió negativa (VPN): mitjans d'extracció dins del recinte, prop de l'obertura de sortida.",
    "p": "26"
   },
   {
@@ -633,7 +633,7 @@
     "Ventilació per pressió negativa"
    ],
    "a": 0,
-   "e": "El manual posa aquest exemple com a maniobra de ventilació defensiva amb VPP.",
+   "e": "Ventilar l'escala amb el pis afectat tancat i una sortida validada protegeix una zona aïllada de l'incendi: és ventilació defensiva.\n• Ventilació defensiva: VPP en espais aïllats de l'incendi. ✔\n• Ventilació post incendi: VPP de la zona de l'incendi un cop extingit.\n• Antiventilació: no aportar aire fins que l'atac estigui preparat.\n• Pressió negativa: extracció des de dins del recinte.",
    "p": "27"
   },
   {
@@ -648,7 +648,7 @@
     "Requereix sempre un ventilador exterior"
    ],
    "a": 0,
-   "e": "La VPN no presenta risc de dispersió dels fums a locals no afectats, ofereix pocs riscos induïts i es pot usar en soterranis.",
+   "e": "Avantatges de la VPN segons el manual:\n• No dispersa fums a locals no afectats. ✔\n• És simple i ràpida si aprofitem instal·lacions ja muntades.\n• Ofereix pocs riscos induïts.\n• Bona extracció amb gasos més pesants que l'aire.\n• Es pot utilitzar en soterranis.\nVentilar més ràpid que la VPP no és cap avantatge que citi el manual, i justament es pot fer servir en soterranis.",
    "p": "28"
   },
   {
@@ -678,7 +678,7 @@
     "Treballar sense ERA per millorar la mobilitat"
    ],
    "a": 1,
-   "e": "Mesures: refredament previ dels gasos, obertura controlada de portes i tècnica d'entrada segura amb pulsació de llança.",
+   "e": "Cada risc de la intervenció té les seves mesures preventives:\n• Inhalació de gasos tòxics: ERA, manteniment dels equips, ventilació controlada.\n• Deflagracions o backdraft: refredament previ dels gasos, obertura controlada de portes, entrada segura amb pulsació de llança. ✔\n• Col·lapse estructural: avaluació prèvia, mínima permanència sota zones debilitades, comunicació amb el CI i guaites.\n• Pèrdua, desorientació o caiguda: binomi amb contacte constant, llanterna i reconeixement tàctil amb eina (destral), senyalització de punts crítics.\n• Instal·lacions elèctriques actives: tall des de l'escomesa, guants dielèctrics, avís al responsable de control de serveis.\n• Cops de calor: torns curts, hidratació, polseres tèrmiques i begudes isotòniques.",
    "p": "30"
   },
   {
@@ -693,7 +693,7 @@
     "Ventilar per pressió negativa"
    ],
    "a": 1,
-   "e": "Davant el col·lapse: avaluació prèvia del risc, mínima permanència sota zones debilitades, comunicació amb el CI i ús de guaites.",
+   "e": "Cada risc de la intervenció té les seves mesures preventives:\n• Inhalació de gasos tòxics: ERA, manteniment dels equips, ventilació controlada.\n• Deflagracions o backdraft: refredament previ dels gasos, obertura controlada de portes, entrada segura amb pulsació de llança.\n• Col·lapse estructural: avaluació prèvia, mínima permanència sota zones debilitades, comunicació amb el CI i guaites. ✔\n• Pèrdua, desorientació o caiguda: binomi amb contacte constant, llanterna i reconeixement tàctil amb eina (destral), senyalització de punts crítics.\n• Instal·lacions elèctriques actives: tall des de l'escomesa, guants dielèctrics, avís al responsable de control de serveis.\n• Cops de calor: torns curts, hidratació, polseres tèrmiques i begudes isotòniques.",
    "p": "30"
   },
   {
@@ -708,7 +708,7 @@
     "Un radi de 15 m al voltant de l'entrada i projecció de l'incendi a la façana"
    ],
    "a": 3,
-   "e": "En habitatges o edificis convencionals: radi de 15 m al voltant de l'entrada i projecció de l'incendi a la façana. En naus: doble de l'alçada de la façana.",
+   "e": "La zona calenta es delimita de manera diferent segons l'edifici:\n• Habitatges i edificis convencionals: radi de 15 m al voltant de l'entrada més la projecció de l'incendi a la façana. ✔\n• Naus industrials: el doble de l'alçada de la façana.",
    "p": "32"
   },
   {
@@ -783,7 +783,7 @@
     "Pulsació curta"
    ],
    "a": 1,
-   "e": "El con de protecció crea una pantalla entre l'incendi i nosaltres; el raig tens arriba a distància i el con d'atac extingeix a curta distància i refreda gasos.",
+   "e": "Patrons de polvorització (apartat 5.6):\n• Raig tens: per arribar a distància.\n• Con d'atac: extinció a curta distància i refredament de gasos.\n• Con de protecció: pantalla entre l'incendi i el binomi. ✔",
    "p": "35"
   },
   {
@@ -798,7 +798,7 @@
     "Obertura parcial i pols d'aigua"
    ],
    "a": 3,
-   "e": "Fases: a) avaluació de la porta, b) obertura parcial i pols d'aigua, c) tancament i valoració, d) entrada i tancament controlat.",
+   "e": "La tècnica d'entrada segura té quatre fases, en aquest ordre:\n• a) Avaluació de la porta.\n• b) Obertura parcial i pols d'aigua. ✔\n• c) Tancament i valoració (si és agressiu, es tanca, es refreda i s'espera).\n• d) Entrada i tancament controlat.",
    "p": "35-36"
   },
   {
@@ -888,7 +888,7 @@
     "Regular les façanes ventilades dels edificis residencials"
    ],
    "a": 2,
-   "e": "Segons el manual, el Flying, amb víctimes mortals i una gran càrrega tèrmica en interiors, va evidenciar la necessitat de millorar els protocols d'evacuació i detecció. El risc d'esfondrament és del Windsor i les dificultats d'accés amb molts atrapats, de Badalona.",
+   "e": "Cada incendi històric que cita el manual va evidenciar una cosa diferent:\n• Discoteca Flying (Saragossa, 1990): millorar els protocols d'evacuació i detecció. ✔\n• Windsor (Madrid, 2005): atenció sistemàtica al risc d'esfondrament.\n• Nau de Badalona (2020): dificultats d'accés amb moltes persones atrapades.",
    "p": "5"
   },
   {
@@ -903,7 +903,7 @@
     "La nau abandonada de Badalona (2020)"
    ],
    "a": 3,
-   "e": "Segons el manual, la nau abandonada de Badalona (2020) va posar de manifest les dificultats d'intervenció amb moltes persones atrapades i problemes d'accés.",
+   "e": "Cada incendi històric que cita el manual va evidenciar una cosa diferent:\n• Nau de Badalona (2020): dificultats d'accés amb moltes persones atrapades. ✔\n• Discoteca Flying (Saragossa, 1990): millorar els protocols d'evacuació i detecció.\n• Windsor (Madrid, 2005): atenció sistemàtica al risc d'esfondrament.",
    "p": "5"
   },
   {
@@ -978,7 +978,7 @@
     "La façana oposada a la que té l'incendi"
    ],
    "a": 0,
-   "e": "La façana A és l'accés principal o la que determini el cap d'intervenció; la D és a la dreta respecte de la A i la C és l'oposada en planta quadrada.",
+   "e": "Les façanes es nomenen amb lletres, en sentit horari:\n• Façana A: l'accés principal o la que determini el cap d'intervenció. ✔\n• Façana B: a l'esquerra de la A.\n• Façana C: l'oposada a la A.\n• Façana D: a la dreta de la A.",
    "p": "8"
   },
   {
@@ -1008,7 +1008,7 @@
     "Obliga a treballar sempre per la ruta calenta, sense visibilitat"
    ],
    "a": 2,
-   "e": "En plantes altes hi ha més dificultat per arribar a l'incendi i es poden limitar les maniobres des del vehicle per pèrdues de càrrega; en canvi, l'evacuació de les plantes inferiors pot ser més segura.",
+   "e": "La planta afectada condiciona la intervenció:\n• Plantes altes: més dificultat per arribar-hi i possibles limitacions de les maniobres des del vehicle per pèrdues de càrrega. ✔\n• Plantes baixes: més risc de propagació cap amunt.\nEn plantes altes, l'evacuació de les plantes inferiors pot ser fins i tot més segura.",
    "p": "11"
   },
   {
@@ -1023,7 +1023,7 @@
     "Combustió de materials orgànics amb ventilació parcial o infraventilat"
    ],
    "a": 3,
-   "e": "El fum gris fosc és habitual en combustions de materials orgànics (mobles, fusta) amb ventilació parcial o infraventilat. El negre s'associa a plàstics i sintètics.",
+   "e": "El color del fum (apartat 3.3.1) dona pistes del que crema i de la ventilació:\n• Negre fosc o negre: combustió incompleta de plàstics, sintètics o petroquímics; sovint incendi no ventilat.\n• Gris fosc: materials orgànics (mobles, fusta) amb ventilació parcial o infraventilat. ✔\n• Gris clar o blanc, dens i fred: vapor d'aigua o fase de control/extinció.\n• Gris clar o blanc, calent i turbulent: un foc que tot just comença.",
    "p": "12"
   },
   {
@@ -1038,7 +1038,7 @@
     "Un incendi limitat per ventilació en fase de decaïment"
    ],
    "a": 0,
-   "e": "Si el fum gris clar o blanc és calent i turbulent pot ser senyal d'un foc que tot just comença; si és dens i fred, pot indicar vapor d'aigua o fase de control.",
+   "e": "El color del fum (apartat 3.3.1) dona pistes del que crema i de la ventilació:\n• Negre fosc o negre: combustió incompleta de plàstics, sintètics o petroquímics; sovint incendi no ventilat.\n• Gris fosc: materials orgànics (mobles, fusta) amb ventilació parcial o infraventilat.\n• Gris clar o blanc, dens i fred: vapor d'aigua o fase de control/extinció.\n• Gris clar o blanc, calent i turbulent: un foc que tot just comença. ✔\nParany: el mateix color blanc vol dir coses diferents segons si és fred o calent.",
    "p": "12"
   },
   {
@@ -1053,7 +1053,7 @@
     "Combustió de plàstics i derivats petroquímics"
    ],
    "a": 2,
-   "e": "El fum lleuger i transparent pot indicar un foc incipient o allunyat, o restes d'un incendi ja extingit. El fum molt dens i opac indica gran volum de combustible i/o poca ventilació.",
+   "e": "Densitat i velocitat del fum (apartats 3.3.2 i 3.3.3):\n• Molt dens i opac: gran volum de combustible i/o poca ventilació; més risc de backdraft o flashover.\n• Lleuger i transparent: foc incipient o allunyat, o restes d'un incendi extingit. ✔\n• Sortida lenta i suau: baixa pressió; incendi en fase inicial o en espai obert.\n• Gran velocitat, turbulent i en capes: alta pressió interna, temperatures elevades i possible transició a fenòmens extrems.",
    "p": "12"
   },
   {
@@ -1203,7 +1203,7 @@
     "Una mica més llargues, d'1 a 5 s"
    ],
    "a": 3,
-   "e": "En espais grans les pulsacions són una mica més llargues (1-5 s); en espais petits o passadissos són molt curtes (<1 s).",
+   "e": "La durada de les pulsacions cap al sostre depèn de l'espai:\n• Espais petits o passadissos: pulsacions molt curtes, de menys d'1 s.\n• Espais grans o amplis: pulsacions una mica més llargues, d'1 a 5 s. ✔",
    "p": "19"
   },
   {
@@ -1218,7 +1218,7 @@
     "Les que es fan des de la coberta amb l'autoescala"
    ],
    "a": 0,
-   "e": "Les maniobres de contenció poden ser verticals, per evitar la propagació pel buit de l'escala, o horitzontals, per evitar que l'incendi passi d'un sector a un altre.",
+   "e": "Les maniobres de contenció poden ser de dos tipus:\n• Horitzontals: eviten que l'incendi passi d'un sector a un altre. ✔\n• Verticals: eviten la propagació pel buit de l'escala.",
    "p": "21"
   },
   {
@@ -1233,7 +1233,7 @@
     "Quasi il·limitada"
    ],
    "a": 1,
-   "e": "Segons la correcció de la guia orientativa, la categoria baixa té una supervivència de 6-10 min. Més de 10 min correspon a mitja, menys de 6 min a mínima i quasi il·limitada a alta.",
+   "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida).\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta). ✔\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22"
   },
   {
@@ -1248,7 +1248,7 @@
     "Més de 30 minuts"
    ],
    "a": 2,
-   "e": "Amb la correcció de la guia, la categoria alta (dues portes tancades o una porta EI) té una supervivència quasi il·limitada.",
+   "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida). ✔\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22"
   },
   {
@@ -1263,7 +1263,7 @@
     "En darrer lloc (quarta)"
    ],
    "a": 3,
-   "e": "L'ordre és: baixa, mitja, mínima (només si no hi ha altres opcions o indicis) i, en darrer lloc, alta probabilitat de supervivència.",
+   "e": "Ordre de prioritat de les maniobres de recerca:\n• 1r: espais amb baixa probabilitat de supervivència.\n• 2n: mitja.\n• 3r: mínima (només si no hi ha altres opcions o hi ha indicis clars).\n• 4t: alta. ✔",
    "p": "22"
   },
   {
@@ -1278,7 +1278,7 @@
     "Mesurar la concentració de monòxid de carboni a cada estança de l'habitatge afectat"
    ],
    "a": 0,
-   "e": "Els objectius són assegurar la localització i extracció de víctimes, evitar la pèrdua d'orientació, revisar l'espai de forma sistemàtica i detectar condicions perilloses com deflagracions o caigudes.",
+   "e": "Segons l'apartat 4.3.3, les maniobres de recerca tenen quatre objectius:\n• Assegurar la localització i l'extracció de víctimes.\n• Evitar la pèrdua d'orientació del personal.\n• Recórrer i revisar l'espai de forma sistemàtica i eficient.\n• Detectar condicions perilloses (deflagracions potencials, caigudes). ✔\nDeterminar la causa, valorar els béns o mesurar el CO no en són objectius.",
    "p": "23"
   },
   {
@@ -1293,7 +1293,7 @@
     "Quan es progressa per una escala plena de fum"
    ],
    "a": 2,
-   "e": "El desplaçament a mitja alçada s'utilitza quan hi ha certa visibilitat i el risc tèrmic és baix; amb visibilitat nul·la i calor cal la progressió en rastreig total.",
+   "e": "La manera de progressar depèn de la visibilitat i la calor:\n• Desplaçament a mitja alçada amb el tronc inclinat: quan hi ha certa visibilitat i el risc tèrmic és baix. ✔\n• Rastreig total (tres punts de recolzament): visibilitat nul·la i acumulació de calor o risc elevat.",
    "p": "24"
   },
   {
@@ -1338,7 +1338,7 @@
     "Banys i interiors d'armaris de les habitacions"
    ],
    "a": 0,
-   "e": "Els punts habituals de refugi són darrere portes, sota llits o taules, banys i interiors d'armaris, i racons protegits de la zona de foc. Les parts altes acumulen fum i calor.",
+   "e": "Punts habituals de refugi de les víctimes:\n• Darrere les portes.\n• Sota llits o taules.\n• Banys i interiors d'armaris.\n• Racons protegits de la zona de foc.\nDamunt d'armaris i prestatgeries NO: les parts altes acumulen fum i calor.",
    "p": "24"
   },
   {
@@ -1353,7 +1353,7 @@
     "Aplicar-la amb un atac interior actiu o imminent"
    ],
    "a": 1,
-   "e": "No s'han d'obrir finestres per curiositat ni simultàniament a diverses façanes, perquè pot trencar la direcció natural del flux i afavorir la propagació.",
+   "e": "Pautes de la ventilació natural:\n• Coordinar-la amb l'equip interior.\n• Aplicar-la amb atac interior actiu o imminent.\n• Confirmar que la sortida de fums no afecta un pati interior.\n• Obrir finestres simultàniament a diverses façanes: NO, trenca la direcció del flux i afavoreix la propagació. ✔",
    "p": "26"
   },
   {
@@ -1383,7 +1383,7 @@
     "Per ventilar espais aïllats de l'incendi o la zona ja extingida"
    ],
    "a": 3,
-   "e": "La VPP es pot aplicar per ventilar espais aïllats de l'incendi (ventilació defensiva) o la zona de l'incendi un cop extingit (post incendi); mai en direcció directa al focus.",
+   "e": "La VPP es pot aplicar per ventilar espais aïllats de l'incendi (ventilació defensiva) o la zona ja extingida (post incendi).\n• Espais aïllats o zona ja extingida: correcte. ✔\n• Directament al focus en fase de creixement: mai.\n• Sense haver identificat el punt de sortida del fum: mai.\n• Només en soterranis amb gasos pesants: és un avantatge de la VPN, no de la VPP.",
    "p": "27"
   },
   {
@@ -1398,7 +1398,7 @@
     "Al terrat de l'edifici, sobre la claraboia"
    ],
    "a": 0,
-   "e": "En la VPN els mitjans, mecànics o hidràulics, se situen dins del recinte prop de l'obertura de sortida per arrossegar els gasos de l'interior.",
+   "e": "Tipus de ventilació del manual:\n• Ventilació natural: quan hi ha un atac interior actiu o imminent, coordinada amb l'equip interior.\n• Antiventilació: mantenir els espais tancats, sense aportar aire, fins que l'atac interior estigui preparat; útil en foc latent o no ventilat.\n• Ventilació per pressió positiva (VPP): ventiladors que bufen aire; només amb un punt de sortida del fum identificat i mai directament al focus.\n• Ventilació per pressió negativa (VPN): mitjans d'extracció dins del recinte, prop de l'obertura de sortida. ✔",
    "p": "27-28"
   },
   {
@@ -1458,7 +1458,7 @@
     "Torns curts de treball i descans entre rotacions"
    ],
    "a": 0,
-   "e": "Davant d'aquest risc es preveu la progressió en binomi amb contacte constant, l'ús de llanterna i el reconeixement tàctil amb eina (p. ex., destral). Les altres mesures corresponen a altres riscos.",
+   "e": "Cada risc de la intervenció té les seves mesures preventives:\n• Inhalació de gasos tòxics: ERA, manteniment dels equips, ventilació controlada.\n• Deflagracions o backdraft: refredament previ dels gasos, obertura controlada de portes, entrada segura amb pulsació de llança.\n• Col·lapse estructural: avaluació prèvia, mínima permanència sota zones debilitades, comunicació amb el CI i guaites.\n• Pèrdua, desorientació o caiguda: binomi amb contacte constant, llanterna i reconeixement tàctil amb eina (destral), senyalització de punts crítics. ✔\n• Instal·lacions elèctriques actives: tall des de l'escomesa, guants dielèctrics, avís al responsable de control de serveis.\n• Cops de calor: torns curts, hidratació, polseres tèrmiques i begudes isotòniques.",
    "p": "31"
   },
   {
@@ -1473,7 +1473,7 @@
     "La meitat de l'alçada de la façana"
    ],
    "a": 1,
-   "e": "En naus industrials la zona calenta és el doble de l'alçada de la façana; en habitatges o edificis convencionals, radi de 15 m al voltant de l'entrada i projecció a la façana.",
+   "e": "La zona calenta es delimita de manera diferent segons l'edifici:\n• Habitatges i edificis convencionals: radi de 15 m al voltant de l'entrada més la projecció de l'incendi a la façana.\n• Naus industrials: el doble de l'alçada de la façana. ✔",
    "p": "32"
   },
   {
@@ -1518,7 +1518,7 @@
     "Pulsació curta al sostre"
    ],
    "a": 0,
-   "e": "El raig tens s'utilitza per arribar a distància; el con d'atac, per extinció a curta distància i refredar gasos, i el con de protecció per fer pantalla.",
+   "e": "Patrons de polvorització (apartat 5.6):\n• Raig tens: per arribar a distància. ✔\n• Con d'atac: extinció a curta distància i refredament de gasos.\n• Con de protecció: pantalla entre l'incendi i el binomi.\nLa pulsació curta al sostre és una tècnica de control de gasos, no un patró.",
    "p": "35"
   },
   {
@@ -1641,7 +1641,7 @@
     "Baixa, mitja, mínima i alta"
    ],
    "a": 3,
-   "e": "El manual estableix aquest ordre: 1) baixa probabilitat, 2) mitja, 3) mínima (no compatible amb la vida; només si no hi ha altres opcions o hi ha indicis clars) i 4) alta. La trampa és pensar que primer van els espais amb més probabilitat de supervivència, o que la mínima va sempre l'última.",
+   "e": "Ordre de prioritat de les maniobres de recerca:\n• 1r: espais amb baixa probabilitat de supervivència.\n• 2n: mitja.\n• 3r: mínima (només si no hi ha altres opcions o hi ha indicis clars).\n• 4t: alta.\nParany: ni van primer els espais amb més supervivència, ni la mínima va sempre l'última.",
    "p": "22"
   },
   {
@@ -1657,7 +1657,7 @@
     "Quan cal un millor rendiment de refredament per a l'atac ofensiu"
    ],
    "a": 1,
-   "e": "Les línies de 25 mm són útils per a maniobres ràpides, amb alta mobilitat i cabal moderat, i es fan servir habitualment en primers atacs o en edificis amb poca càrrega de foc. Les de 45 mm són les que donen més cabal i millor rendiment de refredament i s'utilitzen en escenaris d'alta càrrega tèrmica o d'alt potencial.",
+   "e": "Cada diàmetre de línia té el seu ús:\n• Línies de 25 mm: uns 250 l/min; alta mobilitat i cabal moderat; per a primers atacs o edificis amb poca càrrega de foc. ✔\n• Línies de 45 mm: uns 400 l/min; més cabal i millor refredament; per a escenaris d'alta càrrega tèrmica o alt potencial.\nEls distractors atribueixen a la de 25 mm els usos de la de 45 mm (alta càrrega tèrmica, alt potencial, millor refredament).",
    "p": "16"
   },
   {
@@ -1673,7 +1673,7 @@
     "Avís immediat al responsable de control de serveis"
    ],
    "a": 2,
-   "e": "Per al risc elèctric el manual preveu el tall des de l'escomesa si és accessible, els guants dielèctrics prop d'instal·lacions actives i l'avís immediat al responsable de control de serveis. La senyalització i comunicació de punts crítics és una mesura del risc de pèrdua, desorientació o caiguda a diferent nivell.",
+   "e": "Cada risc de la intervenció té les seves mesures preventives:\n• Inhalació de gasos tòxics: ERA, manteniment dels equips, ventilació controlada.\n• Deflagracions o backdraft: refredament previ dels gasos, obertura controlada de portes, entrada segura amb pulsació de llança.\n• Col·lapse estructural: avaluació prèvia, mínima permanència sota zones debilitades, comunicació amb el CI i guaites.\n• Pèrdua, desorientació o caiguda: binomi amb contacte constant, llanterna i reconeixement tàctil amb eina (destral), senyalització de punts crítics.\n• Instal·lacions elèctriques actives: tall des de l'escomesa, guants dielèctrics, avís al responsable de control de serveis. ✔\n• Cops de calor: torns curts, hidratació, polseres tèrmiques i begudes isotòniques.\nLa senyalització i comunicació de punts crítics NO és del risc elèctric: és del risc de pèrdua, desorientació o caiguda.",
    "p": "31"
   },
   {
@@ -1689,7 +1689,7 @@
     "Avaluació de la porta, obertura parcial i pols d'aigua, entrada i tancament controlat, tancament i valoració"
    ],
    "a": 2,
-   "e": "Les fases són: a) avaluació de la porta, b) obertura parcial i pols d'aigua, c) tancament i valoració (si el comportament és agressiu es tanca, es refreda i s'espera) i d) entrada i tancament controlat. Els distractors canvien l'ordre de dues fases.",
+   "e": "La tècnica d'entrada segura té quatre fases, en aquest ordre:\n• a) Avaluació de la porta.\n• b) Obertura parcial i pols d'aigua.\n• c) Tancament i valoració (si és agressiu, es tanca, es refreda i s'espera).\n• d) Entrada i tancament controlat.\nEls distractors canvien l'ordre de dues fases.",
    "p": "35-36"
   },
   {
@@ -1705,7 +1705,7 @@
     "La porta d'entrada on es col·loca el ventilador ha de quedar ben tancada pel flux d'aire"
    ],
    "a": 1,
-   "e": "El manual diu que el ventilador s'ha de col·locar a la distància necessària del punt d'entrada d'aire perquè el flux penetri dins del sector i la porta quedi ben tancada pel flux. Les altres tres són consideracions literals de la VPP.",
+   "e": "Consideracions de la VPP:\n• No aplicar-la mai sense haver identificat el punt de sortida del fum: correcta.\n• No aplicar-la mai directament al focus: correcta.\n• La porta d'entrada ha de quedar ben tancada pel flux d'aire: correcta.\n• Ventilador tocant la porta: INCORRECTA, s'ha de posar a la distància necessària perquè el flux entri al sector i tanqui la porta. ✔",
    "p": "27"
   },
   {
@@ -1721,7 +1721,7 @@
     "Bona extracció amb gasos més lleugers que l'aire"
    ],
    "a": 3,
-   "e": "El manual atribueix a la VPN una bona extracció amb gasos més pesants que l'aire, no més lleugers. També hi destaca que no dispersa fums a locals no afectats, que és simple i ràpida, que té pocs riscos induïts i que es pot fer servir en soterranis.",
+   "e": "Avantatges de la VPN segons el manual:\n• No dispersa fums a locals no afectats.\n• És simple i ràpida si aprofitem instal·lacions ja muntades.\n• Ofereix pocs riscos induïts.\n• Bona extracció amb gasos més PESANTS que l'aire.\n• Es pot utilitzar en soterranis.\nPer tant, «gasos més lleugers que l'aire» és la incorrecta.",
    "p": "28"
   },
   {
@@ -1753,7 +1753,7 @@
     "Línies exteriors a façana per refredar zones no afectades"
    ],
    "a": 2,
-   "e": "Encara que es faci des de l'exterior i amb AEA, l'atac pel sostre en coberta col·lapsada és ofensiu, perquè actua directament sobre el focus. La defensa d'escales i la protecció de sectors adjacents són defensives, i les línies exteriors a façana són maniobres de control de propagació.",
+   "e": "Tipologia de maniobres d'extinció:\n• Ofensives: actuen directament sobre el focus. Ex.: atac interior amb línies d'aigua, atac transicional des de l'exterior, atac pel sostre amb AEA en coberta col·lapsada. ✔\n• Defensives: eviten la propagació del foc o del fum i protegeixen les dianes vulnerables. Ex.: defensa d'escales amb ventiladors, protecció de sectors adjacents amb línies a distància.\nParany: l'atac pel sostre es fa des de fora i amb AEA, però és ofensiu perquè actua sobre el focus. Les línies exteriors a façana són de control de propagació.",
    "p": "16, 20"
   },
   {
@@ -1769,7 +1769,7 @@
     "Com a maniobra transicional"
    ],
    "a": 1,
-   "e": "El manual diu que són maniobres defensives o ofensives segons l'objectiu (protegir o atacar), i que es fan servir quan no és segur entrar o per reforçar maniobres simultànies. La maniobra transicional és una altra cosa: un atac exterior a nivell de terra abans d'entrar.",
+   "e": "Els monitors i les autoescales amb canó es classifiquen segons l'objectiu:\n• Si protegeixen: maniobra defensiva.\n• Si ataquen: maniobra ofensiva.\nEs fan servir quan no és segur entrar o per reforçar altres maniobres. L'atac transicional és una altra cosa: un atac exterior a nivell de terra abans d'entrar.",
    "p": "20"
   },
   {
@@ -1785,7 +1785,7 @@
     "Substitueix l'atac interior en incendis molt desenvolupats"
    ],
    "a": 3,
-   "e": "El manual és explícit: la maniobra transicional no substitueix l'atac interior, sinó que el prepara i el fa més segur. La resta d'afirmacions són correctes.",
+   "e": "Sobre l'atac transicional:\n• Redueix la potència i augmenta la supervivència de les víctimes: correcta.\n• Es pot fer per finestres, portes obertes o façanes trencades: correcta.\n• És ofensiu però s'inicia des de l'exterior: correcta.\n• Substitueix l'atac interior: INCORRECTA, el prepara i el fa més segur, però no el substitueix. ✔",
    "p": "19"
   },
   {
@@ -1801,7 +1801,7 @@
     "Preparació del personal a l'exterior, comunicació al cap d'intervenció i al dispositiu, activació de l'equip SOS"
    ],
    "a": 1,
-   "e": "Primer es comunica la situació al cap d'intervenció i a tot el dispositiu (i s'aturen les maniobres que puguin posar en risc el rescat), després s'activa l'equip SOS i, finalment, es prepara el personal a l'exterior per al suport i l'atenció sanitària.",
+   "e": "El codi vermell segueix aquest ordre:\n• Pas 1: comunicar-ho al cap d'intervenció i a tot el dispositiu (i aturar les maniobres que posin en risc el rescat).\n• Pas 2: activar l'equip SOS.\n• Pas 3: preparar el personal a l'exterior per al suport i l'atenció sanitària.\nEls distractors tenen els mateixos passos en un altre ordre.",
    "p": "33-34"
   },
   {
@@ -1817,7 +1817,7 @@
     "En incendis en plantes altes, les maniobres d'extinció des del vehicle milloren perquè hi ha menys pèrdua de càrrega"
    ],
    "a": 0,
-   "e": "En plantes altes costa més arribar a l'incendi i les pèrdues de càrrega limiten les maniobres des del vehicle, però l'evacuació de les plantes inferiors pot ser més segura. En plantes baixes l'accés pot ser més senzill i el potencial d'afectació cap amunt és molt alt, i en soterranis cal buscar la ruta freda.",
+   "e": "La planta afectada condiciona la intervenció:\n• Plantes altes: costa més arribar-hi i les pèrdues de càrrega limiten les maniobres des del vehicle, però l'evacuació de les plantes inferiors pot ser més segura. ✔\n• Plantes baixes: l'accés pot ser més senzill, però hi ha més risc de propagació cap amunt.\n• Plantes soterrani: cal buscar la ruta freda.",
    "p": "10-11"
   },
   {
@@ -1833,7 +1833,7 @@
     "Iniciar una maniobra ofensiva, segura i progressiva"
    ],
    "a": 2,
-   "e": "Els objectius de l'entrada segura són detectar i controlar el coixí de gasos calents, reduir el risc d'ignició dels fums, evitar l'increment de potència per entrada d'aire incontrolada i iniciar una maniobra ofensiva, segura i progressiva. Evacuar el fum abans d'entrar no n'és un objectiu: la porta només s'obre uns centímetres i el binomi la tanca darrere seu.",
+   "e": "Objectius de la tècnica d'entrada segura:\n• Detectar i controlar el coixí de gasos calents.\n• Reduir el risc d'ignició dels fums.\n• Evitar l'increment de potència per entrada d'aire incontrolada.\n• Iniciar una maniobra ofensiva, segura i progressiva.\nEvacuar el fum abans d'entrar NO n'és un objectiu: la porta només s'obre uns centímetres i el binomi la tanca darrere seu.",
    "p": "35-36"
   },
   {
@@ -1849,7 +1849,7 @@
     "Vapor d'aigua procedent de la fase de control o extinció"
    ],
    "a": 0,
-   "e": "El manual diu que observar la columna de fum permet valorar la ventilació: l'aparició de fum que deixa de ser fosc o surt més suau pot indicar que la ventilació està funcionant. Les altres opcions són interpretacions d'altres tipus de fum (lleuger i transparent, gris fosc, i gris clar o blanc dens i fred).",
+   "e": "Fum que deixa de ser fosc o surt més suau durant la intervenció: la ventilació funciona. Les altres opcions són lectures d'altres fums:\n• Fum que s'aclareix o surt més suau: la ventilació, forçada o natural, funciona. ✔\n• Fum lleuger i transparent: foc incipient o allunyat, o restes d'un incendi.\n• Fum gris fosc: materials orgànics amb ventilació parcial.\n• Fum gris clar o blanc, dens i fred: vapor d'aigua de la fase de control.",
    "p": "13"
   },
   {
@@ -1865,7 +1865,7 @@
     "Per poder treballar en les dues façanes pròximes a l'incendi"
    ],
    "a": 3,
-   "e": "El manual indica que les AEA s'han d'emplaçar, si es pot, de manera que puguin treballar en les dues façanes pròximes a l'incendi. Els 15 m i el doble de l'alçada són els criteris de delimitació de la zona calenta, no d'emplaçament de l'AEA.",
+   "e": "Les AEA s'han d'emplaçar, si es pot, per treballar en les dues façanes pròximes a l'incendi.\n• Treballar en les dues façanes pròximes: criteri d'emplaçament de l'AEA. ✔\n• 15 m de l'entrada: criteri de la zona calenta en habitatges.\n• Doble de l'alçada: criteri de la zona calenta en naus.",
    "p": "32"
   },
   {
@@ -1882,7 +1882,7 @@
     "Propagació per flames (radiació i contacte directe) i per fums calents (convecció)."
    ],
    "a": 0,
-   "e": "Apartat 3.4 (Mecanismes de propagació dels incendis en estructures):\n· 3.4.1 Propagació per flames (radiació i contacte directe): per façana, buits tècnics i falsos sostres\n· 3.4.2 Propagació per fums calents (convecció): escales obertes, patis i celoberts, acumulació\n· 3.4.3 Propagació per degoteig (conducció vertical descendent): plàstics fosos, forats estructurals\nLa projecció de brases i els focus secundaris són propis dels incendis forestals, no d'aquest apartat; els fums calents es propaguen per convecció i el degoteig és la conducció vertical descendent (l'opció que els intercanvia és incorrecta); i la llista de dos s'ha deixat el degoteig.",
+   "e": "Segons l'apartat 3.4, hi ha tres mecanismes de propagació:\n• Per flames (radiació i contacte directe): per façana, buits tècnics i falsos sostres.\n• Per fums calents (convecció): escales obertes, patis i celoberts, acumulació.\n• Per degoteig (conducció vertical descendent): plàstics fosos, forats estructurals.\nQuè falla als distractors:\n• Projecció de brases: és pròpia dels incendis forestals.\n• Un distractor intercanvia convecció i conducció entre fums i degoteig.\n• La llista de dos s'ha deixat el degoteig.",
    "p": "13-14"
   },
   {
@@ -1899,7 +1899,7 @@
     "Assegurar la localització i extracció de víctimes; evitar la pèrdua d'orientació del personal; recórrer i revisar l'espai de forma sistemàtica i eficient; detectar condicions perilloses com deflagracions potencials o caigudes a diferents nivells."
    ],
    "a": 3,
-   "e": "Apartat 4.3.3 (Objectius principals) de les maniobres de recerca:\n· Assegurar la localització i extracció de víctimes\n· Evitar la pèrdua d'orientació del personal\n· Recórrer i revisar l'espai de forma sistemàtica i eficient\n· Detectar condicions perilloses com deflagracions potencials o caigudes a diferents nivells\nExtingir el motor abans de qualsevol recerca no és un objectiu de la maniobra (només es prioritza el motor quan no hi ha coneixement de víctimes, apartat 4.3.8); ventilar totes les estances no hi figura i la ventilació s'ha de fer de manera controlada; i la llista de tres s'ha deixat recórrer i revisar l'espai de forma sistemàtica.",
+   "e": "Segons l'apartat 4.3.3, les maniobres de recerca tenen quatre objectius:\n• Assegurar la localització i l'extracció de víctimes.\n• Evitar la pèrdua d'orientació del personal.\n• Recórrer i revisar l'espai de forma sistemàtica i eficient.\n• Detectar condicions perilloses (deflagracions potencials, caigudes).\nExtingir el motor abans de cap recerca NO és un objectiu: el motor només es prioritza quan no hi ha coneixement de víctimes.",
    "p": "23"
   },
   {
@@ -1916,7 +1916,7 @@
     "Corresponsabilitat entre membres; control i seguretat; rotació lliure de parella segons la tasca; aplicació immediata de maniobres de rescat si un dels membres pateix una emergència."
    ],
    "a": 1,
-   "e": "Apartat 5.5 (Equip de treball en binomi). El sistema garanteix:\n· Corresponsabilitat entre membres: cada bomber vetlla pel seu binomi\n· Control i seguretat: detecció de situacions de risc o emergència\n· Comunicació senzilla i directa, sense dispersió de responsabilitats\n· Aplicació immediata de maniobres de rescat si un dels membres pateix una emergència\nEl manual prohibeix expressament formar equips de tres i canviar el binomi sense autorització, de manera que la possibilitat de formar equips de tres i la rotació lliure de parella hi són contràries; i la llista de tres s'ha deixat el control i la seguretat.",
+   "e": "Segons l'apartat 5.5, el treball en binomi garanteix:\n• Corresponsabilitat entre membres.\n• Control i seguretat.\n• Comunicació senzilla i directa.\n• Aplicació immediata de maniobres de rescat si un membre té una emergència.\nQuè falla als distractors:\n• Equips de tres o rotació lliure de parella: el manual ho prohibeix sense autorització.\n• La llista de tres s'ha deixat el control i la seguretat.",
    "p": "34"
   },
   {
@@ -1933,7 +1933,7 @@
     "Raig tens, con d'atac i con de protecció."
    ],
    "a": 3,
-   "e": "Apartat 5.6 (Tècnica d'avanç i seguretat interior). El patró de polvorització s'adapta a la situació:\n· Raig tens: per arribar a distància\n· Con d'atac: extinció a curta distància i refredament de gasos\n· Con de protecció: pantalla entre l'incendi i el binomi\nEl pintat de parets és una tècnica de refredament de superfícies i el moviment en «O» és un moviment de llança per al control de gasos (apartat 4.1.5), no patrons de polvorització; i la cortina d'aigua no figura entre els patrons del manual.",
+   "e": "Segons l'apartat 5.6, el patró de polvorització s'adapta a la situació i n'hi ha tres:\n• Raig tens: per arribar a distància.\n• Con d'atac: extinció a curta distància i refredament de gasos.\n• Con de protecció: pantalla entre l'incendi i el binomi.\nQuè falla als distractors:\n• Pintat de parets: és refredament de superfícies, no un patró.\n• Moviment en «O»: és un moviment de llança per controlar gasos.\n• Cortina d'aigua: no figura entre els patrons del manual.",
    "p": "35"
   },
   {
@@ -1950,7 +1950,7 @@
     "Autocontrol i revisió mútua; punt de control d'accés; control d'accés i control d'equips ERA; delimitació de la zona calenta."
    ],
    "a": 1,
-   "e": "Apartat 5.3 (Control d'accessos i control ERA). Cal aplicar els protocols següents:\n· Autocontrol i revisió mútua de l'EPI i l'ERA (especialment el nivell d'aire)\n· Punt de control d'accés: un responsable controla l'entrada i sortida de la zona calenta\n· Control d'accés i control d'equips ERA: registre de l'hora d'entrada, el binomi, la zona i la tasca\nL'activació de l'equip SOS forma part del procediment d'emergència (codi vermell, apartat 5.4); la delimitació de la zona calenta pertany a l'establiment del zonatge (apartat 5.2); i la llista de dos s'ha deixat el punt de control d'accés.",
+   "e": "Segons l'apartat 5.3, el control d'accessos i control ERA té tres protocols:\n• Autocontrol i revisió mútua de l'EPI i l'ERA (especialment el nivell d'aire).\n• Punt de control d'accés a la zona calenta.\n• Control d'accés i control d'equips ERA (hora, binomi, zona i tasca).\nQuè falla als distractors:\n• Activació de l'equip SOS: és del codi vermell.\n• Delimitació de la zona calenta: és de l'estructura de la intervenció, no d'aquest control.",
    "p": "33"
   }
  ]

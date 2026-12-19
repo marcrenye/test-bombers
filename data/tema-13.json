@@ -36,7 +36,7 @@
     "Prolongar la instal·lació amb un tram de mànega de 25 m."
    ],
    "a": 1,
-   "e": "Les pèrdues de càrrega són inversament proporcionals a la 5a potència del diàmetre: passar de 25 a 45 mm les redueix molt més que posar una segona línia de 25 en paral·lel. Allargar o escanyar augmenta les pèrdues.",
+   "e": "Les pèrdues de càrrega són inversament proporcionals a la 5a potència del diàmetre, així que augmentar-lo és la mesura més eficaç:\n• Substituir la Ø25 per una Ø45: les pèrdues baixen moltíssim (efecte D⁵). ✔\n• Afegir una segona Ø25 en paral·lel: redueix les pèrdues, però molt menys que passar a Ø45.\n• Tancar parcialment el maneral: és un escanyament que afegeix pèrdues.\n• Allargar la instal·lació 25 m: les pèrdues són proporcionals a la longitud, augmenten.",
    "p": "21 i 24"
   },
   {
@@ -54,7 +54,7 @@
     "En reduir la secció de la canonada disminueix la velocitat del fluid, augmentant la pressió dinàmica i reduint l’estàtica, cosa que permet la sortida de fluid a l’exterior del sistema."
    ],
    "a": 2,
-   "e": "A l'estretament augmenta la velocitat (continuïtat); el que es guanya en pressió dinàmica es perd en pressió estàtica, que pot quedar per sota de l'atmosfèrica i provocar succió (premescladors).",
+   "e": "Efecte Venturi: a l'estretament la velocitat augmenta (continuïtat) i el que es guanya en pressió dinàmica es perd en pressió estàtica:\n• Velocitat ↑, dinàmica ↑, estàtica ↓ i succió de fluid extern: és l'efecte Venturi. ✔\n• Estàtica ↑ i dinàmica ↓: inverteix les dues pressions.\n• Estàtica ↑ i dinàmica ↑: impossible, la pressió total es manté.\n• Velocitat ↓ en reduir la secció: contradiu la continuïtat.\nAplicació: els premescladors aspiren l'escumogen gràcies a aquesta depressió.",
    "p": "24-25"
   },
   {
@@ -72,7 +72,7 @@
     "90 m.c.a."
    ],
    "a": 3,
-   "e": "1 psi ≈ 6895 Pa (87 psi ≈ 6 bar), 750 kPa = 7,5 bar i 1 m.c.a. ≈ 9,8 kPa, de manera que 90 m.c.a. ≈ 8,8 bar (pràcticament 9 bar, amb 1 bar = 10 m.c.a.).",
+   "e": "Cal passar-ho tot a bar (1 bar = 100 kPa = 10 m.c.a.):\n• 6 bar: 6 bar.\n• 87 psi: ≈ 6 bar (1 psi ≈ 6895 Pa).\n• 750 kPa: 7,5 bar.\n• 90 m.c.a.: ≈ 8,8 bar (pràcticament 9 bar), la més elevada. ✔",
    "p": "8"
   },
   {
@@ -108,7 +108,7 @@
     "La pressió a la qual circula."
    ],
    "a": 3,
-   "e": "Les pèrdues depenen de la longitud, del cabal (velocitat al quadrat), del diàmetre i del coeficient de fricció, que depèn de la rugositat i la viscositat. La pressió no hi intervé (en mànega rígida).",
+   "e": "Segons Darcy-Weisbach, les pèrdues de càrrega depenen de:\n• La viscositat: influeix a través del coeficient de fricció (amb la rugositat).\n• El diàmetre: pèrdues inversament proporcionals a D⁵.\n• El cabal: pèrdues proporcionals al quadrat del cabal (velocitat).\n• La pressió de circulació: no hi intervé en una mànega rígida. ✔",
    "p": "20-21"
   },
   {
@@ -162,7 +162,7 @@
     "v =1,0 m3/s i Q=0,25m/s."
    ],
    "a": 0,
-   "e": "Q = S·v = 0,5·0,5 = 0,25 m³/s, constant (continuïtat); a la sortida v = 0,25/1,0 = 0,25 m/s. Les opcions c i d tenen les unitats canviades.",
+   "e": "Equació de continuïtat: el cabal és constant, Q = S·v.\n• Pas 1: Q = 0,5 m² · 0,5 m/s = 0,25 m³/s (a l'entrada i a la sortida).\n• Pas 2: v sortida = 0,25 / 1,0 = 0,25 m/s.\nParany: dues opcions tenen les unitats canviades (velocitat en m³/s i cabal en m/s).",
    "p": "13-14"
   },
   {
@@ -180,7 +180,7 @@
     "0,06 Mpa."
    ],
    "a": 3,
-   "e": "La columna és de 6 m: P = ρ·g·h = 1000·10·6 = 60.000 Pa = 0,06 MPa (0,6 bar o 6 m.c.a.).",
+   "e": "Pressió hidrostàtica: P = ρ·g·h, i només compta l'alçada de líquid (60 % de 10 m = 6 m).\n• P = 1000 · 10 · 6 = 60.000 Pa = 0,06 MPa. ✔\n• Equival a 0,6 bar o 6 m.c.a., no a 0,60 m.c.a.\n• 1 kp/cm² ≈ 1 bar, que correspondria a 10 m de columna.\n• 0,06 N és una força, no una pressió.",
    "p": "10"
   },
   {
@@ -234,7 +234,7 @@
     "El cabal d'entrada i sortida es mantindrà."
    ],
    "a": 2,
-   "e": "A l'estretament la pressió estàtica DISMINUEIX, perquè es transforma en pressió dinàmica en augmentar la velocitat; el cabal es manté.",
+   "e": "A l'estretament (efecte Venturi) el cabal es manté i la velocitat augmenta:\n• La velocitat augmenta: correcte.\n• La pressió dinàmica augmenta: correcte, perquè depèn de la velocitat.\n• La pressió estàtica augmenta: és FALS, disminueix perquè es transforma en dinàmica. ✔\n• El cabal es manté: correcte, per l'equació de continuïtat.",
    "p": "24-25"
   },
   {
@@ -252,7 +252,7 @@
     "La gravetat, l'alçada de la columna d'aigua i la rugositat de les parets del dipòsit."
    ],
    "a": 1,
-   "e": "La velocitat de sortida (v = √2gh) no depèn de la mida del forat, només de l'alçada de la columna de líquid (i de g).",
+   "e": "Teorema de Torricelli: v = √(2·g·h).\n• Gravetat i alçada de la columna: són les úniques variables. ✔\n• Diàmetre de l'obertura: no hi intervé, la velocitat no depèn de la mida del forat.\n• Rugositat de les parets: tampoc; la fórmula suposa pèrdues negligibles.",
    "p": "26"
   },
   {
@@ -270,7 +270,7 @@
     "1 m/s"
    ],
    "a": 2,
-   "e": "Per continuïtat S1·v1 = S2·v2: si la secció es redueix a la meitat la velocitat es duplica, 4 m/s (atenció a les unitats de les opcions a i b).",
+   "e": "Equació de continuïtat: S1·v1 = S2·v2.\n• Pas 1: la secció passa de 200 dm² a 100 dm², es redueix a la meitat.\n• Pas 2: la velocitat es duplica: 2 · 2 = 4 m/s.\nParany: dues opcions donen el valor en m³/s, que és unitat de cabal, no de velocitat.",
    "p": "14"
   },
   {
@@ -288,7 +288,7 @@
     "Estableix que la suma de les pressions dinàmica i estàtica serà zero."
    ],
    "a": 3,
-   "e": "La continuïtat diu que el cabal és constant (Q = S1·v1 = S2·v2) en una conducció sense derivacions; no diu res que la suma de pressions sigui zero (això seria una deformació de Bernoulli).",
+   "e": "L'equació de continuïtat diu que el cabal és constant (Q = S1·v1 = S2·v2):\n• Cal una conducció estanca (sense fuites ni derivacions): correcte.\n• Si disminueix la secció, augmenta la velocitat: correcte.\n• El cabal es manté constant a tota la instal·lació: correcte.\n• La suma de les pressions dinàmica i estàtica és zero: FALS, no ho diu la continuïtat; és una deformació de Bernoulli (la suma de pressions és constant, no zero). ✔",
    "p": "14"
   },
   {
@@ -306,7 +306,7 @@
     "Depèn de l’alçada i de la densitat del líquid."
    ],
    "a": 0,
-   "e": "La pressió dinàmica és ½·ρ·v²: depèn de la densitat i de la velocitat. La que depèn de l'alçada i la densitat és la pressió de columna (ρgh).",
+   "e": "Cada tipus de pressió depèn de magnituds diferents:\n• Pressió dinàmica (½·ρ·v²): depèn de la densitat i de la velocitat. ✔\n• Pressió estàtica o de columna (ρ·g·h): depèn de l'alçada i de la densitat.\n• La quantitat de líquid no intervé en cap de les dues.",
    "p": "15"
   },
   {
@@ -324,7 +324,7 @@
     "Augmenten amb el cabal."
    ],
    "a": 0,
-   "e": "Les pèrdues augmenten amb la longitud i amb el quadrat del cabal i disminueixen amb el diàmetre; la pressió no figura entre els factors.",
+   "e": "Les pèrdues de càrrega lineals (Darcy-Weisbach) depenen de la longitud, del cabal i del diàmetre:\n• Augmenten amb la pressió: FALS, la pressió no figura entre els factors. ✔\n• Directament proporcionals a la longitud: correcte.\n• Inversament proporcionals al diàmetre (a D⁵): correcte.\n• Augmenten amb el cabal (amb el quadrat): correcte.",
    "p": "20-21"
   },
   {
@@ -360,7 +360,7 @@
     "Depèn de l’alçada i de la densitat del líquid."
    ],
    "a": 3,
-   "e": "En un líquid en repòs P = ρ·g·h: depèn només de l'alçada de la columna i de la densitat, no de la quantitat de líquid.",
+   "e": "Cada tipus de pressió depèn de magnituds diferents:\n• Pressió estàtica (ρ·g·h): depèn de l'alçada de la columna i de la densitat. ✔\n• Pressió dinàmica (½·ρ·v²): depèn de la densitat i de la velocitat.\n• La quantitat de líquid no hi intervé (llei de Stevin).",
    "p": "10"
   },
   {
@@ -378,7 +378,7 @@
     "És inversament proporcional a la pressió atmosfèrica."
    ],
    "a": 1,
-   "e": "Pel buit imperfecte, la pressió de vapor, l'energia cinètica i les pèrdues de càrrega, a la pràctica no s'aspira més de 7-8 m, per sota del màxim teòric (~10 m).",
+   "e": "La pressió atmosfèrica permet, en teoria, aspirar uns 10 m (1 atm ≈ 10,33 m.c.a.), però a la pràctica s'aspira menys:\n• Inferior a la teòrica: correcte, no més de 7-8 m. ✔\n• Superior a la teòrica: impossible.\n• 10,33 m: és el màxim teòric, no l'efectiu.\n• Inversament proporcional a la pressió atmosfèrica: al revés, com més pressió atmosfèrica, més es pot aspirar.\nLimitacions: buit imperfecte (pressió de vapor), energia cinètica i pèrdues de càrrega.",
    "p": "26-27"
   },
   {
@@ -396,7 +396,7 @@
     "Serà independent de la llargada de la instal·lació"
    ],
    "a": 2,
-   "e": "Són inversament proporcionals a la 5a potència del diàmetre i directament proporcionals a la longitud.",
+   "e": "Les pèrdues de càrrega són directament proporcionals a la longitud i inversament proporcionals a la 5a potència del diàmetre:\n• Més petites com més gran sigui el diàmetre: correcte. ✔\n• Més grans com més gran sigui el diàmetre: és a l'inrevés.\n• Més petites com més llarga sigui la instal·lació: és a l'inrevés, augmenten amb la longitud.\n• Independents de la llargada: fals, la longitud hi influeix directament.",
    "p": "21"
   },
   {
@@ -486,7 +486,7 @@
     "La mínima pressió absoluta assolible és de -1 bar"
    ],
    "a": 0,
-   "e": "Pascal: la pressió en un líquid tancat i en repòs es transmet amb la mateixa intensitat a tots els punts i a les parets del recipient. «La pressió augmenta en baixar la cota» descriu Stevin, i la de -1 bar és falsa (la pressió absoluta mínima és 0).",
+   "e": "Cada enunciat correspon a un concepte diferent del manual:\n• La pressió aplicada a un líquid tancat es transmet per igual a tots els punts: principi de Pascal. ✔\n• Augmentar la velocitat fa pujar l'estàtica i la dinàmica: fals; segons Bernoulli, si puja la dinàmica baixa l'estàtica.\n• La pressió augmenta en baixar la cota: és la llei de Stevin (hidrostàtica).\n• La pressió absoluta mínima és -1 bar: fals; la mínima absoluta és 0 (buit), i -1 bar seria en pressió relativa.",
    "p": "11"
   },
   {
@@ -522,7 +522,7 @@
     "La pressió estàtica disminueix i la dinàmica augmenta"
    ],
    "a": 1,
-   "e": "En tancar l'aixeta la velocitat s'anul·la: desapareix la pressió dinàmica i el nivell dels piezòmetres (pressió estàtica) torna a pujar.",
+   "e": "En tancar l'aixeta la velocitat s'anul·la i la pressió total es manté (Bernoulli):\n• L'estàtica augmenta i la dinàmica disminueix: correcte, la dinàmica desapareix i l'estàtica (nivell dels piezòmetres) torna a pujar. ✔\n• Sense variació: fals, el canvi de velocitat canvia el repartiment de pressions.\n• Estàtica i dinàmica s'igualen: no; la dinàmica passa a ser zero.\n• Estàtica disminueix i dinàmica augmenta: és el que passa en obrir, no en tancar.",
    "p": "14-16"
   },
   {
@@ -540,7 +540,7 @@
     "Els efectes que provoca una força no depenen només de la seva intensitat sinó també de com es reparteix en el cos on l’apliquem"
    ],
    "a": 0,
-   "e": "La llei de Stevin: la diferència de pressió entre dos punts d'un líquid en repòs és proporcional a la diferència d'alçada i a la densitat.",
+   "e": "La llei fonamental de la hidrostàtica és la llei de Stevin:\n• La diferència de pressió entre dos punts depèn només de la diferència de profunditat i de la densitat: llei de Stevin. ✔\n• «La pressió atmosfèrica ens permet aspirar»: és el fonament de l'aspiració, no la llei de Stevin.\n• «L'efecte d'una força depèn de com es reparteix»: és la definició de pressió (P = F/S).\n• «Totes formen part de la llei»: fals, per les dues anteriors.",
    "p": "10"
   },
   {
@@ -558,7 +558,7 @@
     "És la quantitat d’aigua que passa per la secció d’un conducte en la unitat de temps"
    ],
    "a": 0,
-   "e": "Totes són certes: Q = V/t = S·v, i es pot expressar en m³/s, l/min, m³/h o qualsevol volum/temps.",
+   "e": "Totes les afirmacions sobre el cabal són certes:\n• Relació amb la velocitat i la secció: Q = S·v. ✔\n• Unitats l/min, m³/min i m³/h: qualsevol volum per temps és vàlid (al SI, m³/s). ✔\n• Quantitat d'aigua que passa per una secció per unitat de temps: és la definició (Q = V/t). ✔",
    "p": "13"
   },
   {
@@ -576,7 +576,7 @@
     "Un augment de la velocitat de l’aigua que passa pel conducte"
    ],
    "a": 3,
-   "e": "L'efecte Venturi es basa en l'augment de velocitat a l'estretament, que fa pujar la pressió dinàmica i baixar l'estàtica (just al revés del que diuen b i c).",
+   "e": "L'efecte Venturi es basa en l'augment de velocitat a l'estretament:\n• Augment de la velocitat: és la condició necessària. ✔\n• Augment de la pressió estàtica: és a l'inrevés, l'estàtica disminueix.\n• Disminució de la pressió dinàmica: és a l'inrevés, la dinàmica augmenta.\n• «Totes són necessàries»: fals, per les dues anteriors.",
    "p": "24"
   },
   {
@@ -648,7 +648,7 @@
     "Per a tots els fluids (líquids i gasos)"
    ],
    "a": 2,
-   "e": "La hidràulica és l'aplicació de la mecànica de fluids als líquids (la mecànica de fluids inclou també els gasos).",
+   "e": "La hidràulica és l'aplicació de la mecànica de fluids als líquids:\n• Per a tots els líquids: correcte. ✔\n• Per a tots els fluids (líquids i gasos): això és la mecànica de fluids, més àmplia.\n• Per a tots els gasos: els gasos no són l'objecte de la hidràulica.\n• Per a determinats líquids: no, les lleis són generals per a tots.",
    "p": "5"
   },
   {
@@ -702,7 +702,7 @@
     "1 kg/cm2 = 100.000 pascals"
    ],
    "a": 3,
-   "e": "Segons la taula d'unitats, 1 kg/cm² ≈ 100.000 Pa (≈ 1 bar). 1 atm = 101.325 Pa i 10 m.c.a. ≈ 1 bar = 100.000 Pa.",
+   "e": "Segons la taula d'unitats, a efectes pràctics 1 bar = 1 kg/cm² = 1 atm = 100.000 Pa:\n• 1 kg/cm² = 100.000 Pa: correcte (exactament 0,98 bar). ✔\n• 10 atm = 10.000 Pa: fals, serien uns 1.000.000 Pa.\n• 1 atm = 100 Pa: fals, 1 atm = 101.325 Pa.\n• 10 m.c.a. = 1.000 Pa: fals, 10 m.c.a. ≈ 1 bar = 100.000 Pa.",
    "p": "8"
   },
   {
@@ -720,7 +720,7 @@
     "Al teorema fonamental de la hidrostàtica"
    ],
    "a": 1,
-   "e": "És l'enunciat del principi de Pascal; Arquímedes tracta l'empenta i el teorema fonamental (Stevin) la variació de pressió amb la profunditat.",
+   "e": "Cada principi tracta un fenomen diferent:\n• Pascal: la pressió exercida en un punt d'un líquid es transmet íntegrament i en totes les direccions. ✔\n• Arquímedes: l'empenta que rep un cos submergit.\n• Teorema fonamental de la hidrostàtica (Stevin): la variació de la pressió amb la profunditat.\n• Coulomb: no és un principi de la hidràulica del manual.",
    "p": "11"
   },
   {
@@ -774,7 +774,7 @@
     "1 bar = 15 metres de columna d’aigua"
    ],
    "a": 2,
-   "e": "A efectes pràctics 1 bar = 1 kg/cm² = 1 atm = 100.000 Pa = 100 kPa, i 1 bar = 10 m.c.a.",
+   "e": "A efectes pràctics, 1 bar = 1 kg/cm² = 1 atm = 100 kPa = 10 m.c.a.:\n• 100 kPa = 1 kg/cm²: correcte. ✔\n• 1 bar = 1,5 atm: fals, 1 bar ≈ 1 atm.\n• 1 bar = 15 m.c.a.: fals, 1 bar = 10 m.c.a.\n• «Totes correctes»: fals, per les dues anteriors.",
    "p": "8"
   },
   {
@@ -810,7 +810,7 @@
     "No es deforma"
    ],
    "a": 1,
-   "e": "Els fluids s'adapten al recipient i, a diferència dels gasos, els líquids es consideren incompressibles.",
+   "e": "Els fluids s'adapten al recipient; dins dels fluids, els líquids es consideren incompressibles (els gasos no):\n• S'adapta al recipient i no es pot comprimir: és un líquid. ✔\n• Només «s'adapta al recipient»: també ho fa un gas.\n• Només «no es pot comprimir»: també ho compleix un sòlid.\n• «No es deforma»: és propi dels sòlids.",
    "p": "5"
   },
   {
@@ -828,7 +828,7 @@
     "En un líquid en equilibri la pressió es transmet a tots els punts"
    ],
    "a": 2,
-   "e": "La pressió atmosfèrica disminueix amb l'altitud perquè queda menys aire per damunt (uns 0,129 m.c.a. cada 100 m).",
+   "e": "La pressió augmenta amb la profunditat en un líquid, però disminueix amb l'altitud a l'atmosfera:\n• La pressió depèn de la densitat del líquid: correcte (P = ρ·g·h).\n• La pressió creix en enfonsar-nos al mar: correcte.\n• La pressió creix en elevar-nos a l'atmosfera: FALS, disminueix perquè queda menys aire per damunt (uns 0,129 m.c.a. cada 100 m). ✔\n• En un líquid en equilibri la pressió es transmet a tots els punts: correcte (Pascal).",
    "p": "9"
   },
   {
@@ -864,7 +864,7 @@
     "0’1 kg/cm2"
    ],
    "a": 2,
-   "e": "Regla pràctica de bombers: 1 bar = 10 metres de columna d'aigua (i ≈ 1 atm ≈ 1 kg/cm²).",
+   "e": "Regla pràctica de bombers: 1 bar ≈ 10 m.c.a. ≈ 1 atm ≈ 1 kg/cm².\n• 10 m.c.a.: correcte. ✔\n• 1 m.c.a.: és deu vegades menys (0,1 bar).\n• 0,1 atm i 0,1 kg/cm²: també són deu vegades menys que 1 bar.",
    "p": "8"
   },
   {
@@ -996,7 +996,7 @@
     "0,065 Pa·s"
    ],
    "a": 0,
-   "e": "L'aigua té una viscositat molt baixa, 0,001 Pa·s; un oli vegetal entre 0,065 i 0,1 i la mel pot superar els 5 Pa·s.",
+   "e": "Segons el manual, la viscositat dinàmica de cada líquid és:\n• Aigua: 0,001 Pa·s (molt baixa). ✔\n• Oli vegetal: entre 0,065 i 0,1 Pa·s.\n• Mel: pot arribar a més de 5 Pa·s.",
    "p": "6"
   },
   {
@@ -1101,7 +1101,7 @@
     "9.806 Pa = 1 m.c.a."
    ],
    "a": 1,
-   "e": "1 atm = 101.325 Pa = 1,013 bar; 0,98 bar correspon a 1 kg/cm², i 133,3 Pa a 1 mmHg.",
+   "e": "Segons la taula d'unitats del manual:\n• 1 atm = 101.325 Pa = 1,013 bar. ✔\n• 1 kg/cm² = 100.000 Pa = 0,98 bar.\n• 1 mmHg = 133,3 Pa.\n• 1 m.c.a. ≈ 9,8 kPa.",
    "p": "8"
   },
   {
@@ -1146,7 +1146,7 @@
     "1 atm = 760 mmHg = 0,98 kg/cm²"
    ],
    "a": 2,
-   "e": "El manual indica 1 atm = 760 mmHg = 1,033 kg/cm²; 1013 és el valor en hPa (mbar), no en mmHg.",
+   "e": "El manual expressa la pressió atmosfèrica com 1 atm = 760 mmHg = 1,033 kg/cm².\n• 760 mmHg i 1,033 kg/cm²: correcte. ✔\n• 1013 mmHg: 1013 és el valor en hPa (mbar), no en mmHg.\n• 0,98 kg/cm²: és a l'inrevés, 1 kg/cm² = 0,98 bar.\n• 700 mmHg: no és la xifra del manual.",
    "p": "8"
   },
   {
@@ -1176,7 +1176,7 @@
     "És la suma de la pressió absoluta i l'atmosfèrica, i per tant sempre és positiva."
    ],
    "a": 1,
-   "e": "La relativa es mesura a partir de l'atmosfèrica i pot ser negativa; l'absoluta es mesura des del buit, inclou l'atmosfèrica i sempre és positiva (P abs = P rel + P atm).",
+   "e": "La diferència és el punt de referència: P absoluta = P relativa + P atmosfèrica.\n• Pressió relativa: es mesura a partir de l'atmosfèrica i pot ser negativa si es fa el buit. ✔\n• Pressió absoluta: es mesura des del buit absolut, inclou l'atmosfèrica i sempre és positiva.\nEls distractors atribueixen a la relativa les característiques de l'absoluta.",
    "p": "9"
   },
   {
@@ -1206,7 +1206,7 @@
     "El cabalímetre."
    ],
    "a": 1,
-   "e": "A l'aspiració hi ha un manovacuòmetre, que mesura pressió i depressió; el vacuòmetre només mesura el buit.",
+   "e": "Cada instrument mesura una cosa diferent:\n• Manovacuòmetre: mesura tant pressió com depressió; és el que hi ha a l'aspiració de la bomba. ✔\n• Vacuòmetre: només mesura el buit o depressió.\n• Transductor de pressió: és un aparell digital per mesurar pressions.\n• Cabalímetre: mesura cabal, no pressió.",
    "p": "10"
   },
   {
@@ -1296,7 +1296,7 @@
     "És el que provoca la cavitació a l'entrada de la bomba."
    ],
    "a": 1,
-   "e": "El laminar és ordenat, a velocitat baixa i poc freqüent; el turbulent és el més habitual en intervenció i té més pèrdues.",
+   "e": "Segons el manual hi ha dos règims de circulació:\n• Flux laminar: partícules en capes paral·leles, velocitat baixa, sense remolins; poc freqüent en sistemes de bombers. ✔\n• Flux turbulent: velocitat elevada, remolins i moviment desordenat; és el més habitual en intervenció i dissipa més energia.\nLa cavitació no depèn del règim: es produeix per pressions molt baixes a l'entrada de la bomba.",
    "p": "12"
   },
   {
@@ -1311,7 +1311,7 @@
     "450,0 l/min"
    ],
    "a": 1,
-   "e": "A 2,5 m/s: Ø25 → 73,6 l/min, Ø45 → 238,6 l/min i Ø70 → 577,3 l/min.",
+   "e": "Exemple del manual amb l'aigua a 2,5 m/s (Q = S·v):\n• Ø25 mm: 73,6 l/min.\n• Ø45 mm: 238,6 l/min. ✔\n• Ø70 mm: 577,3 l/min.",
    "p": "13"
   },
   {
@@ -1326,7 +1326,7 @@
     "Més de 20 m/s."
    ],
    "a": 2,
-   "e": "A les Ø25 l'aigua circula més ràpid (fins a 6 m/s o més) per compensar la poca secció; a les Ø70, al voltant de 4 m/s.",
+   "e": "A la pràctica, la velocitat de l'aigua depèn del diàmetre de la mànega:\n• Ø25 mm: fins a 6 m/s o més, per compensar la poca secció. ✔\n• Ø70 mm: al voltant de 4 m/s.\n• En general, amb els cabals de treball la velocitat queda per sota de 10 m/s.\n• 2,5 m/s és la velocitat de l'exercici teòric de càlcul de cabals, no la real.",
    "p": "13"
   },
   {
@@ -1341,7 +1341,7 @@
     "En la transmissió de la pressió en un líquid tancat."
    ],
    "a": 1,
-   "e": "La continuïtat es basa en la conservació de la massa; Bernoulli, en la conservació de l'energia.",
+   "e": "Cada equació es basa en un principi de conservació diferent:\n• Equació de continuïtat: conservació de la massa. ✔\n• Equació de Bernoulli: conservació de l'energia.\n• Transmissió de la pressió en un líquid tancat: és el principi de Pascal.",
    "p": "14"
   },
   {
@@ -1476,7 +1476,7 @@
     "La pressió de vapor del líquid."
    ],
    "a": 1,
-   "e": "Les lineals es deuen al frec amb les parets i es calculen amb Darcy-Weisbach; les singulars, a colzes, vàlvules, ràcords, etc.",
+   "e": "El manual distingeix dos tipus de pèrdues de càrrega:\n• Lineals o primàries: per la fricció del fluid amb les parets; es calculen amb Darcy-Weisbach. ✔\n• Singulars o secundàries: per colzes, vàlvules, bifurcacions i canvis de secció.\nLa pressió de vapor no causa pèrdues de càrrega: està relacionada amb la cavitació.",
    "p": "20"
   },
   {
@@ -1506,7 +1506,7 @@
     "Només es produeixen en mànegues de 25 mm."
    ],
    "a": 2,
-   "e": "Les singulars es produeixen per canvis de geometria o components (colzes, vàlvules...) i depenen de la velocitat i d'un coeficient K, no de la longitud.",
+   "e": "Les pèrdues singulars o secundàries es comparen així amb les lineals:\n• Singulars: no depenen de la longitud, sinó de la velocitat i del tipus de component (coeficient K). ✔\n• Lineals: són les proporcionals a la longitud i es calculen amb Darcy-Weisbach.\n• No són exclusives de les mànegues de 25 mm: apareixen a qualsevol instal·lació amb colzes, vàlvules, etc.",
    "p": "20-21"
   },
   {
@@ -1581,7 +1581,7 @@
     "Uns 4 bar"
    ],
    "a": 1,
-   "e": "A 700 l/min la Ø45 perd gairebé 1,8 bar per mànega i la Ø70 poc més de 0,2 bar, entre 8 i 9 vegades menys.",
+   "e": "Exemple del manual (corba de 8 bar, 700 l/min):\n• Mànega de 45 mm: gairebé 1,8 bar per mànega. ✔\n• Mànega de 70 mm: poc més de 0,2 bar, entre 8 i 9 vegades menys.\n• 0,56 bar és un altre exemple: 1.200 l/min per una sola mànega de 70 mm.",
    "p": "23"
   },
   {
@@ -1596,7 +1596,7 @@
     "Les pèrdues del conjunt baixen dràsticament i el cabal gairebé es duplica."
    ],
    "a": 3,
-   "e": "En paral·lel les pèrdues baixen dràsticament: 1200 l/min amb dues Ø70 donen 0,16 bar, mentre que amb una sola serien 0,56 bar. En sèrie, en canvi, les pèrdues se sumen.",
+   "e": "Les pèrdues es comporten diferent segons com es connectin les mànegues:\n• En paral·lel: les pèrdues del conjunt baixen dràsticament i el cabal gairebé es duplica. ✔\n• En sèrie: les pèrdues de cada mànega se sumen.\nExemple del manual: 1.200 l/min per dues Ø70 en paral·lel donen 0,16 bar; per una sola, 0,56 bar.",
    "p": "24"
   },
   {
@@ -1611,7 +1611,7 @@
     "Les bombes peristàltiques."
    ],
    "a": 2,
-   "e": "Els premescladors en línia, com els ejectors, generen una succió que aspira l'escumogen i l'introdueix en el flux d'aigua.",
+   "e": "Segons el manual, l'efecte Venturi s'aplica a:\n• Premescladors en línia: aspiren l'escumogen de l'exterior i l'introdueixen al flux d'aigua. ✔\n• Carburadors, tubs de Venturi (mesuradors de cabal) i ejectors o bombes de buit.\nEls distractors no hi tenen relació: el manòmetre Bourdon és un tub corbat que s'estira, la pinya és filtre i antiretorn i la peristàltica és una bomba volumètrica.",
    "p": "25"
   },
   {
@@ -1671,7 +1671,7 @@
     "La disminució de la pressió atmosfèrica amb l'altitud."
    ],
    "a": 1,
-   "e": "Les limitacions són la variació de pressió atmosfèrica, el buit imperfecte (i la pressió de vapor), la conversió en energia cinètica i les pèrdues de càrrega; també la densitat.",
+   "e": "Segons el manual, l'alçada d'aspiració està limitada per:\n• La variació de la pressió atmosfèrica amb l'altitud.\n• La impossibilitat d'obtenir el buit absolut (pressió de vapor).\n• La conversió d'energia en energia cinètica (velocitat de l'aigua).\n• Les pèrdues de càrrega als manegots i la pinya.\nEl diàmetre de la llança de sortida NO hi és: la llança és a la impulsió, no a l'aspiració. ✔",
    "p": "27"
   },
   {
@@ -1686,7 +1686,7 @@
     "L'augment de temperatura de l'aigua dins la bomba."
    ],
    "a": 2,
-   "e": "En tancar de sobte una vàlvula, l'energia cinètica es transforma en pressió i es crea una ona de xoc que pot superar diverses vegades la pressió de treball.",
+   "e": "Cada fenomen té una causa diferent:\n• Cop d'ariet: sobrepressió per reduccions brusques de cabal, com un tancament sobtat de vàlvula. ✔\n• Cavitació: formació i implosió de bombolles de vapor a l'entrada de la bomba, on la pressió és molt baixa.\n• Aspirar a més de 7-8 m: no és possible a la pràctica i afavoreix la cavitació, però no és el cop d'ariet.",
    "p": "27"
   },
   {
@@ -1716,7 +1716,7 @@
     "Les vàlvules de bola."
    ],
    "a": 3,
-   "e": "Amb les vàlvules de rosca no hi ha problema perquè triguen a tancar; les de bola s'han de tancar lentament.",
+   "e": "El risc de cop d'ariet depèn de com de ràpid tanca la vàlvula:\n• Vàlvules de bola: tanquen de cop; cal tancar-les lentament (uns 8 s en mànegues de 70 mm). ✔\n• Vàlvules de rosca: no hi ha problema, perquè triguen prou a tancar.\n• Vàlvules motoritzades: s'han de regular perquè tanquin prou lentament.\n• La vàlvula de peu (pinya) és el filtre i antiretorn dels manegots, no el punt de risc.",
    "p": "28"
   },
   {
@@ -1731,7 +1731,7 @@
     "Desplaçament de les mànegues flexibles, que poden fer caure el personal proper."
    ],
    "a": 3,
-   "e": "Pot trencar canonades, danyar bombes i vàlvules i desplaçar o aixecar mànegues, amb risc per al personal.",
+   "e": "Segons el manual, els danys del cop d'ariet són:\n• Ruptura de canonades o de les seves unions.\n• Danys a bombes i vàlvules.\n• Desplaçament de les mànegues flexibles, que poden donar cops o fer caure el personal proper. ✔\nL'ebullició, més cabal a la llança o la formació d'escuma no són efectes del cop d'ariet.",
    "p": "28"
   },
   {
@@ -1791,7 +1791,7 @@
     "Entre el rodet i la carcassa exterior no hi ha estanqueïtat."
    ],
    "a": 3,
-   "e": "La centrífuga té entrada axial, rodet i col·lector de sortida tangencial, sense estanqueïtat entre rodet i carcassa; les altres opcions són pròpies de les volumètriques.",
+   "e": "Les característiques de cada tipus de bomba són:\n• Centrífuga: entrada axial, rodet i col·lector; entre el rodet i la carcassa no hi ha estanqueïtat. ✔\n• Volumètrica: autocebant i capaç de pressions molt elevades.\n• Volumètrica: desplaça un volum fix de líquid a cada cicle.\n• Volumètrica: si es tanca la sortida s'atura o necessita by-pass o vàlvula de sobrepressió.",
    "p": "29-31"
   },
   {
@@ -1836,7 +1836,7 @@
     "Dona més pressió a igual diàmetre."
    ],
    "a": 1,
-   "e": "El rodet obert és senzill, econòmic i apte per a sediments; el tancat és més eficient però més car.",
+   "e": "El disseny del rodet influeix en el rendiment de la bomba:\n• Rodet obert: més senzill i econòmic, adequat per a líquids amb sediments. ✔\n• Rodet tancat: més eficient i amb millor rendiment, però més car.\n• Per tenir més pressió es fan bombes multietapa, no es canvia el tipus de rodet.",
    "p": "30"
   },
   {
@@ -1881,7 +1881,7 @@
     "No necessiten mai dispositius d'alliberament de pressió."
    ],
    "a": 1,
-   "e": "Les volumètriques són més complexes, poden donar pressions molt elevades, són autocebants i algunes reversibles.",
+   "e": "Les característiques de cada tipus de bomba són:\n• Volumètriques: autocebants, poden donar pressions molt elevades, més complexes i algunes reversibles. ✔\n• Centrífugues: grans cabals a pressions moderades, senzilles i robustes.\n• Centrífugues: el cabal disminueix molt en augmentar la pressió (corba descendent).\n• Les volumètriques sí que necessiten un by-pass o vàlvula de sobrepressió si es tanca la sortida.",
    "p": "31"
   },
   {
@@ -1971,7 +1971,7 @@
     "A més cabal, menys pressió, i viceversa."
    ],
    "a": 3,
-   "e": "La corba de la centrífuga baixa: a més cabal menys pressió. La de la volumètrica és gairebé vertical.",
+   "e": "Cada element té una corba P/Q característica:\n• Bomba centrífuga: a més cabal, menys pressió, i viceversa. ✔\n• Hidrant: com la centrífuga, però amb una sola corba.\n• Bomba volumètrica: gairebé una recta vertical (cabal pràcticament constant).",
    "p": "34"
   },
   {
@@ -2001,7 +2001,7 @@
     "Diferent per a cada alçada d'aspiració, com la centrífuga."
    ],
    "a": 2,
-   "e": "El desplaçament positiu fa el cabal gairebé constant; només baixa una mica a pressions molt altes per fuites internes.",
+   "e": "Cada element té una corba P/Q característica:\n• Bomba volumètrica: gairebé una recta vertical, cabal pràcticament constant independentment de la pressió; només baixa una mica a pressions molt altes per fuites internes. ✔\n• Bomba centrífuga: descendent (més pressió, menys cabal) i diferent per a cada alçada d'aspiració.",
    "p": "36"
   },
   {
@@ -2061,7 +2061,7 @@
     "Línia d'extinció."
    ],
    "a": 2,
-   "e": "Alimentació: del punt de subministrament a la bomba; atac o extinció: de la bomba al foc; esgotament: de la bomba al desguàs.",
+   "e": "Les instal·lacions o línies es classifiquen pel recorregut de l'aigua:\n• Alimentació: del punt de subministrament (dipòsit, bassa, hidrant) a la bomba o cisterna.\n• Atac o extinció: de la bomba al foc.\n• Esgotament: de la bomba a un desguàs, en buidar un recinte inundat. ✔",
    "p": "39"
   },
   {
@@ -2076,7 +2076,7 @@
     "30 metres"
    ],
    "a": 0,
-   "e": "Normalment són de 20 m; n'hi ha de 30 o 40 m per a autoescales i de 5 o 10 m per alimentar des de l'hidrant.",
+   "e": "Les mànegues es fan en diverses longituds segons l'ús:\n• Normal: trams de 20 m. ✔\n• Autoescales: 30 o 40 m.\n• Alimentació de les autobombes des de l'hidrant: 5 o 10 m.",
    "p": "39"
   },
   {
@@ -2091,7 +2091,7 @@
     "Es pot desconnectar fàcilment sota pressió."
    ],
    "a": 0,
-   "e": "És lleuger, simètric, ràpid d'acoblar sense eines, estanc per la junta de goma i no es pot desconnectar sota pressió.",
+   "e": "El ràcord Barcelona és lleuger, senzill i robust, i:\n• És simètric: qualsevol ràcord de la mateixa mida es connecta amb un altre. ✔\n• S'acobla i desacobla ràpidament sense eines (les 2 claus de ganxo són del ràcord Storz).\n• No garanteix l'estanqueïtat amb pressió negativa: per això l'aspiració es fa amb Storz.\n• Sota pressió no es pot desconnectar.",
    "p": "39"
   },
   {
@@ -2106,7 +2106,7 @@
     "La quarta, exterior de color groc."
    ],
    "a": 1,
-   "e": "La segona capa (fibres sintètiques) aporta la resistència; la primera i la tercera són impermeables i l'exterior protegeix de talls i abrasió.",
+   "e": "La mànega flexible té quatre capes:\n• 1a i 3a (vermelles): impermeables i flexibles, acabat llis per a l'estanqueïtat i mínimes pèrdues.\n• 2a: fibres sintètiques d'alta resistència, suporta les pressions de treball. ✔\n• 4a (exterior, groga): protegeix de talls i abrasió i té estries per lliscar.",
    "p": "40"
   },
   {
@@ -2121,7 +2121,7 @@
     "40 bar"
    ],
    "a": 3,
-   "e": "Les de 25 mm tenen una pressió de treball de 40 bar i es poden usar en bombes d'alta pressió.",
+   "e": "Pressions de les mànegues segons el diàmetre:\n• Ø25 mm: pressió de treball de 40 bar, aptes per a bombes d'alta pressió. ✔\n• Ø45 mm: pressió de prova de 20 bar.\n• Ø70 mm: pressió de prova de 18 bar.",
    "p": "40"
   },
   {
@@ -2136,7 +2136,7 @@
     "45 litres"
    ],
    "a": 1,
-   "e": "Hi cap 1,5 l/m: 30 litres per mànega de 20 m (Ø25: 10 l; Ø70: 77 l).",
+   "e": "Aigua que hi cap en una mànega de 20 m:\n• Ø25 mm: mig litre per metre, 10 litres.\n• Ø45 mm: 1,5 litres per metre, 30 litres. ✔\n• Ø70 mm: gairebé 4 litres per metre, 77 litres.",
    "p": "41"
   },
   {
@@ -2151,7 +2151,7 @@
     "18 bar"
    ],
    "a": 3,
-   "e": "Les de 70 mm tenen 18 bar de pressió de prova; les de 45 mm, 20 bar.",
+   "e": "Pressions de les mànegues segons el diàmetre:\n• Ø25 mm: pressió de treball de 40 bar.\n• Ø45 mm: pressió de prova de 20 bar.\n• Ø70 mm: pressió de prova de 18 bar. ✔",
    "p": "41"
   },
   {
@@ -2166,7 +2166,7 @@
     "Per a aspiració des de basses."
    ],
    "a": 0,
-   "e": "Són les més usades per alimentar cisternes i monitors; el pes les fa poc adequades per a línies d'atac amb llança.",
+   "e": "Cada diàmetre de mànega té un ús principal:\n• Ø70 mm: alimentar cisternes i monitors; pesades per a línies d'atac amb llança. ✔\n• Ø25 mm: focs forestals o urbans amb poca càrrega, i bombes d'alta pressió (40 bar).\n• Ø45 mm: incendis industrials amb gran càrrega de combustible.\n• L'aspiració es fa amb manegots semirígids, no amb mànegues flexibles.",
    "p": "41"
   },
   {
@@ -2196,7 +2196,7 @@
     "Ràcord ràpid sense eines."
    ],
    "a": 2,
-   "e": "El Barcelona no garanteix l'estanqueïtat en depressió; els manegots usen ràcords Storz amb 2 claus de ganxo.",
+   "e": "Cada conducció porta un ràcord diferent:\n• Manegots d'aspiració: ràcord Storz, que requereix 2 claus de ganxo. ✔\n• Mànegues flexibles: ràcord Barcelona d'alumini, ràpid i sense eines.\nEl Barcelona no garanteix l'estanqueïtat amb pressió negativa, per això no serveix per aspirar.",
    "p": "42"
   },
   {
@@ -2211,7 +2211,7 @@
     "150 mm"
    ],
    "a": 0,
-   "e": "Hi ha manegots de 110 mm per a autobombes i de 80 mm per a motobombes.",
+   "e": "Diàmetre dels manegots segons el vehicle:\n• Autobombes: 110 mm. ✔\n• Motobombes: 80 mm.\n• 70 mm és un diàmetre de mànega flexible, no de manegot.",
    "p": "42"
   },
   {
@@ -2226,7 +2226,7 @@
     "Filtre i vàlvula antiretorn."
    ],
    "a": 3,
-   "e": "Filtra per evitar l'entrada d'objectes i és antiretorn per no buidar la columna d'aigua i haver de tornar a cebar.",
+   "e": "La vàlvula de peu o «pinya» fa dues funcions:\n• Filtre: evita que entrin objectes a la bomba. ✔\n• Antiretorn: evita que es buidi la columna d'aigua i calgui tornar a cebar. ✔\nNo és reductora, ni vàlvula de seguretat, ni premescladora, ni reguladora de cabal.",
    "p": "42"
   },
   {
@@ -2256,7 +2256,7 @@
     "El raig tens."
    ],
    "a": 3,
-   "e": "El raig tens surt en línia recta i pràcticament no augmenta la secció; abasta poca àrea i pot escampar el combustible.",
+   "e": "Segons el manual, la llança fa tres tipus de raig:\n• Raig tens: línia recta, màxima distància i força d'impacte; abasta poca àrea. ✔\n• Con d'atac: fins a uns 50º, curta distància, és el que absorbeix més calor.\n• Cortina de protecció: de 50º a 120-130º, protegeix de la radiació.",
    "p": "43"
   },
   {
@@ -2271,7 +2271,7 @@
     "Uns 50º"
    ],
    "a": 3,
-   "e": "El con d'atac arriba fins a uns 50º; a partir de 50º i fins a 120-130º es parla de cortina de protecció.",
+   "e": "Les obertures del raig segons el manual són:\n• Con d'atac: fins a uns 50º. ✔\n• Cortina de protecció: de 50º fins a la màxima obertura (120-130º).\n• 90º no és cap límit del manual; 30-35º és l'angle mínim dels monitors respecte a l'horitzontal.",
    "p": "44"
   },
   {
@@ -2286,7 +2286,7 @@
     "Amb un con molt obert."
    ],
    "a": 3,
-   "e": "Amb con obert les components transversals es contraresten i només cal aguantar la longitudinal; amb raig tens la reacció és màxima.",
+   "e": "Amb la mateixa pressió i el mateix cabal, la reacció depèn de la forma del raig:\n• Con molt obert: reacció menor, perquè les components transversals es contraresten. ✔\n• Raig tens: reacció màxima, tota la força va endavant.\n• Con d'atac a 30º: intermèdia, més que un con molt obert.\n• No és la mateixa en tots els casos: la forma del raig és un dels factors.",
    "p": "44"
   },
   {
@@ -2316,7 +2316,7 @@
     "Disposa d'un selector d'anell amb cabals nominals."
    ],
    "a": 0,
-   "e": "En girar el capçal varien simultàniament cabal i forma del raig; la selectora els regula de forma independent.",
+   "e": "Els tipus de llança segons la regulació del cabal són:\n• Cabal variable: un únic mecanisme modifica alhora el cabal i la forma del raig. ✔\n• Selectora de cabal: regula de manera independent cabal i forma del raig, amb un anell selector de cabals nominals.\n• Automàtica: manté constant la pressió a la punta de llança.",
    "p": "45"
   },
   {
@@ -2346,7 +2346,7 @@
     "Que permet treballar en aspiració."
    ],
    "a": 2,
-   "e": "Incorpora un regulador que intenta mantenir constant la pressió a la punta de llança.",
+   "e": "La llança automàtica és una evolució de la selectora:\n• Incorpora un regulador que intenta mantenir constant la pressió a la punta.\n• Gran avantatge: l'estabilitat del con d'atac encara que variïn la pressió o el cabal que li arriben. ✔\nSí que genera reacció i no està pensada per a aspiració.",
    "p": "47"
   },
   {
@@ -2406,7 +2406,7 @@
     "Totes tenen la mateixa projecció."
    ],
    "a": 2,
-   "e": "La baixa expansió incorpora poc aire: més projecció (menys que l'aigua sola) i bona adherència; la mitja genera més volum però arriba menys lluny.",
+   "e": "Les llances d'escuma es classifiquen pel grau d'expansió:\n• Baixa expansió: poc aire, més distància de projecció (però menys que l'aigua sola) i bona adherència en superfícies verticals. ✔\n• Mitja expansió: més aire, molt més volum, però menys projecció.\nL'alta expansió no figura a la classificació de llances del manual.",
    "p": "48"
   },
   {
@@ -2451,7 +2451,7 @@
     "L'oli, que és molt viscós i poc dens."
    ],
    "a": 3,
-   "e": "El manual adverteix que no s'han de confondre: hi ha líquids molt viscosos i poc densos, com l'oli.",
+   "e": "El manual adverteix que densitat i viscositat no s'han de confondre:\n• Oli: molt viscós però poc dens (sura sobre l'aigua). ✔\n• Mercuri: és molt dens, no poc dens.\n• Benzina: no és l'exemple del manual i és poc viscosa.\n• Aigua de mar: és més densa que la dolça (1025 kg/m³); el manual no parla de la seva viscositat.",
    "p": "6"
   },
   {
@@ -2496,7 +2496,7 @@
     "101.325 Pa"
    ],
    "a": 0,
-   "e": "El psi (unitat anglosaxona) equival a uns 6895 Pa; 133,3 Pa és el mmHg, 9,8 kPa el m.c.a. i 101.325 Pa l'atmosfera.",
+   "e": "Segons la taula d'unitats del manual:\n• 1 psi ≈ 6895 Pa. ✔\n• 1 mmHg = 133,3 Pa.\n• 1 m.c.a. ≈ 9806 Pa.\n• 1 atm = 101.325 Pa.",
    "p": "8"
   },
   {
@@ -2511,7 +2511,7 @@
     "Que la pressió es transmet igual en totes les direccions del líquid."
    ],
    "a": 0,
-   "e": "En l'experiment, el pes de la columna de mercuri s'equilibra amb la pressió atmosfèrica exterior. No s'ha de confondre amb el teorema de Torricelli (velocitat de sortida).",
+   "e": "Torricelli apareix al manual en dos contextos diferents:\n• Experiment de Torricelli (columna de mercuri en un tub capgirat): demostra la pressió atmosfèrica, que equilibra el pes de la columna. ✔\n• Teorema de Torricelli: velocitat de sortida d'un líquid per un forat (v = √2gh).\nLa transmissió de la pressió en totes direccions és el principi de Pascal.",
    "p": "8"
   },
   {
@@ -2601,7 +2601,7 @@
     "El fluid es mou per gravetat, sense impuls mecànic."
    ],
    "a": 3,
-   "e": "En la circulació lliure el fluid es mou per gravetat (dipòsit elevat que descarrega cap avall); no és habitual en emergències, on predomina la forçada.",
+   "e": "El manual distingeix dos tipus de circulació:\n• Lliure: el fluid es mou per gravetat, sense impuls mecànic (dipòsit elevat). ✔\n• Forçada: el fluid és impulsat per una bomba; és la més habitual en emergències.\nEl règim laminar o turbulent és una classificació diferent.",
    "p": "12"
   },
   {
@@ -2616,7 +2616,7 @@
     "Menys d'1 m/s."
    ],
    "a": 2,
-   "e": "A les mànegues amples com les de 70 mm la velocitat és més moderada, sovint uns 4 m/s; a les de 25 mm pot arribar a 6 m/s o més.",
+   "e": "A la pràctica, la velocitat de l'aigua depèn del diàmetre de la mànega:\n• Ø70 mm: al voltant de 4 m/s. ✔\n• Ø25 mm: fins a 6 m/s o més.\n• En general, per sota de 10 m/s amb els cabals de treball.",
    "p": "13"
   },
   {
@@ -2646,7 +2646,7 @@
     "Pressió, en pascals."
    ],
    "a": 3,
-   "e": "Dividint per V s'obté P + ½ρv² + ρgh = constant, en Pa; dividint pel pes específic (ρg) s'obté en metres (càrrega).",
+   "e": "Bernoulli es pot expressar en diverses unitats segons per què es divideix l'energia:\n• Dividint pel volum (V): P + ½ρv² + ρgh = constant, en pascals (pressió). ✔\n• Dividint pel pes específic (ρg): càrrega H en metres.",
    "p": "15"
   },
   {
@@ -2721,7 +2721,7 @@
     "Del tipus de component singular (colze, vàlvula) i del seu nombre."
    ],
    "a": 1,
-   "e": "El manual defineix f com un coeficient que depèn de la rugositat, la turbulència del flux i la viscositat. El coeficient experimental per component és K (pèrdues singulars).",
+   "e": "En el càlcul de pèrdues de càrrega hi ha dos coeficients:\n• f (Darcy-Weisbach, pèrdues lineals): depèn de la rugositat, de la turbulència del flux i de la viscositat. ✔\n• K (pèrdues singulars): coeficient experimental per a cada tipus de component (colze, vàlvula...).",
    "p": "20"
   },
   {
@@ -2736,7 +2736,7 @@
     "La relació entre la pressió estàtica i la dinàmica a l'entrada del tram."
    ],
    "a": 2,
-   "e": "ΔHs = K·v²/2g, on K és un coeficient experimental per a cada tipus de component. El coeficient de Darcy (f) correspon a les lineals.",
+   "e": "En el càlcul de pèrdues de càrrega hi ha dos coeficients:\n• K (pèrdues singulars, ΔHs = K·v²/2g): valor experimental per a cada tipus de component. ✔\n• f (Darcy, pèrdues lineals): depèn de la rugositat, la turbulència i la viscositat.",
    "p": "20-21"
   },
   {
@@ -2856,7 +2856,7 @@
     "Una entrada axial, un rodet i un col·lector amb sortida tangencial."
    ],
    "a": 3,
-   "e": "La bomba centrífuga consta d'entrada axial, rodet i col·lector (voluta) amb sortida tangencial; les altres opcions descriuen bombes volumètriques.",
+   "e": "Parts de cada tipus de bomba segons el manual:\n• Centrífuga: entrada axial, rodet i col·lector (voluta) amb sortida tangencial. ✔\n• Paletes (volumètrica): rotor amb paletes radials mantingudes contra la carcassa per força centrífuga o molles.\n• Pistons axials (volumètrica): bloc de cilindres giratori, pla inclinat i lluernes.\n• «Entrada tangencial, pistó i sortida axial»: barreja inventada, inverteix l'entrada i la sortida de la centrífuga.",
    "p": "29"
   },
   {
@@ -2901,7 +2901,7 @@
     "Augmenta el cabal per compensar la manca de sortida."
    ],
    "a": 2,
-   "e": "A diferència de les centrífugues, les volumètriques s'aturen o necessiten un by-pass o vàlvula de sobrepressió, ja que la pressió augmentaria infinitament.",
+   "e": "En tancar la sortida, cada bomba reacciona diferent:\n• Volumètrica: s'atura o necessita un by-pass o vàlvula de sobrepressió, perquè la pressió augmentaria infinitament. ✔\n• Centrífuga: continua girant, aporta només pressió i l'agitació escalfa l'aigua.",
    "p": "31"
   },
   {
@@ -3006,7 +3006,7 @@
     "Línia d'aspiració directa."
    ],
    "a": 0,
-   "e": "Del punt de subministrament a la bomba o cisterna: alimentació; de la bomba al foc: atac o extinció; de la bomba al desguàs: esgotament.",
+   "e": "Les instal·lacions o línies es classifiquen pel recorregut de l'aigua:\n• Alimentació: d'un hidrant, bassa o dipòsit a la bomba o cisterna. ✔\n• Atac o extinció: de la bomba al foc.\n• Esgotament: de la bomba a un desguàs.\n«Línia d'aspiració directa» no és cap dels noms del manual.",
    "p": "39"
   },
   {
@@ -3021,7 +3021,7 @@
     "És de malla d'acer per evitar que la mànega col·lapsi en aspirar."
    ],
    "a": 2,
-   "e": "La capa exterior, groga per visibilitat, protegeix de talls i abrasió, té estries longitudinals i resisteix químics, flama i altes temperatures.",
+   "e": "La mànega flexible té quatre capes:\n• 1a i 3a: impermeables i flexibles, acabat llis interior per tenir mínimes pèrdues.\n• 2a: fibres sintètiques que suporten les pressions de treball.\n• 4a (exterior): groga, amb estries longitudinals per lliscar; protegeix de talls i abrasió i resisteix químics, flama i altes temperatures. ✔\nL'espiral d'acer és dels manegots, no de les mànegues flexibles.",
    "p": "40"
   },
   {
@@ -3036,7 +3036,7 @@
     "Desplegant-les en madeixa."
    ],
    "a": 2,
-   "e": "Les de 70 mm es pleguen en rotlle simple i es despleguen per tracció; les de 45 mm, per llançament o tracció.",
+   "e": "Plegat i desplegament de les mànegues segons el diàmetre:\n• Ø25 mm: rotlle simple, doble o madeixa provisional; es despleguen per llançament.\n• Ø45 mm: rotlle simple; per llançament o per tracció.\n• Ø70 mm: rotlle simple; només per tracció. ✔",
    "p": "41"
   },
   {
@@ -3051,7 +3051,7 @@
     "D'alumini rígid unit amb ràcords Barcelona en trams de 20 metres."
    ],
    "a": 1,
-   "e": "Els manegots són conduccions semirígides de capes impermeables que envolten espires de fil d'acer, que mantenen la secció circular i permeten corbar el tub.",
+   "e": "Cada conducció té una estructura diferent:\n• Manegots: semirígids, capes impermeables que envolten espires de fil d'acer, que mantenen la secció circular. ✔\n• Mànegues flexibles: quatre capes amb una de fibres sintètiques; col·lapsen amb depressió.\nEls manegots porten ràcords Storz, no Barcelona.",
    "p": "42"
   },
   {
@@ -3081,7 +3081,7 @@
     "El con d'atac."
    ],
    "a": 3,
-   "e": "El con d'atac (fins a uns 50º) abasta més superfície, s'usa a curta distància i és la forma en què s'absorbeix més calor.",
+   "e": "Cada tipus de raig té un avantatge:\n• Con d'atac (fins a uns 50º): abasta més superfície i és el que absorbeix més calor. ✔\n• Raig tens: màxima distància i força d'impacte.\n• Cortina de protecció: protegeix de la radiació.\nSense llança surt un doll compacte que arriba a poca distància.",
    "p": "44"
   },
   {
@@ -3096,7 +3096,7 @@
     "Sempre exactament 90º, per protegir el binomi."
    ],
    "a": 1,
-   "e": "La cortina (ventall o pantalla) és un con molt obert, de 50º fins a la màxima obertura (120º-130º), per protegir persones, béns o zones de la radiació.",
+   "e": "Obertures del raig segons el manual:\n• Con d'atac: fins a uns 50º.\n• Cortina de protecció (ventall o pantalla): de 50º fins a la màxima obertura, 120-130º. ✔\n• 30-35º respecte a l'horitzontal és l'angle mínim de treball dels monitors.",
    "p": "44"
   },
   {
@@ -3111,7 +3111,7 @@
     "Un sol bomber, amb el segon del binomi atent per ajudar."
    ],
    "a": 3,
-   "e": "Les de 25 mm les pot maniobrar un sol bomber, però el segon del binomi ha d'estar preparat; les de més de 25 mm solen requerir el recolzament del segon.",
+   "e": "Maneig de les llances segons la mida:\n• Ø25 mm: un sol bomber, amb el segon del binomi atent per ajudar si la reacció augmenta. ✔\n• Més de 25 mm: solen requerir el recolzament del segon bomber.\n• Monitors: per a grans cabals, quan la reacció és massa gran per a un bomber.",
    "p": "45"
   },
   {
@@ -3174,7 +3174,7 @@
     "La viscositat dinàmica és un propietat adimensional."
    ],
    "a": 0,
-   "e": "El manual d'hidràulica indica que la viscositat dinàmica (η) es mesura en Pa·s al SI (l'aigua té 0,001 Pa·s). El poise és una unitat CGS, no del SI, i la viscositat no és adimensional.",
+   "e": "Al Sistema Internacional, la viscositat dinàmica (η) es mesura en Pa·s:\n• Pa·s: unitat del SI (l'aigua té 0,001 Pa·s). ✔\n• Poise: és una unitat del sistema CGS, no del SI.\n• N·s: falta dividir per m² (Pa·s = N·s/m²).\n• No és adimensional: l'adimensional és la densitat relativa.",
    "p": "6"
   },
   {
@@ -3192,7 +3192,7 @@
     "Kg·cm-2"
    ],
    "a": 0,
-   "e": "P = F/S i 1 Pa = 1 N/m². Com que F = m·a, 1 N = 1 kg·m·s⁻², i per tant 1 Pa = kg·m⁻¹·s⁻². El newton sol és una unitat de força (kg·m·s⁻²) i el kg/cm² no és del SI.",
+   "e": "1 Pa = 1 N/m² i 1 N = 1 kg·m·s⁻², per tant:\n• kg·m⁻¹·s⁻²: unitats base del pascal. ✔\n• N: és unitat de força, no de pressió.\n• kg·m·s⁻²: també és el newton (força).\n• kg/cm²: és unitat pràctica, no del SI.",
    "p": "7-8"
   },
   {
@@ -3210,7 +3210,7 @@
     "galons/s"
    ],
    "a": 0,
-   "e": "Q = V/t = S·v; el manual especifica que al SI el cabal s'expressa en m³/s. Els l/min o m³/h són d'ús habitual però no del SI.",
+   "e": "Q = V/t, i al SI el cabal s'expressa en m³/s:\n• m³·s⁻¹: unitat del SI. ✔\n• m²·s i l/m²: no són volum per temps.\n• Galons/s: és volum per temps, però en unitats anglosaxones, no del SI.",
    "p": "13"
   },
   {
@@ -3318,7 +3318,7 @@
     "Totes les respostes proposades són correctes"
    ],
    "a": 0,
-   "e": "El principi de Pascal diu que la pressió exercida en un punt qualsevol d'un líquid tancat i en repòs es transmet amb la mateixa intensitat i en totes les direccions a tots els punts del líquid i a les parets del recipient. És la base del gat hidràulic.",
+   "e": "Cada enunciat correspon a un concepte diferent:\n• La pressió d'un punt es transmet amb la mateixa intensitat a tots els punts del líquid: principi de Pascal. ✔\n• Doble pes, doble superfície per mantenir la pressió: és la definició de pressió (P = F/S).\n• La pressió atmosfèrica equilibra una columna amb buit a dalt: és l'experiment de Torricelli.\n• «Totes correctes»: fals, per les dues anteriors.",
    "p": "11"
   },
   {
@@ -3336,7 +3336,7 @@
     "La primera llei de Newton."
    ],
    "a": 1,
-   "e": "L'efecte Venturi: en un estretament el fluid accelera i la pressió disminueix. El manual cita els carburadors com a aplicació: a l'estret l'aire accelera i la baixa pressió aspira el combustible.",
+   "e": "El carburador aprofita l'efecte Venturi: a l'estretament l'aire accelera, la pressió baixa i s'aspira el combustible. ✔\n• Altres aplicacions del manual: tubs de Venturi (mesura de cabal), ejectors i premescladors en línia.\n• Coriolis, Boyle-Mariotte i la primera llei de Newton no expliquen aquesta succió.",
    "p": "25"
   },
   {
@@ -3370,7 +3370,7 @@
     "Mesurar la pressió de l'aire dels coixins pneumàtics d'elevació."
    ],
    "a": 0,
-   "e": "El manual cita la pressió d'impulsió de la bomba, la que arriba a la llança d'escuma, l'aire dels ERA i el dels coixins d'elevació. Per a la depressió de l'aspiració no s'usa un manòmetre convencional sinó un manovacuòmetre, que mesura pressió i depressió.",
+   "e": "Segons el manual, a Bombers es fan servir manòmetres de pressió relativa per mesurar:\n• La pressió d'impulsió de la bomba.\n• La pressió que arriba a la llança d'escuma.\n• La pressió de l'aire dels equips de respiració autònoma.\n• La pressió de l'aire dels coixins d'elevació.\nLa depressió dels manegots NO: a l'aspiració hi ha un manovacuòmetre, que mesura pressió i depressió. ✔",
    "p": "10"
   },
   {
@@ -3386,7 +3386,7 @@
     "1 mmHg equival a 133,3 Pa."
    ],
    "a": 3,
-   "e": "La taula dona 1 mmHg = 133,3 Pa. La trampa és en les xifres veïnes: 1 m.c.a. són 9,80665 kPa (no 98), 1 psi són 6895 Pa (no 68,95 kPa) i 1 atm són 1,013 bar; el valor 1,033 correspon a kg/cm².",
+   "e": "Segons la taula d'unitats del manual:\n• 1 mmHg = 133,3 Pa. ✔\n• 1 m.c.a. = 9,80665 kPa, no 98,07 kPa.\n• 1 psi = 6895 Pa, és a dir 6,895 kPa, no 68,95 kPa.\n• 1 atm = 1,013 bar; 1,033 és el valor en kg/cm².\nParany: les xifres veïnes tenen la coma desplaçada o són d'una altra unitat.",
    "p": "8"
   },
   {
@@ -3402,7 +3402,7 @@
     "Entre 0,0316 i 0,065 Pa·s."
    ],
    "a": 2,
-   "e": "El manual situa l'oli vegetal entre 0,065 i 0,1 Pa·s. 0,001 Pa·s és la viscositat de l'aigua, més de 5 Pa·s la de la mel, i 0,0316 és la pressió de vapor de l'aigua en bar, no una viscositat.",
+   "e": "Segons el manual:\n• Oli vegetal: entre 0,065 i 0,1 Pa·s. ✔\n• Aigua: 0,001 Pa·s.\n• Mel: més de 5 Pa·s.\n• 0,0316 és la pressió de vapor de l'aigua en bar, no una viscositat.",
    "p": "6"
   },
   {
@@ -3418,7 +3418,7 @@
     "L'aigua no bullirà, perquè el punt d'ebullició només depèn de la temperatura."
    ],
    "a": 1,
-   "e": "A temperatura ambient la pressió de vapor de l'aigua és de 0,0316 bar; si la pressió de l'entorn baixa per sota d'aquest valor, s'iguala o se supera i l'aigua bull. Els 90 ºC corresponen a l'exemple de la muntanya de 3000 m. La pressió de vapor depèn de la temperatura, no del buit.",
+   "e": "Un líquid bull quan la pressió de l'entorn baixa fins a la seva pressió de vapor (aigua a temperatura ambient: 0,0316 bar):\n• Bullirà sense escalfar-la: correcte, perquè 0,02 bar és inferior a 0,0316 bar. ✔\n• No bullirà fins a 90 ºC: aquesta xifra és l'exemple de la muntanya de 3000 m.\n• La pressió de vapor disminueix amb el buit: fals, depèn de la temperatura, no del buit.\n• L'ebullició només depèn de la temperatura: fals, també de la pressió ambient.",
    "p": "6"
   },
   {
@@ -3434,7 +3434,7 @@
     "Uns 10.045 N."
    ],
    "a": 3,
-   "e": "Per Arquímedes, E = ρ·g·V = 1025·9,8·1 ≈ 10.045 N. 9.800 N seria amb aigua dolça (1000 kg/m³), 10.250 N amb g = 10 m/s² i 1.004 N és un error d'un ordre de magnitud.",
+   "e": "Per Arquímedes, E = ρ·g·V, amb la densitat de l'aigua de mar (1025 kg/m³):\n• 1025 · 9,8 · 1 ≈ 10.045 N. ✔\n• 9.800 N: seria amb aigua dolça (1000 kg/m³).\n• 10.250 N: seria prenent g = 10 m/s².\n• 1.004 N: error d'un ordre de magnitud.",
    "p": "5 i 11"
   },
   {
@@ -3450,7 +3450,7 @@
     "Apareix a velocitats baixes, però és el més habitual en instal·lacions d'intervenció."
    ],
    "a": 1,
-   "e": "El flux turbulent es dona amb velocitat elevada, remolins i moviment desordenat; és el règim més habitual en les instal·lacions d'intervenció i l'energia s'hi dissipa més ràpidament (més pèrdues). La velocitat baixa i el fet de ser poc freqüent en bombers són característiques del flux laminar.",
+   "e": "Segons el manual hi ha dos règims de circulació:\n• Flux turbulent: velocitat elevada, remolins; és el més habitual en intervenció i dissipa més energia (més pèrdues). ✔\n• Flux laminar: velocitat baixa, capes paral·leles; poc freqüent en bombers.\nEls distractors barregen trets dels dos règims.",
    "p": "12"
   },
   {
@@ -3466,7 +3466,7 @@
     "Ø25 mm → 238,6 l/min."
    ],
    "a": 2,
-   "e": "L'exemple dona Ø25 → 73,6 l/min, Ø45 → 238,6 l/min i Ø70 → 577,3 l/min. Els distractors intercanvien els valors entre diàmetres.",
+   "e": "Exemple del manual amb l'aigua a 2,5 m/s:\n• Ø25 mm → 73,6 l/min. ✔\n• Ø45 mm → 238,6 l/min.\n• Ø70 mm → 577,3 l/min.\nEls distractors intercanvien els valors entre diàmetres.",
    "p": "13"
   },
   {
@@ -3482,7 +3482,7 @@
     "La dinàmica (0,18 bar) és molt inferior a l'estàtica (1 bar)."
    ],
    "a": 3,
-   "e": "Pdin = ½·ρ·v² = 500·36 = 18.000 Pa = 0,18 bar, mentre que 10 m de desnivell representen ρ·g·h = 1000·10·10 = 100.000 Pa = 1 bar. Per això el manual conclou que la pressió dinàmica és insignificant amb cabals normals i que el que fa variar molt la pressió són els desnivells. 0,36 bar oblida el factor ½ i 0,1 bar confon 10 m amb 1 m de columna.",
+   "e": "Comparació dels càlculs del manual:\n• Pas 1: pressió dinàmica a 6 m/s = ½·ρ·v² = 500 · 36 = 18.000 Pa = 0,18 bar.\n• Pas 2: desnivell de 10 m = ρ·g·h = 1000 · 10 · 10 = 100.000 Pa = 1 bar.\n• Resultat: la dinàmica (0,18 bar) és molt inferior a l'estàtica (1 bar). ✔\nParanys: 0,36 bar oblida el factor ½ i 0,1 bar confon 10 m amb 1 m de columna.",
    "p": "18"
   },
   {
@@ -3498,7 +3498,7 @@
     "1,8 bar."
    ],
    "a": 0,
-   "e": "El manual indica 0,16 bar per a 600 l/min i 0,56 bar si es fan passar 1.200 l/min per una sola mànega. Doblar el valor (0,32) ignora que les pèrdues creixen amb el quadrat del cabal; 0,16 bar és el que té cada mànega si en posem dues en paral·lel, i 1,8 bar és l'exemple de la mànega de 45 mm a 700 l/min.",
+   "e": "Exemple del manual amb la corba de 8 bar i mànega de 70 mm:\n• 1.200 l/min per una sola mànega: 0,56 bar. ✔\n• 600 l/min per mànega (dues en paral·lel): 0,16 bar cadascuna.\n• 0,32 bar: és doblar 0,16, però les pèrdues creixen amb el quadrat del cabal.\n• 1,8 bar: és l'exemple de la Ø45 a 700 l/min.",
    "p": "24"
   },
   {
@@ -3514,7 +3514,7 @@
     "Les vàlvules motoritzades s'han de regular perquè el tancament sigui prou lent."
    ],
    "a": 2,
-   "e": "Amb les vàlvules de rosca no hi ha d'haver problema perquè es triga prou a tancar-les; la cura especial és per a les vàlvules de bola (uns 8 s en mànegues de 70 mm). La resta d'afirmacions són literals del manual.",
+   "e": "Sobre el cop d'ariet, el manual diu:\n• L'ona de sobrepressió pot ser diverses vegades superior a la pressió de treball: correcte.\n• Es produeix per reduccions brusques de cabal: correcte.\n• Cal especial cura amb les vàlvules de rosca: FALS, amb les de rosca no hi ha problema; la cura és per a les de bola (uns 8 s en Ø70). ✔\n• Les vàlvules motoritzades s'han de regular per tancar lentament: correcte.",
    "p": "27-28"
   },
   {
@@ -3530,7 +3530,7 @@
     "Tindrà més rendiment perquè serà tancat."
    ],
    "a": 1,
-   "e": "El manual diu que un rodet amb més amplada axial i el mateix diàmetre té un cabal més gran. Per guanyar pressió es posen rodets en sèrie (multietapa), i el rendiment depèn de si el rodet és obert o tancat, no de l'amplada.",
+   "e": "El manual relaciona així el disseny del rodet amb les prestacions:\n• Més amplada axial amb el mateix diàmetre: més cabal. ✔\n• Més pressió: s'aconsegueix amb diversos rodets en sèrie (multietapa).\n• Rendiment: depèn de si el rodet és obert o tancat, no de l'amplada.",
    "p": "29-30"
   },
   {
@@ -3546,7 +3546,7 @@
     "Són constructivament més senzilles que les centrífugues."
    ],
    "a": 3,
-   "e": "El manual diu que generalment són més complexes constructivament que les centrífugues; les senzilles i robustes són les centrífugues. La resta de característiques són pròpies de les volumètriques.",
+   "e": "Segons el manual, les bombes volumètriques:\n• Poden donar pressions molt elevades: correcte.\n• Són autocebants i algunes reversibles: correcte.\n• El cabal depèn directament de la velocitat d'accionament: correcte.\n• Són més senzilles que les centrífugues: FALS, generalment són més complexes; les senzilles i robustes són les centrífugues. ✔",
    "p": "30-31"
   },
   {
@@ -3562,7 +3562,7 @@
     "La longitud de la manovella que els acciona."
    ],
    "a": 0,
-   "e": "Els pistons estan en contacte amb un pla inclinat que força el vaivé mentre gira el rotor, i l'angle d'aquest pla determina la cursa. No tenen cigonyal ni manovella, i les lluernes només fan l'entrada i la sortida del fluid. El règim de gir canvia el cabal per unitat de temps, no la cursa.",
+   "e": "A la bomba de pistons axials:\n• L'angle del pla inclinat determina la cursa dels pistons. ✔\n• Les lluernes només fan l'entrada i la sortida del fluid.\n• El règim de gir canvia el cabal per unitat de temps, no la cursa.\n• No té manovella ni cigonyal.",
    "p": "33"
   },
   {
@@ -3578,7 +3578,7 @@
     "Una de membrana i una d'engranatges."
    ],
    "a": 1,
-   "e": "El manual diu que al furgó de risc químic en portem una de peristàltica i dues de membrana. La de pistons axials s'esmenta a la transmissió hidrostàtica de la bomba del BRP Scania.",
+   "e": "Bombes volumètriques que cita el manual en vehicles de Bombers:\n• Furgó de risc químic: una de peristàltica i dues de membrana. ✔\n• BRP Scania: una de pistons axials a la transmissió hidrostàtica de la bomba d'extinció.",
    "p": "32 i 34"
   },
   {
@@ -3594,7 +3594,7 @@
     "Pujar la bomba a 2800 rpm."
    ],
    "a": 3,
-   "e": "A 2400 rpm, amb 400 l/min la pressió cau a 10 bar; per mantenir 20 bar cal pujar a 2800 rpm. Gairebé 3000 rpm és el que cal per a 300 l/min a 30 bar, i 3600 rpm el que permet mantenir 40 bar.",
+   "e": "Lectura de la gràfica d'exemple de la bomba centrífuga:\n• A 2400 rpm, amb 400 l/min la pressió cau a 10 bar.\n• A 2800 rpm es mantenen 20 bar amb 400 l/min. ✔\n• Gairebé 3000 rpm: és el que cal per a 300 l/min a 30 bar.\n• 3600 rpm: és el que permet mantenir 40 bar.",
    "p": "35"
   },
   {
@@ -3610,7 +3610,7 @@
     "17 bar i 270 l/min."
    ],
    "a": 2,
-   "e": "No se sumen simplement 10 bar: a 27 bar la bomba donaria només uns 180 l/min, però amb menys cabal baixen les pèrdues. Bomba i instal·lació s'equilibren a 22 bar i 270 l/min.",
+   "e": "En afegir un desnivell, el punt de funcionament es desplaça sobre la corba de la bomba:\n• Pas 1: 100 m de desnivell sumen 10 bar a la corba resistent.\n• Pas 2: a 27 bar la bomba només donaria uns 180 l/min, però amb menys cabal baixen les pèrdues.\n• Pas 3: bomba i instal·lació s'equilibren a 22 bar i 270 l/min. ✔\nParany: no se sumen simplement 10 bar al punt inicial.",
    "p": "38"
   },
   {
@@ -3626,7 +3626,7 @@
     "45 mm: pressió de treball de 40 bar."
    ],
    "a": 0,
-   "e": "Les de 25 mm tenen una pressió de treball de 40 bar, les de 45 mm una pressió de prova de 20 bar i les de 70 mm una pressió de prova de 18 bar. Els distractors intercanvien xifres i diàmetres.",
+   "e": "Pressions de les mànegues segons el diàmetre:\n• Ø25 mm: pressió de treball de 40 bar.\n• Ø45 mm: pressió de prova de 20 bar. ✔\n• Ø70 mm: pressió de prova de 18 bar.\nEls distractors intercanvien xifres i diàmetres.",
    "p": "40-41"
   },
   {
@@ -3642,7 +3642,7 @@
     "Les de 45 mm es pleguen en madeixa o rotlle doble i es despleguen per llançament."
    ],
    "a": 1,
-   "e": "Les de 45 mm es pleguen en rotlle simple i es despleguen per llançament o per tracció. Les de 70 mm, rotlle simple i tracció. Les de 25 mm admeten rotlle simple, doble o madeixa provisional, i es despleguen per llançament.",
+   "e": "Plegat i desplegament segons el diàmetre:\n• Ø25 mm: rotlle simple, doble o madeixa provisional; es despleguen per llançament.\n• Ø45 mm: rotlle simple; per llançament o per tracció. ✔\n• Ø70 mm: rotlle simple; només per tracció.",
    "p": "40-41"
   },
   {
@@ -3658,7 +3658,7 @@
     "Només la primera."
    ],
    "a": 0,
-   "e": "Les capes primera i tercera (en vermell) són impermeables i flexibles, per a l'estanquitat i perquè hi hagi les mínimes pèrdues. La segona és de fibres sintètiques i dona la resistència, i la quarta (groga) protegeix de talls i abrasió.",
+   "e": "Les quatre capes de la mànega flexible són:\n• 1a i 3a (vermelles): impermeables i flexibles, acabat llis, estanqueïtat i mínimes pèrdues. ✔\n• 2a: fibres sintètiques, dona la resistència a la pressió.\n• 4a (groga): protegeix de talls i abrasió.",
    "p": "40"
   },
   {
@@ -3674,7 +3674,7 @@
     "A tots dos entra pel centre i surt per la perifèria."
    ],
    "a": 2,
-   "e": "La turbina motora treballa a l'inrevés que el rodet: l'aigua hi entra per la perifèria i surt pel centre. El rodet d'impulsió rep l'aigua pel centre i l'expulsa per centrifugació cap a la perifèria. Tots dos van units per un eix comú.",
+   "e": "A la turbobomba la turbina i el rodet treballen a l'inrevés:\n• Turbina motora: l'aigua entra per la perifèria i surt pel centre. ✔\n• Rodet d'impulsió: rep l'aigua pel centre i l'expulsa per centrifugació cap a la perifèria.\n• Tots dos van units per un eix comú.",
    "p": "30"
   },
   {
@@ -3691,7 +3691,7 @@
     "Raig tens, con d'atac, cortina de protecció i posició FLUSH."
    ],
    "a": 1,
-   "e": "Apartat 6.3.1. La llança pot fer aquests tipus de raig:\n· Raig tens: màxima distància i força d'impacte\n· Con d'atac: el raig s'eixampla i absorbeix més calor\n· Cortina de protecció: protegeix de la radiació\nL'escuma de baixa expansió correspon a les llances d'escuma (apartat 6.3.5), no a un tipus de raig. El «raig pulsat» no apareix en aquesta llista. La posició FLUSH és una posició de màxima obertura per expulsar la brutícia de l'interior de la llança, no un tipus de raig.",
+   "e": "Segons l'apartat 6.3.1, la llança pot fer tres tipus de raig:\n• Raig tens: màxima distància i força d'impacte.\n• Con d'atac: el raig s'eixampla i absorbeix més calor.\n• Cortina de protecció: protegeix de la radiació.\nL'escuma de baixa expansió és de les llances d'escuma, el «raig pulsat» no hi apareix i FLUSH és una posició de neteja, no un tipus de raig.",
    "p": "43-44"
   },
   {
@@ -3708,7 +3708,7 @@
     "De la pressió, de la velocitat de l'aigua a la mànega i de la forma del raig."
    ],
    "a": 1,
-   "e": "Apartat 6.3.2. Per a una mateixa llança, la força de reacció depèn de:\n· La pressió (més pressió, més força de reacció)\n· El cabal (més massa d'aigua en moviment, més reacció)\n· La forma del raig (amb un con molt obert la reacció és menor)\nEl diàmetre de la mànega i la velocitat de l'aigua dins la mànega no figuren com a factors (substitueixen la forma del raig i el cabal). La longitud de la instal·lació és un element de més: afecta les pèrdues de càrrega, no la reacció.",
+   "e": "Segons l'apartat 6.3.2, per a una mateixa llança la força de reacció depèn de:\n• La pressió: més pressió, més reacció.\n• El cabal: més massa d'aigua en moviment, més reacció.\n• La forma del raig: amb un con molt obert la reacció és menor.\nEl diàmetre de la mànega i la velocitat dins la mànega no hi figuren, i la longitud de la instal·lació afecta les pèrdues de càrrega, no la reacció.",
    "p": "44"
   },
   {
@@ -3725,7 +3725,7 @@
     "Llança de cabal variable, llança selectora de cabal, llança automàtica i llança d'escuma."
    ],
    "a": 1,
-   "e": "Apartat 6.3.3. Els principals tipus de llances segons el sistema de regulació del cabal són:\n· Llança de cabal variable (un únic mecanisme modifica alhora cabal i forma del raig)\n· Llança selectora de cabal (comandaments independents)\n· Llança automàtica (manté constant la pressió a la punta)\nEls monitors (apartat 6.3.4) i les llances d'escuma (apartat 6.3.5) són casos especials que el manual tracta a part. Per això sobren tant si substitueixen un tipus com si s'hi afegeixen.",
+   "e": "Segons l'apartat 6.3.3, els tipus de llança per la regulació del cabal són:\n• Cabal variable: un únic mecanisme per al cabal i la forma del raig.\n• Selectora de cabal: comandaments independents.\n• Automàtica: manté constant la pressió a la punta.\nEls monitors i les llances d'escuma són casos especials que el manual tracta a part: sobren tant si substitueixen un tipus com si s'hi afegeixen.",
    "p": "45-47"
   },
   {
@@ -3742,7 +3742,7 @@
     "Una vàlvula de bola amb maneta per obrir o tancar, un capçal giratori per seleccionar el cabal i un selector de la forma del raig."
    ],
    "a": 2,
-   "e": "Apartat 6.3.3 b). La llança selectora de cabal disposa habitualment de tres comandaments:\n· Vàlvula de bola amb maneta per obrir o tancar el pas de l'aigua\n· Capçal giratori per seleccionar la forma del raig (tens o polvoritzat)\n· Selector de cabal, generalment un anell giratori amb diverses posicions\nEl regulador automàtic de pressió és el que caracteritza la llança automàtica. El manòmetre a la punta no és cap dels comandaments. En una opció s'han intercanviat les funcions: el capçal selecciona la forma del raig i el selector, el cabal.",
+   "e": "Segons l'apartat 6.3.3, la llança selectora té tres comandaments:\n• Vàlvula de bola amb maneta: obre o tanca el pas de l'aigua.\n• Capçal giratori: selecciona la forma del raig (tens o polvoritzat).\n• Selector de cabal: anell giratori amb els cabals nominals.\nEl regulador automàtic és propi de la llança automàtica, el manòmetre no és cap comandament i una opció intercanvia les funcions del capçal i del selector.",
    "p": "46"
   },
   {
@@ -3759,7 +3759,7 @@
     "Vàlvules de bola, derivacions en T, reduccions, bifurcacions i trifurcacions, peus d'hidrant i llances."
    ],
    "a": 3,
-   "e": "Apartat 6.1.4. Els accessoris per acoblar a les mànegues són:\n· Vàlvules de bola\n· Derivacions en T\n· Reduccions\n· Bifurcacions i trifurcacions\n· Peus d'hidrant\n· Llances (apartat 6.3)\nEls manòmetres no figuren en aquesta llista (substitueixen els peus d'hidrant). La llista de cinc elements omet les reduccions. Els manegots són conductes d'aspiració que el manual tracta a l'apartat 6.2, no accessoris de la llista (substitueixen les llances).",
+   "e": "Segons l'apartat 6.1.4, els accessoris que s'acoblen als ràcords són:\n• Vàlvules de bola\n• Derivacions en T\n• Reduccions\n• Bifurcacions i trifurcacions\n• Peus d'hidrant\n• Llances\nEls distractors hi afegeixen manòmetres o manegots (que són conductes d'aspiració) o ometen les reduccions.",
    "p": "41"
   },
   {
@@ -3776,7 +3776,7 @@
     "De circulació lliure (per gravetat), de circulació forçada (impulsada per una bomba) i d'esgotament (de la bomba a un desguàs)."
    ],
    "a": 0,
-   "e": "Apartat 6. Segons el recorregut de l'aigua, les instal·lacions o línies són:\n· D'alimentació: des d'un punt de subministrament (dipòsit, bassa, hidrant...) cap a la bomba o cisterna\n· D'atac o extinció: des de la bomba cap al foc\n· D'esgotament: des de la bomba cap a un desguàs (clavegueram, riera...)\nEn una opció s'han intercanviat els recorreguts de l'alimentació i de l'atac. El nom correcte de la línia cap al desguàs és esgotament, no aspiració. Circulació lliure i forçada és la classificació del moviment dels fluids (apartat 4.1.1).",
+   "e": "Segons l'apartat 6, les línies es classifiquen pel recorregut de l'aigua:\n• Alimentació: del punt de subministrament (dipòsit, bassa, hidrant) a la bomba o cisterna.\n• Atac o extinció: de la bomba al foc.\n• Esgotament: de la bomba a un desguàs (clavegueram, riera...).\nUna opció intercanvia alimentació i atac, una altra diu «aspiració» en lloc d'esgotament, i circulació lliure/forçada és una altra classificació (moviment dels fluids).",
    "p": "39"
   },
   {
@@ -3793,7 +3793,7 @@
     "Arrancar material de les superfícies, generar vibracions i soroll, i augmentar l'alçada d'aspiració."
    ],
    "a": 0,
-   "e": "Apartat 4.7. Quan les bombolles de vapor col·lapsen, la cavitació pot:\n· Arrancar material de les superfícies, danyant components de la instal·lació\n· Generar vibracions i soroll\n· Reduir el rendiment hidràulic\nEl desplaçament de mànegues i la ruptura de canonades són danys del cop d'ariet (apartat 4.6). La cavitació no augmenta l'alçada d'aspiració: per evitar-la cal no treballar amb alçades d'aspiració elevades.",
+   "e": "Segons l'apartat 4.7, en col·lapsar les bombolles la cavitació pot:\n• Arrancar material de les superfícies.\n• Generar vibracions i soroll.\n• Reduir el rendiment hidràulic.\nEl desplaçament de mànegues i la ruptura de canonades són danys del cop d'ariet, i la cavitació no augmenta l'alçada d'aspiració (per evitar-la, cal no aspirar a alçades elevades).",
    "p": "28"
   }
  ]

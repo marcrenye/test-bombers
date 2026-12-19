@@ -15,7 +15,7 @@
     "La deflagració"
    ],
    "a": 0,
-   "e": "La reacció termita és una oxidació extremadament ràpida i exotèrmica (supera els 2.500 ºC) entre pols d'alumini i un òxid metàl·lic, que aporta l'oxigen. Exemple: soldadura de vies de tren.",
+   "e": "Segons el manual, les reaccions d'oxidació es classifiquen per la seva rapidesa:\n• Oxidació lenta: velocitat molt baixa i temperatura propera a l'ambient, sense flama ni augment perceptible de temperatura. Exemple: el rovell del ferro.\n• Combustió: reacció molt ràpida i energètica, amb calor i llum i sovint flama. Exemple: una foguera.\n• Reacció termita: oxidació extremadament ràpida i exotèrmica (més de 2.500 ºC) entre pols d'alumini i un òxid metàl·lic, que aporta l'oxigen. Exemple: soldadura de vies de tren. ✔\nLa combustió lenta i la deflagració són tipus de combustió segons la velocitat de propagació.",
    "p": "5-6"
   },
   {
@@ -45,7 +45,7 @@
     "Reacció termita"
    ],
    "a": 2,
-   "e": "L'oxidació lenta té lloc a velocitats molt baixes i temperatures properes a l'ambient, sense augment perceptible de temperatura ni flama. Exemple: el rovell del ferro.",
+   "e": "Segons el manual, les reaccions d'oxidació es classifiquen per la seva rapidesa:\n• Oxidació lenta: velocitat molt baixa i temperatura propera a l'ambient, sense flama ni augment perceptible de temperatura. Exemple: el rovell del ferro. ✔\n• Combustió: reacció molt ràpida i energètica, amb calor i llum i sovint flama. Exemple: una foguera.\n• Reacció termita: oxidació extremadament ràpida i exotèrmica (més de 2.500 ºC) entre pols d'alumini i un òxid metàl·lic, que aporta l'oxigen. Exemple: soldadura de vies de tren.\nLa combustió lenta (una brasa) i la combustió espontània (font d'ignició química) són conceptes diferents.",
    "p": "5"
   },
   {
@@ -60,7 +60,7 @@
     "Oxidació lenta"
    ],
    "a": 1,
-   "e": "La combustió lenta es produeix sense flama visible, amb despreniment de calor molt gradual. És la d'una soca (brasa) o una cigarreta. No s'ha de confondre amb l'oxidació lenta, que no és combustió.",
+   "e": "Segons la velocitat de propagació, el manual distingeix:\n• Combustió lenta: sense flama visible, calor molt gradual. Exemple: una brasa o una cigarreta. ✔\n• Combustió ràpida: el foc, amb flama, calor i llum intenses i velocitat moderada.\n• Explosió: combustió extremadament ràpida; si és subsònica (més d'1 m/s) és deflagració, i si és supersònica, detonació.\nParany: l'oxidació lenta (el rovell) no és cap combustió.",
    "p": "6"
   },
   {
@@ -75,7 +75,7 @@
     "Vermella i lluminosa"
    ],
    "a": 1,
-   "e": "La combustió completa (calderes, motors) sol tenir flama blava i estable. Les flames taronges o grogues amb fum negre indiquen combustió incompleta.",
+   "e": "Segons el manual, el color de la flama indica el tipus de combustió:\n• Combustió completa (calderes, motors): flama blava i estable. ✔\n• Combustió incompleta: flames taronges o grogues, sovint amb molt fum negre; genera CO i sutge.",
    "p": "7-8"
   },
   {
@@ -135,7 +135,7 @@
     "No combustibles"
    ],
    "a": 2,
-   "e": "Entre els materials molt inflamables hi ha gasolina, gas natural, cel·luloide, poliestirè expandit i alguns sòlids en pols. Inflamables: alcohol, acetona. Combustibles: fusta, cartró, gasoil.",
+   "e": "Classificació bàsica de la reacció al foc del manual:\n• No combustibles: no cremen. Exemples: roca, vidre, ceràmica, metalls en massa.\n• Combustibles: cremen, però necessiten una aportació d'energia considerable. Exemples: fusta, cartró, plàstics, gasoil.\n• Inflamables: s'encenen amb facilitat fins i tot a temperatura ambient. Exemples: alcohol, acetona.\n• Molt inflamables: s'encenen amb fonts d'ignició mínimes i propaguen el foc molt ràpid. Exemples: gasolina, gas natural, cel·luloide (pilota de ping-pong), porexpan, alguns sòlids en pols. ✔",
    "p": "10"
   },
   {
@@ -150,7 +150,7 @@
     "EN 3-7"
    ],
    "a": 1,
-   "e": "Les Euroclasses es recullen a la norma EN 13501-1. La UNE-EN 2 és la de les classes de foc.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n· A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n· A2: equivalent a no combustible, sense contribució al foc en grau menor.\n· B: combustible, contribució molt limitada.\n· C: combustible, contribució limitada.\n· D: combustible, contribució mitjana.\n· E: combustible, contribució alta.\n· F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
+   "e": "Les Euroclasses es recullen a la norma EN 13501-1. La UNE-EN 2 és la de les classes de foc.\n\nEuroclasses de reacció al foc (UNE-EN 13501-1):\n• A1: equivalent a no combustible, sense contribució al foc en grau màxim.\n• A2: equivalent a no combustible, sense contribució al foc en grau menor.\n• B: combustible, contribució molt limitada.\n• C: combustible, contribució limitada.\n• D: combustible, contribució mitjana.\n• E: combustible, contribució alta.\n• F: comportament no determinat o no classificat.\nFums (smoke): s1 baixa, s2 mitjana, s3 elevada (velocitat i quantitat d'emissió).\nGotes o partícules inflamades (drop): d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat.\nExemple: sostres i parets de zones ocupables, C-s2,d0. (Tema 23, pàg. 11)",
    "p": "10"
   },
   {
@@ -165,7 +165,7 @@
     "Temperatura a la qual el combustible arriba a la concentració del seu límit superior d'inflamabilitat"
    ],
    "a": 0,
-   "e": "Punt de combustió: flama continuada un cop encès. El punt d'inflamació només dona una ignició momentània; l'autoignició no necessita font externa.",
+   "e": "El manual defineix tres temperatures:\n• Punt d'inflamació (flash point): els vapors s'encenen momentàniament amb una font d'ignició, però la flama s'apaga.\n• Punt de combustió (fire point): els vapors mantenen la flama de forma continuada un cop encesa; és lleugerament superior al d'inflamació. ✔\n• Autoignició: el combustible s'encén espontàniament sense cap font externa; és molt més alta que la de combustió.\nEl límit superior d'inflamabilitat és una concentració, no una temperatura.",
    "p": "10"
   },
   {
@@ -210,7 +210,7 @@
     "60 ºC"
    ],
    "a": 2,
-   "e": "Gasolina: punt d'inflamació < -20 ºC. 12 ºC és l'alcohol etílic, 35 ºC l'aiguarràs i 60 ºC el gasoil.",
+   "e": "Taula de punts d'inflamació del manual (líquids):\n• Gasolina: inferior a -20 ºC. ✔\n• Acetona: -19 ºC.\n• Alcohol etílic: 12 ºC.\n• Aiguarràs: 35 ºC.\n• Gasoil: 60 ºC.",
    "p": "11"
   },
   {
@@ -225,7 +225,7 @@
     "Acetilè"
    ],
    "a": 1,
-   "e": "Hidrogen 560 ºC, metà 540 ºC, propà 465 ºC, etilè 425 ºC, butà 360 ºC i acetilè 350 ºC.",
+   "e": "Temperatures d'autoinflamació dels gasos, segons la taula del manual:\n• Hidrogen: 560 ºC. ✔\n• Metà: 540 ºC.\n• Propà: 465 ºC.\n• Etilè: 425 ºC.\n• Butà: 360 ºC.\n• Acetilè: 350 ºC.",
    "p": "11"
   },
   {
@@ -240,7 +240,7 @@
     "Gasolina"
    ],
    "a": 0,
-   "e": "Hidrogen 4-75% (rang 71%), CO 12,5-74% (61,5%), metà 5-15% (10%), gasolina 1,4-7,6% (6,2%).",
+   "e": "Rangs d'inflamabilitat de la taula del manual (LII–LSI, rang):\n• Hidrogen: 4–75% (71%). ✔\n• Monòxid de carboni: 12,5–74% (61,5%).\n• Metà: 5–15% (10%).\n• Propà: 2,1–9,5% (7,4%).\n• Butà: 1,8–8,4% (6,6%).\n• Gasolina: 1,4–7,6% (6,2%).",
    "p": "12"
   },
   {
@@ -255,7 +255,7 @@
     "Explota però no manté la flama de forma contínua"
    ],
    "a": 0,
-   "e": "Per sota de l'LII hi ha massa poc combustible (barreja pobra) i no crema ni explota. Per sobre de l'LSI la barreja és massa rica.",
+   "e": "El manual defineix els límits d'inflamabilitat així:\n• Per sota de l'LII: barreja massa pobra (poc combustible); no crema ni explota. ✔\n• Entre l'LII i l'LSI (rang d'inflamabilitat): la barreja pot encendre's i cremar o explotar.\n• Per sobre de l'LSI: barreja massa rica (poc oxigen); tampoc crema ni explota.",
    "p": "11-12"
   },
   {
@@ -285,7 +285,7 @@
     "Aproximadament 3,1"
    ],
    "a": 2,
-   "e": "Propà ≈ 1,55 (més pesat que l'aire). Metà ≈ 0,55, CO ≈ 0,97 i toluè ≈ 3,1.",
+   "e": "Densitats de vapor relatives a l'aire (aire = 1), segons el manual:\n• Metà ≈ 0,55: més lleuger que l'aire; puja cap al sostre.\n• Monòxid de carboni ≈ 0,97: semblant a l'aire.\n• Propà ≈ 1,55: més pesat que l'aire; s'acumula a les zones baixes. ✔\n• Toluè ≈ 3,1: molt més pesat que l'aire.",
    "p": "13"
   },
   {
@@ -300,7 +300,7 @@
     "Es dispersen ràpidament a l'aire lliure i no representen risc d'ignició"
    ],
    "a": 1,
-   "e": "Els vapors més pesats que l'aire baixen i s'acumulen en fosses o soterranis, creen 'llacs' de vapor i poden viatjar fins a una font d'ignició. Els lleugers s'acumulen als sostres.",
+   "e": "Segons el manual, el comportament dels vapors depèn de la seva densitat relativa a l'aire:\n• Densitat > 1 (propà, butà, gasolina): baixen i s'acumulen en zones baixes, fosses o soterranis; formen «llacs» de vapor i poden viatjar pel terra fins a una font d'ignició. ✔\n• Densitat < 1 (metà, hidrogen): pugen i s'acumulen als sostres, on poden formar capes explosives.\n• Densitat ≈ 1 (CO): es barregen fàcilment amb l'aire per tot l'espai.",
    "p": "13"
   },
   {
@@ -315,7 +315,7 @@
     "120 MJ/kg"
    ],
    "a": 1,
-   "e": "Fusta de pi seca 18,5 MJ/kg; gasoil i polietilè 43; metà 50; hidrogen 120 MJ/kg.",
+   "e": "Poder calorífic inferior (PCI) de la taula del manual:\n• Hidrogen: 120 MJ/kg.\n• Metà: 50 MJ/kg.\n• Propà: 46,3; butà: 45,7; gasolina: 44 MJ/kg.\n• Gasoil i polietilè: 43 MJ/kg.\n• Fusta de pi seca: 18,5 MJ/kg. ✔",
    "p": "14"
   },
   {
@@ -360,7 +360,7 @@
     "En una atmosfera de neó"
    ],
    "a": 2,
-   "e": "Com a exemple d'altres comburents gasosos, el manual indica que l'alumini o el magnesi poden cremar en atmosfera de nitrogen (N2).",
+   "e": "Segons el manual, a part de l'oxigen de l'aire hi ha altres comburents:\n• Oxigen en compostos: bateries de ió liti en thermal runaway, nitrats, clorats, peròxids.\n• Altres comburents gasosos: els hidrocarburs poden cremar en clor; l'alumini o el magnesi, en nitrogen; l'hidrogen, en clor gasós.\nPer tant, l'alumini i el magnesi poden cremar en atmosfera de nitrogen. ✔\nL'argó, l'heli i el neó no hi surten.",
    "p": "14"
   },
   {
@@ -375,7 +375,7 @@
     "Elèctrica"
    ],
    "a": 2,
-   "e": "Les fonts químiques inclouen les reaccions exotèrmiques i la combustió espontània (oxidació o processos bacterians que acumulen calor).",
+   "e": "El manual classifica les fonts d'ignició en quatre grups:\n• Tèrmiques: flames obertes, materials incandescents, superfícies calentes, soldadura i oxitall, llamps o efecte lupa.\n• Mecàniques: fricció i fregament, i guspires per impacte (esmoladores, motoserres, maquinària agrícola, rodes de tren).\n• Elèctriques: sobrecàrregues, curtcircuits, guspires elèctriques i arcs voltaics.\n• Químiques: reaccions exotèrmiques i combustió espontània (teles amb oli, fenc, matèria orgànica). ✔",
    "p": "15"
   },
   {
@@ -390,7 +390,7 @@
     "Química"
    ],
    "a": 1,
-   "e": "Les guspires mecàniques per impacte (eines, maquinària agrícola, rodes de tren) i la fricció són fonts mecàniques.",
+   "e": "El manual classifica les fonts d'ignició en quatre grups:\n• Tèrmiques: flames obertes, materials incandescents, superfícies calentes, soldadura i oxitall, llamps o efecte lupa.\n• Mecàniques: fricció i fregament, i guspires per impacte (esmoladores, motoserres, maquinària agrícola, rodes de tren). ✔\n• Elèctriques: sobrecàrregues, curtcircuits, guspires elèctriques i arcs voltaics.\n• Químiques: reaccions exotèrmiques i combustió espontània (teles amb oli, fenc, matèria orgànica).",
    "p": "15"
   },
   {
@@ -540,7 +540,7 @@
     "Rollover"
    ],
    "a": 1,
-   "e": "L'spalling és el despreniment de la capa superficial del formigó, que deixa al descobert el ferro intern.",
+   "e": "Cada terme designa un fenomen diferent:\n• Spalling: despreniment de la capa superficial del formigó per l'evaporació de l'aigua interna; deixa al descobert el ferro. ✔\n• Flashover: transició ràpida a un incendi totalment desenvolupat, en què totes les superfícies s'encenen gairebé alhora.\n• Boil-over: ebullició sobtada de l'aigua del fons d'un recipient d'hidrocarburs, que projecta el combustible encès.\n• Rollover: no el descriu el manual.",
    "p": "22"
   },
   {
@@ -585,7 +585,7 @@
     "Tèrmic, resultat de l'acumulació de calor i la radiació"
    ],
    "a": 3,
-   "e": "A diferència del backdraft (manca i entrada sobtada d'oxigen), el flashover és principalment tèrmic.",
+   "e": "El manual contraposa els dos fenòmens extrems:\n• Flashover: fenomen principalment tèrmic, per l'acumulació de calor i la radiació. ✔\n• Backdraft: fenomen causat per la manca d'oxigen i la seva entrada sobtada.",
    "p": "23"
   },
   {
@@ -645,7 +645,7 @@
     "Inhibició"
    ],
    "a": 0,
-   "e": "L'eliminació del combustible s'anomena inanició o separació (tallar el gas, retirar material, cremes d'eixamplament).",
+   "e": "Les tècniques d'extinció eliminen un costat del tetraedre del foc:\n• Inanició o separació: retirar o separar el combustible (tallar el gas, retirar material, cremes d'eixamplament). ✔\n• Sufocació: eliminar o reduir l'oxigen (tapa, manta ignífuga, escuma, sorra, CO2).\n• Refredament: reduir la temperatura per sota del punt d'ignició; és la tècnica més comuna i eficaç.\n• Inhibició: trencar la reacció en cadena (pols químiques, substituts dels halons).",
    "p": "26"
   },
   {
@@ -660,7 +660,7 @@
     "El refredament"
    ],
    "a": 3,
-   "e": "L'eliminació de la calor (refredament) és la tècnica més comuna i eficaç.",
+   "e": "Les tècniques d'extinció eliminen un costat del tetraedre del foc:\n• Inanició o separació: retirar o separar el combustible (tallar el gas, retirar material, cremes d'eixamplament).\n• Sufocació: eliminar o reduir l'oxigen (tapa, manta ignífuga, escuma, sorra, CO2).\n• Refredament: reduir la temperatura per sota del punt d'ignició; és la tècnica més comuna i eficaç. ✔\n• Inhibició: trencar la reacció en cadena (pols químiques, substituts dels halons).",
    "p": "27"
   },
   {
@@ -675,7 +675,7 @@
     "Saponificació"
    ],
    "a": 3,
-   "e": "Els greixos de cuina (classe F) tenen un punt d'autoignició molt alt i requereixen agents que actuen per saponificació (transformen el greix en sabó).",
+   "e": "Cada mecanisme o agent s'associa a una situació diferent:\n• Saponificació: és el que requereixen els focs de classe F (olis i greixos de cuina), perquè transforma el greix en sabó, que no crema. ✔\n• Inhibició química: trencar la reacció en cadena (pols químiques, substituts dels halons).\n• Dilució: és com actuen els gasos inerts, que dilueixen l'oxigen.\n• Encapsulament: és com actuen alguns additius moderns de l'aigua (F-500, eFP-600).",
    "p": "27"
   },
   {
@@ -720,7 +720,7 @@
     "Spalling"
    ],
    "a": 0,
-   "e": "El boil-over es produeix quan l'aigua sobreescalfada al fons del recipient bull de cop i projecta el combustible encès.",
+   "e": "Cada terme designa un fenomen diferent:\n• Boil-over: l'aigua sobreescalfada del fons d'un recipient d'hidrocarburs bull de cop i projecta el combustible encès. ✔\n• Backdraft: reignició explosiva d'un incendi amb ventilació limitada quan entra aire sobtadament.\n• Spalling: despreniment de la capa superficial del formigó.\n• BLEVE: no el descriu aquest manual.",
    "p": "29"
   },
   {
@@ -735,7 +735,7 @@
     "Els escumògens"
    ],
    "a": 0,
-   "e": "Els espesseïdors augmenten la viscositat i redueixen el drenatge. Els humectants redueixen la tensió superficial.",
+   "e": "Additius de l'aigua segons el manual:\n• Humectants o tensioactius: redueixen la tensió superficial i milloren la penetració en materials porosos (classe A).\n• Espesseïdors: augmenten la viscositat, fan l'aigua més adherent a superfícies verticals i redueixen el drenatge. ✔\n• Escumògens: barrejats amb aigua i aire, generen escuma per a la sufocació.\n• Encapsulants: encapsulen les partícules de combustible i els vapors inflamables (F-500, eFP-600).",
    "p": "29"
   },
   {
@@ -765,7 +765,7 @@
     "Les escumes proteíniques (P) d'origen animal"
    ],
    "a": 2,
-   "e": "Les escumes lliures de fluor (3F o FFF) són la nova generació i l'opció prioritària; AFFF i FFFP estan prohibides des del 4 de juliol de 2025.",
+   "e": "Tipus d'escuma segons la composició, al manual:\n• Proteíniques (P): proteïnes animals hidrolitzades; gran estabilitat i resistència a la calor, però fluïdesa més lenta.\n• Fluoroproteíniques (FP i FFFP): base proteínica amb additius fluorats (PFAS); les FFFP formen pel·lícula i estan prohibides des del 4 de juliol de 2025.\n• Sintètiques (S): tensioactius i polímers d'origen sintètic.\n• AFFF: sintètiques que formen pel·lícula aquosa gràcies als PFAS; prohibides des del 4 de juliol de 2025.\n• Lliures de fluor (3F o FFF): sense PFAS; són la nova generació i l'opció prioritària actual. ✔",
    "p": "30"
   },
   {
@@ -780,7 +780,7 @@
     "Coeficient d'expansió molt elevat i baixa estabilitat"
    ],
    "a": 1,
-   "e": "Les proteíniques es basen en proteïnes animals hidrolitzades: gran estabilitat i resistència a la calor, però fluïdesa més lenta.",
+   "e": "Tipus d'escuma segons la composició, al manual:\n• Proteíniques (P): proteïnes animals hidrolitzades; gran estabilitat i resistència a la calor, però fluïdesa més lenta. ✔\n• Fluoroproteíniques (FP i FFFP): base proteínica amb additius fluorats (PFAS); les FFFP formen pel·lícula i estan prohibides des del 4 de juliol de 2025.\n• Sintètiques (S): tensioactius i polímers d'origen sintètic.\n• AFFF: sintètiques que formen pel·lícula aquosa gràcies als PFAS; prohibides des del 4 de juliol de 2025.\n• Lliures de fluor (3F o FFF): sense PFAS; són la nova generació i l'opció prioritària actual.",
    "p": "30"
   },
   {
@@ -855,7 +855,7 @@
     "En acetat de potassi"
    ],
    "a": 2,
-   "e": "La pols BC sol estar basada en bicarbonat de sodi o potassi; la ABC en fosfat monoamònic.",
+   "e": "Tipus de pols química seca segons el manual:\n• Pols ABC (polivalent): la més comuna; focs de classe A, B i C; sobretot fosfat monoamònic.\n• Pols BC (convencional): focs de classe B i C; sol estar basada en bicarbonat de sodi o de potassi. ✔\n• Pols especials: per a focs de metalls (classe D), formulades per a cada metall o grup de metalls.",
    "p": "32"
   },
   {
@@ -915,7 +915,7 @@
     "Per inhibició química, amb efecte secundari de refredament"
    ],
    "a": 3,
-   "e": "Els substituts dels halons actuen principalment per inhibició química, amb un efecte secundari de refredament.",
+   "e": "Agents extintors gasosos segons el manual:\n• CO2: sufocació (principal) i refredament (secundari); a concentració extintora és ràpidament mortal.\n• Gasos inerts (nitrogen, argó, IG-55, IG-541): exclusivament sufocació, diluint l'oxigen fins al 10-12,5%.\n• Halons: inhibició química; prohibits des del 1994 (Protocol de Montreal), excepte usos crítics.\n• Substituts dels halons (HFC, FK-5-1-12): inhibició química (principal) i refredament (secundari). ✔",
    "p": "35"
   },
   {
@@ -951,7 +951,7 @@
     "BLEVE."
    ],
    "a": 2,
-   "e": "El backdraft és una reignició explosiva per entrada sobtada d'aire en un recinte amb ventilació limitada i gasos de piròlisi acumulats. El flashover és un fenomen tèrmic.",
+   "e": "Cada terme designa un fenomen diferent:\n• Backdraft: reignició explosiva quan entra aire sobtadament en un recinte amb poc oxigen i ple de gasos de piròlisi sense cremar. ✔\n• Flashover: transició ràpida a incendi totalment desenvolupat; és principalment tèrmic.\n• HRRPUA i BLEVE: no descriuen aquest fenomen.",
    "p": "22-23"
   },
   {
@@ -969,7 +969,7 @@
     "Propà."
    ],
    "a": 0,
-   "e": "LII: CO 12,5%, metà 5%, propà 2,1%, butà 1,8%. El més alt és el del monòxid de carboni.",
+   "e": "Límit inferior d'inflamabilitat (LII) segons la taula del manual:\n• Monòxid de carboni: 12,5%. ✔\n• Metà: 5%.\n• Propà: 2,1%.\n• Butà: 1,8%.",
    "p": "12"
   },
   {
@@ -987,7 +987,7 @@
     "Els focs que impliquen metalls combustibles són de classe D."
    ],
    "a": 3,
-   "e": "Classe D: metalls combustibles. No existeix classe E, la K és d'altres normes (ara F) i els sòlids liquables són classe B.",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani). ✔\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.",
    "p": "27-28"
   },
   {
@@ -1023,7 +1023,7 @@
     "Té una velocitat de progressió més gran que una combustió latent."
    ],
    "a": 1,
-   "e": "La deflagració es propaga a més d'1 m/s però per sota de la velocitat del so (subsònica); superar els 340 m/s és propi de la detonació.",
+   "e": "Segons el manual, les explosions es diferencien per la velocitat del front de reacció:\n• Deflagració: més d'1 m/s però per sota de la velocitat del so (subsònica); pressió notable, però sense ona de xoc d'alta energia.\n• Detonació: velocitat supersònica (superior a la del so, uns 340 m/s); crea una potent ona de xoc.\nPer tant, una ona de sobrepressió de més de 340 m/s no correspon a la deflagració, sinó a la detonació. ✔",
    "p": "6"
   },
   {
@@ -1059,7 +1059,7 @@
     "F"
    ],
    "a": 2,
-   "e": "Segons la UNE-EN 2, els metalls combustibles (magnesi, alumini, sodi...) són classe D.",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani). ✔\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.",
    "p": "27"
   },
   {
@@ -1077,7 +1077,7 @@
     "Totes 3 substàncies tenen el mateix LII."
    ],
    "a": 0,
-   "e": "LII del butà 1,8%, propà 2,1% i metà 5%: el del butà és inferior al del propà.",
+   "e": "Límit inferior d'inflamabilitat (LII) segons la taula del manual:\n• Monòxid de carboni: 12,5%.\n• Metà: 5%.\n• Propà: 2,1%.\n• Butà: 1,8%.\nPer tant:\n• El LII del butà (1,8%) és inferior al del propà (2,1%): certa. ✔\n• El del propà no és superior al del metà, ni el del metà és inferior al del butà, i no tenen el mateix LII.",
    "p": "12"
   },
   {
@@ -1095,7 +1095,7 @@
     "La transferència d’energia en forma de calor per convecció és un procés de transmissió basat en el contacte directe entre els cossos, sempre amb intercanvi de matèria."
    ],
    "a": 1,
-   "e": "La conducció és transferència de calor per contacte directe entre molècules. La radiació va per ones electromagnètiques i la convecció per moviment d'un fluid.",
+   "e": "Els tres mecanismes de transmissió de la calor:\n• Conducció: contacte directe entre molècules, sense desplaçament de matèria; principal en sòlids. ✔\n• Convecció: moviment d'un fluid (líquid o gas); els fluids calents pugen i els freds baixen.\n• Radiació: ones electromagnètiques en línia recta i en totes direccions; no necessita medi i pot viatjar pel buit.\nEls distractors fallen: la radiació no va «de fred a calent» ni per ones electromecàniques, la conducció no és moviment de fluid, i la convecció no és contacte directe.",
    "p": "19"
   },
   {
@@ -1113,7 +1113,7 @@
     "En les detonacions no fa falta mai aportació d’energia o focus d’ignició, ja que es produeixen sempre per sobrepressió."
    ],
    "a": 0,
-   "e": "La detonació es propaga a velocitat supersònica (superior a la del so) i crea una ona de xoc destructiva.",
+   "e": "Segons el manual, les explosions es diferencien per la velocitat del front de reacció:\n• Deflagració: més d'1 m/s però per sota de la velocitat del so (subsònica); pressió notable, però sense ona de xoc d'alta energia.\n• Detonació: velocitat supersònica (superior a la del so, uns 340 m/s); crea una potent ona de xoc. ✔",
    "p": "6"
   },
   {
@@ -1131,7 +1131,7 @@
     "En el backdraft es produeix la ignició de tots els materials combustibles del recinte de manera sobrevinguda."
    ],
    "a": 1,
-   "e": "El flashover és la transició ràpida a incendi totalment desenvolupat en què totes les superfícies combustibles s'encenen gairebé simultàniament.",
+   "e": "El manual contraposa els dos fenòmens:\n• Flashover: transició ràpida en què tots els materials combustibles del recinte s'encenen de manera sobtada i gairebé simultània. ✔\n• Backdraft: reignició explosiva per entrada sobtada d'aire en un recinte amb ventilació limitada.\nCap dels dos és un augment de propagació progressiu, lent i previsible.",
    "p": "23"
   },
   {
@@ -1149,7 +1149,7 @@
     "Classes A, B, C, D."
    ],
    "a": 1,
-   "e": "Les classes de foc són A, B, C, D i F. No existeix classe E (focs elèctrics).",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani).\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.\nPer tant, les cinc classes són A, B, C, D i F. ✔",
    "p": "27-28"
   },
   {
@@ -1167,7 +1167,7 @@
     "C."
    ],
    "a": 2,
-   "e": "L'alumini és un metall combustible: classe D.",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani). ✔\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.",
    "p": "27"
   },
   {
@@ -1185,7 +1185,7 @@
     "Comburent, combustible i reacció en cadena."
    ],
    "a": 1,
-   "e": "El triangle del foc el formen combustible, comburent i calor (energia d'activació o font d'ignició). La reacció en cadena és el quart element del tetraedre.",
+   "e": "Cal distingir el triangle del tetraedre del foc:\n• Triangle: combustible, comburent i calor (energia d'activació o font d'ignició). ✔\n• Tetraedre: afegeix la reacció en cadena com a quart element.\nLa inflamabilitat no és cap element del triangle.",
    "p": "8"
   },
   {
@@ -1203,7 +1203,7 @@
     "Ozó (O3)."
    ],
    "a": 1,
-   "e": "El CO és un gas combustible (té límits d'inflamabilitat), no un comburent. L'oxigen i els peròxids sí que ho són.",
+   "e": "El manual distingeix combustibles i comburents:\n• Oxigen (O2): comburent per excel·lència.\n• Peròxid d'hidrogen (aigua oxigenada): comburent (oxigen en compostos).\n• Monòxid de carboni (CO): és un gas combustible, amb límits d'inflamabilitat del 12,5 al 74%; no és comburent. ✔\nL'ozó no surt al manual, però és una forma d'oxigen.",
    "p": "12 i 14"
   },
   {
@@ -1221,7 +1221,7 @@
     "La transferència d’energia en forma de calor per conducció és un procés de transmissió basat en el contacte directe entre els cossos, sempre amb intercanvi de matèria."
    ],
    "a": 0,
-   "e": "La radiació es transmet per ones electromagnètiques i no necessita medi físic: pot viatjar pel buit.",
+   "e": "Els tres mecanismes de transmissió de la calor:\n• Conducció: contacte directe entre molècules, sense desplaçament de matèria; principal en sòlids.\n• Convecció: moviment d'un fluid (líquid o gas); els fluids calents pugen i els freds baixen.\n• Radiació: ones electromagnètiques en línia recta i en totes direccions; no necessita medi i pot viatjar pel buit. ✔\nEls distractors intercanvien els mecanismes: el contacte directe és la conducció (sense intercanvi de matèria) i el moviment de fluid és la convecció.",
    "p": "19"
   },
   {
@@ -1239,7 +1239,7 @@
     "F"
    ],
    "a": 3,
-   "e": "Els focs d'olis i greixos de cuina són classe F (abans K en altres normes).",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani).\n• F: olis i greixos de cuina (abans K en altres normes). ✔\nNo existeix la classe E: l'electricitat no crema.",
    "p": "27"
   },
   {
@@ -1257,7 +1257,7 @@
     "En les deflagracions no és necessària aportació d’energia o focus d’ignició."
    ],
    "a": 2,
-   "e": "La deflagració és subsònica: supera 1 m/s però no la velocitat del so.",
+   "e": "Segons el manual, les explosions es diferencien per la velocitat del front de reacció:\n• Deflagració: més d'1 m/s però per sota de la velocitat del so (subsònica); pressió notable, però sense ona de xoc d'alta energia. ✔\n• Detonació: velocitat supersònica (superior a la del so, uns 340 m/s); crea una potent ona de xoc.",
    "p": "6"
   },
   {
@@ -1311,7 +1311,7 @@
     "La reacció en cadena és l’energia mínima perquè s’iniciï la reacció de combustió."
    ],
    "a": 1,
-   "e": "El comburent pot ser una substància diferent de l'oxigen (clor, oxigen en compostos com nitrats o peròxids).",
+   "e": "El comburent no sempre és oxigen de l'aire:\n• Combustió sense oxigen: possible; per exemple, els hidrocarburs poden cremar en clor i l'alumini o el magnesi en nitrogen. ✔\n• Només combustible i comburent: fals; també cal calor (energia d'activació).\n• Combustió sense comburent: fals; el comburent és imprescindible.\n• Reacció en cadena com a energia mínima: fals; l'energia mínima és l'energia d'activació.",
    "p": "8 i 14"
   },
   {
@@ -1383,7 +1383,7 @@
     "Mecànica."
    ],
    "a": 0,
-   "e": "La radiació solar concentrada (efecte lupa) és un fenomen natural dins les fonts tèrmiques.",
+   "e": "El manual classifica les fonts d'ignició en quatre grups:\n• Tèrmiques: flames obertes, materials incandescents, superfícies calentes, soldadura i oxitall, llamps o efecte lupa. ✔\n• Mecàniques: fricció i fregament, i guspires per impacte (esmoladores, motoserres, maquinària agrícola, rodes de tren).\n• Elèctriques: sobrecàrregues, curtcircuits, guspires elèctriques i arcs voltaics.\n• Químiques: reaccions exotèrmiques i combustió espontània (teles amb oli, fenc, matèria orgànica).",
    "p": "15"
   },
   {
@@ -1455,7 +1455,7 @@
     "Qualsevol barreja de gas natural i aire per sobre del 15% és susceptible d’inflamar-se amb la presència d’una font de calor"
    ],
    "a": 2,
-   "e": "Per sobre de l'LSI (15% en el metà/gas natural) la barreja és massa rica i no crema ni explota.",
+   "e": "Per al metà (gas natural), el manual dona un rang d'inflamabilitat del 5 al 15%:\n• Per sobre del 15% (LSI): barreja massa rica; en condicions normals no s'inflama. ✔\n• Entre el 5 i el 15%: barreja que pot cremar o explotar amb una font d'ignició.\n• Per sota del 5% (LII): barreja massa pobra; no crema.\nEls distractors confonen l'LSI amb un límit d'emmagatzematge o diuen que per sobre del 15% s'inflama.",
    "p": "12"
   },
   {
@@ -1509,7 +1509,7 @@
     "Convecció"
    ],
    "a": 0,
-   "e": "La mà s'escalfa sense contacte ni corrent de fluid ascendent: és radiació (ones electromagnètiques en línia recta i en totes direccions).",
+   "e": "Els tres mecanismes de transmissió de la calor:\n• Conducció: contacte directe entre molècules, sense desplaçament de matèria; principal en sòlids.\n• Convecció: moviment d'un fluid (líquid o gas); els fluids calents pugen i els freds baixen.\n• Radiació: ones electromagnètiques en línia recta i en totes direccions; no necessita medi i pot viatjar pel buit. ✔\nAl costat del radiador no hi ha contacte ni corrent ascendent cap a la mà: és radiació. «Irradiació» no és cap dels tres mecanismes.",
    "p": "19"
   },
   {
@@ -1527,7 +1527,7 @@
     "Monòxid de carbono"
    ],
    "a": 3,
-   "e": "El monòxid de carboni és inflamable (LII 12,5%, LSI 74%). Argó, nitrogen i CO2 són agents extintors.",
+   "e": "Cal distingir els gasos inflamables dels agents extintors:\n• Monòxid de carboni: inflamable (LII 12,5%, LSI 74%). ✔\n• Argó i nitrogen: gasos inerts que s'usen per sufocació.\n• Diòxid de carboni: agent extintor per sufocació.",
    "p": "12"
   },
   {
@@ -1563,7 +1563,7 @@
     "Pot mantenir-se la combustió incandescent"
    ],
    "a": 3,
-   "e": "Per sota del 14% la flama s'extingeix, però la combustió sense flama (brases) pot continuar amb un 5-8% d'oxigen.",
+   "e": "Segons el manual, l'efecte de l'oxigen depèn de la concentració:\n• 21%: l'aire normal.\n• 16%: mínim que necessita la majoria de focs.\n• Per sota del 14%: la flama s'extingeix en la majoria de combustibles.\n• 5-8%: encara pot continuar la combustió sense flama (incandescent o brases). ✔\nPer això un 6% no garanteix l'extinció, però sí que elimina la flama.",
    "p": "16"
   },
   {
@@ -1581,7 +1581,7 @@
     "La temperatura mínima a la qual el combustible fa flama, sense necessitat d’un punt d’ignició"
    ],
    "a": 0,
-   "e": "El punt d'inflamació és la temperatura mínima a la qual el combustible emet prou vapors per encendre's en presència d'una font d'ignició.",
+   "e": "El manual defineix tres temperatures:\n• Punt d'inflamació (flash point): els vapors s'encenen momentàniament amb una font d'ignició, però la flama s'apaga. ✔\n• Punt de combustió (fire point): els vapors mantenen la flama de forma continuada un cop encesa; és lleugerament superior al d'inflamació.\n• Autoignició: el combustible s'encén espontàniament sense cap font externa; és molt més alta que la de combustió.",
    "p": "10"
   },
   {
@@ -1599,7 +1599,7 @@
     "Pot ser de classe A, B o C"
    ],
    "a": 2,
-   "e": "L'acetilè és un gas inflamable: classe C.",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen). ✔\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani).\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.",
    "p": "27"
   },
   {
@@ -1653,7 +1653,7 @@
     "Pols especial per metall, com Metal Guard."
    ],
    "a": 0,
-   "e": "Dels agents proposats, només la pols ABC (fosfat monoamònic) és efectiva en focs de classe A; la BC només ho és en B i C.",
+   "e": "Tipus de pols química seca segons el manual:\n• Pols ABC (polivalent): la més comuna; focs de classe A, B i C; sobretot fosfat monoamònic. ✔\n• Pols BC (convencional): focs de classe B i C; sol estar basada en bicarbonat de sodi o de potassi.\n• Pols especials: per a focs de metalls (classe D), formulades per a cada metall o grup de metalls.\nNomés la ABC és eficaç en focs de classe A; la BC no ho és, i les pols especials són per a metalls.",
    "p": "32"
   },
   {
@@ -1671,7 +1671,7 @@
     "Inanició."
    ],
    "a": 0,
-   "e": "Els substituts dels halons (agents nets halogenats com els HFC) actuen principalment per inhibició química.",
+   "e": "Agents extintors gasosos segons el manual:\n• CO2: sufocació (principal) i refredament (secundari); a concentració extintora és ràpidament mortal.\n• Gasos inerts (nitrogen, argó, IG-55, IG-541): exclusivament sufocació, diluint l'oxigen fins al 10-12,5%.\n• Halons: inhibició química; prohibits des del 1994 (Protocol de Montreal), excepte usos crítics.\n• Substituts dels halons (HFC, FK-5-1-12): inhibició química (principal) i refredament (secundari). ✔\nL'FM200 (heptafluoropropà) és un HFC, és a dir, un substitut dels halons.",
    "p": "34-35"
   },
   {
@@ -1689,7 +1689,7 @@
     "El principal és el de refredament, gràcies a la seva elevada calor específica, i el secundari és el de la inhibició de la flama."
    ],
    "a": 1,
-   "e": "L'aigua actua principalment per refredament (elevada calor específica i calor latent de vaporització) i secundàriament per sufocació pel vapor generat.",
+   "e": "L'aigua actua per dos mecanismes:\n• Principal, refredament: per la seva elevada calor específica i, sobretot, per l'elevada calor latent de vaporització.\n• Secundari, sufocació: cada litre d'aigua genera uns 1.700 litres de vapor, que desplacen l'oxigen.\nPer tant, la correcta és «refredament per l'elevada calor específica, i sufocació». ✔\nLa inhibició no és un mecanisme de l'aigua, i la tensió superficial no és el que explica el refredament.",
    "p": "28"
   },
   {
@@ -1707,7 +1707,7 @@
     "És un escumogen formador de pel·lícula amb base sintètica i resistent a líquids polars."
    ],
    "a": 2,
-   "e": "FFFP: escumogen fluoroproteínic (base proteica) formador de pel·lícula; AR: resistent a alcohols (líquids polars).",
+   "e": "La denominació de l'escumogen es llegeix per parts:\n• FFFP: fluoroproteínica formadora de pel·lícula, és a dir, de base proteica amb additius fluorats.\n• AR: resistent a alcohols, és a dir, apta per a combustibles polars.\nPer tant, és formador de pel·lícula, de base proteica i resistent a líquids polars. ✔",
    "p": "30"
   },
   {
@@ -1725,7 +1725,7 @@
     "Pot no ser gaire efectiu si s’utilitza a l’exterior i amb vent."
    ],
    "a": 2,
-   "e": "Els agents gasosos com el CO2 no deixen residus i són idonis per a equips electrònics; asfíxia i pèrdua d'eficàcia a l'exterior sí que són limitacions.",
+   "e": "Limitacions del CO2 segons el manual, i la que no ho és:\n• Asfíxia pel desplaçament de l'oxigen: és una limitació.\n• Poca eficàcia a l'exterior o amb vent: és una limitació dels agents gasosos.\n• Baixa temperatura de sortida (canvi de fase, xoc tèrmic): és una limitació.\n• Corrosió en elements electrònics: no ho és; els agents gasosos no deixen residus i són idonis per a equips electrònics. ✔",
    "p": "33-34"
   },
   {
@@ -1761,7 +1761,7 @@
     "L’eliminació actua sobre el combustible."
    ],
    "a": 3,
-   "e": "L'eliminació (inanició) actua sobre el combustible; la sufocació sobre el comburent, el refredament sobre la calor i la inhibició sobre la reacció en cadena.",
+   "e": "Cada mètode d'extinció actua sobre un costat del tetraedre del foc:\n• Eliminació (inanició): sobre el combustible. ✔\n• Sufocació: sobre el comburent.\n• Refredament: sobre la calor (temperatura).\n• Inhibició: sobre la reacció en cadena.\nEls distractors intercanvien aquestes parelles.",
    "p": "26-27"
   },
   {
@@ -1779,7 +1779,7 @@
     "40 minuts."
    ],
    "a": 2,
-   "e": "Al 2% s'injecten uns 20 L/min d'escumogen per a 1.000 L/min d'aigua: 200 L / 20 L/min = 10 minuts.",
+   "e": "Càlcul pas a pas:\n• Pas 1: al 2%, per cada 1.000 L/min d'aigua s'injecten uns 20 L/min d'escumogen (1.000 × 0,02).\n• Pas 2: temps = 200 L ÷ 20 L/min = 10 minuts. ✔",
    "p": "31"
   },
   {
@@ -1797,7 +1797,7 @@
     "100.000 litres d’aigua."
    ],
    "a": 1,
-   "e": "25 L d'escumogen al 2,5% donen 1.000 L de solució escumant, dels quals uns 975 L (≈1.000 L) són aigua.",
+   "e": "Càlcul pas a pas:\n• Pas 1: si l'escumogen és el 2,5% de la solució, 25 L d'escumogen donen 25 ÷ 0,025 = 1.000 L de solució escumant.\n• Pas 2: d'aquests 1.000 L, 25 són escumogen i uns 975 L són aigua, és a dir, aproximadament 1.000 L. ✔\nEl coeficient d'expansió (1:100) no cal per calcular l'aigua: només indica el volum d'escuma final.",
    "p": "31"
   },
   {
@@ -1851,7 +1851,7 @@
     "Utilitzarem una escuma d’alta expansió, que el seu coeficient d’expansió és molt petit."
    ],
    "a": 2,
-   "e": "Per omplir grans espais tancats s'utilitza escuma d'alta expansió (més de 200:1), molt lleugera pel gran volum de bombolles.",
+   "e": "Classificació de les escumes segons el coeficient d'expansió:\n• Baixa expansió (fins a 20:1): gran projecció, bona penetració i adherència en superfícies verticals.\n• Mitjana expansió (de 20:1 a 200:1): omplir volums mitjans i focs amb vessaments.\n• Alta expansió (més de 200:1): escumes molt lleugeres per omplir grans espais tancats o per a focs tridimensionals. ✔\nParany: les d'alta expansió tenen un coeficient molt gran, no petit.",
    "p": "31"
   },
   {
@@ -1869,7 +1869,7 @@
     "5.000 litres d’escuma."
    ],
    "a": 0,
-   "e": "6 L d'escumogen al 3% donen 200 L d'escumant; amb coeficient d'expansió 10 s'obtenen 2.000 L d'escuma.",
+   "e": "Càlcul pas a pas:\n• Pas 1: si l'escumogen és el 3% de la solució, 6 L d'escumogen donen 6 ÷ 0,03 = 200 L d'escumant.\n• Pas 2: amb un coeficient d'expansió de 10, 200 L × 10 = 2.000 L d'escuma. ✔",
    "p": "31"
   },
   {
@@ -1905,7 +1905,7 @@
     "Expansió fluida i expansió viscosa."
    ],
    "a": 1,
-   "e": "Segons el coeficient d'expansió: baixa (fins a 20:1), mitjana (20:1 a 200:1) i alta (més de 200:1).",
+   "e": "Classificació de les escumes segons el coeficient d'expansió:\n• Baixa expansió (fins a 20:1): gran projecció, bona penetració i adherència en superfícies verticals.\n• Mitjana expansió (de 20:1 a 200:1): omplir volums mitjans i focs amb vessaments.\n• Alta expansió (més de 200:1): escumes molt lleugeres per omplir grans espais tancats o per a focs tridimensionals.\nPer tant, són tres classes: baixa, mitjana i alta expansió. ✔",
    "p": "31"
   },
   {
@@ -1923,7 +1923,7 @@
     "Es mesclen amb aigua per potenciar el refredament."
    ],
    "a": 3,
-   "e": "La pols no es barreja amb aigua; les seves limitacions són els danys a equips sensibles, la pèrdua de visibilitat i el risc respiratori en espais tancats.",
+   "e": "Limitacions de la pols química segons el manual, i l'afirmació falsa:\n• Pot causar asfíxia o irritació respiratòria en llocs tancats: certa.\n• Pot danyar equips elèctrics o electrònics sensibles: certa.\n• Redueix molt la visibilitat: certa.\n• Es mescla amb aigua per potenciar el refredament: FALSA; és un agent sòlid sec que actua per inhibició i sufocació. ✔",
    "p": "33"
   },
   {
@@ -1977,7 +1977,7 @@
     "D'entre 500 i 1000"
    ],
    "a": 1,
-   "e": "L'escuma de mitjana expansió té un coeficient d'entre 20:1 i 200:1.",
+   "e": "Classificació de les escumes segons el coeficient d'expansió:\n• Baixa expansió (fins a 20:1): gran projecció, bona penetració i adherència en superfícies verticals.\n• Mitjana expansió (de 20:1 a 200:1): omplir volums mitjans i focs amb vessaments. ✔\n• Alta expansió (més de 200:1): escumes molt lleugeres per omplir grans espais tancats o per a focs tridimensionals.",
    "p": "31"
   },
   {
@@ -2031,7 +2031,7 @@
     "Escuma."
    ],
    "a": 2,
-   "e": "Els gasos inerts no deixen residus ni condueixen l'electricitat i són preferits en espais amb equips sensibles en sistemes fixos d'inundació total.",
+   "e": "Per protegir equips elèctrics i electrònics delicats amb una instal·lació fixa:\n• Gas inert: no deixa residus i no condueix l'electricitat; és el preferit en espais amb equips sensibles. ✔\n• Aigua i escuma: condueixen l'electricitat.\n• Pols química: el residu pot danyar els equips electrònics.",
    "p": "33-34"
   },
   {
@@ -2067,7 +2067,7 @@
     "En sortir del recipient, se sublima lentament."
    ],
    "a": 0,
-   "e": "El CO2 a concentracions extintores és perillós per toxicitat i desplaçament d'oxigen; és més dens que l'aire i qui destrueix l'ozó són els halons.",
+   "e": "Cada limitació correspon a un agent diferent:\n• CO2: pot crear atmosferes asfixiants i té risc de cremades per congelació (canvi de fase, xoc tèrmic). ✔\n• Destruir la capa d'ozó: és dels halons.\n• El CO2 és més dens que l'aire, no menys.\n• «Sublimar lentament» no és cap limitació que reculli el manual.",
    "p": "34"
   },
   {
@@ -2085,7 +2085,7 @@
     "La densitat relativa del vapor d’aigua."
    ],
    "a": 1,
-   "e": "L'aigua absorbeix sobretot calor en el canvi de fase de líquid a vapor (calor latent de vaporització).",
+   "e": "L'aigua absorbeix calor de dues maneres:\n• Calor específica elevada: absorbeix calor en escalfar-se com a líquid.\n• Calor latent de vaporització elevada: sobretot, absorbeix molta calor en passar de líquid a vapor; és la propietat que més afavoreix l'extinció. ✔\nLa calor latent de fusió i la densitat del vapor no hi tenen un paper rellevant.",
    "p": "28"
   },
   {
@@ -2103,7 +2103,7 @@
     "Diòxid de carboni."
    ],
    "a": 0,
-   "e": "En focs de brases (classe A), de les pols proposades només la polivalent ABC és eficaç.",
+   "e": "Tipus de pols química seca segons el manual:\n• Pols ABC (polivalent): la més comuna; focs de classe A, B i C; sobretot fosfat monoamònic. ✔\n• Pols BC (convencional): focs de classe B i C; sol estar basada en bicarbonat de sodi o de potassi.\n• Pols especials: per a focs de metalls (classe D), formulades per a cada metall o grup de metalls.\nUn foc de brases és de classe A: la BC i les pols especials no hi són eficaces, i el CO2 no penetra en les brases profundes.",
    "p": "32"
   },
   {
@@ -2139,7 +2139,7 @@
     "Focs de brasa."
    ],
    "a": 3,
-   "e": "L'aigua és principalment eficaç en focs de classe A (sòlids amb brases); no s'ha d'usar amb tensió, ni en metalls, i no és l'adequada per a líquids.",
+   "e": "Segons el manual, l'aigua té un camp d'aplicació i unes limitacions:\n• Focs de brasa (classe A): és on és principalment eficaç. ✔\n• Amb tensió elèctrica: no s'ha d'utilitzar, perquè condueix l'electricitat.\n• Metalls combustibles (classe D): reacciona violentament.\n• Líquids inflamables (classe B): generalment no és l'agent més eficaç ni el recomanat.",
    "p": "28"
   },
   {
@@ -2157,7 +2157,7 @@
     "Refredament i secundàriament sufocació"
    ],
    "a": 1,
-   "e": "El CO2 actua per sufocació (principal) i refredament (secundari, pel canvi de fase de líquid a gas).",
+   "e": "Agents extintors gasosos segons el manual:\n• CO2: sufocació (principal) i refredament (secundari); a concentració extintora és ràpidament mortal. ✔\n• Gasos inerts (nitrogen, argó, IG-55, IG-541): exclusivament sufocació, diluint l'oxigen fins al 10-12,5%.\n• Halons: inhibició química; prohibits des del 1994 (Protocol de Montreal), excepte usos crítics.\n• Substituts dels halons (HFC, FK-5-1-12): inhibició química (principal) i refredament (secundari).",
    "p": "34"
   },
   {
@@ -2193,7 +2193,7 @@
     "Sempre que la fem servir amb cabals baixos, per tal d’estalviar el consum"
    ],
    "a": 2,
-   "e": "La major part de la capacitat de refredament de l'aigua s'obté en vaporitzar-se, per l'elevada calor latent de vaporització.",
+   "e": "El manual explica com treure el màxim rendiment de l'aigua:\n• En vaporitzar-se (de líquid a vapor): és quan absorbeix més calor, per l'alta calor latent de vaporització. ✔\n• Gota gran: fals; com més petita és la gota, més aigua es vaporitza i més refreda.\n• Amb risc elèctric: no s'ha d'usar, perquè condueix l'electricitat.\n• Cabals baixos per estalviar no és cap criteri d'eficàcia del manual.",
    "p": "28-29"
   },
   {
@@ -2211,7 +2211,7 @@
     "Classes de foc A (sòlids) i C (gasos)"
    ],
    "a": 2,
-   "e": "La pols BC (convencional) és efectiva en focs de classe B (líquids) i C (gasos).",
+   "e": "Tipus de pols química seca segons el manual:\n• Pols ABC (polivalent): la més comuna; focs de classe A, B i C; sobretot fosfat monoamònic.\n• Pols BC (convencional): focs de classe B i C; sol estar basada en bicarbonat de sodi o de potassi. ✔\n• Pols especials: per a focs de metalls (classe D), formulades per a cada metall o grup de metalls.",
    "p": "32"
   },
   {
@@ -2247,7 +2247,7 @@
     "Bicarbonat potàssic"
    ],
    "a": 2,
-   "e": "La pols ABC està composta principalment per fosfat monoamònic.",
+   "e": "Tipus de pols química seca segons el manual:\n• Pols ABC (polivalent): la més comuna; focs de classe A, B i C; sobretot fosfat monoamònic. ✔\n• Pols BC (convencional): focs de classe B i C; sol estar basada en bicarbonat de sodi o de potassi.\n• Pols especials: per a focs de metalls (classe D), formulades per a cada metall o grup de metalls.",
    "p": "32"
   },
   {
@@ -2265,7 +2265,7 @@
     "Quan es vaporitza el seu volum augmenta 500 vegades i el vapor produït desplaça l’aire"
    ],
    "a": 0,
-   "e": "L'eficàcia de l'aigua rau en la seva gran capacitat d'absorció de calor, sobretot per l'elevada calor latent de vaporització. El vapor ocupa ≈1.700 vegades el volum, no 500.",
+   "e": "Segons el manual:\n• Calor de vaporització elevada: és el que fa l'aigua un bon agent, perquè absorbeix molta calor. ✔\n• Més densa que els líquids inflamables: és un inconvenient, perquè va al fons del recipient i pot provocar un boil-over.\n• No trenca la reacció en cadena: això ho fan la pols química i els substituts dels halons.\n• En vaporitzar-se ocupa unes 1.700 vegades el seu volum, no 500.",
    "p": "28"
   },
   {
@@ -2301,7 +2301,7 @@
     "Pols química seca"
    ],
    "a": 1,
-   "e": "Per als focs de metalls (classe D) hi ha pols químiques especials, formulades per a cada metall o grup de metalls.",
+   "e": "Tipus de pols química seca segons el manual:\n• Pols ABC (polivalent): la més comuna; focs de classe A, B i C; sobretot fosfat monoamònic.\n• Pols BC (convencional): focs de classe B i C; sol estar basada en bicarbonat de sodi o de potassi.\n• Pols especials: per a focs de metalls (classe D), formulades per a cada metall o grup de metalls. ✔\nLa «pols CO2» no existeix: el CO2 és un gas.",
    "p": "32-33"
   },
   {
@@ -2319,7 +2319,7 @@
     "Sufocació"
    ],
    "a": 3,
-   "e": "Eliminar o reduir el comburent és la tècnica de sufocació.",
+   "e": "Cada mètode d'extinció actua sobre un costat del tetraedre del foc:\n• Eliminació (inanició): sobre el combustible.\n• Sufocació: sobre el comburent. ✔\n• Refredament: sobre la calor (temperatura).\n• Inhibició: sobre la reacció en cadena.",
    "p": "26"
   },
   {
@@ -2424,7 +2424,7 @@
     "El carbó vegetal en brases"
    ],
    "a": 1,
-   "e": "La cera de les espelmes i la majoria de plàstics es fonen abans d'emetre vapors. La fusta, el paper i el carbó necessiten una descomposició tèrmica (piròlisi).",
+   "e": "Segons el manual, els sòlids alliberen vapors inflamables de dues maneres:\n• Primer es fonen i després emeten vapors: la cera de les espelmes i la majoria de plàstics. ✔\n• Necessiten una descomposició tèrmica (piròlisi): la fusta, el paper i el carbó.",
    "p": "9"
   },
   {
@@ -2454,7 +2454,7 @@
     "60 ºC"
    ],
    "a": 2,
-   "e": "La taula dona 12 ºC per a l'alcohol etílic. -19 ºC és l'acetona, 35 ºC l'aiguarràs i 60 ºC el gasoil.",
+   "e": "Taula de punts d'inflamació del manual (líquids):\n• Gasolina: inferior a -20 ºC.\n• Acetona: -19 ºC.\n• Alcohol etílic: 12 ºC. ✔\n• Aiguarràs: 35 ºC.\n• Gasoil: 60 ºC.",
    "p": "11"
   },
   {
@@ -2469,7 +2469,7 @@
     "5%"
    ],
    "a": 3,
-   "e": "El metà té un LII del 5% i un LSI del 15%. 2,1% és el propà, 4% l'hidrogen i 12,5% el monòxid de carboni.",
+   "e": "Rangs d'inflamabilitat de la taula del manual (LII–LSI, rang):\n• Hidrogen: 4–75% (71%).\n• Monòxid de carboni: 12,5–74% (61,5%).\n• Metà: 5–15% (10%). ✔\n• Propà: 2,1–9,5% (7,4%).\n• Butà: 1,8–8,4% (6,6%).\n• Gasolina: 1,4–7,6% (6,2%).",
    "p": "12"
   },
   {
@@ -2499,7 +2499,7 @@
     "≈2,0; a les fosses i depressions"
    ],
    "a": 1,
-   "e": "El metà (≈0,55) és més lleuger que l'aire i tendeix a pujar i acumular-se als sostres. 1,55 és el propà, 0,97 el CO i 2,0 el butà.",
+   "e": "Densitats de vapor relatives a l'aire, segons el manual:\n• Metà ≈ 0,55: més lleuger; tendeix a pujar i acumular-se a les zones superiors del recinte. ✔\n• Monòxid de carboni ≈ 0,97: semblant a l'aire; es reparteix per tot l'espai.\n• Propà ≈ 1,55 i butà ≈ 2,0: més pesats; s'acumulen a les zones baixes, fosses i soterranis.",
    "p": "13"
   },
   {
@@ -2514,7 +2514,7 @@
     "La gasolina"
    ],
    "a": 1,
-   "e": "L'hidrogen té un PCI de 120 MJ/kg, molt per sobre del metà (50), el propà (46,3) i la gasolina (44).",
+   "e": "Poder calorífic inferior (PCI) de la taula del manual:\n• Hidrogen: 120 MJ/kg. ✔\n• Metà: 50 MJ/kg.\n• Propà: 46,3 MJ/kg.\n• Gasolina: 44 MJ/kg.",
    "p": "14"
   },
   {
@@ -2529,7 +2529,7 @@
     "Els fosfats"
    ],
    "a": 2,
-   "e": "El manual esmenta els clorats com a herbicides. Els nitrats es troben en fertilitzants i els peròxids, com l'aigua oxigenada, són també oxidants potents.",
+   "e": "El manual esmenta diversos compostos oxidants:\n• Clorats: usats com a herbicides. ✔\n• Nitrats: presents en fertilitzants (com el nitrat d'amoni, que pot ser explosiu).\n• Peròxids: com l'aigua oxigenada, oxidants potents.\nEls fosfats no hi surten com a oxidants (el fosfat monoamònic és la base de la pols ABC).",
    "p": "14"
   },
   {
@@ -2544,7 +2544,7 @@
     "En una atmosfera de clor"
    ],
    "a": 3,
-   "e": "Com a altres comburents gasosos, el manual indica que els hidrocarburs poden cremar en atmosfera de clor (Cl2).",
+   "e": "Exemples de comburents gasosos diferents de l'oxigen, segons el manual:\n• Clor: hi poden cremar els hidrocarburs i l'hidrogen. ✔\n• Nitrogen: hi poden cremar l'alumini o el magnesi.\nL'argó, l'heli i el CO2 no hi surten com a comburents; l'argó i el CO2 són agents extintors.",
    "p": "14"
   },
   {
@@ -2559,7 +2559,7 @@
     "Química"
    ],
    "a": 0,
-   "e": "Els tubs d'escapament figuren com a materials incandescents dins les fonts tèrmiques, juntament amb brases i xemeneies.",
+   "e": "El manual classifica les fonts d'ignició en quatre grups:\n• Tèrmiques: flames obertes, materials incandescents, superfícies calentes, soldadura i oxitall, llamps o efecte lupa. ✔\n• Mecàniques: fricció i fregament, i guspires per impacte (esmoladores, motoserres, maquinària agrícola, rodes de tren).\n• Elèctriques: sobrecàrregues, curtcircuits, guspires elèctriques i arcs voltaics.\n• Químiques: reaccions exotèrmiques i combustió espontània (teles amb oli, fenc, matèria orgànica).",
    "p": "15"
   },
   {
@@ -2784,7 +2784,7 @@
     "Inhibició de la reacció en cadena"
    ],
    "a": 1,
-   "e": "El manual posa les cremes d'eixamplament, igual que tallar el subministrament de gas o retirar material, com a exemples d'eliminació del combustible.",
+   "e": "Les tècniques d'extinció eliminen un costat del tetraedre del foc:\n• Inanició o separació: retirar o separar el combustible (tallar el gas, retirar material, cremes d'eixamplament). ✔\n• Sufocació: eliminar o reduir l'oxigen (tapa, manta ignífuga, escuma, sorra, CO2).\n• Refredament: reduir la temperatura per sota del punt d'ignició; és la tècnica més comuna i eficaç.\n• Inhibició: trencar la reacció en cadena (pols químiques, substituts dels halons).",
    "p": "26"
   },
   {
@@ -2949,7 +2949,7 @@
     "Escumes de base proteínica sense cap additiu"
    ],
    "a": 1,
-   "e": "Les escumes polivalents són efectives en focs de classe A i B. El manual adverteix que no s'han de confondre amb les multiexpansió, que generen diferents coeficients segons el generador.",
+   "e": "El manual distingeix dos conceptes que es confonen:\n• Escumes polivalents o multipropòsit: efectives tant en focs de classe A com de classe B (i, si són AR, també en dissolvents polars). ✔\n• Escumes multiexpansió: un mateix concentrat genera baixa, mitjana o alta expansió segons el generador.\nCap escuma és apta per a metalls combustibles.",
    "p": "30-31"
   },
   {
@@ -2964,7 +2964,7 @@
     "Coeficient d'expansió superior a 200:1 i poca projecció"
    ],
    "a": 0,
-   "e": "L'escuma de baixa expansió (fins a 20:1) té gran projecció, bona penetració i adherència en verticals. Omplir grans espais és propi de l'alta expansió.",
+   "e": "Classificació de les escumes segons el coeficient d'expansió:\n• Baixa expansió (fins a 20:1): gran projecció, bona penetració i adherència en superfícies verticals. ✔\n• Mitjana expansió (de 20:1 a 200:1): omplir volums mitjans i focs amb vessaments.\n• Alta expansió (més de 200:1): escumes molt lleugeres per omplir grans espais tancats o per a focs tridimensionals.",
    "p": "31"
   },
   {
@@ -3009,7 +3009,7 @@
     "És un agent no conductor de l'electricitat"
    ],
    "a": 3,
-   "e": "La pols química no és conductora, és d'extinció ràpida i té bona adherència. No crea una atmosfera inerta duradora, actua per inhibició i la seva neteja és complexa.",
+   "e": "Propietats i limitacions de la pols química seca segons el manual:\n• No és conductora de l'electricitat: propietat correcta. ✔\n• No crea una atmosfera inerta duradora: per això hi ha risc de reignició.\n• Actua principalment per inhibició (i secundàriament per sufocació), no per refredament.\n• Deixa residus i la neteja és complexa, sobretot amb la pols ABC.",
    "p": "32"
   },
   {
@@ -3123,7 +3123,7 @@
     "L’agent oxidant és el comburent, que es redueix guanyant electrons."
    ],
    "a": 3,
-   "e": "El comburent és l'agent oxidant de la combustió i el combustible és el material que s'oxida. En una reacció redox, qui s'oxida perd electrons i qui es redueix en guanya, per tant el comburent es redueix guanyant electrons.",
+   "e": "En una combustió, cada reactiu té un paper redox:\n• Comburent: agent oxidant que es redueix guanyant electrons. ✔\n• Combustible: agent reductor que s'oxida perdent electrons.\nEls distractors inverteixen aquests papers: el comburent no és reductor ni s'oxida, i el combustible no es redueix.",
    "p": "5, 14"
   },
   {
@@ -3141,7 +3141,7 @@
     "Un agent oxidant i per això s'oxida"
    ],
    "a": 2,
-   "e": "El comburent (p. ex. l'oxigen) és l'agent oxidant que provoca la combustió. Com que oxida el combustible, ell mateix es redueix (guanya electrons).",
+   "e": "En una combustió, cada reactiu té un paper redox:\n• Comburent (p. ex. l'oxigen): és l'agent oxidant; oxida el combustible i ell mateix es redueix (guanya electrons). ✔\n• Combustible: és l'agent reductor; s'oxida (perd electrons).\nParany: un oxidant mai «s'oxida», i un reductor mai «es redueix».",
    "p": "5, 14"
   },
   {
@@ -3159,7 +3159,7 @@
     "Un agent oxidant i per això s'oxida"
    ],
    "a": 1,
-   "e": "El combustible és el material que s'oxida en la combustió; l'agent oxidant és el comburent. Per tant el combustible fa de reductor (cedeix electrons) i s'oxida; trampa: un reductor mai 'es redueix'.",
+   "e": "En una combustió, cada reactiu té un paper redox:\n• Combustible: és l'agent reductor; s'oxida (perd electrons). ✔\n• Comburent (p. ex. l'oxigen): és l'agent oxidant; es redueix (guanya electrons).\nParany: un reductor mai «es redueix», i un oxidant mai «s'oxida».",
    "p": "9, 14"
   },
   {
@@ -3213,7 +3213,7 @@
     "A: sòlids; B:gasos; C: líquids; D: metalls"
    ],
    "a": 1,
-   "e": "Segons la norma EN 2 (UNE-EN 2): classe A sòlids, B líquids, C gasos i D metalls (a més de la F per olis de cuina). No existeix cap classe per a focs elèctrics.",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres).\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani).\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.\nPer tant: A sòlids, B líquids, C gasos i D metalls. ✔",
    "p": "27"
   },
   {
@@ -3303,7 +3303,7 @@
     "El diòxid de carboni."
    ],
    "a": 2,
-   "e": "El mecanisme principal de la pols química seca és la inhibició, és a dir, la interrupció de la reacció en cadena; la sufocació és secundària. L'aigua actua per refredament i l'escuma i el CO2 per sufocació.",
+   "e": "Mecanisme principal de cada agent, segons el manual:\n• Pols química seca: inhibició (trencament de la reacció en cadena); secundàriament, sufocació. ✔\n• Aigua: refredament; secundàriament, sufocació pel vapor.\n• Escuma: sufocació; secundàriament, refredament.\n• Diòxid de carboni: sufocació; secundàriament, refredament.",
    "p": "32"
   },
   {
@@ -3321,7 +3321,7 @@
     "Per a sufocar petits incendis a l’aire lliure, com cotxes o altres vehicles"
    ],
    "a": 2,
-   "e": "L'escuma d'alta expansió (més de 200:1) serveix per omplir grans espais tancats (hangars, magatzems, bodegues) pel gran volum de bombolles que genera.",
+   "e": "Classificació de les escumes segons el coeficient d'expansió:\n• Baixa expansió (fins a 20:1): gran projecció, bona penetració i adherència en superfícies verticals.\n• Mitjana expansió (de 20:1 a 200:1): omplir volums mitjans i focs amb vessaments.\n• Alta expansió (més de 200:1): escumes molt lleugeres per omplir grans espais tancats o per a focs tridimensionals. ✔\nLes bodegues de vaixell són un exemple de gran espai tancat.",
    "p": "31"
   },
   {
@@ -3339,7 +3339,7 @@
     "És un agent extintor químicament actiu molt adequat per extingir focs de reactius químics que contenen oxigen, com el nitrat de cel·lulosa"
    ],
    "a": 3,
-   "e": "El CO2 actua per sufocació (redueix l'oxigen) i secundàriament per refredament pel canvi de fase, i no és conductor de l'electricitat. No és un agent químicament actiu: no actua per reacció química sinó per desplaçament de l'oxigen.",
+   "e": "Propietats del CO2 com a agent extintor, i la falsa:\n• Refreda en descarregar-se (canvi de fase de líquid a gas): certa, és el mecanisme secundari.\n• No condueix l'electricitat: certa.\n• Crea una atmosfera pobra en oxigen: certa, és la sufocació (mecanisme principal).\n• Agent químicament actiu per a reactius amb oxigen com el nitrat de cel·lulosa: FALSA; el CO2 actua desplaçant l'oxigen, no per reacció química, i no serveix per a materials que aporten el seu propi oxigen. ✔",
    "p": "34"
   },
   {
@@ -3357,7 +3357,7 @@
     "En focs de gas butà"
    ],
    "a": 1,
-   "e": "Els agents gasosos com el CO2 són eficaços en focs de líquids (B) i gasos (C) i segurs amb tensió elèctrica. Els focs de metalls (classe D) requereixen pols especials, no CO2.",
+   "e": "Eficàcia dels agents gasosos com el CO2, segons el manual:\n• Quadres elèctrics: eficaç i segur, perquè no condueix l'electricitat.\n• Líquids combustibles (classe B): molt eficaç.\n• Gas butà (classe C): molt eficaç.\n• Metalls com el magnesi (classe D): no és efectiu; calen pols especials. ✔",
    "p": "27, 33"
   },
   {
@@ -3375,7 +3375,7 @@
     "140 litres"
    ],
    "a": 2,
-   "e": "Amb un 6% d'escumogen, 12 L donen 12/0,06 = 200 L d'escumant (aigua + escumogen). Amb un coeficient d'expansió de 7, s'obtenen 200 × 7 = 1.400 L d'escuma.",
+   "e": "Càlcul pas a pas:\n• Pas 1: si l'escumogen és el 6% de la solució, 12 L d'escumogen donen 12 ÷ 0,06 = 200 L d'escumant.\n• Pas 2: amb un índex d'expansió de 7, 200 L × 7 = 1.400 L d'escuma. ✔",
    "p": "31"
   },
   {
@@ -3429,7 +3429,7 @@
     "No és combustible i no reacciona amb la majoria de les substàncies"
    ],
    "a": 0,
-   "e": "El CO2 actua principalment per sufocació i només secundàriament per refredament; per tant no té una gran capacitat de refredament. Sí que és no conductor de l'electricitat.",
+   "e": "Propietats del CO2, i la falsa:\n• Gran capacitat de refredament: FALSA; actua sobretot per sufocació, i el refredament és només secundari. ✔\n• No condueix l'electricitat: certa.\n• Es reparteix per la zona (és un gas): certa.\n• No és combustible: certa.",
    "p": "34"
   },
   {
@@ -3465,7 +3465,7 @@
     "Per desalimentació, per sufocament, per refredament i per inhibició química de la flama"
    ],
    "a": 3,
-   "e": "Les tècniques d'extinció eliminen un costat del tetraedre del foc: combustible (desalimentació o inanició), comburent (sufocació), calor (refredament) i reacció en cadena (inhibició química).",
+   "e": "Les tècniques d'extinció eliminen un costat del tetraedre del foc:\n• Inanició o separació: retirar o separar el combustible (tallar el gas, retirar material, cremes d'eixamplament).\n• Sufocació: eliminar o reduir l'oxigen (tapa, manta ignífuga, escuma, sorra, CO2).\n• Refredament: reduir la temperatura per sota del punt d'ignició; és la tècnica més comuna i eficaç.\n• Inhibició: trencar la reacció en cadena (pols químiques, substituts dels halons).\nPer tant: desalimentació (inanició), sufocació, refredament i inhibició química. ✔",
    "p": "26"
   },
   {
@@ -3483,7 +3483,7 @@
     "Per les ones electromagnètiques que transmeten energia."
    ],
    "a": 2,
-   "e": "La convecció és el transport de calor pel moviment d'un fluid: els fluids calents es tornen menys densos i pugen, i els freds, més densos, baixen, creant corrents de convecció. El contacte directe és conducció i les ones electromagnètiques, radiació.",
+   "e": "Els tres mecanismes de transmissió de la calor:\n• Conducció: contacte directe entre molècules, sense desplaçament de matèria; principal en sòlids.\n• Convecció: moviment d'un fluid (líquid o gas); els fluids calents pugen i els freds baixen. ✔\n• Radiació: ones electromagnètiques en línia recta i en totes direccions; no necessita medi i pot viatjar pel buit.\nEl fluid calent és menys dens i puja: la convecció s'explica per la diferència de densitat causada per la temperatura.",
    "p": "19"
   },
   {
@@ -3501,7 +3501,7 @@
     "Gas propà, gas butà, aire i gas natural."
    ],
    "a": 1,
-   "e": "Densitats de vapor relatives a l'aire (aire = 1): butà ≈ 2,0, propà ≈ 1,55 i metà (gas natural) ≈ 0,55. L'ordre de més a menys dens és butà, propà, aire i gas natural.",
+   "e": "Densitats relatives a l'aire (aire = 1), segons el manual:\n• Butà ≈ 2,0.\n• Propà ≈ 1,55.\n• Aire = 1.\n• Gas natural (metà) ≈ 0,55.\nPer tant, de més a menys dens: butà, propà, aire i gas natural. ✔",
    "p": "13"
   },
   {
@@ -3573,7 +3573,7 @@
     "Metàl·liques"
    ],
    "a": 1,
-   "e": "L'spalling és el despreniment de la capa superficial del formigó per l'evaporació de l'aigua interna, que genera tensions; deixa al descobert el ferro intern, que perd resistència de manera accelerada.",
+   "e": "El manual descriu l'efecte de la calor en cada material:\n• Formigó: l'evaporació de l'aigua interna provoca el despreniment de la capa superficial (spalling) i deixa el ferro al descobert. ✔\n• Acer (estructures metàl·liques): perd capacitat de càrrega a partir de 300 ºC i és pràcticament inútil per sobre de 550-600 ºC.\n• Fusta: la capa carbonitzada fa d'aïllant i protegeix l'interior.",
    "p": "22"
   },
   {
@@ -3605,7 +3605,7 @@
     "La presència de flama, calor i llum intenses, amb una propagació a velocitat moderada."
    ],
    "a": 3,
-   "e": "La combustió ràpida és el que coneixem com a foc: flama, calor i llum intenses i propagació a velocitat moderada. El front a més d'1 m/s però subsònic defineix la deflagració, l'absència de flama amb calor gradual és la combustió lenta, i l'augment brusc de temperatura, volum i pressió és propi de l'explosió.",
+   "e": "Segons la velocitat de propagació, el manual distingeix:\n• Combustió lenta: sense flama visible, calor molt gradual. Exemple: una brasa o una cigarreta.\n• Combustió ràpida: el foc, amb flama, calor i llum intenses i velocitat moderada. ✔\n• Explosió: combustió extremadament ràpida; si és subsònica (més d'1 m/s) és deflagració, i si és supersònica, detonació.\nEls distractors descriuen la combustió lenta, l'explosió i la deflagració.",
    "p": "6"
   },
   {
@@ -3621,7 +3621,7 @@
     "La fusta de pi té un punt d'autoinflamació superior al del polietilè."
    ],
    "a": 2,
-   "e": "L'acetona s'inflama a -19 °C (l'alcohol etílic a 12 °C) però no s'autoinflama fins als 465 °C (l'alcohol a 370 °C). L'aiguarràs (35 °C) té un punt d'inflamació inferior al del gasoil (60 °C), la fusta de pi s'autoinflama a 280 °C i el polietilè a 350 °C, i la gasolina s'autoinflama a ≈220 °C, molt per sota de l'alcohol. La trampa és suposar que un punt d'inflamació baix implica també un punt d'autoinflamació baix.",
+   "e": "Valors de la taula de risc d'incendi del manual (inflamació / autoinflamació):\n• Acetona: -19 ºC / 465 ºC.\n• Alcohol etílic: 12 ºC / 370 ºC.\n• Gasolina: < -20 ºC / ≈ 220 ºC.\n• Aiguarràs: 35 ºC; gasoil: 60 ºC (punts d'inflamació).\n• Fusta de pi: autoinflamació a 280 ºC; polietilè: 350 ºC.\nPer tant, l'acetona s'inflama abans que l'alcohol però s'autoinflama més tard. ✔\nParany: un punt d'inflamació baix no implica un punt d'autoinflamació baix.",
    "p": "11"
   },
   {
@@ -3637,7 +3637,7 @@
     "La fusta de pi."
    ],
    "a": 1,
-   "e": "El polietilè té un punt d'autoinflamació de 350 °C, igual que l'acetilè. El butà (360 °C) i l'alcohol etílic (370 °C) hi són molt a prop, i la fusta de pi s'autoinflama a 280 °C.",
+   "e": "Punts d'autoinflamació propers als 350 ºC, segons la taula del manual:\n• Polietilè: 350 ºC, igual que l'acetilè. ✔\n• Butà: 360 ºC.\n• Alcohol etílic: 370 ºC.\n• Fusta de pi: 280 ºC.",
    "p": "11"
   },
   {
@@ -3653,7 +3653,7 @@
     "Molt inflamables, igual que la gasolina."
    ],
    "a": 1,
-   "e": "El manual posa l'alcohol i l'acetona com a exemples de materials inflamables, que s'encenen amb facilitat fins i tot a temperatura ambient. La gasolina, el gas natural, el cel·luloide o el porexpan són els exemples de materials molt inflamables, i els combustibles (fusta, cartró, gasoil) necessiten una aportació d'energia considerable.",
+   "e": "Classificació bàsica de la reacció al foc del manual:\n• No combustibles: no cremen. Exemples: roca, vidre, ceràmica, metalls en massa.\n• Combustibles: cremen, però necessiten una aportació d'energia considerable. Exemples: fusta, cartró, plàstics, gasoil.\n• Inflamables: s'encenen amb facilitat fins i tot a temperatura ambient. Exemples: alcohol, acetona. ✔\n• Molt inflamables: s'encenen amb fonts d'ignició mínimes i propaguen el foc molt ràpid. Exemples: gasolina, gas natural, cel·luloide (pilota de ping-pong), porexpan, alguns sòlids en pols.",
    "p": "10"
   },
   {
@@ -3669,7 +3669,7 @@
     "10%."
    ],
    "a": 1,
-   "e": "El propà té LII 2,1% i LSI 9,5%, és a dir, un rang de 7,4%. El 6,6% és el rang del butà, el 10% el del metà i el 9,5% és l'LSI del propà, no el rang.",
+   "e": "Rangs d'inflamabilitat de la taula del manual (LII–LSI, rang):\n• Hidrogen: 4–75% (71%).\n• Monòxid de carboni: 12,5–74% (61,5%).\n• Metà: 5–15% (10%).\n• Propà: 2,1–9,5% (7,4%). ✔\n• Butà: 1,8–8,4% (6,6%).\n• Gasolina: 1,4–7,6% (6,2%).\nParany: el 9,5% és l'LSI del propà, no el rang.",
    "p": "12"
   },
   {
@@ -3685,7 +3685,7 @@
     "LII 5% i LSI 74%."
    ],
    "a": 2,
-   "e": "El CO té LII 12,5% i LSI 74% (rang 61,5%). Els valors 4% i 75% són els de l'hidrogen i el 5% és l'LII del metà; els distractors barregen les dues files de la taula.",
+   "e": "Rangs d'inflamabilitat de la taula del manual (LII–LSI, rang):\n• Hidrogen: 4–75% (71%).\n• Monòxid de carboni: 12,5–74% (61,5%). ✔\n• Metà: 5–15% (10%).\n• Propà: 2,1–9,5% (7,4%).\n• Butà: 1,8–8,4% (6,6%).\n• Gasolina: 1,4–7,6% (6,2%).\nEls distractors barregen la fila del CO amb la de l'hidrogen (4 i 75%) i amb l'LII del metà (5%).",
    "p": "12"
   },
   {
@@ -3701,7 +3701,7 @@
     "Tendeix a acumular-se a les zones baixes però més lentament; exemple: el propà."
    ],
    "a": 0,
-   "e": "Els vapors de densitat ≈ 1 es barregen per difusió i convecció i poden formar una barreja inflamable estesa per tot l'espai; l'exemple és el CO (≈ 0,97). El metà (≈ 0,55) és més lleuger i puja als sostres, i el propà (≈ 1,55) és més pesant i forma «llacs» a prop del terra.",
+   "e": "Segons el manual, el comportament depèn de la densitat relativa a l'aire:\n• Densitat ≈ 1: es barreja fàcilment amb l'aire per difusió i convecció i s'estén per tot l'espai; exemple: monòxid de carboni (≈ 0,97). ✔\n• Densitat < 1: puja i s'acumula als sostres; exemple: metà (≈ 0,55).\n• Densitat > 1: baixa i forma «llacs» a prop del terra; exemple: propà (≈ 1,55).",
    "p": "13"
   },
   {
@@ -3717,7 +3717,7 @@
     "Metà, propà, butà, gasolina."
    ],
    "a": 3,
-   "e": "Els valors són: metà 50 MJ/kg, propà 46,3, butà 45,7 i gasolina 44. Els distractors intercanvien posicions de valors molt propers (propà i butà, butà i gasolina).",
+   "e": "Poder calorífic inferior (PCI) de la taula del manual, de més a menys:\n• Metà: 50 MJ/kg.\n• Propà: 46,3 MJ/kg.\n• Butà: 45,7 MJ/kg.\n• Gasolina: 44 MJ/kg.\nPer tant: metà, propà, butà, gasolina. ✔\nEls distractors intercanvien valors molt propers.",
    "p": "14"
   },
   {
@@ -3733,7 +3733,7 @@
     "Químiques, per reacció exotèrmica dels materials."
    ],
    "a": 1,
-   "e": "El manual posa aquests casos com a exemples de fricció i fregament, dins de les fonts mecàniques. Les superfícies calentes (estufes, maquinària amb parts sobreescalfades) són fonts tèrmiques, i les guspires per impacte són l'altre grup de fonts mecàniques (esmoladores, rodes de tren).",
+   "e": "El manual classifica les fonts d'ignició en quatre grups:\n• Tèrmiques: flames obertes, materials incandescents, superfícies calentes, soldadura i oxitall, llamps o efecte lupa.\n• Mecàniques: fricció i fregament, i guspires per impacte (esmoladores, motoserres, maquinària agrícola, rodes de tren). ✔\n• Elèctriques: sobrecàrregues, curtcircuits, guspires elèctriques i arcs voltaics.\n• Químiques: reaccions exotèrmiques i combustió espontània (teles amb oli, fenc, matèria orgànica).\nDins les mecàniques, el fregament de corretges i els frens sobreescalfats són del grup de fricció i fregament, no de les guspires per impacte.",
    "p": "15"
   },
   {
@@ -3765,7 +3765,7 @@
     "Deixen un residu lleuger que cal netejar després de la descàrrega."
    ],
    "a": 0,
-   "e": "El manual diu que els agents gasosos no són eficaços en sòlids amb brases profundes perquè no hi penetren. En canvi, són molt eficaços en focs de classe B i C, també es fan servir en extintors portàtils (sobretot el CO₂) i no deixen cap residu.",
+   "e": "Propietats comunes dels agents gasosos segons el manual:\n• No són eficaços en focs de classe A amb brases profundes, perquè no penetren en el material: limitació correcta. ✔\n• Són molt eficaços en focs de classe B i C.\n• S'usen en sistemes fixos i també en extintors portàtils (sobretot el CO2).\n• No deixen cap residu.",
    "p": "33"
   },
   {
@@ -3781,7 +3781,7 @@
     "És el mecanisme de transmissió més important en els incendis."
    ],
    "a": 3,
-   "e": "El manual diu expressament que la conducció no és el mecanisme de transmissió més important en els incendis; la convecció i la radiació hi tenen més pes. Les altres tres afirmacions sí que apareixen al manual.",
+   "e": "Segons el manual, la conducció:\n• És el principal mecanisme de transmissió en els sòlids: correcte.\n• Es produeix sense desplaçament significatiu de matèria: correcte.\n• Té la fusta i l'aire com a bons aïllants: correcte.\n• És el mecanisme més important en els incendis: INCORRECTA; el manual diu que no ho és, i que la convecció i la radiació hi pesen més. ✔",
    "p": "19"
   },
   {
@@ -3813,7 +3813,7 @@
     "Mitjana, de 200:1 a 1.000:1."
    ],
    "a": 1,
-   "e": "La mitjana expansió (20:1 a 200:1) s'utilitza per omplir volums mitjans i en focs amb vessaments. La baixa expansió destaca per la projecció i l'adherència, i l'alta (més de 200:1), per omplir grans espais tancats. L'interval 200:1-1.000:1 no és el de la mitjana expansió.",
+   "e": "Classificació de les escumes segons el coeficient d'expansió:\n• Baixa expansió (fins a 20:1): gran projecció, bona penetració i adherència en superfícies verticals.\n• Mitjana expansió (de 20:1 a 200:1): omplir volums mitjans i focs amb vessaments. ✔\n• Alta expansió (més de 200:1): escumes molt lleugeres per omplir grans espais tancats o per a focs tridimensionals.\nL'interval 200:1-1.000:1 no és el de la mitjana expansió.",
    "p": "31"
   },
   {
@@ -3829,7 +3829,7 @@
     "Escuma resistent a alcohols de tipus AR-AFFF."
    ],
    "a": 2,
-   "e": "Les escumes proteíniques (P) es basen en proteïnes animals hidrolitzades i el manual no hi associa additius fluorats. Les AFFF i les FFFP depenen de tensioactius fluorats (PFAS) i el manual les marca com a prohibides des del 4 de juliol de 2025; les AR-AFFF en són la versió resistent a alcohols, i per això el mercat se n'està desplaçant cap a les AR-FFF.",
+   "e": "Escumes i PFAS segons el manual:\n• Proteíniques (P): proteïnes animals hidrolitzades, sense additius fluorats; no afectades. ✔\n• AFFF: depenen de tensioactius fluorats (PFAS); prohibides des del 4 de juliol de 2025.\n• FFFP: fluoroproteíniques amb tensioactius fluorats; prohibides des del 4 de juliol de 2025.\n• AR-AFFF: versió resistent a alcohols de les AFFF; el mercat es desplaça cap a les AR-FFF.",
    "p": "30"
   },
   {
@@ -3845,7 +3845,7 @@
     "Crea una atmosfera inerta duradora, cosa que evita la reignició del foc."
    ],
    "a": 3,
-   "e": "El manual cita com a limitació que la pols no crea una atmosfera inerta duradora, i que per això hi pot haver reignició. La trampa és que sí que reconeix que la seva adherència sobre superfícies sòlides ajuda a evitar la reignició.",
+   "e": "Propietats de la pols química seca segons el manual:\n• Partícules d'entre 10 i 20 micres: correcte.\n• Apta per a classes A, B, C i D segons el tipus de pols: correcte.\n• Bona adherència a superfícies sòlides, que ajuda a evitar la reignició: correcte.\n• Crea una atmosfera inerta duradora: INCORRECTA; no la crea, i per això hi pot haver reignició. ✔",
    "p": "32-33"
   },
   {
@@ -3861,7 +3861,7 @@
     "És un fenomen impulsat principalment per la manca d'oxigen i la posterior entrada d'aire."
    ],
    "a": 0,
-   "e": "El manual diu que el flashover es pot produir amb bona ventilació (si hi ha prou combustible per generar la calor radiant) i amb ventilació limitada, on l'entrada d'aire pot accelerar el procés. És principalment un fenomen tèrmic; el que està impulsat per la manca d'oxigen i l'entrada posterior d'aire és el backdraft.",
+   "e": "Segons el manual, el flashover i la ventilació:\n• Es pot produir amb bona ventilació (si hi ha prou combustible per generar la calor radiant) i amb ventilació limitada, on una entrada sobtada d'aire pot actuar de detonant. ✔\n• No és exclusiu de cap dels dos tipus d'espai.\n• És principalment tèrmic; el fenomen impulsat per la manca d'oxigen i l'entrada posterior d'aire és el backdraft.",
    "p": "23"
   },
   {
@@ -3877,7 +3877,7 @@
     "Sòlids que formen brases i líquids inflamables, amb combustió principalment en superfície."
    ],
    "a": 1,
-   "e": "La classe B inclou líquids inflamables o sòlids liquables (gasolina, ceres, quitrà...) i la combustió es produeix principalment en superfície. La combustió «en superfície i en profunditat» és pròpia de la classe A, i els olis i greixos de cuina són classe F.",
+   "e": "Classes de foc segons la UNE-EN 2:\n• A: sòlids que formen brases (fusta, paper, teixits).\n• B: líquids inflamables i sòlids liquables (gasolina, olis, ceres). ✔\n• C: gasos inflamables (propà, butà, metà, acetilè, hidrogen).\n• D: metalls combustibles (magnesi, alumini, sodi, potassi, titani).\n• F: olis i greixos de cuina (abans K en altres normes).\nNo existeix la classe E: l'electricitat no crema.\nLa combustió de la classe B es produeix principalment en superfície; «en superfície i en profunditat» és la classe A, i els olis de cuina són classe F.",
    "p": "27"
   },
   {
@@ -3893,7 +3893,7 @@
     "L'aigua que s'acumula al fons del recipient pot bullir de cop i provocar un boil-over."
    ],
    "a": 2,
-   "e": "L'alliberament de gasos inflamables (com l'hidrogen amb el magnesi) és la limitació de l'aigua en focs de metalls (classe D), no en líquids inflamables. Les altres tres són les raons que dona el manual per a la classe B.",
+   "e": "Limitacions de l'aigua segons el manual:\n• Classe B: si el líquid emet vapors per sota de 100 ºC, l'aigua no el refreda prou.\n• Classe B: si el líquid és més lleuger, hi sura i l'aigua l'escampa.\n• Classe B: l'aigua del fons del recipient pot bullir de cop (boil-over).\n• Alliberar hidrogen: no és una raó de la classe B, sinó una limitació en metalls (classe D), com el magnesi. ✔",
    "p": "28-29"
   },
   {
@@ -3910,7 +3910,7 @@
     "Oxidació lenta, combustió, reacció termita i piròlisi."
    ],
    "a": 0,
-   "e": "Apartat 2, Reaccions d'oxidació: es classifiquen per la rapidesa i l'alliberament d'energia en:\n· Oxidació lenta (p. ex., el rovell del ferro)\n· Combustió (p. ex., la fusta d'una foguera)\n· Reacció termita (pols d'alumini amb un òxid metàl·lic; soldadura de vies)\nFalla: la detonació és un tipus d'explosió (classificació de les combustions per velocitat); una opció omet la reacció termita; i la piròlisi és la descomposició tèrmica dels sòlids, no un tipus de reacció d'oxidació.",
+   "e": "Apartat 2, Reaccions d'oxidació: es classifiquen per la rapidesa i l'alliberament d'energia en:\n• Oxidació lenta (p. ex., el rovell del ferro)\n• Combustió (p. ex., la fusta d'una foguera)\n• Reacció termita (pols d'alumini amb un òxid metàl·lic; soldadura de vies)\nFalla: la detonació és un tipus d'explosió (classificació de les combustions per velocitat); una opció omet la reacció termita; i la piròlisi és la descomposició tèrmica dels sòlids, no un tipus de reacció d'oxidació.",
    "p": "5"
   },
   {
@@ -3927,7 +3927,7 @@
     "Combustió lenta, combustió ràpida, combustió viva i explosió (deflagració o detonació)."
    ],
    "a": 1,
-   "e": "Apartat 3.1.1, Segons la velocitat de propagació:\n· Combustió lenta (sense flama visible: una brasa, una cigarreta)\n· Combustió ràpida (el foc: flama, calor i llum intenses)\n· Explosió, que pot ser deflagració (subsònica) o detonació (supersònica)\nFalla: la combustió incompleta pertany a la classificació segons la quantitat de comburent (3.1.2); l'oxidació lenta és una reacció d'oxidació que no és combustió (apartat 2); i la «combustió viva» no hi figura.",
+   "e": "Apartat 3.1.1, Segons la velocitat de propagació:\n• Combustió lenta (sense flama visible: una brasa, una cigarreta)\n• Combustió ràpida (el foc: flama, calor i llum intenses)\n• Explosió, que pot ser deflagració (subsònica) o detonació (supersònica)\nFalla: la combustió incompleta pertany a la classificació segons la quantitat de comburent (3.1.2); l'oxidació lenta és una reacció d'oxidació que no és combustió (apartat 2); i la «combustió viva» no hi figura.",
    "p": "6"
   },
   {
@@ -3944,7 +3944,7 @@
     "Materials no combustibles, poc combustibles, combustibles, inflamables i molt inflamables."
    ],
    "a": 2,
-   "e": "Apartat 5.2, Classificació segons la reacció al foc (classificació bàsica):\n· No combustibles o incombustibles (roca, vidre, ceràmica)\n· Combustibles (fusta, cartró, plàstics, gasoil)\n· Inflamables (alcohol, acetona)\n· Molt inflamables (gasolina, gas natural, cel·luloide, porexpan)\nFalla: «explosius» no és una categoria d'aquesta classificació; una opció omet els combustibles; i «poc combustibles» no hi figura (les classificacions més detallades són les Euroclasses EN 13501-1).",
+   "e": "Apartat 5.2, Classificació segons la reacció al foc (classificació bàsica):\n• No combustibles o incombustibles (roca, vidre, ceràmica)\n• Combustibles (fusta, cartró, plàstics, gasoil)\n• Inflamables (alcohol, acetona)\n• Molt inflamables (gasolina, gas natural, cel·luloide, porexpan)\nFalla: «explosius» no és una categoria d'aquesta classificació; una opció omet els combustibles; i «poc combustibles» no hi figura (les classificacions més detallades són les Euroclasses EN 13501-1).",
    "p": "10"
   },
   {
@@ -3961,7 +3961,7 @@
     "Fonts tèrmiques, mecàniques, elèctriques i químiques."
    ],
    "a": 3,
-   "e": "Apartat 7, Fonts d'ignició:\n· Tèrmiques (flames obertes, materials incandescents, superfícies calentes, soldadura, fenòmens naturals)\n· Mecàniques (fricció i fregament, guspires per impacte)\n· Elèctriques (sobrecàrregues i curtcircuits, guspires i arcs)\n· Químiques (reaccions exotèrmiques, combustió espontània)\nFalla: no hi ha cap grup de fonts «biològiques» (els processos bacterians s'inclouen en la combustió espontània, dins les químiques) ni «nuclears»; i una opció omet les mecàniques.",
+   "e": "Apartat 7, Fonts d'ignició:\n• Tèrmiques (flames obertes, materials incandescents, superfícies calentes, soldadura, fenòmens naturals)\n• Mecàniques (fricció i fregament, guspires per impacte)\n• Elèctriques (sobrecàrregues i curtcircuits, guspires i arcs)\n• Químiques (reaccions exotèrmiques, combustió espontània)\nFalla: no hi ha cap grup de fonts «biològiques» (els processos bacterians s'inclouen en la combustió espontània, dins les químiques) ni «nuclears»; i una opció omet les mecàniques.",
    "p": "15"
   },
   {
@@ -3978,7 +3978,7 @@
     "La concentració d'oxigen, la superfície de contacte, la humitat del combustible, la ventilació, la temperatura del combustible i la densitat relativa dels vapors."
    ],
    "a": 0,
-   "e": "Capítol 8, Condicionants que afecten la combustió (apartats 8.1 a 8.5):\n· Concentració d'oxigen\n· Superfície de contacte combustible-comburent\n· Humitat del combustible\n· Ventilació\n· Temperatura del combustible\nFalla: el poder calorífic i la densitat relativa dels vapors són propietats fisicoquímiques dels combustibles (apartat 5.3), no condicionants del capítol 8; i una opció omet la ventilació.",
+   "e": "Capítol 8, Condicionants que afecten la combustió (apartats 8.1 a 8.5):\n• Concentració d'oxigen\n• Superfície de contacte combustible-comburent\n• Humitat del combustible\n• Ventilació\n• Temperatura del combustible\nFalla: el poder calorífic i la densitat relativa dels vapors són propietats fisicoquímiques dels combustibles (apartat 5.3), no condicionants del capítol 8; i una opció omet la ventilació.",
    "p": "16"
   },
   {
@@ -3995,7 +3995,7 @@
     "De gasos, fum visible, flama i calor, residus sòlids i ones de xoc."
    ],
    "a": 1,
-   "e": "Apartat 12, Productes de la combustió: el resultat és una barreja de:\n· Gasos (alguns tòxics, asfixiants o contaminants)\n· Fum visible\n· Flama i calor\n· Residus sòlids (cendres, sutge i restes cremades)\nFalla: l'aigua d'extinció no és un producte de la combustió (es contamina amb els productes, apartat 12.4); una opció omet la flama i la calor; i les ones de xoc són pròpies de la detonació, no un producte general de la combustió.",
+   "e": "Apartat 12, Productes de la combustió: el resultat és una barreja de:\n• Gasos (alguns tòxics, asfixiants o contaminants)\n• Fum visible\n• Flama i calor\n• Residus sòlids (cendres, sutge i restes cremades)\nFalla: l'aigua d'extinció no és un producte de la combustió (es contamina amb els productes, apartat 12.4); una opció omet la flama i la calor; i les ones de xoc són pròpies de la detonació, no un producte general de la combustió.",
    "p": "24"
   },
   {
@@ -4012,7 +4012,7 @@
     "Agents humectants o tensioactius, espesseïdors, agents escumògens, agents encapsulants i fosfat monoamònic."
    ],
    "a": 2,
-   "e": "Apartat 13.2.1 (aigua), Additius:\n· Agents humectants/tensioactius: redueixen la tensió superficial\n· Espesseïdors: augmenten la viscositat i l'adherència\n· Agents escumògens: generen escuma amb aigua i aire\n· Agents encapsulants: encapsulen partícules i vapors (F-500, eFP-600)\nFalla: la saponificació és el mecanisme dels agents per a focs de classe F, no un additiu de l'aigua; una opció omet els espesseïdors; i el fosfat monoamònic és el component de la pols ABC.",
+   "e": "Apartat 13.2.1 (aigua), Additius:\n• Agents humectants/tensioactius: redueixen la tensió superficial\n• Espesseïdors: augmenten la viscositat i l'adherència\n• Agents escumògens: generen escuma amb aigua i aire\n• Agents encapsulants: encapsulen partícules i vapors (F-500, eFP-600)\nFalla: la saponificació és el mecanisme dels agents per a focs de classe F, no un additiu de l'aigua; una opció omet els espesseïdors; i el fosfat monoamònic és el component de la pols ABC.",
    "p": "29"
   }
  ]

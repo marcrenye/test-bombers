@@ -18,7 +18,7 @@
     "Control de tracció."
    ],
    "a": 2,
-   "e": "El manual inclou els airbags dins la seguretat secundària o passiva (minimitzen lesions un cop produït l'accident). L'ABS és seguretat primària o activa.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• Coixí de seguretat (airbag): seguretat secundària o passiva; minimitza les lesions un cop s'ha produït l'accident. ✔\n• ABS: seguretat primària o activa; ajuda a prevenir l'accident.\n• Direcció assistida i control de tracció: no són a la llista de seguretat passiva del manual (cinturons, airbags, reposacaps, estructures deformables i seients infantils).\nRegla: activa = evita l'accident; passiva = protegeix durant el xoc; terciària = actua després.",
    "p": "9"
   },
   {
@@ -36,7 +36,7 @@
     "El cinturó de seguretat."
    ],
    "a": 2,
-   "e": "La seguretat primària o activa preveu l'accident i inclou l'ABS i l'ESP; airbag, cinturó i estructures deformables són seguretat passiva.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• ABS: seguretat primària o activa; ajuda el conductor a mantenir el control i prevenir l'accident. ✔\n• Coixí de seguretat (airbag): seguretat secundària o passiva.\n• Cinturó de seguretat: seguretat secundària o passiva.\n• Volant d'absorció d'energia: absorbeix l'impacte (com les estructures deformables), per tant protegeix durant el xoc; no prevé l'accident.\nRegla: activa = evita l'accident; passiva = minimitza lesions un cop produït.",
    "p": "9"
   },
   {
@@ -54,7 +54,7 @@
     "Al que es troba davant del conductor i que suporta el vidre davanter."
    ],
    "a": 0,
-   "e": "Els muntants es denominen per ordre alfabètic des de la part davantera: l'A suporta el parabrisa, el B és el següent, darrere de les portes davanteres. La majoria de turismes tenen A, B i C.",
+   "e": "Els muntants es denominen per ordre alfabètic des de la part davantera del vehicle, en sentit de la marxa:\n• Muntant A: el primer, davant del conductor, on va el parabrisa.\n• Muntant B: el següent, darrere de les portes davanteres; pot servir d'ancoratge del cinturó. ✔\n• «Part posterior de les portes de darrere»: aquest ja no és el B, sinó el muntant següent (C).\n• «Un turisme de 4 portes mai portarà muntant B»: fals; la majoria de turismes tenen muntants A, B i C (i molts familiars, també D).",
    "p": "6"
   },
   {
@@ -72,7 +72,7 @@
     "HHC."
    ],
    "a": 0,
-   "e": "El manual cita el control electrònic d'estabilitat (ESP) com a sistema de seguretat primària o activa; l'ABS és el sistema de frenada antiblocatge.",
+   "e": "El manual cita dos sistemes de seguretat primària o activa amb sigles:\n• ESP: control electrònic d'estabilitat; evita el subviratge i el sobreviratge extrems. ✔\n• ABS: sistema de frenada antiblocatge.\n• ASR i HHC: no surten al manual.",
    "p": "9"
   },
   {
@@ -132,7 +132,7 @@
     "Turismes."
    ],
    "a": 3,
-   "e": "Els accidents amb turismes són els més freqüents, amb menys víctimes, però amb possibles excarceracions complexes.",
+   "e": "Segons el manual, cada tipus d'accident de mobilitat té un tret propi:\n• Turismes: més freqüents, solen implicar menys víctimes, però poden tenir excarceracions complexes. ✔\n• Camions: complexitat pel pes, la mida i la possible càrrega perillosa.\n• Autobusos i autocars: poden implicar múltiples víctimes.\n• Trens: habitualment d'alta complexitat i poden afectar nombroses persones.",
    "p": "5"
   },
   {
@@ -192,7 +192,7 @@
     "Vidre laminat."
    ],
    "a": 3,
-   "e": "El vidre laminat té dues capes amb làmina polimèrica i els fragments queden adherits; el temperat es fragmenta en trossos petits.",
+   "e": "Segons el manual, hi ha tres tipus de vidres segons la composició:\n• Vidre laminat: dues capes de vidre unides per una làmina polimèrica; els fragments queden adherits. S'usa en parabrises. ✔\n• Vidre temperat: tractat tèrmicament o químicament; es fragmenta en trossos petits. S'usa en finestretes i llunes posteriors.\n• Policarbonat: termoplàstic molt resistent als impactes i difícil de trencar en un rescat.\n• Vidre trempat químicament: no és cap tipus propi; el tractament químic forma part del vidre temperat.",
    "p": "7"
   },
   {
@@ -207,7 +207,7 @@
     "No s'utilitza actualment en turismes."
    ],
    "a": 0,
-   "e": "El vidre temperat es tracta tèrmicament o químicament i es fragmenta en trossos petits; s'utilitza en finestretes i llunes posteriors.",
+   "e": "Segons el manual, cada tipus de vidre es comporta diferent en trencar-se:\n• Vidre temperat: es fragmenta en múltiples trossos petits; finestretes i llunes posteriors. ✔\n• «Queda adherit a la làmina intermèdia, en parabrises»: és el vidre laminat.\n• «Termoplàstic difícil de trencar»: és el policarbonat.\n• «No s'utilitza en turismes»: fals; s'utilitza en finestretes i llunes posteriors.",
    "p": "7"
   },
   {
@@ -222,7 +222,7 @@
     "El metacrilat laminat."
    ],
    "a": 1,
-   "e": "El policarbonat és un termoplàstic molt resistent als impactes, amb bones propietats òptiques, i difícil de trencar en un rescat.",
+   "e": "Segons el manual, hi ha tres tipus de vidres:\n• Policarbonat: termoplàstic altament resistent als impactes, amb bones propietats òptiques; difícil de trencar en un rescat. ✔\n• Vidre laminat: dues capes amb làmina polimèrica; parabrises.\n• Vidre temperat: es fragmenta en trossos petits; finestretes i llunes posteriors.\n• Metacrilat laminat: no surt al manual.",
    "p": "7"
   },
   {
@@ -237,7 +237,7 @@
     "Inexistent."
    ],
    "a": 2,
-   "e": "En les berlines la safata sol ser metàl·lica i fixa; en models amb porta posterior sol ser de fibra o plàstic i extraïble.",
+   "e": "Segons el manual, la safata posterior depèn del tipus de cotxe:\n• Berlina (sense porta posterior): metàl·lica i fixa. ✔\n• Model amb porta posterior: de fibra o plàstic, i extraïble.\n• «De vidre i abatible» i «inexistent»: no ho diu el manual.",
    "p": "7"
   },
   {
@@ -252,7 +252,7 @@
     "El capó és un element de recobriment del compartiment motor i no és estructural."
    ],
    "a": 3,
-   "e": "El capó i els parafangs no són estructurals; en canvi, el parabrisa actualment es pot considerar part estructural.",
+   "e": "Segons el manual, cal distingir els elements estructurals dels de recobriment:\n• Capó: recobreix el compartiment motor i no és estructural. ✔\n• «El capó és estructural»: fals, és només recobriment.\n• Parafangs: no són estructurals; conformen els ponts de les rodes. Els que conformen l'habitacle amb els muntants són els travessers.\n• Parabrisa: actualment sí que es pot considerar part estructural (impedeix la sortida dels ocupants i resisteix la pressió dels coixins).",
    "p": "7"
   },
   {
@@ -267,7 +267,7 @@
     "Biodièsel o etanol."
    ],
    "a": 0,
-   "e": "Els bivalents són vehicles amb motor de combustió adaptat a GNC o GLP; els híbrids combinen combustió i motor elèctric.",
+   "e": "Segons el manual, els sistemes de propulsió es classifiquen per la font d'energia:\n• Bivalents: motor de combustió adaptat a gas natural comprimit (GNC) o gas liquat del petroli (GLP). ✔\n• «Electricitat i gasolina alhora»: són els híbrids (motor de combustió + motor elèctric).\n• «Hidrogen i oxigen»: és la pila de combustible d'hidrogen.\n• «Biodièsel o etanol»: són propulsions alternatives.",
    "p": "7"
   },
   {
@@ -282,7 +282,7 @@
     "Utilitzen hidrogen comprimit per moure un motor d'aire."
    ],
    "a": 1,
-   "e": "Els vehicles de pila de combustible generen electricitat a partir de la reacció química entre hidrogen i oxigen.",
+   "e": "Segons el manual, els sistemes de propulsió es classifiquen per la font d'energia:\n• Pila de combustible d'hidrogen: genera electricitat a partir d'una reacció química entre hidrogen i oxigen. ✔\n• «Crema hidrogen en un motor de combustió»: no és el que diu el manual; no crema, genera electricitat.\n• «Motor dièsel + motor elèctric»: és un híbrid.\n• «Motor d'aire»: l'aire comprimit és una propulsió alternativa, no té res a veure amb l'hidrogen.",
    "p": "8"
   },
   {
@@ -297,7 +297,7 @@
     "Desplaçament transversal."
    ],
    "a": 2,
-   "e": "El balanceig és el moviment pivotant a dreta i esquerra; el capcineig és endavant i endarrere.",
+   "e": "Segons el manual, els moviments simples d'un vehicle en ordre de marxa són:\n• Balanceig: pivota a dreta i esquerra sense desplaçament longitudinal. ✔\n• Capcineig: pivota endavant i endarrere sense desplaçament longitudinal.\n• Guinyada: gira a dreta o esquerra sobre un eix vertical que passa pel centre del vehicle.\n• Desplaçament transversal: no és un moviment del manual; el desplaçament simple és el longitudinal (endavant i endarrere).\nTruc: balanceig = de costat a costat; capcineig = de cap (endavant-endarrere).",
    "p": "8"
   },
   {
@@ -312,7 +312,7 @@
     "Guinyada."
    ],
    "a": 3,
-   "e": "La guinyada és el moviment sobre l'eix vertical imaginari pel centre del vehicle.",
+   "e": "Segons el manual, els moviments simples d'un vehicle en ordre de marxa són:\n• Guinyada: a dreta o esquerra sobre un eix vertical imaginari pel centre del vehicle. ✔\n• Balanceig: pivota a dreta i esquerra, però sense girar sobre l'eix vertical.\n• Capcineig: pivota endavant i endarrere.\n• Desplaçament longitudinal: moviment horitzontal endavant i endarrere en el sentit de la marxa.",
    "p": "9"
   },
   {
@@ -327,7 +327,7 @@
     "Bolcada."
    ],
    "a": 0,
-   "e": "El capcineig és el moviment pivotant endavant i endarrere sense desplaçament longitudinal.",
+   "e": "Segons el manual, els moviments simples d'un vehicle en ordre de marxa són:\n• Capcineig: pivota endavant i endarrere sense desplaçament longitudinal. ✔\n• Balanceig: pivota a dreta i esquerra.\n• Guinyada: a dreta o esquerra sobre un eix vertical.\n• Bolcada: és un moviment complex, no simple.",
    "p": "8"
   },
   {
@@ -342,7 +342,7 @@
     "Seguretat preventiva."
    ],
    "a": 1,
-   "e": "La seguretat terciària actua després de l'accident i inclou l'eCall, la facilitat d'accés per al rescat o la identificació del vehicle.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• Seguretat terciària: actua després de l'accident; eCall, facilitat d'accés per al rescat, identificació del vehicle. ✔\n• Seguretat primària o activa: prevé l'accident (ABS, ESP...).\n• Seguretat secundària o passiva: minimitza les lesions durant el xoc (cinturons, airbags...).\n• Seguretat preventiva: no és cap tipus del manual.",
    "p": "9-10"
   },
   {
@@ -357,7 +357,7 @@
     "Els llums automàtics."
    ],
    "a": 2,
-   "e": "Reposacaps, cinturons, airbags, estructures deformables i seients infantils són seguretat passiva. Sensors de fatiga i llums automàtics són activa; l'eCall és terciària.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• Reposacaps: seguretat secundària o passiva, amb cinturons, airbags, estructures deformables i seients infantils. ✔\n• Sensors de fatiga: seguretat primària o activa.\n• Llums automàtics: seguretat primària o activa.\n• Sistema eCall: seguretat terciària.",
    "p": "9"
   },
   {
@@ -372,7 +372,7 @@
     "Els autocars fan trajectes mitjans o llargs amb tothom assegut; els autobusos, de curt recorregut, admeten passatgers dempeus."
    ],
    "a": 3,
-   "e": "Els autocars prioritzen la comoditat, tenen bodegues i els passatgers sempre van asseguts; els autobusos faciliten l'entrada i sortida ràpida i molts passatgers van dempeus.",
+   "e": "Segons el manual, operativament es distingeixen dos tipus de vehicles col·lectius:\n• Autocars: recorreguts mitjans o llargs, comoditat, bodegues d'equipatge i passatgers sempre asseguts. ✔\n• Autobusos: àmbit urbà o interurbà de curt recorregut, entrada i sortida ràpida, molts passatgers dempeus.\nEls distractors intercanvien les característiques d'un i altre, o neguen que hi hagi diferència.",
    "p": "11"
   },
   {
@@ -537,7 +537,7 @@
     "Camió portacontenidors."
    ],
    "a": 2,
-   "e": "El camió articulat o tràiler consta de cap tractor i semiremolc; l'articulació central pot complicar l'estabilització.",
+   "e": "Segons el manual, els camions es classifiquen per l'estructura:\n• Camió articulat (tràiler): cap tractor (motor i cabina) + semiremolc. ✔\n• Camió rígid: cabina i caixa de càrrega en una sola unitat fixa.\n• Camió amb remolc: com el tràiler però amb una unitat de càrrega més (fins a tres elements).\n• Camió portacontenidors: és una classificació per sistema de càrrega, no per estructura.",
    "p": "14"
   },
   {
@@ -552,7 +552,7 @@
     "És el camió rígid, amb menys capacitat de càrrega però més maniobrabilitat."
    ],
    "a": 3,
-   "e": "El camió rígid té cabina i caixa en una unitat fixa, és habitual en repartiment urbà i té menys capacitat però més maniobrabilitat.",
+   "e": "Segons el manual, els camions es classifiquen per l'estructura:\n• Camió rígid: cabina i caixa en una unitat fixa; menys capacitat de càrrega, més maniobrabilitat; habitual en repartiment urbà o mitjana distància. ✔\n• «Fins a tres elements enganxats»: és el camió amb remolc.\n• «Més capacitat, menys maniobrabilitat, llarg recorregut»: no correspon al rígid, que és just el contrari.\nParany: el rígid guanya en maniobrabilitat, no en capacitat.",
    "p": "14"
   },
   {
@@ -567,7 +567,7 @@
     "4 eixos (8x4)."
    ],
    "a": 0,
-   "e": "Els camions de 2 eixos (4x2) són habituals en vehicles de menor tonatge; els de 3 eixos en transports mitjans i pesants.",
+   "e": "Segons el manual, la configuració d'eixos dels camions és:\n• 2 eixos (4x2): vehicles de menor tonatge. ✔\n• 3 eixos (6x2 o 6x4): transports mitjans i pesants.\n• 4 o més eixos (fins a 8x4 o superiors): tràilers llargs o vehicles especials.",
    "p": "15"
   },
   {
@@ -702,7 +702,7 @@
     "El xoc posterior."
    ],
    "a": 1,
-   "e": "El xoc frontal sol ser el més sever i pot donar lloc a TCE i lesions a extremitats inferiors, tòrax, abdomen i columna.",
+   "e": "Segons el manual, cada tipus d'impacte té unes lesions típiques:\n• Xoc frontal: sol ser el més sever; TCE i lesions a extremitats inferiors, tòrax, abdomen i columna (sobretot cervical). ✔\n• Sortida de via: el vehicle surt de la plataforma per causes alienes al conductor, amb bolcada o sense.\n• Xoc lateral: lesions focalitzades al costat de l'impacte.\n• Xoc posterior: lesions cervicals per fuetada.",
    "p": "21"
   },
   {
@@ -717,7 +717,7 @@
     "Lesions per projecció fora del vehicle."
    ],
    "a": 2,
-   "e": "El xoc posterior causa lesions cervicals per fuetada: hiperextensió seguida d'hiperflexió.",
+   "e": "Segons el manual, cada tipus d'impacte té unes lesions típiques:\n• Xoc posterior: lesions de columna cervical per fuetada (hiperextensió seguida d'hiperflexió). ✔\n• «Lesions al costat de l'impacte per intrusió»: és el xoc lateral.\n• «Fractures espiroides»: és un mecanisme de lesió (torsió), no un tipus d'impacte.\n• «Projecció fora del vehicle»: el manual la lliga a la bolcada total, no al xoc posterior.",
    "p": "21"
   },
   {
@@ -732,7 +732,7 @@
     "Bolcada lateral."
    ],
    "a": 3,
-   "e": "En bolcada lateral pot haver-hi víctimes atrapades sota el vehicle; en bolcada total cal pensar en víctimes projectades.",
+   "e": "Segons el manual, cada posició del vehicle després de l'accident té una alerta:\n• Bolcada lateral: tombat sobre un costat; hi pot haver víctimes atrapades sota el propi vehicle. ✔\n• Bolcada total: sobre el sostre; cal pensar en víctimes que hagin sortit projectades.\n• Ordre de marxa: aturat sobre les quatre rodes.\n• Precipitació: és un moviment complex, no una de les posicions que descriu el manual.",
    "p": "22"
   },
   {
@@ -747,7 +747,7 @@
     "Vehicle principal."
    ],
    "a": 0,
-   "e": "Vehicle A és el que té víctimes a l'interior i vehicle B el que no en té; si n'hi ha més d'un s'hi afegeix color o model.",
+   "e": "Segons el manual, els vehicles es denominen segons si tenen víctimes a dins:\n• Vehicle A: hi ha víctimes a l'interior. ✔\n• Vehicle B: no hi ha víctimes a l'interior.\n• «Vehicle 1» i «vehicle principal»: no són denominacions del manual. Si hi ha més d'un A o B, s'hi afegeix el color o el model.",
    "p": "22"
   },
   {
@@ -762,7 +762,7 @@
     "Estructural."
    ],
    "a": 1,
-   "e": "L'atrapament mecànic és quan les víctimes il·leses o molt lleus no poden sortir per deformacions i cal forçar un accés.",
+   "e": "Segons el manual, hi ha tres tipus d'atrapament:\n• Mecànic: víctimes il·leses o molt lleus que no poden sortir per les deformacions; cal forçar un accés. ✔\n• Físic 1: sense atrapament estructural, però les lesions obliguen a crear més espai («atrapada per les seves lesions»).\n• Físic 2: atrapament estructural, enganxades a la ferralla; cal desplaçar elements del vehicle.\n• Estructural: no és cap tipus del manual.",
    "p": "22"
   },
   {
@@ -777,7 +777,7 @@
     "Funcional."
    ],
    "a": 2,
-   "e": "En l'atrapament físic 1 la víctima està atrapada per les seves pròpies lesions; en el físic 2 hi ha atrapament estructural entre la ferralla.",
+   "e": "Segons el manual, hi ha tres tipus d'atrapament:\n• Físic 1: no hi ha atrapament estructural, però les lesions obliguen a crear més espai per al rescat. ✔\n• Mecànic: víctimes il·leses o molt lleus que no poden sortir per les deformacions.\n• Físic 2: atrapament estructural entre la ferralla.\n• Funcional: no és cap tipus del manual.",
    "p": "22"
   },
   {
@@ -792,7 +792,7 @@
     "Aturada cardíaca presenciada o incendi no controlable de forma immediata."
    ],
    "a": 3,
-   "e": "L'alliberament d'emergència és el cas extrem de l'immediat: aturada cardíaca presenciada o incendi no controlable; si és possible s'opta per la maniobra de Rautek.",
+   "e": "Segons el manual, hi ha tres tipus d'alliberament de les víctimes:\n• D'emergència: només en aturada cardíaca presenciada o incendi no controlable de forma immediata. ✔\n• «Víctima conscient amb dolor cervical»: no és cap supòsit d'alliberament d'emergència.\n• «Atrapament mecànic sense lesions»: és un tipus d'atrapament, no un motiu d'alliberament d'emergència.\n• «Pla A amb víctima estable»: correspon a l'alliberament controlat.",
    "p": "23"
   },
   {
@@ -852,7 +852,7 @@
     "Desplaçament del vehicle a menys de 3 metres sense deformacions."
    ],
    "a": 3,
-   "e": "Són indicadors el desplaçament a més de 7 m, la precipitació de més de 3 m, l'activació dels airbags, la bolcada o l'expulsió de víctimes, entre d'altres.",
+   "e": "Segons el manual, els indicadors més freqüents d'impacte d'alta energia són:\n• Impacte a més de 30 km/h sense cinturó o SRI, o a més de 45 km/h amb cinturó o SRI.\n• Desplaçament del vehicle a més de 7 m del lloc de l'impacte.\n• Deformacions evidents, sobretot si afecten l'habitacle.\n• Activació dels coixins de seguretat.\n• Bolcada lateral o total, i precipitació de més de 3 m.\n• Expulsió de víctimes, TCE sever amb afectació de la consciència i fractures d'extremitats.\n• «Desplaçament a menys de 3 m sense deformacions»: no és cap indicador; és just el contrari. ✔",
    "p": "23"
   },
   {
@@ -867,7 +867,7 @@
     "La tracció."
    ],
    "a": 0,
-   "e": "La torsió produeix fractures espiroides; la compressió, comminutes; la flexió, transversals.",
+   "e": "Segons el manual, cada mecanisme general de lesió dona un tipus de lesió:\n• Flexió: força perpendicular a l'eix longitudinal → fractures transversals.\n• Extensió: moviment contrari a la flexió → fractures transversals i luxacions.\n• Tracció: dues forces oposades que estiren → estrips cutanis i musculars i luxacions.\n• Compressió: dues forces oposades que escurcen → fractures comminutes.\n• Torsió: força de rotació respecte a l'eix longitudinal → fractures espiroides. ✔",
    "p": "24"
   },
   {
@@ -882,7 +882,7 @@
     "Fractures transversals i luxacions."
    ],
    "a": 1,
-   "e": "La compressió dona lloc a fractures comminutes; la tracció provoca estrips i luxacions.",
+   "e": "Segons el manual, cada mecanisme general de lesió dona un tipus de lesió:\n• Flexió: força perpendicular a l'eix longitudinal → fractures transversals.\n• Extensió: moviment contrari a la flexió → fractures transversals i luxacions.\n• Tracció: dues forces oposades que estiren → estrips cutanis i musculars i luxacions.\n• Compressió: dues forces oposades que escurcen → fractures comminutes. ✔\n• Torsió: força de rotació respecte a l'eix longitudinal → fractures espiroides.",
    "p": "24"
   },
   {
@@ -897,7 +897,7 @@
     "Consisteix en una gran generació d'espais retirant muntants i sostre abans d'extreure la víctima en fusta espinal."
    ],
    "a": 2,
-   "e": "El pla B es preveu en paral·lel al pla A, s'activa per agreujament sobtat o situació sobrevinguda i ha d'estar preestablert i consensuat. La gran generació d'espais és el pla A.",
+   "e": "Segons el manual, el Pla d'acció de la intervenció (PAI) té dos plans:\n• Pla B: previst en paral·lel al pla A, preestablert i consensuat; s'activa per agreujament sobtat de la víctima o una situació sobrevinguda. ✔\n• Pla A: l'opció prioritària amb víctima estable; gran generació d'espais (portes, muntants, sostre, seients).\n• «Només es defineix si falla el pla A»: fals; es preveu alhora, en paral·lel.",
    "p": "24"
   },
   {
@@ -912,7 +912,7 @@
     "Quatre: estabilització, abordatge, excarceració i complementàries."
    ],
    "a": 3,
-   "e": "La guia de correccions indica que són quatre tipus: estabilització, abordatge, excarceració i complementàries (el text original deia 'tres').",
+   "e": "La guia de correccions canvia «tres tipus de maniobres» per «quatre»:\n• Estabilització.\n• Abordatge.\n• Excarceració.\n• Complementàries.\nL'opció correcta és la de quatre tipus. ✔ La de tres oblida les complementàries; la de dos i la de cinc (amb valoració i extracció) no corresponen al manual.",
    "p": "24"
   },
   {
@@ -957,7 +957,7 @@
     "5"
    ],
    "a": 2,
-   "e": "La mínima té 3 punts (habitual en vehicles B), la intermèdia 4 i la completa 5.",
+   "e": "Segons el manual, l'estabilització primària en ordre de marxa té tres nivells:\n• Mínima: 3 punts; normalment en vehicles B (sense víctimes). ✔\n• Intermèdia: 4 punts; vehicles A o B quan no es vol fer extracció posterior.\n• Completa: 5 punts (amb la cinquena falca); recomanable en vehicles A amb extracció posterior.\n• 2 punts: no és cap nivell del manual.",
    "p": "26"
   },
   {
@@ -972,7 +972,7 @@
     "La completa, amb 5 punts, que inclou la cinquena falca."
    ],
    "a": 3,
-   "e": "La completa té 5 punts i inclou la cinquena falca als baixos de la part de darrere, evitant elements tous com els para-xocs.",
+   "e": "Segons el manual, l'estabilització primària en ordre de marxa té tres nivells:\n• Completa: 5 punts, amb la cinquena falca als baixos de darrere; recomanable en vehicles A amb extracció posterior. ✔\n• Mínima: 3 punts; normalment en vehicles B.\n• Intermèdia: 4 punts; quan no es vol fer extracció posterior.\n• Manual d'emergència: no és primària; és amb les mans, quan la víctima és inconscient i l'accés sanitari és urgent.",
    "p": "26"
   },
   {
@@ -987,7 +987,7 @@
     "Sota el capó i la porta posterior."
    ],
    "a": 0,
-   "e": "En bolcada lateral les falques van a la banda del sostre i sota els muntants, especialment el B; es pot completar amb cunyes sota les taloneres.",
+   "e": "Segons el manual, l'estabilització primària canvia segons la posició del vehicle:\n• Bolcada lateral: falques a la banda del sostre i, si es pot, sota els muntants (sobretot el B); es pot completar amb cunyes sota les taloneres. ✔\n• Ordre de marxa: 3, 4 o 5 punts (rodes i baixos, amb la cinquena falca al darrere).\n• Bolcada total: cunyes als travessers longitudinals i sota els muntants A.\n• «Sota el capó i la porta posterior»: no ho diu el manual.",
    "p": "26"
   },
   {
@@ -1002,7 +1002,7 @@
     "Sota les quatre rodes."
    ],
    "a": 1,
-   "e": "En bolcada total n'hi ha prou amb cunyes als travessers longitudinals i sota els muntants A, ja que el pes del vehicle estabilitza la posició.",
+   "e": "Segons el manual, l'estabilització primària canvia segons la posició del vehicle:\n• Bolcada total: cunyes als travessers longitudinals (en el mateix sentit) i sota els muntants A; el pes del vehicle ja l'estabilitza. ✔\n• «Sota el muntant B i les taloneres»: és la bolcada lateral.\n• «Cinquena falca»: és l'estabilització completa en ordre de marxa.\n• «Sota les quatre rodes»: les rodes queden enlaire en bolcada total.",
    "p": "26"
   },
   {
@@ -1017,7 +1017,7 @@
     "Cons i balises."
    ],
    "a": 2,
-   "e": "L'estabilització secundària complementa la primària amb puntals, eslingues, coixins pneumàtics, pistons, tractel o altres; cal lligar els elements en unió solidària.",
+   "e": "Segons el manual, cada nivell d'estabilització fa servir elements diferents:\n• Secundària: puntals, eslingues, coixins pneumàtics, pistons, tractel o altres, lligats en unió solidària. ✔\n• Tacs i cunyes: són els elements de l'estabilització primària.\n• Estabilització manual: és la d'emergència, feta pels bombers amb les mans.\n• Cons i balises: serveixen per senyalitzar l'escenari, no per estabilitzar.",
    "p": "27"
   },
   {
@@ -1077,7 +1077,7 @@
     "Només es pot fer en vehicles en bolcada total."
    ],
    "a": 2,
-   "e": "El desmunt parcial és més ràpid que el total i més segur perquè minimitza els moviments incontrolats del sostre.",
+   "e": "Segons el manual, hi ha diversos desmunts de sostre (maniobres d'abordatge):\n• Desmunt parcial: més ràpid que el total i més segur, perquè minimitza els moviments incontrolats del sostre. ✔\n• Desmunt total: obre tot l'espai superior; útil en atrapaments complexos o extracció en bloc.\n• «Més lent però dona més espai» i «augmenta el risc»: no és el que diu el manual del parcial.\n• «Només en bolcada total»: fals; el manual el descriu en ordre de marxa.",
    "p": "29"
   },
   {
@@ -1092,7 +1092,7 @@
     "El desmunt parcial anterior."
    ],
    "a": 3,
-   "e": "El manual indica que el desmunt parcial anterior de sostre és molt apropiat quan es preveu una extracció posterior.",
+   "e": "Segons el manual, hi ha diversos desmunts de sostre (maniobres d'abordatge):\n• Desmunt parcial anterior: molt apropiat quan es preveu una extracció posterior. ✔\n• Desmunt parcial posterior: el manual no hi associa aquest ús.\n• Desmunt lateral: és per a vehicles en bolcada lateral (abatre el sostre cap al terra).\n• «Llauna de sardines»: desmunt parcial amb serra de sabre, aixecant el sostre cap endavant o cap enrere.",
    "p": "29"
   },
   {
@@ -1107,7 +1107,7 @@
     "L'abatiment del sostre cap al terra en bolcada lateral."
    ],
    "a": 0,
-   "e": "És el desmunt parcial de sostre amb serra de sabre en ordre de marxa, amb dos talls paral·lels als travessers longitudinals.",
+   "e": "Segons el manual, hi ha diversos desmunts de sostre (maniobres d'abordatge):\n• «Llauna de sardines»: desmunt parcial amb serra de sabre en ordre de marxa, amb dos talls propers i paral·lels als travessers longitudinals. ✔\n• Desplaçament de davantal: maniobra d'excarceració per a les extremitats inferiors.\n• Elevació de sostre amb separador per la lluna posterior: és la «tenda» (maniobra complementària).\n• Abatre el sostre cap al terra: és el desmunt lateral de sostre en bolcada lateral.",
    "p": "30"
   },
   {
@@ -1137,7 +1137,7 @@
     "Fer un tall en forma de tenda a la lluna posterior."
    ],
    "a": 2,
-   "e": "Consisteix a abatre el sostre cap al terra, amb eines hidràuliques sobre els muntants o amb serra de sabre per sota del travesser longitudinal.",
+   "e": "Segons el manual, cada maniobra sobre el sostre té una acció pròpia:\n• Desmunt lateral de sostre en bolcada lateral: abatre el sostre en direcció al terra. ✔\n• «Retirar tot el sostre»: és el desmunt total de sostre.\n• «Pistó vertical»: és el desplaçament de sostre (excarceració, zona cranial).\n• «Tall en forma de tenda a la lluna posterior»: és l'elevació de sostre amb separador («tenda»).",
    "p": "30"
   },
   {
@@ -1152,7 +1152,7 @@
     "Atrapament físic 2."
    ],
    "a": 3,
-   "e": "Les maniobres d'excarceració s'utilitzen per alliberar víctimes en atrapament físic 2, en què hi ha atrapament estructural.",
+   "e": "Segons el manual, les maniobres d'excarceració serveixen per a l'atrapament físic 2:\n• Atrapament físic 2: hi ha atrapament estructural i cal desplaçar elements del vehicle. ✔\n• Atrapament mecànic: víctimes il·leses o molt lleus; n'hi ha prou amb forçar un accés.\n• Atrapament físic 1: no hi ha atrapament estructural; la víctima està atrapada per les seves lesions.\n• «Qualsevol accident amb víctimes»: no; només quan hi ha atrapament estructural.",
    "p": "31"
   },
   {
@@ -1167,7 +1167,7 @@
     "Requereix desmuntar prèviament el sostre."
    ],
    "a": 0,
-   "e": "Aquesta maniobra separa volant i columna del tors, però no serveix per atrapaments d'extremitats inferiors; per a aquests hi ha el desplaçament de davantal.",
+   "e": "Segons el manual, cada maniobra d'excarceració té un objectiu:\n• Desplaçament de volant i columna: separa el volant i la columna del tors, però no és útil si hi ha atrapament de les extremitats inferiors. ✔\n• Per a les extremitats inferiors: desplaçament de davantal.\n• Per a impactes laterals: desplaçament de muntant B.\n• «Requereix desmuntar el sostre»: no ho diu el manual.",
    "p": "31"
   },
   {
@@ -1182,7 +1182,7 @@
     "L'abatiment de seient."
    ],
    "a": 1,
-   "e": "El desplaçament de davantal amplia l'espai de la zona inferior davantera amb eines d'expansió o pistons.",
+   "e": "Segons el manual, cada maniobra d'excarceració té un objectiu:\n• Desplaçament de davantal: extremitats inferiors, seients davanters, col·lisions frontals d'alta energia. ✔\n• Desplaçament de muntant B: impactes laterals, extremitats superiors.\n• Desplaçament de sostre: sostre col·lapsat, zona cranial.\n• Abatiment de seient («catalana»): és una maniobra complementària, no d'excarceració.",
    "p": "31"
   },
   {
@@ -1197,7 +1197,7 @@
     "El para-xocs posterior."
    ],
    "a": 2,
-   "e": "El pistó s'ha de recolzar sobre punts sòlids: muntant B oposat, talonera contrària o túnel central.",
+   "e": "Segons el manual, en el desplaçament de muntant B el pistó s'ha de recolzar sobre punts sòlids del vehicle:\n• Muntant B del costat oposat, talonera contrària o túnel central. ✔\n• Sostre, volant i columna, para-xocs: no són els punts que indica el manual (el para-xocs, a més, és un element tou).",
    "p": "32"
   },
   {
@@ -1212,7 +1212,7 @@
     "La zona cranial de la víctima."
    ],
    "a": 3,
-   "e": "El desplaçament de sostre retorna el sostre a la posició original amb un pistó vertical quan hi ha compromís de la zona cranial.",
+   "e": "Segons el manual, cada maniobra d'excarceració té un objectiu:\n• Desplaçament de volant i columna: separa el volant i la columna del tors del conductor (no serveix per a les cames).\n• Desplaçament de davantal: atrapament de les extremitats inferiors als seients davanters.\n• Desplaçament de muntant B: impactes laterals, atrapament de les extremitats superiors.\n• Desplaçament de sostre: sostre col·lapsat, compromís de la zona cranial. ✔",
    "p": "32"
   },
   {
@@ -1227,7 +1227,7 @@
     "L'elevació de sostre amb separador."
    ],
    "a": 0,
-   "e": "Segons la guia de correccions, la «catalana» és l'abatiment de seient, no el desplaçament o tall del seient.",
+   "e": "Segons el manual (amb la correcció de la guia), les maniobres complementàries són:\n• Desplaçament o tall de pedals.\n• Desplaçament o tall del seient.\n• Abatiment de seient: és la «catalana». ✔\n• Tall de volant.\n• Elevació de sostre amb separador: és la «tenda».\nParany: el text sense corregir posava «catalana» al desplaçament del seient.",
    "p": "33"
   },
   {
@@ -1242,7 +1242,7 @@
     "Davantal."
    ],
    "a": 1,
-   "e": "L'elevació de sostre amb separador és la «tenda», especialment en turismes berlina a través del forat de la lluna posterior.",
+   "e": "Segons el manual (amb la correcció de la guia), les maniobres complementàries són:\n• Desplaçament o tall de pedals.\n• Desplaçament o tall del seient.\n• Abatiment de seient: és la «catalana».\n• Tall de volant.\n• Elevació de sostre amb separador: és la «tenda». ✔\nLa «llauna de sardines» és un desmunt parcial de sostre i el davantal és una maniobra d'excarceració.",
    "p": "33"
   },
   {
@@ -1272,7 +1272,7 @@
     "Àrea de classificació de ferits."
    ],
    "a": 3,
-   "e": "Les tres àrees són d'eines, per ferralla i de relleu i SOS.",
+   "e": "Segons el manual, a la transició entre la zona calenta i la tèbia es delimiten tres àrees:\n• Àrea d'eines: eines i materials que no s'estan utilitzant.\n• Àrea per ferralla: elements retirats del vehicle.\n• Àrea de relleu i SOS: personal de relleu i/o SOS.\n• Àrea de classificació de ferits: no és cap d'aquestes tres àrees. ✔",
    "p": "34"
   },
   {
@@ -1287,7 +1287,7 @@
     "L'àrea d'eines."
    ],
    "a": 0,
-   "e": "La zona calenta és on es fan les maniobres; la tèbia acull vehicles i mitjans, i la freda el personal aliè.",
+   "e": "Segons el manual, l'AGO en un accident de trànsit s'organitza així:\n• Zona calenta: s'hi fan les maniobres de salvament i rescat; és la de més risc. ✔\n• Zona tèbia: hi romanen els vehicles i mitjans necessaris.\n• Zona freda: hi resta el personal aliè a la intervenció.\n• Àrea d'eines (transició calenta-tèbia): eines i materials que no s'estan utilitzant.",
    "p": "34"
   },
   {
@@ -1317,7 +1317,7 @@
     "Desconnectar la bateria d'alta tensió amb eines hidràuliques."
    ],
    "a": 2,
-   "e": "Les mesures són identificar components d'alta tensió, usar guants aïllants i coordinar-se amb tècnics de les companyies si cal.",
+   "e": "Segons el manual, cada risc específic té les seves mesures:\n• Risc elèctric (híbrids o elèctrics): identificar els components d'alta tensió, guants aïllants i coordinació amb tècnics de les companyies. ✔\n• Tallar els cables taronja amb cisalla, mullar el vehicle o desconnectar la bateria amb eines hidràuliques: no són mesures del manual.\nRecorda: la desconnexió de bateries «sempre que sigui possible» surt al risc de fuites i incendi, no feta amb eines hidràuliques.",
    "p": "37"
   },
   {
@@ -1347,7 +1347,7 @@
     "La presència habitual de plataformes PMR i bodegues d'equipatge."
    ],
    "a": 1,
-   "e": "El manual atribueix la complexitat dels accidents de camions al pes, la mida i la possible càrrega de substàncies perilloses.",
+   "e": "Segons el manual, cada tipus d'accident de mobilitat té un tret propi:\n• Camions: complexitat pel pes, la mida i la possible càrrega de substàncies perilloses. ✔\n• Autobusos i autocars: poden implicar múltiples víctimes (passatgers dempeus, bodegues, plataformes PMR).\n• Trens: cal coordinar-se amb el centre de control ferroviari.\n• Turismes: els més freqüents, amb menys víctimes però excarceracions complexes.",
    "p": "5"
   },
   {
@@ -1392,7 +1392,7 @@
     "Elements de recobriment del compartiment motor del vehicle."
    ],
    "a": 1,
-   "e": "Els parafangs són elements no estructurals que conformen els ponts de les rodes; el que recobreix el motor és el capó.",
+   "e": "Segons el manual (parts dels vehicles):\n• Parafangs: elements no estructurals que conformen els ponts de les rodes. ✔\n• «Uneixen el sostre amb la carrosseria»: són els muntants.\n• «Elements horitzontals que conformen l'habitacle»: són els travessers.\n• «Recobreixen el compartiment motor»: és el capó.",
    "p": "7"
   },
   {
@@ -1407,7 +1407,7 @@
     "Amb bateries d'alt voltatge."
    ],
    "a": 3,
-   "e": "Els vehicles elèctrics utilitzen un motor elèctric alimentat per bateries d'alt voltatge; la pila d'hidrogen correspon a un altre sistema.",
+   "e": "Segons el manual, els sistemes de propulsió es classifiquen per la font d'energia:\n• Elèctrics: motor elèctric alimentat per bateries d'alt voltatge. ✔\n• Pila d'hidrogen i oxigen: és el vehicle de pila de combustible d'hidrogen.\n• Gas natural comprimit: és un vehicle bivalent.\n• Plaques solars integrades: els vehicles solars són propulsions alternatives.",
    "p": "7"
   },
   {
@@ -1422,7 +1422,7 @@
     "El gasoil de combustió interna."
    ],
    "a": 2,
-   "e": "Les propulsions alternatives inclouen vehicles solars, aire comprimit, biocombustibles o motors amb etanol o biodièsel. El GLP correspon als bivalents.",
+   "e": "Segons el manual, els sistemes de propulsió es classifiquen per la font d'energia:\n• Aire comprimit: propulsió alternativa, amb els vehicles solars, els biocombustibles i els motors d'etanol o biodièsel. ✔\n• Gas liquat del petroli (GLP): vehicles bivalents.\n• Motor híbrid endollable: vehicles híbrids.\n• Gasoil de combustió interna: motor de combustió interna tradicional.",
    "p": "8"
   },
   {
@@ -1437,7 +1437,7 @@
     "Els sensors de fatiga."
    ],
    "a": 3,
-   "e": "La seguretat activa inclou ABS, ESP, ajuda a l'estacionament, sensors de fatiga i llums automàtics; els seients infantils i les zones deformables són passiva i l'eCall és terciària.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• Sensors de fatiga: seguretat primària o activa, amb l'ABS, l'ESP, l'ajuda a l'estacionament i els llums automàtics. ✔\n• Seients infantils: seguretat secundària o passiva.\n• Zones d'absorció d'impactes: seguretat secundària o passiva (estructures deformables).\n• Sistema eCall: seguretat terciària.",
    "p": "9"
   },
   {
@@ -1452,7 +1452,7 @@
     "La identificació del tipus de vehicle pels serveis d'emergència."
    ],
    "a": 3,
-   "e": "La seguretat terciària inclou l'eCall, la facilitat d'accés per als equips de rescat, la identificació del tipus de vehicle i els dissenys que minimitzen riscos d'incendi o explosió.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• Identificació del tipus de vehicle pels serveis d'emergència: seguretat terciària. ✔\n• ESP i ajuda a l'estacionament: seguretat primària o activa.\n• Estructures deformables: seguretat secundària o passiva.\n• Reposacaps i cinturons: seguretat secundària o passiva.",
    "p": "10"
   },
   {
@@ -1467,7 +1467,7 @@
     "Està prohibida per la normativa ECE R66 en els autocars de més de 55 places de capacitat."
    ],
    "a": 2,
-   "e": "La configuració autoportant permet baixar el pis i optimitzar l'espai interior, però requereix una anàlisi específica en cas d'impacte lateral o bolcada.",
+   "e": "Segons el manual, la unió entre bastidor i superestructura d'un autobús pot ser:\n• Autoportant: tot el vehicle és una sola peça; permet baixar el pis i optimitzar l'espai, però exigeix una anàlisi específica en impacte lateral o bolcada. ✔\n• Clàssica: bastidor robust separat de la superestructura.\n• «Impedeix baixar el pis» o «prohibida per l'ECE R66»: fals; l'ECE R66 només fixa els criteris de la superestructura en bolcada.",
    "p": "12"
   },
   {
@@ -1527,7 +1527,7 @@
     "Fins a cinc elements articulats amb una sola cabina de conducció."
    ],
    "a": 0,
-   "e": "El camió amb remolc és similar al tràiler però amb una unitat addicional; pot tenir fins a tres elements (cap tractor + remolc + remolc addicional).",
+   "e": "Segons el manual, els camions es classifiquen per l'estructura:\n• Camió amb remolc: fins a tres elements (cap tractor + remolc + remolc addicional). ✔\n• «Una sola unitat fixa de cabina i caixa»: és el camió rígid.\n• «Cap tractor + un semiremolc»: és el camió articulat (tràiler).\n• «Fins a cinc elements»: no ho diu el manual.",
    "p": "14"
   },
   {
@@ -1542,7 +1542,7 @@
     "No pot transportar grans volums ni matèries perilloses ADR."
    ],
    "a": 1,
-   "e": "El tràiler permet transportar grans volums, però comporta una articulació central que pot complicar l'estabilització en cas d'accident.",
+   "e": "Segons el manual, els camions es classifiquen per l'estructura:\n• Camió articulat (tràiler): permet grans volums, però la seva articulació central pot complicar l'estabilització en un accident. ✔\n• «Menys capacitat que un rígid»: fals; és el rígid el que té menys capacitat.\n• «Cabina i caixa en una sola unitat»: és el camió rígid.\n• «No pot transportar grans volums»: fals; precisament els permet.",
    "p": "14"
   },
   {
@@ -1557,7 +1557,7 @@
     "El camió amb bolquet."
    ],
    "a": 3,
-   "e": "Els camions amb bolquet s'usen en construcció per transportar àrids i disposen d'un sistema hidràulic per abocar la càrrega.",
+   "e": "Segons el manual, els camions també es classifiquen pel sistema de càrrega:\n• Camió amb bolquet: construcció, transport d'àrids; sistema hidràulic per abocar la càrrega. ✔\n• Camió grua o ploma: equips de càrrega i descàrrega propis, com grues articulades.\n• Camió portacontenidors: contenidors normalitzats (tipus marítim).\n• Camió de caixa tancada: protegeix la càrrega de les inclemències; productes generals.",
    "p": "15"
   },
   {
@@ -1572,7 +1572,7 @@
     "El sistema de refrigeració."
    ],
    "a": 2,
-   "e": "El sistema pneumàtic controla frens i suspensió; pot generar sorolls forts en trencar-se o afectar la mobilitat del vehicle.",
+   "e": "Segons el manual, cada element del camió té el seu risc:\n• Sistema pneumàtic: controla frens i suspensió; pot fer sorolls forts en trencar-se o afectar la mobilitat. ✔\n• Sistema elèctric (sovint a 24 V, bateries dobles): pot originar curtcircuits o espurnes.\n• Sistema hidràulic del bolquet: serveix per abocar la càrrega dels camions de construcció.\n• Sistema de refrigeració: no surt entre els elements específics del camió.",
    "p": "16"
   },
   {
@@ -1617,7 +1617,7 @@
     "Només poden transportar productes a granel, mai contenidors ni matèries perilloses."
    ],
    "a": 1,
-   "e": "Els trens de mercaderies són més lents i pesants, sovint circulen de nit o en corredors específics i poden dur contenidors, granel o productes perillosos.",
+   "e": "Segons el manual, els trens es classifiquen pel servei:\n• Mercaderies: més lents i pesants, sovint de nit o en corredors específics; contenidors, granel o productes perillosos. ✔\n• Alta velocitat (TAV): més de 300 km/h en infraestructures específiques.\n• Rodalies i regionals: parades freqüents i recorreguts curts o mitjans.\n• «Mai contenidors ni matèries perilloses»: fals; en poden transportar.",
    "p": "18"
   },
   {
@@ -1722,7 +1722,7 @@
     "Són les més severes de tots els tipus d'impacte pel que fa a conseqüències."
    ],
    "a": 2,
-   "e": "En el xoc lateral les lesions es focalitzen al costat de l'impacte (extremitats, pelvis, TCE, tòrax, abdomen i columna per fuetada lateral). La fuetada cervical és del xoc posterior.",
+   "e": "Segons el manual, cada tipus d'impacte té unes lesions típiques:\n• Xoc lateral: lesions focalitzades al costat de l'impacte (extremitats, pelvis, TCE, tòrax, abdomen i columna per fuetada lateral). ✔\n• «Columna cervical per hiperextensió seguida d'hiperflexió»: és el xoc posterior.\n• «Les més severes»: és el xoc frontal.\n• «Exclusivament cap i tòrax del conductor»: no ho diu el manual.",
    "p": "21"
   },
   {
@@ -1737,7 +1737,7 @@
     "Fent servir la matrícula completa de cadascun dels vehicles."
    ],
    "a": 2,
-   "e": "Si hi ha víctimes en més d'un vehicle, caldrà afegir a la denominació una referència al color o al model de cadascun.",
+   "e": "Segons el manual, si hi ha víctimes en més d'un vehicle, a la denominació (A) s'hi afegeix el color o el model de cadascun:\n• Referència al color o al model: és el que diu el manual, i també val per a diversos vehicles B. ✔\n• «A1, A2, A3»: no és el sistema del manual.\n• «A el més greu i B la resta»: fals; B és el vehicle sense víctimes a l'interior.\n• Matrícula completa: no ho diu el manual.",
    "p": "22"
   },
   {
@@ -1752,7 +1752,7 @@
     "La víctima està atrapada per les seves pròpies lesions i no cal tocar cap element del vehicle."
    ],
    "a": 0,
-   "e": "En l'atrapament físic 2 les víctimes estan enganxades entre la ferralla i és imprescindible desplaçar elements del vehicle; les altres definicions corresponen al mecànic i al físic 1.",
+   "e": "Segons el manual, hi ha tres tipus d'atrapament:\n• Físic 2: atrapament estructural; cal desplaçar elements del vehicle per alliberar la víctima. ✔\n• «No hi ha atrapament estructural, però les lesions obliguen a crear espai»: és el físic 1.\n• «Il·leses o molt lleus, no poden sortir per les deformacions»: és el mecànic.\n• «Atrapada per les seves lesions»: també és el físic 1.",
    "p": "22"
   },
   {
@@ -1767,7 +1767,7 @@
     "Assolir un ampli espai d'extracció i una màxima qualitat."
    ],
    "a": 3,
-   "e": "En l'alliberament controlat la prioritat és evitar l'agreujament i les maniobres busquen un ampli espai d'extracció i màxima qualitat; les mínimes maniobres són de l'alliberament immediat.",
+   "e": "Segons el manual, hi ha tres tipus d'alliberament de les víctimes:\n• Controlat: sense perill imminent; prioritat evitar l'agreujament, amb ampli espai d'extracció i màxima qualitat. ✔\n• «Mínimes maniobres en el menor temps»: és l'alliberament immediat.\n• «Maniobra de Rautek»: és la que s'acostuma a fer en l'alliberament d'emergència.\n• «Esperar que el SEM decideixi»: no; Bombers i el responsable sanitari valoren conjuntament el PAI.",
    "p": "22"
   },
   {
@@ -1782,7 +1782,7 @@
     "L'atrapament per bolcada total."
    ],
    "a": 0,
-   "e": "El manual indica que un atrapament físic tipus 2 complica molt l'alliberament immediat, que es basa en les mínimes maniobres necessàries.",
+   "e": "Segons el manual, l'alliberament immediat es basa en les mínimes maniobres, i l'atrapament que més el complica és:\n• Físic tipus 2: hi ha atrapament estructural i cal desplaçar elements del vehicle. ✔\n• Mecànic: víctimes il·leses o molt lleus; només cal forçar un accés.\n• Físic tipus 1: no hi ha atrapament estructural.\n• «Per bolcada total»: no és cap tipus d'atrapament del manual.",
    "p": "23"
   },
   {
@@ -1812,7 +1812,7 @@
     "La torsió."
    ],
    "a": 1,
-   "e": "La flexió és l'aplicació d'una força perpendicular a l'eix longitudinal i dona lloc a fractures transversals.",
+   "e": "Segons el manual, cada mecanisme general de lesió dona un tipus de lesió:\n• Flexió: força perpendicular a l'eix longitudinal → fractures transversals. ✔\n• Extensió: moviment contrari a la flexió → fractures transversals i luxacions.\n• Tracció: dues forces oposades que estiren → estrips cutanis i musculars i luxacions.\n• Compressió: dues forces oposades que escurcen → fractures comminutes.\n• Torsió: força de rotació respecte a l'eix longitudinal → fractures espiroides.",
    "p": "23"
   },
   {
@@ -1827,7 +1827,7 @@
     "Fractures transversals i luxacions."
    ],
    "a": 0,
-   "e": "La tracció dona lloc a estrips cutanis i musculars i a luxacions; les fractures espiroides són de la torsió, les comminutes de la compressió i les transversals de la flexió i l'extensió.",
+   "e": "Segons el manual, cada mecanisme general de lesió dona un tipus de lesió:\n• Flexió: força perpendicular a l'eix longitudinal → fractures transversals.\n• Extensió: moviment contrari a la flexió → fractures transversals i luxacions.\n• Tracció: dues forces oposades que estiren → estrips cutanis i musculars i luxacions. ✔\n• Compressió: dues forces oposades que escurcen → fractures comminutes.\n• Torsió: força de rotació respecte a l'eix longitudinal → fractures espiroides.",
    "p": "24"
   },
   {
@@ -1842,7 +1842,7 @@
     "S'aplica només en cas d'aturada cardíaca presenciada o d'incendi no controlable."
    ],
    "a": 0,
-   "e": "El pla A és l'opció prioritària amb víctima estable i temps per a una extracció tècnicament segura, amb gran generació d'espais; el pla B s'activa per agreujament sobtat.",
+   "e": "Segons el manual, el Pla d'acció de la intervenció (PAI) té dos plans:\n• Pla A: opció prioritària amb víctima estable i temps per fer una extracció tècnicament segura; gran generació d'espais. ✔\n• «S'activa per agreujament sobtat»: és el pla B.\n• «Menor temps amb mínimes maniobres»: és l'alliberament immediat.\n• «Aturada cardíaca o incendi no controlable»: és l'alliberament d'emergència.",
    "p": "24"
   },
   {
@@ -1872,7 +1872,7 @@
     "Lligar tots els elements d'estabilització en unió solidària amb eslingues i puntals."
    ],
    "a": 2,
-   "e": "En bolcada lateral cal evitar el desplaçament cap a la banda del sostre, estant alerta als punts calents dels baixos; els ponts de roda i els 4 bombers són per a vehicles en ordre de marxa.",
+   "e": "Segons el manual, l'estabilització manual d'emergència es fa diferent segons la posició:\n• Bolcada lateral: evitar el desplaçament cap a la banda del sostre, alerta als punts calents dels baixos. ✔\n• Ordre de marxa: neutralitzar els amortidors actuant sobre els ponts de roda amb un mínim de 4 bombers.\n• «Cinquena falca»: és de l'estabilització primària completa.\n• «Unió solidària amb eslingues i puntals»: és de l'estabilització secundària.",
    "p": "25"
   },
   {
@@ -1902,7 +1902,7 @@
     "Vehicles B, sense víctimes a l'interior."
    ],
    "a": 3,
-   "e": "L'estabilització mínima (3 punts) normalment s'aplica sobre vehicles B, que formen part de l'escenari però no tenen víctimes a l'interior.",
+   "e": "Segons el manual, l'estabilització primària en ordre de marxa té tres nivells:\n• Mínima (3 punts): vehicles B, sense víctimes a l'interior. ✔\n• Intermèdia (4 punts): vehicles A o B sense extracció posterior.\n• Completa (5 punts): vehicles A amb extracció posterior prevista.\n• Bolcada total: té la seva pròpia estabilització (cunyes als travessers i sota els muntants A).",
    "p": "26"
   },
   {
@@ -1917,7 +1917,7 @@
     "Quan la víctima està inconscient i l'accés és urgent."
    ],
    "a": 0,
-   "e": "La intermèdia (4 punts) és aplicable a cotxes B o A en els casos en què no es vol fer una extracció posterior; la completa (5 punts) és la recomanada amb extracció posterior.",
+   "e": "Segons el manual, l'estabilització primària en ordre de marxa té tres nivells:\n• Intermèdia (4 punts): vehicles A o B quan no es vol fer una extracció posterior. ✔\n• Completa (5 punts): quan es preveu una extracció posterior.\n• Mínima (3 punts): normalment vehicles B.\n• «Víctima inconscient i accés urgent»: és el supòsit de l'estabilització manual d'emergència.",
    "p": "26"
   },
   {
@@ -1932,7 +1932,7 @@
     "Sota el travesser longitudinal del sostre, en el seu mateix sentit."
    ],
    "a": 1,
-   "e": "La cinquena falca es posa als baixos de la part del darrere del vehicle, evitant recolzar-la en elements tous com els para-xocs.",
+   "e": "Segons el manual, la cinquena falca és el punt que converteix l'estabilització en completa (5 punts):\n• Va als baixos de la part del darrere, evitant elements tous com els para-xocs. ✔\n• «Sota el muntant B, tocant la talonera»: recorda la bolcada lateral (falques sota els muntants i cunyes sota les taloneres).\n• «Al para-xocs davanter»: fals; precisament cal evitar els para-xocs.\n• «Sota el travesser longitudinal del sostre»: correspon a la bolcada total.",
    "p": "26"
   },
   {
@@ -1947,7 +1947,7 @@
     "Perquè és una posició molt inestable."
    ],
    "a": 3,
-   "e": "En bolcada lateral, i sempre que sigui possible, cal optar per una estabilització secundària perquè és una posició molt inestable; és en bolcada total que el pes estabilitza.",
+   "e": "Segons el manual, el pes del vehicle ajuda o no segons la posició:\n• Bolcada lateral: posició molt inestable; per això, sempre que es pugui, cal fer també estabilització secundària. ✔\n• «El propi pes ja estabilitza»: és la bolcada total.\n• «No es poden fer servir cunyes»: fals; es posen cunyes sota les taloneres.\n• «Sempre és un vehicle B»: fals; A o B depèn de si hi ha víctimes a dins, no de la posició.",
    "p": "26"
   },
   {
@@ -1992,7 +1992,7 @@
     "La zona pèlvica."
    ],
    "a": 2,
-   "e": "El desplaçament de muntant B s'aplica especialment amb atrapament físic tipus 2 de les extremitats superiors; la zona cranial correspon al desplaçament de sostre i les inferiors al de davantal.",
+   "e": "Segons el manual, cada maniobra d'excarceració té un objectiu:\n• Desplaçament de volant i columna: separa el volant i la columna del tors del conductor (no serveix per a les cames).\n• Desplaçament de davantal: atrapament de les extremitats inferiors als seients davanters.\n• Desplaçament de muntant B: impactes laterals, atrapament de les extremitats superiors. ✔\n• Desplaçament de sostre: sostre col·lapsat, compromís de la zona cranial.",
    "p": "32"
   },
   {
@@ -2007,7 +2007,7 @@
     "El sostre ha col·lapsat i compromet la zona cranial de la víctima."
    ],
    "a": 1,
-   "e": "El desplaçament o tall del seient amplia l'espai de forma ràpida en atrapaments físics tipus 2 quan no hi ha temps per a un desplaçament de davantal complet.",
+   "e": "Segons el manual, cada maniobra sobre la zona davantera té un objectiu:\n• Desplaçament o tall del seient: amplia ràpidament l'espai davanter quan no hi ha temps per a un desplaçament de davantal complet. ✔\n• «El respatller no es pot abatre»: és l'abatiment de seient («catalana»).\n• «Peus atrapats pels pedals»: és el desplaçament o tall de pedals.\n• «Sostre col·lapsat i zona cranial»: és el desplaçament de sostre.",
    "p": "33"
   },
   {
@@ -2037,7 +2037,7 @@
     "A l'àrea per ferralla."
    ],
    "a": 3,
-   "e": "A la transició entre zona calenta i tèbia hi ha l'àrea d'eines, l'àrea per ferralla (elements retirats del vehicle) i l'àrea de relleu i SOS.",
+   "e": "Segons el manual, l'AGO en un accident de trànsit s'organitza així:\n• Àrea per ferralla (transició): elements retirats del vehicle (sostre, portes, vidres...). ✔\n• Àrea d'eines (transició calenta-tèbia): eines i materials que no s'estan utilitzant.\n• Àrea de relleu i SOS (transició): personal de relleu i/o SOS.\n• Zona freda: hi resta el personal aliè a la intervenció.",
    "p": "34"
   },
   {
@@ -2052,7 +2052,7 @@
     "Tallar sempre la via en tots dos sentits abans d'arribar."
    ],
    "a": 3,
-   "e": "Les mesures són estacionament estratègic dels vehicles, senyalització avançada i ús d'armilles d'alta visibilitat amb vigilància del trànsit; no s'esmenta el tall obligatori de la via.",
+   "e": "Segons el manual, les mesures davant els riscos en l'accés a l'escenari són:\n• Estacionament estratègic dels vehicles de servei.\n• Senyalització avançada (cons, triangles, rotatius...).\n• Armilles d'alta visibilitat i vigilància del trànsit.\n• «Tallar sempre la via en tots dos sentits»: el manual no ho esmenta. ✔",
    "p": "35"
   },
   {
@@ -2085,7 +2085,7 @@
     "El GNC és un gas natural criogènic."
    ],
    "a": 2,
-   "e": "Els vehicles bivalents tenen un motor de combustió adaptat a gas natural comprimit (GNC) o a gas liquat del petroli (GLP). Els GLP són el gas propà i el gas butà (tema 12, p. 40). Trampa: les altres opcions intercanvien les sigles o diuen «criogènic» en lloc de «comprimit».",
+   "e": "Els vehicles bivalents funcionen amb dos tipus de gas:\n• GLP (gas liquat del petroli): barreja de butà i propà (tema 12, p. 40). ✔\n• GNC (gas natural comprimit): és gas natural, no butà i propà.\n• Parany: els distractors intercanvien les sigles o diuen «criogènic» en lloc de «comprimit».",
    "p": "7"
   },
   {
@@ -2101,7 +2101,7 @@
     "Prioritari."
    ],
    "a": 2,
-   "e": "És l'alliberament immediat, en què el temps passa a ser determinant. L'alliberament d'emergència n'és el cas extrem i només s'aplica en aturada cardíaca presenciada o incendi no controlable (sovint amb la maniobra de Rautek); el controlat busca un ampli espai i màxima qualitat quan no hi ha perill imminent.",
+   "e": "Segons el manual, hi ha tres tipus d'alliberament de les víctimes:\n• Immediat: perill imminent; el temps és determinant i s'hi fan les mínimes maniobres per tenir un espai d'extracció suficient. ✔\n• D'emergència: el cas extrem de l'immediat; només per aturada cardíaca presenciada o incendi no controlable (sovint maniobra de Rautek).\n• Controlat: sense perill imminent; ampli espai d'extracció i màxima qualitat.\n• Prioritari: no és cap tipus del manual.",
    "p": "23"
   },
   {
@@ -2117,7 +2117,7 @@
     "Estructural, regulada per la normativa ECE R66."
    ],
    "a": 1,
-   "e": "La seguretat terciària actua després de l'accident i inclou l'eCall, la facilitat d'accés per als equips de rescat, la identificació del vehicle i els dissenys que minimitzen els riscos d'incendi o explosió. La passiva minimitza lesions amb protecció física (cinturons, airbags, estructures deformables) i l'ECE R66 es refereix a la superestructura dels autobusos.",
+   "e": "Segons el manual, la seguretat del vehicle es classifica pel moment en què actua:\n• Dissenys que minimitzen riscos d'incendi o explosió: seguretat terciària, amb l'eCall, la facilitat d'accés per al rescat i la identificació del vehicle. ✔\n• Secundària o passiva: minimitza lesions amb protecció física (cinturons, airbags, estructures deformables).\n• Primària o activa: prevé l'accident (ABS, ESP...).\n• ECE R66: normativa sobre la superestructura dels autobusos en bolcada; no és un tipus de seguretat del vehicle.",
    "p": "9-10, 13"
   },
   {
@@ -2133,7 +2133,7 @@
     "Se situa sempre en un extrem del tren, com a unitat independent, i pot funcionar amb electricitat (catenària o tercer rail) o gasoli."
    ],
    "a": 0,
-   "e": "La locomotora pot estar en un extrem o integrada en unitats motoritzades (trens moderns) i pot funcionar amb electricitat (catenària o tercer rail) o gasoli (dièsel). Cada distractor elimina una de les possibilitats de posició o d'alimentació.",
+   "e": "Segons el manual, la locomotora o cap de tren admet dues possibilitats en cada aspecte:\n• Posició: en un extrem del tren o integrada en les unitats motoritzades (trens moderns).\n• Alimentació: electricitat (catenària o tercer rail) o gasoli (dièsel).\n• L'opció correcta és la que manté les dues posicions i les dues alimentacions. ✔\nCada distractor elimina una d'aquestes possibilitats («sempre en un extrem» o «sempre amb electricitat»).",
    "p": "18"
   },
   {
@@ -2149,7 +2149,7 @@
     "3 eixos (6x6 o 8x2)."
    ],
    "a": 2,
-   "e": "Els 3 eixos (6x2 o 6x4) són molt comuns en transports mitjans i pesants. El 4x2 és propi de vehicles de menor tonatge, i el 8x4 correspon a 4 o més eixos (tràilers llargs o vehicles especials); 6x6 i 8x2 no figuren al manual.",
+   "e": "Segons el manual, la configuració d'eixos dels camions és:\n• 3 eixos (6x2 o 6x4): molt comuns en transports mitjans i pesants. ✔\n• 2 eixos (4x2): vehicles de menor tonatge.\n• 4 o més eixos (fins a 8x4): tràilers llargs o vehicles especials.\n• «6x6 o 8x2»: aquestes configuracions no figuren al manual.",
    "p": "15"
   },
   {
@@ -2181,7 +2181,7 @@
     "El tall de volant."
    ],
    "a": 3,
-   "e": "El tall de volant figura entre les maniobres complementàries (amb el desplaçament o tall de pedals, el seient, l'abatiment de seient i la tenda). L'elevació de volant i el desplaçament de volant i columna, malgrat el nom semblant, són maniobres d'excarceració, com el desplaçament de davantal.",
+   "e": "Segons el manual, cal distingir les maniobres d'excarceració de les complementàries:\n• Tall de volant: complementària, amb el desplaçament o tall de pedals i de seient, l'abatiment de seient i la tenda. ✔\n• Elevació de volant: d'excarceració.\n• Desplaçament de davantal: d'excarceració.\n• Desplaçament de volant i columna de direcció: d'excarceració.\nParany: el nom «volant» apareix en totes dues llistes; només el tall és complementari.",
    "p": "31-33"
   },
   {
@@ -2197,7 +2197,7 @@
     "A l'àrea d'eines de la zona de transició."
    ],
    "a": 0,
-   "e": "La zona tèbia és on romanen els vehicles i mitjans necessaris. A la calenta s'executen les maniobres, a la freda resta el personal aliè, i l'àrea d'eines (a la transició calenta-tèbia) centralitza només les eines i materials que no s'estan utilitzant.",
+   "e": "Segons el manual, l'AGO en un accident de trànsit s'organitza així:\n• Zona tèbia: hi romanen els vehicles i mitjans necessaris. ✔\n• Zona calenta: s'hi fan les maniobres de salvament i rescat; és la de més risc.\n• Zona freda: hi resta el personal aliè a la intervenció.\n• Àrea d'eines (transició calenta-tèbia): eines i materials que no s'estan utilitzant.",
    "p": "34"
   },
   {
@@ -2213,7 +2213,7 @@
     "Cunyes als ponts de roda per neutralitzar els amortidors."
    ],
    "a": 2,
-   "e": "En bolcada lateral es pot completar amb cunyes a la banda de les rodes, sota les taloneres, amb precaució pels punts calents. Les cunyes als travessers i sota els muntants A són de la bolcada total, la cinquena falca és de l'estabilització completa en ordre de marxa, i els ponts de roda s'esmenten en l'estabilització manual d'emergència.",
+   "e": "Segons el manual, l'estabilització primària canvia segons la posició del vehicle:\n• Bolcada lateral: falques a la banda del sostre i, per completar-ho, cunyes a la banda de les rodes, sota les taloneres (alerta als punts calents). ✔\n• «Cunyes als travessers i sota els muntants A»: és la bolcada total.\n• «Cinquena falca als baixos de darrere»: és l'estabilització completa en ordre de marxa.\n• «Ponts de roda per neutralitzar els amortidors»: és l'estabilització manual d'emergència en ordre de marxa.",
    "p": "26"
   },
   {
@@ -2229,7 +2229,7 @@
     "La posició del vehicle, el tipus d'atrapament i el temps d'arribada del suport sanitari."
    ],
    "a": 0,
-   "e": "El manual cita la biomecànica, el tipus d'atrapament i l'estat clínic de les persones implicades. Els distractors en mantenen un o dos i n'hi afegeixen un de plausible però no esmentat.",
+   "e": "Segons el manual, el comandament de Bombers i el responsable sanitari valoren conjuntament l'extracció tenint en compte tres factors:\n• La biomecànica de l'accident.\n• El tipus d'atrapament.\n• L'estat clínic de les persones implicades. ✔ (opció que inclou aquests tres)\nEls distractors en mantenen un o dos i hi afegeixen un factor plausible que el manual no esmenta en aquest punt (tipus de vehicle, nombre de víctimes, recursos disponibles, posició del vehicle o temps d'arribada sanitari).",
    "p": "24"
   },
   {
@@ -2261,7 +2261,7 @@
     "El desmunt parcial de sostre amb serra de sabre."
    ],
    "a": 1,
-   "e": "El desmunt total obre completament l'espai superior i és especialment útil en atrapaments complexos o extracció en bloc. Els desmunts parcials són més ràpids i segurs; l'anterior és apropiat quan es preveu una extracció posterior.",
+   "e": "Segons el manual, hi ha diversos desmunts de sostre (maniobres d'abordatge):\n• Desmunt total: obre completament l'espai superior; especialment útil en atrapaments complexos o extracció en bloc. ✔\n• Desmunt parcial anterior: molt apropiat quan es preveu una extracció posterior.\n• Desmunt parcial posterior: retira només la part del darrere.\n• Parcial amb serra de sabre («llauna de sardines»): dos talls paral·lels als travessers.\nRecorda: el parcial és més ràpid i segur; el total dona més espai.",
    "p": "28"
   },
   {
@@ -2277,7 +2277,7 @@
     "Eliminar el material usat de forma segura en bosses o contenidors designats."
    ],
    "a": 1,
-   "e": "Les mesures bàsiques davant el risc biològic són: guants sempre que hi hagi contacte amb la víctima o el seu entorn, evitar punxades i contacte amb ferides obertes, eliminar el material en bosses o contenidors designats i higiene de mans encara que s'hagin usat guants. La mascareta FFP3 i les ulleres apareixen al manual, però com a EPI davant el risc de talls amb vidres i xapes.",
+   "e": "Segons el manual, les mesures bàsiques davant el risc biològic són:\n• Guants sempre que hi hagi contacte amb la víctima o el seu entorn.\n• Evitar punxades accidentals i contacte amb ferides obertes.\n• Eliminar el material usat en bosses o contenidors designats.\n• Higiene de mans després de cada intervenció, encara que s'hagin usat guants.\n• Mascareta FFP3 i ulleres: el manual les cita com a EPI davant talls amb vidres i xapes, no com a mesura del risc biològic. ✔",
    "p": "36-37"
   },
   {
@@ -2293,7 +2293,7 @@
     "La identificació de components d'alta tensió i l'ús de guants aïllants."
    ],
    "a": 3,
-   "e": "Davant fuites i risc d'incendi, el manual recull la inspecció visual i detecció de fuites, la instal·lació d'extinció preventiva (mànega, escuma o extintors) i la desconnexió de bateries sempre que sigui possible. La identificació de components d'alta tensió i els guants aïllants són mesures de l'apartat de risc elèctric (vehicles híbrids o elèctrics).",
+   "e": "Segons el manual, les mesures davant fuites i risc d'incendi són:\n• Inspecció visual i detecció de fuites.\n• Instal·lació d'extinció preventiva (mànega, escuma o extintors).\n• Desconnexió de bateries sempre que sigui possible.\n• Identificació de components d'alta tensió i guants aïllants: són de l'apartat de risc elèctric, no del de fuites. ✔",
    "p": "36-37"
   },
   {
@@ -2310,7 +2310,7 @@
     "Desplaçament longitudinal, balanceig, capcineig i guinyada"
    ],
    "a": 3,
-   "e": "Apartat 2.1.3 (Moviments possibles d'un vehicle en ordre de marxa):\n· Desplaçament longitudinal: endavant i endarrere en el sentit de la marxa\n· Balanceig: pivotant a dreta i esquerra\n· Capcineig: pivotant endavant i endarrere\n· Guinyada: a dreta o esquerra sobre un eix vertical\nLa bolcada lateral és un moviment complex, no simple, i substitueix la guinyada. Una altra opció omet la guinyada. El desplaçament simple és longitudinal, no lateral.",
+   "e": "Apartat 2.1.3 (Moviments possibles d'un vehicle en ordre de marxa):\n• Desplaçament longitudinal: endavant i endarrere en el sentit de la marxa\n• Balanceig: pivotant a dreta i esquerra\n• Capcineig: pivotant endavant i endarrere\n• Guinyada: a dreta o esquerra sobre un eix vertical\nLa bolcada lateral és un moviment complex, no simple, i substitueix la guinyada. Una altra opció omet la guinyada. El desplaçament simple és longitudinal, no lateral.",
    "p": "8-9"
   },
   {
@@ -2327,7 +2327,7 @@
     "Seguretat primària o activa; seguretat secundària o passiva; seguretat estructural (ECE R66)"
    ],
    "a": 0,
-   "e": "Apartat 2.1.4 (Seguretat dels vehicles), amb la correcció de la Guia (on deia «b. Seguretat primària o activa» ha de dir «b. Seguretat secundària o passiva»):\n· Seguretat primària o activa: prevé l'accident (ABS, ESP...)\n· Seguretat secundària o passiva: minimitza les lesions (cinturons, airbags...)\n· Seguretat terciària: actua després de l'accident (eCall...)\nUna opció intercanvia activa i passiva. Una altra deixa fora la seguretat terciària. La normativa ECE R66 tracta la resistència de la superestructura dels autobusos en bolcada, no és un dels tres tipus.",
+   "e": "Apartat 2.1.4 (Seguretat dels vehicles), amb la correcció de la Guia (on deia «b. Seguretat primària o activa» ha de dir «b. Seguretat secundària o passiva»):\n• Seguretat primària o activa: prevé l'accident (ABS, ESP...)\n• Seguretat secundària o passiva: minimitza les lesions (cinturons, airbags...)\n• Seguretat terciària: actua després de l'accident (eCall...)\nUna opció intercanvia activa i passiva. Una altra deixa fora la seguretat terciària. La normativa ECE R66 tracta la resistència de la superestructura dels autobusos en bolcada, no és un dels tres tipus.",
    "p": "9-10"
   },
   {
@@ -2344,7 +2344,7 @@
     "Maniobres d'estabilització, d'alliberament immediat, d'excarceració i complementàries"
    ],
    "a": 1,
-   "e": "Apartat 4: la Guia orientativa corregeix «tres tipus de maniobres» per «quatre tipus de maniobres»:\n· Maniobres d'estabilització\n· Maniobres d'abordatge\n· Maniobres d'excarceració\n· Maniobres complementàries\nL'opció de tres tipus és el text sense corregir i oblida les complementàries. El desmunt de sostre és una maniobra d'abordatge, no un tipus propi. L'alliberament immediat és un tipus d'alliberament de les víctimes (3.2.5), no de maniobra.",
+   "e": "Apartat 4: la Guia orientativa corregeix «tres tipus de maniobres» per «quatre tipus de maniobres»:\n• Maniobres d'estabilització\n• Maniobres d'abordatge\n• Maniobres d'excarceració\n• Maniobres complementàries\nL'opció de tres tipus és el text sense corregir i oblida les complementàries. El desmunt de sostre és una maniobra d'abordatge, no un tipus propi. L'alliberament immediat és un tipus d'alliberament de les víctimes (3.2.5), no de maniobra.",
    "p": "24"
   },
   {
@@ -2361,7 +2361,7 @@
     "Gestió dels vidres; abatiment de seient (catalana); tall de volant; desmunts de sostre"
    ],
    "a": 2,
-   "e": "Apartat 4.2 (Maniobres d'abordatge), les més habituals:\n· Gestió dels vidres\n· Obertura de portes laterals i porta del darrere\n· Desmunts laterals\n· Desmunts de sostre\nEl desplaçament de muntant B és una maniobra d'excarceració (4.3). Una altra opció omet els desmunts laterals. L'abatiment de seient i el tall de volant són maniobres complementàries (4.4).",
+   "e": "Apartat 4.2 (Maniobres d'abordatge), les més habituals:\n• Gestió dels vidres\n• Obertura de portes laterals i porta del darrere\n• Desmunts laterals\n• Desmunts de sostre\nEl desplaçament de muntant B és una maniobra d'excarceració (4.3). Una altra opció omet els desmunts laterals. L'abatiment de seient i el tall de volant són maniobres complementàries (4.4).",
    "p": "27"
   },
   {
@@ -2378,7 +2378,7 @@
     "Desplaçament de volant i columna de direcció; desplaçament de davantal; desplaçament de muntant B; desplaçament de sostre; elevació de volant"
    ],
    "a": 3,
-   "e": "Apartat 4.3 (Maniobres d'excarceració), per alliberar víctimes en atrapament físic 2:\n· Desplaçament de volant i columna de direcció\n· Desplaçament de davantal\n· Desplaçament de muntant B\n· Desplaçament de sostre\n· Elevació de volant\nEl tall de volant és una maniobra complementària (4.4). Una altra opció omet el desplaçament de davantal. El desmunt lateral i el desmunt total de sostre són maniobres d'abordatge (4.2).",
+   "e": "Apartat 4.3 (Maniobres d'excarceració), per alliberar víctimes en atrapament físic 2:\n• Desplaçament de volant i columna de direcció\n• Desplaçament de davantal\n• Desplaçament de muntant B\n• Desplaçament de sostre\n• Elevació de volant\nEl tall de volant és una maniobra complementària (4.4). Una altra opció omet el desplaçament de davantal. El desmunt lateral i el desmunt total de sostre són maniobres d'abordatge (4.2).",
    "p": "31"
   },
   {
@@ -2395,7 +2395,7 @@
     "Desplaçament o tall de pedals; desplaçament o tall del seient; abatiment de seient (catalana); tall de volant"
    ],
    "a": 0,
-   "e": "Apartat 4.4 (Maniobres complementàries), amb la correcció de la Guia:\n· Desplaçament o tall de pedals\n· Desplaçament o tall del seient\n· Abatiment de seient (catalana)\n· Tall de volant\n· Elevació de sostre amb separador (tenda)\nL'opció que posa «catalana» al desplaçament del seient reprodueix el text sense corregir: la catalana és l'abatiment de seient. El desplaçament de davantal és una maniobra d'excarceració (4.3). Una altra opció omet l'elevació de sostre amb separador (tenda).",
+   "e": "Apartat 4.4 (Maniobres complementàries), amb la correcció de la Guia:\n• Desplaçament o tall de pedals\n• Desplaçament o tall del seient\n• Abatiment de seient (catalana)\n• Tall de volant\n• Elevació de sostre amb separador (tenda)\nL'opció que posa «catalana» al desplaçament del seient reprodueix el text sense corregir: la catalana és l'abatiment de seient. El desplaçament de davantal és una maniobra d'excarceració (4.3). Una altra opció omet l'elevació de sostre amb separador (tenda).",
    "p": "33"
   },
   {
@@ -2412,7 +2412,7 @@
     "Flexió, extensió, capcineig, balanceig i torsió"
    ],
    "a": 1,
-   "e": "Apartat 3.2.6 b) (Mecanismes generals de lesió):\n· Flexió: fractures transversals\n· Extensió: fractures transversals i luxacions\n· Tracció: estrips cutanis i musculars i luxacions\n· Compressió: fractures comminutes\n· Torsió: fractures espiroides\nEl cisallament no figura entre els mecanismes i substitueix la torsió. Una altra opció omet la tracció. Capcineig i balanceig són moviments del vehicle en ordre de marxa (2.1.3), no mecanismes de lesió.",
+   "e": "Apartat 3.2.6 b) (Mecanismes generals de lesió):\n• Flexió: fractures transversals\n• Extensió: fractures transversals i luxacions\n• Tracció: estrips cutanis i musculars i luxacions\n• Compressió: fractures comminutes\n• Torsió: fractures espiroides\nEl cisallament no figura entre els mecanismes i substitueix la torsió. Una altra opció omet la tracció. Capcineig i balanceig són moviments del vehicle en ordre de marxa (2.1.3), no mecanismes de lesió.",
    "p": "23-24"
   }
  ]

@@ -18,7 +18,7 @@
     "Formigó armat."
    ],
    "a": 1,
-   "e": "A flexió es comporten bé l'acer, la fusta i el formigó armat; el formigó sense armar resisteix molt poc a tracció (< 25 kg/cm²) i per tant malament a flexió.",
+   "e": "A flexió una peça es corba i treballa alhora a compressió i a tracció, així que cal un material que resisteixi les dues:\n• Acer: s'hi comporta bé.\n• Fusta: s'hi comporta bé.\n• Formigó armat: s'hi comporta bé, perquè l'acer absorbeix la tracció.\n• Formigó sense armar: resisteix molt poc a tracció (< 25 kg/cm²) i treballa malament a flexió. ✔",
    "p": "8-9"
   },
   {
@@ -72,7 +72,7 @@
     "Sabata combinada."
    ],
    "a": 0,
-   "e": "Els fonaments superficials són les sabates (corregudes o aïllades); els pilots són fonaments profunds que transmeten les càrregues a capes més profundes.",
+   "e": "El manual distingeix dos tipus de fonamentació:\n• Superficials (fins a uns 3 m): sabates aïllades, corregudes o combinades, i lloses.\n• Profunds: pilots o micropilots, que porten les càrregues a capes més profundes i resistents. ✔",
    "p": "16-17"
   },
   {
@@ -126,7 +126,7 @@
     "Les accions variables."
    ],
    "a": 3,
-   "e": "Són variables l'ocupació, el mobiliari, el vent i la neu; permanents, el pes propi; accidentals, explosions, impactes o sismes.",
+   "e": "Les accions sobre un edifici es classifiquen en tres tipus:\n• Permanents: el pes propi de l'edifici.\n• Variables: l'ocupació de persones, el mobiliari, el vent i la neu. ✔\n• Accidentals: explosions, impactes o sismes.\nLes «accions reològiques» no apareixen a la classificació del manual.",
    "p": "6"
   },
   {
@@ -162,7 +162,7 @@
     "Sostres carregant en diverses direccions per travar-se."
    ],
    "a": 3,
-   "e": "La casa de cos té dues mitgeres de càrrega paral·leles (3,5-4,5 m), regularitat interior i traves a façanes i escala. Els sostres carregant en diverses direccions són propis de la casa de veïns.",
+   "e": "Cada tipus d'edifici tradicional de murs de càrrega té trets propis:\n• Casa de cos: dues mitgeres de càrrega paral·leles (a 3,5-4,5 m), regularitat interior i traves a les façanes i l'escala.\n• Casa de veïns: sostres que carreguen en diverses direccions per travar-se; és el tret que NO correspon a la casa de cos. ✔\n• Casa medieval: sense ortogonalitat ni regularitat entre murs.",
    "p": "31"
   },
   {
@@ -216,7 +216,7 @@
     "Llosa de fonamentació."
    ],
    "a": 2,
-   "e": "Els envans són divisions interiors, elements no estructurals; micropilots, sabates i lloses són fonaments.",
+   "e": "Cal distingir els elements estructurals dels que no ho són:\n• Micropilots: fonamentació profunda (estructural).\n• Sabata aïllada: fonamentació superficial (estructural).\n• Llosa de fonamentació: fonamentació (estructural).\n• Envà: divisió interior, element no estructural. ✔",
    "p": "24"
   },
   {
@@ -234,7 +234,7 @@
     "Les accions tèrmiques."
    ],
    "a": 1,
-   "e": "Les accions permanents són com el pes propi de l'edifici; la neu i l'ocupació són accions variables.",
+   "e": "Les accions sobre un edifici es classifiquen en:\n• Permanents: el pes propi dels elements. ✔\n• Variables: la neu, el vent, l'ocupació de persones, el mobiliari i els vehicles.\n• Accidentals: explosions, impactes o sismes.",
    "p": "6"
   },
   {
@@ -288,7 +288,7 @@
     "La deformació que experimenta una peça llarga sotmesa a dos parells de forces que actuen en sentits contraris i en dos plans paral·lels."
    ],
    "a": 0,
-   "e": "El vinclament és la deformació lateral sobtada d'un element llarg sotmès a compressió. L'esforç de tensions paral·leles a la secció és el tallant, i els dos parells de forces en plans paral·lels descriuen la torsió.",
+   "e": "Cada definició correspon a un esforç diferent:\n• Vinclament: deformació lateral d'una peça llarga per una compressió excessiva en el sentit del seu eix. ✔\n• Tallant: esforç de tensions paral·leles a la secció transversal, que fa lliscar una part respecte l'altra.\n• Torsió: dos parells de forces en sentits contraris i plans paral·lels, que retorcen la peça.\n• El trencament per una força perpendicular a l'eix no és la definició de vinclament.",
    "p": "8"
   },
   {
@@ -306,7 +306,7 @@
     "Ciment, àrids (grava i sorra), guix i aigua."
    ],
    "a": 0,
-   "e": "Formigó = conglomerant + aigua + àrids; l'acer s'hi afegeix en el formigó armat.",
+   "e": "Segons el manual, les mescles de conglomerant són:\n• Pasta: conglomerant + aigua.\n• Morter: conglomerant + aigua + sorra.\n• Formigó: conglomerant (ciment) + aigua + àrids (grava i sorra). ✔\nL'acer només s'hi afegeix en el formigó armat, i la calç i el guix són altres conglomerants.",
    "p": "10"
   },
   {
@@ -324,7 +324,7 @@
     "Pes propi, sobrecàrrega d’ús, sisme, incendi i explosió."
    ],
    "a": 2,
-   "e": "Les accions poden ser permanents (pes propi), variables (ocupació, vent, neu) o accidentals (explosions, impactes, sismes).",
+   "e": "Les accions es classifiquen segons la seva variació en el temps:\n• Permanents: el pes propi.\n• Variables: ocupació, mobiliari, vent i neu.\n• Accidentals: explosions, impactes i sismes.\nPer tant: permanents, variables i accidentals. ✔\n«Pes propi, sobrecàrrega d'ús, sisme...» és una llista d'exemples, no una classificació.",
    "p": "6"
   },
   {
@@ -342,7 +342,7 @@
     "La fusta."
    ],
    "a": 2,
-   "e": "Segons la taula, l'acer resisteix de 2.800 a més de 7.000 kg/cm² a compressió, molt per sobre del formigó (fins a 1000), la fusta (400-700) o la fàbrica de maó (fins a 300).",
+   "e": "Resistència orientativa a compressió segons la taula de tensions de ruptura:\n• Acer: de 2.800 a més de 7.000 kg/cm², la més alta. ✔\n• Formigó: fins a 1.000 kg/cm².\n• Fusta: de 400 a 700 kg/cm².\n• Fàbrica de maó: fins a 300 kg/cm².",
    "p": "9"
   },
   {
@@ -606,7 +606,7 @@
     "La combinació de compressió i tracció en una peça que es corba."
    ],
    "a": 3,
-   "e": "La flexió combina compressió i tracció; la torsió és un gir, el tallant un lliscament i el vinclament una deformació lateral.",
+   "e": "Cada esforç es defineix de manera diferent:\n• Flexió: combinació de compressió i tracció en una peça que es corba. ✔\n• Torsió: gir que tendeix a retorçar l'element.\n• Tallant: fa lliscar una part de l'element respecte l'altra.\n• Vinclament: deformació lateral d'un element llarg comprimit.",
    "p": "8"
   },
   {
@@ -681,7 +681,7 @@
     "Fins a 300 kg/cm²"
    ],
    "a": 0,
-   "e": "La fàbrica de maó resisteix menys de 10 kg/cm² a tracció i fins a 300 a compressió.",
+   "e": "Resistència orientativa a tracció segons la taula de tensions de ruptura:\n• Fàbrica de maó: menys de 10 kg/cm². ✔\n• Formigó: menys de 25 kg/cm².\n• Fusta: de 700 a 900 kg/cm².\n• Acer: de 3.000 a 7.500 kg/cm².\nParany: fins a 300 kg/cm² és la resistència de la fàbrica de maó a compressió.",
    "p": "9"
   },
   {
@@ -696,7 +696,7 @@
     "Menys de 10 kg/cm²"
    ],
    "a": 1,
-   "e": "La fusta resisteix de 700 a 900 kg/cm² a tracció i de 400 a 700 a compressió.",
+   "e": "Resistència orientativa a tracció segons la taula de tensions de ruptura:\n• Fusta: de 700 a 900 kg/cm². ✔\n• Formigó: menys de 25 kg/cm².\n• Fàbrica de maó: menys de 10 kg/cm².\n• Acer: de 3.000 a 7.500 kg/cm².",
    "p": "9"
   },
   {
@@ -711,7 +711,7 @@
     "El morter porta acer i el formigó no."
    ],
    "a": 2,
-   "e": "Pasta = conglomerant + aigua; morter = conglomerant + aigua + sorra; formigó = conglomerant + aigua + àrids.",
+   "e": "Segons el manual, les mescles de conglomerant són:\n• Pasta: conglomerant + aigua.\n• Morter: conglomerant + aigua + sorra.\n• Formigó: conglomerant + aigua + àrids.\nPer tant, la diferència és que el morter porta sorra i el formigó, àrids. ✔",
    "p": "10"
   },
   {
@@ -726,7 +726,7 @@
     "El formigó armat"
    ],
    "a": 2,
-   "e": "Guix: expansivitat, resistència baixa i flexibilitat baixa. Calç: neutra, mitja i alta. Ciment: retracció, alta i baixa.",
+   "e": "Quadre comparatiu dels conglomerants:\n• Guix: expansivitat, resistència baixa i flexibilitat baixa; revestiments interiors. ✔\n• Calç: neutra, resistència mitja i flexibilitat alta; revestiments exteriors.\n• Ciment: retracció, resistència alta i flexibilitat baixa; formigons estructurals i morters.\nEl formigó armat no és un conglomerant.",
    "p": "11"
   },
   {
@@ -741,7 +741,7 @@
     "La calç"
    ],
    "a": 3,
-   "e": "La calç és neutra en retracció/expansivitat, de resistència mitja i flexibilitat alta.",
+   "e": "Quadre comparatiu dels conglomerants:\n• Calç: neutra, resistència mitja i flexibilitat alta. ✔\n• Guix: expansivitat, resistència baixa i flexibilitat baixa.\n• Ciment: retracció, resistència alta i flexibilitat baixa.",
    "p": "11"
   },
   {
@@ -756,7 +756,7 @@
     "Formigons estructurals i morters."
    ],
    "a": 3,
-   "e": "Guix: revestiments interiors; calç: revestiments exteriors; ciment: formigons estructurals i morters.",
+   "e": "Ús més comú de cada conglomerant:\n• Guix: revestiments interiors.\n• Calç: revestiments exteriors.\n• Ciment: formigons estructurals i morters. ✔",
    "p": "11"
   },
   {
@@ -771,7 +771,7 @@
     "Carreus"
    ],
    "a": 3,
-   "e": "La pedra es presenta al natural, en peces tallades (carreus) o en lloses.",
+   "e": "Formats de la pedra i de la ceràmica segons el manual:\n• Carreus: peces de pedra tallades per formar peces regulars. ✔\n• Revoltons i cassetons: complements ceràmics de forjats.\n• Pitxolins: revestiments ceràmics.",
    "p": "11"
   },
   {
@@ -786,7 +786,7 @@
     "Encadellat"
    ],
    "a": 1,
-   "e": "Els maons poden ser massissos, calats (gero) o foradats (totxana).",
+   "e": "Formats de maó segons el manual:\n• Massís.\n• Calat: gero.\n• Foradat: totxana. ✔\n• Lleugers per envans: en quart, encadellats i súper-maons.\nEl pitxolí és un revestiment ceràmic.",
    "p": "12"
   },
   {
@@ -801,7 +801,7 @@
     "El pitxolí"
    ],
    "a": 0,
-   "e": "Entre els usos de la ceràmica hi ha els complements de forjats (revoltons, cassetons).",
+   "e": "Usos de les peces ceràmiques i de pedra:\n• Revoltó: complement ceràmic de forjats (com el casset). ✔\n• Carreu: peça de pedra tallada.\n• Teula: element ceràmic de coberta.\n• Pitxolí: revestiment ceràmic.",
    "p": "11"
   },
   {
@@ -816,7 +816,7 @@
     "22,5 × 11,5 cm"
    ],
    "a": 1,
-   "e": "Format català: 30×15; format castellà: 25×12,5.",
+   "e": "Formats del maó segons el manual:\n• Format català: 30 × 15 cm. ✔\n• Format castellà: 25 × 12,5 cm.\nEl format determina el gruix dels murs (paret de 15 cm, mur de 30 cm o més).",
    "p": "12"
   },
   {
@@ -846,7 +846,7 @@
     "Taulers d'aglomerat o DM"
    ],
    "a": 1,
-   "e": "La fusta es presenta serrada, laminada o en taulers (aglomerat, DM, tricapa, multicapa); les barres corrugades són d'acer.",
+   "e": "Formats habituals de la fusta segons el manual:\n• Fusta serrada (bigues, pilars).\n• Fusta laminada (bigues, parets).\n• Taulers: aglomerat, DM, tricapa, multicapa.\nLes barres corrugades són un format de l'acer, no de la fusta. ✔",
    "p": "13-14"
   },
   {
@@ -861,7 +861,7 @@
     "Maons calats, foradats i encadellats d'acer galvanitzat."
    ],
    "a": 1,
-   "e": "L'acer es presenta en perfils laminats (I, H, L, U, T), tubs, barres corrugades i xapes (ondulada, grecada).",
+   "e": "Formats habituals de cada material:\n• Acer: perfils laminats (I, H, L, U, T), tubs, barres corrugades i xapes. ✔\n• Pedra: al natural, carreus o lloses.\n• Ceràmica: maons massissos, calats, foradats, encadellats...\n• Aïllaments: rotllos, plaques, grànuls a granel o projectats.",
    "p": "14"
   },
   {
@@ -876,7 +876,7 @@
     "Cel·lulosa a granel"
    ],
    "a": 0,
-   "e": "Els projectats són tipus perlita o vermiculita; la llana de vidre és mineral, l'XPS són plaques sintètiques i la cel·lulosa és a granel.",
+   "e": "Tipologies d'aïllament segons el manual:\n• Projectats: tipus perlita o vermiculita. ✔\n• Llana de roca o de vidre.\n• Plaques sintètiques: XPS, EPS.\n• A granel: cel·lulosa, tipus arlita.\n• També escumes sintètiques (PU) i plaques naturals (cotó, llana).",
    "p": "15"
   },
   {
@@ -891,7 +891,7 @@
     "En plaques de guix."
    ],
    "a": 2,
-   "e": "Les làmines (PVC, bituminoses, multicapes) es presenten en rotllos.",
+   "e": "Format habitual de cada material:\n• Làmines impermeabilitzants (PVC, bituminoses, multicapes): rotllos. ✔\n• Conglomerants: en pols (sacs, saca o sitges) o líquid.\n• Acer: perfils laminats, tubs, barres i xapes.",
    "p": "15"
   },
   {
@@ -906,7 +906,7 @@
     "Quan cal retenir terres en soterranis."
    ],
    "a": 0,
-   "e": "Cada pilar descansa sobre una sabata; són habituals en edificis de pilars i forjats. Les corregudes són per a murs.",
+   "e": "Tipus de fonamentació segons el manual:\n• Sabates aïllades: càrregues concentrades en punts concrets, generalment pilars aïllats. ✔\n• Sabates corregudes: càrregues repartides al llarg d'un mur.\n• Pilots o micropilots: terreny superficial feble; cal arribar a capes profundes.\n• Murs de contenció o pantalles: retenir terres i sostenir soterranis.",
    "p": "16"
   },
   {
@@ -921,7 +921,7 @@
     "Els encepats."
    ],
    "a": 2,
-   "e": "Les sabates corregudes són fonaments lineals per a càrregues distribuïdes al llarg d'un mur.",
+   "e": "Tipus de fonamentació segons el manual:\n• Sabates corregudes: fonaments lineals, típics dels murs de càrrega del sistema tradicional. ✔\n• Sabates aïllades: sota pilars aïllats, habituals en edificis de pilars i forjats.\n• Micropilots: fonamentació profunda per a terrenys febles.\n• Encepats: uneixen sabates o pilots.",
    "p": "16 i 30"
   },
   {
@@ -936,7 +936,7 @@
     "Quan el terreny és poc resistent o cal repartir molt bé les càrregues."
    ],
    "a": 3,
-   "e": "La llosa és una gran placa de formigó armat que ocupa tota la superfície i proporciona una base rígida i contínua.",
+   "e": "Tipus de fonamentació segons el manual:\n• Llosa: gran placa de formigó armat sota tota la superfície; terreny poc resistent o cal repartir molt bé les càrregues. ✔\n• Sabata aïllada: càrrega concentrada en un pilar.\n• Mur de contenció: retenir terres en soterranis o terrenys inclinats.",
    "p": "16"
   },
   {
@@ -951,7 +951,7 @@
     "Impermeabilitzar els fonaments."
    ],
    "a": 0,
-   "e": "Els encepats i les bigues de lligam uneixen sabates o pilots i milloren la rigidesa global de la fonamentació.",
+   "e": "Funció de cada element de fonamentació:\n• Encepats i bigues de lligam: uneixen sabates o pilots i compensen moviments del terreny i esforços horitzontals. ✔\n• Murs de contenció o pantalles: retenen terres en soterranis.\n• Pilots o micropilots: transmeten les càrregues a capes profundes i resistents.",
    "p": "17"
   },
   {
@@ -1176,7 +1176,7 @@
     "El fals sostre."
    ],
    "a": 1,
-   "e": "En el porticat l'element clau és la unió pilar-forjat; en el tradicional, la cantonada entre murs; en el prefabricat, les unions pilar-jàssera i pilar-fonament.",
+   "e": "Cada sistema constructiu té un element clau per a l'estabilitat:\n• Pilars i forjats (porticat): la unió pilar-forjat. ✔\n• Murs de càrrega (tradicional): la cantonada entre murs de càrrega i de trava.\n• Pòrtics prefabricats de formigó: les unions pilar-jàssera i pilar-fonament.",
    "p": "31-32"
   },
   {
@@ -1191,7 +1191,7 @@
     "Els pòrtics metàl·lics."
    ],
    "a": 3,
-   "e": "L'acer perd resistència molt de pressa; la fusta té un comportament més previsible i el formigó prefabricat ofereix bona resistència al foc.",
+   "e": "Comportament al foc dels pòrtics de grans llums:\n• Metàl·lics: perden resistència molt de pressa, amb risc de col·lapses sobtats. ✔\n• Fusta (també laminada): comportament més previsible, però amb proteccions adequades.\n• Prefabricats de formigó: bona resistència al foc, però el seu pes fa molt greus els col·lapses.",
    "p": "29"
   },
   {
@@ -1206,7 +1206,7 @@
     "El pes elevat pot generar col·lapses molt greus si fallen els recolzaments o les unions."
    ],
    "a": 3,
-   "e": "Són robustos i amb bona resistència al foc, però el seu pes fa molt greus els col·lapses si falla un punt crític.",
+   "e": "Riscos dels pòrtics de grans llums:\n• Prefabricats de formigó: robustos i amb bona resistència al foc, però el pes elevat fa molt greus els col·lapses si fallen recolzaments o unions. ✔\n• Metàl·lics: són els que perden resistència al foc amb molta rapidesa.\n• Admeten grans llums i no són lleugers.",
    "p": "29 i 32"
   },
   {
@@ -1221,7 +1221,7 @@
     "Independent de les sabates."
    ],
    "a": 0,
-   "e": "En el sistema de murs de càrrega l'estructura està integrada amb els tancaments; en el porticat i en el prefabricat està separada.",
+   "e": "Relació entre estructura i tancaments segons el sistema:\n• Murs de càrrega: estructura unitària, integrada amb els tancaments. ✔\n• Pilars i forjats (porticat): estructura separada dels tancaments.\n• Pòrtics prefabricats: estructura separada, de pilars i jàsseres prefabricades.",
    "p": "30 i 32"
   },
   {
@@ -1326,7 +1326,7 @@
     "Mastelers, banderes i cèrcols perimetrals."
    ],
    "a": 2,
-   "e": "La compressió apareix a pilars, parets de càrrega, arcs, voltes i fonaments. Tirants i cables treballen a tracció; perns a tallant; mastelers a torsió.",
+   "e": "Cada esforç apareix en uns elements concrets:\n• Compressió: pilars, parets de càrrega, arcs, voltes i fonaments. ✔\n• Tracció: tirants, cables i barres de coberts.\n• Tallant: mènsules, perns i unions cargolades.\n• Torsió: mastelers, banderes i cèrcols perimetrals.",
    "p": "8"
   },
   {
@@ -1356,7 +1356,7 @@
     "Arcs, voltes, cúpules i sabates corregudes dels murs."
    ],
    "a": 2,
-   "e": "El tallant apareix en mènsules, unions cargolades o perns i bigues properes al suport. Pilars esvelts i gelosies: vinclament; tirants: tracció; arcs i voltes: compressió.",
+   "e": "Cada esforç apareix en uns elements concrets:\n• Tallant: mènsules, unions cargolades o perns i bigues prop del suport. ✔\n• Vinclament: pilars esvelts, parets altes i barres de jàssera en gelosia.\n• Tracció: tirants, cables i barres de coberts lleugers.\n• Compressió: arcs, voltes i fonaments.",
    "p": "8"
   },
   {
@@ -1386,7 +1386,7 @@
     "Menys de 25 kg/cm²"
    ],
    "a": 1,
-   "e": "Segons la taula, el formigó resisteix fins a 1.000 kg/cm² a compressió i menys de 25 a tracció; fins a 300 és la fàbrica de maó i 400-700 la fusta.",
+   "e": "Resistència orientativa a compressió segons la taula:\n• Formigó: fins a 1.000 kg/cm². ✔\n• Fusta: de 400 a 700 kg/cm².\n• Fàbrica de maó: fins a 300 kg/cm².\n• Menys de 25 kg/cm² és la resistència del formigó a tracció.",
    "p": "9"
   },
   {
@@ -1401,7 +1401,7 @@
     "De 2.800 a 7.000 kg/cm²"
    ],
    "a": 1,
-   "e": "La fusta resisteix de 400 a 700 kg/cm² a compressió; 700-900 és el seu valor a tracció (trampa).",
+   "e": "Resistència de la fusta segons la taula de tensions de ruptura:\n• A compressió: de 400 a 700 kg/cm². ✔\n• A tracció: de 700 a 900 kg/cm².\nParany: la fusta resisteix més a tracció que a compressió. Fins a 1.000 és el formigó i 2.800-7.000, l'acer.",
    "p": "9"
   },
   {
@@ -1431,7 +1431,7 @@
     "Ciment"
    ],
    "a": 0,
-   "e": "Pasta: conglomerant + aigua; morter: + sorra; formigó: + àrids. El ciment és un conglomerant, no una mescla.",
+   "e": "Segons el manual, les mescles de conglomerant són:\n• Pasta: conglomerant + aigua. ✔\n• Morter: conglomerant + aigua + sorra.\n• Formigó: conglomerant + aigua + àrids.\nEl ciment és un conglomerant, no una mescla.",
    "p": "10"
   },
   {
@@ -1446,7 +1446,7 @@
     "El guix i la calç"
    ],
    "a": 1,
-   "e": "Al quadre comparatiu, el ciment presenta retracció, resistència alta i flexibilitat baixa; el guix és expansiu i la calç neutra.",
+   "e": "Quadre comparatiu dels conglomerants:\n• Ciment: retracció, resistència alta i flexibilitat baixa. ✔\n• Guix: expansivitat, resistència baixa i flexibilitat baixa.\n• Calç: neutra, resistència mitja i flexibilitat alta.",
    "p": "11"
   },
   {
@@ -1461,7 +1461,7 @@
     "Revestiments interiors."
    ],
    "a": 3,
-   "e": "Ús més comú: guix, revestiments interiors; calç, revestiments exteriors; ciment, formigons estructurals i morters.",
+   "e": "Ús més comú de cada conglomerant:\n• Guix: revestiments interiors. ✔\n• Calç: revestiments exteriors.\n• Ciment: formigons estructurals i morters.",
    "p": "11"
   },
   {
@@ -1476,7 +1476,7 @@
     "Pitxolí"
    ],
    "a": 0,
-   "e": "El manual cita maons massissos, calats (gero) o foradats (totxana). El revoltó és un complement de forjat i el pitxolí un revestiment.",
+   "e": "Peces ceràmiques segons el manual:\n• Maó calat: gero. ✔\n• Maó foradat: totxana.\n• Revoltó: complement de forjat.\n• Pitxolí: revestiment.",
    "p": "12"
   },
   {
@@ -1491,7 +1491,7 @@
     "Revoltons, cassetons i teules."
    ],
    "a": 0,
-   "e": "Maons lleugers per envans: en quart, encadellats, súper-maons. Carreus i lloses són de pedra; revoltons i cassetons, complements de forjat.",
+   "e": "Formats de pedra i de ceràmica segons el manual:\n• Maons lleugers per a envans: en quart, encadellats i súper-maons. ✔\n• Maons per a parets: massissos, calats (gero) o foradats (totxana).\n• Pedra: carreus, lloses i peces tallades.\n• Complements de forjat: revoltons i cassetons.",
    "p": "12"
   },
   {
@@ -1521,7 +1521,7 @@
     "Aglomerat, DM i tricapa."
    ],
    "a": 0,
-   "e": "Làmines impermeabilitzants: PVC, bituminoses, multicapes. XPS, EPS, PU i llanes són aïllaments; aglomerat i DM, taulers de fusta.",
+   "e": "Cada família de materials té els seus tipus:\n• Làmines impermeabilitzants: PVC, bituminoses i multicapes. ✔\n• Aïllaments: XPS, EPS, escumes de PU, llana de roca o de vidre.\n• Taulers de fusta: aglomerat, DM i tricapa.",
    "p": "15"
   },
   {
@@ -1536,7 +1536,7 @@
     "Reduir la transmissió de calor o so."
    ],
    "a": 3,
-   "e": "Els aïllaments són materials pensats per reduir la transmissió de calor o so; impedir el pas de l'aigua és la funció de les làmines impermeabilitzants.",
+   "e": "Funció de cada tipus de material auxiliar:\n• Aïllaments: reduir la transmissió de calor o so. ✔\n• Làmines impermeabilitzants: impedir el pas de l'aigua (cobertes i murs).\n• Recobriment de les armadures: protegeix l'acer del formigó armat, també davant el foc.",
    "p": "15"
   },
   {
@@ -1596,7 +1596,7 @@
     "Per retenir terres, sostenir soterranis o en terrenys inclinats."
    ],
    "a": 3,
-   "e": "Els murs de contenció o pantalles són fonaments verticals per retenir terres, sostenir soterranis o treballar en terrenys inclinats. Les altres funcions corresponen a sabates aïllades, corregudes i bigues de lligam.",
+   "e": "Funció de cada tipus de fonamentació:\n• Murs de contenció o pantalles: retenir terres, sostenir soterranis o terrenys inclinats. ✔\n• Sabates aïllades: càrregues concentrades en pilars.\n• Sabates corregudes: càrrega d'un mur repartida en una franja lineal.\n• Bigues de lligam: unir sabates i compensar esforços horitzontals.",
    "p": "17"
   },
   {
@@ -1611,7 +1611,7 @@
     "Maó massís, pedra, tapial i formigó antic."
    ],
    "a": 3,
-   "e": "Materials habituals dels murs de càrrega: maó massís, pedra, tapial, formigó antic. Els maons en quart i encadellats són per a envans.",
+   "e": "Materials segons el tipus d'element:\n• Murs de càrrega: maó massís, pedra, tapial i formigó antic. ✔\n• Envans: totxana, maó en quart i maó encadellat.\n• Estructures modernes: formigó armat i acer laminat.\n• La fusta laminada i els taulers multicapa són formats de fusta.",
    "p": "19"
   },
   {
@@ -1626,7 +1626,7 @@
     "Amb la seva massa i la trava amb altres murs."
    ],
    "a": 3,
-   "e": "Els murs de càrrega donen estabilitat global a través de la seva massa i la trava amb altres murs; la unió pilar-forjat és pròpia del porticat.",
+   "e": "Cada sistema garanteix l'estabilitat d'una manera:\n• Murs de càrrega: per la seva massa i la trava amb altres murs. ✔\n• Porticat: per la unió rígida pilar-forjat.\n• Creus de Sant Andreu: és un altre mitjà d'estabilització, no el dels murs de càrrega.",
    "p": "19"
   },
   {
@@ -1836,7 +1836,7 @@
     "Més previsible, però exigeix proteccions adequades."
    ],
    "a": 3,
-   "e": "La fusta té un comportament més previsible al foc, però exigeix proteccions adequades; la pèrdua ràpida de resistència és pròpia dels pòrtics metàl·lics.",
+   "e": "Comportament al foc dels pòrtics de grans llums:\n• Fusta: més previsible, però exigeix proteccions adequades. ✔\n• Metàl·lics: pèrdua de resistència molt ràpida i col·lapse sobtat.\n• Prefabricats de formigó: bona resistència al foc, però molt pesats.",
    "p": "29"
   },
   {
@@ -1866,7 +1866,7 @@
     "La llosa de fonamentació sota tot l'edifici."
    ],
    "a": 1,
-   "e": "En el sistema tradicional l'element clau és la cantonada entre murs de càrrega/trava; la unió pilar-forjat ho és del porticat i la unió pilar-jàssera, del prefabricat.",
+   "e": "Cada sistema constructiu té un element clau per a l'estabilitat:\n• Murs de càrrega (tradicional): la cantonada entre murs de càrrega i de trava. ✔\n• Pilars i forjats: la unió pilar-forjat.\n• Pòrtics prefabricats: la unió pilar-jàssera i pilar-fonament.",
    "p": "30"
   },
   {
@@ -1911,7 +1911,7 @@
     "No ortogonalitat ni regularitat dels espais entre murs."
    ],
    "a": 3,
-   "e": "Casa medieval: no ortogonalitat ni regularitat dels espais, sistemes sobreposats, irregularitat en la continuïtat. Mitgeres paral·leles: casa de cos; sostres en diverses direccions: casa de veïns.",
+   "e": "Tipus d'edifici tradicional de murs de càrrega:\n• Casa medieval: no ortogonalitat ni regularitat dels espais entre murs, sistemes sobreposats. ✔\n• Casa de cos: dues mitgeres de càrrega paral·leles a 3,5-4,5 m.\n• Casa de veïns: sostres que carreguen en diverses direccions.\nL'estructura separada dels tancaments és pròpia del porticat.",
    "p": "31"
   },
   {
@@ -1941,7 +1941,7 @@
     "Pavellons esportius."
    ],
    "a": 0,
-   "e": "Sistema porticat: ús més comú habitatge, també oficines. Les naus industrials són l'ús comú dels pòrtics prefabricats.",
+   "e": "Ús més comú de cada sistema constructiu:\n• Pilars i forjats (porticat): habitatge, i també oficines. ✔\n• Pòrtics prefabricats de formigó: naus industrials.\n• Pòrtics de fusta: equipaments esportius o agraris.",
    "p": "32"
   },
   {
@@ -1956,7 +1956,7 @@
     "Per tirants metàl·lics que treballen a tracció."
    ],
    "a": 1,
-   "e": "L'estabilitat del porticat la garanteix la unió rígida entre pilars i forjats i entre pilars i fonaments, que pot suportar càrregues verticals i esforços horitzontals.",
+   "e": "Cada sistema garanteix l'estabilitat d'una manera:\n• Pilars i forjats: unió rígida pilars-forjats i pilars-fonaments, que suporta càrregues verticals i esforços horitzontals. ✔\n• Murs de càrrega: per la massa dels murs i la trava entre murs de càrrega i de trava.",
    "p": "32"
   },
   {
@@ -1971,7 +1971,7 @@
     "Des del segle XIX."
    ],
    "a": 0,
-   "e": "Pòrtics prefabricats de formigó: des dels anys 1990 fins a l'actualitat. Els anys 70 corresponen a l'expansió del porticat.",
+   "e": "Època de cada sistema constructiu:\n• Murs de càrrega: des dels romans (en pluri-habitatge, fins als anys 60-70).\n• Pilars i forjats: molt habitual a partir dels anys 70.\n• Pòrtics prefabricats de formigó: des dels anys 1990. ✔",
    "p": "32"
   },
   {
@@ -1986,7 +1986,7 @@
     "La trava de les façanes amb l'escala."
    ],
    "a": 0,
-   "e": "En el sistema de pòrtics prefabricats l'element clau és la unió pilar-jàsseres i pilar-fonament.",
+   "e": "Cada sistema constructiu té un element clau per a l'estabilitat:\n• Pòrtics prefabricats de formigó: les unions pilar-jàssera i pilar-fonament. ✔\n• Murs de càrrega: la cantonada entre murs de càrrega i de trava.\n• Pilars i forjats: la unió pilar-forjat.",
    "p": "32"
   },
   {
@@ -2091,7 +2091,7 @@
     "Soluble"
    ],
    "a": 1,
-   "e": "Al quadre comparatiu dels conglomerants, el guix presenta expansivitat, resistència baixa i flexibilitat baixa; per això el seu ús més comú són els revestiments interiors.",
+   "e": "Al quadre comparatiu dels conglomerants:\n• Guix: expansivitat, resistència baixa i flexibilitat baixa; per això s'usa en revestiments interiors.\n• Per tant, «resistent» és la propietat que no li correspon. ✔\n• Calç: resistència mitja; ciment: resistència alta.",
    "p": "11"
   },
   {
@@ -2109,7 +2109,7 @@
     "Morter de calç"
    ],
    "a": 3,
-   "e": "Els conglomerants són el guix, la calç i el ciment. El morter és una mescla de conglomerant + aigua + sorra, així que el morter de calç no és un aglomerant, sinó un producte que en conté.",
+   "e": "Cal distingir el conglomerant de la mescla:\n• Conglomerants: guix, calç i ciment.\n• Pasta: conglomerant + aigua.\n• Morter: conglomerant + aigua + sorra; el morter de calç és una mescla que conté calç, no un aglomerant. ✔\n• Formigó: conglomerant + aigua + àrids.",
    "p": "10"
   },
   {
@@ -2127,7 +2127,7 @@
     "Els forjats que s'hi recolzen disposen d’àbacs, els quals serveixen per evitar el punxonament."
    ],
    "a": 3,
-   "e": "Les parets de càrrega treballen a compressió, el gruix (20-60 cm) en determina la capacitat portant i les obertures grans són un punt crític. Els àbacs contra el punxonament són propis dels forjats reticulars sobre pilars, no dels murs de càrrega.",
+   "e": "Característiques de les parets de càrrega segons el manual:\n• Poques obertures: les obertures grans són un punt crític. Correcta.\n• Treballen principalment a compressió. Correcta.\n• El gruix (20-60 cm) determina la capacitat portant. Correcta.\n• Àbacs contra el punxonament: són propis dels forjats reticulars sobre pilars, no dels murs de càrrega. INCORRECTA. ✔",
    "p": "19"
   },
   {
@@ -2145,7 +2145,7 @@
     "Uns 60 cm aproximadament."
    ],
    "a": 2,
-   "e": "El format català de maó és de 30x15 cm (la llargada és un peu). Una paret d'un peu fa uns 30 cm de gruix, i una de peu i mig, uns 45 cm.",
+   "e": "El maó de format català fa 30 × 15 cm (la llargada és un peu):\n• Mig peu: uns 15 cm.\n• Un peu: uns 30 cm.\n• Peu i mig: uns 45 cm. ✔",
    "p": "12"
   },
   {
@@ -2181,7 +2181,7 @@
     "Paret de càrrega"
    ],
    "a": 2,
-   "e": "Les divisions interiors (envans) són elements no estructurals. En un edifici de fàbrica de maó, les parets de càrrega i les de trava són elements verticals estructurals, i les parets exteriors també hi fan de portants.",
+   "e": "En un edifici de fàbrica de maó:\n• Paret de càrrega: element vertical estructural.\n• Paret de trava: element vertical estructural.\n• Paret exterior: també hi fa de portant.\n• Paret divisòria interior (envà): no estructural. ✔",
    "p": "24"
   },
   {
@@ -2199,7 +2199,7 @@
     "Les accions generen esforços, els esforços generen tensions, i si el valor és excessiu es produeixen deformacions."
    ],
    "a": 3,
-   "e": "Les accions (permanents, variables, accidentals) generen esforços interns en els elements. Aquests esforços poden provocar deformacions i, si superen certs límits, lesions o fins i tot el col·lapse.",
+   "e": "La seqüència del comportament estructural és:\n• Pas 1: les accions (permanents, variables, accidentals) actuen sobre l'edifici.\n• Pas 2: generen esforços interns en els elements.\n• Pas 3: els esforços generen tensions.\n• Pas 4: si el valor és excessiu, apareixen deformacions, lesions (patologia estructural) i fins i tot el col·lapse. ✔",
    "p": "6"
   },
   {
@@ -2269,7 +2269,7 @@
     "Un impacte: acció accidental."
    ],
    "a": 1,
-   "e": "El manual classifica la neu, juntament amb el vent, el mobiliari i l'ocupació, com a acció variable. Les accidentals són les explosions, els impactes i els sismes, i la permanent és el pes propi.",
+   "e": "Classificació de les accions segons el manual:\n• Pes propi: permanent. Correcta.\n• Neu: és variable (com el vent, el mobiliari i l'ocupació), no accidental. INCORRECTA. ✔\n• Ocupació de persones: variable. Correcta.\n• Impacte: accidental (com les explosions i els sismes). Correcta.",
    "p": "6"
   },
   {
@@ -2285,7 +2285,7 @@
     "Les deformacions que superen els límits previstos i generen lesions."
    ],
    "a": 2,
-   "e": "Les reaccions són les forces de resposta que apareixen als recolzaments o unions quan els elements reben càrregues. Les forces internes dels materials són els esforços, les influències externes són les accions i les deformacions excessives amb lesions són la patologia estructural.",
+   "e": "Conceptes estructurals que es poden confondre:\n• Reaccions: forces de resposta als punts de recolzament o d'unió. ✔\n• Esforços: forces internes dels materials per resistir les càrregues.\n• Accions: forces o influències externes que actuen sobre l'edifici.\n• Patologia estructural: deformacions que superen els límits i generen lesions.",
    "p": "7"
   },
   {
@@ -2301,7 +2301,7 @@
     "Tracció: pedra i ceràmica."
    ],
    "a": 3,
-   "e": "La tracció la resisteixen molt bé l'acer i la fusta. La pedra i la ceràmica són materials fràgils que suporten bé la compressió, però no la tracció. La resta de parelles són les del manual.",
+   "e": "Materials que millor resisteixen cada esforç segons el manual:\n• Compressió: pedra, ceràmica, formigó i terra. Correcta.\n• Flexió: acer, fusta i formigó armat. Correcta.\n• Torsió: acer i, segons la secció, fusta. Correcta.\n• Tracció: l'acer i la fusta; la pedra i la ceràmica són fràgils i no la resisteixen. INCORRECTA. ✔",
    "p": "8"
   },
   {
@@ -2317,7 +2317,7 @@
     "La tracció."
    ],
    "a": 0,
-   "e": "El vinclament és la deformació lateral sobtada d'un element llarg comprimit, depèn de l'esveltesa i afecta sobretot pilars, parets altes, barres de jàssera i elements en gelosia. La torsió apareix en pals, banderes i cèrcols, i el tallant en mènsules, unions i bigues prop del suport.",
+   "e": "Cada esforç afecta uns elements concrets:\n• Vinclament: pilars, parets altes, barres de jàssera i elements en gelosia. ✔\n• Torsió: pals, banderes, cèrcols perimetrals i elements asimètrics.\n• Tallant: mènsules, unions i bigues prop del suport.\n• Tracció: tirants i cables.",
    "p": "8"
   },
   {
@@ -2333,7 +2333,7 @@
     "DM."
    ],
    "a": 1,
-   "e": "Els taulers de fusta que cita el manual són l'aglomerat, el DM, el tricapa i el multicapa. L'OSB no figura en aquesta llista, tot i ser un tauler conegut; la trampa és que el tricapa i el DM, menys populars, sí que hi són.",
+   "e": "Taulers de fusta que cita el manual:\n• Aglomerat.\n• DM.\n• Tricapa.\n• Multicapa.\nL'OSB no figura a la llista, encara que sigui un tauler conegut. ✔",
    "p": "13"
   },
   {
@@ -2349,7 +2349,7 @@
     "Plaques naturals: cotó i llana."
    ],
    "a": 1,
-   "e": "Segons el manual, l'EPS, com l'XPS, és una placa sintètica; l'escuma sintètica que esmenta és el PU. A granel hi ha la cel·lulosa i els de tipus arlita, i les plaques naturals són de cotó i llana.",
+   "e": "Tipologies d'aïllament segons el manual:\n• Plaques sintètiques: XPS i EPS. Correcta.\n• Escumes sintètiques: el PU, no l'EPS. INCORRECTA. ✔\n• A granel: cel·lulosa i tipus arlita. Correcta.\n• Plaques naturals: cotó i llana. Correcta.",
    "p": "15"
   },
   {
@@ -2365,7 +2365,7 @@
     "Impermeabilitzacions."
    ],
    "a": 0,
-   "e": "El manual atribueix a l'acer estructures, complement del formigó (armat), revestiments i impermeabilitzacions. Els revoltons i cassetons són complements ceràmics de forjats.",
+   "e": "Segons el manual, els usos principals de l'acer són:\n• Estructures (jàsseres, bigues, pilars).\n• Complement del formigó (armat).\n• Revestiments.\n• Impermeabilitzacions.\nEls revoltons són complements ceràmics de forjat, no un ús de l'acer. ✔",
    "p": "14"
   },
   {
@@ -2381,7 +2381,7 @@
     "Elements verticals."
    ],
    "a": 3,
-   "e": "El manual inclou els pilars, els murs de càrrega i els murs de trava entre els elements verticals, que sostenen i transmeten les càrregues verticals. Els elements horitzontals són bigues, forjats i sostres.",
+   "e": "Classificació dels elements estructurals segons el manual:\n• Verticals: pilars, murs de càrrega i murs de trava. ✔\n• Horitzontals: bigues, forjats i sostres.\n• Fonaments: superficials (sabates) o profunds (pilots, murs pantalla).\n• Elements no estructurals: tancaments i divisòries.",
    "p": "16"
   },
   {
@@ -2397,7 +2397,7 @@
     "Fusta: el més comú en l'edificació moderna."
    ],
    "a": 2,
-   "e": "El formigó armat és el material més comú dels pilars. L'acer s'utilitza en naus industrials i edificis lleugers, i la fusta en equipaments o edificis antics renovats. Els distractors intercanvien aquests usos.",
+   "e": "Material dels pilars segons el manual:\n• Formigó armat: el més comú. ✔\n• Acer: naus industrials i edificis lleugers.\n• Fusta: equipaments o edificis antics renovats.\nEls distractors intercanvien aquests usos.",
    "p": "20"
   },
   {
@@ -2413,7 +2413,7 @@
     "Despreniments de sostres per la dilatació del metall."
    ],
    "a": 0,
-   "e": "Les pantalles poden patir col·lapse local si la ferralla perd adhesió o cobertura, i les esquerdes hi poden indicar problemes de tracció o flexió. La corrosió de biguetes encastades és un risc dels murs de càrrega, el desenganxament és propi de les pilastres i la dilatació, dels forjats metàl·lics.",
+   "e": "Riscos específics de cada element segons el manual:\n• Pantalles estructurals: col·lapse local si la ferralla perd adhesió o cobertura. ✔\n• Murs de càrrega: degradació per corrosió de biguetes metàl·liques encastades.\n• Pilastres: poden desenganxar-se del mur i donar falsa sensació de seguretat.\n• Forjats metàl·lics: despreniments de sostres per la dilatació del metall.",
    "p": "19-21"
   },
   {
@@ -2429,7 +2429,7 @@
     "D'època medieval."
    ],
    "a": 1,
-   "e": "El manual situa els forjats de bigues d'acer amb revoltons ceràmics en edificis dels segles XIX i XX; els forjats de fusta són propis de l'edificació antiga. Els anys 70 corresponen a la difusió del sistema porticat de pilars i forjats.",
+   "e": "Època de cada tipus de forjat o sistema segons el manual:\n• Bigues d'acer amb revoltons ceràmics: edificis dels segles XIX i XX. ✔\n• Forjats de fusta: edificació antiga.\n• Pilars i forjats: a partir dels anys 70.\n• Pòrtics prefabricats: des dels anys 1990.",
    "p": "21"
   },
   {
@@ -2445,7 +2445,7 @@
     "Bigues → jàsseres → pilars o murs → fonaments."
    ],
    "a": 3,
-   "e": "Les bigues recullen les càrregues de biguetes, planxes o cobertes; les jàsseres agrupen les de les bigues secundàries; els pilars o murs reben el pes de les jàsseres i el porten als fonaments, que el reparteixen al terreny.",
+   "e": "Jerarquia estructural: cada element passa la càrrega al següent:\n• Pas 1: les bigues recullen les càrregues de biguetes, planxes o cobertes.\n• Pas 2: les jàsseres agrupen les càrregues de les bigues secundàries.\n• Pas 3: els pilars o murs reben el pes de les jàsseres.\n• Pas 4: els fonaments el reparteixen al terreny.\nOrdre: bigues → jàsseres → pilars o murs → fonaments. ✔",
    "p": "26"
   },
   {
@@ -2461,7 +2461,7 @@
     "Una afectació a un pilar pot comprometre diversos nivells."
    ],
    "a": 2,
-   "e": "En el sistema porticat l'esquelet resistent el formen pilars i jàsseres, i els tancaments (façanes i envans) no tenen funció estructural. La resta d'afirmacions són literals del manual.",
+   "e": "Sobre el sistema de pilars i forjats, el manual diu:\n• Molt habitual a partir dels anys 70. Correcta.\n• Permet espais més oberts i edificis més alts. Correcta.\n• Les façanes hi són portants secundaris: FALS, els tancaments no tenen funció estructural en el porticat. INCORRECTA. ✔\n• Afectar un pilar pot comprometre diversos nivells. Correcta.",
    "p": "28 i 31"
   },
   {
@@ -2477,7 +2477,7 @@
     "El pòrtic mixt d'acer i formigó."
    ],
    "a": 0,
-   "e": "Els pòrtics de fusta s'usen en equipaments esportius o agraris i poden ser laminats, amb grans llums i poc pes. Els metàl·lics són habituals en naus industrials i els prefabricats de formigó són molt robustos però pesats. El manual no parla de pòrtics mixtos.",
+   "e": "Tipus de pòrtics de grans llums segons el manual:\n• Fusta: equipaments esportius o agraris; pot ser laminada, amb grans llums i poc pes. ✔\n• Metàl·lic: habitual en naus industrials; perd resistència al foc molt de pressa.\n• Prefabricat de formigó: molt robust però pesat.\nEl manual no parla de pòrtics mixtos.",
    "p": "29"
   },
   {
@@ -2493,7 +2493,7 @@
     "Elements horitzontals."
    ],
    "a": 1,
-   "e": "El manual inclou els envans i els falsos sostres entre les divisions interiors. Els tancaments són façanes, cobertes, soleres i parets exteriors, i els elements auxiliars són revestiments, acabats, aïllaments i impermeabilitzacions.",
+   "e": "Elements no estructurals segons el manual:\n• Tancaments: façanes, cobertes, soleres i parets exteriors.\n• Divisions interiors: envans i falsos sostres. ✔\n• Elements auxiliars: revestiments, acabats, aïllaments i impermeabilitzacions.",
    "p": "24-25"
   },
   {
@@ -2510,7 +2510,7 @@
     "Tracció, compressió, flexió, torsió, tallant o cisallament, vinclament i fatiga."
    ],
    "a": 0,
-   "e": "Apartat 2.4. Els principals tipus d'esforç són:\n· Tracció\n· Compressió\n· Flexió\n· Torsió\n· Tallant o cisallament\n· Vinclament\nLa dilatació no és un esforç (substitueix el vinclament). La llista de cinc elements omet la torsió. La fatiga és un element de més que el manual no inclou.",
+   "e": "Segons l'apartat 2.4, els principals tipus d'esforç són:\n• Tracció\n• Compressió\n• Flexió\n• Torsió\n• Tallant o cisallament\n• Vinclament\nLa dilatació no és un esforç, una opció omet la torsió i la fatiga no la inclou el manual.",
    "p": "7-8"
   },
   {
@@ -2527,7 +2527,7 @@
     "Sabatilles aïllades, sabates corregudes, llosa de fonamentació, encepats i bigues de lligam, pilastres i mur de contenció o pantalles."
    ],
    "a": 1,
-   "e": "Apartat 4.1. Els tipus de fonamentació són:\n· Sabatilles aïllades\n· Sabates corregudes\n· Llosa de fonamentació\n· Encepats i bigues de lligam\n· Pilots o micropilots\n· Mur de contenció o pantalles\nLes jàsseres són elements horitzontals, no fonaments (substitueixen la llosa de fonamentació). La llista de cinc elements omet els encepats i les bigues de lligam. Les pilastres són elements verticals (apartat 4.2.4).",
+   "e": "Segons l'apartat 4.1, els tipus de fonamentació són:\n• Sabatilles aïllades\n• Sabates corregudes\n• Llosa de fonamentació\n• Encepats i bigues de lligam\n• Pilots o micropilots\n• Mur de contenció o pantalles\nLes jàsseres són elements horitzontals, una opció omet els encepats i les bigues de lligam i les pilastres són elements verticals.",
    "p": "16-17"
   },
   {
@@ -2544,7 +2544,7 @@
     "Murs de càrrega, pilars, pantalles estructurals, pilastres i pilots."
    ],
    "a": 1,
-   "e": "Apartat 4.2. Els principals elements verticals són:\n· Murs de càrrega\n· Pilars\n· Pantalles estructurals\n· Pilastres\nLes jàsseres són elements horitzontals (apartat 4.3.3). Els envans són divisions interiors no estructurals. Els pilots són un tipus de fonamentació, per tant és un element de més.",
+   "e": "Segons l'apartat 4.2, els principals elements verticals són:\n• Murs de càrrega\n• Pilars\n• Pantalles estructurals\n• Pilastres\nLes jàsseres són elements horitzontals, els envans són divisions no estructurals i els pilots són fonamentació.",
    "p": "18-20"
   },
   {
@@ -2561,7 +2561,7 @@
     "Forjats, bigues i lloses de formigó."
    ],
    "a": 0,
-   "e": "Apartat 4.3. Els elements horitzontals són:\n· Forjats\n· Bigues\n· Jàsseres (bigues principals)\n· Lloses de formigó\nLes pilastres són elements verticals. Els falsos sostres són divisions interiors no estructurals. La llista de tres elements omet les jàsseres.",
+   "e": "Segons l'apartat 4.3, els elements horitzontals són:\n• Forjats\n• Bigues\n• Jàsseres (bigues principals)\n• Lloses de formigó\nLes pilastres són elements verticals, els falsos sostres són divisions no estructurals i una opció omet les jàsseres.",
    "p": "21-23"
   },
   {
@@ -2578,7 +2578,7 @@
     "Els fonaments, els elements verticals i els elements horitzontals."
    ],
    "a": 2,
-   "e": "Apartat 5.2. Les parts principals d'un edifici s'agrupen en tres blocs:\n· L'estructura (fonaments, pilars, murs de càrrega, bigues i forjats)\n· Els tancaments (façanes, cobertes, soleres i parets exteriors)\n· Les divisions internes (envans, falsos sostres i altres elements lleugers)\nTancaments, divisions interiors i elements auxiliars és la classificació dels elements no estructurals (apartat 4.4). Les instal·lacions no són un d'aquests blocs. Fonaments, elements verticals i elements horitzontals és la classificació dels elements estructurals (apartat 4).",
+   "e": "Segons l'apartat 5.2, les parts principals d'un edifici s'agrupen en tres blocs:\n• L'estructura: fonaments, pilars, murs de càrrega, bigues i forjats\n• Els tancaments: façanes, cobertes, soleres i parets exteriors\n• Les divisions internes: envans, falsos sostres i altres elements lleugers\n«Tancaments, divisions interiors i elements auxiliars» classifica els elements no estructurals, les instal·lacions no són un bloc i «fonaments, verticals i horitzontals» classifica els elements estructurals.",
    "p": "25"
   },
   {
@@ -2595,7 +2595,7 @@
     "Estructura, divisions interiors i altres elements auxiliars (revestiments, acabats, aïllaments i impermeabilitzacions)."
    ],
    "a": 2,
-   "e": "Apartat 4.4. Els principals tipus d'elements no estructurals són:\n· Tancaments (façanes, cobertes, soleres i parets exteriors no portants)\n· Divisions interiors (envans i falsos sostres)\n· Altres elements auxiliars (revestiments, acabats, aïllaments i impermeabilitzacions)\nLes pilastres són elements verticals de reforç (apartat 4.2.4). Les instal·lacions no figuren en aquesta llista. L'estructura és, precisament, la part resistent de l'edifici: barreja els elements no estructurals amb els blocs de l'apartat 5.2.",
+   "e": "Segons l'apartat 4.4, els elements no estructurals són:\n• Tancaments: façanes, cobertes, soleres i parets exteriors no portants\n• Divisions interiors: envans i falsos sostres\n• Altres elements auxiliars: revestiments, acabats, aïllaments i impermeabilitzacions\nLes pilastres són elements verticals de reforç, les instal·lacions no hi figuren i l'estructura és precisament la part resistent.",
    "p": "24"
   }
  ]

@@ -30,7 +30,7 @@
     "De models analògics amb cobertura limitada a sistemes digitals TETRA"
    ],
    "a": 3,
-   "e": "L'evolució va de models analògics a sistemes digitals TETRA, de ràdios per unitat a comunicació entre múltiples equips i de xarxes locals a integració amb sales.",
+   "e": "L'apartat 1.2 enumera tres evolucions de les ràdios, sempre en aquest sentit:\n• De models analògics amb cobertura limitada a sistemes digitals TETRA. ✔\n• De ràdios per unitat a comunicació entre múltiples equips i comandaments.\n• De xarxes locals a integració amb sales de control i centres de comandament.\nEls distractors inverteixen el sentit de l'evolució o hi afegeixen la telefonia mòbil, que no hi surt.",
    "p": "4"
   },
   {
@@ -75,7 +75,7 @@
     "La situació en què es desenvolupa l'acte comunicatiu"
    ],
    "a": 2,
-   "e": "Codi: conjunt de signes i regles. Canal: mitjà físic. Missatge: contingut. Context: situació.",
+   "e": "Segons l'apartat 2.1, cada element bàsic de la comunicació té una definició pròpia:\n• Codi: el conjunt de signes i regles. ✔\n• Missatge: el contingut que es vol transmetre.\n• Canal: el mitjà físic pel qual es transmet el missatge.\n• Situació o context: la situació en què es desenvolupa l'acte comunicatiu.",
    "p": "6"
   },
   {
@@ -90,7 +90,7 @@
     "Diversos emissors poden parlar alhora sense interferències"
    ],
    "a": 3,
-   "e": "A la ràdio només un emissor pot parlar alhora i s'han d'evitar interferències; la resta són particularitats citades.",
+   "e": "L'apartat 2.2 recull quatre particularitats de la comunicació per ràdio:\n• No hi ha comunicació visual: cal ser més explícits i precisos.\n• La informació pot ser escoltada per tercers: cal mantenir la professionalitat.\n• El canal és un recurs compartit: cal ser breu i rellevant.\n• Diversos emissors alhora: és fals; només un emissor pot parlar alhora i s'han d'evitar interferències. ✔",
    "p": "6"
   },
   {
@@ -180,7 +180,7 @@
     "Seguretat dels béns, seguretat de les persones, aspectes operatius"
    ],
    "a": 0,
-   "e": "1. Seguretat de les persones; 2. Aspectes operatius; 3. Informacions o gestions no operatives.",
+   "e": "Segons l'apartat 2.6.2, els missatges es prioritzen en aquest ordre:\n• 1r: seguretat de les persones (víctimes, bombers, civils).\n• 2n: aspectes operatius (maniobres, estratègia, recursos).\n• 3r: informacions o gestions no operatives.\nEls distractors alteren l'ordre o hi posen la «seguretat dels béns», que el manual no esmenta.",
    "p": "8"
   },
   {
@@ -225,7 +225,7 @@
     "«Rebut, iniciem maniobra d'extinció»"
    ],
    "a": 3,
-   "e": "La confirmació d'ordre o maniobra repeteix l'acció («Rebut, iniciem maniobra d'extinció»); «Rebut per...» és la confirmació simple.",
+   "e": "L'apartat 2.6.6 distingeix dos tipus de validació:\n• «Rebut, iniciem maniobra d'extinció»: confirmació d'ordre o maniobra, per a comunicacions crítiques. ✔\n• «Rebut per...»: confirmació simple, en comunicacions habituals.\n• «Canvi i tallo»: finalitza la conversa; no s'espera resposta.\n• «Endavant 10.40»: indica que el receptor està llest per escoltar el missatge.",
    "p": "9"
   },
   {
@@ -285,7 +285,7 @@
     "CANVI, seguit de l'indicatiu de l'emissor"
    ],
    "a": 1,
-   "e": "La unitat receptora respon amb {ENDAVANT} i l'indicatiu de l'emissor: «Endavant 10.40».",
+   "e": "Cada marcador té un moment concret en la comunicació (apartats 3.2-3.3 i annex 1):\n• ENDAVANT + indicatiu de l'emissor: el receptor està preparat per rebre el missatge («Endavant 10.40»). ✔\n• REBUT PER + indicatiu propi: confirma la recepció d'un missatge ja rebut.\n• ATENT: demana l'atenció d'una unitat a un missatge important.\n• CANVI: tanca un missatge i cedeix el torn de paraula.",
    "p": "10"
   },
   {
@@ -300,7 +300,7 @@
     "AFIRMATIU seguit de CANVI I TALLO"
    ],
    "a": 0,
-   "e": "Cal afegir {REBUT PER} seguit del propi indicatiu: «Rebut per 06.40».",
+   "e": "Segons l'apartat 3.3, la recepció es confirma amb REBUT PER i l'indicatiu de qui rep («Rebut per 06.40»):\n• REBUT PER + indicatiu propi: és la fórmula correcta. ✔\n• REBUT PER + indicatiu de l'emissor: no; l'indicatiu ha de ser el de qui confirma.\n• ENDAVANT: indica que s'està llest per escoltar, no confirma res.\n• AFIRMATIU + CANVI I TALLO: AFIRMATIU confirma una instrucció i CANVI I TALLO tanca la conversa; no és la fórmula de confirmació.",
    "p": "10"
   },
   {
@@ -330,7 +330,7 @@
     "FINALITZAT"
    ],
    "a": 0,
-   "e": "En acabar la transmissió del darrer missatge s'utilitza {CANVI I TALLO}; CANVI cedeix el torn i sí que espera resposta.",
+   "e": "Cada marcador de tancament té una funció diferent (apartats 3.3-3.4 i annex 1):\n• CANVI I TALLO: finalitza la conversa; no s'espera resposta. ✔\n• CANVI: tanca el missatge propi i cedeix el torn; sí que s'espera resposta.\n• REBUT: confirma que s'ha rebut el missatge correctament.\n• FINALITZAT: comunica la fi d'una acció, servei o comunicació d'alerta, no la de la conversa.",
    "p": "11 i 26"
   },
   {
@@ -375,7 +375,7 @@
     "V"
    ],
    "a": 2,
-   "e": "N = November; M = Mike; O = Oscar; V = Victor.",
+   "e": "A l'alfabet radiofònic internacional (apartat 3.5.2) cada lletra té una paraula:\n• N: November. ✔\n• M: Mike.\n• O: Oscar.\n• V: Victor.",
    "p": "11"
   },
   {
@@ -435,7 +435,7 @@
     "Perfectament intel·ligible"
    ],
    "a": 0,
-   "e": "1: inintel·ligible; 2: intermitent; 3: intel·ligible amb dificultat; 4: intel·ligible; 5: perfectament intel·ligible.",
+   "e": "L'escala de qualitat del senyal (apartat 3.5.5) va d'1 a 5:\n• 1: inintel·ligible; el senyal és incomprensible.\n• 2: intel·ligible de manera intermitent.\n• 3: intel·ligible amb dificultat; s'entén, però amb esforç. ✔\n• 4: intel·ligible; es rep amb claredat.\n• 5: perfectament intel·ligible (fort i clar).",
    "p": "13"
   },
   {
@@ -480,7 +480,7 @@
     "El canal de treball de l'agrupació de parcs"
    ],
    "a": 3,
-   "e": "En intervencions habituals el canal principal és el canal de treball d'agrupació corresponent a on té lloc l'incident.",
+   "e": "Segons l'apartat 4.2.1, el canal de treball d'agrupació és el principal en una intervenció ordinària. Els altres canals tenen un altre ús:\n• Canal de treball de l'agrupació de parcs: canal principal de la intervenció ordinària. ✔\n• Canal de trànsit: unitats en camí, només en gran emergència.\n• Canal del sector: coordinació de cada sector, només en gran emergència.\n• Canal en mode directe: coordinació per proximitat dins d'un equip; no és el canal principal.",
    "p": "14"
   },
   {
@@ -495,7 +495,7 @@
     "Agilitza les comunicacions operatives i evita saturar el canal de xarxa"
    ],
    "a": 3,
-   "e": "El mode directe agilitza les comunicacions i evita saturar el canal de xarxa; no passa per repetidors ni sales.",
+   "e": "Segons l'apartat 4.2.2, el mode directe comunica terminals propers sense passar per repetidors ni sales:\n• Avantatge: agilitza les comunicacions operatives i evita saturar el canal de xarxa. ✔\n• Abast: és limitat (normalment entre 500 m i 1 km), inferior al del mode xarxa.\n• Sala de control: no hi arriba, perquè no passa per la xarxa.\n• GPS: el mode directe no permet enviar la posició GPS.",
    "p": "14"
   },
   {
@@ -510,7 +510,7 @@
     "Descongestionar el canal de servei de les comunicacions de les unitats en camí"
    ],
    "a": 3,
-   "e": "El canal de trànsit agrupa els vehicles que es desplacen i serveix per descongestionar el canal de servei.",
+   "e": "En una gran emergència (apartat 4.3) cada canal té una funció:\n• Canal de trànsit: unitats en camí; serveix per descongestionar el canal de servei. ✔\n• Canal del servei: «columna vertebral» del comandament entre el cap d'intervenció i el CCA.\n• Canal del sector: coordinació interna de cada sector.\n• Canal directe: comunicació per proximitat, per exemple en interiors.",
    "p": "15"
   },
   {
@@ -525,7 +525,7 @@
     "El canal de trànsit"
    ],
    "a": 1,
-   "e": "El canal del servei, centralitzat pel cap d'intervenció, comandaments superiors i CCA, és la columna vertebral del comandament.",
+   "e": "En una gran emergència (apartat 4.3) cada canal té una funció:\n• Canal del servei (general o de comandament): és la «columna vertebral» del comandament operatiu. ✔\n• Canal del sector: coordinació interna de cada sector.\n• Canal directe: comunicació per proximitat entre equips propers.\n• Canal de trànsit: unitats que es desplacen cap al servei.",
    "p": "15"
   },
   {
@@ -540,7 +540,7 @@
     "Un canal de servei independent"
    ],
    "a": 0,
-   "e": "En intervencions amb sectors diferenciats (ex. flanc dret i esquerre), cada sector té un canal propi.",
+   "e": "Segons l'apartat 4.3.3, en intervencions amb sectors diferenciats (com el flanc dret i l'esquerre) cada sector té un canal propi:\n• Canal de sector propi: per a la coordinació interna del sector. ✔\n• Canal de trànsit: és un de sol per a les unitats en camí, no un per flanc.\n• Canal de servei: és el canal general i únic de comandament.\n• Trucada individual: aïlla el terminal de les comunicacions de grup; no és una manera d'organitzar un sector.",
    "p": "16"
   },
   {
@@ -600,7 +600,7 @@
     "Té una cobertura superior a la de la telefonia convencional"
    ],
    "a": 2,
-   "e": "La xarxa RESCAT precisament no es veu afectada per la saturació de les xarxes mòbils.",
+   "e": "L'apartat 5.1 enumera quatre avantatges de la xarxa RESCAT:\n• No es veu afectada per la saturació de les xarxes mòbils; per això l'opció que diu el contrari és la falsa. ✔\n• Disposa de sistemes d'alimentació alternatius.\n• Permet localitzar terminals i vehicles.\n• Té una cobertura superior a la de la telefonia convencional.",
    "p": "17-18"
   },
   {
@@ -645,7 +645,7 @@
     "Un satèl·lit de comunicacions"
    ],
    "a": 2,
-   "e": "En mode xarxa l'emissora es connecta a RESCAT mitjançant una antena repetidora (TBS).",
+   "e": "Cada mode de l'emissora es connecta d'una manera (apartat 5.2):\n• Mode xarxa: a través d'una antena repetidora (TBS) de la xarxa RESCAT. ✔\n• Mode directe: connexió directa amb altres terminals dins del seu abast.\n• Pont ràdio: és un terminal que enllaça el mode directe amb un canal de xarxa, no la manera habitual de connectar-se.\nEl manual no parla de connexió per satèl·lit.",
    "p": "19"
   },
   {
@@ -675,7 +675,7 @@
     "Comunicar sense repetidors"
    ],
    "a": 1,
-   "e": "El mode directe no permet enviar posició GPS ni missatges SDS.",
+   "e": "El mode directe (apartat 5.2.2) funciona per proximitat i no depèn de la xarxa:\n• Enviar la posició GPS o missatges SDS: no és possible en mode directe. ✔\n• Trucada d'emergència: sí que es pot fer, però no arriba a la sala de control.\n• Comunicar en interiors: és ideal per a comunicacions curtes o en interiors.\n• Comunicar sense repetidors: és justament la seva característica.",
    "p": "20"
   },
   {
@@ -705,7 +705,7 @@
     "Només la poden iniciar els comandaments i arriba exclusivament a la sala de control"
    ],
    "a": 1,
-   "e": "És una trucada de canal amb màxima prioritat que pot interrompre qualsevol altra comunicació activa.",
+   "e": "Cada tipus de trucada en mode xarxa té una característica pròpia (apartat 5.3):\n• Trucada d'emergència: trucada de canal amb màxima prioritat; pot interrompre qualsevol comunicació activa. ✔\n• Trucada individual: privada entre dos terminals.\n• Trucada en mode directe: és la que es fa entre terminals en mode directe.\nLa trucada d'emergència no està reservada als comandaments ni arriba només a la sala.",
    "p": "20"
   },
   {
@@ -795,7 +795,7 @@
     "El pont ràdio pot parlar i escoltar; el repetidor només retransmet els missatges"
    ],
    "a": 1,
-   "e": "A diferència del pont ràdio, l'emissora repetidora sí pot parlar i escoltar. No es poden combinar al mateix canal.",
+   "e": "Pont ràdio i mode repetidor (apartat 5.4) es diferencien així:\n• Mode repetidor: amplia l'abast del mode directe; l'emissora repetidora sí que pot parlar i escoltar. ✔\n• Pont ràdio: enllaça mode directe i mode xarxa; el terminal que fa de pont només retransmet.\n• Tots dos alhora: no es poden combinar al mateix canal.\nEls distractors inverteixen qui pot parlar o diuen que el repetidor funciona en mode xarxa.",
    "p": "23-24"
   },
   {
@@ -825,7 +825,7 @@
     "INTERROGO"
    ],
    "a": 1,
-   "e": "RECTIFICO comunica que es corregeix una informació anterior errònia. REPETEIXI demana repetir; INTERROGO inicia una pregunta.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• RECTIFICO: corregeix una informació anterior donada de forma errònia. ✔\n• REPETEIXI: demana repetir un missatge que no s'ha entès o rebut bé.\n• RECEPCIÓ NEGATIVA: comunica que no s'ha rebut correctament o no s'ha entès el missatge anterior.\n• INTERROGO: inicia una pregunta o demana confirmació.",
    "p": "27"
   },
   {
@@ -840,7 +840,7 @@
     "A TOTA LA MALLA"
    ],
    "a": 3,
-   "e": "A TOTA LA MALLA indica que el missatge va dirigit a totes les unitats del canal.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• A TOTA LA MALLA: el missatge va dirigit a totes les unitats del canal. ✔\n• TRANSMET: demana que l'interlocutor faci arribar el missatge a una altra unitat.\n• PRIORITARI: el missatge és urgent i s'ha d'escoltar immediatament.\n• ATENT: demana l'atenció d'una unitat a un missatge important.",
    "p": "27"
   },
   {
@@ -855,7 +855,7 @@
     "Una unitat es troba de camí cap a una destinació i encara no hi ha arribat"
    ],
    "a": 0,
-   "e": "AVALUANT marca una informació pendent de confirmació. CONFIRMADA: acció completa; EN TRAJECTE: de camí; SENSE NOVETAT: sense canvis.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• AVALUANT: informació pendent de confirmació o comprovació. ✔\n• CONFIRMADA: una acció ja està completa.\n• SENSE NOVETAT: no hi ha canvis ni incidències destacables.\n• EN TRAJECTE: la unitat és de camí cap a una destinació.",
    "p": "27"
   },
   {
@@ -870,7 +870,7 @@
     "CODI VERMELL"
    ],
    "a": 3,
-   "e": "CODI VERMELL indica un aspecte crític de seguretat (ex. bomber desaparegut). PRIORITARI indica missatge urgent.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• CODI VERMELL: l'emissor té un aspecte crític de seguretat (p. ex., un bomber desaparegut). ✔\n• INCIDÈNCIA: informa d'un fet rellevant no previst.\n• SILENCI RÀDIO: limita les comunicacions a l'estrictament operatiu.\n• PRIORITARI: el missatge és urgent i s'ha d'escoltar immediatament.",
    "p": "27"
   },
   {
@@ -885,7 +885,7 @@
     "Serveis policials"
    ],
    "a": 2,
-   "e": "ZULU MIKE: serveis sanitaris; ZULU PAPA: serveis policials; ZULU 5: ferit greu; ZULU DELTA: situació delictiva.",
+   "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris. ✔\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.",
    "p": "28"
   },
   {
@@ -900,7 +900,7 @@
     "ZULU 6"
    ],
    "a": 0,
-   "e": "ZULU 55 identifica bomber ferit greu; ZULU 5, ferit greu; ZULU 6, èxitus; ZULU ALFA, intent d'autòlisi.",
+   "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu. ✔\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.\nParany: el doble 5 indica que el ferit greu és un bomber.",
    "p": "28"
   },
   {
@@ -915,7 +915,7 @@
     "Un intent d'autòlisi"
    ],
    "a": 2,
-   "e": "Segons l'annex 2, ZULU 6 identifica persona èxitus.",
+   "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus. ✔\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.",
    "p": "28"
   },
   {
@@ -960,7 +960,7 @@
     "De ràdios per unitat a comunicació entre múltiples equips i comandaments"
    ],
    "a": 0,
-   "e": "El manual enumera tres evolucions: d'analògic a TETRA, de ràdios per unitat a múltiples equips i de xarxes locals a integració amb sales. No parla de passar a telefonia mòbil.",
+   "e": "L'apartat 1.2 enumera tres evolucions de les ràdios:\n• De models analògics amb cobertura limitada a sistemes digitals TETRA.\n• De ràdios per unitat a comunicació entre múltiples equips i comandaments.\n• De xarxes locals a integració amb sales de control i centres de comandament.\n• De TETRA a telefonia mòbil 5G: no hi surt; és la falsa. ✔",
    "p": "4"
   },
   {
@@ -975,7 +975,7 @@
     "El conjunt de signes i regles que es fan servir"
    ],
    "a": 0,
-   "e": "Segons l'apartat 2.1, el canal és el mitjà físic pel qual es transmet el missatge; el codi és el conjunt de signes i regles i el context, la situació.",
+   "e": "Segons l'apartat 2.1, cada element bàsic de la comunicació té una definició pròpia:\n• Canal: el mitjà físic pel qual es transmet el missatge. ✔\n• Situació o context: la situació en què es desenvolupa l'acte comunicatiu.\n• Missatge: el contingut que es vol transmetre.\n• Codi: el conjunt de signes i regles.",
    "p": "6"
   },
   {
@@ -1005,7 +1005,7 @@
     "Pensar abans de parlar"
    ],
    "a": 2,
-   "e": "El manual demana seleccionar la informació: no cal explicar-ho tot, només allò útil i rellevant.",
+   "e": "L'apartat 2.3 recull les pautes de la comunicació orientada a l'operativa:\n• Pensar abans de parlar.\n• Utilitzar llenguatge funcional: missatges curts i directes.\n• Seleccionar la informació: no cal explicar-ho tot, només allò útil i rellevant.\n• Conèixer el rol i la posició pròpia.\n• Respectar la jerarquia comunicativa.\n«Explicar-ho tot amb detall» contradiu la pauta de seleccionar la informació. ✔",
    "p": "6-7"
   },
   {
@@ -1020,7 +1020,7 @@
     "No supera mai els deu segons de transmissió continuada"
    ],
    "a": 0,
-   "e": "La brevetat (2.4) és utilitzar el mínim de paraules per transmetre el màxim d'informació útil; evitar ambigüitats correspon a la claredat i la pauta coneguda a l'estructura.",
+   "e": "L'apartat 2.4 defineix cinc característiques d'una bona comunicació operativa:\n• Breu: utilitza el mínim de paraules per al màxim d'informació útil. ✔\n• Clara: evita ambigüitats i dobles interpretacions.\n• Estructurada: segueix una pauta coneguda per l'emissor i el receptor.\n• Precisa: transmet exactament el que es vol dir, amb dades concretes.\n• Confirmada: el receptor entén i respon.\nEl límit de deu segons no surt al manual.",
    "p": "7"
   },
   {
@@ -1230,7 +1230,7 @@
     "L'elevat nombre de recursos desplegats"
    ],
    "a": 1,
-   "e": "El capítol 4 cita com a factors la complexitat i volum d'informació, l'elevat nombre de recursos i els missatges urgents; el mode directe, de fet, evita saturar el canal de xarxa.",
+   "e": "Segons el capítol 4, tres factors incrementen el risc de col·lapse en actuacions a gran escala:\n• La complexitat de les comunicacions entre múltiples actors, amb un alt volum d'informació.\n• L'elevat nombre de recursos desplegats.\n• Els missatges urgents o prioritaris que no es poden ajornar.\n• L'ús del mode directe dins d'un equip: no és un factor de risc; al contrari, evita saturar el canal de xarxa. ✔",
    "p": "13"
   },
   {
@@ -1275,7 +1275,7 @@
     "Coordinació logística i informativa"
    ],
    "a": 2,
-   "e": "Segons 4.2.1 i 4.2.2, la coordinació entre bombers d'un mateix equip es fa en mode directe; la resta són comunicacions del canal d'agrupació.",
+   "e": "Segons l'apartat 4.2.1, pel canal de treball d'agrupació passen:\n• Vehicles en desplaçament i arribada al servei.\n• Transmissions entre parcs i la SCT.\n• Informes entre comandaments de l'actuació.\n• Coordinació logística i informativa.\n• Coordinació interna d'un mateix equip: no hi va; es fa en mode directe (apartat 4.2.2). ✔",
    "p": "14"
   },
   {
@@ -1320,7 +1320,7 @@
     "Informes de progrés dels sectors"
    ],
    "a": 3,
-   "e": "Els informes de progrés dels sectors passen pel canal del servei (4.3.2); la resta són funcions del canal de trànsit (4.3.1).",
+   "e": "Cada comunicació té el seu canal en una gran emergència (apartat 4.3):\n• Canal de trànsit: sortida cap al servei, coordinació de l'arribada, indicacions de ruta d'accés i moviments logístics (recanvis, relleus).\n• Canal del servei: evolució de l'emergència, ordres generals i informes de progrés dels sectors. ✔\nPer tant, els informes de progrés dels sectors no van pel canal de trànsit.",
    "p": "15"
   },
   {
@@ -1365,7 +1365,7 @@
     "Els serveis tècnics de territori"
    ],
    "a": 2,
-   "e": "L'apartat 5 esmenta Bombers, Mossos, SEM, Agents Rurals, policies locals, ACA o serveis tècnics de territori; no hi surten companyies elèctriques.",
+   "e": "L'apartat 5 diu quins cossos connecta la xarxa RESCAT:\n• Bombers, Mossos d'Esquadra, SEM i Agents Rurals.\n• Policies locals.\n• ACA.\n• Serveis tècnics de territori.\n• Companyies elèctriques: no hi surten. ✔",
    "p": "17"
   },
   {
@@ -1425,7 +1425,7 @@
     "Només la Sala de Control la pot rebre"
    ],
    "a": 0,
-   "e": "L'apartat 5.3.3 diu que és privada, que només alguns terminals estan autoritzats a iniciar-la però que tots els portàtils la poden rebre.",
+   "e": "Segons l'apartat 5.3.3, la trucada individual en mode xarxa:\n• És privada entre dos transceptors; cap altre terminal la pot escoltar.\n• Només alguns terminals autoritzats la poden iniciar, però tots els portàtils la poden rebre. ✔\n• Mentre està activa, l'emissora no rep les comunicacions del canal.",
    "p": "20"
   },
   {
@@ -1530,7 +1530,7 @@
     "El terminal que fa de pont només retransmet"
    ],
    "a": 1,
-   "e": "El pont ràdio precisament connecta un terminal en mode directe amb un canal en mode xarxa; les altres són limitacions que recull l'apartat 5.4.1.",
+   "e": "Segons l'apartat 5.4.1, el pont ràdio connecta un terminal en mode directe amb un canal en mode xarxa. Les seves limitacions són:\n• El terminal que fa de pont només retransmet; no participa en la conversa.\n• Només hi pot haver un pont actiu per canal i zona.\n• No es pot combinar amb el mode repetidor.\n• «Només funciona entre terminals en mode xarxa»: és fals; precisament enllaça el mode directe amb el mode xarxa. ✔",
    "p": "23"
   },
   {
@@ -1575,7 +1575,7 @@
     "INTERROGO"
    ],
    "a": 2,
-   "e": "L'annex 1 defineix ATENT com el marcador que demana l'atenció d'una unitat a un missatge important («Atent 10.40 per Delta 0»).",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• ATENT: demana l'atenció d'una unitat a un missatge important. ✔\n• ENDAVANT: indica que s'està llest per escoltar el missatge.\n• TRANSMET: demana que l'interlocutor faci arribar el missatge a una altra unitat.\n• INTERROGO: inicia una pregunta o demana confirmació.",
    "p": "26"
   },
   {
@@ -1590,7 +1590,7 @@
     "Es denega una petició feta per una unitat"
    ],
    "a": 2,
-   "e": "L'annex 1 defineix RECEPCIÓ NEGATIVA com la comunicació que no s'ha rebut correctament el missatge anterior o que no s'ha entès; NEGATIU és la denegació.",
+   "e": "Segons l'annex 1, cal distingir marcadors semblants:\n• RECEPCIÓ NEGATIVA: no s'ha rebut bé o no s'ha entès el missatge anterior. ✔\n• NEGATIU: resposta negativa o denegació d'una petició.\n• ESPERI: demana mantenir la comunicació en espera quan no es pot atendre la crida.\nLa manca de cobertura de RESCAT no s'indica amb cap marcador de l'annex.",
    "p": "26"
   },
   {
@@ -1605,7 +1605,7 @@
     "CANVI D'ACTUACIÓ"
    ],
    "a": 3,
-   "e": "Segons l'annex 1, CANVI D'ACTUACIÓ indica a una unitat que se li canvia l'actuació assignada; NOVA ACTUACIÓ s'activa per a una actuació.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• CANVI D'ACTUACIÓ: indica a una unitat que se li canvia l'actuació assignada. ✔\n• NOVA ACTUACIÓ: indica que s'activa un parc o una unitat per a una actuació.\n• INFORME DE SITUACIÓ: dona informació sobre la situació de l'incident.\n• CANVI I TALLO: finalitza la conversa; no s'espera resposta.",
    "p": "26"
   },
   {
@@ -1620,7 +1620,7 @@
     "REPETEIXI"
    ],
    "a": 1,
-   "e": "L'annex 1 defineix TRANSMET com la sol·licitud que l'interlocutor rebi un missatge i el transmeti a una altra unitat.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• TRANSMET: demana que l'interlocutor rebi un missatge i el faci arribar a una altra unitat. ✔\n• INTERROGO: inicia una pregunta o demana confirmació.\n• A TOTA LA MALLA: el missatge va dirigit a totes les unitats del canal.\n• REPETEIXI: demana repetir un missatge que no s'ha entès o rebut bé.",
    "p": "27"
   },
   {
@@ -1635,7 +1635,7 @@
     "El primer va a la Sala de Control; el segon, al cap de sector"
    ],
    "a": 2,
-   "e": "Segons l'annex 1, l'informe de progrés informa el superior d'una maniobra o tasca assignada i el de situació dona informació sobre la situació de l'incident.",
+   "e": "Segons l'annex 1, la diferència és el contingut de l'informe:\n• INFORME DE PROGRÉS: informa el superior del progrés d'una maniobra o tasca assignada («la línia d'aigua ha arribat a la carena»). ✔\n• INFORME DE SITUACIÓ: informa de la situació de l'incident («incendi estabilitzat»).\nEl manual no els distingeix pel canal, pel destinatari ni pel format escrit.",
    "p": "27"
   },
   {
@@ -1665,7 +1665,7 @@
     "ZULU PAPA"
    ],
    "a": 1,
-   "e": "L'annex 2: ZULU DELTA identifica situació delictiva; ZULU PAPA, serveis policials; ZULU ALFA, intent d'autòlisi; ZULU MIKE, serveis sanitaris.",
+   "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva. ✔\n• ZULU ALFA: intent d'autòlisi.",
    "p": "28"
   },
   {
@@ -1681,7 +1681,7 @@
     "2."
    ],
    "a": 1,
-   "e": "L'escala va d'1 a 5: 2 és intel·ligible de manera intermitent, 3 intel·ligible amb dificultat, 4 intel·ligible (es rep amb claredat) i 5 perfectament intel·ligible, fort i clar. La trampa és pensar que «es rep amb claredat» ja és el màxim de l'escala.",
+   "e": "L'escala de qualitat del senyal (apartat 3.5.5) va d'1 a 5:\n• 2: intel·ligible de manera intermitent.\n• 3: intel·ligible amb dificultat; s'entén, però amb esforç.\n• 4: intel·ligible; el senyal es rep amb claredat. ✔\n• 5: perfectament intel·ligible (fort i clar), amb màxima claredat.\nParany: «es rep amb claredat» encara no és el màxim de l'escala.",
    "p": "13"
   },
   {
@@ -1697,7 +1697,7 @@
     "Transmet exactament el que es vol dir, amb dades concretes."
    ],
    "a": 3,
-   "e": "El manual defineix la comunicació precisa com la que transmet exactament el que es vol dir, amb dades concretes. Evitar ambigüitats és la definició de «clara», seguir una pauta coneguda és «estructurada» i usar el mínim de paraules és «breu»: són característiques vehines del mateix llistat.",
+   "e": "L'apartat 2.4 defineix cinc característiques d'una bona comunicació operativa:\n• Precisa: transmet exactament el que es vol dir, amb dades concretes. ✔\n• Clara: evita ambigüitats i dobles interpretacions.\n• Estructurada: segueix una pauta coneguda per l'emissor i el receptor.\n• Breu: utilitza el mínim de paraules per al màxim d'informació útil.\n• Confirmada: el receptor entén i respon.",
    "p": "7"
   },
   {
@@ -1713,7 +1713,7 @@
     "La trucada individual, perquè és privada entre dos terminals."
    ],
    "a": 1,
-   "e": "El pont ràdio connecta un terminal en mode directe amb un canal en mode xarxa i permet, per exemple, que una unitat dins d'un edifici parli amb la sala. El repetidor només amplia l'abast entre terminals en mode directe, la trucada d'emergència en mode directe no arriba a la sala i la trucada individual requereix cobertura de xarxa.",
+   "e": "Cada funcionalitat del transceptor resol un problema diferent (apartats 5.3-5.4):\n• Pont ràdio: enllaça el canal directe amb un canal de xarxa; permet que una unitat dins d'un edifici parli amb la sala. ✔\n• Mode repetidor: només amplia l'abast entre terminals en mode directe; no connecta amb la xarxa.\n• Trucada d'emergència en mode directe: té màxima prioritat, però no arriba a la sala de control.\n• Trucada individual: és en mode xarxa, i per tant requereix cobertura de xarxa.",
    "p": "23"
   },
   {
@@ -1729,7 +1729,7 @@
     "Només alguns terminals poden rebre trucades individuals, però tots les poden iniciar."
    ],
    "a": 2,
-   "e": "Les trucades individuals només les poden iniciar terminals autoritzats (tots les poden rebre) i les telefòniques, terminals amb permisos especials; durant totes dues el terminal no rep les comunicacions de canal. Els distractors inverteixen qui inicia i qui rep, o diuen que el canal se segueix rebent.",
+   "e": "Segons els apartats 5.3.3 i 5.3.4, les trucades individuals i les telefòniques comparteixen dues coses:\n• Qui les inicia: només terminals autoritzats (individuals) o amb permisos especials (telefòniques); tots els portàtils poden rebre les individuals.\n• Durant la trucada: el terminal no rep els missatges de canal.\nPer tant, és correcta l'opció que diu que només alguns terminals les poden iniciar i que no es reben els missatges de canal. ✔\nEls distractors inverteixen qui inicia i qui rep, o diuen que el canal se segueix rebent.",
    "p": "20-21"
   },
   {
@@ -1745,7 +1745,7 @@
     "ISSI."
    ],
    "a": 3,
-   "e": "El manual indica que l'agenda inclou els contactes amb identificadors ISSI. TBS és l'antena repetidora de la xarxa, SDS són els missatges curts de text i PTT és el botó del micròfon: totes són sigles del mateix manual.",
+   "e": "Les sigles del manual signifiquen coses diferents:\n• ISSI: identificadors dels contactes de l'agenda de l'emissora (apartat 5.3.9). ✔\n• TBS: antena repetidora a través de la qual l'emissora es connecta a la xarxa RESCAT.\n• SDS: missatges curts de text, de fins a 120 caràcters.\n• PTT: botó del micròfon.",
    "p": "22"
   },
   {
@@ -1761,7 +1761,7 @@
     "Mesura de la qualitat del senyal."
    ],
    "a": 3,
-   "e": "Les aplicacions del menú que cita el manual són risc químic (nivell de perill), posició de terminals i rumb i orientació. La qualitat del senyal es valora de paraula (escala d'1 a 5) en les comprovacions d'emissora, no amb una aplicació.",
+   "e": "L'apartat 5.3.9 cita tres aplicacions accessibles des del menú de l'emissora:\n• Risc químic (nivell de perill).\n• Posició de terminals.\n• Rumb i orientació.\n• Mesura de la qualitat del senyal: no és cap aplicació; la qualitat es valora de paraula (escala d'1 a 5) en les comprovacions d'emissora. ✔",
    "p": "22"
   },
   {
@@ -1777,7 +1777,7 @@
     "Pel canal directe de proximitat."
    ],
    "a": 1,
-   "e": "Pel canal del servei hi passen l'evolució de l'emergència, les ordres generals i els informes de progrés dels sectors. Pel canal de cada sector hi van les ordres i els informes de progrés de les maniobres dins el sector: la diferència entre «sectors» i «maniobres» és la trampa.",
+   "e": "En una gran emergència (apartat 4.3) cal distingir dos tipus d'informes de progrés:\n• Canal del servei: informes de progrés dels sectors, a més de l'evolució de l'emergència i les ordres generals. ✔\n• Canal del sector: ordres i informes de progrés de les maniobres dins del sector.\n• Canal de trànsit: unitats en camí cap al servei.\n• Canal directe: comunicació per proximitat entre equips propers.\nParany: «sectors» va al canal del servei; «maniobres», al canal del sector.",
    "p": "15-16"
   },
   {
@@ -1793,7 +1793,7 @@
     "Interrompre qualsevol comunicació activa del canal amb prioritat màxima, com un codi vermell."
    ],
    "a": 0,
-   "e": "Els missatges d'estat són predefinits, s'envien amb una sola pulsació i serveixen per confirmar estats operatius, enviar una alerta o activar una petició de dades. Els textos de fins a 120 caràcters són els SDS, la conversa amb un telèfon és la trucada telefònica i la prioritat màxima és pròpia de la trucada d'emergència.",
+   "e": "Cada tipus de comunicació en mode xarxa té un ús (apartat 5.3):\n• Missatges d'estat: predefinits, amb una sola pulsació; serveixen per confirmar estats operatius, enviar una alerta o activar una petició de dades. ✔\n• Missatges curts (SDS): textos lliures de fins a 120 caràcters.\n• Trucada telefònica: conversa privada entre un transceptor i un telèfon.\n• Trucada d'emergència: màxima prioritat; pot interrompre qualsevol comunicació del canal.",
    "p": "21"
   },
   {
@@ -1809,7 +1809,7 @@
     "ZULU 6."
    ],
    "a": 2,
-   "e": "ZULU 55 identifica un bomber ferit greu (l'exemple del manual comença amb «silenci ràdio»). ZULU 5 és un ferit greu qualsevol i ZULU 6 una persona èxitus; CODI VERMELL és un marcador de l'annex 1 per indicar un aspecte crític de seguretat, no un codi d'identificació de víctimes.",
+   "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu. ✔\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.\nCODI VERMELL no és un codi ZULU: és un marcador de l'annex 1 per a un aspecte crític de seguretat.",
    "p": "28"
   },
   {
@@ -1825,7 +1825,7 @@
     "SENSE NOVETAT."
    ],
    "a": 0,
-   "e": "INCIDÈNCIA s'utilitza per informar d'un fet rellevant no previst, com una cadena que tanca un accés. PRIORITARI indica un missatge urgent que cal escoltar immediatament, CODI VERMELL un aspecte crític de seguretat i SENSE NOVETAT que no hi ha canvis.",
+   "e": "Segons l'annex 1, cada marcador té una funció:\n• INCIDÈNCIA: informa d'un fet rellevant no previst (p. ex., una cadena que tanca un accés). ✔\n• PRIORITARI: missatge urgent que cal escoltar immediatament.\n• CODI VERMELL: aspecte crític de seguretat.\n• SENSE NOVETAT: no hi ha canvis ni incidències destacables.",
    "p": "27"
   },
   {
@@ -1841,7 +1841,7 @@
     "Una persona èxitus."
    ],
    "a": 2,
-   "e": "ZULU ALFA identifica un intent d'autòlisi. El ferit greu és ZULU 5, la situació delictiva ZULU DELTA i la persona èxitus ZULU 6: tots són codis del mateix annex i fàcils d'intercanviar.",
+   "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi. ✔",
    "p": "28"
   },
   {
@@ -1857,7 +1857,7 @@
     "Permet comunicar terminals en mode directe fora de l'abast mutu."
    ],
    "a": 2,
-   "e": "El mode repetidor no es pot activar si hi ha un pont ràdio en funcionament al mateix canal. La resta és correcte: el repetidor, a diferència del pont, sí que pot parlar i escoltar, només n'hi pot haver un per canal directe i zona i serveix per enllaçar terminals que no es veuen entre ells.",
+   "e": "Segons l'apartat 5.4.2, el mode repetidor:\n• Permet comunicar terminals en mode directe que són fora de l'abast mutu.\n• L'emissora que fa de repetidor sí que pot parlar i escoltar (a diferència del pont ràdio).\n• Només hi pot haver un repetidor actiu per canal directe i zona.\n• No es pot activar si hi ha un pont ràdio en funcionament al mateix canal; l'opció que diu que sí és la INCORRECTA. ✔",
    "p": "24"
   },
   {
@@ -1873,7 +1873,7 @@
     "D pot parlar amb B si és dins del seu abast."
    ],
    "a": 1,
-   "e": "A l'exemple, B té cobertura directa amb A i amb C i pot parlar amb tots dos. C no arriba a A per cobertura, tot i compartir canal, i D no es pot comunicar amb ningú perquè va pel canal 1: en mode directe calen alhora mateix canal i abast.",
+   "e": "A l'exemple de l'apartat 5.3.7, en mode directe calen alhora el mateix canal i l'abast:\n• A: només parla amb B, perquè té cobertura directa amb ell.\n• B: parla amb A i amb C. ✔\n• C: no arriba a A per cobertura, tot i compartir canal, i no parla amb D perquè no porten el mateix canal.\n• D: no es pot comunicar amb ningú perquè va pel canal 1.",
    "p": "22"
   },
   {
@@ -1889,7 +1889,7 @@
     "La retroalimentació."
    ],
    "a": 3,
-   "e": "El manual enumera emissor, receptor, canal, codi, missatge i situació o context. La retroalimentació no hi figura com a element, tot i que el manual insisteix en la confirmació dels missatges com a bona pràctica.",
+   "e": "L'apartat 2.1 enumera sis elements bàsics de la comunicació:\n• Emissor: qui emet el missatge.\n• Receptor: qui el rep.\n• Canal: mitjà físic pel qual es transmet.\n• Codi: conjunt de signes i regles.\n• Missatge: contingut que es vol transmetre.\n• Situació o context: situació en què es desenvolupa l'acte comunicatiu.\nLa retroalimentació no hi figura com a element. ✔",
    "p": "6"
   },
   {
@@ -1905,7 +1905,7 @@
     "Amb tots els equips de la intervenció, encara que no en depenguin directament."
    ],
    "a": 0,
-   "e": "Els comandaments han de comunicar amb els equips o comandaments que tenen sota responsabilitat directa i amb el seu comandament immediatament superior. La comunicació amb altres equips pròxims és pròpia dels equips de treball, i la connexió amb la SCT la garanteix el pla de comunicacions.",
+   "e": "L'apartat 4.1.1 distingeix amb qui ha de comunicar cada nivell:\n• Comandaments: amb els equips o comandaments sota la seva responsabilitat directa i amb el seu comandament immediatament superior. ✔\n• Equips de treball: entre els seus membres, amb el seu cap d'equip i amb altres equips pròxims del mateix entorn.\n• Connexió amb la SCT: la garanteix el pla de comunicacions (apartat 4.1).\nParany: «altres equips pròxims» és dels equips, no dels comandaments.",
    "p": "13-14"
   },
   {
@@ -1921,7 +1921,7 @@
     "S'han d'activar en transceptors concrets i es poden combinar en un mateix terminal."
    ],
    "a": 1,
-   "e": "El manual indica que aquestes funcions s'activen en transceptors concrets i que només un terminal per zona les pot utilitzar alhora per evitar conflictes. A més, el pont ràdio no es pot combinar amb el mode repetidor, i s'activen amb autorització del comandament, no remotament per la sala.",
+   "e": "Segons l'apartat 5.4, pont ràdio i mode repetidor:\n• S'activen en transceptors concrets. ✔\n• Només un terminal per zona les pot utilitzar alhora, per evitar conflictes. ✔\n• No es poden combinar: el repetidor no es pot activar si hi ha un pont ràdio al mateix canal.\n• S'activen amb l'autorització del comandament o segons procediments establerts; no remotament per la sala.",
    "p": "23"
   },
   {
@@ -1937,7 +1937,7 @@
     "Únicament si es desplega al lloc un centre de comandament (CCB/CCA)."
    ],
    "a": 0,
-   "e": "El pla de comunicacions, responsabilitat del cap d'intervenció i proporcional a l'incident, ha de respectar l'estructura jeràrquica i preveure canals diferenciats si cal segmentar l'escenari per sectors geogràfics o funcionals. No depèn de la presència d'altres cossos ni d'un centre de comandament, i no és obligatori sempre.",
+   "e": "Segons l'apartat 4.1, el pla de comunicacions:\n• És responsabilitat del cap d'intervenció i forma part del PAI.\n• És proporcional a la gravetat i dimensions de l'incident; per tant, no sempre és igual.\n• Ha de respectar l'estructura jeràrquica del Cos.\n• Preveu canals diferenciats si cal segmentar l'escenari per sectors geogràfics o funcionals. ✔\nNo depèn de la presència d'altres cossos ni d'un centre de comandament.",
    "p": "13"
   },
   {
@@ -1954,7 +1954,7 @@
     "Emissor, receptor, canal, codi, soroll i situació o context."
    ],
    "a": 1,
-   "e": "Apartat 2.1 (Elements bàsics de la comunicació). El manual hi enumera sis elements:\n· Emissor: qui emet el missatge\n· Receptor: qui el rep\n· Canal: mitjà físic pel qual es transmet\n· Codi: conjunt de signes i regles\n· Missatge: contingut que es vol transmetre\n· Situació o context: situació en què es desenvolupa l'acte comunicatiu\nLa «retroalimentació» no és cap dels elements de la llista (ocupa el lloc de la situació o context); el «soroll» tampoc no hi figura (substitueix el missatge); i la llista de cinc elements s'ha deixat el codi.",
+   "e": "Apartat 2.1 (Elements bàsics de la comunicació). El manual hi enumera sis elements:\n• Emissor: qui emet el missatge\n• Receptor: qui el rep\n• Canal: mitjà físic pel qual es transmet\n• Codi: conjunt de signes i regles\n• Missatge: contingut que es vol transmetre\n• Situació o context: situació en què es desenvolupa l'acte comunicatiu\nLa «retroalimentació» no és cap dels elements de la llista (ocupa el lloc de la situació o context); el «soroll» tampoc no hi figura (substitueix el missatge); i la llista de cinc elements s'ha deixat el codi.",
    "p": "6"
   },
   {
@@ -1971,7 +1971,7 @@
     "És clara, precisa, breu, estructurada i repetida."
    ],
    "a": 1,
-   "e": "Apartat 2.4 (Com és una bona comunicació operativa?). Les cinc característiques són:\n· Clara: evita ambigüitats\n· Precisa: transmet exactament el que es vol dir, amb dades concretes\n· Breu: mínim de paraules per al màxim d'informació útil\n· Estructurada: segueix una pauta coneguda per emissor i receptor\n· Confirmada: el receptor entén i respon («Rebut», «Afirmatiu»...)\n«Disciplinada» prové dels principis de la introducció (brevetat, claredat i disciplina), però no és una de les cinc característiques; «repetida» no hi figura (la repetició de dades és una pauta per a entorns difícils, apartat 2.6.7); i la llista de quatre s'ha deixat «estructurada».",
+   "e": "Apartat 2.4 (Com és una bona comunicació operativa?). Les cinc característiques són:\n• Clara: evita ambigüitats\n• Precisa: transmet exactament el que es vol dir, amb dades concretes\n• Breu: mínim de paraules per al màxim d'informació útil\n• Estructurada: segueix una pauta coneguda per emissor i receptor\n• Confirmada: el receptor entén i respon («Rebut», «Afirmatiu»...)\n«Disciplinada» prové dels principis de la introducció (brevetat, claredat i disciplina), però no és una de les cinc característiques; «repetida» no hi figura (la repetició de dades és una pauta per a entorns difícils, apartat 2.6.7); i la llista de quatre s'ha deixat «estructurada».",
    "p": "7"
   },
   {
@@ -1988,7 +1988,7 @@
     "Canal de treball d'agrupació, canal de trànsit, canal en mode directe i grups especials (mitjans aeris o marítims)."
    ],
    "a": 0,
-   "e": "Apartat 4.2 (Organització de les comunicacions en intervencions habituals). Els subapartats són:\n· 4.2.1 Canal de treball d'agrupació (canal principal de la intervenció ordinària)\n· 4.2.2 Canal en mode directe\n· 4.2.3 Grups especials (mitjans aeris o marítims)\nEl canal del sector i el canal de trànsit pertanyen a l'organització en gran emergència (apartat 4.3), no a la de les intervencions habituals; per això són intrusos tant si substitueixen un element com si s'afegeixen a la llista.",
+   "e": "Apartat 4.2 (Organització de les comunicacions en intervencions habituals). Els subapartats són:\n• 4.2.1 Canal de treball d'agrupació (canal principal de la intervenció ordinària)\n• 4.2.2 Canal en mode directe\n• 4.2.3 Grups especials (mitjans aeris o marítims)\nEl canal del sector i el canal de trànsit pertanyen a l'organització en gran emergència (apartat 4.3), no a la de les intervencions habituals; per això són intrusos tant si substitueixen un element com si s'afegeixen a la llista.",
    "p": "14-15"
   },
   {
@@ -2005,7 +2005,7 @@
     "Canal de trànsit, canal del servei (general o de comandament), canal del sector i canal de grups especials."
    ],
    "a": 0,
-   "e": "Apartat 4.3 (Organització de les comunicacions en gran emergència). Els quatre canals són:\n· 4.3.1 Canal de trànsit: unitats que es desplacen cap al servei\n· 4.3.2 Canal del servei (general o de comandament): «columna vertebral» del comandament\n· 4.3.3 Canal del sector: coordinació interna de cada sector\n· 4.3.4 Canal directe: comunicació per proximitat\nEl canal de treball d'agrupació i els grups especials són propis de les intervencions habituals (apartat 4.2); i la llista de tres canals s'ha deixat el canal directe.",
+   "e": "Apartat 4.3 (Organització de les comunicacions en gran emergència). Els quatre canals són:\n• 4.3.1 Canal de trànsit: unitats que es desplacen cap al servei\n• 4.3.2 Canal del servei (general o de comandament): «columna vertebral» del comandament\n• 4.3.3 Canal del sector: coordinació interna de cada sector\n• 4.3.4 Canal directe: comunicació per proximitat\nEl canal de treball d'agrupació i els grups especials són propis de les intervencions habituals (apartat 4.2); i la llista de tres canals s'ha deixat el canal directe.",
    "p": "15-16"
   },
   {
@@ -2022,7 +2022,7 @@
     "No hi ha comunicació visual; la informació és confidencial i no la poden escoltar tercers; només un emissor pot parlar alhora; el canal és un recurs compartit."
    ],
    "a": 2,
-   "e": "Apartat 2.2 (Particularitats de la comunicació per ràdio). Les quatre particularitats són:\n· No hi ha comunicació visual (cal ser més explícits i precisos)\n· La informació pot ser escoltada per tercers (cal mantenir la professionalitat)\n· Només un emissor pot parlar alhora (s'han d'evitar interferències)\n· El canal és un recurs compartit (cal ser breu i rellevant)\nQue el missatge «sempre arriba a la sala de control» no és cap particularitat (en mode directe, per exemple, no hi arriba); dir que la informació és confidencial contradiu el manual, que avisa que la poden escoltar tercers; i la llista de tres s'ha deixat que la informació pot ser escoltada per tercers.",
+   "e": "Apartat 2.2 (Particularitats de la comunicació per ràdio). Les quatre particularitats són:\n• No hi ha comunicació visual (cal ser més explícits i precisos)\n• La informació pot ser escoltada per tercers (cal mantenir la professionalitat)\n• Només un emissor pot parlar alhora (s'han d'evitar interferències)\n• El canal és un recurs compartit (cal ser breu i rellevant)\nQue el missatge «sempre arriba a la sala de control» no és cap particularitat (en mode directe, per exemple, no hi arriba); dir que la informació és confidencial contradiu el manual, que avisa que la poden escoltar tercers; i la llista de tres s'ha deixat que la informació pot ser escoltada per tercers.",
    "p": "6"
   },
   {
@@ -2039,7 +2039,7 @@
     "Conèixer les funcionalitats del transceptor; evitar trucades individuals o telefòniques durant la maniobra; activar el mode repetidor en entrar en interiors; revisar l'estat de la bateria abans i durant la intervenció; mantenir el micròfon a la distància i posició correctes."
    ],
    "a": 2,
-   "e": "Apartat 5.5 (Recomanacions operatives). Les cinc recomanacions són:\n· Conèixer les funcionalitats del transceptor\n· Evitar trucades individuals o telefòniques durant la maniobra\n· Comprovar el mode i la cobertura abans d'iniciar una intervenció\n· Revisar l'estat de bateria abans i durant la intervenció\n· Mantenir el micròfon a la distància i posició correctes (2–3 cm)\nUtilitzar trucades individuals per a les ordres de maniobra és just el contrari del que es recomana (aïllen el terminal de les comunicacions de grup); activar el mode repetidor no és cap recomanació de l'apartat (és una funció avançada que s'activa amb autorització del comandament) i ocupa el lloc de la comprovació del mode i la cobertura; i la llista de quatre s'ha deixat la revisió de la bateria.",
+   "e": "Apartat 5.5 (Recomanacions operatives). Les cinc recomanacions són:\n• Conèixer les funcionalitats del transceptor\n• Evitar trucades individuals o telefòniques durant la maniobra\n• Comprovar el mode i la cobertura abans d'iniciar una intervenció\n• Revisar l'estat de bateria abans i durant la intervenció\n• Mantenir el micròfon a la distància i posició correctes (2–3 cm)\nUtilitzar trucades individuals per a les ordres de maniobra és just el contrari del que es recomana (aïllen el terminal de les comunicacions de grup); activar el mode repetidor no és cap recomanació de l'apartat (és una funció avançada que s'activa amb autorització del comandament) i ocupa el lloc de la comprovació del mode i la cobertura; i la llista de quatre s'ha deixat la revisió de la bateria.",
    "p": "24-25"
   }
  ]
