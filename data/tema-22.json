@@ -452,7 +452,8 @@
    ],
    "a": 2,
    "e": "L'ICS té cinc àrees; Bombers n'ha implementat quatre:\n• Comandament, Operacions, Planificació i Logística: implementades.\n• Finances i administració: NO implementada a Bombers. ✔",
-   "p": "9"
+   "p": "9",
+   "eimg": "img/t22-arees-ics-siscom.jpg"
   },
   {
    "id": "t22-g031",
@@ -858,8 +859,9 @@
     "6"
    ],
    "a": 1,
-   "e": "Les funcions primàries s'han organitzat en quatre àrees principals; a l'ICS n'hi ha una cinquena, de finances i administració, que no s'ha implementat a Bombers.",
-   "p": "9"
+   "e": "Segons l'apartat 5.1 del MAN.COMD.001, les funcions primàries del SISCOM s'organitzen en 4 àrees principals:\n• Comandament (el cap d'intervenció).\n• Operacions.\n• Planificació.\n• Logística.\nPlanificació i logística s'agrupen sota el «suport». L'ICS té una cinquena àrea, de finances i administració, que no s'ha implementat a Bombers. Per això la resposta és 4 i no 5.",
+   "p": "9",
+   "eimg": "img/t22-arees-ics-siscom.jpg"
   },
   {
    "id": "t22-g058",
@@ -874,7 +876,8 @@
    ],
    "a": 2,
    "e": "Funcions de cada àrea del SISCOM (apartat 5.1):\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general. ✔\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\n• Suport: anàlisi i suport tècnic o logístic; engloba planificació i logística i es desplega amb les especialitats i el suport logístic.",
-   "p": "10"
+   "p": "10",
+   "eimg": "img/t22-arees-ics-siscom.jpg"
   },
   {
    "id": "t22-g059",
@@ -1177,7 +1180,8 @@
    ],
    "a": 0,
    "e": "En l'apartat 6 el manual defineix les àrees funcionals com l'organització més alta de les funcions principals i n'enumera tres: operacions, planificació i logística.\n• Operacions, planificació i logística: és l'enumeració literal de l'apartat 6. ✔\n• Comandament i suport: són a l'organigrama del SISCOM, però no surten en aquesta enumeració.\n• Finances: és la cinquena àrea de l'ICS, no implementada a Bombers.",
-   "p": "11"
+   "p": "11",
+   "eimg": "img/t22-arees-ics-siscom.jpg"
   },
   {
    "id": "t22-d011",
@@ -1243,7 +1247,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.1, les funcions primàries s'organitzen en quatre àrees principals:\n• Comandament: estableix l'estratègia, els objectius tàctics i les prioritats; responsabilitat general.\n• Operacions: dirigeix les operacions sobre el terreny i executa el PAI.\n• Planificació: recopila i difon la informació, manté l'estat dels recursos i prepara i documenta el PAI i els mapes.\n• Logística: instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions.\nQuè falla als distractors:\n• Finances i administració: és la cinquena àrea de l'ICS i NO s'ha implementat a Bombers.\n• Seguretat: no és cap àrea funcional del manual.\n• El Suport surt a l'organigrama, però no és una cinquena àrea: engloba planificació i logística.",
-   "p": "9-10"
+   "p": "9-10",
+   "eimg": "img/t22-arees-ics-siscom.jpg"
   }
  ]
 }
