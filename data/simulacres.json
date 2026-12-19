@@ -5848,6 +5848,1177 @@
    ]
   },
   {
+   "nom": "Racord UAB",
+   "font": "Ràcord Girona · Simulacre 81/26 (19/12/2026) · plantilla oficial",
+   "preguntes": [
+    {
+     "id": "rcd1-001",
+     "n": 1,
+     "tema": 31,
+     "q": "Durant una recerca nocturna, ja s'han recorregut ràpidament les pistes i els camins principals sense localitzar la persona. La informació disponible fa pensar que podria estar immòbil a prop d'algun d'aquests recorreguts. Es decideix revisar minuciosament els marges, els vorals i les zones poc visibles. Quina modalitat de recerca s'està aplicant?",
+     "o": [
+      "Recerca extensiva.",
+      "Recerca per contenció.",
+      "Recerca intensiva per sectors.",
+      "Recerca intensiva per línies naturals."
+     ],
+     "a": 3,
+     "e": "Quan la recerca extensiva ja ha batut ràpidament pistes i camins sense èxit i es creu que la persona està immòbil prop d'aquests recorreguts, es fa la recerca intensiva per línies naturals: es revisen minuciosament els vorals, marges i zones poc visibles dels recorreguts transitables.\n✗ «Recerca extensiva»: la recerca extensiva és la primera batuda, ràpida i àmplia, de pistes i camins; és just la fase que ja s'ha fet.\n✗ «Recerca per contenció»: la recerca per contenció serveix per tancar el pas i evitar que la persona surti de la zona, no per revisar marges.\n✗ «Recerca intensiva per sectors»: la intensiva per sectors divideix el terreny en àrees que es baten senceres; no segueix els camins ja recorreguts.",
+     "p": "20"
+    },
+    {
+     "id": "rcd1-002",
+     "n": 2,
+     "tema": 1,
+     "q": "Segons el títol II de l'Estatut d'autonomia de Catalunya, quina és la institució que representa el poble de Catalunya?",
+     "o": [
+      "Les Corts Generals.",
+      "El Parlament.",
+      "La Generalitat.",
+      "La Presidència de la Generalitat."
+     ],
+     "a": 1,
+     "e": "Segons el títol II de l'Estatut, el Parlament representa el poble de Catalunya, exerceix la potestat legislativa, aprova els pressupostos i controla el Govern.\n✗ «Les Corts Generals»: les Corts Generals són el parlament de l'Estat i representen el poble espanyol, no són una institució de la Generalitat.\n✗ «La Generalitat»: la Generalitat és el sistema institucional sencer (Parlament, Presidència, Govern i altres institucions), no un òrgan concret de representació.\n✗ «La Presidència de la Generalitat»: la Presidència té la més alta representació de la Generalitat i l'ordinària de l'Estat a Catalunya, però no representa el poble.",
+     "p": "18"
+    },
+    {
+     "id": "rcd1-003",
+     "n": 3,
+     "tema": 23,
+     "q": "Quina de les parelles següents conté, en aquest ordre, una mesura de protecció activa i una de protecció passiva?",
+     "o": [
+      "Un ruixador automàtic i una paret de compartimentació resistent al foc.",
+      "Una paret de compartimentació resistent al foc i un detector automàtic.",
+      "Un detector automàtic i un polsador manual d'alarma.",
+      "Un polsador manual d'alarma i un extintor portàtil."
+     ],
+     "a": 0,
+     "e": "La protecció activa necessita actuar (detectar, avisar o extingir) i la passiva actua per la seva sola presència. El ruixador automàtic és activa i la paret de compartimentació resistent al foc és passiva, en aquest ordre.\n✗ «Una paret de compartimentació resistent al foc i un detector automàtic»: l'ordre està invertit: la paret de compartimentació és passiva i el detector automàtic és actiu.\n✗ «Un detector automàtic i un polsador manual d'alarma»: el detector automàtic i el polsador manual d'alarma són tots dos protecció activa.\n✗ «Un polsador manual d'alarma i un extintor portàtil»: el polsador manual i l'extintor portàtil són tots dos protecció activa.",
+     "p": "4"
+    },
+    {
+     "id": "rcd1-004",
+     "n": 4,
+     "tema": 11,
+     "q": "En els sistemes trifàsics de 4 conductors a Europa, quin valor té la tensió mesurada entre dues fases (tensió de línia)?",
+     "o": [
+      "230 V.",
+      "110 V.",
+      "400 V.",
+      "50 V en ambients secs."
+     ],
+     "a": 2,
+     "e": "En els sistemes trifàsics europeus de 4 conductors (3 fases + neutre), la tensió entre dues fases (tensió de línia) és de 400 V; la tensió entre fase i neutre és de 230 V.\n✗ «230 V»: 230 V és la tensió entre una fase i el neutre (tensió simple), no entre dues fases.\n✗ «110 V»: 110 V és la tensió de xarxa d'altres països (p. ex., Amèrica), no la tensió de línia europea.\n✗ «50 V en ambients secs»: 50 V en ambients secs és un llindar de tensió de seguretat per al cos humà, no una tensió de xarxa.",
+     "p": "18"
+    },
+    {
+     "id": "rcd1-005",
+     "n": 5,
+     "tema": 9,
+     "q": "Segons el Manual operatiu bàsic de física (MAN.GRAL.003, V1, 2026), quin és l'avantatge mecànic (AM) teòric d'una politja mòbil?",
+     "o": [
+      "AM = 1.",
+      "AM = 2.",
+      "AM = 0,5 i 2.",
+      "AM = 0,5."
+     ],
+     "a": 2,
+     "e": "El manual diu que la politja mòbil «ens duplica la força (AM=2)», però afegeix que també es pot fer servir per duplicar el recorregut de sortida a canvi de fer el doble de força (AM=0,5), com als ascensors hidràulics o l'extensió de l'autoescala. Com que la pregunta cita expressament el manual, la plantilla dona per bona l'opció que recull tots dos valors.\n✗ «AM = 1»: AM=1 correspon a la politja fixa, que només canvia la direcció de la força.\n✗ «AM = 2»: Incorrecta segons la plantilla: és l'ús habitual de la politja mòbil, però el manual també recull l'ús amb AM=0,5.\n✗ «AM = 0,5»: AM=0,5 només és l'ús «invers» per guanyar recorregut; no és l'únic valor que dona el manual.\n⚠ La C és la més completa: el manual dona AM = 2 (duplica la força) i AM = 0,5 (duplica el recorregut) en el mateix apartat. La B és certa però incompleta.",
+     "p": "34"
+    },
+    {
+     "id": "rcd1-006",
+     "n": 6,
+     "tema": 11,
+     "q": "Quin nom rep l'efecte pel qual l'energia elèctrica es transforma en calor quan el corrent circula per un conductor amb resistència?",
+     "o": [
+      "Efecte estroboscòpic.",
+      "Efecte Newton.",
+      "Efecte Joule.",
+      "Efecte Ohm."
+     ],
+     "a": 2,
+     "e": "L'efecte Joule és la transformació d'energia elèctrica en calor quan el corrent circula per un conductor amb resistència; la potència dissipada és P = I²·R.\n✗ «Efecte estroboscòpic»: l'efecte estroboscòpic és un efecte òptic (aparent immobilitat de peces que giren amb llum intermitent), no tèrmic.\n✗ «Efecte Newton»: no existeix cap «efecte Newton» relacionat amb el pas de corrent; Newton es refereix a les lleis de la mecànica.\n✗ «Efecte Ohm»: la llei d'Ohm relaciona tensió, intensitat i resistència (V = I·R), però no és el nom de l'efecte calorífic.",
+     "p": "10"
+    },
+    {
+     "id": "rcd1-007",
+     "n": 7,
+     "tema": 33,
+     "q": "Una dotació identifica un ascensor hidràulic amb persones atrapades entre plantes. Un cop fetes les comprovacions i el tall elèctric previstos, es valora com desplaçar la cabina. Quina afirmació és CORRECTA?",
+     "o": [
+      "La vàlvula de descàrrega permet elevar o abaixar la cabina segons el sentit en què s'accioni.",
+      "El desplaçament manual es fa desbloquejant el fre i girant el volant de la politja d'adherència.",
+      "L'ascens es pot aconseguir obrint la descàrrega i aprofitant el moviment del contrapès.",
+      "La vàlvula de descàrrega manual permet el descens controlat; l'elevació requereix el funcionament actiu de la bomba."
+     ],
+     "a": 3,
+     "e": "En l'ascensor hidràulic, la maniobra de rescat és obrir la vàlvula de descàrrega manual perquè la cabina baixi lentament i controlada fins a la planta inferior. Per pujar cal que la bomba impulsi oli cap al cilindre (correccions T33), de manera que la descàrrega només serveix per baixar.\n✗ «La vàlvula de descàrrega permet elevar o abaixar la cabina segons el sentit en què s'accioni»: la vàlvula de descàrrega només deixa sortir oli del cilindre; només fa baixar la cabina, no la pot elevar.\n✗ «El desplaçament manual es fa desbloquejant el fre i girant el volant de la politja d'adherència»: desbloquejar el fre i girar el volant de la politja és la maniobra dels ascensors d'adherència (elèctrics), no dels hidràulics.\n✗ «L'ascens es pot aconseguir obrint la descàrrega i aprofitant el moviment del contrapès»: obrir la descàrrega fa baixar la cabina; a més, l'elevació d'un hidràulic depèn de la bomba, no del contrapès.",
+     "p": "19"
+    },
+    {
+     "id": "rcd1-008",
+     "n": 8,
+     "tema": 17,
+     "q": "A què ens referim quan per emissora s'escolta el codi Z55?",
+     "o": [
+      "Bomber èxitus.",
+      "Civil ferit greu.",
+      "Bomber ferit greu.",
+      "Civil èxitus."
+     ],
+     "a": 2,
+     "e": "A l'annex de codis del manual de comunicacions, ZULU 55 «identifica bomber ferit greu».\n✗ «Bomber èxitus»: el manual no té cap codi específic de bomber èxitus entre els ZULU; ZULU 6 és persona èxitus.\n✗ «Civil ferit greu»: el ferit greu (civil) és ZULU 5.\n✗ «Civil èxitus»: la persona èxitus és ZULU 6.",
+     "p": "29"
+    },
+    {
+     "id": "rcd1-009",
+     "n": 9,
+     "tema": 8,
+     "q": "Indica quina afirmació és FALSA respecte al diòxid de carboni:",
+     "o": [
+      "És incolor.",
+      "És més dens que l'aire.",
+      "És inodor.",
+      "S'emmagatzema a baixa pressió."
+     ],
+     "a": 3,
+     "e": "El manual descriu el CO₂ com un gas incolor, inodor i més dens que l'aire, que s'emmagatzema liquat a ALTA pressió. Per tant, l'afirmació falsa és que s'emmagatzema a baixa pressió.\n✗ «És incolor»: Certa (no és la resposta): el CO₂ és incolor.\n✗ «És més dens que l'aire»: Certa (no és la resposta): el CO₂ és més dens que l'aire i tendeix a acumular-se a les parts baixes.\n✗ «És inodor»: Certa (no és la resposta): el CO₂ és inodor.",
+     "p": "34"
+    },
+    {
+     "id": "rcd1-010",
+     "n": 10,
+     "tema": 14,
+     "q": "En un mapa topogràfic, quin element geogràfic es caracteritza per corbes de nivell tancades i concèntriques que, cap al centre, es fan més petites i estan més juntes?",
+     "o": [
+      "Congost.",
+      "Vall.",
+      "Cim.",
+      "Cinglera."
+     ],
+     "a": 2,
+     "e": "Les corbes de nivell tancades sobre si mateixes que es fan més petites cap al centre representen un turó o cim; si estan juntes, el pendent és fort.\n✗ «Congost»: un congost és un pas estret entre muntanyes; es veu com a corbes molt juntes a banda i banda d'un curs, no tancades i concèntriques.\n✗ «Vall»: les valls es dibuixen amb corbes en forma de V o U que apunten cap amunt, no tancades.\n✗ «Cinglera»: una cinglera (penya-segat) es veu com a corbes que gairebé es toquen o conflueixen, no com a corbes tancades.",
+     "p": "13"
+    },
+    {
+     "id": "rcd1-011",
+     "n": 11,
+     "tema": 24,
+     "q": "En arribar a un incendi d'habitatge, observem que el fum surt per una finestra a gran velocitat i amb moviment turbulent. Amb quines condicions a l'interior és compatible aquest patró de sortida?",
+     "o": [
+      "Pressió baixa i temperatura baixa.",
+      "Pressió elevada i temperatura baixa.",
+      "Pressió elevada i temperatura elevada.",
+      "Pressió baixa i temperatura elevada."
+     ],
+     "a": 2,
+     "e": "Apartat 3.3.3 de lectura del fum: una sortida de fum a gran velocitat i turbulenta indica pressió interior alta i temperatura elevada, i pot anunciar un flashover o un backdraft. Una sortida lenta i laminar indica baixa pressió i incendi incipient.\n✗ «Pressió baixa i temperatura baixa»: pressió i temperatura baixes donen un fum lent i suau, propi d'un incendi en fase inicial.\n✗ «Pressió elevada i temperatura baixa»: la turbulència i la velocitat van lligades a l'alta temperatura; un fum fred no surt amb aquesta força.\n✗ «Pressió baixa i temperatura elevada»: amb pressió baixa el fum no surt a gran velocitat, encara que la temperatura sigui alta.",
+     "p": "13"
+    },
+    {
+     "id": "rcd1-012",
+     "n": 12,
+     "tema": 13,
+     "q": "Com a bomber/a de Valls em dirigeixo a un servei en ajut al Parc de Bombers de Tarragona en un accident d'un camió cisterna que circulava per l'AP-7 i transportava una matèria corrosiva. En arribar, observo com els companys estan realitzant un transvasament del líquid de la cisterna amb material propi del furgó de risc químic. Observo que la bomba utilitzada està alimentada per un compressor d'aire. Quina bomba estan utilitzant?",
+     "o": [
+      "Bomba de paletes.",
+      "Bomba centrífuga.",
+      "Bomba peristàltica.",
+      "Bomba de membrana."
+     ],
+     "a": 3,
+     "e": "El manual diu que al furgó de risc químic hi ha dues bombes de membrana, que poden treballar amb fluids agressius químicament i fins i tot en sec. La plantilla associa la bomba accionada per aire comprimit d'un compressor a la bomba de membrana (bomba de membrana pneumàtica).\n✗ «Bomba de paletes»: les bombes de paletes no són les que el manual situa al furgó de risc químic per a transvasaments.\n✗ «Bomba centrífuga»: la bomba centrífuga és la bomba típica de les autobombes per a aigua, no la de transvasament de químics.\n✗ «Bomba peristàltica»: Incorrecta segons la plantilla: la peristàltica (rodets que premen una mànega) també és al furgó i és apta per a corrosius, però el manual no la descriu accionada per aire comprimit.\n⚠ Discutible: el temari no diu enlloc que la bomba de membrana funcioni amb compressor d'aire, i la peristàltica també figura al furgó de risc químic com a apta per a líquids corrosius.",
+     "p": "32"
+    },
+    {
+     "id": "rcd1-013",
+     "n": 13,
+     "tema": 19,
+     "q": "En un servei d'emergència relacionat amb una possible conducta d'autòlisi, quina actuació recomana el Manual operatiu de conducció i mecànica durant la fase final del desplaçament?",
+     "o": [
+      "Mantenir la senyalització acústica i lluminosa fins a l'arribada al lloc del servei.",
+      "Desactivar la senyalització acústica, però mantenir obligatòriament la lluminosa.",
+      "Desactivar la senyalització acústica i lluminosa, sempre que no es comprometi la seguretat viària.",
+      "Desactivar la senyalització lluminosa i mantenir únicament l'acústica."
+     ],
+     "a": 2,
+     "e": "El manual recomana que, en serveis amb indicis d'autòlisi, a la fase final del desplaçament es desactivin la senyalització acústica i la lluminosa, sempre que no es comprometi la seguretat viària, per no alterar la persona.\n✗ «Mantenir la senyalització acústica i lluminosa fins a l'arribada al lloc del servei»: mantenir sirenes i llums fins al lloc pot alterar la persona i precipitar la conducta; el manual recomana desactivar-les.\n✗ «Desactivar la senyalització acústica, però mantenir obligatòriament la lluminosa»: el manual recomana desactivar també la senyalització lluminosa, no mantenir-la obligatòriament.\n✗ «Desactivar la senyalització lluminosa i mantenir únicament l'acústica»: mantenir només l'acústica és el contrari del que es busca; la sirena és precisament el senyal més invasiu.",
+     "p": "8"
+    },
+    {
+     "id": "rcd1-014",
+     "n": 14,
+     "tema": 15,
+     "q": "Segons el manual operatiu bàsic de construcció, quines són les parts principals d'un edifici?",
+     "o": [
+      "Estructura, tancaments i divisions internes.",
+      "Fonaments, pilars i forjats.",
+      "Façanes, cobertes i divisions internes.",
+      "Estructura, fonaments i tancaments."
+     ],
+     "a": 0,
+     "e": "Apartat 5.2 del manual de construcció: les parts principals d'un edifici s'agrupen en estructura, tancaments i divisions internes.\n✗ «Fonaments, pilars i forjats»: fonaments, pilars i forjats són tots elements de l'estructura, no les parts principals de l'edifici.\n✗ «Façanes, cobertes i divisions internes»: façanes i cobertes són tipus de tancaments; hi falta l'estructura.\n✗ «Estructura, fonaments i tancaments»: els fonaments formen part de l'estructura i hi falten les divisions internes.",
+     "p": "25"
+    },
+    {
+     "id": "rcd1-015",
+     "n": 15,
+     "tema": 29,
+     "q": "El 25 d'octubre un autocar va caure per un desnivell de la BV-5114 al Parc Natural del Montseny, deixant 87 persones ferides. Un cop identificada la situació com a IMV, es constitueix la cèl·lula d'avaluació. Pel que fa a la cèl·lula d'avaluació, quina afirmació NO és CERTA?",
+     "o": [
+      "La cèl·lula actua només en la fase inicial. Posteriorment, els seus membres són rellevats pels seus comandaments naturals al CCA (Centre de Comandament Avançat).",
+      "Està formada per quatre representants: 1 de Mossos o Policia Local, 1 de Bombers, 1 de SEM, 1 de Protecció Civil.",
+      "Té la funció de definir el Pla d'acció i les prioritats de l'actuació.",
+      "Té la funció d'establir criteris de seguretat per als equips intervinents."
+     ],
+     "a": 1,
+     "e": "La cèl·lula d'avaluació està formada per TRES figures: un representant del SEM, un de Bombers i un de Mossos d'Esquadra (o policia local si és el cos disponible). No hi ha representant de Protecció Civil, per això l'opció b és la NO certa.\n✗ «La cèl·lula actua només en la fase inicial. Posteriorment, els seus membres són rellevats pels seus comandaments naturals al CCA (Centre de Comandament Avançat)»: Certa (no és la resposta): la cèl·lula actua en la fase inicial i després els seus membres són rellevats pels comandaments naturals al CCA, que n'és la continuació natural.\n✗ «Té la funció de definir el Pla d'acció i les prioritats de l'actuació»: Certa (no és la resposta): definir el Pla d'acció i les prioritats és una funció de la cèl·lula.\n✗ «Té la funció d'establir criteris de seguretat per als equips intervinents»: Certa (no és la resposta): establir criteris de seguretat per als intervinents és una funció de la cèl·lula.",
+     "p": "16"
+    },
+    {
+     "id": "rcd1-016",
+     "n": 16,
+     "tema": 15,
+     "q": "Segons la classificació del CTE, quina sèrie conté una acció permanent, una de variable i una d'accidental, en aquest ordre?",
+     "o": [
+      "Accions del terreny, sobrecàrrega d'ús i sisme.",
+      "Vent, pes propi i explosió.",
+      "Pes propi, reostàtica i vent.",
+      "Pes propi, incendi i neu."
+     ],
+     "a": 0,
+     "e": "El manual classifica les accions en permanents (pes propi), variables (ocupació de persones, mobiliari, vent, neu) i accidentals (explosions, impactes, sismes). Al CTE, les accions del terreny també són permanents; per tant, a dona permanent-variable-accidental.\n✗ «Vent, pes propi i explosió»: el vent és variable, el pes propi permanent i l'explosió accidental: l'ordre és variable-permanent-accidental.\n✗ «Pes propi, reostàtica i vent»: «reostàtica» no és cap acció i el vent és variable, no accidental.\n✗ «Pes propi, incendi i neu»: l'incendi és accidental i la neu variable: l'ordre és permanent-accidental-variable.\n⚠ Discutible: el manual només posa el pes propi com a acció permanent i no esmenta les accions del terreny, que surten del CTE i no del temari.",
+     "p": "6"
+    },
+    {
+     "id": "rcd1-017",
+     "n": 17,
+     "tema": 16,
+     "q": "A l'espasa d'una motoserra trobem escrit 325\". Quina informació ens està donant?",
+     "o": [
+      "Pas de cadena.",
+      "Longitud d'espasa.",
+      "Galga.",
+      "Nombre de baules motrius."
+     ],
+     "a": 0,
+     "e": "A l'espasa hi ha marcades les dades de la cadena compatible: pas de cadena, galga (amplada de la baula motriu) i longitud/nombre de baules. El valor .325\" és un pas de cadena típic, expressat en polzades.\n✗ «Longitud d'espasa»: la longitud de l'espasa s'expressa en polzades enteres (p. ex., 16\") o en cm, no amb un valor com .325\".\n✗ «Galga»: la galga (amplada de la baula motriu) té valors com .050\" o .058\".\n✗ «Nombre de baules motrius»: el nombre de baules motrius és un nombre enter (p. ex., 66), sense unitats en polzades.",
+     "p": "14"
+    },
+    {
+     "id": "rcd1-018",
+     "n": 18,
+     "tema": 18,
+     "q": "En el codi numèric de 5 dígits dels vehicles de la DGPEIS, què indiquen el segon i el tercer dígit?",
+     "o": [
+      "La subdirecció o regió d'adscripció.",
+      "El parc, seu o grup operatiu al qual pertany el vehicle.",
+      "La tipologia del vehicle.",
+      "El nivell d'autonomia operativa del vehicle."
+     ],
+     "a": 1,
+     "e": "El codi de 5 dígits dels vehicles es llegeix així: 1r dígit, Subdirecció o Regió; 2n i 3r, parc, seu o grup operatiu; 4t i 5è, tipologia del vehicle.\n✗ «La subdirecció o regió d'adscripció»: la subdirecció o regió l'indica el primer dígit.\n✗ «La tipologia del vehicle»: la tipologia del vehicle l'indiquen els dos darrers dígits.\n✗ «El nivell d'autonomia operativa del vehicle»: el codi no conté cap dígit que indiqui el nivell d'autonomia operativa.",
+     "p": "5"
+    },
+    {
+     "id": "rcd1-019",
+     "n": 19,
+     "tema": 22,
+     "q": "En una intervenció amb una evolució molt ràpida, elevada intensitat i una càrrega de treball important, com s'ha d'adaptar el tram de control del comandament?",
+     "o": [
+      "S'ha d'ampliar per permetre que el comandament tingui control directe de més unitats.",
+      "S'ha de mantenir constant, independentment de l'evolució de l'incident.",
+      "S'ha de reduir al mínim per facilitar la supervisió i el control de les unitats subordinades.",
+      "S'ha d'eliminar la delegació de funcions per evitar la fragmentació del comandament."
+     ],
+     "a": 2,
+     "e": "Quan un incident evoluciona ràpidament, amb intensitat i càrrega de treball elevades, el tram de control s'ha de reduir al mínim; en situacions estables es pot ampliar. Normalment és de 3 a 5 línies directes, i per mantenir-lo cal delegar funcions.\n✗ «S'ha d'ampliar per permetre que el comandament tingui control directe de més unitats»: ampliar el tram de control és possible en situacions estables, no en les ràpides i complexes.\n✗ «S'ha de mantenir constant, independentment de l'evolució de l'incident»: el tram de control s'adapta a l'evolució de l'incident, no és fix.\n✗ «S'ha d'eliminar la delegació de funcions per evitar la fragmentació del comandament»: el manual demana delegar funcions per mantenir el tram de control; eliminar la delegació el desbordaria.",
+     "p": "10"
+    },
+    {
+     "id": "rcd1-020",
+     "n": 20,
+     "tema": 18,
+     "q": "Quina és la capacitat d'aigua habitual d'una bomba nodrissa pesada (BNP) segons el manual?",
+     "o": [
+      "Entre 1.000 i 1.650 litres.",
+      "Entre 3.000 i 4.000 litres.",
+      "Entre 7.000 i 10.000 litres.",
+      "Entre 500 i 1.500 litres."
+     ],
+     "a": 2,
+     "e": "El manual indica que la BNP (bomba nodrissa pesada) té una capacitat d'aigua d'entre 7.000 i 10.000 litres (la taula resum en dona 10.000 l).\n✗ «Entre 1.000 i 1.650 litres»: 1.000-1.650 l és la capacitat de la bomba urbana lleugera (BUL).\n✗ «Entre 3.000 i 4.000 litres»: 3.000-4.000 l és la capacitat de la BUP i de la BRP.\n✗ «Entre 500 i 1.500 litres»: 500-1.500 l no correspon a cap autobomba del manual; és molt per sota de la capacitat d'una nodrissa pesada.",
+     "p": "12"
+    },
+    {
+     "id": "rcd1-021",
+     "n": 21,
+     "tema": 20,
+     "q": "L'equip de respiració autònoma (ERA) incorpora un dispositiu de control electrònic (DCE) a l'espatllera. Aquest dispositiu té un manòmetre i realitza una sèrie d'avisos i alarmes en funció de la pressió de l'ampolla d'aire i del moviment del bomber. Quins són aquests avisos i alarmes?",
+     "o": [
+      "Avisos de pressió (170, 110, 60 bars) i alarma d'immobilitat.",
+      "Avisos de pressió (170, 110 bars) i alarmes de baixa pressió (60 bars) i d'immobilitat o d'home mort.",
+      "Avisos de pressió (200, 100 bars) i alarmes de baixa pressió (50 bars) i d'immobilitat o d'home mort.",
+      "Avisos de pressió (200, 100, 50 bars) i alarma d'immobilitat."
+     ],
+     "a": 1,
+     "e": "El DCE fa avisos de pressió a 170 bar (meitat del temps de treball) i a 110 bar (iniciar la sortida de la zona calenta), l'alarma de baixa pressió a 60 bar (so continu fins a 0 bar) i l'alarma d'immobilitat o «home mort».\n✗ «Avisos de pressió (170, 110, 60 bars) i alarma d'immobilitat»: els 60 bar no són un avís sinó l'alarma de baixa pressió (so continu).\n✗ «Avisos de pressió (200, 100 bars) i alarmes de baixa pressió (50 bars) i d'immobilitat o d'home mort»: els valors de 200, 100 i 50 bar no són els del DCE.\n✗ «Avisos de pressió (200, 100, 50 bars) i alarma d'immobilitat»: els valors són equivocats i els 50 bar no són cap avís del dispositiu.",
+     "p": "20"
+    },
+    {
+     "id": "rcd1-022",
+     "n": 22,
+     "tema": 12,
+     "q": "Les instal·lacions aïllades són sistemes elèctrics que funcionen de manera autònoma i no estan connectats a la xarxa elèctrica principal. Com es poden classificar segons la seva font de generació?",
+     "o": [
+      "Instal·lacions fotovoltaiques amb acumulació i instal·lacions amb generadors sense acumuladors.",
+      "Instal·lacions fotovoltaiques sense acumulació i instal·lacions amb generadors sense acumuladors.",
+      "Instal·lacions fotovoltaiques sense acumulació i instal·lacions amb generadors amb acumuladors.",
+      "Instal·lacions d'autoconsum amb acumulació i instal·lacions amb generadors sense acumuladors."
+     ],
+     "a": 0,
+     "e": "Apartat 2.1.2: les instal·lacions aïllades es classifiquen en instal·lacions fotovoltaiques AMB acumulació (panells i bateries) i instal·lacions amb generadors SENSE acumulació (grups electrògens).\n✗ «Instal·lacions fotovoltaiques sense acumulació i instal·lacions amb generadors sense acumuladors»: les fotovoltaiques aïllades necessiten acumulació (bateries) per donar servei quan no hi ha sol.\n✗ «Instal·lacions fotovoltaiques sense acumulació i instal·lacions amb generadors amb acumuladors»: estan intercanviades: és la fotovoltaica la que porta acumulació i el generador el que no en porta.\n✗ «Instal·lacions d'autoconsum amb acumulació i instal·lacions amb generadors sense acumuladors»: les instal·lacions d'autoconsum estan connectades a la xarxa, per tant no són aïllades.",
+     "p": "7"
+    },
+    {
+     "id": "rcd1-023",
+     "n": 23,
+     "tema": 28,
+     "q": "Ens activen per la caiguda d'un escalador inconscient; el seu company ha iniciat maniobres de RCP. Control ens comunica que el SEM pot tardar més de 30 minuts a arribar per dificultat en l'accés. Quan arribem, fa 15 minuts que el company fa la RCP. Quan aturarem les maniobres de RCP?",
+     "o": [
+      "Després que el DEA realitzi més de 3 cicles sense cap descàrrega.",
+      "Després de 45 minuts sense mostrar cap signe de vida.",
+      "Quan els equips sanitaris ens indiquin que podem aturar les maniobres.",
+      "Fins que el pacient sigui traslladat i atès a l'hospital."
+     ],
+     "a": 2,
+     "e": "La RCP es manté fins que la persona mostri signes de vida i respiri amb normalitat, els equips sanitaris indiquin que es pot aturar, l'entorn esdevingui insegur o el rescatador quedi esgotat. De les opcions, l'única que el manual recull és la indicació dels sanitaris.\n✗ «Després que el DEA realitzi més de 3 cicles sense cap descàrrega»: el manual no fixa cap nombre de cicles del DEA sense descàrrega per aturar la RCP; un ritme no desfibril·lable no vol dir aturar.\n✗ «Després de 45 minuts sense mostrar cap signe de vida»: el manual no estableix cap límit de temps (45 minuts) per aturar les maniobres.\n✗ «Fins que el pacient sigui traslladat i atès a l'hospital»: no cal continuar fins a l'hospital; quan arriba el SEM, són els sanitaris qui decideixen.",
+     "p": "25"
+    },
+    {
+     "id": "rcd1-024",
+     "n": 24,
+     "tema": 32,
+     "q": "Durant la fase de valoració d'un accident de mobilitat viària, el reconeixement de l'entorn permet recollir informació clau sobre l'escenari i les víctimes. Quina de les següents valoracions NO forma part pròpiament del reconeixement de l'entorn segons el manual?",
+     "o": [
+      "La identificació del tipus d'impacte que ha patit el vehicle.",
+      "La determinació del tipus d'alliberament necessari per a les víctimes.",
+      "La denominació operativa dels vehicles implicats en funció de si hi ha o no víctimes a l'interior.",
+      "La senyalització de la zona de treball per prevenir el risc de sobreaccident a la via."
+     ],
+     "a": 3,
+     "e": "La senyalització de la zona per prevenir el sobreaccident forma part de l'apartat 3.1, Anticipació i avaluació de riscos, no del 3.2, Reconeixement de l'entorn. El 3.2 inclou el tipus d'impacte, la denominació dels vehicles i el tipus d'alliberament.\n✗ «La identificació del tipus d'impacte que ha patit el vehicle»: Sí que hi forma part (no és la resposta): el tipus d'impacte és l'apartat 3.2.1 del reconeixement de l'entorn.\n✗ «La determinació del tipus d'alliberament necessari per a les víctimes»: Sí que hi forma part (no és la resposta): el tipus d'alliberament és l'apartat 3.2.5.\n✗ «La denominació operativa dels vehicles implicats en funció de si hi ha o no víctimes a l'interior»: Sí que hi forma part (no és la resposta): la denominació operativa dels vehicles (A/B, amb víctimes o sense) és l'apartat 3.2.3.",
+     "p": "22"
+    },
+    {
+     "id": "rcd1-025",
+     "n": 25,
+     "tema": 26,
+     "q": "El manual d'intervenció bàsica en incendis varis ens diu que en un incendi de contenidor:",
+     "o": [
+      "Farem un AGO de com a mínim 25 metres.",
+      "Farem un AGO de com a mínim 50 metres.",
+      "Amb una zona d'autoprotecció serà suficient en la majoria de casos.",
+      "Cap és correcta."
+     ],
+     "a": 2,
+     "e": "Apartat 3.5: en l'incendi de contenidor, en molts casos n'hi haurà prou amb un perímetre bàsic d'autoprotecció; només amb més intensitat o diversos contenidors caldrà una AGO completa.\n✗ «Farem un AGO de com a mínim 25 metres»: el manual no fixa cap AGO mínima de 25 m per als contenidors.\n✗ «Farem un AGO de com a mínim 50 metres»: el manual tampoc no fixa cap AGO mínima de 50 m; normalment n'hi ha prou amb autoprotecció.\n✗ «Cap és correcta»: l'opció c sí que és correcta, per tant «cap és correcta» és falsa.",
+     "p": "20"
+    },
+    {
+     "id": "rcd1-026",
+     "n": 26,
+     "tema": 3,
+     "q": "Durant la revisió del material del vehicle, un bomber detecta que un dispositiu de seguretat d'una eina està deteriorat. Segons les obligacions dels treballadors en matèria preventiva, quina actuació és CORRECTA?",
+     "o": [
+      "Continuar utilitzant l'eina fins a la revisió periòdica següent.",
+      "Anul·lar el dispositiu si impedeix el funcionament de l'eina.",
+      "Informar immediatament el superior jeràrquic directe i els responsables de les activitats preventives.",
+      "Comunicar-ho únicament si el defecte arriba a provocar un accident."
+     ],
+     "a": 2,
+     "e": "Entre les obligacions dels treballadors (art. 29 LPRL) hi ha no anul·lar els dispositius de seguretat i informar immediatament el superior jeràrquic directe i els treballadors designats per a la prevenció de qualsevol situació que comporti un risc.\n✗ «Continuar utilitzant l'eina fins a la revisió periòdica següent»: fer servir una eina amb el dispositiu de seguretat deteriorat és un risc; s'ha d'informar de seguida, no esperar la revisió.\n✗ «Anul·lar el dispositiu si impedeix el funcionament de l'eina»: no posar fora de funcionament ni anul·lar els dispositius de seguretat és precisament una obligació del treballador.\n✗ «Comunicar-ho únicament si el defecte arriba a provocar un accident»: el deure d'informar és immediat i preventiu, no només després d'un accident.",
+     "p": "10"
+    },
+    {
+     "id": "rcd1-027",
+     "n": 27,
+     "tema": 24,
+     "q": "D'acord amb el MAN.INES.000, en quin ordre de prioritat s'ha de considerar la recerca de víctimes, de primera a quarta prioritat, segons la probabilitat de supervivència?",
+     "o": [
+      "Baixa, mínima, mitjana i alta.",
+      "Baixa, mitjana, mínima i alta.",
+      "Mitjana, baixa, mínima i alta.",
+      "Mitjana, baixa, alta i mínima."
+     ],
+     "a": 1,
+     "e": "Segons el manual, l'ordre de recerca és: 1) espais de baixa probabilitat, 2) de mitja probabilitat, 3) de mínima probabilitat (no compatibles amb la vida) i 4) d'alta probabilitat de supervivència. La taula de categories té una correcció a la guia, però aquest ordre no canvia.\n✗ «Baixa, mínima, mitjana i alta»: després de la baixa ve la mitja, no la mínima.\n✗ «Mitjana, baixa, mínima i alta»: el manual comença per la baixa probabilitat, no per la mitjana.\n✗ «Mitjana, baixa, alta i mínima»: comença per la mitjana i deixa la mínima per al final; no és l'ordre del manual.",
+     "p": "23"
+    },
+    {
+     "id": "rcd1-028",
+     "n": 28,
+     "tema": 22,
+     "q": "D'acord amb l'organització jeràrquica dels recursos del SISCOM, quina de les següents seqüències està ordenada de més a menys jerarquia?",
+     "o": [
+      "Grup → sector → zona → maniobra.",
+      "Zona → sector → grup → maniobra.",
+      "Sector → grup → zona → equip.",
+      "Maniobra → grup → sector → zona."
+     ],
+     "a": 1,
+     "e": "L'organització jeràrquica del SISCOM va de l'equip (el més bàsic) a la maniobra, el grup, el sector i la zona (una zona agrupa diversos sectors). De més a menys: zona → sector → grup → maniobra.\n✗ «Grup → sector → zona → maniobra»: és l'ordre invertit en part: el grup és inferior al sector i la zona és el nivell més alt.\n✗ «Sector → grup → zona → equip»: la zona és superior al sector, i aquí apareix per sota del grup.\n✗ «Maniobra → grup → sector → zona»: és l'ordre de menys a més jerarquia, el contrari del que es demana.",
+     "p": "12"
+    },
+    {
+     "id": "rcd1-029",
+     "n": 29,
+     "tema": 31,
+     "q": "En una recerca es disposa d'una peça de roba de la persona desapareguda i d'un últim punt d'albirament confirmat. El comandament valora utilitzar gossos de rastreig o de venteig. Quina afirmació és CORRECTA?",
+     "o": [
+      "En el rastreig cal una mostra d'olor; en el venteig cal mantenir la zona de treball tan lliure de persones com sigui possible.",
+      "En el rastreig cal dispersar els efectius per l'últim punt d'albirament; en el venteig és imprescindible una peça de roba de la persona.",
+      "En totes dues modalitats cal que els equips terrestres avancin al costat del gos per reforçar la detecció.",
+      "En el rastreig es detecta indistintament qualsevol olor humana; en el venteig se segueix exclusivament el recorregut individual des de l'últim punt d'albirament."
+     ],
+     "a": 0,
+     "e": "En el rastreig, el gos segueix el recorregut individual de la persona: cal una mostra d'olor (roba, objectes) i preservar l'últim punt d'albirament. En el venteig, el gos detecta qualsevol olor humana dispersa a l'aire i cal la zona tan lliure de persones com sigui possible.\n✗ «En el rastreig cal dispersar els efectius per l'últim punt d'albirament; en el venteig és imprescindible una peça de roba de la persona»: dispersar efectius per l'UPA contaminaria el rastre (cal preservar-lo), i el venteig no necessita peça de roba.\n✗ «En totes dues modalitats cal que els equips terrestres avancin al costat del gos per reforçar la detecció»: els equips terrestres al costat del gos interferirien amb les olors que busca.\n✗ «En el rastreig es detecta indistintament qualsevol olor humana; en el venteig se segueix exclusivament el recorregut individual des de l'últim punt d'albirament»: estan intercanviades: el venteig detecta qualsevol olor humana i el rastreig segueix el recorregut individual.",
+     "p": "23"
+    },
+    {
+     "id": "rcd1-030",
+     "n": 30,
+     "tema": 32,
+     "q": "En el marc de les intervencions en accidents de mobilitat viària, la maniobra del desmunt lateral —consistent a retirar els muntants i les portes d'un dels costats del vehicle per generar una àmplia via d'accés— es classifica dins del manual com a:",
+     "o": [
+      "Una maniobra d'excarceració.",
+      "Una maniobra completa.",
+      "Una maniobra d'abordatge.",
+      "Una maniobra complementària."
+     ],
+     "a": 2,
+     "e": "Els desmunts laterals (apartat 4.2.3) formen part de les maniobres d'abordatge (4.2), que serveixen per crear accessos amplis a la víctima.\n✗ «Una maniobra d'excarceració»: les maniobres d'excarceració (4.3) serveixen per alliberar la víctima atrapada, no per crear l'accés.\n✗ «Una maniobra completa»: «maniobra completa» no és cap categoria del manual.\n✗ «Una maniobra complementària»: les complementàries (4.4) són desplaçament de pedals, seient, volant, tenda, etc.",
+     "p": "28"
+    },
+    {
+     "id": "rcd1-031",
+     "n": 31,
+     "tema": 30,
+     "q": "Quina de les següents afirmacions és CERTA en relació amb la intervenció bàsica en estructures col·lapsades?",
+     "o": [
+      "En referència a les maniobres d'intervenció caldrà executar primer una recerca física seguida d'una recerca instrumentalitzada i per últim la canina.",
+      "La recerca canina és una maniobra de localització de víctimes basada en l'olfacte de gossos de rastreig.",
+      "En la maniobra de recerca física cal mantenir dins la zona calenta el màxim d'efectius per a una major eficàcia.",
+      "Abans de començar qualsevol intervenció operativa caldrà dur a terme una valoració tècnica inicial."
+     ],
+     "a": 3,
+     "e": "Abans de qualsevol intervenció operativa en una estructura col·lapsada és imprescindible fer una valoració tècnica inicial que permeti determinar l'estabilitat, els riscos i les mesures de seguretat.\n✗ «En referència a les maniobres d'intervenció caldrà executar primer una recerca física seguida d'una recerca instrumentalitzada i per últim la canina»: el manual no imposa l'ordre estricte física → instrumental → canina; es combinen segons la situació.\n✗ «La recerca canina és una maniobra de localització de víctimes basada en l'olfacte de gossos de rastreig»: en estructures col·lapsades la recerca canina es fa per venteig (el gos rastreja l'aire), no amb gossos de rastreig.\n✗ «En la maniobra de recerca física cal mantenir dins la zona calenta el màxim d'efectius per a una major eficàcia»: a la zona de risc cal tenir el mínim personal imprescindible, no el màxim.",
+     "p": "10-11"
+    },
+    {
+     "id": "rcd1-032",
+     "n": 32,
+     "tema": 28,
+     "q": "Quina és la seqüència CORRECTA de la cadena de supervivència segons les guies ERC 2025?",
+     "o": [
+      "1. Reconeixement precoç i demanda d'ajuda, 2. Suport vital avançat i cures postressuscitació, 3. RCP i desfibril·lació precoces, 4. Supervivència i recuperació.",
+      "1. Reconeixement precoç i demanda d'ajuda, 2. RCP precoç, 3. Desfibril·lació precoç, 4. Suport vital avançat i cures postressuscitació.",
+      "1. RCP i desfibril·lació precoces, 2. Reconeixement precoç i demanda d'ajuda, 3. Suport vital avançat i cures postressuscitació, 4. Supervivència i recuperació.",
+      "1. Reconeixement precoç i demanda d'ajuda, 2. RCP i desfibril·lació precoces, 3. Suport vital avançat i cures postressuscitació, 4. Supervivència i recuperació."
+     ],
+     "a": 3,
+     "e": "El manual, revisat segons les guies ERC, dona aquesta cadena de supervivència: 1) prevenció, reconeixement precoç i demanda d'ajuda; 2) RCP i desfibril·lació precoces; 3) suport vital avançat i cures postressuscitació; 4) supervivència i recuperació.\n✗ «1. Reconeixement precoç i demanda d'ajuda, 2. Suport vital avançat i cures postressuscitació, 3. RCP i desfibril·lació precoces, 4. Supervivència i recuperació»: el suport vital avançat va després de la RCP i la desfibril·lació, no abans.\n✗ «1. Reconeixement precoç i demanda d'ajuda, 2. RCP precoç, 3. Desfibril·lació precoç, 4. Suport vital avançat i cures postressuscitació»: és la cadena antiga, amb RCP i desfibril·lació en baules separades i sense la baula de supervivència i recuperació.\n✗ «1. RCP i desfibril·lació precoces, 2. Reconeixement precoç i demanda d'ajuda, 3. Suport vital avançat i cures postressuscitació, 4. Supervivència i recuperació»: el reconeixement i la demanda d'ajuda són la primera baula, abans de la RCP.",
+     "p": "7"
+    },
+    {
+     "id": "rcd1-033",
+     "n": 33,
+     "tema": 10,
+     "q": "Quina quantitat de calor necessitem per escalfar 500 g d'etanol (CH₃CH₂OH) des dels 20 °C fins que s'evapori del tot? (Dades: calor específica = 0,60 cal/(g·°C); calor latent de vaporització = 200 cal/g; temperatura d'ebullició = 80 °C)",
+     "o": [
+      "No es pot calcular perquè falten les energies d'enllaç.",
+      "236 cal.",
+      "118.000 cal.",
+      "981,76 J."
+     ],
+     "a": 2,
+     "e": "Cal sumar la calor sensible (escalfar el líquid fins a l'ebullició) i la latent (evaporar-lo): 1) Q₁ = m·c·ΔT = 500 g · 0,60 cal/(g·°C) · (80 − 20) °C = 18.000 cal; 2) Q₂ = m·Lv = 500 g · 200 cal/g = 100.000 cal; 3) Q = 18.000 + 100.000 = 118.000 cal.\n✗ «No es pot calcular perquè falten les energies d'enllaç»: no calen energies d'enllaç; amb la calor específica i la latent n'hi ha prou.\n✗ «236 cal»: 236 cal surt d'oblidar multiplicar per la massa (0,60·60 + 200 = 236).\n✗ «981,76 J»: 981,76 J són 236 cal convertides a joules (236 × 4,16): arrossega l'error de no multiplicar per la massa.",
+     "p": "23-24"
+    },
+    {
+     "id": "rcd1-034",
+     "n": 34,
+     "tema": 9,
+     "q": "Per accedir a un balcó, els bombers recolzen una escala sobre una paret vertical a 12 metres d'alçada. Si la base de l'escala es col·loca a 5 metres de distància de la paret, quina longitud exacta ha de tenir l'escala?",
+     "o": [
+      "13 metres.",
+      "15 metres.",
+      "17 metres.",
+      "14 metres."
+     ],
+     "a": 0,
+     "e": "La paret, el terra i l'escala formen un triangle rectangle on l'escala és la hipotenusa. Pitàgores: L = √(12² + 5²) = √(144 + 25) = √169 = 13 m.\n✗ «15 metres»: 15 m no surt del teorema de Pitàgores amb aquestes dades.\n✗ «17 metres»: 17 m és la suma dels catets (12 + 5), no la hipotenusa.\n✗ «14 metres»: 14 m no és el resultat; el càlcul dona exactament 13 m.",
+     "p": "12"
+    },
+    {
+     "id": "rcd1-035",
+     "n": 35,
+     "tema": 27,
+     "q": "Quan fem la maniobra d'abatiment de núvol de vapors corrosius mitjançant un acortinador o monitor d'aigua, estem en la fase de:",
+     "o": [
+      "Mitigació.",
+      "Contenció.",
+      "Protecció.",
+      "Estabilització de l'escenari."
+     ],
+     "a": 0,
+     "e": "A la taula resum de maniobres NRBQ, l'abatiment de núvol (cortina d'aigua amb polvoritzadors o monitor) figura com a maniobra de MITIGACIÓ, mentre que embridament, taponament i transvasament són de contenció.\n✗ «Contenció»: Incorrecta segons la plantilla: a la taula, contenció és embridament, taponament i transvasament.\n✗ «Protecció»: les maniobres de protecció són el confinament i l'evacuació de la població.\n✗ «Estabilització de l'escenari»: «estabilització de l'escenari» no és cap de les fases de maniobres del manual.\n⚠ Discutible: el manual posa l'abatiment dins l'apartat 4.2 «Maniobres de contenció i mitigació», i a la metodologia font-flux-diana l'inclou entre les accions per «contenir o alterar el flux», de manera que «contenció» també es pot defensar.",
+     "p": "23 i 29"
+    },
+    {
+     "id": "rcd1-036",
+     "n": 36,
+     "tema": 3,
+     "q": "En una zona del parc destinada a revisar material hi ha un desnivell amb risc de caiguda. És tècnicament possible instal·lar una protecció col·lectiva que protegeixi qualsevol persona que hi accedeixi. D'acord amb els principis de l'acció preventiva, quina mesura s'ha de prioritzar?",
+     "o": [
+      "Instal·lar la protecció col·lectiva davant del desnivell.",
+      "Substituir la protecció col·lectiva per l'obligació de portar arnès.",
+      "Permetre l'accés només als bombers amb més experiència, sense altres mesures.",
+      "Advertir verbalment del risc a l'inici de cada torn com a única mesura."
+     ],
+     "a": 0,
+     "e": "Un dels principis de l'acció preventiva (art. 15 LPRL) és anteposar la protecció col·lectiva a la individual. Si la protecció col·lectiva és tècnicament possible, s'ha d'instal·lar; els EPI només s'utilitzen quan el risc no es pot evitar o limitar prou amb mitjans col·lectius.\n✗ «Substituir la protecció col·lectiva per l'obligació de portar arnès»: substituir la col·lectiva per un EPI (arnès) va contra el principi de prioritat de la protecció col·lectiva.\n✗ «Permetre l'accés només als bombers amb més experiència, sense altres mesures»: restringir l'accés per experiència, sense cap mesura, no elimina ni controla el risc de caiguda.\n✗ «Advertir verbalment del risc a l'inici de cada torn com a única mesura»: informar del risc és complementari; no substitueix una mesura tècnica que és possible.",
+     "p": "5"
+    },
+    {
+     "id": "rcd1-037",
+     "n": 37,
+     "tema": 34,
+     "q": "Quin tipus de tram fluvial són les fonts del Cardener?",
+     "o": [
+      "Tram baix",
+      "Tram mitjà",
+      "Tram alt",
+      "Tram contra-alt"
+     ],
+     "a": 2,
+     "e": "El manual defineix el tram alt (capçalera) com el de zones de muntanya i fort pendent, on l'aigua circula amb gran velocitat. Les fonts d'un riu com el Cardener són la seva capçalera.\n✗ «Tram baix»: el tram baix és el de plana i desembocadura, amb pendent mínim.\n✗ «Tram mitjà»: el tram mitjà és el de pèrdua de pendent i meandres.\n✗ «Tram contra-alt»: el «tram contra-alt» no existeix a la classificació del manual.",
+     "p": "8"
+    },
+    {
+     "id": "rcd1-038",
+     "n": 38,
+     "tema": 4,
+     "q": "Segons l'article 3 de la Llei 19/2020, del 30 de desembre, d'igualtat de tracte i no-discriminació, quin dels següents és un principi general d'actuació de l'Administració?",
+     "o": [
+      "Les administracions públiques i el Síndic de Greuges, en l'àmbit de llurs competències, han de vetllar per garantir el dret a la igualtat de tracte i la no-discriminació en els àmbits a què fa referència aquesta llei.",
+      "Els principis d'igualtat de tracte i no-discriminació.",
+      "Els principis de legalitat, objectivitat, economia, eficàcia i eficiència.",
+      "Totes les anteriors són certes."
+     ],
+     "a": 0,
+     "e": "L'article 3 de la Llei 19/2020 estableix, com a principi general d'actuació, que les administracions públiques i el Síndic de Greuges, en l'àmbit de llurs competències, han de vetllar per garantir el dret a la igualtat de tracte i la no-discriminació en els àmbits a què fa referència la llei.\n✗ «Els principis d'igualtat de tracte i no-discriminació»: la igualtat de tracte i la no-discriminació són l'objecte de la llei; no és la formulació dels principis d'actuació de l'art. 3.\n✗ «Els principis de legalitat, objectivitat, economia, eficàcia i eficiència»: legalitat, objectivitat, economia, eficàcia i eficiència són principis generals d'altres normes administratives, no d'aquest article.\n✗ «Totes les anteriors són certes»: com que b i c no són correctes, no ho poden ser totes.",
+     "p": "4"
+    },
+    {
+     "id": "rcd1-039",
+     "n": 39,
+     "tema": 16,
+     "q": "Quin dels components següents NO és un element de seguretat de la motoserra?",
+     "o": [
+      "Captador de cadena.",
+      "Adhesiu amb les normes de seguretat.",
+      "Funda d'espasa.",
+      "Taps dels dipòsits."
+     ],
+     "a": 3,
+     "e": "Els elements de seguretat de la motoserra del manual inclouen, entre d'altres, el protector de mà, el bloqueig de l'accelerador, l'interruptor d'aturada, el fre de cadena, l'adhesiu amb la normativa de seguretat, la funda d'espasa i el captor de cadena. Els taps dels dipòsits no hi són.\n✗ «Captador de cadena»: Sí que ho és (no és la resposta): el captor de cadena reté la cadena si es trenca o surt de l'espasa.\n✗ «Adhesiu amb les normes de seguretat»: Sí que ho és (no és la resposta): l'adhesiu amb la normativa de seguretat és a la llista del manual.\n✗ «Funda d'espasa»: Sí que ho és (no és la resposta): la funda d'espasa protegeix durant el transport.",
+     "p": "15"
+    },
+    {
+     "id": "rcd1-040",
+     "n": 40,
+     "tema": 34,
+     "q": "El Servei Meteorològic de Catalunya (Meteocat) utilitza la taula Douglas per referir-se a l'estat de la mar en els seus butlletins informatius. Tenint en compte que, en funció de les condicions del medi aquàtic, s'ha d'evitar l'entrada a l'aigua de rescatadors no especialitzats en entorns on l'onatge sigui superior a 2,5 m d'alçada, amb quin grau de l'escala Douglas evitarem que un rescatador no especialitzat entri al mar?",
+     "o": [
+      "Amb grau 5 o maregassa.",
+      "Amb grau 5 o forta maror.",
+      "Amb grau 4 o maregassa.",
+      "Amb grau 4 o maror."
+     ],
+     "a": 0,
+     "e": "La taula Douglas del manual (font Meteocat) dona per al grau 5, «maregassa», onades de 2,5 a 4 m. Com que s'ha d'evitar l'entrada de rescatadors no especialitzats amb «onatge superior a 2,5 m al mar», el límit és el grau 5.\n✗ «Amb grau 5 o forta maror»: El grau 5 és correcte, però «forta maror» és el nom del grau 4 (1,25-2,5 m).\n✗ «Amb grau 4 o maregassa»: «Maregassa» és correcte, però és el grau 5, no el 4.\n✗ «Amb grau 4 o maror»: Barreja dos graus que no arriben als 2,5 m: el grau 4 és la forta maror (1,25-2,5 m) i la «maror» és el grau 3 (0,5-1,25 m).",
+     "p": "24 (taula Douglas i condicions del medi aquàtic)"
+    },
+    {
+     "id": "rcd1-041",
+     "n": 41,
+     "tema": 23,
+     "q": "D'acord amb el Codi tècnic de l'edificació, quina resistència al foc mínima ha de tenir una paret mitgera que separa dos edificis d'habitatges?",
+     "o": [
+      "EI 60.",
+      "EI 90.",
+      "EI 180.",
+      "EI 120."
+     ],
+     "a": 3,
+     "e": "El manual diu literalment: «En l'àmbit del CTE, la mitgera o mur confrontant amb un altre edifici ha de ser, com a mínim, EI 120».\n✗ «EI 60»: EI 60 és inferior al mínim que el CTE exigeix a una mitgera (EI 120).\n✗ «EI 90»: EI 90 també és inferior al mínim d'EI 120 que fixa el temari.\n✗ «EI 180»: EI 180 supera el mínim, però la pregunta demana la resistència mínima, que és EI 120.",
+     "p": "13 (3.3 Propagació exterior)"
+    },
+    {
+     "id": "rcd1-042",
+     "n": 42,
+     "tema": 32,
+     "q": "Observant la imatge adjunta del vehicle pesant, quants eixos presenta la seva configuració?",
+     "o": [
+      "5",
+      "6",
+      "3",
+      "10"
+     ],
+     "a": 1,
+     "e": "El manual compta eixos físics (2 eixos = 4x2, 3 eixos = 6x2/6x4, tràilers llargs 4 o més). A la imatge, la tractora té 1 eix davanter + 2 posteriors i el semiremolc en té 3: 1 + 2 + 3 = 6 eixos.\n✗ «5»: 5 eixos: s'ha deixat de comptar un eix (per exemple, un dels dos posteriors de la tractora).\n✗ «3»: 3 eixos només serien els de la tractora o els del semiremolc per separat, no el conjunt.\n✗ «10»: 10 no és un nombre d'eixos d'aquest vehicle: s'obté comptant rodes o sumant malament.",
+     "p": "16 (2.3.2 Configuració dels eixos i capacitat)",
+     "img": "sims/racord1-q42.jpg"
+    },
+    {
+     "id": "rcd1-043",
+     "n": 43,
+     "tema": 20,
+     "q": "El vestit de protecció química de tipus 3 regulat per la norma EN 465 que ens posem a sobre de l'EPI pesant en algunes intervencions amb risc químic i biològic ens protegeix de:",
+     "o": [
+      "Líquids aplicats a pressió.",
+      "Líquids aplicats en forma d'esprai.",
+      "Líquids aplicats en forma d'esquitxos.",
+      "Totes les anteriors són correctes."
+     ],
+     "a": 3,
+     "e": "Plantilla oficial: d. La taula del Tema 20 diu que el tipus 3 és «hermètic a líquids aplicats a pressió», i el Tema 27 anomena els vestits EN 465 tipus 3 o 4 «vestits de protecció a líquids (antiesquitxos)». Un vestit hermètic a líquids a pressió també protegeix d'esprais i d'esquitxos, que són formes menys exigents (esquitx < esprai < pressió).\n✗ «Líquids aplicats a pressió»: És la definició literal del tipus 3 a la taula del Tema 20, però no és l'única protecció que ofereix.\n✗ «Líquids aplicats en forma d'esprai»: L'esprai és la definició del tipus 4; el tipus 3, més exigent, també hi protegeix.\n✗ «Líquids aplicats en forma d'esquitxos»: Els esquitxos són la definició del tipus 6 i el Tema 27 anomena aquests vestits «antiesquitxos»; el tipus 3 també hi protegeix.\n⚠ La D és la més correcta: el Tema 20 ordena les formes d'aplicació per exigència (esquitx < esprai < pressió). Un vestit hermètic a líquids a pressió també ho és a l'esprai i als esquitxos.",
+     "p": "15 (taula de tipus de vestits); Tema 27,  34 (5.5.1)"
+    },
+    {
+     "id": "rcd1-044",
+     "n": 44,
+     "tema": 30,
+     "q": "Pel que fa a les mesures de seguretat en la intervenció bàsica en estructures col·lapsades...",
+     "o": [
+      "Caldrà emplaçar els vehicles a una distància mínima de dues alçades de la façana adjacent de l'edifici afectat o distància de dues edificacions no afectades.",
+      "L'EPI mínim necessari serà el lleuger amb mascareta FFP3 per la presència de pols en suspensió.",
+      "En referència als senyals acústics de seguretat, es reprendran les operacions quan es facin 3 tocs curts de xiulet.",
+      "S'implantarà un protocol LACES amb un guaita per detectar qualsevol tipus de focus secundari."
+     ],
+     "a": 0,
+     "e": "El manual diu que «els vehicles s'haurien de col·locar a una distància mínima de dues edificacions no afectades respecte el lloc del col·lapse», i la figura d'emplaçament marca una distància de 2xh (dues alçades).\n✗ «L'EPI mínim necessari serà el lleuger amb mascareta FFP3 per la presència de pols en suspensió»: El manual no parla d'EPI «lleuger»: demana l'EPI complet, amb mascareta FFP3 per la pols i ERA si hi ha amiant o partícules tòxiques.\n✗ «En referència als senyals acústics de seguretat, es reprendran les operacions quan es facin 3 tocs curts de xiulet»: 3 tocs curts volen dir evacuació immediata per perill imminent; per reprendre les operacions es fa 1 toc llarg + 1 toc curt.\n✗ «S'implantarà un protocol LACES amb un guaita per detectar qualsevol tipus de focus secundari»: El guaita del LACES vigila l'estructura, els moviments de runa i qualsevol canvi de l'escenari, no els «focus secundaris» (concepte d'incendis forestals).",
+     "p": "21-24 (6.1 emplaçament, 6.3 EPI, 6.4 LACES, 6.5 senyals acústics)"
+    },
+    {
+     "id": "rcd1-045",
+     "n": 45,
+     "tema": 33,
+     "q": "Un bomber ha de treballar en una coberta plana. La tasca es pot fer sense arribar a la vora i es prepara un sistema que impedeixi físicament accedir a la zona amb risc de caiguda. Quin sistema de protecció s'està utilitzant?",
+     "o": [
+      "Un sistema de suspensió.",
+      "Un sistema anticaigudes.",
+      "Un sistema de retenció.",
+      "Un sistema d'ascens per corda fixa."
+     ],
+     "a": 2,
+     "e": "El manual diu: «Un sistema de retenció permet delimitar un espai de treball per impedir que l'usuari entri en una zona amb risc de caiguda». És exactament el cas de l'enunciat.\n✗ «Un sistema de suspensió»: El sistema de suspensió subjecta l'usuari penjat i li permet posicionar-se en suspensió; aquí el bomber no queda penjat.\n✗ «Un sistema anticaigudes»: L'anticaigudes és un dispositiu d'assegurament que atura una caiguda; no impedeix arribar a la zona de risc.\n✗ «Un sistema d'ascens per corda fixa»: L'ascens per corda fixa és una maniobra de progressió vertical, no un sistema per limitar l'accés a la vora.",
+     "p": "12 (sistemes de protecció)"
+    },
+    {
+     "id": "rcd1-046",
+     "n": 46,
+     "tema": 14,
+     "q": "D'acord amb la cartografia operativa d'emergències (COE), què indica el símbol del mapa?",
+     "o": [
+      "Dipòsit cobert.",
+      "Bassa/piscina accessible per helicòpters.",
+      "Punt d'aigua d'ús públic.",
+      "Hidrant d'ús públic."
+     ],
+     "a": 1,
+     "e": "La llegenda de punts d'aigua de la COE distingeix bassa o piscina (1), punt d'aigua natural (2) i dipòsit cobert (3), «si són accessibles per helicòpters (una T sobre el símbol, 4 i 5) i d'ús públic (fons groc, 6)». Un quadrat (bassa) amb una T a sobre és el símbol 4: bassa/piscina accessible per helicòpters.\n✗ «Dipòsit cobert»: El dipòsit cobert és el símbol 3 i no porta la T d'accessibilitat per helicòpters.\n✗ «Punt d'aigua d'ús públic»: El punt d'aigua d'ús públic s'identifica pel fons groc (símbol 6), no per la T.\n✗ «Hidrant d'ús públic»: Els hidrants tenen una simbologia pròpia (de columna, d'arqueta) i no són punts d'aigua com basses o dipòsits.\n⚠ Discutible: el símbol es distingeix en part pel color (fons groc = ús públic), i a la còpia en blanc i negre no es pot comprovar.",
+     "p": "28-30 (5.2.2 Punts d'aigua i llegenda operativa)",
+     "img": "sims/racord1-q46.jpg"
+    },
+    {
+     "id": "rcd1-047",
+     "n": 47,
+     "tema": 13,
+     "q": "En quin dels casos següents és menys adequat utilitzar una mànega flexible de 70 mm?",
+     "o": [
+      "Per tal d'alimentar i proporcionar energia hidràulica a la turbobomba.",
+      "Per alimentar el camió llançadora emplaçat prop de l'hidrant en un incendi d'indústria.",
+      "Per muntar una línia d'aproximació pel forat d'escala en el cas d'un incendi de cuina d'un habitatge.",
+      "Per augmentar la secció de la nostra instal·lació hidràulica i reduir així les pèrdues de càrrega."
+     ],
+     "a": 2,
+     "e": "El manual diu que les mànegues de 70 mm són «les més utilitzades per alimentar cisternes i monitors» i que «el seu pes i poca maniobrabilitat les fa poc adequades per línies d'atac amb llança». Una línia d'aproximació per l'escala en un foc de cuina d'un habitatge és, doncs, l'ús menys adequat.\n✗ «Per tal d'alimentar i proporcionar energia hidràulica a la turbobomba»: La turbobomba és accionada per un motor hidràulic amb aigua: alimentar-la és una funció d'alimentació, no una línia d'atac amb llança (on la 70 és poc adequada).\n✗ «Per alimentar el camió llançadora emplaçat prop de l'hidrant en un incendi d'indústria»: Alimentar un camió des d'un hidrant és l'ús típic de la 70 («alimentar cisternes»), més encara en un foc d'indústria.\n✗ «Per augmentar la secció de la nostra instal·lació hidràulica i reduir així les pèrdues de càrrega»: Com més gran és el diàmetre, menors són les pèrdues de càrrega; augmentar la secció amb una 70 és un ús propi.",
+     "p": "41 (6.1.3 Mànegues de 70 mm)"
+    },
+    {
+     "id": "rcd1-048",
+     "n": 48,
+     "tema": 29,
+     "q": "En un IMV, trobem una adolescent estirada a terra. Respira a 18 rpm i té un pols radial de 80 ppm. Quan li preguntem com es diu, no respon de manera clara. Segons el triatge START, quina prioritat li correspon?",
+     "o": [
+      "Prioritat 1 (etiqueta vermella).",
+      "Prioritat 1 (etiqueta groga).",
+      "Prioritat 2 (etiqueta groga).",
+      "Prioritat 2 (etiqueta vermella)."
+     ],
+     "a": 0,
+     "e": "Algorisme START pas a pas: respira (18 rpm < 30 → pas següent); té pols radial (80 ppm → pas següent); estat mental: no respon de manera clara. El manual diu: «Si la víctima no pot seguir ordres simples o està confusa: VERMELL», i el vermell és la prioritat 1.\n✗ «Prioritat 1 (etiqueta groga)»: El color groc correspon a la prioritat 2, no a la 1; a més, aquesta víctima és vermella.\n✗ «Prioritat 2 (etiqueta groga)»: Groc (prioritat 2) només es dona si la víctima pot seguir ordres, i aquesta no hi respon de manera clara.\n✗ «Prioritat 2 (etiqueta vermella)»: Associa el vermell a la prioritat 2; al START el vermell és sempre la prioritat 1.",
+     "p": "10-11 (2.2.2 Paràmetres START)"
+    },
+    {
+     "id": "rcd1-049",
+     "n": 49,
+     "tema": 24,
+     "q": "Quin tipus d'atac correspon a la maniobra d'atac transicional descrita al MAN.INES.000?",
+     "o": [
+      "Un atac ofensiu exterior indirecte a nivell de terra.",
+      "Un atac defensiu exterior directe a nivell de terra.",
+      "Un atac ofensiu interior directe a nivell de terra.",
+      "Un atac ofensiu exterior directe a nivell de terra."
+     ],
+     "a": 3,
+     "e": "Literal del manual: «La maniobra d'atac transicional és un atac ofensiu exterior directe a nivell de terra», que consisteix a aplicar aigua des de l'exterior abans d'entrar.\n✗ «Un atac ofensiu exterior indirecte a nivell de terra»: No és indirecte: l'aigua s'aplica directament per reduir la temperatura i l'energia de l'incendi.\n✗ «Un atac defensiu exterior directe a nivell de terra»: No és defensiu: el manual diu que és «una maniobra ofensiva en la seva finalitat».\n✗ «Un atac ofensiu interior directe a nivell de terra»: No és interior: l'aigua s'aplica des de l'exterior, abans d'entrar.",
+     "p": "20 (4.1.6 Maniobra transicional)"
+    },
+    {
+     "id": "rcd1-050",
+     "n": 50,
+     "tema": 6,
+     "q": "Segons la Llei 4/1997, de protecció civil de Catalunya, quina funció correspon a la Comissió de Protecció Civil de Catalunya?",
+     "o": [
+      "Aprovar el Pla de protecció civil de Catalunya i els plans especials.",
+      "Activar els plans territorials municipals quan es produeix una emergència supramunicipal.",
+      "Exercir el comandament operatiu dels grups actuants en les emergències de caràcter autonòmic.",
+      "Homologar els plans de protecció civil d'àmbit municipal i supramunicipal que li corresponguin."
+     ],
+     "a": 3,
+     "e": "Entre les funcions principals de la CPCC, el temari hi posa: «Homologar els plans de protecció civil d'àmbit municipal i supramunicipal que li corresponguin».\n✗ «Aprovar el Pla de protecció civil de Catalunya i els plans especials»: Aprovar el PROCICAT i els plans especials és competència del Govern; la CPCC només emet l'informe previ.\n✗ «Activar els plans territorials municipals quan es produeix una emergència supramunicipal»: Declarar l'activació dels plans correspon al conseller/a d'Interior (àmbit de Catalunya) o a l'alcalde (àmbit municipal), no a la CPCC.\n✗ «Exercir el comandament operatiu dels grups actuants en les emergències de caràcter autonòmic»: La direcció i el comandament dels recursos són del conseller/a d'Interior; la CPCC és un òrgan consultiu i homologador, no operatiu.",
+     "p": "129 (2.5 Òrgans: CPCC)"
+    },
+    {
+     "id": "rcd1-051",
+     "n": 51,
+     "tema": 23,
+     "q": "En el plànol d'una fitxa operativa d'elements de risc (FOER), què representa el símbol següent de color vermell?",
+     "o": [
+      "Una columna seca sense ràcord de connexió.",
+      "Un exutori.",
+      "Un ascensor d'emergència.",
+      "Una BIE."
+     ],
+     "a": 3,
+     "e": "A la llegenda «Simbologia utilitzada en les FOER», la BIE és un rectangle vermell amb dos cercles concèntrics i una línia a la part de dalt, que és el símbol de la imatge.\n✗ «Una columna seca sense ràcord de connexió»: La columna seca sense ràcord de connexió són només els dos cercles concèntrics, sense rectangle ni línia.\n✗ «Un exutori»: L'exutori es dibuixa com un rectangle amb ratlles horitzontals.\n✗ «Un ascensor d'emergència»: L'ascensor d'emergència és un quadrat amb una aspa i un cercle.",
+     "p": "34 (Simbologia utilitzada en les FOER)",
+     "img": "sims/racord1-q51.jpg"
+    },
+    {
+     "id": "rcd1-052",
+     "n": 52,
+     "tema": 11,
+     "q": "Al parc de bombers de Falset hi podem trobar motors elèctrics a les portes de les cotxeres, transformadors per carregar lots i emissores, fluorescents amb balast i diversos solenoides que actuen a les electrovàlvules del sistema de climatització. A causa d'aquesta instal·lació, la companyia elèctrica els penalitza a la factura de la llum per l'elevat factor de potència (desfasament entre la potència activa i la potència aparent). Quina solució han trobat des de la Regió de Tarragona per abaratir el cost d'aquesta factura?",
+     "o": [
+      "Cap, no es pot reduir el factor de potència.",
+      "Instal·lar una bateria de condensadors per reduir la potència reactiva (Q) i igualar la potència activa (P) i aparent (S).",
+      "Instal·lar una bateria de bobines per a elevar la potència reactiva (Q) i igualar la potència activa (P) i aparent (S).",
+      "Demanar al parc de Falset que augmentin l'ús del sistema de climatització i de motors elèctrics."
+     ],
+     "a": 1,
+     "e": "Motors, transformadors, fluorescents amb balast i solenoides són càrregues inductives que consumeixen potència reactiva i baixen el factor de potència. El manual diu que «per millorar el factor de potència i evitar aquestes penalitzacions, s'utilitzen habitualment els condensadors», que compensen la reactiva: Q baixa, S s'acosta a P i cos φ s'acosta a 1.\n✗ «Cap, no es pot reduir el factor de potència»: Sí que es pot corregir: el manual proposa els condensadors per millorar el factor de potència.\n✗ «Instal·lar una bateria de bobines per a elevar la potència reactiva (Q) i igualar la potència activa (P) i aparent (S)»: Les bobines són càrregues inductives: augmentarien la Q i empitjorarien el factor de potència.\n✗ «Demanar al parc de Falset que augmentin l'ús del sistema de climatització i de motors elèctrics»: Més motors i climatització vol dir més càrrega inductiva: el factor de potència empitjoraria.\n⚠ Discutible: l'enunciat parla d'«elevat factor de potència», però el que es penalitza és un factor de potència baix.",
+     "p": "20-21 (7.2.5 El factor de potència)"
+    },
+    {
+     "id": "rcd1-053",
+     "n": 53,
+     "tema": 7,
+     "q": "Segons el Decret 276/2016, de 19 de juliol, qui assumeix les funcions de cap d'intervenció en una emergència de nivell de comandament 3?",
+     "o": [
+      "El cap de sortida.",
+      "El sotscap territorial.",
+      "El cap territorial.",
+      "El cap operatiu."
+     ],
+     "a": 2,
+     "e": "El SISCOM té 5 nivells: 1 cap de sortida, 2 sotscap territorial, 3 cap territorial, 4 cap operatiu i 5 SGO. Al nivell 3 fa de cap d'intervenció el cap territorial.\n✗ «El cap de sortida»: El cap de sortida és el cap d'intervenció al nivell 1.\n✗ «El sotscap territorial»: El sotscap territorial és el cap d'intervenció al nivell 2.\n✗ «El cap operatiu»: El cap operatiu és el cap d'intervenció al nivell 4.",
+     "p": "135 (1.2 SISCOM, Característiques)"
+    },
+    {
+     "id": "rcd1-054",
+     "n": 54,
+     "tema": 25,
+     "q": "En la maniobra d'autoprotecció d'una autobomba amb el vehicle com a eina de protecció (situació 2), quina orientació ha de tenir la cabina respecte al front de flames?",
+     "o": [
+      "De 15° a 30°.",
+      "De 45° a 60°.",
+      "90°.",
+      "0°."
+     ],
+     "a": 1,
+     "e": "Literal (situació 2): el vehicle s'emplaça de manera que la cabina quedi a l'ombra del foc, «amb una orientació de 45º a 60º respecte al front de flames», amb línia de 25 mm pressuritzada i la dotació agrupada a la cabina.\n✗ «De 15° a 30°»: 15°-30° no és l'orientació que fixa el manual (45°-60°).\n✗ «90°»: Amb 90° el vehicle quedaria perpendicular al front i la cabina no quedaria protegida a l'ombra; no és el valor del manual.\n✗ «0°»: Amb 0° (de cara al front) la cabina quedaria exposada directament a les flames.",
+     "p": "40 (5.5 Maniobra d'autoprotecció, situació 2)"
+    },
+    {
+     "id": "rcd1-055",
+     "n": 55,
+     "tema": 19,
+     "q": "En un vehicle de Bombers amb tracció 4×4 permanent i tres diferencials bloquejables, quina de les afirmacions següents és CORRECTA, segons el Manual operatiu de conducció i mecànica?",
+     "o": [
+      "La reductora es connecta amb el vehicle aturat i en punt mort. Els diferencials central, posterior i anterior es poden bloquejar fins a 40, 5 i 5 km/h, respectivament, en línia recta.",
+      "La reductora es connecta amb el vehicle aturat i en punt mort. Els diferencials central, posterior i anterior es poden bloquejar fins a 40, 10 i 5 km/h, respectivament, en línia recta.",
+      "La reductora es pot connectar en moviment fins a 5 km/h. Els diferencials central, posterior i anterior es poden bloquejar fins a 40, 5 i 5 km/h, respectivament, en línia recta.",
+      "La reductora es connecta amb el vehicle aturat i en punt mort. Els diferencials central, posterior i anterior es poden bloquejar fins a 30, 5 i 5 km/h, respectivament, en línia recta."
+     ],
+     "a": 0,
+     "e": "En 4x4 permanent, «sempre cal aturar-se i passar per punt mort per canviar entre marxes llargues i curtes», i la reductora «mai no s'ha de connectar amb el vehicle en moviment». Bloquejos: central fins a 40 km/h, posterior fins a 5 km/h i anterior fins a 5 km/h, sempre en línia recta.\n✗ «La reductora es connecta amb el vehicle aturat i en punt mort. Els diferencials central, posterior i anterior es poden bloquejar fins a 40, 10 i 5 km/h, respectivament, en línia recta»: El posterior es bloqueja fins a 5 km/h, no 10.\n✗ «La reductora es pot connectar en moviment fins a 5 km/h. Els diferencials central, posterior i anterior es poden bloquejar fins a 40, 5 i 5 km/h, respectivament, en línia recta»: La reductora no es pot connectar mai en moviment.\n✗ «La reductora es connecta amb el vehicle aturat i en punt mort. Els diferencials central, posterior i anterior es poden bloquejar fins a 30, 5 i 5 km/h, respectivament, en línia recta»: El central es bloqueja fins a 40 km/h, no 30.",
+     "p": "17 (5.4 Reductora) i  19 (5.5.2 Bloquejadors)"
+    },
+    {
+     "id": "rcd1-056",
+     "n": 56,
+     "tema": 6,
+     "q": "Quina és la funció principal del CECAT dins del sistema de protecció civil de Catalunya?",
+     "o": [
+      "Exercir el comandament directe dels recursos dels Bombers de la Generalitat.",
+      "Coordinar exclusivament les actuacions dels serveis sanitaris en emergències de gran abast.",
+      "Centralitzar la coordinació i la informació de les emergències en l'àmbit de protecció civil de Catalunya.",
+      "Assumir les funcions dels centres de coordinació operativa municipals quan s'activa un pla especial."
+     ],
+     "a": 2,
+     "e": "El CECAT «és el centre superior de coordinació i informació de l'estructura de protecció civil de Catalunya» i treballa les 24 h de tots els dies de l'any.\n✗ «Exercir el comandament directe dels recursos dels Bombers de la Generalitat»: El comandament dels Bombers és del seu propi sistema (SISCOM); al CECAT el conseller/a n'exerceix la direcció superior, però el CECAT no comanda directament els recursos.\n✗ «Coordinar exclusivament les actuacions dels serveis sanitaris en emergències de gran abast»: No és exclusivament sanitari: coordina totes les emergències de protecció civil.\n✗ «Assumir les funcions dels centres de coordinació operativa municipals quan s'activa un pla especial»: Els CECOPAL són els centres municipals i no queden substituïts pel CECAT quan s'activa un pla.",
+     "p": "129 (2.5 Òrgans: CECAT); Tema 21,  29 (5.9.1)"
+    },
+    {
+     "id": "rcd1-057",
+     "n": 57,
+     "tema": 33,
+     "q": "Per accedir a un punt de rescat, un bomber s'ha de desplaçar pels trams de l'autoescala portant material. Quina manera de procedir és CORRECTA?",
+     "o": [
+      "Mantenir el motor en marxa, connectar l'MGO i portar les eines en una mà.",
+      "Aturar el motor, assegurar-se amb l'MGO i transportar les eines en una bossa que permeti mantenir les mans lliures.",
+      "Aturar el motor i prescindir de l'MGO si es mantenen tres punts de suport.",
+      "Mantenir el motor en marxa i utilitzar l'MGO només en arribar a la cistella."
+     ],
+     "a": 1,
+     "e": "El manual diu: «Per moure's pels trams, cal fer-ho amb el motor aturat i assegurant-se amb el sistema MGO, mantenint sempre les mans lliures». Les eines s'han de portar en bosses penjades o recollir-les a la cistella.\n✗ «Mantenir el motor en marxa, connectar l'MGO i portar les eines en una mà»: Motor en marxa i eines a la mà: incompleix les dues condicions (motor aturat i mans lliures).\n✗ «Aturar el motor i prescindir de l'MGO si es mantenen tres punts de suport»: L'MGO és obligatori per moure's pels trams; els tres punts de suport no el substitueixen.\n✗ «Mantenir el motor en marxa i utilitzar l'MGO només en arribar a la cistella»: El motor ha d'estar aturat i l'MGO s'ha d'usar durant tot el desplaçament, no només a la cistella.",
+     "p": "14 (maniobres amb autoescala)"
+    },
+    {
+     "id": "rcd1-058",
+     "n": 58,
+     "tema": 5,
+     "q": "En relació amb el capítol I de la Llei 1/1998, de 7 de gener, de política lingüística, quin és l'ús institucional previst de la llengua catalana?",
+     "o": [
+      "Per als procediments administratius tramitats per una administració local pot emprar-se de manera normal el castellà si és la llengua majoritària dels que hi tenen veïnatge administratiu.",
+      "En les actuacions judicials tothom té dret a relacionar-se, oralment i per escrit en català, però se li exigirà una traducció vàlida a la llengua oficial de la judicatura que és el castellà.",
+      "És obligatori redactar els documents civils i mercantils privats en català.",
+      "Són vàlides les actuacions administratives dels òrgans de l'Administració de l'Estat, tant les orals com les escrites, en català i sense necessitat de traducció."
+     ],
+     "a": 3,
+     "e": "L'article 12 diu: «Les actuacions administratives fetes a Catalunya són vàlides tant en català com en castellà, oralment i per escrit, sense necessitat de traducció». Això inclou les de l'Administració de l'Estat a Catalunya.\n✗ «Per als procediments administratius tramitats per una administració local pot emprar-se de manera normal el castellà si és la llengua majoritària dels que hi tenen veïnatge administratiu»: L'article 10 diu que en els procediments de les administracions locals «s'ha d'emprar el català», sense excepció per veïnatge majoritari.\n✗ «En les actuacions judicials tothom té dret a relacionar-se, oralment i per escrit en català, però se li exigirà una traducció vàlida a la llengua oficial de la judicatura que és el castellà»: L'article 13 diu que les actuacions judicials són vàlides en qualsevol de les dues llengües oficials, sense necessitat de traducció.\n✗ «És obligatori redactar els documents civils i mercantils privats en català»: L'article 15 diu que en els documents privats la llengua no és requisit de forma: són vàlids en qualsevol idioma.",
+     "p": "3-5 (Llei 1/1998, art. 10, 12, 13 i 15)"
+    },
+    {
+     "id": "rcd1-059",
+     "n": 59,
+     "tema": 10,
+     "q": "Quin tipus d'enllaç uneix els àtoms d'hidrogen i d'oxigen per formar una molècula d'aigua?",
+     "o": [
+      "Un enllaç covalent entre dos no metalls, on l'hidrogen cedeix un electró a l'oxigen i queda com un anió.",
+      "Un enllaç covalent entre dos no metalls, on cada àtom d'hidrogen comparteix un electró amb l'oxigen.",
+      "Els àtoms s'uneixen mitjançant ponts d'hidrogen per formar la molècula.",
+      "Un enllaç covalent entre un metall i un no metall, on l'hidrogen comparteix un electró i queda com un catió."
+     ],
+     "a": 1,
+     "e": "«L'enllaç covalent es produeix quan dos àtoms no metàl·lics comparteixen un o més electrons de valència». A l'aigua, cada hidrogen comparteix un electró amb l'oxigen.\n✗ «Un enllaç covalent entre dos no metalls, on l'hidrogen cedeix un electró a l'oxigen i queda com un anió»: Cedir electrons i formar ions (anions i cations) és propi de l'enllaç iònic, no del covalent.\n✗ «Els àtoms s'uneixen mitjançant ponts d'hidrogen per formar la molècula»: Els ponts d'hidrogen són forces intermoleculars entre molècules d'aigua diferents (expliquen el punt d'ebullició alt), no l'enllaç dins la molècula.\n✗ «Un enllaç covalent entre un metall i un no metall, on l'hidrogen comparteix un electró i queda com un catió»: L'hidrogen no és un metall, i en l'enllaç covalent no es formen cations.",
+     "p": "9-10 (3.1.2 Enllaç covalent i 3.2 Forces intermoleculars)"
+    },
+    {
+     "id": "rcd1-060",
+     "n": 60,
+     "tema": 8,
+     "q": "Indica quin dels següents productes és un material molt inflamable:",
+     "o": [
+      "Ceràmica.",
+      "Fusta.",
+      "Granit.",
+      "Farina."
+     ],
+     "a": 3,
+     "e": "Com a exemples de materials molt inflamables, el manual hi posa «alguns sòlids en pols (farina, sucre glaç)», juntament amb la gasolina o el porexpan.\n✗ «Ceràmica»: La ceràmica és un exemple literal de material incombustible.\n✗ «Fusta»: La fusta és un exemple de material combustible: necessita una aportació d'energia considerable per encendre's.\n✗ «Granit»: El granit és una roca, i la roca és un exemple de material incombustible.",
+     "p": "10 (classificació segons la inflamabilitat)"
+    },
+    {
+     "id": "rcd1-061",
+     "n": 61,
+     "tema": 25,
+     "q": "Quins són els tres factors observables sobre el terreny que s'analitzen en el sistema CPS per determinar l'alineació de forces (de 0/3 a 3/3)?",
+     "o": [
+      "El vent, el pendent i l'orientació.",
+      "La humitat relativa, la temperatura i el vent.",
+      "La velocitat de propagació, la longitud de flama i els focus secundaris.",
+      "La convecció, la radiació i la conducció."
+     ],
+     "a": 0,
+     "e": "Els tres factors principals que analitza el CPS són l'orientació, el pendent i el vent. Cadascun suma +1 quan està alineat, i el resultat va de 0/3 (fora d'alineació) a 3/3 (plena alineació).\n✗ «La humitat relativa, la temperatura i el vent»: Humitat relativa i temperatura són variables meteorològiques, no factors d'alineació del CPS; només el vent ho és.\n✗ «La velocitat de propagació, la longitud de flama i els focus secundaris»: Velocitat de propagació, longitud de flama i focus secundaris són indicadors del comportament del foc, no factors d'alineació.\n✗ «La convecció, la radiació i la conducció»: Convecció, radiació i conducció són les formes de transmissió de la calor.",
+     "p": "24-25 (3.3.1 Fonaments del sistema CPS)"
+    },
+    {
+     "id": "rcd1-062",
+     "n": 62,
+     "tema": 12,
+     "q": "Quina de les afirmacions següents és CORRECTA pel que fa a les instal·lacions d'aigua d'un edifici?",
+     "o": [
+      "El filtre de la instal·lació general ha d'anar situat abans de la clau de tall general i ha de requerir el tall del subministrament per fer-ne el manteniment.",
+      "En el cas de col·lectors soterrats, les canalitzacions s'han de col·locar sempre per sobre de la xarxa d'aigua potable i amb un pendent màxim del 2 %.",
+      "El filtre de la instal·lació general ha d'anar situat després de la clau de tall general i no ha de requerir el tall del subministrament per fer-ne el manteniment.",
+      "L'escomesa dels baixants i la connexió dels manegots a la xarxa s'ha de realitzar mitjançant una arqueta de peu de baixant sifònica, preveient registres cada 25 metres."
+     ],
+     "a": 2,
+     "e": "El manual diu que el filtre «va situat després de la clau general, preferentment dins l'armari del comptador» i que «ha de permetre el manteniment sense tallar el subministrament».\n✗ «El filtre de la instal·lació general ha d'anar situat abans de la clau de tall general i ha de requerir el tall del subministrament per fer-ne el manteniment»: Diu l'inrevés del manual: el filtre va després de la clau de tall general i no ha d'obligar a tallar el subministrament.\n✗ «En el cas de col·lectors soterrats, les canalitzacions s'han de col·locar sempre per sobre de la xarxa d'aigua potable i amb un pendent màxim del 2 %»: Els col·lectors soterrats van sempre per sota de la xarxa d'aigua potable, i amb un pendent mínim (no màxim) del 2 %.\n✗ «L'escomesa dels baixants i la connexió dels manegots a la xarxa s'ha de realitzar mitjançant una arqueta de peu de baixant sifònica, preveient registres cada 25 metres»: L'arqueta de peu de baixant ha de ser no sifònica, i els registres es posen cada 15 m, no cada 25 m.",
+     "p": "34 (3.1.4 Filtre) i  39 (col·lectors soterrats)"
+    },
+    {
+     "id": "rcd1-063",
+     "n": 63,
+     "tema": 4,
+     "q": "D'acord amb el Protocol per a la prevenció, la detecció, l'actuació i la resolució de situacions d'assetjament sexual i assetjament per raó de sexe, orientació sexual, identitat de gènere o expressió de gènere, quin dels següents és un objectiu específic d'aquest Protocol?",
+     "o": [
+      "Establir circuits d'intervenció ràpids i eficients davant una denúncia.",
+      "Establir les mesures d'acompanyament i de reparació a les persones afectades.",
+      "Definir els rols i les responsabilitats dels diferents agents.",
+      "Totes són certes."
+     ],
+     "a": 3,
+     "e": "Plantilla oficial: d. Entre els objectius específics del Protocol, el temari hi posa «Crear circuits d'intervenció ràpids i eficients» (a) i «Definir els rols i les responsabilitats dels diferents» agents (c). Com que hi ha almenys dues opcions certes i només se'n pot marcar una, la resposta és «Totes són certes».\n✗ «Establir circuits d'intervenció ràpids i eficients davant una denúncia»: És un objectiu específic: «Crear circuits d'intervenció ràpids i eficients».\n✗ «Establir les mesures d'acompanyament i de reparació a les persones afectades»: No surt literalment; el més proper és «Garantir l'aplicació de les mesures per a la protecció de les víctimes». La plantilla la dona per bona.\n✗ «Definir els rols i les responsabilitats dels diferents agents»: És un objectiu específic: «Definir els rols i les responsabilitats dels diferents» agents.\n⚠ Discutible: el nom del protocol de l'enunciat no coincideix amb el del temari, i l'opció b no hi surt literalment.",
+     "p": "10 (2.2 Objectius específics del Protocol)"
+    },
+    {
+     "id": "rcd1-064",
+     "n": 64,
+     "tema": 13,
+     "q": "En un incendi forestal, per tal de perimetrar l'incendi i procedir a extingir-lo, estenem la mànega de 25 mm i prolonguem la línia progressivament a mesura que avancem. Quina de les següents accions ens dificultarà les maniobres de progressió, si l'objectiu és escanyar una mànega per afegir-ne una altra a punta de llança?",
+     "o": [
+      "Seleccionar un cabal més baix a la llança selectora de cabal.",
+      "Disminuir les revolucions a la bomba.",
+      "Escanyar la mànega en 2 punts consecutius, en sentit de la bomba cap a la llança.",
+      "Escanyar una mànega en el punt més elevat de la instal·lació."
+     ],
+     "a": 0,
+     "e": "Plantilla oficial: a. Per escanyar una mànega convé que la pressió en aquell punt sigui baixa. Si es tria un cabal més baix a la llança, circula menys aigua i hi ha menys pèrdues de càrrega per fregament (el temari relaciona cabal i pèrdues), de manera que la pressió dins la mànega és més alta i costa més escanyar-la.\n✗ «Disminuir les revolucions a la bomba»: Baixar les revolucions de la bomba redueix la pressió de la instal·lació i facilita l'escanyament.\n✗ «Escanyar la mànega en 2 punts consecutius, en sentit de la bomba cap a la llança»: Escanyar en dos punts consecutius, de la bomba cap a la llança, és la manera de fer-ho: el primer escanyament absorbeix la pressió i el segon tanca del tot.\n✗ «Escanyar una mànega en el punt més elevat de la instal·lació»: Al punt més elevat la pressió és menor pel desnivell (1 bar per cada 10 m de desnivell, segons el manual), cosa que facilita l'escanyament.\n⚠ La maniobra no surt al temari, però es resol per descart amb la hidràulica del Tema 13. Baixar revolucions i escanyar al punt més alt redueixen la pressió (faciliten), i escanyar en dos punts és la tècnica correcta. Seleccionar menys cabal redueix les pèrdues de càrrega i deixa la mànega més pressuritzada, per tant costa més escanyar.",
+     "p": "22-24 (pèrdues de càrrega)"
+    },
+    {
+     "id": "rcd1-065",
+     "n": 65,
+     "tema": 15,
+     "q": "En relació amb els forjats de formigó armat, quin d'aquests noms NO correspon a un d'ells?",
+     "o": [
+      "Llosa.",
+      "Biguetes + entrebigat.",
+      "Porticat.",
+      "Reticular."
+     ],
+     "a": 2,
+     "e": "El manual diu que els forjats de formigó armat són de «biguetes + entrebigat o llosa», i els «reticulars» surten entre els usos del formigó. En canvi, «porticat» no és un tipus de forjat: és el sistema estructural de pilars i forjats.\n✗ «Llosa»: La llosa és un tipus de forjat de formigó armat citat literalment.\n✗ «Biguetes + entrebigat»: Biguetes + entrebigat és un tipus de forjat de formigó armat citat literalment.\n✗ «Reticular»: El forjat reticular és de formigó armat; el temari el cita entre els usos del formigó.\n⚠ Discutible: a l'apartat de forjats el temari només cita «biguetes + entrebigat o llosa», i el reticular només apareix en la llista d'usos del formigó.",
+     "p": "22 (4.3.1 Forjats) i  28 (sistema de pilars i forjats)"
+    },
+    {
+     "id": "rcd1-066",
+     "n": 66,
+     "tema": 9,
+     "q": "Un vehicle amb un pes P = 20.000 N es troba sobre un pla inclinat amb un angle de 30 graus. Sense tenir en compte el fregament, quina és la força (F) necessària per mantenir en equilibri el vehicle?",
+     "o": [
+      "5.000 N.",
+      "10.000 N.",
+      "17.320 N.",
+      "20.000 N."
+     ],
+     "a": 1,
+     "e": "Sense fregament, F = P · sin α (fórmula del manual). Pas a pas: sin 30° = 0,5; F = 20.000 N · 0,5 = 10.000 N.\n✗ «5.000 N»: 5.000 N seria P · 0,25: no correspon a sin 30° ni a cap fórmula del pla inclinat.\n✗ «17.320 N»: 17.320 N és P · cos 30° (20.000 · 0,866), la component perpendicular al pla, no la que cal equilibrar.\n✗ «20.000 N»: 20.000 N és el pes sencer: la força per aixecar-lo verticalment, sense aprofitar el pla inclinat.",
+     "p": "31-32 (5.2 Pla inclinat)"
+    },
+    {
+     "id": "rcd1-067",
+     "n": 67,
+     "tema": 2,
+     "q": "D'acord amb la normativa del Reial decret legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut bàsic de l'empleat públic, quina de les següents és una causa de pèrdua de la condició de funcionari?",
+     "o": [
+      "Tenir la titulació exigida.",
+      "Tenir complerts setze anys i no excedir, si s'escau, l'edat màxima de jubilació forçosa.",
+      "La sanció disciplinària de separació del servei que tingui caràcter ferm.",
+      "La renúncia a la condició de funcionari manifestada de veu."
+     ],
+     "a": 2,
+     "e": "Entre les causes de pèrdua de la condició de funcionari (TREBEP art. 63), el temari hi posa la «Sanció disciplinària que suposi la separació del servei amb caràcter ferm».\n✗ «Tenir la titulació exigida»: Tenir la titulació exigida és un requisit d'accés a la funció pública, no una causa de pèrdua.\n✗ «Tenir complerts setze anys i no excedir, si s'escau, l'edat màxima de jubilació forçosa»: Tenir 16 anys i no excedir l'edat de jubilació forçosa és un requisit d'accés; la causa de pèrdua és la jubilació.\n✗ «La renúncia a la condició de funcionari manifestada de veu»: La renúncia ha de ser escrita («Renúncia escrita de l'interessat»), no de veu.",
+     "p": "6 (Pèrdua de la condició de funcionari) i  18 (requisits d'accés)"
+    },
+    {
+     "id": "rcd1-068",
+     "n": 68,
+     "tema": 7,
+     "q": "Segons el Decret 276/2016, qui determina inicialment el nivell de comandament d'una intervenció?",
+     "o": [
+      "El cap d'intervenció.",
+      "El cap de coordinació territorial.",
+      "El cap de coordinació de la Sala Central de Bombers.",
+      "El subdirector general operatiu."
+     ],
+     "a": 1,
+     "e": "Literal: «El nivell de comandament el determina el Cap de coordinació territorial» segons la informació rebuda, l'escenari de la situació i les instruccions establertes.\n✗ «El cap d'intervenció»: El cap d'intervenció pot demanar que es canviï el nivell (nivell variable), però no el determina inicialment.\n✗ «El cap de coordinació de la Sala Central de Bombers»: El cap de coordinació de la SCB només transmet la decisió del SGO quan es demana un nivell variable.\n✗ «El subdirector general operatiu»: El SGO decideix els canvis de nivell (nivell variable) a petició del cap d'intervenció o del cap de coordinació territorial, però no el fixa inicialment.",
+     "p": "135 (1.2 SISCOM, Característiques)"
+    },
+    {
+     "id": "rcd1-069",
+     "n": 69,
+     "tema": 25,
+     "q": "Segons el manual d'intervenció bàsica en incendis forestals, què pot indicar una columna de fum partida?",
+     "o": [
+      "Que l'efecte del vent sobre el front de foc és pràcticament nul.",
+      "Que hi ha combustió intensa de materials molt disponibles.",
+      "Que hi ha vents canviants o inestabilitat atmosfèrica, com pot ser una tempesta propera.",
+      "Que es tracta de diversos focs a causa de la presència de focus secundaris."
+     ],
+     "a": 2,
+     "e": "Literal: «Una columna partida, pot indicar vents canviants o la presència d'inestabilitat atmosfèrica (com pot ser una tempesta propera)».\n✗ «Que l'efecte del vent sobre el front de foc és pràcticament nul»: Això ho indica la columna vertical: «l'efecte del vent és escàs».\n✗ «Que hi ha combustió intensa de materials molt disponibles»: El manual no fa aquesta interpretació de la columna partida; el color de la columna informa del tipus de combustible i de la seva humitat.\n✗ «Que es tracta de diversos focs a causa de la presència de focus secundaris»: El nombre de focus és un element diferent de la lectura de la columna; el manual no associa la columna partida a la presència de focus secundaris.",
+     "p": "22 (3.2 Anàlisi bàsic: descripció de la columna de fum)"
+    },
+    {
+     "id": "rcd1-070",
+     "n": 70,
+     "tema": 20,
+     "q": "De quins 11 elements obligatoris consta l'EPI pesant?",
+     "o": [
+      "Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna urbana, jaqueta d'intervenció pesant, etiqueta identificativa amb el nom, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes d'intervenció de cuir.",
+      "Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna frontal, jaqueta d'intervenció pesant, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes d'intervenció de cuir.",
+      "Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna urbana, jaqueta d'intervenció pesant, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes d'intervenció de cuir.",
+      "Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna urbana, jaqueta d'intervenció pesant, etiqueta identificativa amb el nom, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes forestals."
+     ],
+     "a": 0,
+     "e": "La taula de l'EPI pesant té 11 elements obligatoris: polo, pantaló d'intervenció, cinturó personal, casc pesant F1, llanterna urbana, jaqueta pesant, etiqueta identificativa amb nom, emissora portàtil, guants, sobrepantaló i botes d'intervenció de cuir.\n✗ «Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna frontal, jaqueta d'intervenció pesant, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes d'intervenció de cuir»: Només té 10 elements: hi falta l'etiqueta identificativa, i hi posa llanterna frontal en lloc d'urbana.\n✗ «Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna urbana, jaqueta d'intervenció pesant, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes d'intervenció de cuir»: Només té 10 elements: hi falta l'etiqueta identificativa amb el nom.\n✗ «Polo, pantaló d'intervenció, cinturó personal, casc d'intervenció pesant F1, llanterna urbana, jaqueta d'intervenció pesant, etiqueta identificativa amb el nom, emissora portàtil, guants d'intervenció, sobrepantaló d'intervenció, botes forestals»: Les botes de l'EPI pesant són d'intervenció de cuir, no forestals.",
+     "p": "12 (2.4.2 EPI pesant)"
+    },
+    {
+     "id": "rcd1-071",
+     "n": 71,
+     "tema": 6,
+     "q": "Quin és l'objecte principal de la Llei 5/1994, de 4 de maig?",
+     "o": [
+      "Regular exclusivament les funcions dels bombers professionals de la Generalitat.",
+      "Regular l'ordenació general dels serveis de prevenció, extinció d'incendis i salvaments, així com l'estructura i el règim estatutari del Cos de Bombers.",
+      "Regular únicament els serveis municipals de prevenció i extinció d'incendis.",
+      "Establir les competències de protecció civil de les administracions públiques catalanes."
+     ],
+     "a": 1,
+     "e": "Objecte de la Llei 5/1994 (art. 1): l'ordenació general de les accions i els serveis de prevenció i extinció d'incendis i de salvaments a Catalunya, la fixació de l'estructura i el règim estatutari del Cos de Bombers de la Generalitat i el finançament d'aquests serveis.\n✗ «Regular exclusivament les funcions dels bombers professionals de la Generalitat»: No regula «exclusivament» els bombers professionals: ordena tots els serveis de prevenció, extinció i salvaments.\n✗ «Regular únicament els serveis municipals de prevenció i extinció d'incendis»: No regula «únicament» els serveis municipals; inclou el Cos de Bombers de la Generalitat.\n✗ «Establir les competències de protecció civil de les administracions públiques catalanes»: Les competències de protecció civil les regula la Llei 4/1997, de protecció civil de Catalunya.",
+     "p": "116 (Llei 5/1994, art. 1 Objecte)",
+     "res": 1
+    },
+    {
+     "id": "rcd1-072",
+     "n": 72,
+     "tema": 8,
+     "q": "Quin dels següents sistemes permet inundar més de pressa amb escuma un local sota rasant?",
+     "o": [
+      "Escuma de baixa expansió.",
+      "Escuma de mitjana expansió.",
+      "Escuma d'alta expansió.",
+      "Escuma de molt alta expansió."
+     ],
+     "a": 2,
+     "e": "L'alta expansió (més de 200:1) serveix «per omplir grans espais tancats (hangars, magatzems)» pel gran volum de bombolles: és la que inunda més de pressa un local sota rasant.\n✗ «Escuma de baixa expansió»: La baixa expansió (fins a 20:1) té gran projecció i adherència, però genera poc volum d'escuma.\n✗ «Escuma de mitjana expansió»: La mitjana expansió (20:1 a 200:1) omple volums mitjans; genera menys volum que l'alta.\n✗ «Escuma de molt alta expansió»: La classificació del temari només té baixa, mitjana i alta expansió; la «molt alta» no hi surt.",
+     "p": "31 (escumes segons l'expansió); Tema 13,  48",
+     "res": 1
+    },
+    {
+     "id": "rcd1-073",
+     "n": 73,
+     "tema": 12,
+     "q": "Quina de les definicions següents correspon a la clau d'escomesa d'una instal·lació domèstica de gas?",
+     "o": [
+      "És el dispositiu de tall més proper a l'edifici, accionable des de l'exterior, que permet interrompre el pas de gas a la instal·lació comuna que alimenta l'immoble. La seva accessibilitat és habitualment de grau 2 o 3 per a la subministradora.",
+      "És la clau d'inici de la instal·lació individual d'un usuari. Separa la instal·lació comuna de la instal·lació individual i permet interrompre el pas de gas només a aquell abonat.",
+      "Situada immediatament a l'entrada del comptador o del regulador quan aquest es connecta directament al comptador.",
+      "Dispositiu de tall situat al límit de propietat i accessible des de l'exterior, que permet interrompre el pas de gas a la instal·lació receptora. Ha de ser clarament identificable. La seva accessibilitat és de grau 1 o 2 des de zona pública, tant per l'empresa subministradora com per als serveis d'emergència."
+     ],
+     "a": 3,
+     "e": "El manual defineix la clau d'escomesa com el «dispositiu de tall situat al límit de propietat i accessible des de l'exterior, que permet interrompre el pas de gas a la instal·lació receptora», amb accessibilitat de grau 1 o 2 des de zona pública.\n✗ «És el dispositiu de tall més proper a l'edifici, accionable des de l'exterior, que permet interrompre el pas de gas a la instal·lació comuna que alimenta l'immoble. La seva accessibilitat és habitualment de grau 2 o 3 per a la subministradora»: És la definició de la clau d'edifici (que no sempre existeix), amb accessibilitat de grau 2 o 3.\n✗ «És la clau d'inici de la instal·lació individual d'un usuari. Separa la instal·lació comuna de la instal·lació individual i permet interrompre el pas de gas només a aquell abonat»: És la definició de la clau d'usuari, que separa la instal·lació comuna de la individual.\n✗ «Situada immediatament a l'entrada del comptador o del regulador quan aquest es connecta directament al comptador»: És la definició de la clau de comptador.",
+     "p": "44-45 (claus de pas de gas)",
+     "res": 1
+    },
+    {
+     "id": "rcd1-074",
+     "n": 74,
+     "tema": 16,
+     "q": "Indica quina tipologia de porta es caracteritza per tenir una estructura interior totalment metàl·lica amb un premarc i marc metàl·lic de gran resistència:",
+     "o": [
+      "Fullola.",
+      "Massissa.",
+      "Cuirassada.",
+      "Blindada."
+     ],
+     "a": 2,
+     "e": "El manual defineix la porta cuirassada com la que té «estructura interior totalment metàl·lica, premarc i marc metàl·lic de gran resistència».\n✗ «Fullola»: La fullola és una porta interior poc resistent, amb un tancament senzill.\n✗ «Massissa»: La de fusta massissa és una porta exterior robusta amb diversos punts de tancament, però no té estructura metàl·lica.\n✗ «Blindada»: La blindada és de fusta massissa amb reforços metàl·lics puntuals i un premarc només parcialment metàl·lic.",
+     "p": "21 (tipus de porta)",
+     "res": 1
+    },
+    {
+     "id": "rcd1-075",
+     "n": 75,
+     "tema": 17,
+     "q": "Quin nom rep la xarxa de comunicacions exclusiva per als serveis d'emergència de Catalunya?",
+     "o": [
+      "TETRA.",
+      "TBS.",
+      "RESCAT.",
+      "DECOM."
+     ],
+     "a": 2,
+     "e": "Literal: «La xarxa RESCAT és la infraestructura de comunicacions exclusiva per a serveis d'emergència i seguretat a Catalunya», gestionada per la Generalitat.\n✗ «TETRA»: TETRA és l'estàndard tecnològic en què es basa la xarxa RESCAT, no el nom de la xarxa.\n✗ «TBS»: La TBS és l'antena repetidora a través de la qual l'emissora es connecta a la xarxa RESCAT.\n✗ «DECOM»: DECOM no surt al temari com a xarxa de comunicacions; és un distractor.",
+     "p": "18-20 (5 La xarxa Rescat)",
+     "res": 1
+    },
+    {
+     "id": "rcd1-076",
+     "n": 76,
+     "tema": 21,
+     "q": "El cicle de gestió d'emergències es basa en les conegudes quatre fases fonamentals. Quina de les següents seqüències és CORRECTA?",
+     "o": [
+      "Reducció, resposta, rehabilitació i rescat.",
+      "Reducció, preparació, resposta i recuperació.",
+      "Prevenció, planificació, intervenció i reconstrucció.",
+      "Preparació, protecció, rescat i recuperació."
+     ],
+     "a": 1,
+     "e": "El model distingeix quatre fases fonamentals: «Reducció (Mitigation), Preparació (Preparedness), Resposta (Response), Recuperació (Recovery)». La correcció oficial només elimina l'expressió «les 4R» i manté les fases.\n✗ «Reducció, resposta, rehabilitació i rescat»: Rehabilitació i rescat no són fases del cicle; hi falten la preparació i la recuperació.\n✗ «Prevenció, planificació, intervenció i reconstrucció»: Prevenció, planificació, intervenció i reconstrucció no són els noms que fa servir el temari per a les fases.\n✗ «Preparació, protecció, rescat i recuperació»: Protecció i rescat no són fases del cicle, i hi falten la reducció i la resposta.",
+     "p": "5 (1.1 El cicle de la gestió d'emergències) + Correccions, Tema 21, punt 1.1",
+     "res": 1
+    },
+    {
+     "id": "rcd1-077",
+     "n": 77,
+     "tema": 26,
+     "q": "En un accident de trànsit, si ens trobem amb un gran vessament de gasolina, quina d'aquestes mesures de prevenció és millor com a criteri de seguretat?",
+     "o": [
+      "Escuma.",
+      "Sepiolita.",
+      "Ventilador.",
+      "Explosímetre."
+     ],
+     "a": 0,
+     "e": "El manual diu que quan hi ha combustible vessat «es prioritza l'ús d'escuma de baixa expansió o, en menor mesura, absorbents», i que amb benzina «el segellat dels vessaments sovint es fa amb escuma per evitar l'emanació de vapors inflamables».\n✗ «Sepiolita»: La sepiolita és un absorbent (Tema 27): el manual l'admet només «en menor mesura» davant l'escuma.\n✗ «Ventilador»: Ventilar no impedeix que el vessament continuï emetent vapors, i els pot desplaçar cap a fonts d'ignició; no és la mesura que dona el manual.\n✗ «Explosímetre»: L'explosímetre només mesura la concentració de vapors inflamables; no elimina ni redueix el risc.\n⚠ Discutible: «millor com a criteri de seguretat» és valoratiu, i el temari també preveu els absorbents per als vessaments.",
+     "p": "14 (2.7 Vehicles de benzina i gestió de vessaments); Tema 27,  25-28 (sepiolita)",
+     "res": 1
+    }
+   ]
+  },
+  {
    "nom": "Propi 1",
    "font": "Propi · elaborat amb l'estil dels exàmens oficials 81/21–81/25",
    "preguntes": [
