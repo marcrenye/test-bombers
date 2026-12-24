@@ -119,9 +119,9 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .steps i.f{background:var(--ok);border-color:var(--ok)}
 .empty{text-align:center;padding:30px 10px;color:var(--mute)}
 .legend{font-size:14px;color:var(--mute);margin:8px 0 0;padding-inline-start:18px}
-.card.estudi{display:flex;align-items:center;gap:14px;padding:14px 18px;margin-bottom:14px;text-decoration:none;color:var(--ink);border:1.5px solid var(--red)}
-.card.estudi .ei{font-size:26px}.card.estudi b{display:block;font-size:18px;color:var(--red)}.card.estudi small{color:var(--mute);font-size:14px}
-.card.estudi .ea{margin-left:auto;font-size:22px;color:var(--red)}
+.hdr-r{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+a.estudi{color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:4px 12px;white-space:nowrap}
+a.estudi:hover{background:rgba(255,255,255,.15)}
 .fold>h2{cursor:pointer;display:flex;align-items:center;gap:10px;margin-bottom:2px!important;user-select:none}
 .fold>h2::after{content:"▸";margin-left:auto;font-size:18px;color:var(--mute);transition:transform .15s}
 .fold.open>h2::after{transform:rotate(90deg)}
@@ -180,7 +180,8 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2c3 6 10 9 10 18a10 10 0 0 1-20 0c0-5 3-8 5-10 0 4 2 6 4 6-1-5 0-10 1-14z" fill="#ffd100"/><path d="M17 16c2 3 5 5 5 9a5 5 0 0 1-10 0c0-3 2-4 3-5 0 2 1 3 2 3-1-2-1-5 0-7z" fill="#c8102e"/></svg>
       <h1>Test Bombers</h1>
     </div>
-    <span class="hint" id="ver" style="color:#ffd9de;font-size:13px;text-align:right"></span>
+    <div class="hdr-r"><a class="estudi" href="https://marcrenye.github.io/estudi-bombers/" target="_blank" rel="noopener" title="Obre l'aplicació d'estudi">📚 Estudi ↗</a>
+    <span class="hint" id="ver" style="color:#ffd9de;font-size:13px;text-align:right"></span></div>
   </div>
   <nav class="tabs" role="tablist">
     <button class="tab" id="tab-new" role="tab" aria-selected="true">Nou test</button>
@@ -400,7 +401,6 @@ function viewSetup(){
   const max=pool().length;if(cfg.n>max)cfg.n=max;if(cfg.n<1&&max)cfg.n=Math.min(20,max);
   const all=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
   app.innerHTML=`
-  <a class="card estudi" href="https://marcrenye.github.io/estudi-bombers/" target="_blank" rel="noopener"><span class="ei">📚</span><span><b>Aplicació d'estudi</b><small>Obre l'app d'estudi de Bombers</small></span><span class="ea">↗</span></a>
   <div class="sec"><h2>Seleccions guardades</h2>
     ${(()=>{const P=presetList();
       const cur=[...cfg.temes].sort((a,b)=>a-b).join(",");
