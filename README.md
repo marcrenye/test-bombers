@@ -14,3 +14,6 @@ Aplicació web per preparar l'examen tipus test de l'oposició de Bomber/a de la
 - `data/tema-XX.json`: preguntes de cada tema.
 
 Per afegir preguntes només cal actualitzar el fitxer del tema i `data/index.json`.
+
+## Instal·lació (PWA)
+Es pot instal·lar al mòbil i funciona sense connexió. `manifest.webmanifest` té el nom i les icones; `sw.js` desa una còpia de tots els fitxers i `pwa.js` mostra el botó «Instal·la». La còpia es renova sola quan canvia `versio` a `data/index.json`: s'ha de canviar sempre que es publica.
