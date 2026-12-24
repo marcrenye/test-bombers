@@ -3216,7 +3216,7 @@
    "of": null,
    "d": 1,
    "enum": 1,
-   "q": "Quins tipus de descontaminació descriu el manual NRBQ a l'apartat 5.3?",
+   "q": "En una intervenció NRBQ, segons el mètode que s'utilitza, quins tipus de descontaminació contempla el manual?",
    "o": [
     "A l'aire (venteig); amb aigua (baix o alt cabal); química/biològica; per absorció amb sepiolita",
     "A l'aire (venteig); amb aigua sense recollida; amb aigua i recollida; per encapsulament",
@@ -3224,7 +3224,7 @@
     "A l'aire (venteig); amb aigua (baix o alt cabal); química/biològica; per encapsulament"
    ],
    "a": 3,
-   "e": "Apartat 5.3: tipus de descontaminació. Són quatre:\n• A l'aire (venteig).\n• Amb aigua (baix o alt cabal).\n• Química/biològica.\n• Per encapsulament.\nL'absorció amb sepiolita és una maniobra de mitigació; «sense recollida» i «amb recollida» és com desdobla l'aigua la llista de l'ABD; «seca» i «de víctima contaminada» provenen d'altres llistes.",
+   "e": "El manual d'intervenció bàsica en riscos NRBQ (MAN.RRTT.000) classifica la descontaminació en quatre tipus segons el mètode:\n• A l'aire (venteig): per a substàncies molt volàtils o gasos lleugers.\n• Amb aigua, de baix o alt cabal: la més habitual i versàtil. En baix cabal cal recollir l'aigua.\n• Química/biològica: amb productes que neutralitzen o inactiven el contaminant (solucions sabonoses, agents amfòters, hipoclorit al 0,5 %).\n• Per encapsulament: s'emboliquen i se segellen els objectes. No elimina el contaminant.\nParanys dels distractors:\n• L'absorció amb sepiolita és una maniobra de mitigació, no un tipus de descontaminació.\n• Partir l'aigua en «sense recollida» i «amb recollida» és com ho llista l'Àrea Bàsica de Descontaminació (ABD), i aquesta opció no hi posa la química/biològica.\n• «Seca» i «de víctima contaminada» no són tipus d'aquesta classificació. La de víctima contaminada és un dels mètodes que es poden aplicar a l'ABD.",
    "p": "31-32"
   },
   {
@@ -3250,7 +3250,7 @@
    "of": null,
    "d": 1,
    "enum": 1,
-   "q": "Quins equips de detecció radiològica i nuclear recull el manual NRBQ (apartat 2.3.2)?",
+   "q": "En una intervenció NRBQ, quins equips de detecció radiològica i nuclear recull el manual?",
    "o": [
     "Dosímetres individuals, radiòmetre i espectròmetre portàtil (Raman, FTIR)",
     "Dosímetres individuals, radiòmetre i detector d'isòtops",
@@ -3267,7 +3267,7 @@
    "of": null,
    "d": 1,
    "enum": 1,
-   "q": "Quins detectors químics esmenta el manual NRBQ com a sistemes de detecció habituals per a Bombers (apartat 2.3.1)?",
+   "q": "En una intervenció NRBQ, quins detectors químics esmenta el manual com a sistemes de detecció habituals per a Bombers?",
    "o": [
     "Tires o reactius líquids de pH; detector amb sensors catalítics i/o electroquímics; espectròmetres portàtils (Raman, FTIR); detector d'isòtops",
     "Tires o reactius líquids de pH; detector amb sensors catalítics i/o electroquímics; tubs colorimètrics",
