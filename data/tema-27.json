@@ -19,7 +19,8 @@
    ],
    "a": 1,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 323: líquid inflamable (3) que reacciona amb l'aigua i desprèn gasos inflamables. ✔\n• 333 (sense X): segons la taula és una matèria líquida pirofòrica; la X davant indicaria a més reacció violenta amb l'aigua.\n• 223: comença per 2, per tant el perill principal és un gas, no un líquid.\n• 423: comença per 4, per tant és un sòlid inflamable.",
-   "p": "12"
+   "p": "12",
+   "niv": "D"
   },
   {
    "id": "t27-o002",
@@ -37,7 +38,8 @@
    ],
    "a": 1,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Groc (reactivitat): el 2 indica que és possible un canvi químic violent a temperatures i pressions elevades. ✔\n• Blau (salut): aquí aniria el «perill per a la salut».\n• Blanc (riscos específics): aquí s'indica, per exemple, que no s'ha d'usar aigua.\n«Provoca o afavoreix la combustió» descriu un comburent, no el valor 2 del groc.",
-   "p": "14"
+   "p": "14",
+   "niv": "D"
   },
   {
    "id": "t27-o003",
@@ -56,7 +58,8 @@
    "a": 1,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• Classe 9 (barres verticals negres a la meitat superior): matèries i objectes perillosos diversos. ✔\n• Classe 5.2: peròxids orgànics.\n• Classe 8: matèries corrosives.\nL'etiqueta sí que forma part de l'ADR.",
    "p": "12",
-   "eimg": "img/t27-etiquetes-adr.jpg"
+   "eimg": "img/t27-etiquetes-adr.jpg",
+   "niv": "N"
   },
   {
    "id": "t27-o004",
@@ -74,7 +77,8 @@
    ],
    "a": 0,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• 5.2: peròxids orgànics. ✔\n• 5.1: matèries comburents.\n• 4.3: matèries que en contacte amb l'aigua desprenen gasos inflamables.\n• 6.1: matèries tòxiques.\n• 6.2: matèries infeccioses.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-o005",
@@ -92,7 +96,8 @@
    ],
    "a": 3,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• Classe 7: matèries radioactives. ✔\n• Classe 1: matèries i objectes explosius.\n• Classe 3: líquids inflamables.\n• Classe 8: matèries corrosives.",
-   "p": "6 i 12"
+   "p": "6 i 12",
+   "niv": "F"
   },
   {
    "id": "t27-o006",
@@ -110,7 +115,8 @@
    ],
    "a": 2,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Blau: risc per a la salut.\n• Vermell: inflamabilitat.\n• Groc: reactivitat.\n• Blanc: riscos específics (per exemple, no usar aigua).\nTruc: el vermell és el foc i el blau la salut; els distractors intercanvien els colors.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t27-o007",
@@ -128,7 +134,8 @@
    ],
    "a": 0,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• 4.3: matèries que en contacte amb l'aigua desprenen gasos inflamables («perillós amb humitat»). ✔\n• 4.2: matèries susceptibles d'inflamació espontània.\n• Classe 1: matèries i objectes explosius.\n• Classe 9: matèries i objectes perillosos diversos.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-o008",
@@ -146,7 +153,8 @@
    ],
    "a": 3,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Vermell: inflamabilitat.\n• Groc: reactivitat.\n• Blau: salut.\n• Blanc: risc específic.\nLa corrosivitat i la radioactivitat no són quadrants propis: van com a símbols dins del risc específic (blanc).",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t27-o009",
@@ -165,7 +173,8 @@
    "a": 1,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• 2.1: gasos inflamables. ✔\n• 2.2: gasos no inflamables i no tòxics.\n• 2.3: gasos tòxics.\n• Classe 1: matèries i objectes explosius.",
    "p": "12",
-   "eimg": "img/t27-etiquetes-adr.jpg"
+   "eimg": "img/t27-etiquetes-adr.jpg",
+   "niv": "F"
   },
   {
    "id": "t27-o010",
@@ -183,7 +192,8 @@
    ],
    "a": 0,
    "e": "L'exemple del manual: placa «33/1203» = gasolina, substància altament inflamable.",
-   "p": "11-12"
+   "p": "11-12",
+   "niv": "F"
   },
   {
    "id": "t27-o011",
@@ -201,7 +211,8 @@
    ],
    "a": 3,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Groc (reactivitat): l'1 indica inestable en cas d'escalfament. ✔\n• Blau (salut): l'1 seria «poc perillós per a la salut».\n• Vermell (inflamabilitat): l'1 seria inflamable per sobre de 93 ºC.\n• Blanc (risc específic): és on aniria el risc corrosiu.",
-   "p": "14"
+   "p": "14",
+   "niv": "D"
   },
   {
    "id": "t27-o012",
@@ -219,7 +230,8 @@
    ],
    "a": 0,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 423: 4 = sòlid inflamable (perill principal) que amb l'aigua desprèn gasos (2) inflamables (3). ✔\n• A la taula del manual apareix com a X423; la X indica que la reacció amb l'aigua és violenta.\nEl codi no indica sublimació ni estats trifàsics: el primer número diu que és un sòlid.",
-   "p": "11-12"
+   "p": "11-12",
+   "niv": "N"
   },
   {
    "id": "t27-o013",
@@ -237,7 +249,8 @@
    ],
    "a": 1,
    "e": "Cada risc té el seu pla especial a Catalunya segons el manual:\n• PLASEQCAT: pla d'emergència exterior del sector químic (instal·lacions industrials). ✔\n• TRANSCAT: accidents en el transport de mercaderies perilloses per carretera i ferrocarril.\n• RADCAT: emergències radiològiques.\n• INFOCAT: incendis forestals.\nNEUCAT i QUIMICAT no són plans per a accidents greus a la indústria química.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t27-o014",
@@ -255,7 +268,8 @@
    ],
    "a": 0,
    "e": "Al rombe NFPA 704 el vèrtex superior és el vermell (inflamabilitat), amb aquests valors:\n• 4: inflamable per sota de 25 ºC.\n• 3: inflamable per sota de 37 ºC.\n• 2: inflamable per sota de 93 ºC → el gasoil (52 ºC) porta un 2. ✔\n• 1: inflamable per sobre de 93 ºC.\nLa salut és el quadrant blau, no el vèrtex superior.",
-   "p": "13-14"
+   "p": "13-14",
+   "niv": "D"
   },
   {
    "id": "t27-o015",
@@ -273,7 +287,8 @@
    ],
    "a": 2,
    "e": "El panell taronja ADR té dues parts i unes regles de lectura:\n• X davant del codi: reacció violenta amb l'aigua (incompatible amb l'aigua). ✔\n• Primer número: perill principal.\n• Número repetit: increment del perill.\nLa corrosivitat és el número 8 i la toxicitat el 6, no la X.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t27-o016",
@@ -291,7 +306,8 @@
    ],
    "a": 2,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• Classe 5: comburents (5.1) i peròxids orgànics (5.2). ✔\n• Classe 2: gasos.\n• Classe 3: líquids inflamables.\n• Classe 6: matèries tòxiques (6.1) i infeccioses (6.2).",
-   "p": "12"
+   "p": "12",
+   "niv": "F"
   },
   {
    "id": "t27-o017",
@@ -309,7 +325,8 @@
    ],
    "a": 1,
    "e": "El panell taronja ADR té dues parts i unes regles de lectura:\n• Part superior: codi de perill (2 o 3 xifres). ✔\n• Part inferior: número ONU (4 xifres), que identifica la substància (ex.: 1203 = gasolina).\nEl panell no indica el tipus d'extinció ni el tipus de cisterna.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t27-o018",
@@ -327,7 +344,8 @@
    ],
    "a": 3,
    "e": "En el codi de perill ADR, cada xifra indica un perill:\n• 6: toxicitat. ✔\n• 8: corrosivitat.\n• 2: emissió de gasos.\n• 3: inflamabilitat de líquids.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t27-o019",
@@ -345,7 +363,8 @@
    ],
    "a": 1,
    "e": "El panell taronja ADR té dues parts i unes regles de lectura:\n• Primera xifra del codi de perill: el perill principal. ✔\n• Número repetit: increment del perill.\n• X davant: reacció violenta amb l'aigua.\n• Número ONU (part inferior): identifica la substància concreta.\nLa classe del producte va a l'etiqueta romboidal, no a la primera xifra del codi.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t27-o020",
@@ -363,7 +382,8 @@
    ],
    "a": 0,
    "e": "El número ONU és un número de 4 xifres que identifica la substància (ex. 1203 = gasolina).",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t27-g001",
@@ -378,7 +398,8 @@
    ],
    "a": 2,
    "e": "NRBQ: nuclear, radiològic, biològic o químic (en anglès CBRN).",
-   "p": "4"
+   "p": "4",
+   "niv": "F"
   },
   {
    "id": "t27-g002",
@@ -393,7 +414,8 @@
    ],
    "a": 2,
    "e": "Evolució de les emergències NRBQ segons el manual (Tema 27, apartat 1.2):\n• Anys 80 i 90: Txernòbil (1986) i Tokaimura (1999) posen el focus en les centrals i el control radiològic. ✔\n• Fukushima (2011): exemple de risc nuclear, però no és dels anys 80 i 90.\n• Goiânia (1987): exemple de risc radiològic (font de cesi-137).\n• Three Mile Island: no apareix al manual.",
-   "p": "4"
+   "p": "4",
+   "niv": "N"
   },
   {
    "id": "t27-g003",
@@ -408,7 +430,8 @@
    ],
    "a": 1,
    "e": "El GRIT es crea el 2020; el desplegament estava previst l'1 de gener de 2021 però la Covid-19 el va avançar.",
-   "p": "4-5"
+   "p": "4-5",
+   "niv": "N"
   },
   {
    "id": "t27-g004",
@@ -423,7 +446,8 @@
    ],
    "a": 1,
    "e": "Estava previst per a l'1 de gener de 2021, però la pandèmia (febrer 2020) va obligar a avançar-lo.",
-   "p": "4-5"
+   "p": "4-5",
+   "niv": "N"
   },
   {
    "id": "t27-g005",
@@ -438,7 +462,8 @@
    ],
    "a": 3,
    "e": "Tres reactors a Tarragona: Vandellós II, Ascó I i Ascó II.",
-   "p": "5"
+   "p": "5",
+   "niv": "N"
   },
   {
    "id": "t27-g006",
@@ -453,7 +478,8 @@
    ],
    "a": 3,
    "e": "Catalunya té 234 instal·lacions radioactives (més de la meitat a Barcelona i rodalia); 164 són les indústries Seveso.",
-   "p": "5"
+   "p": "5",
+   "niv": "N"
   },
   {
    "id": "t27-g007",
@@ -468,7 +494,8 @@
    ],
    "a": 1,
    "e": "Cada risc té el seu pla especial a Catalunya segons el manual:\n• RADCAT: emergències radiològiques. ✔\n• PENTA: risc nuclear.\n• PLASEQCAT: sector químic (indústria).\n• TRANSCAT: transport de mercaderies perilloses.",
-   "p": "5"
+   "p": "5",
+   "niv": "F"
   },
   {
    "id": "t27-g008",
@@ -483,7 +510,8 @@
    ],
    "a": 2,
    "e": "Cada accident és l'exemple d'un risc al manual:\n• Goiânia (Brasil, 1987): font de cesi-137 d'un hospital abandonat; risc radiològic. ✔\n• Txernòbil (1986) i Fukushima (2011): exemples de risc nuclear.\n• Tokaimura (1999): esmentat a l'evolució històrica (seguretat de les centrals).",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g009",
@@ -498,7 +526,8 @@
    ],
    "a": 2,
    "e": "La principal dificultat radica en la detecció, perquè no és habitual tenir aparells de mesura.",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g010",
@@ -513,7 +542,8 @@
    ],
    "a": 0,
    "e": "A Catalunya es mouen uns 9 milions de tones anuals i hi ha 164 indústries Seveso.",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g011",
@@ -528,7 +558,8 @@
    ],
    "a": 3,
    "e": "Hi ha 164 indústries Seveso; 234 són les instal·lacions radioactives (trampa).",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g012",
@@ -543,7 +574,8 @@
    ],
    "a": 1,
    "e": "Cada risc té el seu pla especial a Catalunya segons el manual:\n• TRANSCAT: accidents en el transport de mercaderies perilloses per carretera i ferrocarril. ✔\n• PLASEQCAT: instal·lacions industrials del sector químic.\n• RADCAT: emergències radiològiques.\n• PROCICAT: és un altre pla citat a l'evolució, no el del transport.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t27-g013",
@@ -558,7 +590,8 @@
    ],
    "a": 3,
    "e": "L'accident d'IQOXE (Tarragona, 2020), amb explosió d'una planta química.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t27-g014",
@@ -573,7 +606,8 @@
    ],
    "a": 3,
    "e": "El risc químic és el més freqüent i perillós per la indústria química i el volum de transport.",
-   "p": "8"
+   "p": "8",
+   "niv": "F"
   },
   {
    "id": "t27-g015",
@@ -588,7 +622,8 @@
    ],
    "a": 2,
    "e": "Sovint tenen origen en errors humans, barreges incompatibles o reaccions fora de control, més que en grans fuites.",
-   "p": "8"
+   "p": "8",
+   "niv": "F"
   },
   {
    "id": "t27-g016",
@@ -603,7 +638,8 @@
    ],
    "a": 0,
    "e": "L'efecte dòmino es propaga per quatre mecanismes (Tema 27, apartat 1.8):\n• Radiació tèrmica (calor que encén dipòsits propers).\n• Ones de sobrepressió (trenquen estructures o contencions).\n• Projecció de fragments (impacten altres instal·lacions).\n• Fuites secundàries (fallida d'equips propers).\nLa dilució amb aigua no hi és ✔: és una maniobra de mitigació.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t27-g017",
@@ -618,7 +654,8 @@
    ],
    "a": 0,
    "e": "Prevenció de l'efecte dòmino segons el manual:\n• Operativa (bombers): refredar estructures properes (tancs, vàlvules, canonades). ✔\n• Operativa: actuar ràpidament sobre fonts secundàries i avaluar l'efecte de cada acció.\n• Industrial: separacions de seguretat, parets tallafocs, dipòsits sectoritzats i sistemes automàtics.\nEls ventiladors no ATEX poden provocar ignició, i la dilució és poc recomanable.",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t27-g018",
@@ -633,7 +670,8 @@
    ],
    "a": 1,
    "e": "Sistemes d'identificació que recull el manual:\n• SGA (Sistema Globalment Harmonitzat): és el de les Nacions Unides. ✔\n• CLP: reglament de la UE que integra els criteris del SGA.\n• ADR: transport de mercaderies perilloses per carretera.\n• NFPA 704: rombe de perill per a dipòsits d'instal·lacions fixes.",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t27-g019",
@@ -648,7 +686,8 @@
    ],
    "a": 0,
    "e": "El panell taronja ADR té dues parts i unes regles de lectura:\n• Número repetit: increment del perill. ✔\n• X davant: reacció violenta amb l'aigua.\n• Primer número: perill principal.\nLa repetició no vol dir dos productes ni cisterna buida.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t27-g020",
@@ -663,7 +702,8 @@
    ],
    "a": 2,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 333: matèria líquida pirofòrica. ✔\n• 323: líquid inflamable que reacciona amb l'aigua.\n• 22: gas refrigerat.\n«Líquid molt inflamable» seria el 33 (inflamabilitat repetida), no el 333.",
-   "p": "12"
+   "p": "12",
+   "niv": "D"
   },
   {
    "id": "t27-g021",
@@ -678,7 +718,8 @@
    ],
    "a": 3,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 606: matèria infecciosa. ✔\n• 90: matèria perillosa diversa.\n• 539: peròxid orgànic inflamable.\nEl 66 indicaria toxicitat incrementada (6 repetit), no infecció.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-g022",
@@ -693,7 +734,8 @@
    ],
    "a": 2,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 99: matèria perillosa diversa transportada en calent. ✔\n• 90: matèria perillosa diversa (sense cap altre risc afegit).\n• 606: matèria infecciosa.\nLes matèries radioactives són la classe 7 de l'ADR.",
-   "p": "12"
+   "p": "12",
+   "niv": "D"
   },
   {
    "id": "t27-g023",
@@ -708,7 +750,8 @@
    ],
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 44: sòlid inflamable que, a temperatura elevada, es troba en estat fos. ✔\n• X423: sòlid inflamable que reacciona violentament amb l'aigua.\n• 539: peròxid orgànic inflamable.\n• 22: gas refrigerat.",
-   "p": "12"
+   "p": "12",
+   "niv": "D"
   },
   {
    "id": "t27-g024",
@@ -723,7 +766,8 @@
    ],
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 22: gas refrigerat. ✔\n• 99: matèria perillosa diversa transportada en calent.\n• 33: líquid molt inflamable (3 repetit); a l'exemple, 33/1203 és la gasolina.\n• 20: gas sense perill afegit; no és a la taula.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-g025",
@@ -738,7 +782,8 @@
    ],
    "a": 1,
    "e": "Segons la forma de la cisterna o contenidor (Tema 27, apartat 2.2.3):\n• El·líptica: no pot estar pressuritzada; abaixa el centre de gravetat; per a líquids. ✔\n• Circular: resisteix millor la pressió; per a productes a pressió (GLP, amoníac, clor).\n• Criogènica (amb aïllament tèrmic): gasos liquats com el nitrogen o l'oxigen.\n• Cuba d'acer inoxidable petita: corrosius o tòxics en quantitats moderades.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t27-g026",
@@ -753,7 +798,8 @@
    ],
    "a": 1,
    "e": "Segons la forma de la cisterna o contenidor (Tema 27, apartat 2.2.3):\n• Circular: resisteix millor la pressió interior; GLP, amoníac, clor. ✔\n• El·líptica: no pressuritzada; líquids.\n• Criogènica: gasos liquats com el nitrogen o l'oxigen.\n• Cuba d'acer inoxidable petita: corrosius o tòxics en quantitats moderades.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t27-g027",
@@ -768,7 +814,8 @@
    ],
    "a": 2,
    "e": "Segons la forma de la cisterna o contenidor (Tema 27, apartat 2.2.3):\n• Criogènica (amb aïllament tèrmic): gasos liquats com el nitrogen o l'oxigen. ✔\n• Circular: GLP i altres productes a pressió.\n• El·líptica: líquids com la gasolina.\n• Cuba d'acer inoxidable petita: corrosius o tòxics.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t27-g028",
@@ -783,7 +830,8 @@
    ],
    "a": 2,
    "e": "Cada sistema d'identificació té el seu àmbit:\n• Dipòsits fixos o mòbils de la indústria química (no transportats per carretera): rombe NFPA 704 i REACH-CLP. ✔\n• Transport per carretera: ADR (panell taronja i etiquetes).\n• SGA: sistema d'etiquetatge de les Nacions Unides.\nEl RID i el codi Hazchem no són les normatives que cita el manual per a instal·lacions fixes.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t27-g029",
@@ -798,7 +846,8 @@
    ],
    "a": 0,
    "e": "Comparació entre el rombe NFPA 704 i el panell taronja ADR:\n• Estat d'agregació: el rombe NFPA no l'indica; el panell ADR sí. ✔\n• Incompatibilitat amb l'aigua: el rombe sí que la indica (cal tenir-ho en compte en extinció o refredament).\n• Inflamabilitat i salut: el rombe les indica (quadrants vermell i blau).",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t27-g030",
@@ -813,7 +862,8 @@
    ],
    "a": 0,
    "e": "Al rombe NFPA 704, el quadrant blau (salut) té aquests nivells:\n• 4: mortal. ✔\n• 3: molt perillós.\n• 2: perillós.\n• 1: poc perillós.\n• 0: sense risc.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t27-g031",
@@ -828,7 +878,8 @@
    ],
    "a": 0,
    "e": "Al rombe NFPA 704, el quadrant vermell (inflamabilitat) té aquests nivells:\n• 4: inflamable per sota de 25 ºC. ✔\n• 3: per sota de 37 ºC.\n• 2: per sota de 93 ºC.\n• 1: per sobre de 93 ºC.\n• 0: no s'inflama.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t27-g032",
@@ -843,7 +894,8 @@
    ],
    "a": 2,
    "e": "Segons els sistemes de detecció in situ (Tema 27, apartat 2.3):\n• Espectròmetres portàtils (Raman, FTIR): identifiquen compostos per anàlisi de l'espectre. ✔\n• Tires reactives de pH: canvien de color davant determinades substàncies.\n• Sensors catalítics i/o electroquímics: mesuren gasos inflamables, oxigen, CO, H₂S...\n• Tubs colorimètrics: canvien de color i alguns determinen quantitats en ppm.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t27-g033",
@@ -858,7 +910,8 @@
    ],
    "a": 2,
    "e": "Segons els sistemes de detecció in situ (Tema 27, apartat 2.3):\n• Tubs colorimètrics: canvien de color davant alguns productes; altres determinen quantitats en ppm. ✔\n• Espectròmetres FTIR: identifiquen compostos per l'espectre.\n• Radiòmetres: nivell de radiació ambiental.\n• Dosímetres individuals: exposició acumulada del personal.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t27-g034",
@@ -873,7 +926,8 @@
    ],
    "a": 1,
    "e": "Detecció radiològica i nuclear (Tema 27, apartat 2.3.2):\n• Dosímetres individuals: controlen l'exposició acumulada del personal. ✔\n• Radiòmetre: mesura el nivell de radiació ambiental.\n• Detector d'isòtops: discrimina el tipus de material radioactiu.\nEls gasos inflamables es detecten amb sensors catalítics (detecció química).",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t27-g035",
@@ -888,7 +942,8 @@
    ],
    "a": 2,
    "e": "Detecció radiològica i nuclear (Tema 27, apartat 2.3.2):\n• Detector d'isòtops: discrimina quin material radioactiu hi ha (cobalt-60, cesi-137). ✔\n• Dosímetre individual: exposició acumulada del personal.\n• Radiòmetre: radiació ambiental.\n• Tub colorimètric: és un detector químic.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t27-g036",
@@ -903,7 +958,8 @@
    ],
    "a": 1,
    "e": "Segons la metodologia Font – Flux – Diana (Tema 27, apartat 3.2):\n• Flux: la manera com el risc es propaga des de la font cap a l'entorn. ✔\n• Font: l'origen del problema, el punt on es genera el risc.\n• Diana: les persones, béns o medi exposats que poden resultar afectats.\nEls mitjans d'intervenció no formen part de la metodologia.",
-   "p": "17"
+   "p": "17",
+   "niv": "F"
   },
   {
    "id": "t27-g037",
@@ -918,7 +974,8 @@
    ],
    "a": 1,
    "e": "A l'exemple de la fuita d'amoníac en una planta SEVESO:\n• Font: el punt de fuita a la canonada.\n• Flux: el núvol d'amoníac que avança segons el vent.\n• Dianes potencials: els veïns del barri proper. ✔\nLa zona tèbia és una àrea del zonatge, no un element de la metodologia.",
-   "p": "17"
+   "p": "17",
+   "niv": "F"
   },
   {
    "id": "t27-g038",
@@ -933,7 +990,8 @@
    ],
    "a": 2,
    "e": "Metodologia inversa: s'actua en l'ordre contrari al de la propagació (Tema 27, apartat 3.2.1):\n• Pas 1: protegir les dianes (confinament, evacuació, avisos, EPI). ✔\n• Pas 2: contenir o alterar el flux (abatiment, barreres, ventilació).\n• Pas 3: actuar sobre la font (embridament, taponament, transvasament...).\nPer reconèixer és Font → Flux → Diana; per actuar, a l'inrevés.",
-   "p": "17-18"
+   "p": "17-18",
+   "niv": "N"
   },
   {
    "id": "t27-g039",
@@ -948,7 +1006,8 @@
    ],
    "a": 2,
    "e": "Metodologia inversa: s'actua en l'ordre contrari al de la propagació (Tema 27, apartat 3.2.1):\n• Actuar sobre la font: la part més tècnica i arriscada; es fa quan la situació està controlada. ✔\n• Protegir les dianes: és la primera prioritat operativa.\n• Controlar el flux: aturar o reduir la propagació.\nLa zonificació és una mesura de seguretat, no una fase de la metodologia.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t27-g040",
@@ -963,7 +1022,8 @@
    ],
    "a": 0,
    "e": "La participació de la guàrdia de suport GRIT és una peça fonamental per mantenir la valoració dinàmica.",
-   "p": "19"
+   "p": "19",
+   "niv": "F"
   },
   {
    "id": "t27-g041",
@@ -978,7 +1038,8 @@
    ],
    "a": 2,
    "e": "Les maniobres d'intervenció NRBQ es divideixen en dues categories (Tema 27, apartat 4):\n• Protecció i seguretat (defensives): actuen sobre les dianes, tant la població com els actuants. ✔\n• Contenció i mitigació (ofensives): actuen sobre el flux o sobre la font.",
-   "p": "19"
+   "p": "19",
+   "niv": "F"
   },
   {
    "id": "t27-g042",
@@ -993,7 +1054,8 @@
    ],
    "a": 0,
    "e": "Maniobres de protecció de la població (Tema 27, apartat 4.1):\n• Confinament: especialment efectiu amb núvols tòxics lleugers i temporals. ✔\n• Evacuació: quan el confinament no és segur o la situació és persistent i greu.",
-   "p": "20"
+   "p": "20",
+   "niv": "N"
   },
   {
    "id": "t27-g043",
@@ -1008,7 +1070,8 @@
    ],
    "a": 3,
    "e": "Segons les maniobres de contenció i mitigació (Tema 27, apartat 4.2):\n• Embridament: mordasses, collarets o pinces sobre una canonada o conducte trencat. ✔\n• Taponament: falques i coixins en l'esquerda d'un recipient amb líquid a pressió atmosfèrica.\n• Transvasament: transferir el producte a un altre contenidor segur.\n• Despressurització: obrir controladament una vàlvula de fase gas.",
-   "p": "20"
+   "p": "20",
+   "niv": "N"
   },
   {
    "id": "t27-g044",
@@ -1023,7 +1086,8 @@
    ],
    "a": 3,
    "e": "Els coixins de taponament funcionen amb pressió d'aire, sovint per sota d'1,5 bar.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t27-g045",
@@ -1038,7 +1102,8 @@
    ],
    "a": 2,
    "e": "Segons les maniobres de contenció i mitigació (Tema 27, apartat 4.2):\n• Taponament: líquid a pressió atmosfèrica que s'escapa per una esquerda d'un recipient o cisterna. ✔\n• Gas liquat que perd per una esquerda, brida o vàlvula: reducció de la fuita (cobrir el recipient amb lones).\n• Canonada trencada: embridament.\n• Núvol tòxic en dispersió: abatiment de núvol.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t27-g046",
@@ -1053,7 +1118,8 @@
    ],
    "a": 3,
    "e": "Es fa el transvasament a un GRG nou en zona segura controlant atmosferes amb detectors.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t27-g047",
@@ -1068,7 +1134,8 @@
    ],
    "a": 3,
    "e": "Segons les maniobres de contenció i mitigació (Tema 27, apartat 4.2):\n• Abatiment de núvol (cortina d'aigua polvoritzada): núvols tòxics volàtils com l'amoníac o gasos solubles en aigua. ✔\n• Líquids pesants i inflamables que poden anar a zones baixes: contenció i reconducció (tap amb lones i sorra al clavegueram).\nPer als sòlids que reaccionen amb l'aigua, l'aigua no és cap solució.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t27-g048",
@@ -1083,7 +1150,8 @@
    ],
    "a": 1,
    "e": "Cal seleccionar l'escumogen segons la polaritat i la densitat respecte de l'aigua.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t27-g049",
@@ -1098,7 +1166,8 @@
    ],
    "a": 1,
    "e": "El canvi d'estat de líquid a gas refreda la cisterna o el punt de fuita i pot reduir pressió i cabal.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t27-g050",
@@ -1113,7 +1182,8 @@
    ],
    "a": 0,
    "e": "Es cobreix el recipient per evitar que absorbeixi calor i mantenir la temperatura interior.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t27-g051",
@@ -1128,7 +1198,8 @@
    ],
    "a": 0,
    "e": "La dilució requereix molta aigua i genera més producte a gestionar; és més eficient l'absorció.",
-   "p": "24"
+   "p": "24",
+   "niv": "N"
   },
   {
    "id": "t27-g052",
@@ -1143,7 +1214,8 @@
    ],
    "a": 2,
    "e": "S'apliquen terres i sepiolita; el material absorbent es considera residu contaminat.",
-   "p": "24"
+   "p": "24",
+   "niv": "N"
   },
   {
    "id": "t27-g053",
@@ -1158,7 +1230,8 @@
    ],
    "a": 0,
    "e": "Els ventiladors no ATEX poden generar ignició; es recomana ventilació natural obrint punts alts i baixos.",
-   "p": "25"
+   "p": "25",
+   "niv": "N"
   },
   {
    "id": "t27-g054",
@@ -1173,7 +1246,8 @@
    ],
    "a": 3,
    "e": "Es redueix la pressió obrint controladament una vàlvula de fase gas del dipòsit.",
-   "p": "25"
+   "p": "25",
+   "niv": "N"
   },
   {
    "id": "t27-g055",
@@ -1188,7 +1262,8 @@
    ],
    "a": 3,
    "e": "La contenció i reconducció té tres maniobres (Tema 27, apartat 4.2.11):\n• Maniobra 1: dics i barreres amb mànegues o terra davant d'un líquid que es desplaça.\n• Maniobra 2: tap amb lones i sorra sobre un punt de dispersió (clavegueram). ✔\n• Maniobra 3: recipient de fortuna (basses amb manegots i lones o capses).\nTaponament i embridament són maniobres sobre la font; la supressió de vapors cobreix el vessament amb lones o escuma.",
-   "p": "26"
+   "p": "26",
+   "niv": "N"
   },
   {
    "id": "t27-g056",
@@ -1203,7 +1278,8 @@
    ],
    "a": 0,
    "e": "Segons la zonificació del manual, amb la correcció de la guia (Tema 27, apartat 5.1):\n• Zona calenta: font de contaminació, maniobres d'intervenció directa i punts de descontaminació (ABD). ✔\n• Zona tèbia: transició, preparació logística i EPI de nivell inferior.\n• Zona freda: CCA, coordinació amb altres cossos i personal no operatiu.\nL'ABD és el pas de sortida de la calenta cap a la tèbia.",
-   "p": "28-29"
+   "p": "28-29",
+   "niv": "N"
   },
   {
    "id": "t27-g057",
@@ -1218,7 +1294,8 @@
    ],
    "a": 3,
    "e": "Segons la zonificació del manual, amb la correcció de la guia (Tema 27, apartat 5.1):\n• Zona tèbia: franja de transició amb àrees de preparació logística i personal amb EPI de nivell inferior. ✔\n• Zona calenta: maniobres d'intervenció directa amb EPI complet.\n• Zona freda: CCA i única zona amb personal no operatiu.",
-   "p": "28-29"
+   "p": "28-29",
+   "niv": "F"
   },
   {
    "id": "t27-g058",
@@ -1233,7 +1310,8 @@
    ],
    "a": 3,
    "e": "Segons la zonificació del manual, amb la correcció de la guia (Tema 27, apartat 5.1):\n• Zona freda: lliure de contaminació; CCA, coordinació i única zona amb personal no operatiu o en reserva. ✔\n• Zona tèbia: preparació logística i personal autoritzat amb EPI lleuger.\n• Zona calenta: només equips especialitzats amb EPI complet i tasca assignada.\n• ABD: punt de descontaminació, a la zona calenta com a sortida cap a la tèbia.",
-   "p": "29"
+   "p": "29",
+   "niv": "F"
   },
   {
    "id": "t27-g059",
@@ -1248,7 +1326,8 @@
    ],
    "a": 3,
    "e": "El muntatge del punt de descontaminació ha de ser de les primeres accions i estar operatiu abans d'entrar.",
-   "p": "30"
+   "p": "30",
+   "niv": "F"
   },
   {
    "id": "t27-g060",
@@ -1263,7 +1342,8 @@
    ],
    "a": 0,
    "e": "El manual destaca l'Agència Catalana de Residus; les aigües es poden tractar a les EDAR.",
-   "p": "31"
+   "p": "31",
+   "niv": "N"
   },
   {
    "id": "t27-g061",
@@ -1278,7 +1358,8 @@
    ],
    "a": 1,
    "e": "Tipus de descontaminació (Tema 27, apartat 5.3):\n• A l'aire (venteig): substàncies molt volàtils o gasos lleugers; per exemple, en entorns amb amoníac. ✔\n• Amb aigua (baix o alt cabal): la més habitual i versàtil.\n• Química o biològica: productes que neutralitzen o inactiven (amfòters, hipoclorit al 0,5%).\n• Per encapsulament: embolicar o segellar; no elimina el contaminant.",
-   "p": "31"
+   "p": "31",
+   "niv": "N"
   },
   {
    "id": "t27-g062",
@@ -1293,7 +1374,8 @@
    ],
    "a": 3,
    "e": "En la descontaminació amb baix cabal cal recollir l'aigua contaminada.",
-   "p": "31"
+   "p": "31",
+   "niv": "N"
   },
   {
    "id": "t27-g063",
@@ -1308,7 +1390,8 @@
    ],
    "a": 0,
    "e": "És habitual l'ús de solucions d'hipoclorit sòdic diluïdes al 0,5%.",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t27-g064",
@@ -1323,7 +1406,8 @@
    ],
    "a": 2,
    "e": "S'utilitzen solucions sabonoses o agents amfòters que neutralitzen àcids i bases.",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t27-g065",
@@ -1338,7 +1422,8 @@
    ],
    "a": 0,
    "e": "L'encapsulament evita la dispersió i permet el transport, però no elimina el contaminant.",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t27-g066",
@@ -1353,7 +1438,8 @@
    ],
    "a": 0,
    "e": "Just davant de l'ABD es fa el control d'accessos i ERA (CACE).",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t27-g067",
@@ -1368,7 +1454,8 @@
    ],
    "a": 1,
    "e": "Segons els EPI específics per a riscos NRBQ (Tema 27, apartat 5.5):\n• EN 465: vestits antiesquitxos de tipus 3 o 4. ✔\n• EN 943-2: vestits estancs als gasos tipus 1 ET dels equips d'emergència.\n• EN 943-1: vestits encapsulats per a la indústria química (tipus 1a, 1b i 1c).\n• EN 469: el manual no la cita en aquest apartat.",
-   "p": "33"
+   "p": "33",
+   "niv": "N"
   },
   {
    "id": "t27-g068",
@@ -1383,7 +1470,8 @@
    ],
    "a": 1,
    "e": "No són estancs al gas ni pressuritzats, no tenen protecció tèrmica i s'utilitzen sobre l'EPI habitual.",
-   "p": "33"
+   "p": "33",
+   "niv": "N"
   },
   {
    "id": "t27-g069",
@@ -1398,7 +1486,8 @@
    ],
    "a": 0,
    "e": "Segons els EPI específics per a riscos NRBQ (Tema 27, apartat 5.5):\n• Tipus 1 ET (EN 943-2): és el dels equips d'emergència, amb pressió positiva. ✔\n• Tipus 3 o 4 (EN 465): antiesquitxos; no són estancs al gas.\n• Tipus 1c (EN 943-1): encapsulat amb aire extern, per a la indústria química, no per a bombers.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g070",
@@ -1413,7 +1502,8 @@
    ],
    "a": 3,
    "e": "Vestits encapsulats de l'EN 943-1 (indústria química):\n• Tipus 1b: ERA a fora; permet canviar l'ERA sense treure's el vestit. ✔\n• Tipus 1a: totalment encapsulat, amb l'ERA dins; limitació d'autonomia.\n• Tipus 1c: subministrament d'aire extern; la línia limita el moviment.\nEl tipus 1 ET és de l'EN 943-2 (equips d'emergència).",
-   "p": "34"
+   "p": "34",
+   "niv": "D"
   },
   {
    "id": "t27-g071",
@@ -1428,7 +1518,8 @@
    ],
    "a": 1,
    "e": "Vestits encapsulats de l'EN 943-1 (indústria química):\n• Tipus 1c: la línia d'aire limita el moviment de l'usuari. ✔\n• Tipus 1a: limitació d'autonomia (sol anar amb biampolla).\n• Tipus 1b: l'ERA queda exposat a l'exterior.\nTots tenen pressió positiva.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g072",
@@ -1443,7 +1534,8 @@
    ],
    "a": 2,
    "e": "Evolució de les emergències NRBQ segons el manual (Tema 27, apartat 1.2):\n• Guerra Freda: risc nuclear per un possible conflicte bèl·lic o accidents a centrals. ✔\n• Anys 80 i 90: seguretat de les centrals i control radiològic (Txernòbil, Tokaimura).\n• Globalització i biotecnologia: risc biològic (grip A, COVID-19).\n• Concentració de plantes SEVESO i transport de MP: augment del risc químic.",
-   "p": "4"
+   "p": "4",
+   "niv": "N"
   },
   {
    "id": "t27-g073",
@@ -1458,7 +1550,8 @@
    ],
    "a": 3,
    "e": "Evolució de les emergències NRBQ segons el manual (Tema 27, apartat 1.2):\n• Risc químic: augmenta per la concentració de plantes SEVESO i l'increment del transport de MP. ✔\n• Risc biològic: pren rellevància amb la globalització i la biotecnologia.\n• Risc nuclear: preocupació principal durant la Guerra Freda.",
-   "p": "4"
+   "p": "4",
+   "niv": "N"
   },
   {
    "id": "t27-g074",
@@ -1473,7 +1566,8 @@
    ],
    "a": 2,
    "e": "Amb la pandèmia, el GRIT va assessorar en protecció i va liderar les intervencions, especialment les grans actuacions en residències de gent gran.",
-   "p": "5"
+   "p": "5",
+   "niv": "F"
   },
   {
    "id": "t27-g075",
@@ -1488,7 +1582,8 @@
    ],
    "a": 2,
    "e": "El risc nuclear es produeix per fallades en reactors o per l'alliberament descontrolat de materials fissibles com l'urani o el plutoni. El cesi-137 i el cobalt-60 surten en els exemples de risc radiològic i de detecció.",
-   "p": "5"
+   "p": "5",
+   "niv": "F"
   },
   {
    "id": "t27-g076",
@@ -1503,7 +1598,8 @@
    ],
    "a": 3,
    "e": "El risc radiològic es relaciona amb fonts en instal·lacions mèdiques, industrials o de recerca i no implica fissió nuclear, però pot exposar persones a altes dosis de radiació.",
-   "p": "5"
+   "p": "5",
+   "niv": "N"
   },
   {
    "id": "t27-g077",
@@ -1518,7 +1614,8 @@
    ],
    "a": 3,
    "e": "El risc radiològic és present també a la xarxa viària (transport de classe 7 de l'ADR) i en determinats escenaris d'obra pública que utilitzen instruments de mesura amb fonts radioactives.",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g078",
@@ -1533,7 +1630,8 @@
    ],
    "a": 0,
    "e": "El risc biològic inclou els salvaments de persones en ambients insalubres o amb obesitat mòrbida, així com el salvament d'animals no domèstics.",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g079",
@@ -1548,7 +1646,8 @@
    ],
    "a": 3,
    "e": "El manual afirma que Catalunya tota sola suma més transports de mercaderies perilloses que la resta del territori nacional i és la comunitat amb més entrades i sortides d'aquests productes.",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t27-g080",
@@ -1563,7 +1662,8 @@
    ],
    "a": 0,
    "e": "El manual indica que NRBQ es coneix en anglès com a CBRN (Chemical, Biological, Radiological and Nuclear).",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t27-g081",
@@ -1578,7 +1678,8 @@
    ],
    "a": 2,
    "e": "Elements comuns de tots els riscos NRBQ (Tema 27, apartat 1.5):\n• Alta complexitat tècnica.\n• Necessitat d'identificació precoç.\n• Elevat risc per als intervinents.\n• Possibilitat d'efectes massius o a llarg termini.\n• Importància de la comunicació i la coordinació interinstitucional.\n«Efectes limitats sempre a l'entorn immediat» és el contrari del que diu el manual. ✔",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t27-g082",
@@ -1593,7 +1694,8 @@
    ],
    "a": 3,
    "e": "Tipologies d'incident per manipulació de productes químics (Tema 27, apartat 1.7.2):\n• Barreges o reaccions descontrolades: productes incompatibles combinats (ex.: netejadors amb lleixiu o àcids). ✔\n• Incendis químics: inflamació de líquids volàtils o dards de foc.\n• Explosions: acumulació de gasos inflamables o ruptura de contenidors a pressió.\n• Fuites o vessaments: ruptures de dipòsits, vàlvules defectuoses, sobrepressions o errors de manipulació.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t27-g083",
@@ -1608,7 +1710,8 @@
    ],
    "a": 2,
    "e": "En els accidents de transport, els bombers intervenen al lloc, però també hi tenen responsabilitats l'expedidor i el transportista, segons la normativa de referència.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t27-g084",
@@ -1623,7 +1726,8 @@
    ],
    "a": 2,
    "e": "Prevenció de l'efecte dòmino segons el manual:\n• Prevenció industrial: separacions de seguretat, parets tallafocs i dipòsits sectoritzats, i sistemes automàtics. ✔\n• Nivell operatiu (bombers): actuar sobre fonts secundàries i refredar estructures properes.\nAbatiment de núvols, confinament i despressurització són maniobres d'intervenció, no de disseny industrial.",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t27-g085",
@@ -1638,7 +1742,8 @@
    ],
    "a": 1,
    "e": "Sistemes d'identificació que recull el manual:\n• CLP: norma europea de classificació, etiquetatge i envasament; integra els criteris del SGA. ✔\n• ADR: transport de mercaderies perilloses per carretera.\n• SGA: sistema globalment harmonitzat de les Nacions Unides.\n• PLASEQCAT: pla d'emergència exterior del sector químic (no és un sistema d'identificació).",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t27-g086",
@@ -1653,7 +1758,8 @@
    ],
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 539: peròxid orgànic inflamable. ✔\n• 606: matèria infecciosa.\n• 99: matèria perillosa diversa transportada en calent.\nLes matèries radioactives són la classe 7, no un codi 5xx.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-g087",
@@ -1668,7 +1774,8 @@
    ],
    "a": 0,
    "e": "Segons la forma de la cisterna o contenidor (Tema 27, apartat 2.2.3):\n• Cuba d'acer inoxidable petita: corrosius o tòxics en quantitats moderades. ✔\n• Criogènica: gasos liquats com el nitrogen o l'oxigen.\n• Circular: productes a pressió (GLP, amoníac, clor).\n• El·líptica: líquids com la gasolina.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t27-g088",
@@ -1683,7 +1790,8 @@
    ],
    "a": 0,
    "e": "Quan l'etiquetatge no és clar, o el contenidor ha estat destruït, cal utilitzar sistemes de detecció in situ.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t27-g089",
@@ -1698,7 +1806,8 @@
    ],
    "a": 1,
    "e": "Segons els sistemes de detecció in situ (Tema 27, apartat 2.3):\n• Sensors catalítics i/o electroquímics: gasos inflamables, oxigen, CO, H₂S... ✔\n• Tires o reactius de pH: canvien de color.\n• Espectròmetres (Raman, FTIR): identifiquen compostos per l'espectre.\n• Detector d'isòtops: és de detecció radiològica.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t27-g090",
@@ -1713,7 +1822,8 @@
    ],
    "a": 0,
    "e": "Detecció radiològica i nuclear (Tema 27, apartat 2.3.2):\n• Radiòmetre: mesura el nivell de radiació ambiental. ✔\n• Dosímetres individuals: dosi acumulada de cada bomber.\n• Detector d'isòtops: identifica el material radioactiu.\nEls microorganismes es detecten amb sensors biològics.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t27-g091",
@@ -1728,7 +1838,8 @@
    ],
    "a": 3,
    "e": "Segons els sistemes de detecció in situ (Tema 27, apartat 2.3):\n• Biològica: proves ràpides (antigen, PCR) i sensors d'aire i superfície. ✔\n• Química: tires de pH, sensors catalítics, espectròmetres i tubs colorimètrics.\n• Radiològica: dosímetres, radiòmetres i detector d'isòtops.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t27-g092",
@@ -1743,7 +1854,8 @@
    ],
    "a": 2,
    "e": "La valoració inicial ha de permetre entendre quina és la substància o agent implicat, com s'està propagant i a qui o què està afectant.",
-   "p": "16"
+   "p": "16",
+   "niv": "F"
   },
   {
    "id": "t27-g093",
@@ -1758,7 +1870,8 @@
    ],
    "a": 1,
    "e": "Segons la metodologia Font – Flux – Diana (Tema 27, apartat 3.2):\n• Avaluar la font: entendre el risc inicial (mida, naturalesa, estat físic i evolució prevista). ✔\n• Analitzar el flux: cap on va el perill i a quina velocitat.\n• Identificar les dianes: persones, instal·lacions i infraestructures que es poden afectar.\n• Confinar o evacuar: és l'acció de protegir les dianes.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t27-g094",
@@ -1773,7 +1886,8 @@
    ],
    "a": 0,
    "e": "Segons la metodologia Font – Flux – Diana (Tema 27, apartat 3.2):\n• Diana: també els serveis d'emergència en accés a la zona calenta (i persones, instal·lacions, infraestructures, medi). ✔\n• El vent que desplaça el núvol: flux.\n• El clavegueram per on corre el producte: flux.\n• El punt de fuita de la canonada: font.",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t27-g095",
@@ -1788,7 +1902,8 @@
    ],
    "a": 1,
    "e": "Actuar sobre la font és la part més tècnica i arriscada; s'ha de fer quan la situació està controlada i els intervinents disposen d'informació, EPI i suport adequat.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t27-g096",
@@ -1803,7 +1918,8 @@
    ],
    "a": 3,
    "e": "Metodologia inversa: s'actua en l'ordre contrari al de la propagació (Tema 27, apartat 3.2.1):\n• Contenir o alterar el flux: abatiment de núvols, barreres de contenció ✔, ventilació forçada i tall de canals.\n• Protegir les dianes: confinament i avís a la població.\n• Actuar sobre la font: embridament de la canonada.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t27-g097",
@@ -1818,7 +1934,8 @@
    ],
    "a": 2,
    "e": "Maniobres de protecció de la població (Tema 27, apartat 4.1):\n• Evacuació: quan el confinament no és segur o la situació és persistent i greu. ✔\n• Confinament: especialment efectiu amb núvols tòxics lleugers i temporals.\nPer tant, un núvol lleuger i temporal no exigeix evacuar, i l'evacuació no es fa abans de valorar.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t27-g098",
@@ -1833,7 +1950,8 @@
    ],
    "a": 0,
    "e": "Abans de l'embridament cal netejar i identificar el tipus de canonada i el producte implicat per escollir el sistema més adequat.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t27-g099",
@@ -1848,7 +1966,8 @@
    ],
    "a": 1,
    "e": "En el taponament cal una maceta per introduir les falques, la falca ha de fer la pressió justa i cal parar atenció que falcar no engrandeixi l'esquerda.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t27-g100",
@@ -1863,7 +1982,8 @@
    ],
    "a": 0,
    "e": "La supressió de vapors consisteix a cobrir el vessament creant una cobertura no estanca que freni la producció de vapors, amb lones o escumes.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t27-g101",
@@ -1878,7 +1998,8 @@
    ],
    "a": 1,
    "e": "En detectar la fuita de propà, es tanca el pas des de la vàlvula general exterior i es talla l'alimentació elèctrica per evitar la ignició.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t27-g102",
@@ -1893,7 +2014,8 @@
    ],
    "a": 1,
    "e": "La mitigació del risc s'ha de realitzar sempre sota supervisió d'un expert per la seva dificultat i complexitat.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t27-g103",
@@ -1908,7 +2030,8 @@
    ],
    "a": 2,
    "e": "Per diluir, cal que el producte sigui soluble i no reaccioni perillosament amb l'aigua.",
-   "p": "24"
+   "p": "24",
+   "niv": "N"
   },
   {
    "id": "t27-g104",
@@ -1923,7 +2046,8 @@
    ],
    "a": 3,
    "e": "Despressuritzar busca reduir la pressió a l'interior del recipient i reduir la probabilitat de fallada mecànica del continent, obrint controladament una vàlvula de fase gas.",
-   "p": "25"
+   "p": "25",
+   "niv": "N"
   },
   {
    "id": "t27-g105",
@@ -1938,7 +2062,8 @@
    ],
    "a": 0,
    "e": "La contenció i reconducció té tres maniobres (Tema 27, apartat 4.2.11):\n• Maniobra 1: dics i barreres amb mànegues o terra davant d'un líquid que es desplaça.\n• Maniobra 2: tap amb lones i sorra sobre un punt del clavegueram.\n• Maniobra 3: recipient de fortuna que contingui la fuita (basses o capses). ✔\nLa cortina d'aigua polvoritzada és l'abatiment de núvol.",
-   "p": "26"
+   "p": "26",
+   "niv": "N"
   },
   {
    "id": "t27-g106",
@@ -1953,7 +2078,8 @@
    ],
    "a": 3,
    "e": "Objectius del zonatge (Tema 27, apartat 5.1):\n• Reduir l'exposició al risc.\n• Evitar la propagació de la contaminació.\n• Organitzar els recursos operatius de forma eficient.\n• Assegurar el pas obligat per a la descontaminació. ✔\nPermetre el pas lliure entre zones o concentrar recursos a la calenta va en contra del zonatge.",
-   "p": "28"
+   "p": "28",
+   "niv": "F"
   },
   {
    "id": "t27-g107",
@@ -1968,7 +2094,8 @@
    ],
    "a": 3,
    "e": "Segons la zonificació del manual, amb la correcció de la guia (Tema 27, apartat 5.1):\n• Zona calenta: només equips especialitzats amb EPI complet i tasca assignada. ✔\n• Zona tèbia: personal autoritzat amb EPI de nivell inferior o roba de suport.\n• Zona freda: CCA i personal no operatiu o en reserva.",
-   "p": "28"
+   "p": "28",
+   "niv": "F"
   },
   {
    "id": "t27-g108",
@@ -1983,7 +2110,8 @@
    ],
    "a": 1,
    "e": "Criteris per definir el zonatge (Tema 27, apartat 5.1.4):\n• Naturalesa del risc (gas, líquid, aerosol, radiació...).\n• Capacitat de detecció.\n• Condicions ambientals (vent, pendents, drenatge).\n• Tipologia d'espai (urbà, confinat, industrial, sanitari).\n• Morfologia del focus (puntual, dispers, mòbil). ✔\nLes dotacions, l'horari de l'empresa o la distància al parc no són criteris.",
-   "p": "29"
+   "p": "29",
+   "niv": "F"
   },
   {
    "id": "t27-g109",
@@ -1998,7 +2126,8 @@
    ],
    "a": 3,
    "e": "Bones pràctiques de zonatge segons el manual:\n• Revisar i adaptar el zonatge si canvien el vent o la dispersió.\n• Delimitar amb cintes, cons, vehicles o elements naturals.\n• Personal de control en punts clau (CACE i descontaminació).\nEl que NO es pot fer és passar persones o equips de la zona calenta a la freda sense l'ABD. ✔",
-   "p": "29"
+   "p": "29",
+   "niv": "F"
   },
   {
    "id": "t27-g110",
@@ -2013,7 +2142,8 @@
    ],
    "a": 1,
    "e": "La descontaminació evita que la substància de la zona calenta:\n• Contamini persones (bombers, víctimes, sanitaris).\n• Es propagui a vehicles, hospitals o infraestructures.\n• Generi un segon focus de risc (zona tèbia contaminada). ✔\n• Faci perdre el control de l'escenari.\nNo substitueix la zona calenta, l'EPI complet ni la fitxa de seguretat.",
-   "p": "30"
+   "p": "30",
+   "niv": "F"
   },
   {
    "id": "t27-g111",
@@ -2028,7 +2158,8 @@
    ],
    "a": 1,
    "e": "Les aigües residuals es poden tractar a les EDAR; els materials contaminats es recullen en contenidors específics i es classifiquen segons el Codi Europeu de Residus.",
-   "p": "31"
+   "p": "31",
+   "niv": "N"
   },
   {
    "id": "t27-g112",
@@ -2043,7 +2174,8 @@
    ],
    "a": 2,
    "e": "En la verificació final s'utilitzen sistemes de detecció i només en cas d'absència de contaminació es pot autoritzar l'accés a zona freda o a serveis mèdics.",
-   "p": "31"
+   "p": "31",
+   "niv": "F"
   },
   {
    "id": "t27-g113",
@@ -2058,7 +2190,8 @@
    ],
    "a": 0,
    "e": "L'ABD és la porta de sortida de la zona calenta cap a la zona tèbia dins l'àrea general d'operacions (AGO).",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t27-g114",
@@ -2073,7 +2206,8 @@
    ],
    "a": 3,
    "e": "L'ABD és un element de seguretat per als primers intervinents: el primer equip que entri a la zona calenta ha de tenir garantida la sortida amb seguretat i, per tant, la descontaminació.",
-   "p": "33"
+   "p": "33",
+   "niv": "F"
   },
   {
    "id": "t27-g115",
@@ -2088,7 +2222,8 @@
    ],
    "a": 0,
    "e": "Aplicacions habituals dels vestits antiesquitxos (Tema 27, apartat 5.5.1):\n• Intervencions amb líquids corrosius i/o inflamables.\n• Descontaminació de companys amb vestits NRBQ complets. ✔\n• Treballs amb mobilitat sense necessitat de pressió positiva.\nNo són estancs al gas (no serveixen per a gasos tòxics concentrats) ni tenen protecció tèrmica.",
-   "p": "33"
+   "p": "33",
+   "niv": "F"
   },
   {
    "id": "t27-g116",
@@ -2103,7 +2238,8 @@
    ],
    "a": 0,
    "e": "La baixa transpirabilitat dels vestits antiesquitxos obliga a limitar el temps d'exposició i controlar l'estrès tèrmic.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g117",
@@ -2118,7 +2254,8 @@
    ],
    "a": 2,
    "e": "Tots els vestits tipus 1 ET disposen de pressió positiva per evitar l'entrada de contaminants en cas de fissura o trencament; les costures i unions són hermètiques.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g118",
@@ -2133,7 +2270,8 @@
    ],
    "a": 1,
    "e": "Els equips encapsulats de l'EN 943-1 (tipus 1a, 1b i 1c) són per als treballadors de la indústria química, però no per als equips de bombers, que fan servir el tipus 1 ET (EN 943-2).",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g119",
@@ -2148,7 +2286,8 @@
    ],
    "a": 0,
    "e": "Vestits encapsulats de l'EN 943-1 (indústria química):\n• Tipus 1a (ERA dins): molt segur però amb limitació d'autonomia; sol anar amb biampolla. ✔\n• Tipus 1b (ERA a fora): l'ERA queda exposat; hi ha fundes opcionals.\n• Tipus 1c (aire extern): la línia limita el moviment.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g120",
@@ -2163,7 +2302,8 @@
    ],
    "a": 2,
    "e": "Vestits encapsulats de l'EN 943-1 (indústria química):\n• Tipus 1b: la pressió positiva es genera amb una connexió específica entre l'ERA i el vestit. ✔\n• Tipus 1c: línia d'aire connectada a una font externa (ampolles o compressor).\n• Tipus 1a: l'ERA va dins del vestit.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g121",
@@ -2178,7 +2318,8 @@
    ],
    "a": 1,
    "e": "El Tipus 1c porta una línia d'aire externa i disposa d'una vàlvula automàtica que canvia a l'ERA si la pressió externa cau.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-g122",
@@ -2193,7 +2334,8 @@
    ],
    "a": 1,
    "e": "Evolució de les emergències NRBQ segons el manual (Tema 27, apartat 1.2):\n• Risc biològic: pren rellevància amb la globalització i la biotecnologia (grip A, COVID-19). ✔\n• Risc nuclear: Guerra Freda.\n• Risc químic: concentració de plantes SEVESO i increment del transport de MP.",
-   "p": "4"
+   "p": "4",
+   "niv": "F"
   },
   {
    "id": "t27-g123",
@@ -2208,7 +2350,8 @@
    ],
    "a": 3,
    "e": "Cada accident és l'exemple d'un risc al manual:\n• Txernòbil (1986) i Fukushima (2011): risc nuclear, amb evacuacions i zones d'exclusió. ✔\n• Goiânia (1987): risc radiològic.\n• IQOXE (Tarragona, 2020): risc químic.\n• Tokaimura (1999): evolució històrica dels riscos.",
-   "p": "5"
+   "p": "5",
+   "niv": "N"
   },
   {
    "id": "t27-g124",
@@ -2223,7 +2366,8 @@
    ],
    "a": 1,
    "e": "Catalunya té 234 instal·lacions radioactives, més de la meitat de les quals són a Barcelona i la seva rodalia. A Tarragona hi ha els reactors nuclears (Vandellós II, Ascó I i Ascó II).",
-   "p": "5"
+   "p": "5",
+   "niv": "N"
   },
   {
    "id": "t27-g125",
@@ -2238,7 +2382,8 @@
    ],
    "a": 2,
    "e": "El manual indica que les fonts de risc químic són la indústria química, les xarxes d'oleoductes, gasoductes i etilenoductes, i el transport de matèries perilloses per carretera i ferrocarril.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t27-g126",
@@ -2253,7 +2398,8 @@
    ],
    "a": 0,
    "e": "Tot i tenir orígens diferents, els accidents nuclears i radiològics comparteixen base científica: la radiació ionitzant. La fissió és pròpia del risc nuclear, però no del radiològic.",
-   "p": "8"
+   "p": "8",
+   "niv": "N"
   },
   {
    "id": "t27-g127",
@@ -2268,7 +2414,8 @@
    ],
    "a": 0,
    "e": "Tipologies d'incident per manipulació de productes químics (Tema 27, apartat 1.7.2):\n• Explosions: acumulació de gasos inflamables o ruptura de contenidors a pressió (sobreescalfament o reaccions violentes). ✔\n• Barreges descontrolades: netejadors domèstics amb lleixiu o àcids.\n• Incendis químics: inflamació de líquids volàtils, materials contaminats o dards de foc.\nL'expedidor i el transportista hi tenen responsabilitats en els accidents de transport, però no són una causa d'explosió.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t27-g128",
@@ -2283,7 +2430,8 @@
    ],
    "a": 3,
    "e": "Accidents en el transport de matèries perilloses:\n• Sense afectació de la càrrega: incendis en frens ✔, xocs, sortides de via.\n• Amb afectació de la càrrega: fuites, incendis del producte, explosions, trencament de vàlvules.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t27-g129",
@@ -2298,7 +2446,8 @@
    ],
    "a": 2,
    "e": "Què informa el rombe NFPA 704:\n• Si el producte és incompatible amb l'aigua (important en extinció i refredament). ✔\n• No informa de l'estat d'agregació (sí que ho fa el panell ADR).\n• El número ONU i la classe ADR són del sistema de transport (panell i etiquetes), no del rombe.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t27-g130",
@@ -2313,7 +2462,8 @@
    ],
    "a": 2,
    "e": "L'exemple del manual descriu una font radiològica d'una màquina antiga de gammagrafia industrial. La font de cesi-137 d'un hospital abandonat correspon a l'accident de Goiânia.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t27-g131",
@@ -2328,7 +2478,8 @@
    ],
    "a": 1,
    "e": "En l'exemple, s'utilitzen sensors biològics per detectar l'eventual presència de Bacillus anthracis (àntrax), sense resultat positiu.",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t27-g132",
@@ -2343,7 +2494,8 @@
    ],
    "a": 0,
    "e": "Entre la documentació complementària, el manual cita la fitxa de seguretat (MSDS o FDS) del producte, els projectes o registres industrials, els plànols actualitzats i els contactes tècnics de l'empresa.",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t27-g133",
@@ -2358,7 +2510,8 @@
    ],
    "a": 1,
    "e": "Segons la metodologia Font – Flux – Diana (Tema 27, apartat 3.2):\n• Analitzar el flux: identificar cap on va el perill i a quina velocitat. ✔\n• Avaluar la font: mida i estat físic del risc inicial.\n• Identificar les dianes: víctimes directes i potencials.\n• Tapar la fuita: és una acció sobre la font.",
-   "p": "17"
+   "p": "17",
+   "niv": "F"
   },
   {
    "id": "t27-g134",
@@ -2373,7 +2526,8 @@
    ],
    "a": 3,
    "e": "Les maniobres d'intervenció NRBQ es divideixen en dues categories:\n• Contenció i mitigació (ofensives): actuen sobre el flux o sobre la font. ✔\n• Protecció i seguretat (defensives): actuen sobre les dianes, població i actuants.\nEl zonatge i la descontaminació formen part de la seguretat, no de les maniobres ofensives.",
-   "p": "19"
+   "p": "19",
+   "niv": "N"
   },
   {
    "id": "t27-g135",
@@ -2388,7 +2542,8 @@
    ],
    "a": 2,
    "e": "El manual indica que cal una maceta per introduir les falques, que han de fer la pressió justa per limitar la fuita sense engrandir l'esquerda. La mordassa és pròpia de l'embridament.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t27-g136",
@@ -2403,7 +2558,8 @@
    ],
    "a": 0,
    "e": "El transvasament requereix coneixement del producte, sistemes de bombeig adequats i supervisió continuada. Obrir una vàlvula de fase gas és la maniobra de despressuritzar.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t27-g137",
@@ -2418,7 +2574,8 @@
    ],
    "a": 2,
    "e": "L'abatiment de núvol consisteix a projectar aigua polvoritzada amb acortinador, llança o monitor per crear una barrera d'aigua. Les lones i escumes són de la supressió de vapors.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t27-g138",
@@ -2433,7 +2590,8 @@
    ],
    "a": 0,
    "e": "En la maniobra d'absorció (terres i sepiolita), el manual indica que s'ha de considerar el material absorbent utilitzat com a residu contaminat.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t27-g139",
@@ -2448,7 +2606,8 @@
    ],
    "a": 3,
    "e": "Segons la taula resum de maniobres (Tema 27, pàg. 27):\n• Mitigació: abatiment de núvol, supressió de vapors, diluir, absorbir i ventilació ✔.\n• Contenció: embridament, taponament, transvasament, reducció de fuita, tancament/aïllament, despressuritzar i contenció i reconducció.\n• Protecció: confinament i evacuació.",
-   "p": "27"
+   "p": "27",
+   "niv": "D"
   },
   {
    "id": "t27-g140",
@@ -2463,7 +2622,8 @@
    ],
    "a": 3,
    "e": "Segons la zonificació del manual, amb la correcció de la guia (Tema 27, apartat 5.1):\n• Zona freda: CCA, coordinació amb altres cossos i presa de decisions. ✔\n• Zona tèbia: preparació logística (muntatge d'equips, comandaments intermedis, relleus).\n• Zona calenta: font, maniobres directes i ABD.",
-   "p": "29"
+   "p": "29",
+   "niv": "N"
   },
   {
    "id": "t27-g141",
@@ -2478,7 +2638,8 @@
    ],
    "a": 1,
    "e": "El manual indica que els vehicles, especialment les rodes i altres elements que hagin tingut exposició o contacte, també s'han de descontaminar.",
-   "p": "30"
+   "p": "30",
+   "niv": "N"
   },
   {
    "id": "t27-g142",
@@ -2493,7 +2654,8 @@
    ],
    "a": 3,
    "e": "Tipus de descontaminació (Tema 27, apartat 5.3):\n• Amb aigua (baix o alt cabal): la més habitual i versàtil. ✔\n• A l'aire (venteig): es considera passiva; per a substàncies molt volàtils.\n• Per encapsulament: no elimina el contaminant.\n• Química (amb amfòters): neutralitza àcids i bases.",
-   "p": "31"
+   "p": "31",
+   "niv": "F"
   },
   {
    "id": "t27-g143",
@@ -2508,7 +2670,8 @@
    ],
    "a": 1,
    "e": "El vestit antiesquitxos s'utilitza sobre l'EPI habitual d'intervenció i proporciona protecció afegida contra líquids inflamables o corrosius.",
-   "p": "33"
+   "p": "33",
+   "niv": "F"
   },
   {
    "id": "t27-g144",
@@ -2523,7 +2686,8 @@
    ],
    "a": 0,
    "e": "El manual adverteix que no s'han de confondre els vestits EN 943-1 amb el dels equips d'emergència, que ha de ser Tipus 1 ET (Emergency Team), segons l'EN 943-2.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t27-o021",
@@ -2541,7 +2705,8 @@
    ],
    "a": 1,
    "e": "El codi de perill del panell taronja té 2 o 3 xifres:\n• 30: líquid inflamable (3) sense cap altre perill; el 0 completa el codi. ✔\n• 3: una sola xifra no és un codi de perill vàlid.\n• 33: inflamabilitat repetida, és a dir, líquid molt inflamable.\n• 23: gas (2) inflamable (3).",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-o022",
@@ -2559,7 +2724,8 @@
    ],
    "a": 2,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 623: tòxic (6, perill principal) que amb l'aigua emet gasos (2) inflamables (3). ✔\n• 638: tòxic, inflamable i corrosiu.\n• 630: tòxic i inflamable.\n• 266: gas molt tòxic (6 repetit).",
-   "p": "12-13"
+   "p": "12-13",
+   "niv": "D"
   },
   {
    "id": "t27-o023",
@@ -2577,7 +2743,8 @@
    ],
    "a": 0,
    "e": "Els líquids criogènics són gasos liquats a temperatures molt baixes: el manual esmenta la cisterna criogènica amb aïllament tèrmic per a gasos liquats com el nitrogen o l'oxigen (el nitrogen només és líquid per sota de -146,8 °C).",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t27-o024",
@@ -2596,7 +2763,8 @@
    "a": 0,
    "e": "Segons les etiquetes de perill ADR del transport per carretera (Tema 27, pàg. 12-13), cada classe té un color de fons:\n• Classe 1 (explosius): fons taronja, amb la bomba que explota. ✔\n• Classe 2 (gasos): fons vermell (2.1, inflamables), verd (2.2, no tòxics) o blanc (2.3, tòxics).\n• Classe 6 (tòxiques i infeccioses): fons blanc.\n• Classe 8 (corrosives): meitat superior blanca i inferior negra.\nLa pregunta es resol sense imatge: el taronja és exclusiu de la classe 1. Mira l'esquema amb totes les etiquetes.",
    "p": "13",
-   "eimg": "img/t27-etiquetes-adr.jpg"
+   "eimg": "img/t27-etiquetes-adr.jpg",
+   "niv": "N"
   },
   {
    "id": "t27-o025",
@@ -2615,7 +2783,8 @@
    "a": 3,
    "e": "Segons l'ADR, la classe 2 són els gasos, amb tres etiquetes:\n• 2.1: gasos inflamables.\n• 2.2: gasos no inflamables i no tòxics. ✔\n• 2.3: gasos tòxics.\nPer tant són mercaderies perilloses, porten etiqueta i no són classe 9 (diverses).",
    "p": "13",
-   "eimg": "img/t27-etiquetes-adr.jpg"
+   "eimg": "img/t27-etiquetes-adr.jpg",
+   "niv": "N"
   },
   {
    "id": "t27-o026",
@@ -2633,7 +2802,8 @@
    ],
    "a": 3,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• 6.2: matèries infeccioses. ✔\n• 6.1: matèries tòxiques.\n• 5.2: peròxids orgànics.\n• Classe 8: corrosives; classe 9: diverses.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t27-o027",
@@ -2651,7 +2821,8 @@
    ],
    "a": 2,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• 5.2: peròxids orgànics. ✔\n• 5.1: comburents.\n• 4.2: inflamació espontània.\n• 6.2: matèries infeccioses.\nLa classe 5.3 no existeix.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t27-o028",
@@ -2669,7 +2840,8 @@
    ],
    "a": 3,
    "e": "Al quadrant vermell (inflamabilitat) del rombe NFPA 704, el 3 vol dir que la matèria s'inflama per sota de 37 °C, és a dir, que pot encendre's gairebé a qualsevol temperatura ambient. El 4 seria per sota de 25 °C.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t27-o029",
@@ -2687,7 +2859,8 @@
    ],
    "a": 3,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Groc: reactivitat. ✔\n• Vermell: inflamabilitat.\n• Blau: salut.\n• Blanc: riscos específics (per exemple, oxidació o corrosió).",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t27-o030",
@@ -2705,7 +2878,8 @@
    ],
    "a": 2,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• Classe 4 (4.3, «perillós amb humitat»): matèries que amb l'aigua desprenen gasos inflamables. ✔\n• Classe 1: explosius.\n• Classe 2: gasos.\n• Classe 8: corrosives.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t27-o031",
@@ -2723,7 +2897,8 @@
    ],
    "a": 2,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 23: gas (2) inflamable (3). ✔\n• Líquid inflamable: el codi començaria per 3 (ex.: 30).\n• Gas comburent: portaria un 5 (comburent).\nEl codi no té cap xifra per a «gas explosiu».",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-o032",
@@ -2741,7 +2916,8 @@
    ],
    "a": 0,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 268: gas (2) tòxic (6) i corrosiu (8). ✔\n• Gas tòxic i comburent: portaria un 5, no un 8.\n• Gas molt tòxic: el 6 hauria d'estar repetit (266).\n• Líquid tòxic i corrosiu: començaria per 6, no per 2.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-o033",
@@ -2760,7 +2936,8 @@
    "a": 2,
    "e": "L'etiqueta ADR 4.2 (matèries susceptibles d'inflamació espontània) té la meitat superior blanca i la inferior vermella. Les ratlles verticals vermelles i blanques són la 4.1 (sòlids inflamables).",
    "p": "13",
-   "eimg": "img/t27-etiquetes-adr.jpg"
+   "eimg": "img/t27-etiquetes-adr.jpg",
+   "niv": "D"
   },
   {
    "id": "t27-o034",
@@ -2778,7 +2955,8 @@
    ],
    "a": 0,
    "e": "Segons les etiquetes de perill ADR, cada classe correspon a un tipus de mercaderia:\n• Classe 5: comburents (5.1) i peròxids orgànics (5.2). ✔\n• Corrosius: classe 8.\n• Infecciosos: 6.2.\n• Pirofòrics: la taula de codis cita la matèria líquida pirofòrica (333), però no és la classe 5.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t27-o035",
@@ -2796,7 +2974,8 @@
    ],
    "a": 3,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 386: 3 líquid inflamable (perill principal), 8 corrosiu i 6 tòxic. ✔\n• Matèria líquida tòxica i inflamable: començaria per 6 (perill principal tòxic).\n• Sòlid inflamable: començaria per 4.\n• Gas tòxic corrosiu: començaria per 2 (ex.: 268).",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t27-o036",
@@ -2814,7 +2993,8 @@
    ],
    "a": 3,
    "e": "El rombe o diamant de perill NFPA 704 identifica els perills (salut, inflamabilitat, reactivitat i riscos específics) amb colors i números. No identifica el producte concret, a diferència del número ONU del panell ADR.",
-   "p": "14-15"
+   "p": "14-15",
+   "niv": "N"
   },
   {
    "id": "t27-o037",
@@ -2833,7 +3013,8 @@
    "a": 0,
    "e": "L'etiqueta ADR amb ratlles verticals vermelles i blanques i la flama correspon a la classe 4.1, sòlids inflamables. La d'inflamació espontània (4.2) és meitat blanca i meitat vermella.",
    "p": "13",
-   "eimg": "img/t27-etiquetes-adr.jpg"
+   "eimg": "img/t27-etiquetes-adr.jpg",
+   "niv": "N"
   },
   {
    "id": "t27-o038",
@@ -2851,7 +3032,8 @@
    ],
    "a": 0,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 239: gas (2) inflamable (3) amb risc de reacció violenta espontània (9). ✔\n• 238: gas inflamable i corrosiu (8).\n• 233: gas molt inflamable (3 repetit).\n• 223: gas amb el perill de gas incrementat (2 repetit) i inflamable.",
-   "p": "12"
+   "p": "12",
+   "niv": "D"
   },
   {
    "id": "t27-o039",
@@ -2869,7 +3051,8 @@
    ],
    "a": 1,
    "e": "Lectura del panell 669/1541:\n• Part superior 669: 66 = toxicitat repetida (molt tòxic) i 9 = reacció violenta espontània. ✔\n• Part inferior 1541: número ONU, que identifica la substància (cianhidrina d'acetona).\nNo hi ha cap 8 (corrosiu) ni 5 (comburent), i amb el 6 repetit no és «poc tòxic».",
-   "p": "12"
+   "p": "12",
+   "niv": "D"
   },
   {
    "id": "t27-o040",
@@ -2887,7 +3070,8 @@
    ],
    "a": 3,
    "e": "El panell taronja ADR té dues parts i unes regles de lectura:\n• Part superior (236): codi de perill del producte: 2 gas, 3 inflamable, 6 tòxic. ✔\n• Part inferior: número ONU, que és el que identifica el producte concret.\nPer tant, el 236 no identifica el producte (ni és butà) ni té res a veure amb la velocitat.",
-   "p": "12"
+   "p": "12",
+   "niv": "F"
   },
   {
    "id": "t27-d001",
@@ -2903,7 +3087,8 @@
    ],
    "a": 1,
    "e": "Segons la zonificació del manual, amb la correcció de la guia (Tema 27, apartat 5.1):\n• Zona tèbia: àrees de preparació logística (muntatge d'equips, recanvi d'EPI, comandaments intermedis, equips de relleu). ✔\n• Zona freda: CCA, coordinació i personal no operatiu o en reserva.\n• Zona calenta: font, maniobres directes i, segons la correcció, l'ABD com a sortida cap a la tèbia.",
-   "p": "28-29 (guia de correccions)"
+   "p": "28-29 (guia de correccions)",
+   "niv": "D"
   },
   {
    "id": "t27-d002",
@@ -2919,7 +3104,8 @@
    ],
    "a": 2,
    "e": "Metodologia inversa: s'actua en l'ordre contrari al de la propagació (Tema 27, apartat 3.2.1):\n• Flux: abatiment de núvols, barreres, ventilació forçada ✔ i tall de canals de propagació.\n• Font: embridament, taponament, tancament de vàlvules, transvasament, encapsulament i retirada segura.\nPer tant, tancar vàlvules, encapsular i transvasar actuen sobre la font.",
-   "p": "18"
+   "p": "18",
+   "niv": "D"
   },
   {
    "id": "t27-d003",
@@ -2935,7 +3121,8 @@
    ],
    "a": 3,
    "e": "Metodologia inversa: s'actua en l'ordre contrari al de la propagació (Tema 27, apartat 3.2.1):\n• Protegir les dianes: confinament, evacuació, avís a la població, ús d'EPI i zones segures.\n• Contenir el flux: abatiment del núvol tòxic, barreres, ventilació.\nL'abatiment del núvol és una acció sobre el flux, no de protecció de dianes. ✔",
-   "p": "17-18"
+   "p": "17-18",
+   "niv": "N"
   },
   {
    "id": "t27-d004",
@@ -2951,7 +3138,8 @@
    ],
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• X423: sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables. ✔\n• 423 (sense X): no expressa la reacció violenta; queda incomplet.\n• 323: líquid inflamable que reacciona amb l'aigua.\n• 44: sòlid inflamable en estat fos a temperatura elevada.",
-   "p": "11-12"
+   "p": "11-12",
+   "niv": "D"
   },
   {
    "id": "t27-d005",
@@ -2967,7 +3155,8 @@
    ],
    "a": 1,
    "e": "Relació entre els dos sistemes d'etiquetatge:\n• SGA (Sistema Globalment Harmonitzat): és de les Nacions Unides.\n• CLP: reglament de la UE que integra els criteris del SGA a la legislació europea. ✔\nEl CLP no substitueix el SGA: l'incorpora. Els distractors inverteixen l'àmbit de cada sistema.",
-   "p": "10"
+   "p": "10",
+   "niv": "D"
   },
   {
    "id": "t27-d006",
@@ -2983,7 +3172,8 @@
    ],
    "a": 3,
    "e": "Tipologies d'incident per manipulació de productes químics (Tema 27, apartat 1.7.2):\n• Fuites o vessaments: ruptures de dipòsits, vàlvules defectuoses, sobrepressions o errors de manipulació. ✔\n• Explosions: acumulació de gasos inflamables o ruptura de contenidors a pressió per sobreescalfament.\n• Barreges o reaccions descontrolades: combinació de productes incompatibles.\n• Incendis químics: inflamació de líquids volàtils o dards de foc.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t27-d007",
@@ -2999,7 +3189,8 @@
    ],
    "a": 2,
    "e": "Una identificació correcta de la substància permet (Tema 27, apartat 2.1):\n• Determinar la perillositat real del producte.\n• Establir una zonificació i àrees de treball segures.\n• Escollir els EPI adequats.\n• Aplicar maniobres específiques.\n• Comunicar correctament a altres serveis.\nLes responsabilitats de l'expedidor i del transportista surten als accidents de transport, no com a finalitat de la identificació. ✔",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t27-d008",
@@ -3015,7 +3206,8 @@
    ],
    "a": 2,
    "e": "Segons els EPI específics per a riscos NRBQ (Tema 27, apartat 5.5):\n• Tipus 1 ET (EN 943-2): ERA d'una o dues ampolles, combinat amb una línia d'aire externa si hi ha connexió. ✔\n• Tipus 1a (EN 943-1): ERA dins i biampolla per compensar l'autonomia.\n• Tipus 1c (EN 943-1): línia d'aire extern amb vàlvula de canvi a l'ERA.\n• Tipus 1b (EN 943-1): ERA a fora amb connexió específica per a la pressió positiva.",
-   "p": "34"
+   "p": "34",
+   "niv": "D"
   },
   {
    "id": "t27-d009",
@@ -3031,7 +3223,8 @@
    ],
    "a": 3,
    "e": "Segons la taula resum de maniobres (Tema 27, pàg. 27):\n• Contenció: despressuritzar ✔, embridament, taponament, transvasament, reducció de fuita, tancament i contenció i reconducció.\n• Mitigació: abatiment de núvol, supressió de vapors, diluir, absorbir i ventilació.",
-   "p": "27"
+   "p": "27",
+   "niv": "D"
   },
   {
    "id": "t27-d010",
@@ -3047,7 +3240,8 @@
    ],
    "a": 2,
    "e": "Segons els EPI específics per a riscos NRBQ (Tema 27, apartat 5.5):\n• Tipus 1c (EN 943-1): aire extern i ventilació interior que millora el confort i permet jornades més llargues. ✔\n• Tipus 1a (EN 943-1): ERA dins; limitació d'autonomia.\n• Tipus 1b (EN 943-1): ERA a fora; es pot canviar sense treure's el vestit.\n• Tipus 1 ET: és de l'EN 943-2 (equips d'emergència), no de l'EN 943-1.",
-   "p": "34"
+   "p": "34",
+   "niv": "D"
   },
   {
    "id": "t27-d011",
@@ -3063,7 +3257,8 @@
    ],
    "a": 3,
    "e": "Els tres principis generals de la descontaminació (Tema 27, apartat 5.2.1) són:\n• No sortir mai de la zona calenta sense passar per descontaminació.\n• No permetre la sortida d'equips, materials o persones contaminades sense control.\n• Registrar i controlar el material contaminat i la generació de residus.\nEl manual no fixa cap ordre de prioritat entre víctimes i intervinents. ✔",
-   "p": "30"
+   "p": "30",
+   "niv": "N"
   },
   {
    "id": "t27-d012",
@@ -3079,7 +3274,8 @@
    ],
    "a": 0,
    "e": "Procediment general de descontaminació (Tema 27, apartat 5.2.2):\n• Pas 1: avaluació inicial.\n• Pas 2: desvestit controlat.\n• Pas 3: rentat i neutralització.\n• Pas 4: descontaminació d'equips i materials.\n• Pas 5: gestió de residus.\n• Pas 6: verificació final.\nEls distractors avancen el rentat abans del desvestit o posen la verificació abans de la gestió de residus. ✔",
-   "p": "30-31"
+   "p": "30-31",
+   "niv": "D"
   },
   {
    "id": "t27-d013",
@@ -3095,7 +3291,8 @@
    ],
    "a": 1,
    "e": "L'avaluació inicial inclou identificar el tipus de contaminant, determinar el nivell de contaminació (lleu, moderat, greu) i seleccionar el tipus de descontaminació (seca, amb aigua, química). Les altres escales són plausibles però no són les del manual.",
-   "p": "30"
+   "p": "30",
+   "niv": "N"
   },
   {
    "id": "t27-d014",
@@ -3111,7 +3308,8 @@
    ],
    "a": 2,
    "e": "Criteris per dissenyar el zonatge (Tema 27, apartat 5.1.4):\n• Naturalesa del risc.\n• Capacitat de detecció.\n• Condicions ambientals (vent, pendents, drenatge).\n• Tipologia d'espai.\n• Morfologia del focus.\nEl nombre de dotacions no hi és ✔: el zonatge depèn del risc i de l'entorn.",
-   "p": "29"
+   "p": "29",
+   "niv": "D"
   },
   {
    "id": "t27-d015",
@@ -3127,7 +3325,8 @@
    ],
    "a": 1,
    "e": "L'ABD és la porta de sortida de la zona calenta cap a la tèbia; està senyalitzada normalment amb cons i cinta, almenys marcant el límit entre calenta i tèbia, i just davant s'hi fa el CACE. La trampa és situar-la entre la tèbia i la freda.",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t27-d016",
@@ -3143,7 +3342,8 @@
    ],
    "a": 2,
    "e": "El manual diu que tots els materials reutilitzables que han estat a la zona calenta s'han de descontaminar o, si cal, aïllar i destruir, i que també cal descontaminar vehicles (especialment les rodes), eines i comunicacions. Res contaminat pot passar a la zona freda sense descontaminació, i l'encapsulament no elimina el contaminant.",
-   "p": "30"
+   "p": "30",
+   "niv": "N"
   },
   {
    "id": "t27-d017",
@@ -3159,7 +3359,8 @@
    ],
    "a": 0,
    "e": "Segons la metodologia Font – Flux – Diana (Tema 27, apartat 3.2):\n• Font (origen del risc): contenidor amb àcid sulfúric, fuita de clor, font radioactiva desprotegida o una persona infectada en una zona pública. ✔\n• Flux: per exemple, un agent biològic que es transmet per contacte o aerosols.\n• Diana: les persones exposades que poden resultar afectades.\nParany: una persona no sempre és diana; si està infectada, és la font.",
-   "p": "16"
+   "p": "16",
+   "niv": "D"
   },
   {
    "id": "t27-d018",
@@ -3175,7 +3376,8 @@
    ],
    "a": 2,
    "e": "A l'exemple de dilució s'aplica aigua abundant per reduir la concentració i l'acció oxidant del lleixiu i després es recull amb material absorbent. Neutralitzar un hipoclorit amb un àcid seria perillós, i la supressió de vapors és una altra maniobra.",
-   "p": "24"
+   "p": "24",
+   "niv": "D"
   },
   {
    "id": "t27-d019",
@@ -3191,7 +3393,8 @@
    ],
    "a": 0,
    "e": "Els materials contaminats es recullen en contenidors específics i identificats, es classifiquen segons el Codi Europeu de Residus i es traslladen per transportistes autoritzats. El manual destaca la importància de l'Agència Catalana de Residus, però no diu que la classificació sigui segons un catàleg propi.",
-   "p": "31"
+   "p": "31",
+   "niv": "N"
   },
   {
    "id": "t27-d020",
@@ -3208,7 +3411,8 @@
    ],
    "a": 2,
    "e": "Apartat 1.7.2: tipologies d'incidents per manipulació de productes químics. Són quatre:\n• Barreges o reaccions químiques descontrolades.\n• Incendis químics.\n• Explosions.\n• Fuites o vessaments de substàncies perilloses.\nL'efecte dòmino és un fenomen de propagació; amb o sense afectació de la càrrega és la classificació dels accidents de transport; i radiació tèrmica, sobrepressió, fragments i fuites secundàries són els mecanismes de l'efecte dòmino.",
-   "p": "9"
+   "p": "9",
+   "niv": "D"
   },
   {
    "id": "t27-d021",
@@ -3225,7 +3429,8 @@
    ],
    "a": 3,
    "e": "El manual d'intervenció bàsica en riscos NRBQ (MAN.RRTT.000) classifica la descontaminació en quatre tipus segons el mètode:\n• A l'aire (venteig): per a substàncies molt volàtils o gasos lleugers.\n• Amb aigua, de baix o alt cabal: la més habitual i versàtil. En baix cabal cal recollir l'aigua.\n• Química/biològica: amb productes que neutralitzen o inactiven el contaminant (solucions sabonoses, agents amfòters, hipoclorit al 0,5 %).\n• Per encapsulament: s'emboliquen i se segellen els objectes. No elimina el contaminant.\nParanys dels distractors:\n• L'absorció amb sepiolita és una maniobra de mitigació, no un tipus de descontaminació.\n• Partir l'aigua en «sense recollida» i «amb recollida» és com ho llista l'Àrea Bàsica de Descontaminació (ABD), i aquesta opció no hi posa la química/biològica.\n• «Seca» i «de víctima contaminada» no són tipus d'aquesta classificació. La de víctima contaminada és un dels mètodes que es poden aplicar a l'ABD.",
-   "p": "31-32"
+   "p": "31-32",
+   "niv": "D"
   },
   {
    "id": "t27-d022",
@@ -3242,7 +3447,8 @@
    ],
    "a": 0,
    "e": "Apartat 5.4: mètodes de descontaminació aplicables a l'ABD. Són sis:\n• A l'aire.\n• Amb aigua sense recollida (alt cabal).\n• Amb aigua i recollida (baix cabal).\n• Per encapsulament (en sec).\n• Biològica.\n• De víctima contaminada (química o radiològica).\nUna opció s'ha deixat la biològica; la dilució és una maniobra de mitigació; i una altra inverteix els cabals (es recull l'aigua amb baix cabal).",
-   "p": "32"
+   "p": "32",
+   "niv": "D"
   },
   {
    "id": "t27-d023",
@@ -3259,7 +3465,8 @@
    ],
    "a": 1,
    "e": "Apartat 2.3.2: detecció radiològica i nuclear. Són tres equips:\n• Dosímetres individuals: exposició acumulada del personal.\n• Radiòmetre: radiació ambiental.\n• Detector d'isòtops: tipus de material radioactiu.\nEspectròmetres i tubs colorimètrics són detectors químics, i els sensors d'aire i superfície, biològics.",
-   "p": "15"
+   "p": "15",
+   "niv": "D"
   },
   {
    "id": "t27-d024",
@@ -3276,7 +3483,8 @@
    ],
    "a": 2,
    "e": "Apartat 2.3.1: detectors químics. Són quatre:\n• Tires reactives o reactius líquids de pH.\n• Detector amb sensors catalítics i/o electroquímics.\n• Espectròmetres portàtils (Raman, FTIR).\n• Tubs colorimètrics.\nEl detector d'isòtops és radiològic, les proves de PCR són biològiques i una opció s'ha deixat els espectròmetres.",
-   "p": "14"
+   "p": "14",
+   "niv": "D"
   },
   {
    "id": "t27-d025",
@@ -3293,7 +3501,8 @@
    ],
    "a": 3,
    "e": "Apartat 2.4: documentació complementària que cal recopilar. Són quatre elements:\n• Fitxa de seguretat (MSDS o FDS) del producte.\n• Projectes o registres industrials (SEVESO, magatzems, reactors...).\n• Plànols actualitzats de la instal·lació.\n• Contactes tècnics de l'empresa o personal responsable.\nEl llibre de manteniment no hi és; una opció s'ha deixat els registres industrials; i el número ONU i el rombe NFPA són sistemes d'identificació visibles, no documentació.",
-   "p": "15"
+   "p": "15",
+   "niv": "D"
   },
   {
    "id": "t27-d026",
@@ -3310,7 +3519,8 @@
    ],
    "a": 0,
    "e": "Apartat 5.1: objectius de la zonificació. Són quatre:\n• Reduir l'exposició al risc.\n• Evitar la propagació de la contaminació.\n• Organitzar els recursos operatius de forma eficient.\n• Assegurar el pas obligat per a la descontaminació.\nIdentificar la substància és de l'apartat d'identificació; naturalesa del risc i condicions ambientals són criteris per definir el zonatge, no objectius; i una opció s'ha deixat l'organització dels recursos.",
-   "p": "28"
+   "p": "28",
+   "niv": "D"
   }
  ]
 }

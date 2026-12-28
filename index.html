@@ -609,25 +609,28 @@ function validate(st){
   save();updBadge();viewQ();
 }
 
-/* ---------- SIMULACRE (mode examen: temps, sense correcció fins al final) ---------- */
-const mmss=t=>{t=Math.max(0,Math.round(t));return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")};
+/* ---------- SIMULACRE (mode examen: sense correcció fins al final) ---------- */
+/* Comptador: només als simulacres de 70 + 7 preguntes. "amb" = compte enrere del temps oficial (1 h 20 min,
+   base 6.1.1 de la convocatòria 81/26); "sense" = comença a 00:00, compta cap amunt i no s'acaba mai. */
+const EXDUR=80*60,mmss=t=>{t=Math.max(0,Math.floor(t+.001));const h=Math.floor(t/3600),p=n=>String(n).padStart(2,"0");return (h?h+":":"")+p(Math.floor(t/60)%60)+":"+p(t%60)};
+const es70=ids=>ids.length===77&&ids.filter(id=>byId[id]&&byId[id].res).length===7;
+let simTemps="amb";try{if(localStorage.getItem("bombers_simtemps")==="sense")simTemps="sense"}catch(e){}
 let examTick=null;
+const rellotge=()=>{const el=(Date.now()-run.t0)/1000;return run.clock==="amb"?{txt:mmss(Math.ceil(run.dur-el)),low:run.dur-el<=300}:{txt:mmss(el),low:false}};
 function startExam(ids,key){
   const its=ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null,res:!!byId[id].res,anul:!!byId[id].anul}));
-  const nMain=its.filter(x=>!x.res).length,dur=Math.max(1,Math.round(80*nMain/70))*60;
-  run={mode:"exam",items:its,i:0,conv:key,t0:Date.now(),dur};
+  run={mode:"exam",items:its,i:0,conv:key,t0:Date.now(),clock:es70(ids)?simTemps:null,dur:EXDUR};
   clearInterval(examTick);const me=run;
-  examTick=setInterval(()=>{if(run!==me||me.done){clearInterval(examTick);return}
-    const el=document.getElementById("tm"),left=me.dur-(Date.now()-me.t0)/1000;
-    if(left<=0){clearInterval(examTick);finishExam(true);return}
-    if(el){el.textContent=mmss((Date.now()-me.t0)/1000)+" / "+mmss(me.dur);el.classList.toggle("low",left<=300)}},1000);
+  if(me.clock)examTick=setInterval(()=>{if(run!==me||me.done){clearInterval(examTick);return}
+    if(me.clock==="amb"&&Date.now()-me.t0>=me.dur*1000){clearInterval(examTick);finishExam(true);return}
+    const el=document.getElementById("tm"),c=rellotge();if(el){el.textContent=c.txt;el.classList.toggle("low",c.low)}},250);
   viewExam();
 }
 function viewExam(){
   const it=run.items[run.i],q=byId[it.id],N=run.items.length,nr=run.items.filter(x=>x.pick!==null).length;
-  const el=(Date.now()-run.t0)/1000;
+  const ck=run.clock?rellotge():null;
   app.innerHTML=`
-  <div class="prog"><div class="count">${run.i+1}<span>/${N}</span></div><div class="track"><i style="width:${nr/N*100}%"></i></div><span class="timer${run.dur-el<=300?" low":""}" id="tm" title="Temps transcorregut / temps total">${mmss(el)} / ${mmss(run.dur)}</span></div>
+  <div class="prog"><div class="count">${run.i+1}<span>/${N}</span></div><div class="track"><i style="width:${nr/N*100}%"></i></div>${ck?`<span class="timer${ck.low?" low":""}" id="tm" title="${run.clock==="amb"?"Temps que queda":"Temps transcorregut"}">${ck.txt}</span>`:""}</div>
   <p class="hint" style="margin:0 0 10px">Respostes marcades: <b>${nr}</b> de ${N}. Pots canviar-les fins que finalitzis. Si toques una resposta marcada, la desmarques.</p>
   <div id="finBox" hidden class="card sec" style="border-color:var(--red)"></div>
   <div class="card">
@@ -649,7 +652,7 @@ function viewExam(){
     document.getElementById("finX").onclick=()=>{run.done=true;viewSims();scrollTo(0,0)}};
 }
 function finishExam(timeout){
-  if(run.done)return;run.done=true;run.timeout=timeout;run.used=Math.min(run.dur,(Date.now()-run.t0)/1000);
+  if(run.done)return;run.done=true;run.timeout=timeout;run.used=(Date.now()-run.t0)/1000;if(run.clock==="amb")run.used=Math.min(run.dur,run.used);
   const main=run.items.filter(x=>!x.res),res=run.items.filter(x=>x.res&&!x.anul);
   const nAn=main.filter(x=>x.anul).length;
   const scored=[...main.filter(x=>!x.anul),...res.slice(0,nAn)];
@@ -668,7 +671,7 @@ function viewExamResult(f){
   <div class="card sec"><div class="score">
     <div class="ring" style="background:conic-gradient(${col} ${pct}%,var(--line) 0)"><div style="width:108px;height:108px;border-radius:50%;background:var(--card);display:grid;place-items:center"><div><b>${Q.toFixed(2).replace(".",",")}</b><span class="hint">sobre 8</span></div></div></div>
     <div><h2 style="font-size:32px;color:${col}">${pass?"Aprovat":"Suspès"}</h2><span class="tag of" style="display:inline-block;margin-top:6px">${SIMS.some(m=>m.nom===run.conv)?"Simulacre "+esc(run.conv):"Convocatòria "+esc(run.conv)}</span>
-      <p style="margin:6px 0 0">${run.timeout?"<b>S'ha acabat el temps.</b> ":""}Temps emprat: <b>${mmss(run.used)}</b> de ${mmss(run.dur)}.</p></div></div>
+      ${run.clock?`<p style="margin:6px 0 0">${run.timeout?"<b>S'ha acabat el temps.</b> ":""}Temps emprat: <b>${mmss(run.used)}</b>${run.clock==="amb"?" de "+mmss(run.dur):run.used>run.dur?` (${mmss(run.used-run.dur)} més que a l'examen oficial, ${mmss(run.dur)})`:` (a l'examen oficial tens ${mmss(run.dur)})`}.</p>`:""}</div></div>
     <div class="stats"><div class="stat"><b style="color:var(--ok)">${A}</b>Encerts</div><div class="stat"><b style="color:var(--ko)">${E}</b>Errors</div><div class="stat"><b>${B}</b>En blanc</div></div>
     <p class="formula">Q = (A − E/4) × 8 / N = (${A} − ${E}/4) × 8 / ${N}${raw<0?" (resultat negatiu, es mostra 0)":""}.${run.items.some(x=>x.anul)?" Les preguntes anul·lades no compten i les substitueix la primera de reserva.":""}</p>
   </div>
@@ -783,7 +786,10 @@ function viewSims(){
     ${simKind==="of"?`<p style="margin:12px 0 0">Fes les preguntes oficials d'una convocatòria concreta, amb l'ordre dels temes i la nota amb el criteri oficial.</p>
     <p class="hint" style="margin:8px 0 0">Només hi ha les preguntes oficials que corresponen al temari actual i tenen la resposta vigent; per això cada simulacre té menys preguntes que l'examen original. Les preguntes repetides en diversos anys surten a la convocatòria més recent.</p>`
     :`<p style="margin:12px 0 0">Simulacres d'examen elaborats per acadèmies i propis (amb l'estil dels exàmens oficials), amb la nota amb el criteri oficial.</p>`}
-    <p class="hint" style="margin:8px 0 0">⏱ Amb temps, com a l'examen: 1 h 20 min per cada 70 preguntes (proporcional a les que tingui el simulacre). No veuràs si encertes fins que entreguis o s'acabi el temps, i llavors podràs revisar-les totes.</p>
+    ${C.some(c=>es70(c.ids))?`<p style="margin:14px 0 6px;font-weight:600">⏱ Comptador</p>
+    <div class="seg">${[["sense","Sense temps"],["amb","Amb temps"]].map(([k,l])=>`<button data-tm="${k}" aria-pressed="${simTemps===k}">${l}</button>`).join("")}</div>
+    <p class="hint" style="margin:6px 0 0">${simTemps==="amb"?"Compte enrere d'1 h 20 min, el temps de l'examen oficial per a les 70 preguntes. En arribar a zero, el simulacre s'entrega sol.":"Comença a 00:00 i va comptant, sense límit."} Només als simulacres de 70 + 7 preguntes.</p>`:""}
+    <p class="hint" style="margin:8px 0 0">No veuràs si encertes fins que entreguis${simKind==="of"?"":" (o s'acabi el temps)"}, i llavors podràs revisar-les totes.</p>
   </div>
   <div class="card">${C.length?C.map(c=>{const T=store.tests.filter(t=>t.conv===c.key);const last=T[T.length-1],best=T.length?Math.max(...T.map(t=>t.Q)):null;
     return `<div class="trow simrow"><div class="sinfo"><div class="h"><b style="font-size:20px">${esc(c.titol)}</b></div>
@@ -805,6 +811,7 @@ function viewSims(){
   app.querySelectorAll("[data-sdel]").forEach(b=>b.onclick=()=>{if(!confirm("Eliminar el simulacre «"+b.dataset.sdel+"»? Els resultats que ja tens es conserven."))return;
     store.sims[b.dataset.sdel]={nom:b.dataset.sdel,del:1,t:Date.now()};save();regSims();viewSims()});
   app.querySelectorAll("[data-sk]").forEach(b=>b.onclick=()=>{simKind=b.dataset.sk;try{localStorage.setItem("bombers_simkind",simKind)}catch(e){}viewSims()});
+  app.querySelectorAll("[data-tm]").forEach(b=>b.onclick=()=>{simTemps=b.dataset.tm;try{localStorage.setItem("bombers_simtemps",simTemps)}catch(e){}viewSims()});
   app.querySelectorAll("[data-cv]").forEach(b=>b.onclick=()=>{touchSync();const c=C.find(x=>x.key===b.dataset.cv);if(c)startExam(c.ids.slice(),c.key);scrollTo(0,0)});
 }
 
