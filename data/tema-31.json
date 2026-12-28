@@ -2833,6 +2833,86 @@
    "e": "Seguretat amb cordes:\n• Cordes de treball i de seguretat separades, sense nusos, talls ni abrasions. ✔\n• Ancoratges sòlids, redundants i verificats abans d'usar-los.",
    "p": "24",
    "niv": "D"
+  },
+  {
+   "id": "t31-g152",
+   "tema": 31,
+   "of": null,
+   "q": "S'ha perdut un home gran amb demència en un bosc, de nit, i es creu que ha caigut i no es mou. Hi ha poc personal i es coneix una masia on va sovint. Quina recerca convé més?",
+   "o": [
+    "La de punts probables, començant per la masia",
+    "La extensiva amb helicòpter",
+    "La de contenció, des del perímetre exterior",
+    "La intensiva per sectors, amb una batuda de tot el bosc"
+   ],
+   "a": 0,
+   "e": "Cal comparar el personal i l'efectivitat nocturna de cada recerca:\n• Punts probables: poc personal, efectivitat nocturna alta, i serveix per a persones en moviment o estàtiques. ✔\n• Per sectors: molt personal i poca velocitat i efectivitat.\n• Per contenció: molt personal i és per a persones en moviment.\n• L'helicòpter és indicat sobretot en recerques extensives diürnes.",
+   "p": "18-20",
+   "niv": "M"
+  },
+  {
+   "id": "t31-g153",
+   "tema": 31,
+   "of": null,
+   "q": "Un grup de 40 escolars és il·lès però desorientat, i una dotació de bombers puja a buscar-los i els baixa a peu fins al refugi. Com es classifica la intervenció?",
+   "o": [
+    "Recerca",
+    "Rescat",
+    "Acompanyament",
+    "Guiatge"
+   ],
+   "a": 2,
+   "e": "Cal veure què els falta i qui els mou:\n• Estan il·lesos i localitzats: no és ni rescat ni recerca.\n• Si se'ls dirigeix de manera remota, és un guiatge.\n• Si hi va una dotació i els porta fins a un lloc segur, és un acompanyament. ✔",
+   "p": "10-13",
+   "niv": "M"
+  },
+  {
+   "id": "t31-g154",
+   "tema": 31,
+   "of": null,
+   "q": "Una llitera amb la víctima i el rescatador pesa 180 kg i es puja amb un polispast 3:1. Sense comptar el fregament, quina força cal i quanta corda s'ha d'estirar per pujar-la 10 m?",
+   "o": [
+    "60 kg i 10 m de corda",
+    "60 kg i 30 m de corda",
+    "180 kg i 30 m de corda",
+    "90 kg i 20 m de corda"
+   ],
+   "a": 1,
+   "e": "Cal aplicar la conservació del treball (MAN.GRAL.003, de física):\n• Força: 180 / 3 = 60 kg.\n• El que s'estalvia en força es paga en recorregut: 10 × 3 = 30 m. ✔\n• 60 kg i 10 m donaria menys treball del que cal per pujar la càrrega.",
+   "p": "16",
+   "niv": "M"
+  },
+  {
+   "id": "t31-g155",
+   "tema": 31,
+   "of": null,
+   "q": "Per buscar una persona hi ha una jaqueta seva, però pel camí ja hi han passat molts equips. Quina tècnica canina en surt més perjudicada?",
+   "o": [
+    "El venteig, perquè necessita una mostra d'olor de la persona",
+    "El rastreig, perquè detecta qualsevol olor humana dispersa a l'aire de la zona",
+    "Cap, perquè els equips de recerca no deixen olor al terra",
+    "El rastreig, perquè segueix l'olor concreta de la persona"
+   ],
+   "a": 3,
+   "e": "Cal distingir què fa el gos en cada tècnica:\n• Rastreig: segueix el recorregut a partir d'una mostra d'olor. Per això cal preservar de contaminacions l'últim punt d'albirament. ✔\n• Venteig: detecta l'olor humana dispersa a l'aire i demana que no hi hagi altres persones a la zona.",
+   "p": "22",
+   "niv": "M"
+  },
+  {
+   "id": "t31-g156",
+   "tema": 31,
+   "of": null,
+   "q": "En un accident de muntanya, el rescatador queda penjat del seu sistema de progressió, i l'altra corda, separada, no té tensió. Per a què serveix aquesta segona corda?",
+   "o": [
+    "Per aturar la caiguda si falla la corda de treball",
+    "Per augmentar l'avantatge mecànic de tot el sistema de progressió",
+    "Per pujar el material mentre ell treballa",
+    "Per repartir el pes entre les dues cordes"
+   ],
+   "a": 0,
+   "e": "Cal reconèixer el sistema de dues cordes:\n• La corda de treball aguanta el pes: progressió o suspensió.\n• La de seguretat s'ancora per separat i només actua si falla l'altra. ✔\n• Per això el manual demana mantenir-les separades.",
+   "p": "24-12",
+   "niv": "M"
   }
  ]
 }

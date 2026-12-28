@@ -3944,6 +3944,118 @@
    "e": "Seccions del codi SOC:\n• 1 × 1 km = 1.000.000 m² = 100 ha.\n• Un quadrant de 5 × 5 km en té 25. ✔",
    "p": "32",
    "niv": "D"
+  },
+  {
+   "id": "t14-g179",
+   "tema": 14,
+   "of": null,
+   "q": "Un guaita a (400.000, 4.600.000) veu un fum amb azimut de 45º. Un altre, a (410.000, 4.600.000), el veu amb azimut de 315º. Quines coordenades UTM té el foc?",
+   "o": [
+    "(410.000, 4.610.000)",
+    "(405.000, 4.610.000)",
+    "(405.000, 4.605.000)",
+    "(405.000, 4.595.000)"
+   ],
+   "a": 2,
+   "e": "Triangulació sobre la quadrícula UTM:\n• Pas 1: 45º és el nord-est i 315º, el nord-oest: les visuals es creuen al mig, a X = 405.000.\n• Pas 2: amb 45º s'avança el mateix cap a l'est que cap al nord: 5.000 m.\n• Pas 3: Y = 4.600.000 + 5.000 = 4.605.000. ✔",
+   "p": "8-18",
+   "niv": "M"
+  },
+  {
+   "id": "t14-g180",
+   "tema": 14,
+   "of": null,
+   "q": "Un equip és a (431.000, 4.620.000) i la víctima, a (428.000, 4.623.000), en coordenades UTM. Quin rumb ha de seguir i quina distància hi ha en línia recta?",
+   "o": [
+    "45º i 4,2 km",
+    "135º i 3 km",
+    "315º i 6 km",
+    "315º i 4,2 km"
+   ],
+   "a": 3,
+   "e": "Cal comparar les coordenades:\n• Pas 1: X disminueix 3.000 m (oest) i Y augmenta 3.000 m (nord): nord-oest, 315º.\n• Pas 2: Pitàgores, √(3.000² + 3.000²) = 4.243 m = 4,2 km. ✔\n• 6 km surt de sumar els dos catets.",
+   "p": "8-9-18",
+   "niv": "M"
+  },
+  {
+   "id": "t14-g181",
+   "tema": 14,
+   "of": null,
+   "q": "Quina distància hi ha entre els punts UTM (430, 4600) i (433000, 4604000)?",
+   "o": [
+    "4 km",
+    "5 km",
+    "3 km",
+    "7 km"
+   ],
+   "a": 1,
+   "e": "Abans de calcular, cal veure les unitats:\n• Pas 1: el primer punt té 3 i 4 xifres: està en quilòmetres. Són 430.000 i 4.600.000 m.\n• Pas 2: diferències, 3 km cap a l'est i 4 km cap al nord.\n• Pas 3: √(3² + 4²) = 5 km. ✔",
+   "p": "9",
+   "niv": "M"
+  },
+  {
+   "id": "t14-g182",
+   "tema": 14,
+   "of": null,
+   "q": "En un mapa amb equidistància de 10 m, un camí de 2 km va d'una corba mestra a la segona corba mestra següent, sempre pujant. Quin pendent mitjà té?",
+   "o": [
+    "5 %",
+    "1 %",
+    "10 %",
+    "2,5 %"
+   ],
+   "a": 0,
+   "e": "Corbes mestres: normalment, una de cada cinc:\n• Pas 1: entre dues mestres consecutives hi ha 5 × 10 = 50 m. Fins a la segona següent, 100 m.\n• Pas 2: 100 / 2.000 = 0,05 = 5 %. ✔",
+   "p": "12-13",
+   "niv": "M"
+  },
+  {
+   "id": "t14-g183",
+   "tema": 14,
+   "of": null,
+   "q": "El 10 d'agost, a les 17:00 h oficials, clavem un pal a terra. Cap on apunta, aproximadament, la seva ombra?",
+   "o": [
+    "Cap a l'est",
+    "Cap al sud-oest",
+    "Cap al nord-est",
+    "Cap al nord-oest"
+   ],
+   "a": 2,
+   "e": "Cal passar a hora solar i invertir la direcció:\n• Pas 1: a l'estiu es resten dues hores: 15:00 h solars.\n• Pas 2: a les 15:00 h solars, el sol és al sud-oest.\n• Pas 3: l'ombra va al costat contrari: nord-est. ✔",
+   "p": "18-19",
+   "niv": "M"
+  },
+  {
+   "id": "t14-g184",
+   "tema": 14,
+   "of": null,
+   "q": "De nit mires la Lluna en fase creixent i el cantó il·luminat et queda a la dreta. Cap a quin punt cardinal mires, aproximadament?",
+   "o": [
+    "Cap al sud",
+    "Cap a l'est",
+    "Cap a l'oest",
+    "Cap al nord"
+   ],
+   "a": 0,
+   "e": "Orientació amb la Lluna:\n• Pas 1: en fase creixent, el cantó il·luminat assenyala l'oest.\n• Pas 2: si l'oest queda a la dreta, mirem cap al sud. ✔\n• En fase minvant assenyala l'est.",
+   "p": "21",
+   "niv": "M"
+  },
+  {
+   "id": "t14-g185",
+   "tema": 14,
+   "of": null,
+   "q": "Un guaita s'equivoca de 2º en mesurar l'azimut d'un fum que és a 10 km (tg 2º = 0,035). Quants metres es desvia la posició, aproximadament?",
+   "o": [
+    "3.500 m",
+    "35 m",
+    "200 m",
+    "350 m"
+   ],
+   "a": 3,
+   "e": "Trigonometria del MAN.GRAL.003, de física, aplicada a la visual:\n• Desviació = distància × tangent de l'angle = 10.000 × 0,035 = 350 m. ✔\n• Per això la triangulació necessita visuals precises i observadors ben separats.",
+   "p": "17-18",
+   "niv": "M"
   }
  ]
 }

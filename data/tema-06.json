@@ -3907,6 +3907,150 @@
    "e": "Contingut mínim dels plans:\n• Serveis operatius: grups d'intervenció, d'ordre, sanitari i logístic. ✔\n• El gabinet d'informació forma part del comitè d'emergència.",
    "p": "126",
    "niv": "D"
+  },
+  {
+   "id": "t06-g166",
+   "tema": 6,
+   "of": null,
+   "q": "Un municipi de 18.000 habitants és turístic. Què li exigeixen la Llei 5/1994 i la Llei 4/1997?",
+   "o": [
+    "Un servei propi de bombers, però no un PBEM",
+    "Ni un servei propi de bombers ni un PBEM",
+    "Un servei propi de bombers i un PBEM",
+    "Un PBEM, però no un servei propi de bombers"
+   ],
+   "a": 3,
+   "e": "Les dues lleis fan servir el llindar de 20.000 habitants amb conseqüències diferents:\n• Bombers (Llei 5/1994): només és obligatori per a més de 20.000 habitants.\n• PBEM (Llei 4/1997): més de 20.000, o municipi turístic, o de risc especial. ✔",
+   "p": "118-124",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g167",
+   "tema": 6,
+   "of": null,
+   "q": "Una fàbrica d'un municipi de 30.000 habitants no ha adoptat el pla d'autoprotecció obligatori. Pot l'alcalde imposar la sanció màxima que preveu la llei per a aquesta infracció?",
+   "o": [
+    "Sí, perquè té potestat sancionadora",
+    "No, només la pot imposar el conseller",
+    "No, només la pot imposar el Govern",
+    "Sí, perquè passa de 20.000 habitants"
+   ],
+   "a": 2,
+   "e": "Cal creuar la infracció, la quantia i l'òrgan:\n• Pas 1: no adoptar el pla d'autoprotecció és molt greu, fins a 601.012 €.\n• Pas 2: l'alcalde arriba a 60.101 €; el conseller, a 150.253 €; el Govern, a 601.012 €. ✔",
+   "p": "126-131",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g168",
+   "tema": 6,
+   "of": null,
+   "q": "Durant l'activació d'un pla, algú es nega a fer una prestació personal ordenada i això posa la vida d'altres en perill. Quina multa màxima li poden posar i qui la imposa?",
+   "o": [
+    "601.012 €, i la imposa el conseller",
+    "601.012 €, i la imposa el Govern",
+    "150.253 €, i la imposa el Govern",
+    "150.253 €, i la imposa el conseller"
+   ],
+   "a": 1,
+   "e": "Cal aplicar l'agreujant:\n• Pas 1: negar-se a fer prestacions personals és una infracció greu.\n• Pas 2: si durant un pla activat posa la vida en perill, passa a molt greu.\n• Pas 3: molt greu, fins a 601.012 €, i en aquesta quantia només arriba el Govern. ✔",
+   "p": "131",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g169",
+   "tema": 6,
+   "of": null,
+   "q": "En una emergència amb un pla activat, l'autoritat ordena a un veí que ajudi a omplir sacs i requisa el tractor d'un altre, que en surt malmès. Qui té dret a indemnització?",
+   "o": [
+    "Només el propietari del tractor",
+    "Tots dos",
+    "Cap dels dos",
+    "Només el veí que omple sacs"
+   ],
+   "a": 0,
+   "e": "Prestacions personals i requisicions:\n• Prestació personal: obligatòria i sense indemnització.\n• Requisició de béns: s'han d'indemnitzar els danys i perjudicis. ✔",
+   "p": "117-123",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g170",
+   "tema": 6,
+   "of": null,
+   "q": "Un municipi té un pla específic municipal per un risc. La Generalitat aprova després un pla especial per al mateix risc. Com queda el pla municipal i qui l'homologa?",
+   "o": [
+    "Passa a ser un PAM i l'homologa la CNPC",
+    "Passa a ser un PBEM i l'homologa la CPCC",
+    "Es deroga i s'aplica només el de la Generalitat",
+    "Passa a ser un PAM i l'homologa la CPCC"
+   ],
+   "a": 3,
+   "e": "Encadenament de plans:\n• Pas 1: el PEM existeix mentre no hi ha pla especial; després passa a ser un PAM.\n• Pas 2: tots els plans municipals els homologa la CPCC. ✔\n• La CNPC homologa els de la Generalitat.",
+   "p": "125-126-127",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g171",
+   "tema": 6,
+   "of": null,
+   "q": "Un pla especial es va aprovar el març de 2023. Quan s'ha de revisar com a màxim i qui aprova la revisió?",
+   "o": [
+    "El març de 2025, i l'aprova el Govern",
+    "El març de 2027, i l'aprova el Govern",
+    "El març de 2027, i l'aprova la CPCC",
+    "El març de 2028, i l'aprova el conseller"
+   ],
+   "a": 1,
+   "e": "Revisió dels plans:\n• Pas 1: tots els plans es revisen cada quatre anys.\n• Pas 2: la revisió segueix el mateix procediment que l'aprovació inicial.\n• Pas 3: els plans especials els aprova el Govern. ✔",
+   "p": "127",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g172",
+   "tema": 6,
+   "of": null,
+   "q": "En un municipi sense pla de protecció civil hi ha una emergència que l'alcalde no pot controlar. Qui declara cada cosa?",
+   "o": [
+    "L'alcalde, l'activació del PBEM; el Govern, l'interès de Catalunya",
+    "El director del pla, la situació d'emergència; la CPCC, l'interès de Catalunya",
+    "L'alcalde, la situació d'emergència; el conseller, l'interès de Catalunya",
+    "El conseller, la situació d'emergència; el president, l'interès de Catalunya"
+   ],
+   "a": 2,
+   "e": "Qui declara:\n• Municipi sense pla: l'alcalde declara la situació d'emergència.\n• Si el nivell inferior no és suficient: el conseller d'Interior declara l'interès de Catalunya. ✔",
+   "p": "127-130",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g173",
+   "tema": 6,
+   "of": null,
+   "q": "Un bomber es nega sense justificació a fer una prova d'alcoholèmia ordenada per l'Administració després d'un servei. Qui incoa l'expedient i qui el sanciona, si es qualifica de molt greu?",
+   "o": [
+    "El director general l'incoa i el conseller el sanciona",
+    "El director general l'incoa i el sanciona",
+    "El conseller l'incoa i el director general el sanciona",
+    "El conseller l'incoa i el sanciona"
+   ],
+   "a": 0,
+   "e": "Règim disciplinari del Cos de Bombers:\n• Incoació: sempre el director general, en els tres tipus de falta.\n• Sanció: lleus i greus, el director general; molt greus, el conseller. ✔",
+   "p": "120",
+   "niv": "M"
+  },
+  {
+   "id": "t06-g174",
+   "tema": 6,
+   "of": null,
+   "q": "En una convocatòria de 40 places de sotsinspector, quantes se'n poden reservar com a màxim per a la promoció interna i quins membres del Cos hi poden optar?",
+   "o": [
+    "26, i oficials amb 3 anys en la categoria",
+    "26, i oficials amb 2 anys en la categoria",
+    "14, i sergents amb 3 anys en la categoria",
+    "24, i oficials amb 3 anys en la categoria"
+   ],
+   "a": 0,
+   "e": "Promoció interna a sotsinspector:\n• Pas 1: fins al 65 % de les places: 40 × 0,65 = 26.\n• Pas 2: 3 anys d'antiguitat en la categoria immediatament inferior, la d'oficial. ✔\n• 2 anys és l'antiguitat de caporal, sergent i oficial.",
+   "p": "118-119",
+   "niv": "M"
   }
  ]
 }

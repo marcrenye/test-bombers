@@ -3055,6 +3055,86 @@
    "e": "Marcadors:\n• Rectifico: corregeix una informació pròpia errònia. ✔\n• Negatiu: resposta negativa. Repeteixi: demana que es repeteixi un missatge.\n• Avaluant: informació pendent de confirmar.",
    "p": "26-27",
    "niv": "D"
+  },
+  {
+   "id": "t17-g167",
+   "tema": 17,
+   "of": null,
+   "q": "Un bomber atrapat en un soterrani crida pel canal directe. Fora hi ha un terminal en mode Pont ràdio que l'enllaça amb la xarxa. Què passa?",
+   "o": [
+    "Només el senten els terminals que tenen cobertura directa",
+    "La sala el pot sentir, però des del terminal pont no es pot parlar",
+    "La sala no el pot sentir, perquè està en mode directe",
+    "La sala el pot sentir i des del terminal pont se li pot contestar"
+   ],
+   "a": 1,
+   "e": "Cal aplicar les limitacions de cada mode:\n• En mode directe, sense pont, la crida no arribaria a la sala.\n• El Pont ràdio replica el canal directe cap a la xarxa i a l'inrevés: la sala el sent.\n• El terminal que fa de pont només retransmet, no participa en la conversa. ✔",
+   "p": "20-22-23",
+   "niv": "M"
+  },
+  {
+   "id": "t17-g168",
+   "tema": 17,
+   "of": null,
+   "q": "Tres equips en línia recta, A, B i C, estan separats 800 m cadascun del següent, en mode directe i sense cobertura de xarxa. Com poden parlar A i C sense que B quedi mut?",
+   "o": [
+    "Amb el terminal de B en mode Pont ràdio",
+    "Sense cap canvi, perquè el mode directe arriba a 2 km",
+    "Amb el terminal de B en mode Repetidor",
+    "Amb una trucada individual d'A a C"
+   ],
+   "a": 2,
+   "e": "Cal calcular la distància i triar la funció:\n• Pas 1: A i C estan a 1.600 m, i el mode directe arriba normalment entre 500 m i 1 km.\n• Pas 2: el Repetidor amplia l'abast del mode directe, i qui el porta pot parlar i escoltar. ✔\n• El Pont ràdio enllaça amb la xarxa, aquí sense cobertura, i no deixa parlar.",
+   "p": "19-23-24",
+   "niv": "M"
+  },
+  {
+   "id": "t17-g169",
+   "tema": 17,
+   "of": null,
+   "q": "Un bomber parla amb la sala per trucada individual quan un company fa un avís de «codi vermell» pel canal del servei. Què passa?",
+   "o": [
+    "No el sent, perquè el codi vermell només arriba a la sala",
+    "El sent, perquè el codi vermell talla totes les trucades",
+    "El sent, perquè la trucada individual és en mode xarxa",
+    "No el sent, perquè la trucada individual l'aïlla del canal"
+   ],
+   "a": 3,
+   "e": "Efecte de les trucades individuals:\n• Mentre n'hi ha una d'activa, l'emissora no rep les comunicacions del canal operatiu. ✔\n• Per això no s'han de fer servir mai durant una maniobra.",
+   "p": "20-24-25",
+   "niv": "M"
+  },
+  {
+   "id": "t17-g170",
+   "tema": 17,
+   "of": null,
+   "q": "Reps aquest missatge: «Tenim un Zulu Delta i un Zulu 5». Quins serveis cal que hi vagin, en codi i per ordre?",
+   "o": [
+    "Zulu Papa i Zulu Mike",
+    "Zulu Mike i Zulu Papa",
+    "Zulu Alfa i Zulu Mike",
+    "Zulu Papa i Zulu Alfa"
+   ],
+   "a": 0,
+   "e": "Cal descodificar i triar el servei:\n• Zulu Delta: situació delictiva. Cal la policia, Zulu Papa.\n• Zulu 5: ferit greu. Calen els serveis sanitaris, Zulu Mike. ✔\n• Zulu Alfa és un intent d'autòlisi, no un servei.",
+   "p": "28",
+   "niv": "M"
+  },
+  {
+   "id": "t17-g171",
+   "tema": 17,
+   "of": null,
+   "q": "Un bomber veu que un sostre és a punt de caure sobre un equip d'un altre sector. Pot avisar-lo directament sense passar pel seu cap?",
+   "o": [
+    "Sí, perquè és un aspecte crític de seguretat, amb «codi vermell»",
+    "No, ha d'informar el seu comandament directe (+1)",
+    "Sí, perquè qualsevol bomber pot parlar amb qui vulgui, amb «atent»",
+    "No, només ho pot fer el cap d'intervenció amb «silenci ràdio»"
+   ],
+   "a": 0,
+   "e": "Excepció a la cadena de comandament:\n• Regla general: +1 i −1.\n• Només es poden saltar nivells per un aspecte crític operatiu o de seguretat.\n• «Codi vermell» indica que l'emissor té un aspecte crític de seguretat. ✔",
+   "p": "8-27",
+   "niv": "M"
   }
  ]
 }

@@ -3250,6 +3250,70 @@
    "e": "Sales de Bombers de la Generalitat:\n• Sis sales de coordinació territorial i, per sobre, la Sala Central. ✔\n• Bombers de Barcelona té la seva pròpia sala.",
    "p": "30",
    "niv": "D"
+  },
+  {
+   "id": "t21-g164",
+   "tema": 21,
+   "of": null,
+   "q": "En una zona inundable, la gent exposada es redueix a la meitat i la vulnerabilitat dels edificis, en un terç. El perill no canvia. Com queda el risc?",
+   "o": [
+    "A la tercera part",
+    "A la sisena part",
+    "A dues terceres parts",
+    "A la meitat"
+   ],
+   "a": 0,
+   "e": "Risc = perill × vulnerabilitat × exposició:\n• Exposició: en queda 1/2. Vulnerabilitat: reduïda en un terç, en queden 2/3.\n• 1/2 × 2/3 = 1/3: el risc queda a la tercera part. ✔\n• 1/6 seria si la vulnerabilitat quedés en un terç.",
+   "p": "8-9",
+   "niv": "M"
+  },
+  {
+   "id": "t21-g165",
+   "tema": 21,
+   "of": null,
+   "q": "Un municipi evacua un càmping abans d'una riuada segura i no hi queda ningú. Segons la fórmula del risc, què passa amb el risc per a les persones del càmping?",
+   "o": [
+    "Es redueix, però no pot ser zero mentre hi hagi perill",
+    "És zero, perquè el perill ha desaparegut",
+    "És màxim, perquè la riuada és segura",
+    "És zero, encara que el perill sigui màxim"
+   ],
+   "a": 3,
+   "e": "El risc és un producte de tres factors:\n• Si un dels tres és zero, el risc també ho és.\n• Sense persones, l'exposició és zero. El perill, la riuada, continua existint. ✔",
+   "p": "9",
+   "niv": "M"
+  },
+  {
+   "id": "t21-g166",
+   "tema": 21,
+   "of": null,
+   "q": "Un tren de viatgers xoca amb un de mercaderies que perd clor. Quins dos plans de la Generalitat corresponen a cada aspecte de l'accident, segons la Guia corregida?",
+   "o": [
+    "El pla d'actuació ferroviari del PROCICAT i el PLASEQCAT",
+    "El pla d'actuació ferroviari del PROCICAT i el TRANSCAT",
+    "El FERROCAT i el PLASEQCAT",
+    "El TRANSCAT i el PASEQTA"
+   ],
+   "a": 1,
+   "e": "Cal separar els dos riscos:\n• Transport de viatgers per ferrocarril: pla d'actuació específic dins del PROCICAT. La Guia va corregir que no hi ha FERROCAT.\n• Mercaderies perilloses en transport: TRANSCAT. ✔\n• PLASEQCAT i PASEQTA: accidents en indústries químiques.",
+   "p": "19-20",
+   "niv": "M"
+  },
+  {
+   "id": "t21-g167",
+   "tema": 21,
+   "of": null,
+   "q": "Un núvol tòxic és a 3 km d'un poble i el vent l'hi porta a 18 km/h. Evacuar costaria 40 minuts. Quant temps hi ha i quina mesura és la més adequada?",
+   "o": [
+    "10 minuts, i evacuar la població",
+    "54 minuts, i evacuar la població",
+    "10 minuts, i confinar la població",
+    "6 minuts, i allunyar només els grups crítics"
+   ],
+   "a": 2,
+   "e": "Cal comparar el temps d'arribada amb el d'evacuació:\n• Pas 1: 3 km a 18 km/h són 3 / 18 = 0,167 hores = 10 minuts.\n• Pas 2: l'evacuació en necessita 40: la gent seria al carrer quan arribés el núvol.\n• Pas 3: amb poc temps, cal el confinament. ✔",
+   "p": "28",
+   "niv": "M"
   }
  ]
 }

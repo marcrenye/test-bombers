@@ -5022,6 +5022,198 @@
    "e": "Torn:\n• Avantatge mecànic: 50 / 10 = 5, i 1.000 / 5 = 200 N.\n• Cada volta recull 2 × 3,14 × 0,1 = 0,628 m: 6,28 / 0,628 = 10 voltes. ✔",
    "p": "33",
    "niv": "D"
+  },
+  {
+   "id": "t09-g188",
+   "tema": 9,
+   "of": null,
+   "q": "Un cotxe va a 72 km/h i el conductor bloqueja les rodes. Si μ és 0,8, quants metres rellisca fins a aturar-se (g = 10 m/s²)?",
+   "o": [
+    "25 m",
+    "20 m",
+    "32 m",
+    "50 m"
+   ],
+   "a": 0,
+   "e": "La desacceleració surt del fregament:\n• Pas 1: F = μ·m·g, i per tant a = μ·g = 0,8 × 10 = 8 m/s².\n• Pas 2: 72 km/h = 20 m/s.\n• Pas 3: d = v² / (2·a) = 400 / 16 = 25 m. ✔",
+   "p": "16-26",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g189",
+   "tema": 9,
+   "of": null,
+   "q": "Dues autobombes idèntiques bloquegen les rodes a la mateixa velocitat i sobre el mateix asfalt, però una pesa el doble perquè va plena. Quina rellisca més metres, sense comptar l'aire?",
+   "o": [
+    "La buida, el doble de metres",
+    "La plena, quatre vegades més metres",
+    "La plena, el doble de metres",
+    "Cap, rellisquen els mateixos metres"
+   ],
+   "a": 3,
+   "e": "La massa s'anul·la en el càlcul:\n• La força de fregament (μ·m·g) és el doble en la plena, però la massa que ha de frenar també.\n• La desacceleració és μ·g en totes dues: la distància és la mateixa. ✔",
+   "p": "16-26",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g190",
+   "tema": 9,
+   "of": null,
+   "q": "Un cotxe de 2.000 kg pot rodolar i s'ha de treure d'un talús de 30º amb un polispast ideal de 4:1. Quina força cal i quanta corda es recull si puja 5 m pel talús (g = 10 m/s²)?",
+   "o": [
+    "2.500 N i 5 m",
+    "5.000 N i 20 m",
+    "2.500 N i 20 m",
+    "10.000 N i 5 m"
+   ],
+   "a": 2,
+   "e": "Pla inclinat i polispast:\n• Pas 1: component del pes, 20.000 × sin 30º = 10.000 N.\n• Pas 2: avantatge mecànic de 4: 10.000 / 4 = 2.500 N.\n• Pas 3: es recull quatre vegades el recorregut: 5 × 4 = 20 m. ✔",
+   "p": "31-35",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g191",
+   "tema": 9,
+   "of": null,
+   "q": "Una autoescala desplegada a 60º baixa fins a 30º amb la mateixa llargada i el mateix pes a la cistella. Com queda el moment que fa la cistella respecte de la base de l'escala?",
+   "o": [
+    "Es divideix per 1,73",
+    "Es multiplica per 1,73",
+    "Es multiplica per 2",
+    "Queda igual"
+   ],
+   "a": 1,
+   "e": "El moment és el pes per la distància horitzontal:\n• Pas 1: a 60º, la distància és L × cos 60º = 0,5 L.\n• Pas 2: a 30º, és L × cos 30º = 0,866 L.\n• Pas 3: 0,866 / 0,5 = 1,73. ✔",
+   "p": "13-21",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g192",
+   "tema": 9,
+   "of": null,
+   "q": "L'energia d'un xoc a 72 km/h equival a la d'una caiguda lliure des de quina alçada (g = 10 m/s²)?",
+   "o": [
+    "7 m",
+    "40 m",
+    "72 m",
+    "20 m"
+   ],
+   "a": 3,
+   "e": "S'igualen energia cinètica i potencial, i la massa s'anul·la:\n• Pas 1: 72 km/h = 20 m/s.\n• Pas 2: ½·m·v² = m·g·h, i per tant h = v² / (2·g) = 400 / 20 = 20 m. ✔",
+   "p": "23-24-25",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g193",
+   "tema": 9,
+   "of": null,
+   "q": "Una caixa que llisca sense fregament i una roda que rodola baixen pel mateix pendent, des de la mateixa alçada i sense pèrdues. Quina va més de pressa en arribar a baix?",
+   "o": [
+    "Totes dues igual, perquè surten de la mateixa alçada",
+    "La que pesa més, perquè té més energia potencial",
+    "La caixa, perquè la roda gasta part de l'energia a girar",
+    "La roda, perquè suma l'energia de girar i la de desplaçar-se"
+   ],
+   "a": 2,
+   "e": "L'energia potencial inicial es reparteix:\n• Caixa: tota es transforma en energia de translació.\n• Roda: una part es transforma en energia de rotació i en queda menys per avançar. ✔\n• La massa no influeix en la velocitat final.",
+   "p": "24-25",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g194",
+   "tema": 9,
+   "of": null,
+   "q": "Un cabrestant tiba 4.000 kgf amb un radi de tambor de 5 cm. Amb el cable enrotllat, el radi és de 8 cm i s'hi afegeix una politja mòbil. Quina força màxima fa ara, sense pèrdues?",
+   "o": [
+    "5.000 kgf",
+    "8.000 kgf",
+    "12.800 kgf",
+    "2.500 kgf"
+   ],
+   "a": 0,
+   "e": "Cal combinar el torn i la politja mòbil:\n• Pas 1: el parell és el mateix: 4.000 × 5 = F × 8, i F = 2.500 kgf.\n• Pas 2: la politja mòbil duplica la força: 2.500 × 2 = 5.000 kgf. ✔",
+   "p": "33-34",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g195",
+   "tema": 9,
+   "of": null,
+   "q": "Un camió de 12.000 kg puja a 36 km/h una carretera que guanya 1 m d'alçada cada 10 m recorreguts. Quina potència necessita només per vèncer el pes (g = 10 m/s²)?",
+   "o": [
+    "432 kW",
+    "120 kW",
+    "1.200 kW",
+    "12 kW"
+   ],
+   "a": 1,
+   "e": "Pla inclinat i potència:\n• Pas 1: força, P × h / L = 120.000 × 1 / 10 = 12.000 N.\n• Pas 2: 36 km/h = 10 m/s.\n• Pas 3: P = F·v = 12.000 × 10 = 120.000 W = 120 kW. ✔\n• 432 kW surt de fer servir els km/h sense convertir-los.",
+   "p": "27-31",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g196",
+   "tema": 9,
+   "of": null,
+   "q": "Un bomber de 80 kg cau 2 m i la corda l'atura estirant-se 1 m més. Quina força mitjana fa la corda mentre el frena (g = 10 m/s²)?",
+   "o": [
+    "2.400 N",
+    "800 N",
+    "1.600 N",
+    "3.200 N"
+   ],
+   "a": 0,
+   "e": "Tota l'energia de la caiguda l'absorbeix la corda:\n• Pas 1: baixa 2 + 1 = 3 m en total: 80 × 10 × 3 = 2.400 J.\n• Pas 2: la corda fa aquest treball en 1 m: 2.400 / 1 = 2.400 N. ✔\n• 1.600 N s'oblida del metre d'estirament.",
+   "p": "22-25",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g197",
+   "tema": 9,
+   "of": null,
+   "q": "L'estabilitzador d'una autoescala recolza amb 40.000 N en un terreny que només aguanta 2 bar. Quina superfície mínima ha de tenir la base de repartiment?",
+   "o": [
+    "800 cm²",
+    "200 cm²",
+    "20.000 cm²",
+    "2.000 cm²"
+   ],
+   "a": 3,
+   "e": "Pressió = força / superfície:\n• Pas 1: 2 bar = 200.000 Pa.\n• Pas 2: S = 40.000 / 200.000 = 0,2 m².\n• Pas 3: 0,2 m² × 10.000 = 2.000 cm². ✔",
+   "p": "7",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g198",
+   "tema": 9,
+   "of": null,
+   "q": "Aixequem un extrem d'una llosa uniforme de 4.000 N que recolza per l'altre extrem. La palanca, de segon gènere, fa 1,5 m i té la llosa a 0,15 m del fulcre. Quina força cal fer?",
+   "o": [
+    "2.000 N",
+    "200 N",
+    "600 N",
+    "400 N"
+   ],
+   "a": 1,
+   "e": "Cal veure quin pes s'aixeca de debò:\n• Pas 1: l'altre extrem aguanta la meitat del pes: se n'aixequen 2.000 N.\n• Pas 2: avantatge mecànic, 1,5 / 0,15 = 10.\n• Pas 3: 2.000 / 10 = 200 N. ✔\n• 400 N surt de comptar tot el pes de la llosa.",
+   "p": "29-30",
+   "niv": "M"
+  },
+  {
+   "id": "t09-g199",
+   "tema": 9,
+   "of": null,
+   "q": "Un camió pren un revolt de 80 m de radi a 60 km/h, just al límit d'adherència. A quina velocitat màxima pot prendre un revolt de 20 m de radi amb el mateix asfalt?",
+   "o": [
+    "45 km/h",
+    "15 km/h",
+    "30 km/h",
+    "60 km/h"
+   ],
+   "a": 2,
+   "e": "L'acceleració centrípeta màxima (v² / r) és la mateixa als dos revolts:\n• Pas 1: el radi és 4 vegades més petit.\n• Pas 2: v² també ha de ser 4 vegades més petita, i per tant v és la meitat: 30 km/h. ✔",
+   "p": "18",
+   "niv": "M"
   }
  ]
 }

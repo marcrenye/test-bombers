@@ -3189,6 +3189,86 @@
    "e": "Definició d'EPI (RD 773/1997):\n• Les cremes de protecció i les pomades figuren a l'annex I com a protecció de la pell. ✔\n• Roba corrent, material d'autodefensa i material esportiu en queden exclosos.",
    "p": "24",
    "niv": "D"
+  },
+  {
+   "id": "t03-g159",
+   "tema": 3,
+   "of": null,
+   "q": "Una empresa té 499 treballadors fixos i dos temporals que l'últim any han treballat 210 dies cadascun. Quants delegats de prevenció li corresponen i quin crèdit mensual té cadascun?",
+   "o": [
+    "4 delegats i 30 hores",
+    "4 delegats i 35 hores",
+    "3 delegats i 30 hores",
+    "3 delegats i 35 hores"
+   ],
+   "a": 1,
+   "e": "Cal comptar bé la plantilla i creuar dues taules:\n• Pas 1: cada 200 dies o fracció compten com un treballador més. Els temporals fan passar la plantilla de 500.\n• Pas 2: de 501 a 1.000 treballadors, 4 delegats.\n• Pas 3: de 501 a 750 treballadors, 35 hores mensuals. ✔",
+   "p": "13-14",
+   "niv": "M"
+  },
+  {
+   "id": "t03-g160",
+   "tema": 3,
+   "of": null,
+   "q": "En una empresa de 120 treballadors l'empresari no actua davant d'un risc greu i imminent. Quants delegats de prevenció han d'acordar la paralització i quant té l'autoritat laboral per pronunciar-se?",
+   "o": [
+    "2 delegats, i 15 dies",
+    "3 delegats, i 48 hores",
+    "1 delegat, i 24 hores",
+    "2 delegats, i 24 hores"
+   ],
+   "a": 3,
+   "e": "Cal creuar el nombre de delegats amb la majoria:\n• Pas 1: de 101 a 500 treballadors hi ha 3 delegats de prevenció.\n• Pas 2: l'acord es pren per majoria: 2 de 3.\n• Pas 3: l'autoritat laboral anul·la o ratifica en 24 hores. ✔\n• 15 dies és el termini dels informes dels delegats.",
+   "p": "7-13",
+   "niv": "M"
+  },
+  {
+   "id": "t03-g161",
+   "tema": 3,
+   "of": null,
+   "q": "Un empresari té 22 treballadors repartits en dos centres de treball. Pot assumir ell mateix la prevenció si hi està capacitat?",
+   "o": [
+    "No, perquè només es pot fer amb menys de 6 treballadors",
+    "Sí, perquè no arriba als 25 treballadors",
+    "No, perquè passa de 10 treballadors i té més d'un centre",
+    "Sí, si hi treballa de manera habitual"
+   ],
+   "a": 2,
+   "e": "Assumpció personal de la prevenció:\n• Fins a 10 treballadors, si hi treballa de forma habitual.\n• Fins a 25, només si té un únic centre de treball. Amb 22 i dos centres no compleix cap cas. ✔\n• 6 treballadors és el llindar de la representació.",
+   "p": "11",
+   "niv": "M"
+  },
+  {
+   "id": "t03-g162",
+   "tema": 3,
+   "of": null,
+   "q": "El delegat de prevenció d'una empresa de 300 treballadors assisteix a una reunió de 4 hores del comitè de seguretat i salut. Quantes hores de crèdit li queden aquell mes?",
+   "o": [
+    "30",
+    "20",
+    "26",
+    "16"
+   ],
+   "a": 0,
+   "e": "Crèdit horari dels delegats:\n• Pas 1: de 251 a 500 treballadors, 30 hores mensuals.\n• Pas 2: les reunions del comitè són temps de treball i no es descompten del crèdit. ✔\n• 26 surt de restar les 4 hores; 20 és el crèdit de 101 a 250 treballadors.",
+   "p": "14-15",
+   "niv": "M"
+  },
+  {
+   "id": "t03-g163",
+   "tema": 3,
+   "of": null,
+   "q": "Quina norma compleix el vestit que porta un bomber en un nivell 2 de risc mitjà, segons la INT.SEGU.001?",
+   "o": [
+    "UNE-EN 943-1",
+    "UNE-EN 13034",
+    "UNE-EN ISO 13982-1",
+    "UNE-EN 14605"
+   ],
+   "a": 3,
+   "e": "Cal passar del nivell al tipus de vestit i del tipus a la norma:\n• Pas 1: nivell 2 de risc mitjà, vestit de tipus 3.\n• Pas 2: els tipus 3 i 4 segueixen la UNE-EN 14605. ✔\n• 943-1: tipus 1 i 2. 13982-1: tipus 5 (nivell 2 bàsic). 13034: tipus 6.",
+   "p": "20",
+   "niv": "M"
   }
  ]
 }

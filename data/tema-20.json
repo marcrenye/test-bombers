@@ -2537,6 +2537,70 @@
    "e": "Gestió dels contaminants:\n• In situ: al mateix lloc. A parc: si no n'hi ha hagut prou.\n• Avançada: si calen maquinària o coneixements que el parc no té. ✔",
    "p": "25-26",
    "niv": "D"
+  },
+  {
+   "id": "t20-g142",
+   "tema": 20,
+   "of": null,
+   "q": "Un bomber porta una ampolla de 6,8 litres i consumeix 50 l/min. Quant de temps passa entre l'avís de 170 bar i el de 110 bar?",
+   "o": [
+    "23 minuts",
+    "1 minut",
+    "15 minuts",
+    "8 minuts"
+   ],
+   "a": 3,
+   "e": "Càlcul en tres passos:\n• Pas 1: pressió consumida, 170 − 110 = 60 bar.\n• Pas 2: aire consumit, 60 × 6,8 = 408 litres.\n• Pas 3: 408 / 50 = 8,2 minuts. ✔\n• 23 minuts és el temps des dels 170 bar fins a buidar l'ampolla.",
+   "p": "19-20-21",
+   "niv": "M"
+  },
+  {
+   "id": "t20-g143",
+   "tema": 20,
+   "of": null,
+   "q": "Un bomber amb una ampolla de 6,8 litres a 110 bar connecta la caputxa de rescat a una víctima. Ell consumeix 40 l/min i la víctima, 30 l/min. Quant triga a sonar l'alarma de reserva?",
+   "o": [
+    "5 minuts",
+    "11 minuts",
+    "19 minuts",
+    "8 minuts"
+   ],
+   "a": 0,
+   "e": "La caputxa comparteix l'aire de l'ERA:\n• Pas 1: l'alarma de reserva sona a 60 bar: 110 − 60 = 50 bar.\n• Pas 2: 50 × 6,8 = 340 litres.\n• Pas 3: consum conjunt, 40 + 30 = 70 l/min: 340 / 70 = 4,9 minuts. ✔\n• 8 minuts seria sense comptar la víctima.",
+   "p": "19-22",
+   "niv": "M"
+  },
+  {
+   "id": "t20-g144",
+   "tema": 20,
+   "of": null,
+   "q": "Un bomber entra amb 300 bar i arriba al punt de treball amb 220 bar. Si la tornada li costa el mateix, a quina pressió ha de començar a sortir per no entrar en reserva dins la zona?",
+   "o": [
+    "110 bar",
+    "140 bar",
+    "60 bar",
+    "80 bar"
+   ],
+   "a": 1,
+   "e": "Cal sumar la tornada i la reserva:\n• Pas 1: anada, 300 − 220 = 80 bar. La tornada en costa 80 més.\n• Pas 2: la reserva comença a 60 bar: 60 + 80 = 140 bar. ✔\n• Amb l'avís automàtic de 110 bar no n'hi hauria prou: arribaria a fora amb 30 bar.",
+   "p": "19-22",
+   "niv": "M"
+  },
+  {
+   "id": "t20-g145",
+   "tema": 20,
+   "of": null,
+   "q": "Contra què protegeix un vestit de protecció química de tipus 4?",
+   "o": [
+    "Només esquitxades lleugeres",
+    "Gasos, vapors i líquids a pressió",
+    "Esprai i esquitxades, però no líquids a pressió",
+    "Líquids a pressió, esprai i esquitxades"
+   ],
+   "a": 2,
+   "e": "Els tipus van de més a menys exigència, i el superior inclou els inferiors:\n• Tipus 3: raig de líquid a pressió. Tipus 4: esprai. Tipus 6: petites esquitxades.\n• El tipus 4 aguanta l'esprai i, per tant, també les esquitxades, però no arriba al tipus 3. ✔\n• Els gasos i vapors demanen els tipus 1 o 2.",
+   "p": "13",
+   "niv": "M"
   }
  ]
 }

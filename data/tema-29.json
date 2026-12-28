@@ -2602,6 +2602,86 @@
    "e": "Funcions sanitàries en un IMV:\n• L'Àrea Sanitària la gestiona el SEM; Bombers hi dona suport logístic.\n• La distribució hospitalària també la decideix el SEM. ✔",
    "p": "18-19",
    "niv": "D"
+  },
+  {
+   "id": "t29-g144",
+   "tema": 29,
+   "of": null,
+   "q": "Una víctima no camina, respira a 24 rpm i té pols radial. Obre els ulls quan li parles, està confusa i localitza el dolor, però no obeeix ordres. Quin color li correspon amb el START?",
+   "o": [
+    "Groc",
+    "Verd",
+    "Negre",
+    "Vermell"
+   ],
+   "a": 3,
+   "e": "Cal seguir els passos fins al final:\n• Camina? No. Respira a menys de 30 rpm: pas següent. Pols radial present: pas següent.\n• Estat mental: no segueix ordres simples: vermell. ✔\n• Si hagués obeït ordres, seria groc. El START no té en compte la puntuació de Glasgow.",
+   "p": "9-10",
+   "niv": "M"
+  },
+  {
+   "id": "t29-g145",
+   "tema": 29,
+   "of": null,
+   "q": "Cinc víctimes: una camina i està confusa; una altra respira a 34 rpm; una respira només després d'obrir-li la via aèria; una no té pols radial i respira a 20 rpm; i l'última respira a 18 rpm, té pols i obeeix ordres. Només camina la primera. Quantes són vermelles?",
+   "o": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "a": 0,
+   "e": "Cal classificar-les una per una:\n• Camina: verda, encara que estigui confusa, perquè és la primera pregunta del mètode.\n• 34 rpm: vermella. Respira en obrir-li la via aèria: vermella. Sense pols radial: vermella. ✔\n• 18 rpm, pols i obeeix ordres: groga.",
+   "p": "9-10",
+   "niv": "M"
+  },
+  {
+   "id": "t29-g146",
+   "tema": 29,
+   "of": null,
+   "q": "En un incident de múltiples víctimes, dins de quin cercle de seguretat dels Mossos d'Esquadra es fa el triatge avançat META?",
+   "o": [
+    "Fora de tots dos, a l'hospital de referència",
+    "Al primer, que correspon a la zona tèbia",
+    "Al segon, que correspon a la zona freda",
+    "Al primer, que correspon a la zona calenta"
+   ],
+   "a": 2,
+   "e": "Cal encadenar tres dades:\n• Pas 1: el META el fa personal mèdic a l'Àrea sanitària.\n• Pas 2: l'Àrea sanitària és a la zona freda.\n• Pas 3: la zona freda equival al segon cercle dels Mossos; el primer inclou la calenta i la tèbia. ✔",
+   "p": "17-18",
+   "niv": "M"
+  },
+  {
+   "id": "t29-g147",
+   "tema": 29,
+   "of": null,
+   "q": "Una explosió amb 20 ferits sembla accidental i els Bombers tenen el comandament operatiu. Al cap de 15 minuts apareix un artefacte sense detonar. Què canvia?",
+   "o": [
+    "Els Bombers mantenen el comandament operatiu, però han de fer venir els especialistes en explosius",
+    "El comandament operatiu passa als Mossos i els Bombers necessiten la seva autorització per entrar-hi",
+    "El comandament operatiu passa al SEM, perquè hi ha més de 10 ferits",
+    "Res, perquè el comandament operatiu el manté el cos que ha arribat primer"
+   ],
+   "a": 1,
+   "e": "El comandament operatiu depèn de la causa del perill:\n• Sense indicis d'il·lícit penal: Bombers.\n• Amb presumpte il·lícit penal i risc afegit: Mossos d'Esquadra. Els Bombers hi entren amb autorització expressa. ✔\n• Qui arriba primer només fa la primera valoració.",
+   "p": "16-20",
+   "niv": "M"
+  },
+  {
+   "id": "t29-g148",
+   "tema": 29,
+   "of": null,
+   "q": "Fent el triatge START, una víctima no respira ni després d'obrir-li la via aèria. Quin color li poses i amb quin codi la comuniques per ràdio?",
+   "o": [
+    "Vermell i «Zulu 6»",
+    "Vermell i «Zulu 5»",
+    "Negre i «Zulu 55»",
+    "Negre i «Zulu 6»"
+   ],
+   "a": 3,
+   "e": "Cal creuar el triatge amb els codis del MAN.COMU.000, de comunicacions per ràdio:\n• No respira tot i l'obertura de la via aèria: negre, prioritat 4.\n• «Zulu 6» és una persona morta. «Zulu 5», un ferit greu, i «Zulu 55», un bomber ferit greu. ✔",
+   "p": "9",
+   "niv": "M"
   }
  ]
 }

@@ -2556,6 +2556,70 @@
    "e": "Altres incendis urbans:\n• Pneumàtics: tallafocs, control de la propagació i, si cal, combustió controlada. ✔\n• Fusta: aigua polvoritzada, amb humectants o escuma si n'hi ha molta.\n• Abocador: remoure el material mentre s'hi aplica aigua.",
    "p": "20-21",
    "niv": "D"
+  },
+  {
+   "id": "t26-g139",
+   "tema": 26,
+   "of": null,
+   "q": "A l'estiu, en una calçada a 65 °C, hi ha un vessament de gasoil d'un camió. Es pot encendre amb una guspira?",
+   "o": [
+    "No, perquè el gasoil és combustible, però no inflamable",
+    "Sí, perquè el gasoil emet vapors inflamables a qualsevol temperatura",
+    "Sí, perquè a aquesta temperatura ja emet vapors inflamables",
+    "No, perquè el gasoil només s'encén per sobre dels 220 °C"
+   ],
+   "a": 2,
+   "e": "Cal comparar la temperatura amb el punt d'inflamació del gasoil:\n• És d'uns 60-62 °C segons els manuals: a 65 °C ja emet prou vapors. ✔\n• Els 220 °C són la temperatura d'autoinflamació, sense guspira.\n• A temperatura normal no s'encendria: per això el manual avisa del perill accentuat a l'estiu.",
+   "p": "9-14",
+   "niv": "M"
+  },
+  {
+   "id": "t26-g140",
+   "tema": 26,
+   "of": null,
+   "q": "En un aparcament, un cotxe de gas té una fuita i el detector només marca a prop del sostre. Quin combustible és i què cal fer amb l'aigua, segons el manual?",
+   "o": [
+    "GLP, i refredar directament el dipòsit",
+    "GNC, i no mullar directament el cilindre",
+    "GNC, i refredar directament el cilindre",
+    "GLP, i no mullar directament el dipòsit"
+   ],
+   "a": 1,
+   "e": "Cal deduir el gas i aplicar la maniobra que li toca:\n• Pas 1: puja al sostre un gas menys dens que l'aire: el gas natural. El GLP s'acumula a baix.\n• Pas 2: en el GNC, l'aigua sobre el cilindre pot impedir que actuï l'alleujament de pressió per temperatura. ✔",
+   "p": "9-14",
+   "niv": "M"
+  },
+  {
+   "id": "t26-g141",
+   "tema": 26,
+   "of": null,
+   "q": "Per què un dipòsit de GNC no pot patir una BLEVE, tal com recull la Guia corregida?",
+   "o": [
+    "Perquè conté gas comprimit, i no un líquid que pugui bullir de cop",
+    "Perquè conté un líquid criogènic, massa fred per poder bullir de cop",
+    "Perquè la seva pressió és més baixa que la del GLP",
+    "Perquè el gas natural no és inflamable dins del dipòsit"
+   ],
+   "a": 0,
+   "e": "Cal saber què és una BLEVE i com es guarda cada gas:\n• La BLEVE és l'explosió per la vaporització sobtada d'un líquid sobreescalfat, com el GLP.\n• El GNC es guarda com a gas a alta pressió. El seu risc és la ruptura violenta amb projecció de fragments. ✔",
+   "p": "9",
+   "niv": "M"
+  },
+  {
+   "id": "t26-g142",
+   "tema": 26,
+   "of": null,
+   "q": "Per què el gas natural liquat (GNL) s'ha de transportar molt fred, i no n'hi ha prou de comprimir-lo com el GLP?",
+   "o": [
+    "Perquè la pressió crítica del metà és massa baixa",
+    "Perquè el metà és menys dens que l'aire",
+    "Perquè el metà té un rang d'inflamabilitat més ampli",
+    "Perquè la temperatura crítica del metà és de −82 °C"
+   ],
+   "a": 3,
+   "e": "Cal creuar-ho amb els punts crítics del MAN.GRAL.004, de química:\n• Per sobre de la temperatura crítica, un gas no es pot liquar per molta pressió que s'hi faci.\n• Metà: −82,1 °C. A temperatura ambient és sempre gas. ✔\n• Butà: 152 °C. Per això el GLP es liqua només amb pressió.",
+   "p": "9",
+   "niv": "M"
   }
  ]
 }

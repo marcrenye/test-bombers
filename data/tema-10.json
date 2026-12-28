@@ -4262,6 +4262,134 @@
    "e": "Conductivitat tèrmica:\n• L'aire sec aïlla, però l'aire humit passa a ser un bon conductor. ✔\n• L'aigua és unes 20 vegades més conductora que l'aire.",
    "p": "27",
    "niv": "D"
+  },
+  {
+   "id": "t10-g181",
+   "tema": 10,
+   "of": null,
+   "q": "Una bombona amb 12,5 kg de butà (C₄H₁₀) es buida en un local tancat de 200 m³. Si el gas es reparteix de manera uniforme (C = 12, H = 1; 22,4 l/mol), com queda la barreja?",
+   "o": [
+    "Massa pobra, amb un 0,6 %",
+    "Inflamable, amb un 2,4 %",
+    "Massa rica, amb un 12,5 %",
+    "Inflamable, amb un 6,2 %"
+   ],
+   "a": 1,
+   "e": "Cal passar de quilos a volum i comparar amb els límits del butà del MAN.GRAL.008, de la teoria del foc i agents extintors:\n• Pas 1: massa molar, 4 × 12 + 10 = 58 g/mol. 12.500 / 58 = 215,5 mol.\n• Pas 2: 215,5 × 22,4 = 4.828 litres = 4,8 m³.\n• Pas 3: 4,8 / 200 = 2,4 %, entre l'1,8 i el 8,4 %. ✔",
+   "p": "14",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g182",
+   "tema": 10,
+   "of": null,
+   "q": "Quants litres d'aigua a 20 °C cal vaporitzar del tot, com a mínim, per absorbir l'energia que allibera 1 kg de gasolina (44 MJ/kg; 1 cal = 4,18 J)?",
+   "o": [
+    "Uns 17",
+    "Uns 44",
+    "Uns 132",
+    "Uns 4"
+   ],
+   "a": 0,
+   "e": "Cal creuar el poder calorífic amb la calor que absorbeix l'aigua:\n• Pas 1: escalfar 1 kg de 20 a 100 °C, 80 kcal; vaporitzar-lo, 539 kcal. Total, 619 kcal.\n• Pas 2: 619 × 4,18 = 2.587 kJ per litre.\n• Pas 3: 44.000 / 2.587 = 17 litres. ✔\n• 132 surt de comptar només l'escalfament, sense vaporitzar.",
+   "p": "23-24",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g183",
+   "tema": 10,
+   "of": null,
+   "q": "En un refugi d'alta muntanya l'aigua bull a 90 °C. Quina pressió de vapor té l'aigua a aquesta temperatura?",
+   "o": [
+    "Més d'1 atm, perquè a la muntanya bull abans",
+    "Zero, perquè encara no ha arribat als 100 °C",
+    "La mateixa que la pressió atmosfèrica del refugi, menor d'1 atm",
+    "Exactament 1 atm, com sempre que un líquid bull"
+   ],
+   "a": 2,
+   "e": "Condició d'ebullició:\n• Un líquid bull quan la seva pressió de vapor iguala la pressió exterior.\n• A l'alçada la pressió exterior és menor d'1 atm i, per això, bull a menys temperatura. ✔",
+   "p": "17",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g184",
+   "tema": 10,
+   "of": null,
+   "q": "Per sobre de quina temperatura, aproximadament, el CO₂ (44 g/mol) és menys dens que l'aire a 27 °C (29 g/mol), a la mateixa pressió?",
+   "o": [
+    "73 °C",
+    "41 °C",
+    "455 °C",
+    "182 °C"
+   ],
+   "a": 3,
+   "e": "A la mateixa pressió, la densitat és proporcional a la massa molar dividida per la temperatura en kelvins:\n• Pas 1: 27 °C = 300 K. S'iguala 44 / T = 29 / 300.\n• Pas 2: T = 44 × 300 / 29 = 455 K.\n• Pas 3: 455 − 273 = 182 °C. ✔ Per això els fums calents pugen, tot i portar CO₂.\n• 455 és el resultat en kelvins.",
+   "p": "14-27",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g185",
+   "tema": 10,
+   "of": null,
+   "q": "Es connecten una ampolla de 50 litres a 200 bar i una de 10 litres a 20 bar, a la mateixa temperatura, fins que s'igualen. Quina pressió queda?",
+   "o": [
+    "110 bar",
+    "180 bar",
+    "220 bar",
+    "170 bar"
+   ],
+   "a": 3,
+   "e": "S'aplica Boyle-Mariotte a cada ampolla:\n• Pas 1: aire total, 50 × 200 + 10 × 20 = 10.200 litres a 1 bar.\n• Pas 2: volum conjunt, 50 + 10 = 60 litres.\n• Pas 3: 10.200 / 60 = 170 bar. ✔\n• 110 bar és la mitjana de pressions, sense tenir en compte els volums.",
+   "p": "19-20",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g186",
+   "tema": 10,
+   "of": null,
+   "q": "S'han vessat 100 kg d'una dissolució d'àcid clorhídric al 36,5 %. Quanta sosa càustica pura cal per neutralitzar-la (H = 1, Cl = 35,5, Na = 23, O = 16)?",
+   "o": [
+    "40 kg",
+    "100 kg",
+    "63,5 kg",
+    "36,5 kg"
+   ],
+   "a": 0,
+   "e": "Reacció: HCl + NaOH → NaCl + H₂O:\n• Pas 1: àcid pur, 100 × 0,365 = 36,5 kg, que és 1.000 mol (36,5 g/mol).\n• Pas 2: reaccionen mol a mol: calen 1.000 mol de NaOH.\n• Pas 3: 1.000 × 40 g/mol = 40 kg. ✔",
+   "p": "13-14",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g187",
+   "tema": 10,
+   "of": null,
+   "q": "Han caigut a un canal de reg gasolina, alcohol i oli. Quins es poden retenir a la superfície amb una barrera flotant?",
+   "o": [
+    "L'alcohol i la gasolina",
+    "La gasolina i l'oli",
+    "Tots tres",
+    "Només la gasolina"
+   ],
+   "a": 1,
+   "e": "Cal que el producte suri i que no es dissolgui:\n• Gasolina (0,72) i oli (0,92): menys densos que l'aigua i no polars. ✔\n• Alcohol (0,79): és menys dens, però polar, i es dissol en l'aigua.",
+   "p": "7-26",
+   "niv": "M"
+  },
+  {
+   "id": "t10-g188",
+   "tema": 10,
+   "of": null,
+   "q": "El vapor d'un litre d'aigua ocupa uns 1.700 litres a 100 °C. Quant ocuparà, a la mateixa pressió, dins d'una capa de fums a 473 °C?",
+   "o": [
+    "850 litres",
+    "1.700 litres",
+    "3.400 litres",
+    "8.000 litres"
+   ],
+   "a": 2,
+   "e": "Llei de Charles, amb la temperatura en kelvins:\n• Pas 1: 100 °C = 373 K; 473 °C = 746 K.\n• Pas 2: 746 / 373 = 2: el volum es duplica, 3.400 litres. ✔\n• 8.000 surt de fer la proporció amb graus Celsius.",
+   "p": "20-24",
+   "niv": "M"
   }
  ]
 }

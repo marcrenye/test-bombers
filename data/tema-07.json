@@ -3066,6 +3066,118 @@
    "e": "Nivells de comandament del cos:\n• Conseller d'Interior: comandament i direcció superior.\n• Director general: comandament del cos i direcció dels serveis.\n• Subdirecció General Operativa: comandament operatiu. ✔",
    "p": "135",
    "niv": "D"
+  },
+  {
+   "id": "t07-g157",
+   "tema": 7,
+   "of": null,
+   "q": "Segons els torns rotatoris del Decret de guàrdia, quines posicions pot ocupar un sergent?",
+   "o": [
+    "Cap de sortida i cap de torn, però no sotscap territorial",
+    "Sotscap territorial, cap de sortida i cap de torn",
+    "Cap territorial, sotscap territorial i cap de sortida",
+    "Sotscap territorial i cap de sortida, però no cap de torn"
+   ],
+   "a": 1,
+   "e": "Cal creuar els torns de l'àmbit operatiu i del de coordinació:\n• Sotscap territorial: sotsinspector, oficial i sergent.\n• Cap de sortida: sergent, caporal i bomber de primera.\n• Cap de torn: sergent, caporal i, excepcionalment, bomber de primera.\n• El sergent és a tots tres torns. ✔ El cap territorial és inspector o sotsinspector.",
+   "p": "131-132",
+   "niv": "M"
+  },
+  {
+   "id": "t07-g158",
+   "tema": 7,
+   "of": null,
+   "q": "Quina és l'única posició de guàrdia que pot ocupar un oficial segons els torns rotatoris dels àmbits operatiu i de coordinació?",
+   "o": [
+    "Cap de torn",
+    "Cap de sortida",
+    "Sotscap territorial",
+    "Cap territorial"
+   ],
+   "a": 2,
+   "e": "Torns rotatoris de cada posició:\n• Cap territorial: inspector i sotsinspector.\n• Sotscap territorial: sotsinspector, oficial i sergent. ✔\n• Cap de sortida i cap de torn: sergent, caporal i bomber de primera.",
+   "p": "131-132",
+   "niv": "M"
+  },
+  {
+   "id": "t07-g159",
+   "tema": 7,
+   "of": null,
+   "q": "Quantes unitats territorials i quantes unitats de sala territorial de coordinació resulten del Decret 12/2023?",
+   "o": [
+    "19 unitats territorials i 6 de sala",
+    "21 unitats territorials i 6 de sala",
+    "24 unitats territorials i 8 de sala",
+    "19 unitats territorials i 8 de sala"
+   ],
+   "a": 0,
+   "e": "Cal sumar per regions:\n• Metropolitana Nord, Metropolitana Sud i Girona: 3 cadascuna, 9 en total.\n• Centre, Tarragona, Lleida, Pirineus i Terres de l'Ebre: 2 cadascuna, 10 en total. 9 + 10 = 19.\n• Sales: una per regió menys Terres de l'Ebre i Pirineus: 8 - 2 = 6. ✔",
+   "p": "141",
+   "niv": "M"
+  },
+  {
+   "id": "t07-g160",
+   "tema": 7,
+   "of": null,
+   "q": "Hi ha un incendi a la regió de Terres de l'Ebre. De quina sala territorial rep suport i qui en fixa el nivell de comandament?",
+   "o": [
+    "De la de Lleida, i el fixa el cap de coordinació territorial",
+    "De la de Tarragona, i el fixa el cap de sortida",
+    "De la de Lleida, i el fixa el cap operatiu",
+    "De la de Tarragona, i el fixa el cap de coordinació territorial"
+   ],
+   "a": 3,
+   "e": "Cal creuar els dos decrets:\n• Decret 12/2023: Terres de l'Ebre rep suport de la sala de Tarragona; Pirineus, de la de Lleida.\n• Decret 276/2016: el nivell de comandament el determina el cap de coordinació territorial. ✔",
+   "p": "132-134-141",
+   "niv": "M"
+  },
+  {
+   "id": "t07-g161",
+   "tema": 7,
+   "of": null,
+   "q": "Quina associació entre matèria i instrument que la regula és CORRECTA, segons el Decret de guàrdia?",
+   "o": [
+    "Habilitació dels caps de coordinació: ordre del conseller",
+    "Abast de l'àmbit de suport: circular del subdirector general operatiu",
+    "Brífings diaris dels comandaments: instrucció del director general",
+    "Desenvolupament de les posicions del SISCOM: ordre del conseller"
+   ],
+   "a": 0,
+   "e": "Instrument de cada matèria:\n• Habilitació dels caps de coordinació: ordre del conseller. ✔\n• Desenvolupament del SISCOM: circular del director general.\n• Àmbit de suport: instrucció del director general.\n• Brífings diaris: ordre del subdirector general operatiu.",
+   "p": "131-134",
+   "niv": "M"
+  },
+  {
+   "id": "t07-g162",
+   "tema": 7,
+   "of": null,
+   "q": "Un bomber d'un parc i un administratiu de l'edifici de la regió tenen un accident laboral. Qui gestiona la prevenció de riscos laborals de cadascun?",
+   "o": [
+    "La Sala Territorial, la del bomber, i l'Àrea d'Operacions, la de l'administratiu",
+    "L'Àrea de Gestió de la regió, la de tots dos",
+    "L'Àrea d'Operacions, la del bomber, i el parc, la de l'administratiu",
+    "El parc, la del bomber, i l'Àrea de Gestió, la de l'administratiu"
+   ],
+   "a": 3,
+   "e": "Gestió de la PRL a les regions:\n• Els parcs gestionen la PRL del seu personal.\n• L'Àrea de Gestió dona directrius als caps de parc i gestiona la PRL del personal regional, però no la dels parcs. ✔",
+   "p": "141",
+   "niv": "M"
+  },
+  {
+   "id": "t07-g163",
+   "tema": 7,
+   "of": null,
+   "q": "Per a un gran concert, un organitzador necessita saber els criteris de rereguarda i com s'interpreta la normativa contra incendis. Quines unitats els fixen, per ordre?",
+   "o": [
+    "Prevenció Operativa i Incendis Estructurals",
+    "Prevenció Operativa i Prevenció Tècnica",
+    "Suport Operatiu i Prevenció Tècnica",
+    "Prevenció Tècnica i Prevenció Operativa"
+   ],
+   "a": 1,
+   "e": "Dues unitats de noms semblants en subdireccions diferents:\n• Prevenció Operativa (SGO): criteris de rereguarda en esdeveniments de risc.\n• Prevenció Tècnica (SGT): criteris d'interpretació de la normativa. ✔\n• Suport Operatiu: logística i centres de comandament avançat.",
+   "p": "140-142",
+   "niv": "M"
   }
  ]
 }

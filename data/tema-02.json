@@ -4023,6 +4023,166 @@
    "e": "Sancions només per a faltes molt greus:\n• Separació del servei i trasllat amb canvi de residència. ✔\n• Trasllat dins la mateixa localitat: només greus.\n• Suspensió, destitució i pèrdua de graus: també per faltes greus.",
    "p": "26",
    "niv": "D"
+  },
+  {
+   "id": "t02-g211",
+   "tema": 2,
+   "of": null,
+   "q": "Un funcionari ha faltat 12 hores sense justificar-ho en un mateix mes natural. Quina és la suspensió de funcions més llarga que li poden imposar?",
+   "o": [
+    "1 any",
+    "15 dies",
+    "3 anys",
+    "6 anys"
+   ],
+   "a": 0,
+   "e": "Cal tipificar la falta i després buscar la sanció:\n• Pas 1: a partir de 10 hores en un mes natural, la falta és greu.\n• Pas 2: la suspensió per falta greu va de més de 15 dies fins a 1 any. ✔\n• De més d'1 any a menys de 6 és per a les molt greus.",
+   "p": "25-26-27",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g212",
+   "tema": 2,
+   "of": null,
+   "q": "Un funcionari no va complir els serveis mínims d'una vaga fa 30 mesos i ningú no li ha obert cap expedient. Segons el TREBEP, ha prescrit la falta?",
+   "o": [
+    "Sí, va prescriure als 2 anys d'haver-la comès",
+    "No, prescriu als 3 anys d'haver-la comès",
+    "No, el termini comença quan s'obre l'expedient",
+    "Sí, va prescriure als 6 mesos d'haver-la comès"
+   ],
+   "a": 1,
+   "e": "Falta i prescripció:\n• Pas 1: no complir els serveis mínims és una falta molt greu.\n• Pas 2: les faltes molt greus prescriuen als 3 anys, comptats des que es cometen. ✔\n• 30 mesos són dos anys i mig: encara no ha prescrit.",
+   "p": "24-27",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g213",
+   "tema": 2,
+   "of": null,
+   "q": "Fa 8 mesos que un funcionari va faltar un sol dia sense justificar-ho. Avui li volen obrir un expedient. Què passa, segons el TREBEP?",
+   "o": [
+    "La falta prescriurà quan sigui ferma la sanció",
+    "La falta prescriurà d'aquí a 4 mesos",
+    "La falta prescriurà d'aquí a 16 mesos",
+    "La falta ha prescrit"
+   ],
+   "a": 3,
+   "e": "Falta i prescripció:\n• Pas 1: un dia sense justificar és falta lleu.\n• Pas 2: les faltes lleus prescriuen als 6 mesos, i ja n'han passat 8. ✔\n• 1 any és el termini de les sancions lleus, no de les faltes.",
+   "p": "25-27",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g214",
+   "tema": 2,
+   "of": null,
+   "q": "Un funcionari compleix 6 mesos de suspensió provisional i després li imposen una suspensió ferma de 10 mesos. Quant de temps li queda per complir i què passa amb el que ha cobrat?",
+   "o": [
+    "Cap, perquè la provisional compta com a servei actiu",
+    "4 mesos, i es queda el que ha cobrat",
+    "4 mesos, i ha de tornar el que ha cobrat",
+    "10 mesos, i ha de tornar el que ha cobrat"
+   ],
+   "a": 2,
+   "e": "Suspensió provisional que passa a definitiva:\n• El temps provisional es descompta de la ferma: 10 - 6 = 4 mesos.\n• Ha de tornar el que ha percebut durant la provisional. ✔\n• Només compta com a servei actiu si no es declara ferma.",
+   "p": "25-27",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g215",
+   "tema": 2,
+   "of": null,
+   "q": "Un funcionari ha estat sancionat per tres faltes greus en un mateix any. Quina sanció passa a ser possible i abans no ho era?",
+   "o": [
+    "El trasllat dins la mateixa localitat",
+    "La separació del servei",
+    "La destitució del càrrec de comandament",
+    "La pèrdua d'un grau personal"
+   ],
+   "a": 1,
+   "e": "Tres sancions per falta greu en un any són una falta molt greu:\n• Separació del servei: només per faltes molt greus. ✔\n• Trasllat dins la localitat i pèrdua d'un grau: són sancions de les greus.\n• Destitució del comandament: ja era possible amb una falta greu.",
+   "p": "24-25-26",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g216",
+   "tema": 2,
+   "of": null,
+   "q": "Suprimeixen el lloc d'un funcionari i passen 14 mesos sense que obtingui destinació. En quina situació es troba i què cobra?",
+   "o": [
+    "Expectativa de destinació: bàsiques i 50 % del complement específic",
+    "Serveis especials: cobra totes les retribucions del lloc suprimit",
+    "Excedència forçosa: retribucions bàsiques i, si escau, ajut familiar",
+    "Excedència voluntària: no cobra cap retribució fins al reingrés"
+   ],
+   "a": 2,
+   "e": "Seqüència després de la supressió del lloc:\n• Pas 1: expectativa de destinació, com a màxim 1 any.\n• Pas 2: passat l'any, excedència forçosa, amb bàsiques i ajut familiar si escau. ✔\n• El 50 % del complement específic és de l'expectativa.",
+   "p": "15-16",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g217",
+   "tema": 2,
+   "of": null,
+   "q": "Una funcionària amb 3 anys de servei actiu vol una excedència voluntària. Quina NO pot demanar?",
+   "o": [
+    "La d'interès particular",
+    "La de violència de gènere",
+    "La de cura d'un fill",
+    "La de manteniment de la convivència"
+   ],
+   "a": 0,
+   "e": "Temps de servei previ:\n• Interès particular: 5 anys de servei actiu. ✔\n• Manteniment de la convivència: no calen els 5 anys.\n• Violència de gènere: sense mínim. Cura de fill: sense mínim previst.",
+   "p": "15",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g218",
+   "tema": 2,
+   "of": null,
+   "q": "En quina d'aquestes situacions el temps compta per als triennis i, a més, es reserva la plaça?",
+   "o": [
+    "Excedència incentivada",
+    "Excedència forçosa",
+    "Excedència per incompatibilitats",
+    "Excedència per cura d'un fill"
+   ],
+   "a": 3,
+   "e": "Efectes de cada excedència:\n• Cura de fill o familiar: compta per a triennis i grau, i reserva la plaça. ✔\n• Forçosa: compta per a triennis, però el lloc s'ha suprimit o no hi ha vacant.\n• Incompatibilitats i incentivada: ni compten ni reserven plaça.",
+   "p": "15-16",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g219",
+   "tema": 2,
+   "of": null,
+   "q": "Un funcionari del grup C cobra 24.000 € a l'any per la feina principal. Quant pot cobrar en total, com a màxim, sumant-hi una segona activitat pública compatible?",
+   "o": [
+    "32.400 €",
+    "36.000 €",
+    "9.600 €",
+    "33.600 €"
+   ],
+   "a": 3,
+   "e": "Límit de remuneracions (art. 5 de la Llei 21/1987):\n• Pas 1: grup C, fins a un 40 % més: 24.000 × 0,40 = 9.600 €.\n• Pas 2: 24.000 + 9.600 = 33.600 €. ✔\n• 32.400 € seria amb el 35 % (grup B) i 36.000 €, amb el 50 % (grup E).",
+   "p": "22-23",
+   "niv": "M"
+  },
+  {
+   "id": "t02-g220",
+   "tema": 2,
+   "of": null,
+   "q": "A qui s'aplica la Llei 21/1987, d'incompatibilitats, però NO el DL 1/1997?",
+   "o": [
+    "Al personal de la Sindicatura de Comptes",
+    "Al personal de les corporacions locals",
+    "Al personal eventual dels departaments",
+    "Al personal funcionari de la Generalitat"
+   ],
+   "a": 0,
+   "e": "Àmbits d'aplicació:\n• La Sindicatura de Comptes és fora del DL 1/1997, però dins de la Llei 21/1987. ✔\n• Corporacions locals i Generalitat: hi entren totes dues normes.",
+   "p": "5-22",
+   "niv": "M"
   }
  ]
 }

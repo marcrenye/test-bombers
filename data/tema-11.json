@@ -3694,6 +3694,134 @@
    "e": "Símil hidràulic:\n• Circuit obert equival a vàlvula tancada, i circuit tancat, a vàlvula oberta. ✔\n• La resta d'equivalències són correctes.",
    "p": "15",
    "niv": "D"
+  },
+  {
+   "id": "t11-g161",
+   "tema": 11,
+   "of": null,
+   "q": "Un termo de 2.090 W ha d'escalfar 10 litres d'aigua de 20 a 40 °C. Quant triga, sense pèrdues (calor específica de l'aigua, 4.180 J/kg·°C)?",
+   "o": [
+    "400 segons",
+    "100 segons",
+    "200 segons",
+    "800 segons"
+   ],
+   "a": 0,
+   "e": "Cal creuar la potència elèctrica amb la calor específica del MAN.GRAL.004, de química:\n• Pas 1: calor necessària, 10 × 4.180 × 20 = 836.000 J.\n• Pas 2: temps = energia / potència = 836.000 / 2.090 = 400 s. ✔\n• 800 s seria escalfar-la fins a 60 °C.",
+   "p": "9-10",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g162",
+   "tema": 11,
+   "of": null,
+   "q": "Dues estufes de 1.000 W a 230 V es connecten en sèrie a una presa de 230 V. Quina potència donen entre totes dues?",
+   "o": [
+    "2.000 W",
+    "1.000 W",
+    "500 W",
+    "250 W"
+   ],
+   "a": 2,
+   "e": "En sèrie la tensió es reparteix:\n• Pas 1: la resistència total és el doble que la d'una sola estufa.\n• Pas 2: amb la mateixa tensió, la intensitat és la meitat i P = V × I també: 500 W. ✔\n• 2.000 W és el que donarien en paral·lel, i 250 W, el que dona cadascuna.",
+   "p": "10-13",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g163",
+   "tema": 11,
+   "of": null,
+   "q": "Una bombeta de 60 W i una de 100 W, totes dues incandescents i de 230 V, es connecten en sèrie. Quina dissipa més potència?",
+   "o": [
+    "Totes dues igual, perquè hi passa el mateix corrent",
+    "La de 60 W, perquè té més resistència",
+    "La de 100 W, perquè hi passa més corrent",
+    "La de 100 W, perquè és més potent"
+   ],
+   "a": 1,
+   "e": "En sèrie la intensitat és la mateixa i mana la resistència:\n• Pas 1: a la mateixa tensió, la bombeta de menys potència és la de més resistència (R = V² / P).\n• Pas 2: P = I² × R: amb la mateixa I, en dissipa més la de més resistència. ✔",
+   "p": "10-13",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g164",
+   "tema": 11,
+   "of": null,
+   "q": "Un grup alimenta una bomba de 3 kW amb factor de potència 0,6 i focus resistius de 2 kW. Quina potència aparent ha de donar, com a mínim?",
+   "o": [
+    "7 kVA",
+    "8,3 kVA",
+    "5 kVA",
+    "6,4 kVA"
+   ],
+   "a": 3,
+   "e": "Se sumen per separat les potències activa i reactiva:\n• Pas 1: bomba, 3 / 0,6 = 5 kVA aparents, i reactiva √(5² − 3²) = 4 kvar.\n• Pas 2: activa total, 3 + 2 = 5 kW. La reactiva continua sent 4 kvar.\n• Pas 3: S = √(5² + 4²) = 6,4 kVA. ✔\n• 7 kVA surt de sumar directament les potències aparents.",
+   "p": "20-21",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g165",
+   "tema": 11,
+   "of": null,
+   "q": "Un allargador d'1 Ω alimenta un aparell de 22 Ω des d'una presa de 230 V. Quina tensió arriba a l'aparell i quina potència es perd al cable?",
+   "o": [
+    "220 V i 2.200 W",
+    "229 V i 100 W",
+    "230 V i 10 W",
+    "220 V i 100 W"
+   ],
+   "a": 3,
+   "e": "Cable i aparell estan en sèrie:\n• Pas 1: I = 230 / (1 + 22) = 10 A.\n• Pas 2: caiguda al cable, 10 × 1 = 10 V: n'arriben 220 V.\n• Pas 3: pèrdua al cable, I² × R = 100 × 1 = 100 W. ✔\n• 2.200 W és la potència de l'aparell.",
+   "p": "9-10-13",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g166",
+   "tema": 11,
+   "of": null,
+   "q": "Un bomber toca alhora els dos pols d'una bateria de vehicle elèctric de 400 V. Què és correcte, segons el MAN.GRAL.005, d'electricitat?",
+   "o": [
+    "No forma part del circuit, perquè està aïllat del terra",
+    "És part del circuit en paral·lel i pot patir fibril·lació ventricular",
+    "És tot el circuit i pot patir una aturada cardíaca, però no fibril·lació",
+    "És tot el circuit i pot patir fibril·lació ventricular a partir de 30 mA"
+   ],
+   "a": 2,
+   "e": "Cal creuar el tipus de corrent amb la posició en el circuit:\n• Tocar positiu i negatiu tanca el circuit: tot el corrent passa pel cos, sense que hi compti el terra.\n• La bateria és de corrent continu: no provoca fibril·lació ventricular, però sí una contracció del cor que pot acabar en aturada. ✔\n• Els 30 mA són el llindar del corrent altern.",
+   "p": "24-25",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g167",
+   "tema": 11,
+   "of": null,
+   "q": "En un soterrani inundat hi ha quatre fonts: 24 V i 48 V en altern, i 48 V i 100 V en continu. Quines es consideren segures?",
+   "o": [
+    "24 V en altern i 48 V en continu",
+    "Només la de 24 V en altern",
+    "Totes menys la de 100 V en continu",
+    "24 V i 48 V en altern"
+   ],
+   "a": 0,
+   "e": "En ambient humit els límits es redueixen a la meitat:\n• Altern: de 50 V en sec a 25 V en humit. Els 24 V són segurs; els 48 V, no.\n• Continu: de 120 V en sec a 60 V en humit. Els 48 V són segurs; els 100 V, no. ✔",
+   "p": "24",
+   "niv": "M"
+  },
+  {
+   "id": "t11-g168",
+   "tema": 11,
+   "of": null,
+   "q": "Un transformador ideal passa de 230 V a 12 V i alimenta una càrrega resistiva de 120 W. Quina intensitat hi ha a cada costat?",
+   "o": [
+    "10 A al primari i 0,52 A al secundari",
+    "0,52 A al primari i 10 A al secundari",
+    "0,52 A a tots dos costats",
+    "10 A a tots dos costats"
+   ],
+   "a": 1,
+   "e": "La potència es conserva i la intensitat canvia:\n• Secundari: 120 / 12 = 10 A.\n• Primari: 120 / 230 = 0,52 A. ✔\n• A més tensió, menys intensitat per a la mateixa potència.",
+   "p": "10-23",
+   "niv": "M"
   }
  ]
 }

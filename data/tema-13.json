@@ -5393,6 +5393,198 @@
    "e": "Estabilitat del monitor portàtil:\n• Per sobre d'aquest angle, la component vertical de la reacció el prem contra el terra.\n• Per sota, domina l'horitzontal i podria lliscar enrere. ✔",
    "p": "48",
    "niv": "D"
+  },
+  {
+   "id": "t13-g236",
+   "tema": 13,
+   "of": null,
+   "q": "Una mànega de 45 mm alimenta un monitor. Hi afegim una segona mànega igual en paral·lel i mantenim el cabal total. Com queda la pèrdua de càrrega de l'estesa?",
+   "o": [
+    "Es duplica",
+    "Queda igual",
+    "Es redueix a la quarta part",
+    "Es redueix a la meitat"
+   ],
+   "a": 2,
+   "e": "En paral·lel, el cabal es reparteix:\n• Pas 1: per cada mànega passa la meitat del cabal.\n• Pas 2: les pèrdues són proporcionals al quadrat del cabal: (1/2)² = 1/4. ✔\n• Les pèrdues de les dues branques no se sumen, perquè no estan en sèrie.",
+   "p": "20-21-24",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g237",
+   "tema": 13,
+   "of": null,
+   "q": "En una estesa es duplica el cabal i, alhora, es redueix la llargada a la meitat amb el mateix diàmetre. Com queda la pèrdua de càrrega?",
+   "o": [
+    "Es multiplica per 4",
+    "Es multiplica per 2",
+    "Es multiplica per 8",
+    "Queda igual"
+   ],
+   "a": 1,
+   "e": "Les pèrdues són proporcionals a la longitud i al quadrat del cabal:\n• Pas 1: el doble de cabal, 2² = 4 vegades més.\n• Pas 2: la meitat de longitud, la meitat de pèrdues: 4 / 2 = 2. ✔",
+   "p": "20-21",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g238",
+   "tema": 13,
+   "of": null,
+   "q": "La bomba dona 20 bar i la llança necessita 6 bar a 700 l/min, sense desnivell. Una mànega de 45 perd 1,8 bar i una de 70, 0,2 bar. Quina estesa de 8 mànegues ho permet amb el mínim de mànegues de 70?",
+   "o": [
+    "8 de 45 mm i cap de 70 mm",
+    "6 de 45 mm i 2 de 70 mm",
+    "4 de 45 mm i 4 de 70 mm",
+    "7 de 45 mm i 1 de 70 mm"
+   ],
+   "a": 3,
+   "e": "Es poden perdre, com a màxim, 20 − 6 = 14 bar:\n• Pas 1: 8 de 45 mm perden 8 × 1,8 = 14,4 bar. No arriba.\n• Pas 2: 7 de 45 mm i 1 de 70 mm perden 12,6 + 0,2 = 12,8 bar. Arriba. ✔\n• Amb més mànegues de 70 mm també arribaria, però no és el mínim.",
+   "p": "23-24",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g239",
+   "tema": 13,
+   "of": null,
+   "q": "Un dipòsit obert té un forat de 2 cm² amb 5 m d'aigua per sobre. Quin cabal en surt, sense pèrdues (g = 10 m/s²)?",
+   "o": [
+    "120 l/min",
+    "1.200 l/min",
+    "60 l/min",
+    "20 l/min"
+   ],
+   "a": 0,
+   "e": "Torricelli i continuïtat:\n• Pas 1: v = √(2 × 10 × 5) = 10 m/s.\n• Pas 2: Q = S × v = 0,0002 m² × 10 = 0,002 m³/s = 2 l/s.\n• Pas 3: 2 × 60 = 120 l/min. ✔",
+   "p": "25-26",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g240",
+   "tema": 13,
+   "of": null,
+   "q": "A nivell del mar, l'alçada teòrica màxima d'aspiració és de 10,33 m. Quina és en un llac a 2.000 m d'altitud?",
+   "o": [
+    "7,75 m",
+    "10,07 m",
+    "8,33 m",
+    "2,58 m"
+   ],
+   "a": 0,
+   "e": "Cal descomptar la pressió atmosfèrica que es perd amb l'altitud:\n• Pas 1: disminueix uns 0,129 m.c.a. cada 100 m: 20 × 0,129 = 2,58 m.\n• Pas 2: 10,33 − 2,58 = 7,75 m. ✔ A la pràctica s'arriba a menys, per les pèrdues.",
+   "p": "9-26-27",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g241",
+   "tema": 13,
+   "of": null,
+   "q": "S'ha de treure del fons d'un pantà un bloc de formigó d'1 m³ i 2.400 kg amb una politja mòbil. Quina força cal mentre és totalment submergit, sense fregaments?",
+   "o": [
+    "1.400 kgf",
+    "1.700 kgf",
+    "1.200 kgf",
+    "700 kgf"
+   ],
+   "a": 3,
+   "e": "Arquímedes i politja mòbil (MAN.GRAL.003, de física):\n• Pas 1: empenta, el pes d'1 m³ d'aigua: 1.000 kgf. Pes aparent, 1.400 kgf.\n• Pas 2: la politja mòbil el divideix per dos: 700 kgf. ✔\n• Quan surti de l'aigua, en caldran 1.200.",
+   "p": "11",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g242",
+   "tema": 13,
+   "of": null,
+   "q": "La palanca d'un gat hidràulic multiplica la força per 10. L'èmbol petit té 2 cm² i el gran, 100 cm². Si apliquem 100 N a la palanca, quina força fa el gat?",
+   "o": [
+    "10.000 N",
+    "50.000 N",
+    "100.000 N",
+    "5.000 N"
+   ],
+   "a": 1,
+   "e": "Palanca i principi de Pascal:\n• Pas 1: a l'èmbol petit arriben 100 × 10 = 1.000 N.\n• Pas 2: pressió, 1.000 / 2 = 500 N/cm².\n• Pas 3: èmbol gran, 500 × 100 = 50.000 N. ✔",
+   "p": "11",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g243",
+   "tema": 13,
+   "of": null,
+   "q": "Una autobomba amb 3.300 litres munta 10 mànegues de 45 mm i gasta 450 l/min mentre rep 200 l/min d'un hidrant. Quant dura l'aigua si es descompta la que omple les mànegues?",
+   "o": [
+    "13 minuts i 12 segons",
+    "7 minuts i 20 segons",
+    "12 minuts",
+    "6 minuts i 40 segons"
+   ],
+   "a": 2,
+   "e": "Càlcul en tres passos:\n• Pas 1: les mànegues de 45 mm n'omplen uns 30 litres cadascuna: 300 litres. En queden 3.000.\n• Pas 2: consum net, 450 − 200 = 250 l/min.\n• Pas 3: 3.000 / 250 = 12 minuts. ✔\n• 13 minuts i 12 segons no descompta l'aigua de les mànegues.",
+   "p": "41",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g244",
+   "tema": 13,
+   "of": null,
+   "q": "Un hidrant dona 5 bar en estàtic, però no passa de 500 l/min. En necessitem 900. Ho resol posar-hi una autobomba a continuació?",
+   "o": [
+    "Sí, perquè la bomba suma el seu cabal al de l'hidrant",
+    "Sí, si es treballa a menys de 5 bar",
+    "No, perquè la bomba dona pressió, però no el cabal que falta",
+    "No, perquè l'hidrant té massa pressió per a una autobomba"
+   ],
+   "a": 2,
+   "e": "Corba característica d'un hidrant:\n• Interessa sobretot el cabal que pot subministrar; la pressió l'aconseguim amb les nostres bombes. ✔\n• La bomba impulsa l'aigua que li arriba: si en rep 500 l/min, no en pot mantenir 900.",
+   "p": "36",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g245",
+   "tema": 13,
+   "of": null,
+   "q": "Per què és més difícil aspirar aigua calenta que aigua freda des de la mateixa alçada?",
+   "o": [
+    "Perquè és més densa i pesa més",
+    "Perquè la seva pressió de vapor és més alta i cavita abans",
+    "Perquè redueix la pressió atmosfèrica",
+    "Perquè és més viscosa i té més pèrdues de càrrega"
+   ],
+   "a": 1,
+   "e": "Cal creuar la cavitació amb la pressió de vapor (MAN.GRAL.004, de química):\n• La pressió de vapor augmenta amb la temperatura.\n• En aspirar, baixa la pressió. Si queda per sota de la de vapor, es formen bombolles: cavitació. ✔\n• En escalfar-se, l'aigua és menys viscosa, no més.",
+   "p": "28",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g246",
+   "tema": 13,
+   "of": null,
+   "q": "S'ha d'esgotar un pou amb l'aigua a 12 m de fondària. Per què no serveix una motobomba de superfície i sí una turbobomba?",
+   "o": [
+    "Perquè a 12 m no es pot aspirar, i la turbobomba treballa submergida",
+    "Perquè la turbobomba és volumètrica i autocebant",
+    "Perquè la motobomba dona massa cabal per a un pou",
+    "Perquè a 12 m no es pot aspirar, i la turbobomba aspira més amunt"
+   ],
+   "a": 0,
+   "e": "Límit d'aspiració i tipus de bomba:\n• A la pràctica no es poden aspirar més de 7 o 8 metres; ni en teoria se'n superen 10,33.\n• La turbobomba és submergible: no aspira, impulsa des del fons. ✔\n• És una bomba centrífuga accionada per una turbina d'aigua.",
+   "p": "27-30",
+   "niv": "M"
+  },
+  {
+   "id": "t13-g247",
+   "tema": 13,
+   "of": null,
+   "q": "Una llança té un cabal nominal de 200 l/min a 6 bar. Si només hi arriben 1,5 bar, quin cabal dona, aproximadament, amb el mateix orifici?",
+   "o": [
+    "150 l/min",
+    "200 l/min",
+    "50 l/min",
+    "100 l/min"
+   ],
+   "a": 3,
+   "e": "La pressió es transforma en velocitat (P = ½·ρ·v²):\n• Pas 1: la velocitat, i per tant el cabal, depèn de l'arrel de la pressió.\n• Pas 2: 1,5 / 6 = 1/4, i √(1/4) = 1/2.\n• Pas 3: 200 / 2 = 100 l/min. ✔\n• 50 l/min surt de fer la proporció directa.",
+   "p": "15-26-46",
+   "niv": "M"
   }
  ]
 }

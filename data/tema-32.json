@@ -3500,6 +3500,134 @@
    "e": "Frenada ferroviària:\n• Si es trenca una connexió, els frens solen activar-se automàticament. ✔\n• La distància de frenada d'un tren és molt més llarga que la d'un vehicle de carretera.",
    "p": "18-20",
    "niv": "D"
+  },
+  {
+   "id": "t32-g192",
+   "tema": 32,
+   "of": null,
+   "q": "Dos cotxes han xocat i són drets sobre les rodes. El blau porta una víctima que es traurà pel darrere i el vermell és buit. Quants punts d'estabilització calen en total, i a quin es comença?",
+   "o": [
+    "10, i es comença pel vermell",
+    "8, i es comença pel vermell",
+    "7, i es comença pel blau",
+    "8, i es comença pel blau"
+   ],
+   "a": 3,
+   "e": "Cal sumar l'estabilització de cada cotxe:\n• Blau (vehicle A), amb extracció posterior: estabilització completa, 5 punts.\n• Vermell (vehicle B), sense víctimes: estabilització mínima, 3 punts. Total, 8.\n• Els vehicles A són preferents. ✔",
+   "p": "26",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g193",
+   "tema": 32,
+   "of": null,
+   "q": "Un cotxe xoca a 40 km/h. El conductor portava el cinturó i el passatger, no. Segons la velocitat, qui ha patit un impacte d'alta energia?",
+   "o": [
+    "Només el conductor",
+    "Només el passatger",
+    "Cap dels dos",
+    "Tots dos"
+   ],
+   "a": 1,
+   "e": "El límit depèn de si es porta sistema de retenció:\n• Sense cinturó: alta energia a més de 30 km/h. A 40, el passatger el supera. ✔\n• Amb cinturó: a més de 45 km/h. El conductor no hi arriba.\n• Tots dos poden complir altres indicadors, com la deformació de l'habitacle.",
+   "p": "23",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g194",
+   "tema": 32,
+   "of": null,
+   "q": "Quin d'aquests vehicles té més energia cinètica en el moment del xoc?",
+   "o": [
+    "Un autocar de 12.000 kg a 40 km/h",
+    "Una furgoneta de 3.000 kg a 80 km/h",
+    "Un cotxe de 1.500 kg a 120 km/h",
+    "Una moto de 300 kg a 180 km/h"
+   ],
+   "a": 2,
+   "e": "Cal comparar massa × velocitat², amb la mateixa unitat per a tots:\n• Cotxe: 1.500 × 120² = 21,6 milions. ✔\n• Furgoneta: 3.000 × 80² = 19,2 milions. Autocar: 12.000 × 40² = 19,2 milions.\n• Moto: 300 × 180² = 9,7 milions.\n• La velocitat compta al quadrat: pesa més que la massa.",
+   "p": "23",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g195",
+   "tema": 32,
+   "of": null,
+   "q": "Després d'un xoc frontal, el volant oprimeix el pit del conductor i el tauler li atrapa les cames. N'hi ha prou amb desplaçar el volant i la columna de direcció?",
+   "o": [
+    "No, cal també desplaçar el davantal",
+    "Sí, si abans es talla el sostre",
+    "Sí, perquè la columna allibera el pit i les cames",
+    "No, cal també desplaçar el muntant B"
+   ],
+   "a": 0,
+   "e": "Són dos atrapaments físics de tipus 2 diferents:\n• Volant i columna: alliberen el tors, però no serveixen per a les extremitats inferiors.\n• Davantal: allibera les extremitats inferiors. ✔\n• El muntant B es desplaça en impactes laterals.",
+   "p": "31",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g196",
+   "tema": 32,
+   "of": null,
+   "q": "Un cotxe ha quedat tombat sobre un costat amb una víctima estable a dins. Quina maniobra dona un accés gran sense canviar-ne la posició?",
+   "o": [
+    "Desplaçar el davantal amb pistons",
+    "Treure els muntants i les portes d'un lateral",
+    "Retirar el lateral que toca a terra",
+    "Abatre el sostre cap al terra"
+   ],
+   "a": 3,
+   "e": "Cal triar la maniobra segons la posició del vehicle:\n• En bolcada lateral, el sostre queda vertical: abatut cap al terra, deixa un gran accés. ✔\n• El desmunt lateral, segons la Guia corregida, és per a vehicles en ordre de marxa.\n• Desplaçar el davantal allibera cames, no dona accés.",
+   "p": "22-30",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g197",
+   "tema": 32,
+   "of": null,
+   "q": "La passatgera d'un cotxe té ferides greus, però no està enganxada. De cop, el motor s'encén i el foc no es pot controlar. Quin atrapament tenia i quin alliberament toca ara?",
+   "o": [
+    "Mecànic, i alliberament immediat",
+    "Físic 1, i alliberament controlat",
+    "Físic 1, i alliberament d'emergència",
+    "Físic 2, i alliberament d'emergència"
+   ],
+   "a": 2,
+   "e": "Cal classificar abans i després del canvi:\n• Sense atrapament estructural, però amb lesions que demanen més espai: físic 1.\n• Un incendi no controlable de manera immediata és un cas d'alliberament d'emergència, sovint amb la maniobra de Rautek. ✔",
+   "p": "22-23",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g198",
+   "tema": 32,
+   "of": null,
+   "q": "Un turisme d'1,5 tones i un camió de 30 tones circulen a la mateixa velocitat. Quantes vegades més energia cinètica té el camió?",
+   "o": [
+    "20",
+    "400",
+    "10",
+    "40"
+   ],
+   "a": 0,
+   "e": "A la mateixa velocitat, només compta la massa:\n• Ec = ½ × m × v²: si v és igual, l'energia és proporcional a la massa.\n• 30 / 1,5 = 20 vegades més. ✔\n• 400 surt d'elevar al quadrat la massa, i el que va al quadrat és la velocitat.",
+   "p": "16-23",
+   "niv": "M"
+  },
+  {
+   "id": "t32-g199",
+   "tema": 32,
+   "of": null,
+   "q": "Un cotxe elèctric ha xocat i ja s'ha estabilitzat. Quina seqüència és la més segura?",
+   "o": [
+    "Desconnectar la bateria, tallar els muntants i després identificar els components d'alta tensió",
+    "Identificar els components d'alta tensió, desconnectar la bateria si es pot i després tallar",
+    "Mullar tot el vehicle, tallar els muntants i després desconnectar la bateria",
+    "Tallar els muntants, identificar els components d'alta tensió i després desconnectar la bateria"
+   ],
+   "a": 1,
+   "e": "Tallar sense saber per on passen els cables pot electrocutar:\n• Primer s'identifiquen els components d'alta tensió, amb guants aïllants.\n• Després es desconnecten les bateries, sempre que sigui possible.\n• Només llavors s'usen les eines de tall. ✔",
+   "p": "34-37",
+   "niv": "M"
   }
  ]
 }

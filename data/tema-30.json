@@ -2780,6 +2780,86 @@
    "e": "Protecció respiratòria en estructures col·lapsades:\n• Pols en suspensió: FFP3.\n• Amiant o partícules tòxiques: cal una protecció superior. ✔",
    "p": "21-24",
    "niv": "D"
+  },
+  {
+   "id": "t30-g146",
+   "tema": 30,
+   "of": null,
+   "q": "Un forjat de 5 × 8 m, amb un pes propi de 300 kg/m², té 20 cm d'aigua acumulada a sobre. Quants puntals calen, com a mínim, per aguantar-ho tot?",
+   "o": [
+    "40",
+    "8",
+    "12",
+    "20"
+   ],
+   "a": 3,
+   "e": "Cal sumar les càrregues i dividir per la resistència de cada puntal:\n• Pas 1: superfície, 5 × 8 = 40 m². L'aigua fa 0,2 m³ per m², 200 kg/m².\n• Pas 2: càrrega total, 40 × (300 + 200) = 20.000 kg.\n• Pas 3: cada puntal aguanta com a màxim 1.000 kg: 20 puntals. ✔\n• 12 surt de no comptar l'aigua.",
+   "p": "13",
+   "niv": "M"
+  },
+  {
+   "id": "t30-g147",
+   "tema": 30,
+   "of": null,
+   "q": "Sota una V hi ha «L - 3» i «D - 1». Es rescaten dues víctimes vives i es confirma que la tercera ha mort. Encara no s'ha retirat cap cos. Què ha de quedar sense ratllar?",
+   "o": [
+    "Només «D - 1»",
+    "«L - 1» i «D - 1»",
+    "Només «D - 2»",
+    "«L - 1» i «D - 2»"
+   ],
+   "a": 2,
+   "e": "El marcatge s'actualitza ratllant la línia anterior i escrivint-ne una de nova:\n• Vives: de 3 en surten 2 i l'altra mor: no en queda cap. Totes les línies L es ratllen.\n• Mortes: n'hi havia 1 i ara n'hi ha 2: es ratlla «D - 1» i s'escriu «D - 2». ✔",
+   "p": "18",
+   "niv": "M"
+  },
+  {
+   "id": "t30-g148",
+   "tema": 30,
+   "of": null,
+   "q": "Un puntal inclinat a 45º ha d'aguantar un mur a 3 m d'alçada. A quina distància del mur es posa la base i quina llargada ha de tenir?",
+   "o": [
+    "A 4,2 m, i 3 m de llargada",
+    "A 3 m, i 4,2 m de llargada",
+    "A 3 m, i 6 m de llargada",
+    "A 1,5 m, i 3,4 m de llargada"
+   ],
+   "a": 1,
+   "e": "Trigonometria del MAN.GRAL.003, de física:\n• Pas 1: a 45º, la distància a la base és igual a l'alçada: 3 m.\n• Pas 2: llargada, √(3² + 3²) = √18 = 4,2 m. ✔\n• 45º és dins del marge recomanat, de 45º a 60º.",
+   "p": "16-17",
+   "niv": "M"
+  },
+  {
+   "id": "t30-g149",
+   "tema": 30,
+   "of": null,
+   "q": "Sota la runa hi ha un buit tancat, sense flama visible i amb un 7 % d'oxigen. Què pot passar si hi obrim un forat gran?",
+   "o": [
+    "Que l'aire que hi entra reactivi un foc latent",
+    "Que no passi res, perquè sense flama no hi ha foc",
+    "Que l'oxigen baixi encara més i s'apagui tot",
+    "Que el foc no es pugui encendre fins al 21 % d'oxigen"
+   ],
+   "a": 0,
+   "e": "Cal creuar els riscos de les runes amb el MAN.GRAL.008, de la teoria del foc i agents extintors:\n• Per sota del 14 % s'apaga la flama, però la combustió latent pot continuar amb un 5-8 % d'oxigen.\n• Una entrada sobtada d'aire pot provocar una reignició violenta. ✔",
+   "p": "24",
+   "niv": "M"
+  },
+  {
+   "id": "t30-g150",
+   "tema": 30,
+   "of": null,
+   "q": "Un puntal carregat amb 1.000 kg té una base de 10 × 10 cm. S'hi posa a sota un tauló de 20 × 100 cm que reparteix bé la càrrega. Com canvia la pressió sobre el terra?",
+   "o": [
+    "Baixa de 10 a 0,5 kg/cm²",
+    "No canvia, perquè el pes és el mateix",
+    "Baixa de 10 a 2 kg/cm²",
+    "Baixa de 100 a 20 kg/cm²"
+   ],
+   "a": 0,
+   "e": "Per això l'apuntalament porta un jaç de taulons:\n• Sense tauló: 1.000 / (10 × 10) = 10 kg/cm².\n• Amb tauló: 1.000 / (20 × 100) = 0,5 kg/cm², 20 vegades menys. ✔\n• El pes no canvia, però la superfície sí.",
+   "p": "13",
+   "niv": "M"
   }
  ]
 }

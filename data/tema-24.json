@@ -3216,6 +3216,118 @@
    "e": "Decàleg de la intervenció:\n• Deixar l'incendi enrere és perillós; deixar-lo a sota pot ser mortal. ✔\n• L'absència de fum no indica absència d'incendi.",
    "p": "37",
    "niv": "D"
+  },
+  {
+   "id": "t24-g177",
+   "tema": 24,
+   "of": null,
+   "q": "Un bomber és a la part del darrere d'un edifici de planta quadrada, mirant la façana C, i veu flames a la façana que li queda a l'esquerra. Com s'anomena aquesta façana?",
+   "o": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "a": 3,
+   "e": "Cal girar l'esquema de les façanes:\n• Pas 1: mirant la A de cara, la B queda a l'esquerra i la D, a la dreta.\n• Pas 2: des del darrere, mirant la C, esquerra i dreta s'inverteixen: la D queda a l'esquerra. ✔",
+   "p": "8",
+   "niv": "M"
+  },
+  {
+   "id": "t24-g178",
+   "tema": 24,
+   "of": null,
+   "q": "Una línia de 45 mm puja fins a un sisè pis, a 18 m. Té 5 mànegues que perden 0,6 bar cadascuna i la llança necessita 6 bar. Quina pressió ha de donar la bomba?",
+   "o": [
+    "10,8 bar",
+    "24 bar",
+    "7,8 bar",
+    "9 bar"
+   ],
+   "a": 0,
+   "e": "Cal sumar tres conceptes (MAN.GRAL.009, sobre hidràulica):\n• Pas 1: desnivell, 18 m = 1,8 bar.\n• Pas 2: pèrdues, 5 × 0,6 = 3 bar.\n• Pas 3: 6 + 1,8 + 3 = 10,8 bar. ✔\n• 9 bar s'oblida del desnivell.",
+   "p": "17-18",
+   "niv": "M"
+  },
+  {
+   "id": "t24-g179",
+   "tema": 24,
+   "of": null,
+   "q": "Un binomi obre una llança de 250 l/min durant 12 segons en una habitació de 40 m³ i tota l'aigua es vaporitza a 100 °C. Quant vapor es fa, en comparació amb l'habitació?",
+   "o": [
+    "5 m³, molt menys",
+    "85 m³, més del doble",
+    "20 m³, la meitat",
+    "50 m³, només una mica més"
+   ],
+   "a": 1,
+   "e": "Per això les pulsacions en espais petits duren menys d'1 segon:\n• Pas 1: 250 l/min × 12 s = 50 litres d'aigua.\n• Pas 2: cada litre fa uns 1.700 litres de vapor: 50 × 1.700 = 85.000 litres = 85 m³.\n• Pas 3: 85 / 40 = 2,1 vegades el volum de l'habitació. ✔",
+   "p": "17-19",
+   "niv": "M"
+  },
+  {
+   "id": "t24-g180",
+   "tema": 24,
+   "of": null,
+   "q": "Un binomi entra a les 10:00 amb 300 bar en ampolles de 6,8 litres i consumeix 50 l/min per persona. A quina hora ha de preveure el control d'accessos l'avís de sortida de 110 bar?",
+   "o": [
+    "Cap a les 10:33",
+    "Cap a les 10:13",
+    "Cap a les 10:26",
+    "Cap a les 10:41"
+   ],
+   "a": 2,
+   "e": "Càlcul amb les dades de l'ERA (MAN.SEGU.000, d'equips de protecció individual):\n• Pas 1: cada bomber porta la seva ampolla. Pot gastar 300 − 110 = 190 bar.\n• Pas 2: 190 × 6,8 = 1.292 litres.\n• Pas 3: 1.292 / 50 = 25,8 minuts: cap a les 10:26. ✔\n• Les 10:33 és l'hora de l'alarma de 60 bar i les 10:41, la de l'ampolla buida.",
+   "p": "33",
+   "niv": "M"
+  },
+  {
+   "id": "t24-g181",
+   "tema": 24,
+   "of": null,
+   "q": "En un arxiu soterrani s'ha disparat el sistema de CO₂ i el foc ja és apagat. Quina ventilació mecànica s'ajusta millor a aquest gas i a aquest espai?",
+   "o": [
+    "La de pressió negativa, perquè extreu bé gasos pesants",
+    "L'antiventilació, perquè el CO₂ no es pot moure",
+    "La natural, perquè el CO₂ és menys dens que l'aire",
+    "La de pressió positiva, perquè el CO₂ puja i surt per la part alta"
+   ],
+   "a": 0,
+   "e": "Cal creuar el gas amb els avantatges de cada tècnica:\n• El CO₂ és més dens que l'aire i s'acumula a baix.\n• La ventilació per pressió negativa extreu bé gasos més pesants que l'aire, es pot usar en soterranis i no els dispersa cap a altres locals. ✔",
+   "p": "27-28",
+   "niv": "M"
+  },
+  {
+   "id": "t24-g182",
+   "tema": 24,
+   "of": null,
+   "q": "Un binomi desorientat vol sortir seguint la mànega. Per què els ràcords no li diuen, per si sols, cap a quin costat és la sortida?",
+   "o": [
+    "Perquè el ràcord Barcelona només es reconeix al tacte amb la mànega buida",
+    "Perquè el ràcord Barcelona és simètric i els dos extrems són iguals",
+    "Perquè el ràcord Storz té el mascle sempre cap a la llança",
+    "Perquè el ràcord Barcelona gira quan la mànega té pressió"
+   ],
+   "a": 1,
+   "e": "Cal creuar la línia guia amb el MAN.GRAL.009, sobre hidràulica, bombes i instal·lacions:\n• La línia d'aigua fa de línia guia si se segueix en sentit contrari al de l'atac.\n• El ràcord Barcelona és simètric: no té mascle ni femella que indiquin el sentit. ✔",
+   "p": "24",
+   "niv": "M"
+  },
+  {
+   "id": "t24-g183",
+   "tema": 24,
+   "of": null,
+   "q": "Una BUP amb 4.000 litres alimenta una línia de 45 mm i una de 25 mm, i rep aigua d'un hidrant d'omplerta que compleix el mínim de la norma. Quan es quedarà sense aigua?",
+   "o": [
+    "Al cap d'uns 6 minuts",
+    "Al cap d'uns 16 minuts",
+    "Mai, perquè l'hidrant dona més del que es gasta",
+    "Al cap d'uns 11 minuts, quan es buidi la cisterna"
+   ],
+   "a": 2,
+   "e": "Balanç de cabals:\n• Consum: uns 400 l/min de la de 45 i uns 250 de la de 25: 650 l/min.\n• Hidrant d'omplerta de camions (MAN.SP.000, de prevenció d'incendis bàsica): 1.000 l/min com a mínim. ✔\n• Els 6 minuts serien sense hidrant: 4.000 / 650.",
+   "p": "17",
+   "niv": "M"
   }
  ]
 }

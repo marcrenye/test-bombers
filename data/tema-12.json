@@ -4707,6 +4707,150 @@
    "e": "Detector sense contacte:\n• Si pita, hi ha tensió amb força seguretat.\n• Si no pita, no es pot descartar: cal una segona comprovació. ✔",
    "p": "27",
    "niv": "D"
+  },
+  {
+   "id": "t12-g222",
+   "tema": 12,
+   "of": null,
+   "q": "En un habitatge amb diferencial de 30 mA i PIA de 16 A, un aparell deriva 10 mA a terra a través d'una persona. Què passa?",
+   "o": [
+    "Dispara només el PIA",
+    "Dispara el diferencial, però no el PIA",
+    "Disparen el diferencial i el PIA alhora",
+    "No dispara cap dels dos dispositius"
+   ],
+   "a": 3,
+   "e": "Cal comparar els 10 mA amb cada protecció:\n• Diferencial: desconnecta a partir de la seva sensibilitat, 30 mA. Amb 10 mA en queda molt lluny.\n• PIA: només actua per sobrecàrregues i curtcircuits, i 10 mA no ho són. ✔",
+   "p": "21-23",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g223",
+   "tema": 12,
+   "of": null,
+   "q": "Una persona toca un cable pelat de la derivació individual, abans del quadre de l'habitatge. Quin diferencial la protegeix?",
+   "o": [
+    "El del quadre, perquè detecta qualsevol fuita a terra",
+    "Cap, perquè el del quadre només protegeix aigües avall",
+    "El de la caixa general de protecció, que és anterior al quadre",
+    "El del centre de transformació"
+   ],
+   "a": 1,
+   "e": "Recorregut de l'alimentació:\n• La derivació individual va des de l'embarrat general fins al quadre de l'usuari.\n• El diferencial és al quadre i només protegeix el que hi ha després. ✔\n• La CGP porta fusibles, que protegeixen contra sobreintensitats, no contra el xoc elèctric.",
+   "p": "18-23",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g224",
+   "tema": 12,
+   "of": null,
+   "q": "A migdia es talla la xarxa d'una casa amb plaques solars d'autoconsum sense bateries. Quina part continua en tensió?",
+   "o": [
+    "Els cables de contínua entre les plaques i l'inversor",
+    "Cap, perquè l'inversor s'atura",
+    "Els cables d'alterna entre l'inversor i el quadre",
+    "Tota la instal·lació, perquè les plaques continuen donant corrent"
+   ],
+   "a": 0,
+   "e": "Autoconsum sense acumulació (on-grid):\n• L'inversor s'atura per la protecció anti-illa i deixa de donar altern.\n• La part de contínua, plaques i cables fins a l'inversor, té tensió mentre hi hagi llum. ✔",
+   "p": "8",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g225",
+   "tema": 12,
+   "of": null,
+   "q": "Una torre elèctrica té dos cables de guarda i aïlladors de 20 peces de vidre. Quina línia és i amb qui cal contactar?",
+   "o": [
+    "De distribució de 25 kV; amb l'empresa distribuïdora",
+    "De transport de 400 kV; amb Red Eléctrica",
+    "De transport de 220 kV; amb Red Eléctrica",
+    "De distribució de 220 kV; amb l'empresa distribuïdora"
+   ],
+   "a": 2,
+   "e": "Cal combinar tres pistes:\n• Cables de guarda: propis de les línies de transport.\n• Uns 11 kV per peça: 20 × 11 = 220 kV.\n• La xarxa de transport l'opera en exclusiva Red Eléctrica (REE). ✔",
+   "p": "12-14",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g226",
+   "tema": 12,
+   "of": null,
+   "q": "Segons els límits de tensió del REBT, quines línies de ferrocarril de Catalunya funcionen en baixa tensió?",
+   "o": [
+    "El tramvia, el metro i FGC",
+    "El tramvia, el metro, FGC i ADIF convencional",
+    "El metro, FGC i l'alta velocitat",
+    "Només el tramvia"
+   ],
+   "a": 0,
+   "e": "El REBT considera baixa tensió fins a 1.000 V en altern i 1.500 V en continu:\n• Tramvia, 750 V DC; metro i FGC, 1.500 V DC: hi entren. ✔\n• ADIF convencional, 3.000 V DC, i alta velocitat, 25.000 V AC: els superen.",
+   "p": "9-11",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g227",
+   "tema": 12,
+   "of": null,
+   "q": "En un circuit de 230 V protegit per un PIA C16 funcionen alhora un forn de 3.000 W i una assecadora de 2.500 W. Què farà el PIA?",
+   "o": [
+    "Dispararà pel mecanisme magnètic a l'instant",
+    "No dispararà, perquè no arriba als 16 A",
+    "Dispararà pel botó de test",
+    "Dispararà pel mecanisme tèrmic al cap d'una estona"
+   ],
+   "a": 3,
+   "e": "Cal calcular la intensitat i triar el mecanisme:\n• Pas 1: (3.000 + 2.500) / 230 = 23,9 A, més dels 16 A nominals.\n• Pas 2: és una sobrecàrrega, i hi actua el mecanisme tèrmic, que necessita un temps. ✔\n• El magnètic actua gairebé a l'instant en un curtcircuit. El botó de test és del diferencial.",
+   "p": "21-22",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g228",
+   "tema": 12,
+   "of": null,
+   "q": "Una caldera estanca de 24 kW és en una cuina petita. Quina afirmació és correcta?",
+   "o": [
+    "Només necessita conducte si és un escalfador",
+    "No necessita conducte d'evacuació, perquè és estanca",
+    "Necessita conducte d'evacuació, però no pren l'aire de la cuina",
+    "Necessita conducte d'evacuació i pren l'aire de la cuina"
+   ],
+   "a": 2,
+   "e": "Cal creuar la potència amb el tipus de circuit:\n• Conducte d'evacuació: obligatori en escalfadors, calderes i aparells de 4,7 kW o més.\n• Circuit estanc: l'aire d'entrada i els fums no es barregen amb els del local. ✔\n• En un aparell de circuit obert sí que l'aire ve del local.",
+   "p": "46-47",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g229",
+   "tema": 12,
+   "of": null,
+   "q": "En un edifici amb un grup electrogen fix que arrenca sol, quina regla d'or evita que torni la tensió i quina ens protegeix si torna igualment?",
+   "o": [
+    "La primera, i la tercera",
+    "La segona, i la quarta",
+    "La tercera, i la cinquena",
+    "La quarta, i la segona"
+   ],
+   "a": 1,
+   "e": "Les 5 regles d'or, en ordre: desconnectar, prevenir la realimentació, verificar l'absència de tensió, posar a terra i en curtcircuit, i protegir i senyalitzar.\n• Segona: bloqueja la reconnexió i les realimentacions automàtiques.\n• Quarta: si hi ha una realimentació accidental, la descàrrega va a terra i salten les proteccions. ✔",
+   "p": "8-29",
+   "niv": "M"
+  },
+  {
+   "id": "t12-g230",
+   "tema": 12,
+   "of": null,
+   "q": "Un grup electrogen portàtil no té cap connexió a terra i hi afegim un diferencial de 30 mA. Per què el diferencial NO dispararà si algú toca una fase i el terra?",
+   "o": [
+    "Perquè el diferencial només funciona en corrent continu",
+    "Perquè el corrent no té camí de retorn al generador",
+    "Perquè els 30 mA no són suficients per a un grup portàtil",
+    "Perquè el grup ja té protecció contra sobrecàrregues"
+   ],
+   "a": 1,
+   "e": "Condició perquè un diferencial funcioni:\n• El corrent de fuita ha de poder tornar al generador pel terra; per això el neutre dels transformadors s'hi connecta.\n• Sense aquesta connexió, no hi ha diferència entre el corrent que entra i el que surt. ✔",
+   "p": "8-23",
+   "niv": "M"
   }
  ]
 }

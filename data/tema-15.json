@@ -3496,6 +3496,70 @@
    "e": "Sistema porticat:\n• Habitual a partir dels anys 70.\n• Les parets fan de tancament o de divisió, sense funció estructural. ✔",
    "p": "28",
    "niv": "D"
+  },
+  {
+   "id": "t15-g148",
+   "tema": 15,
+   "of": null,
+   "q": "En un balcó de formigó armat que surt de la façana, a quina zona ha d'anar l'armadura principal d'acer, i per què?",
+   "o": [
+    "A la part superior, perquè és la que s'estira",
+    "Al centre, perquè és on hi ha més compressió",
+    "A la part inferior, perquè és la que s'estira",
+    "A la part superior, perquè és la que es comprimeix"
+   ],
+   "a": 0,
+   "e": "Cal deduir-ho dels esforços i dels materials:\n• Pas 1: el balcó és una mènsula: treballa a flexió i es corba cap avall.\n• Pas 2: la cara de dalt s'estira i la de baix es comprimeix.\n• Pas 3: el formigó resisteix bé la compressió; la tracció l'ha d'aguantar l'acer, a dalt. ✔",
+   "p": "8",
+   "niv": "M"
+  },
+  {
+   "id": "t15-g149",
+   "tema": 15,
+   "of": null,
+   "q": "Dues naus cremen amb la mateixa intensitat: una té pòrtics d'acer sense protegir i l'altra, de fusta laminada. Quina avisa menys abans de col·lapsar, i per què?",
+   "o": [
+    "La de fusta, perquè crema i perd resistència de cop",
+    "La de fusta, perquè es dilata molt i empeny els murs",
+    "La d'acer, perquè perd resistència de cop entre els 300 i els 600 °C",
+    "La d'acer, perquè la seva superfície es carbonitza"
+   ],
+   "a": 2,
+   "e": "Cal creuar els pòrtics amb el MAN.GRAL.008, de la teoria del foc i agents extintors:\n• Acer: perd capacitat a partir de 300 °C i és gairebé inútil a 550-600 °C. El col·lapse pot ser sobtat. ✔\n• Fusta: la capa carbonitzada protegeix l'interior i el comportament és més previsible.",
+   "p": "13-29",
+   "niv": "M"
+  },
+  {
+   "id": "t15-g150",
+   "tema": 15,
+   "of": null,
+   "q": "Un forjat de 40 m² s'ha inundat amb 15 cm d'aigua d'extinció. Quin pes afegit suporta en total i per metre quadrat?",
+   "o": [
+    "2.700 kg i 67 kg/m²",
+    "600 kg i 15 kg/m²",
+    "6.000 kg i 1.500 kg/m²",
+    "6.000 kg i 150 kg/m²"
+   ],
+   "a": 3,
+   "e": "Càlcul amb la densitat de l'aigua, 1.000 kg/m³:\n• Pas 1: volum, 40 × 0,15 = 6 m³, que són 6.000 kg.\n• Pas 2: per metre quadrat, 6.000 / 40 = 150 kg. ✔",
+   "p": "6-21",
+   "niv": "M"
+  },
+  {
+   "id": "t15-g151",
+   "tema": 15,
+   "of": null,
+   "q": "En un edifici antic de murs de càrrega, una biga d'acer encastada s'escalfa en un incendi, però encara no ha cedit. Per què pot fer caure el mur?",
+   "o": [
+    "Perquè s'encongeix i l'estira cap endins",
+    "Perquè es dilata i l'empeny cap enfora",
+    "Perquè augmenta de pes i l'aixafa",
+    "Perquè es carbonitza i el mur queda sense trava"
+   ],
+   "a": 1,
+   "e": "Dilatació del metall i murs de càrrega:\n• El metall s'allarga amb la calor. Si els extrems estan encastats, empeny els murs. ✔\n• El mur de càrrega no tolera bé la degradació ni el desplaçament: hi recolza tota l'estructura.",
+   "p": "19-21",
+   "niv": "M"
   }
  ]
 }

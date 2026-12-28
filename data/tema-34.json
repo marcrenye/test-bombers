@@ -2966,6 +2966,118 @@
    "e": "Seguretat en el medi aquàtic:\n• El de fora porta l'equip complet i té la línia de recuperació a punt. ✔",
    "p": "24",
    "niv": "D"
+  },
+  {
+   "id": "t34-g161",
+   "tema": 34,
+   "of": null,
+   "q": "Una zona té un període de retorn de 10 anys. Quina probabilitat hi ha que s'inundi almenys una vegada en dos anys?",
+   "o": [
+    "100 %",
+    "19 %",
+    "20 %",
+    "10 %"
+   ],
+   "a": 1,
+   "e": "Cada any és independent, amb un 10 % de probabilitat:\n• Pas 1: no inundar-se un any, 90 %. Dos anys seguits, 0,9 × 0,9 = 81 %.\n• Pas 2: almenys una vegada, 100 − 81 = 19 %. ✔\n• Sumar 10 + 10 compta dues vegades el cas que s'inundi tots dos anys.",
+   "p": "10",
+   "niv": "M"
+  },
+  {
+   "id": "t34-g162",
+   "tema": 34,
+   "of": null,
+   "q": "Un soterrani de 20 × 10 m té 60 cm d'aigua. Hi treballen una bomba de 1.200 L/min i una de 800 L/min, però n'hi entren 500 L cada minut. Quant es triga a buidar-lo?",
+   "o": [
+    "60 min",
+    "48 min",
+    "80 min",
+    "240 min"
+   ],
+   "a": 2,
+   "e": "Cal comptar el cabal net:\n• Volum: 20 × 10 × 0,6 = 120 m³ = 120.000 L.\n• Cabal net: 1.200 + 800 − 500 = 1.500 L/min.\n• 120.000 / 1.500 = 80 min, és a dir, 1 h i 20 min. ✔\n• 60 min surt d'oblidar l'aigua que hi entra.",
+   "p": "14",
+   "niv": "M"
+  },
+  {
+   "id": "t34-g163",
+   "tema": 34,
+   "of": null,
+   "q": "Un cotxe de 1.280 kg té una base de 4 × 1,6 m. Si no hi entra aigua, a quants centímetres per sobre dels baixos comença a surar?",
+   "o": [
+    "20 cm",
+    "80 cm",
+    "128 cm",
+    "50 cm"
+   ],
+   "a": 0,
+   "e": "Principi d'Arquimedes (MAN.GRAL.003, de física): sura quan l'aigua desplaçada pesa igual que el cotxe.\n• Cal desplaçar 1.280 kg d'aigua: 1,28 m³.\n• Superfície de la base: 4 × 1,6 = 6,4 m².\n• 1,28 / 6,4 = 0,2 m, 20 cm. Per això el corrent s'emporta cotxes amb tan poca aigua. ✔",
+   "p": "22-26",
+   "niv": "M"
+  },
+  {
+   "id": "t34-g164",
+   "tema": 34,
+   "of": null,
+   "q": "Un bomber sense formació aquàtica específica arriba primer a un riu de grau IV. Una persona conscient s'aguanta en una branca, a 8 m de la riba. Què ha de fer?",
+   "o": [
+    "Nedar fins a la persona amb armilla i casc",
+    "Entrar-hi lligat amb una corda que aguanti un company",
+    "Esperar el GRAE sense fer cap maniobra",
+    "Llançar-li una corda de rescat des de la riba"
+   ],
+   "a": 3,
+   "e": "Cal creuar qui és el rescatador i com està la víctima:\n• En rius de grau superior a 3 no hi poden entrar rescatadors no especialitzats, ni lligats.\n• La víctima està conscient i pot col·laborar: la maniobra indirecta és efectiva i és la primera opció. ✔\n• Esperar sense fer res perd un temps vital.",
+   "p": "16-23",
+   "niv": "M"
+  },
+  {
+   "id": "t34-g165",
+   "tema": 34,
+   "of": null,
+   "q": "En un canal amb corrent, una persona inconscient passa surant cada cop més lluny. Hi ha personal format i equipat, i companys a la vora. Quina maniobra hi encaixa millor?",
+   "o": [
+    "La directa, nedant sense corda",
+    "La indirecta, amb llançament de corda des de la vora",
+    "La combinada, amb armilla desembragable i corda",
+    "La subaquàtica, amb bussejadors"
+   ],
+   "a": 2,
+   "e": "Cal descartar segons la víctima i el corrent:\n• Indirecta: no és efectiva si la víctima no pot col·laborar.\n• Directa sense corda: hi ha risc que el corrent s'emporti el rescatador.\n• Combinada: suma el contacte i la recuperació des de terra. ✔\n• Subaquàtica: només amb indicis clars que la víctima és submergida.",
+   "p": "16-17",
+   "niv": "M"
+  },
+  {
+   "id": "t34-g166",
+   "tema": 34,
+   "of": null,
+   "q": "L'aigua d'un pàrquing inundat és 11 m per sota del carrer, on hi ha l'autobomba. Quina opció pot treure'n l'aigua?",
+   "o": [
+    "Aspirar des del carrer amb més revolucions",
+    "Baixar-hi una bomba submergible",
+    "Aspirar des del carrer amb un manegot més ample",
+    "Aspirar des del carrer amb dues bombes en sèrie"
+   ],
+   "a": 1,
+   "e": "Cal creuar-ho amb els límits de l'aspiració (MAN.GRAL.009, sobre hidràulica):\n• L'aigua puja per la pressió atmosfèrica: com a màxim 10,33 m en teoria, i menys a la pràctica.\n• A 11 m, cap bomba pot aspirar-la des del carrer, encara que sigui més potent.\n• Una de submergible empeny l'aigua des de baix i no depèn de l'alçada d'aspiració. ✔",
+   "p": "14",
+   "niv": "M"
+  },
+  {
+   "id": "t34-g167",
+   "tema": 34,
+   "of": null,
+   "q": "Fa una setmana que plou i el sòl ja no pot absorbir més aigua. Cauen 40 L/m² més en una conca de 3 km². Quanta aigua va cap al riu, aproximadament?",
+   "o": [
+    "12.000 m³",
+    "1.200 m³",
+    "1.200.000 m³",
+    "120.000 m³"
+   ],
+   "a": 3,
+   "e": "Amb el sòl saturat, tota la pluja nova és escorrentia:\n• Pas 1: 3 km² = 3.000.000 m².\n• Pas 2: 40 L/m² = 0,04 m³/m².\n• Pas 3: 3.000.000 × 0,04 = 120.000 m³. ✔",
+   "p": "11-13",
+   "niv": "M"
   }
  ]
 }

@@ -5522,6 +5522,182 @@
    "e": "Protecció d'espais ocupats amb equips sensibles:\n• Gasos inerts: sense toxicitat directa ni xoc tèrmic. ✔\n• CO₂: tòxic a les concentracions extintores i amb risc de xoc tèrmic.\n• Pols: deixa residu. Halons: prohibits, llevat dels usos crítics amb reciclats.",
    "p": "34",
    "niv": "D"
+  },
+  {
+   "id": "t08-g191",
+   "tema": 8,
+   "of": null,
+   "q": "La temperatura absoluta d'una flama es duplica i, alhora, ens n'allunyem fins al doble de distància. Com queda la radiació que rebem?",
+   "o": [
+    "Queda igual",
+    "Es multiplica per 2",
+    "Es multiplica per 4",
+    "Es multiplica per 16"
+   ],
+   "a": 2,
+   "e": "Dues lleis de la radiació:\n• Pas 1: depèn de la temperatura elevada a la quarta: 2⁴ = 16 vegades més.\n• Pas 2: és inversa al quadrat de la distància: 2² = 4 vegades menys.\n• Pas 3: 16 / 4 = 4 vegades més. ✔",
+   "p": "19-20",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g192",
+   "tema": 8,
+   "of": null,
+   "q": "Quin volum d'aire es necessita, aproximadament, per cremar completament 1 m³ de metà?",
+   "o": [
+    "4,8 m³",
+    "21 m³",
+    "2 m³",
+    "9,5 m³"
+   ],
+   "a": 3,
+   "e": "Cal creuar la reacció amb la composició de l'aire:\n• Pas 1: CH₄ + 2 O₂. Per a 1 m³ de metà calen 2 m³ d'oxigen.\n• Pas 2: l'aire té un 21 % d'oxigen: 2 / 0,21 = 9,5 m³. ✔\n• 2 m³ és el volum d'oxigen pur, no d'aire.",
+   "p": "7-14",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g193",
+   "tema": 8,
+   "of": null,
+   "q": "Una barreja amb un 16 % de metà no crema en aire normal. En quin cas podria arribar a cremar sense canviar-ne la proporció?",
+   "o": [
+    "Si la barreja es queda sota el sostre",
+    "Si augmenta la concentració d'oxigen",
+    "Si baixa la temperatura de la barreja",
+    "Si disminueix la concentració d'oxigen"
+   ],
+   "a": 1,
+   "e": "Límits d'inflamabilitat i oxigen:\n• El LSI del metà en aire és el 15 %: amb un 16 % la barreja és massa rica.\n• Amb més oxigen, el rang s'amplia, sobretot pel LSI. ✔\n• Amb menys oxigen, el LSI baixa i encara és més difícil.",
+   "p": "12-16",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g194",
+   "tema": 8,
+   "of": null,
+   "q": "Un local té un 30 % de metà a l'aire i comencem a ventilar-lo. Què passa amb el risc?",
+   "o": [
+    "La barreja travessa el rang inflamable abans de ser segura",
+    "La barreja baixa del rang inflamable de seguida",
+    "La barreja puja fins al rang inflamable i s'hi queda",
+    "La barreja és dins del rang inflamable des del principi"
+   ],
+   "a": 0,
+   "e": "Límits del metà: 5 % i 15 %:\n• Amb un 30 % és massa rica i no crema.\n• En ventilar, baixa i passa entre el 15 % i el 5 %, on és inflamable. ✔\n• Només és segura quan queda per sota del 5 %.",
+   "p": "12",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g195",
+   "tema": 8,
+   "of": null,
+   "q": "Fa −10 °C i hi ha un vessament de gasolina, un d'acetona i un d'alcohol etílic a aquesta temperatura. Quins es poden encendre amb una guspira?",
+   "o": [
+    "Tots tres",
+    "L'acetona i l'alcohol etílic",
+    "Només la gasolina",
+    "La gasolina i l'acetona"
+   ],
+   "a": 3,
+   "e": "Es pot encendre si la temperatura supera el punt d'inflamació:\n• Gasolina, per sota de −20 °C, i acetona, −19 °C: sí. ✔\n• Alcohol etílic, 12 °C: no emet prou vapors a −10 °C.",
+   "p": "11",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g196",
+   "tema": 8,
+   "of": null,
+   "q": "Una peça metàl·lica està a 300 °C, sense flama ni guspires. Els vapors de quines substàncies s'encendrien en tocar-la?",
+   "o": [
+    "Butà i acetilè",
+    "Propà i aiguarràs",
+    "Gasolina i aiguarràs",
+    "Alcohol etílic i acetona"
+   ],
+   "a": 2,
+   "e": "Compta la temperatura d'autoinflamació:\n• Gasolina, uns 220 °C, i aiguarràs, 253 °C: per sota dels 300 °C. ✔\n• Alcohol etílic 370, acetona 465, butà 360, acetilè 350 i propà 465 °C: no.",
+   "p": "11",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g197",
+   "tema": 8,
+   "of": null,
+   "q": "Per què NO serviria inundar amb nitrogen un recinte on cremen encenalls de magnesi?",
+   "o": [
+    "Perquè el nitrogen amplia el rang d'inflamabilitat",
+    "Perquè el magnesi pot cremar en una atmosfera de nitrogen",
+    "Perquè el nitrogen es descompon i allibera oxigen",
+    "Perquè el magnesi allibera hidrogen en contacte amb el nitrogen"
+   ],
+   "a": 1,
+   "e": "Cal creuar els comburents amb la sufocació:\n• Inundar amb gas inert desplaça l'oxigen i serveix per a la majoria de focs.\n• L'alumini i el magnesi poden cremar en nitrogen: fa de comburent. ✔\n• L'hidrogen es desprèn quan el magnesi toca l'aigua.",
+   "p": "14-27",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g198",
+   "tema": 8,
+   "of": null,
+   "q": "Un camió ha vessat acetona i cal cobrir-la amb escuma. Quina s'ajusta al producte i a la normativa actual?",
+   "o": [
+    "AR-FFF",
+    "FFFP",
+    "AFFF",
+    "AR-AFFF"
+   ],
+   "a": 0,
+   "e": "Cal que l'escuma compleixi dues condicions:\n• L'acetona és una cetona, un combustible polar: cal que sigui resistent a alcohols (AR).\n• Des del 4 de juliol de 2025 estan prohibides les que contenen PFAS (AFFF, FP i FFFP): cal que sigui lliure de fluor (FFF). ✔",
+   "p": "30-32",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g199",
+   "tema": 8,
+   "of": null,
+   "q": "S'ha de cobrir un vessament de 200 m² amb una taxa de 4 l/min·m² d'escumant durant 15 minuts. Quant escumogen al 3 % cal?",
+   "o": [
+    "24 litres",
+    "12.000 litres",
+    "360 litres",
+    "1.200 litres"
+   ],
+   "a": 2,
+   "e": "Càlcul en tres passos:\n• Pas 1: cabal d'escumant, 200 × 4 = 800 l/min.\n• Pas 2: en 15 minuts, 800 × 15 = 12.000 litres.\n• Pas 3: el 3 % és escumogen: 12.000 × 0,03 = 360 litres. ✔\n• 24 litres és el consum d'un sol minut.",
+   "p": "31",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g200",
+   "tema": 8,
+   "of": null,
+   "q": "Quanta aigua cal vaporitzar, aproximadament, perquè el vapor ompli una habitació de 5 × 4 × 2,5 m?",
+   "o": [
+    "30 litres",
+    "50 litres",
+    "85 litres",
+    "3 litres"
+   ],
+   "a": 0,
+   "e": "Càlcul en dos passos:\n• Pas 1: volum de l'habitació, 5 × 4 × 2,5 = 50 m³ = 50.000 litres.\n• Pas 2: 1 litre d'aigua fa uns 1.700 litres de vapor: 50.000 / 1.700 = 29,4 litres. ✔",
+   "p": "28",
+   "niv": "M"
+  },
+  {
+   "id": "t08-g201",
+   "tema": 8,
+   "of": null,
+   "q": "En un dipòsit obert d'hidrocarbur que crema des de fa hores s'hi ha acumulat aigua al fons. Per què augmenta el risc de boil-over a mesura que passa el temps?",
+   "o": [
+    "Perquè l'aigua puja i queda per sobre del combustible",
+    "Perquè baixa la pressió del combustible sobre l'aigua",
+    "Perquè augmenta la pressió del combustible sobre l'aigua",
+    "Perquè l'aigua es barreja amb el combustible"
+   ],
+   "a": 1,
+   "e": "Mecanisme del boil-over:\n• L'aigua del fons supera els 100 °C sense bullir, per la pressió del combustible que té a sobre.\n• Quan el combustible es consumeix, la pressió baixa i l'aigua bull de cop. ✔\n• L'aigua queda a sota perquè és més densa que l'hidrocarbur.",
+   "p": "29",
+   "niv": "M"
   }
  ]
 }

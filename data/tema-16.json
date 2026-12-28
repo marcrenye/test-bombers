@@ -2860,6 +2860,86 @@
    "e": "Alarma antirobatori:\n• Només es desconnecta a requeriment de la policia, sota la seva responsabilitat i amb la seva presència. ✔\n• En una alarma d'incendi sense risc no es manipula el sistema: s'avisa la central o la propietat.",
    "p": "23-24",
    "niv": "D"
+  },
+  {
+   "id": "t16-g157",
+   "tema": 16,
+   "of": null,
+   "q": "Un tronc caigut recolza pels dos extrems. Per què s'ha de començar a tallar per dalt i acabar per baix?",
+   "o": [
+    "Perquè la cara de dalt s'estira i, si s'acabés allà, atraparia l'espasa",
+    "Perquè el tronc només pot caure si es talla des de dalt",
+    "Perquè la cara de baix es comprimeix i s'ha de tallar l'última",
+    "Perquè la cara de dalt es comprimeix i, si s'acabés allà, atraparia l'espasa"
+   ],
+   "a": 3,
+   "e": "Cal aplicar la flexió (MAN.GRAL.006, de construcció) al tronc:\n• Pas 1: amb dos recolzaments, el tronc es corba cap avall: la cara de dalt es comprimeix i la de baix s'estira.\n• Pas 2: el tall de la cara comprimida tendeix a tancar-se. Per això es fa primer i curt, i s'acaba per baix, on s'obre. ✔\n• Amb un sol recolzament passa al revés.",
+   "p": "16",
+   "niv": "M"
+  },
+  {
+   "id": "t16-g158",
+   "tema": 16,
+   "of": null,
+   "q": "Es tala un arbre de 12 m amb perill de caiguda. Un vianant és a 28 m i un bomber aguanta una branca a 1,5 m de qui talla. Qui és dins d'una zona on no pot ser?",
+   "o": [
+    "Tots dos",
+    "Cap dels dos",
+    "Només el bomber",
+    "Només el vianant"
+   ],
+   "a": 0,
+   "e": "Cal calcular les dues zones de risc:\n• Zona A, per a vianants i vehicles: 2,5 × 12 = 30 m. A 28 m hi és dins.\n• Zona B, per a tothom, fins i tot bombers: 2 m al voltant de l'operador. A 1,5 m hi és dins. ✔",
+   "p": "15",
+   "niv": "M"
+  },
+  {
+   "id": "t16-g159",
+   "tema": 16,
+   "of": null,
+   "q": "Una persona inconscient és en un segon pis amb porta cuirassada i una finestra oberta. Quin accés és el més adequat?",
+   "o": [
+    "La porta, amb radiografia o palanca, perquè és el mètode menys destructiu",
+    "La porta, amb ariet, perquè en un salvament urgent sempre es força la porta",
+    "La finestra, amb escala, perquè la cuirassada s'ha d'evitar com a via primària",
+    "La finestra, amb tècnica no destructiva, perquè no hi ha risc immediat"
+   ],
+   "a": 2,
+   "e": "Cal creuar la urgència, el tipus de porta i les opcions d'entrada:\n• Persona inconscient: salvament urgent, obertura immediata.\n• Porta cuirassada: alta resistència; la taula recomana evitar-la com a via primària.\n• L'accés per finestres o balcons amb escales és una de les opcions previstes. ✔",
+   "p": "19-20-22",
+   "niv": "M"
+  },
+  {
+   "id": "t16-g160",
+   "tema": 16,
+   "of": null,
+   "q": "Sona l'alarma antirobatori d'un pis buit i un veí demana als Bombers que hi entrin i l'apaguin. No hi ha perill, ni ordre judicial, ni policia. Què poden fer?",
+   "o": [
+    "Entrar al pis, però no desconnectar l'alarma",
+    "Ni entrar al pis ni desconnectar l'alarma",
+    "Desconnectar l'altaveu exterior, però no entrar al pis",
+    "Entrar i desconnectar l'alarma, si ho documenten"
+   ],
+   "a": 1,
+   "e": "Dues normes legals diferents:\n• Domicili: només s'hi entra sense consentiment per perill o per ordre judicial.\n• Alarma antirobatori: només es desconnecta a requeriment de la policia i amb la seva presència. ✔",
+   "p": "19-23",
+   "niv": "M"
+  },
+  {
+   "id": "t16-g161",
+   "tema": 16,
+   "of": null,
+   "q": "Un cavall ha caigut a l'hivern dins d'una bassa i no en pot sortir. Quina actuació és correcta?",
+   "o": [
+    "Conduir-lo amb un llaç al coll i mantenir-lo en repòs",
+    "Arrossegar-lo per les potes del darrere i tapar-lo amb mantes",
+    "Treure'l amb eslingues ben col·locades i ruixar-lo amb aigua",
+    "Treure'l amb eslingues ben col·locades i tapar-lo amb mantes"
+   ],
+   "a": 3,
+   "e": "Cal combinar el maneig d'animals grans amb l'emergència aquàtica:\n• Animal gran: eslingues adaptades; mai no s'arrossega per les extremitats posteriors.\n• Rescat aquàtic: el risc principal és la hipotèrmia, i cal abrigar-lo. ✔\n• Ruixar-lo amb aigua és per als cops de calor.",
+   "p": "7-10",
+   "niv": "M"
   }
  ]
 }

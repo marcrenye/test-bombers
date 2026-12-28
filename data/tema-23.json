@@ -4519,6 +4519,118 @@
    "e": "Trobada entre forjat i façana (RSCIEI):\n• Franja d'almenys 1 m amb la meitat de la resistència del forjat, EI t/2. ✔\n• 120 / 2 = 60.",
    "p": "14",
    "niv": "D"
+  },
+  {
+   "id": "t23-g191",
+   "tema": 23,
+   "of": null,
+   "q": "En un edifici de 12 plantes amb columna seca ascendent, crema un pis de la planta 7. Quina és la boca de sortida més propera per sota del foc?",
+   "o": [
+    "La de la planta 5",
+    "La de la planta 4",
+    "La de la planta 6",
+    "La de la planta 7"
+   ],
+   "a": 2,
+   "e": "Situació de les boques en una columna seca ascendent:\n• A les plantes parelles fins a la vuitena i a totes a partir d'aquesta: 2, 4, 6, 8, 9, 10, 11 i 12.\n• La planta 7 no en té. La primera per sota és la 6. ✔",
+   "p": "22",
+   "niv": "M"
+  },
+  {
+   "id": "t23-g192",
+   "tema": 23,
+   "of": null,
+   "q": "Una boca de columna seca és a 40 m d'alçada i hi volem 6 bar. Quina pressió cal a la presa de façana, sense pèrdues, i com és respecte de la de prova?",
+   "o": [
+    "6 bar, inferior a la de prova",
+    "10 bar, inferior a la de prova",
+    "10 bar, superior a la de prova",
+    "46 bar, superior a la de prova"
+   ],
+   "a": 1,
+   "e": "Cal creuar la hidràulica (MAN.GRAL.009) amb la norma:\n• Pas 1: 40 m de desnivell són 4 bar: 6 + 4 = 10 bar.\n• Pas 2: per sobre de 30 m, la prova és de 2.450 kPa, uns 24,5 bar. ✔",
+   "p": "22",
+   "niv": "M"
+  },
+  {
+   "id": "t23-g193",
+   "tema": 23,
+   "of": null,
+   "q": "Quina reserva d'aigua caldria per a hidrants d'impulsió directa amb el cabal i l'autonomia màxims que preveu la norma industrial, i com és respecte de la dels hidrants d'omplerta de camions?",
+   "o": [
+    "270 m³, superior",
+    "360 m³, superior",
+    "180 m³, inferior",
+    "240 m³, igual"
+   ],
+   "a": 0,
+   "e": "Cabal × temps en cada cas:\n• Impulsió directa, màxims: 3.000 l/min × 90 min = 270.000 litres = 270 m³.\n• Omplerta de camions: 2 hidrants × 1.000 l/min × 120 min = 240 m³. ✔",
+   "p": "20-21",
+   "niv": "M"
+  },
+  {
+   "id": "t23-g194",
+   "tema": 23,
+   "of": null,
+   "q": "Un forjat entre dos sectors s'ha assajat i manté la capacitat portant 120 minuts, la integritat 90 i l'aïllament 60. Compleix una exigència de REI 90?",
+   "o": [
+    "No, perquè la integritat no arriba a 120 minuts",
+    "Sí, perquè la mitjana dels tres valors és de 90 minuts",
+    "Sí, perquè la capacitat portant passa de 90 minuts",
+    "No, perquè l'aïllament només dura 60 minuts"
+   ],
+   "a": 3,
+   "e": "En REI-t, els tres criteris s'han de complir durant tot el temps:\n• R: 120 minuts, compleix. E: 90 minuts, compleix.\n• I: 60 minuts, no compleix. El forjat, com a REI, només arriba a REI 60. ✔",
+   "p": "12",
+   "niv": "M"
+  },
+  {
+   "id": "t23-g195",
+   "tema": 23,
+   "of": null,
+   "q": "A les parets i els sostres d'una zona ocupable s'exigeix C-s2,d0. Quin d'aquests materials s'hi pot posar?",
+   "o": [
+    "B-s1,d1",
+    "B-s3,d0",
+    "D-s1,d0",
+    "B-s1,d0"
+   ],
+   "a": 3,
+   "e": "Cal que cada lletra i cada número siguin iguals o millors que els exigits:\n• Classe: A1, A2, B o C. Fum: s1 o s2. Gotes: d0.\n• B-s1,d0 millora la classe i el fum, i té el mateix d0. ✔\n• Els altres fallen en un sol criteri: s3, d1 o classe D.",
+   "p": "11",
+   "niv": "M"
+  },
+  {
+   "id": "t23-g196",
+   "tema": 23,
+   "of": null,
+   "q": "Un carretó elevador trenca un ruixador per error, sense incendi. En quin sistema NO sortirà aigua?",
+   "o": [
+    "En el de canonada seca",
+    "En el d'acció prèvia",
+    "En cap dels tres",
+    "En el de canonada mullada"
+   ],
+   "a": 1,
+   "e": "Què passa en obrir-se un ruixador en cada sistema:\n• Mullada: l'aigua ja és a la canonada i surt de seguida.\n• Seca: baixa la pressió d'aire, s'obre la vàlvula de control i acaba sortint aigua.\n• Acció prèvia: la vàlvula només s'obre si la detecció ha avisat. Sense foc, no passa aigua. ✔",
+   "p": "26",
+   "niv": "M"
+  },
+  {
+   "id": "t23-g197",
+   "tema": 23,
+   "of": null,
+   "q": "Un hidrant d'impulsió directa és a 12 m de la façana d'una nau. Quina llargada de façana cobreix, aproximadament, segons el radi que li assigna la norma?",
+   "o": [
+    "28 m",
+    "80 m",
+    "76 m",
+    "38 m"
+   ],
+   "a": 2,
+   "e": "Cal aplicar Pitàgores al radi de cobertura:\n• Pas 1: cada hidrant cobreix un radi de 40 m, mesurat fins a la façana.\n• Pas 2: a cada costat, √(40² − 12²) = √1.456 = 38 m.\n• Pas 3: als dos costats, 38 × 2 = 76 m. ✔\n• 80 m seria només si l'hidrant estigués tocant la façana.",
+   "p": "21",
+   "niv": "M"
   }
  ]
 }

@@ -2764,6 +2764,86 @@
    "e": "Pautes de seguretat en ascensors:\n• Identificar el tipus, tallar la tensió, bloquejar i senyalitzar, localitzar la cabina i obrir. ✔\n• Al final es deixa fora de servei fins a la revisió de l'empresa.",
    "p": "19-20",
    "niv": "D"
+  },
+  {
+   "id": "t33-g140",
+   "tema": 33,
+   "of": null,
+   "q": "Dos bombers, que estiren 20 kg cadascun, han de pujar una víctima i un rescatador que pesen 180 kg en total. Sense comptar el fregament, quin és el polispast més senzill que els serveix?",
+   "o": [
+    "2:1",
+    "3:1",
+    "4:1",
+    "6:1"
+   ],
+   "a": 3,
+   "e": "Cal comparar la càrrega amb la força disponible:\n• Força disponible: 2 × 20 = 40 kg.\n• Avantatge mínim: 180 / 40 = 4,5.\n• 4:1 es queda curt: demana 45 kg. Dels proposats, només arriba el 6:1, amb 30 kg. ✔",
+   "p": "7-10",
+   "niv": "M"
+  },
+  {
+   "id": "t33-g141",
+   "tema": 33,
+   "of": null,
+   "q": "Una bomber treballa en un terrat amb un sistema de retenció. Ara ha de quedar penjada a la façana per arribar a una finestra. Què hi ha d'afegir?",
+   "o": [
+    "Una suspensió i un anticaigudes independent, connectat a l'anella A de l'arnès",
+    "Una segona retenció, connectada a l'anella A de l'arnès",
+    "Només una corda més llarga, connectada a l'anella ventral de l'arnès",
+    "Només un anticaigudes, connectat a l'anella ventral de l'arnès"
+   ],
+   "a": 0,
+   "e": "Cada sistema té la seva funció:\n• Retenció: impedeix arribar a la zona de caiguda. No serveix per penjar-se ni per aturar una caiguda.\n• Suspensió: aguanta el pes, però s'ha de complementar sempre amb un anticaigudes.\n• Anticaigudes: independent i connectat a l'anella A. ✔",
+   "p": "11-12",
+   "niv": "M"
+  },
+  {
+   "id": "t33-g142",
+   "tema": 33,
+   "of": null,
+   "q": "Una antena penja d'una façana a 5 m d'altura i el carrer ja està tallat, sense ningú en perill. No hi ha cap ancoratge fiable. Es pot baixar un bomber fent servir un company com a punt fix?",
+   "o": [
+    "No, perquè no se supera l'altura mínima de 10 m",
+    "Sí, perquè no hi ha cap ancoratge fiable",
+    "No, perquè no hi ha un risc vital imminent per a cap persona",
+    "Sí, perquè els bombers estan exempts de les normes de seguretat"
+   ],
+   "a": 2,
+   "e": "Aquesta maniobra demana dues condicions alhora:\n• Que no hi hagi un punt d'ancoratge fix fiable: es compleix.\n• Que hi hagi risc vital imminent per a una persona: no es compleix. ✔\n• Sense risc vital imminent, s'han d'aplicar tots els aspectes de seguretat.",
+   "p": "5-11",
+   "niv": "M"
+  },
+  {
+   "id": "t33-g143",
+   "tema": 33,
+   "of": null,
+   "q": "En un rescat d'ascensor has tallat la tensió al quadre i has premut l'aturada d'emergència de sobre la cabina. Has complert el mínim d'accions sobre les sèries de seguretat?",
+   "o": [
+    "Sí, ja són dues accions",
+    "No, en falta una més",
+    "No, en falten dues més",
+    "Sí, amb el quadre n'hi ha prou"
+   ],
+   "a": 1,
+   "e": "Cal separar el tall de tensió i les sèries de seguretat:\n• Tallar la tensió al quadre s'ha de fer sempre, però no és una de les tres accions de les sèries.\n• Les tres són obrir la porta d'una planta, el polsador del fossat i el de sobre la cabina.\n• Se'n demanen com a mínim 2 i només n'has fet 1. ✔",
+   "p": "19",
+   "niv": "M"
+  },
+  {
+   "id": "t33-g144",
+   "tema": 33,
+   "of": null,
+   "q": "Un ascensor hidràulic s'ha quedat sense llum entre la 2a i la 3a planta. A quina planta sortiran els ocupants, si es fa la maniobra manual?",
+   "o": [
+    "A qualsevol, girant el volant del motor",
+    "A la 2a o a una d'inferior",
+    "A cap, fins que no torni la llum",
+    "A la 3a, que és la més propera a la cambra de màquines"
+   ],
+   "a": 1,
+   "e": "Cal recordar com es mou un ascensor hidràulic:\n• La vàlvula de descàrrega manual deixa sortir l'oli i la cabina baixa.\n• Sense la bomba en marxa no es pot pujar. Per tant, només pot arribar a plantes inferiors. ✔\n• El volant és propi dels ascensors electromecànics.",
+   "p": "18",
+   "niv": "M"
   }
  ]
 }

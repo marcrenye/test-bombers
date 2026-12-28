@@ -2892,6 +2892,70 @@
    "e": "Diferencial sense bloqueig:\n• La força se'n va a la roda sense adherència i el vehicle queda aturat. ✔\n• El bloqueig fa girar les dues rodes solidàriament.",
    "p": "17",
    "niv": "D"
+  },
+  {
+   "id": "t19-g154",
+   "tema": 19,
+   "of": null,
+   "q": "Un camió 4x4 opcional va a 30 km/h en línia recta i s'acosta a un tram de fang. Què pot fer sense aturar-se?",
+   "o": [
+    "Bloquejar els diferencials central i posterior",
+    "Passar de 2H a 4H i posar la reductora",
+    "Posar la reductora i bloquejar el diferencial anterior",
+    "Passar de 2H a 4H i bloquejar el diferencial central"
+   ],
+   "a": 3,
+   "e": "Cada maniobra té el seu límit:\n• De 2H a 4H: en marxa, a menys de 40 km/h i en línia recta.\n• Diferencial central: fins a 40 km/h i en línia recta. ✔\n• Posterior i anterior: fins a 5 km/h. Reductora (4L): cal aturar-se del tot.",
+   "p": "16-18",
+   "niv": "M"
+  },
+  {
+   "id": "t19-g155",
+   "tema": 19,
+   "of": null,
+   "q": "Una reductora de relació 2:1 es connecta amb el motor a les mateixes revolucions. Què arriba a les rodes, sense comptar pèrdues?",
+   "o": [
+    "El doble de parell i la meitat de velocitat",
+    "La meitat de parell i el doble de velocitat",
+    "El mateix parell i la meitat de velocitat",
+    "El doble de parell i la mateixa velocitat"
+   ],
+   "a": 0,
+   "e": "La potència es conserva (MAN.GRAL.003, de física):\n• La reductora disminueix la velocitat de gir de les rodes respecte del motor: la meitat.\n• Potència = parell × velocitat de gir: si no canvia i la velocitat és la meitat, el parell és el doble. ✔",
+   "p": "16",
+   "niv": "M"
+  },
+  {
+   "id": "t19-g156",
+   "tema": 19,
+   "of": null,
+   "q": "Un 4x4 amb tres diferencials, tots sense bloquejar, queda amb una roda a l'aire. Per què no avança?",
+   "o": [
+    "Perquè els diferencials es bloquegen sols i les frenen",
+    "Perquè la força se'n va cap a la roda que no troba resistència",
+    "Perquè la força se'n va cap a les rodes que toquen a terra",
+    "Perquè només empenyen les dues rodes de l'eix del darrere"
+   ],
+   "a": 1,
+   "e": "Funcionament del diferencial sense bloqueig:\n• Quan una roda motriu perd adherència, tota la força es transmet a aquesta roda.\n• El central fa el mateix entre els eixos: n'hi ha prou amb una roda sense adherència. ✔\n• Per això es bloqueja primer el central, després el posterior i al final l'anterior.",
+   "p": "17",
+   "niv": "M"
+  },
+  {
+   "id": "t19-g157",
+   "tema": 19,
+   "of": null,
+   "q": "Un camió necessita 25 m per frenar amb les rodes al límit d'adherència sobre asfalt sec (μ = 0,8). Quants en necessitarà sobre gel (μ = 0,1) a la mateixa velocitat?",
+   "o": [
+    "400 m",
+    "50 m",
+    "200 m",
+    "100 m"
+   ],
+   "a": 2,
+   "e": "Física del fregament (MAN.GRAL.003, de física):\n• La desacceleració màxima és μ·g, i la distància, v² / (2·μ·g): és inversa al coeficient.\n• 0,8 / 0,1 = 8 vegades menys adherència: 25 × 8 = 200 m. ✔",
+   "p": "10-11",
+   "niv": "M"
   }
  ]
 }

@@ -1554,6 +1554,38 @@
    "e": "Estructura modular:\n• Només es despleguen les posicions necessàries.\n• El cap d'intervenció assumeix les funcions que no s'han desplegat. ✔",
    "p": "8-10",
    "niv": "D"
+  },
+  {
+   "id": "t22-g082",
+   "tema": 22,
+   "of": null,
+   "q": "En una intervenció amb 36 equips, cap comandament no pot tenir més de 4 línies directes. Quants comandaments intermedis calen, com a mínim, entre els equips i el cap d'intervenció?",
+   "o": [
+    "4, en un sol nivell",
+    "16, en dos nivells",
+    "9, en un sol nivell",
+    "12, en dos nivells"
+   ],
+   "a": 3,
+   "e": "El tram de control s'aplica a tothom, també al cap d'intervenció:\n• Pas 1: 36 equips / 4 = 9 comandaments.\n• Pas 2: el cap d'intervenció no en pot tenir 9 de directes: 9 / 4 = 2,25, és a dir, 3 comandaments més.\n• Pas 3: 9 + 3 = 12, en dos nivells. ✔",
+   "p": "8-9",
+   "niv": "M"
+  },
+  {
+   "id": "t22-g083",
+   "tema": 22,
+   "of": null,
+   "q": "El cap d'intervenció vol retirar un equip del flanc dret, que té cap de sector. L'equip, a més, necessita que l'equip del costat li deixi una eina. Quin camí segueix cada comunicació?",
+   "o": [
+    "L'ordre, directa a l'equip; la petició, a través del cap de sector",
+    "L'ordre, a través del cap de sector; la petició, directa entre equips",
+    "L'ordre i la petició, totes dues a través del cap de sector",
+    "L'ordre i la petició, totes dues directes a l'equip afectat"
+   ],
+   "a": 1,
+   "e": "Cal distingir ordres i informació:\n• Ordres: segueixen la cadena de comandament (+1/−1). Cada equip té un únic superior.\n• Demanar o compartir informació o suport: la cadena no ho ha d'impedir. ✔",
+   "p": "7-11",
+   "niv": "M"
   }
  ]
 }

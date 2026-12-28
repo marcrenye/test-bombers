@@ -2569,6 +2569,54 @@
    "e": "Codi de 5 dígits, X.YY.ZZ:\n• X: regió o subdirecció. YY: parc, seu o grup operatiu.\n• ZZ: tipologia del vehicle. ✔",
    "p": "4-5",
    "niv": "D"
+  },
+  {
+   "id": "t18-g142",
+   "tema": 18,
+   "of": null,
+   "q": "Una BNP amb 10.000 litres d'aigua i 1.000 litres d'escumogen fa escuma al 3 % sense alimentació. Què s'acaba primer i què en queda de l'altre?",
+   "o": [
+    "S'acaben tots dos alhora",
+    "L'aigua, i queden uns 690 litres d'escumogen",
+    "L'escumogen, i queden uns 7.000 litres d'aigua",
+    "L'aigua, i queden uns 300 litres d'escumogen"
+   ],
+   "a": 1,
+   "e": "Càlcul de la barreja al 3 % (MAN.GRAL.008, de la teoria del foc i agents extintors):\n• Pas 1: per cada 97 litres d'aigua, 3 d'escumogen: 10.000 × 3 / 97 = 309 litres.\n• Pas 2: en porta 1.000: s'acaba abans l'aigua i en queden uns 690. ✔",
+   "p": "11-12",
+   "niv": "M"
+  },
+  {
+   "id": "t18-g143",
+   "tema": 18,
+   "of": null,
+   "q": "A un accident arriben un vehicle d'intervenció ràpida (VIR) i una ambulància de tipus B. Quin personal sumen, com a mínim, i quin dels dos pot traslladar un ferit?",
+   "o": [
+    "3 tècnics i 1 metge; només la B",
+    "3 tècnics i 1 infermer; només la B",
+    "2 tècnics i 1 metge; tots dos",
+    "2 tècnics i 1 infermer; només el VIR"
+   ],
+   "a": 0,
+   "e": "Dotació de cada vehicle:\n• VIR: 1 tècnic i 1 metge; dona atenció sanitària, però no trasllada.\n• Tipus B, suport vital bàsic: 2 tècnics, i sí que trasllada.\n• Total: 3 tècnics i 1 metge. ✔",
+   "p": "18",
+   "niv": "M"
+  },
+  {
+   "id": "t18-g144",
+   "tema": 18,
+   "of": null,
+   "q": "Crema una masia al final d'un camí de terra amb molt pendent i sense hidrants. Quina combinació de vehicles aprofita millor cadascun?",
+   "o": [
+    "La BUP al foc i la BRP al final de l'asfalt, alimentant-la",
+    "La BNP al foc i la BRP al final de l'asfalt, alimentant-la",
+    "La BRP al foc i la BNP al final de l'asfalt, alimentant-la",
+    "La BUL al foc i la BUP al final de l'asfalt, alimentant-la"
+   ],
+   "a": 2,
+   "e": "Cal creuar punts forts i limitacions:\n• BRP: 4x4 reforçada, fora d'asfalt i en pendents, amb 3.000-4.000 litres.\n• BNP: 7.000-10.000 litres per a llocs sense hidrants, però amb poca capacitat d'accés en terreny difícil. ✔\n• BUL i BUP: són urbanes, normalment 4x2.",
+   "p": "10-11-12",
+   "niv": "M"
   }
  ]
 }
