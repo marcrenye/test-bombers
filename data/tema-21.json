@@ -3282,6 +3282,91 @@
    "e": "Cal comparar el temps d'arribada amb el d'evacuació:\n• Pas 1: 3 km a 18 km/h són 3 / 18 = 0,167 hores = 10 minuts.\n• Pas 2: l'evacuació en necessita 40: la gent seria al carrer quan arribés el núvol.\n• Pas 3: amb poc temps, cal el confinament. ✔",
    "p": "28",
    "niv": "M"
+  },
+  {
+   "id": "t21-g168",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre número i fase del cicle de gestió d'emergències és CORRECTA?",
+   "o": [
+    "2, recuperació; 3, preparació",
+    "2, preparació; 3, recuperació",
+    "1, recuperació; 3, reducció del risc",
+    "1, preparació; 2, reducció del risc"
+   ],
+   "a": 1,
+   "e": "El cicle va en el sentit de les fletxes:\n• 1, reducció del risc: evitar que passi o fer-ne menys greus els efectes.\n• 2, preparació: plans, formació i simulacres. Després ve la resposta.\n• 3, recuperació: tornar a la normalitat i millorar. ✔",
+   "p": "5-7",
+   "niv": "N",
+   "img": "img/q/t21-02.jpg"
+  },
+  {
+   "id": "t21-g169",
+   "tema": 21,
+   "of": null,
+   "q": "Un ajuntament fa un simulacre d'inundació amb tots els equips. En quina fase del cicle s'inclou?",
+   "o": [
+    "En la 3",
+    "En l'1",
+    "En la 2",
+    "En la resposta"
+   ],
+   "a": 2,
+   "e": "Cal lligar l'activitat amb la fase i la fase amb el número:\n• Els simulacres, els plans i la formació són de la fase de preparació, just abans de la resposta: número 2. ✔\n• 1, reducció del risc: obres de reforç o normes urbanístiques.\n• 3, recuperació: reparar danys i avaluar l'actuació.",
+   "p": "5-6",
+   "niv": "D",
+   "img": "img/q/t21-02.jpg"
+  },
+  {
+   "id": "t21-g170",
+   "tema": 21,
+   "of": null,
+   "q": "En quin punt de la corba se situen les situacions de risc col·lectiu greu de què s'ocupa la protecció civil?",
+   "o": [
+    "En el 3",
+    "En tots tres per igual",
+    "En el 2",
+    "En l'1"
+   ],
+   "a": 0,
+   "e": "Cal llegir els dos eixos:\n• Són situacions de baixa freqüència i gran intensitat: a baix i a la dreta, el punt 3. ✔\n• L'1 són fets molt freqüents però poc greus.",
+   "p": "11",
+   "niv": "D",
+   "img": "img/q/t21-01.jpg"
+  },
+  {
+   "id": "t21-g171",
+   "tema": 21,
+   "of": null,
+   "q": "A l'estructura del pla PROCICAT, quins òrgans són l'1 i el 2?",
+   "o": [
+    "1, direcció del pla; 2, CECAT",
+    "1, Gabinet d'Informació; 2, Comitè d'emergències",
+    "1, Consell Assessor; 2, Centre de Comandament Avançat",
+    "1, direcció del pla; 2, Centre de Comandament Avançat"
+   ],
+   "a": 3,
+   "e": "Estructura del pla:\n• 1, director del pla: és dins del Comitè d'emergències, amb el Consell Assessor, el Gabinet d'Informació i el CECAT.\n• 2, CCA: enllaça la direcció amb els grups actuants sobre el terreny. ✔",
+   "p": "22",
+   "niv": "N",
+   "img": "img/q/t21-04.jpg"
+  },
+  {
+   "id": "t21-g172",
+   "tema": 21,
+   "of": null,
+   "q": "Al Pla Estatal General d'Emergències (PLEGEM), quina situació operativa falta al sector vermell?",
+   "o": [
+    "La 3, preemergència",
+    "La 4, suport a altres sistemes",
+    "La 4, emergència nacional",
+    "La 3, emergència nacional"
+   ],
+   "a": 3,
+   "e": "Fases i situacions del PLEGEM:\n• 0, alerta permanent. 1 i 2, preemergència.\n• 3, emergència nacional. ✔\n• E, suport a altres sistemes. R, recuperació.",
+   "p": "22",
+   "niv": "D",
+   "img": "img/q/t21-03.jpg"
   }
  ]
 }

@@ -2620,6 +2620,91 @@
    "e": "Cal creuar-ho amb els punts crítics del MAN.GRAL.004, de química:\n• Per sobre de la temperatura crítica, un gas no es pot liquar per molta pressió que s'hi faci.\n• Metà: −82,1 °C. A temperatura ambient és sempre gas. ✔\n• Butà: 152 °C. Per això el GLP es liqua només amb pressió.",
    "p": "9",
    "niv": "M"
+  },
+  {
+   "id": "t26-g143",
+   "tema": 26,
+   "of": null,
+   "q": "A l'esquema de protecció global d'un incendi de vehicle, quin radi té la zona de seguretat?",
+   "o": [
+    "15 metres",
+    "25 metres",
+    "10 metres",
+    "50 metres"
+   ],
+   "a": 1,
+   "e": "Esquema de protecció global:\n• La zona de seguretat arriba a 25 metres del vehicle incendiat. ✔\n• L'autobomba es queda fora de la zona i a sobrevent.",
+   "p": "10",
+   "niv": "N",
+   "img": "img/q/t26-03.jpg"
+  },
+  {
+   "id": "t26-g144",
+   "tema": 26,
+   "of": null,
+   "q": "Per quines diagonals t'has d'acostar a aquest cotxe en flames?",
+   "o": [
+    "Per qualsevol de les quatre",
+    "Per l'1 o la 3",
+    "Per la 2 o la 4",
+    "Per l'1 o la 2"
+   ],
+   "a": 2,
+   "e": "Aproximació segura a un vehicle:\n• Pas 1: sempre en diagonal, perquè hi ha menys risc de rebre peces projectades. Totes quatre ho compleixen.\n• Pas 2: a sobrevent, amb el vent a l'esquena. El vent ve de la dreta: la 2 o la 4. ✔\n• Per l'1 o la 3 et trobaries el fum i la calor de cara.",
+   "p": "10-12",
+   "niv": "M",
+   "img": "img/q/t26-02.jpg"
+  },
+  {
+   "id": "t26-g145",
+   "tema": 26,
+   "of": null,
+   "q": "El cotxe perd combustible en una via amb pendent. A quina banda s'ha de col·locar l'autobomba?",
+   "o": [
+    "A la dreta, a la part alta del pendent",
+    "A la dreta, a la part baixa del pendent",
+    "A l'esquerra, a la part alta del pendent",
+    "A l'esquerra, a la part baixa del pendent"
+   ],
+   "a": 0,
+   "e": "Cal veure cap on baixa el vessament:\n• La contenció és a l'esquerra i el símbol del pendent puja cap a la dreta: el combustible baixa cap a l'esquerra.\n• Els vehicles de bombers es posen a la part superior del pendent, mai per sota. ✔",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t26-04.jpg"
+  },
+  {
+   "id": "t26-g146",
+   "tema": 26,
+   "of": null,
+   "q": "Quin d'aquests contenidors crema amb propagació ràpida i molta càrrega tèrmica en poc temps, pels plàstics que conté?",
+   "o": [
+    "L'1",
+    "El 5",
+    "El 4",
+    "El 2"
+   ],
+   "a": 3,
+   "e": "Contingut segons el color:\n• 2, groc, envasos: inflamabilitat molt elevada per la presència de plàstics i materials lleugers. ✔\n• 1, marró, orgànica: menys intensitat, però molt de fum.\n• 4, verd, vidre: no és combustible. 5, gris, rebuig: combustió irregular.",
+   "p": "17",
+   "niv": "N",
+   "img": "img/q/t26-01.jpg"
+  },
+  {
+   "id": "t26-g147",
+   "tema": 26,
+   "of": null,
+   "q": "Quin d'aquests contenidors té un contingut que no crema, però que pot projectar fragments tallants amb la calor?",
+   "o": [
+    "L'1",
+    "El 2",
+    "El 4",
+    "El 3"
+   ],
+   "a": 2,
+   "e": "Contingut segons el color:\n• 4, verd, vidre: no és combustible, però es pot trencar per xoc tèrmic. ✔\n• 1, marró, orgànica; 2, groc, envasos.\n• 3, blau, paper i cartró: s'encén amb molta facilitat.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t26-01.jpg"
   }
  ]
 }

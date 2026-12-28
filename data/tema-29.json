@@ -2682,6 +2682,74 @@
    "e": "Cal creuar el triatge amb els codis del MAN.COMU.000, de comunicacions per ràdio:\n• No respira tot i l'obertura de la via aèria: negre, prioritat 4.\n• «Zulu 6» és una persona morta. «Zulu 5», un ferit greu, i «Zulu 55», un bomber ferit greu. ✔",
    "p": "9",
    "niv": "M"
+  },
+  {
+   "id": "t29-g149",
+   "tema": 29,
+   "of": null,
+   "q": "Una víctima no camina i respira a 35 per minut. Segons el triatge START, a quin cercle vermell arriba i de quin color se l'etiqueta?",
+   "o": [
+    "Al 4, groc",
+    "Al 5, vermell",
+    "Al 4, vermell",
+    "Al 7, groc"
+   ],
+   "a": 2,
+   "e": "Cal seguir l'esquema pas a pas:\n• Pas 1: no camina, es continua. Pas 2: respira, i ho fa més de 30 vegades per minut.\n• Surt pel 4: atenció immediata, vermell, sense mirar el pols. ✔\n• El 5 és per a qui no té pols radial i el 7, per a qui respon ordres.",
+   "p": "9-10",
+   "niv": "D",
+   "img": "img/q/t29-02.jpg"
+  },
+  {
+   "id": "t29-g150",
+   "tema": 29,
+   "of": null,
+   "q": "Segons el triatge START, quins cercles vermells porten a una etiqueta de color vermell?",
+   "o": [
+    "El 3, el 4, el 5 i el 6",
+    "El 4, el 5, el 6 i el 7",
+    "El 2, el 3, el 4 i el 5",
+    "Només el 4 i el 5"
+   ],
+   "a": 0,
+   "e": "Resultat de cada sortida:\n• 1, camina: verd. 2, no respira ni amb la via oberta: negre.\n• 3, respira en obrir la via; 4, més de 30 ventilacions; 5, sense pols radial; 6, no segueix ordres: vermell. ✔\n• 7, segueix ordres: groc.",
+   "p": "9-10",
+   "niv": "M",
+   "img": "img/q/t29-02.jpg"
+  },
+  {
+   "id": "t29-g151",
+   "tema": 29,
+   "of": null,
+   "q": "En aquesta targeta de triatge, a qui correspon la franja amb la tortuga?",
+   "o": [
+    "A víctimes crítiques que necessiten assistència immediata",
+    "A víctimes greus que poden esperar un temps limitat",
+    "A víctimes sense signes vitals",
+    "A víctimes amb lesions lleus que poden caminar"
+   ],
+   "a": 1,
+   "e": "Codis de color:\n• Groc (II), prioritat 2: greus, però amb un cert marge d'espera. ✔\n• Vermell (I), prioritat 1: crítiques. Verd (III), prioritat 3: lleus.\n• Negre (0), prioritat 4: sense signes vitals.",
+   "p": "10-11",
+   "niv": "N",
+   "img": "img/q/t29-01.jpg"
+  },
+  {
+   "id": "t29-g152",
+   "tema": 29,
+   "of": null,
+   "q": "Quin triatge es fa a cadascun dels dos punts marcats?",
+   "o": [
+    "1, avançat META; 2, avançat META",
+    "1, bàsic START; 2, bàsic START",
+    "1, avançat META; 2, bàsic START",
+    "1, bàsic START; 2, avançat META"
+   ],
+   "a": 3,
+   "e": "Esquema de triatge:\n• 1, a l'àrea de rescat: START, ràpid, el poden fer els bombers.\n• 2, a l'àrea sanitària: META, el fa personal mèdic i ordena l'estabilització i l'evacuació. ✔",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t29-03.jpg"
   }
  ]
 }

@@ -3046,6 +3046,125 @@
    "e": "Amb el sòl saturat, tota la pluja nova és escorrentia:\n• Pas 1: 3 km² = 3.000.000 m².\n• Pas 2: 40 L/m² = 0,04 m³/m².\n• Pas 3: 3.000.000 × 0,04 = 120.000 m³. ✔",
    "p": "11-13",
    "niv": "M"
+  },
+  {
+   "id": "t34-g168",
+   "tema": 34,
+   "of": null,
+   "q": "Quina associació entre número i part del riu és CORRECTA?",
+   "o": [
+    "1, aiguabarreig; 3, llera",
+    "1, meandre; 3, delta",
+    "1, delta; 2, meandre",
+    "2, aiguabarreig; 3, meandre"
+   ],
+   "a": 1,
+   "e": "Parts del riu marcades:\n• 1, meandre: corba del riu.\n• 2, desembocadura. 3, delta. ✔\n• Aiguabarreig: on s'ajunten dos rius o rieres.",
+   "p": "8",
+   "niv": "N",
+   "img": "img/q/t34-01.jpg"
+  },
+  {
+   "id": "t34-g169",
+   "tema": 34,
+   "of": null,
+   "q": "Durant una riuada, quin perill té situar-se al lloc que assenyala l'1, a la riba de fora?",
+   "o": [
+    "Que s'hi acumuli sorra i el riu canviï de sentit",
+    "Que s'hi ajuntin dos cursos d'aigua",
+    "Que el marge s'erosioni i col·lapsi",
+    "Cap, perquè l'aigua hi va més a poc a poc"
+   ],
+   "a": 2,
+   "e": "Punts crítics d'un riu:\n• Al meandre, l'aigua erosiona el marge exterior, que pot col·lapsar. ✔\n• On s'ajunten dos rius, el punt crític és l'aiguabarreig.",
+   "p": "8",
+   "niv": "D",
+   "img": "img/q/t34-01.jpg"
+  },
+  {
+   "id": "t34-g170",
+   "tema": 34,
+   "of": null,
+   "q": "Es preveuen 45 mm en 30 minuts, amb una probabilitat mitjana. Quin grau de perill té l'avís?",
+   "o": [
+    "5",
+    "2",
+    "6",
+    "4"
+   ],
+   "a": 0,
+   "e": "Cal fer servir primer la taula i després la matriu:\n• Pas 1: 45 mm en 30 minuts supera els 40 mm, llindar alt.\n• Pas 2: llindar alt i probabilitat mitjana, grau 5. ✔\n• Amb el llindar baix seria un 2.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t34-02.jpg"
+  },
+  {
+   "id": "t34-g171",
+   "tema": 34,
+   "of": null,
+   "q": "Hi ha dos avisos. El primer: 220 mm en 24 h, amb probabilitat baixa. El segon: 30 mm en 30 minuts, amb probabilitat alta. Quin és més perillós?",
+   "o": [
+    "El segon: grau 6 davant del 4 del primer",
+    "Iguals: tots dos tenen grau 3",
+    "El segon: grau 3 davant de l'1 del primer",
+    "El primer: grau 4 davant del 3 del segon"
+   ],
+   "a": 3,
+   "e": "Cal calcular el grau de cada avís:\n• Primer: 220 mm en 24 h supera els 200, llindar alt. Amb probabilitat baixa, grau 4.\n• Segon: 30 mm en 30 minuts supera els 20 però no els 40, llindar baix. Amb probabilitat alta, grau 3.\n• El primer és més perillós. ✔",
+   "p": "11-12",
+   "niv": "M",
+   "img": "img/q/t34-02.jpg"
+  },
+  {
+   "id": "t34-g172",
+   "tema": 34,
+   "of": null,
+   "q": "A quina zona treballa el bomber marcat amb el 2?",
+   "o": [
+    "A la zona tèbia, fora de la zona calenta",
+    "A la zona humida, dins de la zona tèbia",
+    "A la zona humida, dins de la zona calenta",
+    "A la zona d'aigua, dins de la zona calenta"
+   ],
+   "a": 2,
+   "e": "Zonatge en el medi aquàtic:\n• La zona calenta inclou la zona d'aigua i la zona humida.\n• 2, humida: marges i ribes on es pot caure a l'aigua sense voler. ✔\n• 1 i 3, zona d'aigua: contacte directe i voluntari amb l'aigua.",
+   "p": "24-25",
+   "niv": "D",
+   "img": "img/q/t34-05.jpg"
+  },
+  {
+   "id": "t34-g173",
+   "tema": 34,
+   "of": null,
+   "q": "Quina tècnica de salvament mostra el dibuix?",
+   "o": [
+    "Combinada: la víctima s'agafa a un flotador llançat",
+    "Combinada: contacte amb la víctima i corda des de la riba",
+    "De contacte: el rescatador remolca la víctima sense corda",
+    "Indirecta: només es llança una corda des de la riba"
+   ],
+   "a": 1,
+   "e": "Tècnica combinada amb armilla i bossa amb corda:\n• El rescatador entra a l'aigua lligat a l'armilla desembragable i agafa la víctima. Des de terra els recuperen amb la corda. ✔\n• És útil en aigües amb corrent, com rieres, torrents o canals.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t34-04.jpg"
+  },
+  {
+   "id": "t34-g174",
+   "tema": 34,
+   "of": null,
+   "q": "Per seguretat, a partir de quin d'aquests graus no poden entrar al mar els rescatadors no especialitzats?",
+   "o": [
+    "Del 5",
+    "Del 3",
+    "Del 4",
+    "Del 6"
+   ],
+   "a": 0,
+   "e": "Cal creuar el límit de seguretat amb la taula Douglas:\n• Els no especialitzats han d'evitar entrar al mar amb onatge superior a 2,5 m.\n• El primer grau que supera els 2,5 m és el 5, maregassa. ✔\n• El 4, forta maror, arriba fins als 2,5 m.",
+   "p": "23",
+   "niv": "M",
+   "img": "img/q/t34-03.jpg"
   }
  ]
 }

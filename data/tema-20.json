@@ -2601,6 +2601,176 @@
    "e": "Els tipus van de més a menys exigència, i el superior inclou els inferiors:\n• Tipus 3: raig de líquid a pressió. Tipus 4: esprai. Tipus 6: petites esquitxades.\n• El tipus 4 aguanta l'esprai i, per tant, també les esquitxades, però no arriba al tipus 3. ✔\n• Els gasos i vapors demanen els tipus 1 o 2.",
    "p": "13",
    "niv": "M"
+  },
+  {
+   "id": "t20-g146",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre pictograma i riscos que cobreix l'equip és CORRECTA?",
+   "o": [
+    "1, productes químics; 3, foc i calor",
+    "5, microorganismes; 6, partícules radioactives",
+    "2, fred; 4, electricitat estàtica",
+    "3, electricitat estàtica; 6, microorganismes"
+   ],
+   "a": 3,
+   "e": "Pictogrames dels EPI:\n• 1, fred; 2, productes químics; 3, electricitat estàtica. ✔\n• 4, foc i calor; 5, contaminació per partícules radioactives; 6, microorganismes.",
+   "p": "5",
+   "niv": "N",
+   "img": "img/q/t20-04.jpg"
+  },
+  {
+   "id": "t20-g147",
+   "tema": 20,
+   "of": null,
+   "q": "Has d'entrar en un incendi industrial amb ERA. Quin casc has de portar i quina norma el regula?",
+   "o": [
+    "El 2, la norma EN 443",
+    "L'1, la norma EN 16471",
+    "L'1, la norma EN 443",
+    "El 2, la norma EN 16473"
+   ],
+   "a": 2,
+   "e": "Cascos d'intervenció:\n• 1, pesant: tancat, amb pantalla facial i compatible amb l'ERA. Norma EN 443, incendis estructurals. ✔\n• 2, lleuger: incendis forestals (EN 16471) i rescat tècnic (EN 16473). No suporta flames intenses.",
+   "p": "6-7",
+   "niv": "D",
+   "img": "img/q/t20-01.jpg"
+  },
+  {
+   "id": "t20-g148",
+   "tema": 20,
+   "of": null,
+   "q": "Quins d'aquests guants són els d'incendis de vegetació i de quina categoria són?",
+   "o": [
+    "Els 2, de categoria II",
+    "Els 2, de categoria III",
+    "Els 1, de categoria III",
+    "Els 1, de categoria II"
+   ],
+   "a": 0,
+   "e": "Guants d'intervenció:\n• 2, de vegetació: teixit ignífug, ergonòmics i lleugers, categoria II. ✔\n• 1, pesants: de cuir, amb aramida i Kevlar, categoria III.",
+   "p": "8",
+   "niv": "D",
+   "img": "img/q/t20-08.jpg"
+  },
+  {
+   "id": "t20-g149",
+   "tema": 20,
+   "of": null,
+   "q": "Quin pictograma porta un vestit hermètic a líquids aplicats a pressió i de quin tipus és?",
+   "o": [
+    "El 4, un vestit de tipus 3",
+    "El 2, un vestit de tipus 3",
+    "El 3, un vestit de tipus 6",
+    "El 2, un vestit de tipus 4"
+   ],
+   "a": 1,
+   "e": "Pictogrames dels vestits de protecció química:\n• 1, sòlids pulverulents: tipus 5. 3, esquitxades: tipus 6.\n• 2, raig a pressió: tipus 3. ✔\n• 4, líquids en forma d'esprai: tipus 4.",
+   "p": "13",
+   "niv": "D",
+   "img": "img/q/t20-07.jpg"
+  },
+  {
+   "id": "t20-g150",
+   "tema": 20,
+   "of": null,
+   "q": "Has de recollir un producte perillós en pols. Quin d'aquests pictogrames ha de dur, com a mínim, el vestit?",
+   "o": [
+    "El 4",
+    "L'1",
+    "El 3",
+    "El 2"
+   ],
+   "a": 1,
+   "e": "Cal reconèixer en quina forma és el producte:\n• 1, partícules sòlides: vestit de tipus 5, hermètic a sòlids pulverulents. ✔\n• 2, líquid a pressió (tipus 3); 3, esquitxades (tipus 6); 4, esprai (tipus 4).",
+   "p": "13",
+   "niv": "N",
+   "img": "img/q/t20-07.jpg"
+  },
+  {
+   "id": "t20-g151",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre número i part de l'ERA és CORRECTA?",
+   "o": [
+    "1, manòmetre; 5, regulador de pressió",
+    "2, regulador de pressió; 4, manòmetre",
+    "1, regulador de pressió; 5, manòmetre",
+    "3, manoreductor; 4, ampolla d'aire"
+   ],
+   "a": 2,
+   "e": "Parts de l'equip de respiració autònoma:\n• 1, regulador de pressió; 2, màscara facial; 3, ampolla d'aire comprimit.\n• 4, manoreductor; 5, manòmetre. ✔",
+   "p": "17",
+   "niv": "N",
+   "img": "img/q/t20-05.jpg"
+  },
+  {
+   "id": "t20-g152",
+   "tema": 20,
+   "of": null,
+   "q": "En quin element baixa l'aire de l'alta pressió de l'ampolla a una pressió de treball segura?",
+   "o": [
+    "En el 4",
+    "En l'1",
+    "En el 3",
+    "En el 5"
+   ],
+   "a": 0,
+   "e": "Recorregut de l'aire:\n• 3, ampolla: aire a alta pressió, habitualment 300 bar.\n• 4, manoreductor: converteix l'alta pressió en la pressió de treball. ✔\n• 1, regulador: dona aire a demanda quan s'inspira. 5, manòmetre: mostra la pressió que queda.",
+   "p": "17-18",
+   "niv": "D",
+   "img": "img/q/t20-05.jpg"
+  },
+  {
+   "id": "t20-g153",
+   "tema": 20,
+   "of": null,
+   "q": "La pantalla marca la pressió en bar d'una ampolla de 6,8 l. Amb un consum de 50 l/min i una reserva del 25 %, quina autonomia de treball tens?",
+   "o": [
+    "Uns 40 minuts",
+    "Uns 10 minuts",
+    "Uns 24 minuts",
+    "Uns 30 minuts"
+   ],
+   "a": 3,
+   "e": "Càlcul de l'autonomia:\n• Aire total: 299 × 6,8 = 2.033 l. Es resta la reserva: 2.033 × 0,75 = 1.525 l.\n• 1.525 / 50 = 30 minuts. ✔\n• 40 minuts surt d'oblidar la reserva, i 10, de comptar només la reserva.",
+   "p": "20-21",
+   "niv": "D",
+   "img": "img/q/t20-03.jpg"
+  },
+  {
+   "id": "t20-g154",
+   "tema": 20,
+   "of": null,
+   "q": "D'on surt l'aire que respira la persona que porta aquest equip durant l'evacuació?",
+   "o": [
+    "D'una ampolla petita que porta a la bossa",
+    "De l'ERA del bomber que l'acompanya",
+    "De l'exterior, a través d'un filtre",
+    "D'una línia connectada a l'autobomba"
+   ],
+   "a": 1,
+   "e": "Caputxa de rescat:\n• Es connecta a l'ERA d'un bomber, que comparteix l'aire amb la víctima. ✔\n• Per això l'autonomia del bomber es redueix i cal planificar bé la sortida.\n• Serveix per evacuar, no per treballar-hi.",
+   "p": "22",
+   "niv": "D",
+   "img": "img/q/t20-02.jpg"
+  },
+  {
+   "id": "t20-g155",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre número i sortida del manoreductor és CORRECTA?",
+   "o": [
+    "1, alta pressió cap al mòdul de pressió; 3, avisador acústic",
+    "2, mitja pressió; 3, avisador acústic",
+    "1, avisador acústic; 2, mitja pressió",
+    "2, avisador acústic; 3, alta pressió cap al mòdul de pressió"
+   ],
+   "a": 3,
+   "e": "Sortides marcades a la foto:\n• 1, les dues sortides de mitja pressió.\n• 2, avisador acústic, el xiulet; 3, sortida d'alta pressió al mòdul de pressió. ✔",
+   "p": "18",
+   "niv": "D",
+   "img": "img/q/t20-06.jpg"
   }
  ]
 }

@@ -4631,6 +4631,244 @@
    "e": "Cal aplicar Pitàgores al radi de cobertura:\n• Pas 1: cada hidrant cobreix un radi de 40 m, mesurat fins a la façana.\n• Pas 2: a cada costat, √(40² − 12²) = √1.456 = 38 m.\n• Pas 3: als dos costats, 38 × 2 = 76 m. ✔\n• 80 m seria només si l'hidrant estigués tocant la façana.",
    "p": "21",
    "niv": "M"
+  },
+  {
+   "id": "t23-g198",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació entre dibuix i criteri de resistència al foc és CORRECTA?",
+   "o": [
+    "1, capacitat portant (R); 3, aïllament tèrmic (I)",
+    "1, integritat (E); 2, capacitat portant (R)",
+    "1, aïllament tèrmic (I); 3, capacitat portant (R)",
+    "2, aïllament tèrmic (I); 3, integritat (E)"
+   ],
+   "a": 0,
+   "e": "Criteris de resistència al foc:\n• 1, R: l'estructura aguanta la càrrega.\n• 2, E: no passen flames ni gasos calents. L'esquerda indica que falla.\n• 3, I: la calor no passa a l'altra banda. ✔",
+   "p": "12",
+   "niv": "N",
+   "img": "img/q/t23-02.jpg"
+  },
+  {
+   "id": "t23-g199",
+   "tema": 23,
+   "of": null,
+   "q": "La porta d'un ascensor comunica dos sectors d'incendi. Quin d'aquests comportaments se li exigeix?",
+   "o": [
+    "El 2 i el 3",
+    "Només el 3",
+    "Només el 2",
+    "Tots tres"
+   ],
+   "a": 2,
+   "e": "Cal saber què s'exigeix a cada element:\n• Portes d'ascensor i muntacàrregues entre sectors: només integritat (E), el dibuix 2. ✔\n• Parets no portants entre sectors: EI, el 2 i el 3.\n• Forjats i parets portants: REI, tots tres.",
+   "p": "12",
+   "niv": "D",
+   "img": "img/q/t23-02.jpg"
+  },
+  {
+   "id": "t23-g200",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el CTE DB SI, quina distància mínima hi ha d'haver entre aquestes dues zones de façana de sectors diferents?",
+   "o": [
+    "2 m",
+    "0,50 m",
+    "1 m",
+    "0,25 m"
+   ],
+   "a": 1,
+   "e": "Façanes amb un angle de 180º, vistes en planta:\n• El CTE demana una distància de 0,50 m com a mínim. ✔\n• El RSCIEI, per a establiments industrials, demana almenys 1 m amb el mateix angle.",
+   "p": "14",
+   "niv": "D",
+   "img": "img/q/t23-06.jpg"
+  },
+  {
+   "id": "t23-g201",
+   "tema": 23,
+   "of": null,
+   "q": "Segons el RSCIEI, quant ha de sobresortir de la coberta, com a mínim, aquest element compartimentador?",
+   "o": [
+    "0,50 m",
+    "2 m",
+    "1,50 m",
+    "1 m"
+   ],
+   "a": 3,
+   "e": "Trobada de la coberta amb l'element compartimentador:\n• S'ha de prolongar almenys 1 m per sobre de la coberta, amb la mateixa resistència EI. ✔\n• Així el foc no passa d'un costat a l'altre per damunt.",
+   "p": "16",
+   "niv": "N",
+   "img": "img/q/t23-09.jpg"
+  },
+  {
+   "id": "t23-g202",
+   "tema": 23,
+   "of": null,
+   "q": "Quin tipus de ventilació té aquest aparcament i per on surten els fums?",
+   "o": [
+    "Natural: surten pel conducte de la dreta",
+    "Forçada: els extreu el ventilador de l'esquerra",
+    "Forçada: els extreu el ventilador de la dreta",
+    "Natural: surten per la rampa d'accés"
+   ],
+   "a": 2,
+   "e": "Cal mirar els ventiladors i les fletxes:\n• Hi ha un ventilador a cada conducte: és ventilació forçada.\n• A l'esquerra la fletxa entra (aire net) i a la dreta surt (fums). ✔\n• La natural funciona pel vent o per la diferència de temperatura, sense ventiladors.",
+   "p": "19",
+   "niv": "D",
+   "img": "img/q/t23-07.jpg"
+  },
+  {
+   "id": "t23-g203",
+   "tema": 23,
+   "of": null,
+   "q": "Quina funció tenen aquestes obertures de la coberta en cas d'incendi?",
+   "o": [
+    "Dividir la coberta en sectors d'incendi",
+    "Impulsar aire net per ventilació forçada",
+    "Donar accés als bombers des de la coberta",
+    "Evacuar fums i calor per ventilació natural"
+   ],
+   "a": 3,
+   "e": "Ventilació natural de fums:\n• Els gasos calents pugen i surten per les obertures de la coberta. ✔\n• Es completa amb barreres de fum i amb entrades d'aire a la part baixa.\n• S'obren amb un sistema lligat a la detecció automàtica.",
+   "p": "17-18",
+   "niv": "N",
+   "img": "img/q/t23-04.jpg"
+  },
+  {
+   "id": "t23-g204",
+   "tema": 23,
+   "of": null,
+   "q": "S'han d'instal·lar hidrants en un poble de muntanya on glaça sovint. Quin tipus és el més adequat?",
+   "o": [
+    "L'1, de columna humida",
+    "L'1, de columna seca",
+    "El 2, de columna seca",
+    "El 2, de columna humida"
+   ],
+   "a": 1,
+   "e": "Tipus d'hidrant:\n• 1, columna seca: indicat on hi ha possibilitat de gelades. ✔\n• 2, columna humida.\n• 3, hidrant d'arqueta.",
+   "p": "20",
+   "niv": "D",
+   "img": "img/q/t23-08.jpg"
+  },
+  {
+   "id": "t23-g205",
+   "tema": 23,
+   "of": null,
+   "q": "En aquest grup de bombeig, l'1 és la bomba auxiliar o jockey. Quina feina fa?",
+   "o": [
+    "Mantenir la pressió i compensar petites pèrdues",
+    "Aturar el grup quan s'acaba l'incendi",
+    "Donar tot el cabal als ruixadors oberts",
+    "Substituir la bomba principal si s'avaria"
+   ],
+   "a": 0,
+   "e": "Sistema de bombeig contra incendis:\n• La jockey manté la pressió de la xarxa automàticament. ✔\n• Si la demanda supera la seva capacitat, la pressió baixa i arrenca la bomba principal.\n• La principal s'ha d'aturar sempre a mà.",
+   "p": "24",
+   "niv": "D",
+   "img": "img/q/t23-10.jpg"
+  },
+  {
+   "id": "t23-g206",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació entre número i tipus de ruixador és CORRECTA?",
+   "o": [
+    "1, convencional penjant; 2, convencional muntant",
+    "1, convencional muntant; 2, convencional penjant",
+    "1, ESFR; 3, convencional penjant",
+    "2, ESFR; 3, convencional muntant"
+   ],
+   "a": 0,
+   "e": "Tipus de ruixador segons el muntatge:\n• 1, penjant: la rosca va a dalt i el deflector, a baix.\n• 2, muntant: la rosca va a baix i el deflector, a dalt. ✔\n• 3, ESFR, de resposta ràpida.",
+   "p": "26",
+   "niv": "N",
+   "img": "img/q/t23-05.jpg"
+  },
+  {
+   "id": "t23-g207",
+   "tema": 23,
+   "of": null,
+   "q": "Què passa quan la peça vermella dels ruixadors 1 i 2 s'escalfa prou?",
+   "o": [
+    "Es trenca i deixa sortir l'aigua per tots els ruixadors",
+    "Es dilata i tanca el pas de l'aigua",
+    "Es trenca i deixa sortir l'aigua per aquell ruixador",
+    "Envia un senyal a la central perquè obri la vàlvula"
+   ],
+   "a": 2,
+   "e": "Element fusible del ruixador:\n• És el dispositiu d'activació: es trenca amb l'augment de temperatura i obre el pas de l'aigua. ✔\n• Només s'obren els ruixadors on arriba prou calor.\n• Detecta i extingeix alhora, sense que calgui cap central.",
+   "p": "25-26",
+   "niv": "D",
+   "img": "img/q/t23-05.jpg"
+  },
+  {
+   "id": "t23-g208",
+   "tema": 23,
+   "of": null,
+   "q": "S'ha disparat l'extinció per gas d'aquest recinte i el rètol de la porta és encès. Quin és el risc principal si hi entres sense protecció?",
+   "o": [
+    "Les cremades, perquè el gas surt molt calent",
+    "L'explosió, perquè el gas és inflamable",
+    "L'electrocució, perquè el gas condueix el corrent",
+    "L'asfíxia, perquè el gas ocupa tot el recinte"
+   ],
+   "a": 3,
+   "e": "Sistema d'inundació total per gas:\n• Un cop disparat, l'atmosfera pot quedar sense prou oxigen. Per això hi ha el rètol a l'entrada. ✔\n• La central espera el senyal de dues zones de detecció i avisa abans de disparar perquè surti la gent.",
+   "p": "25-27",
+   "niv": "D",
+   "img": "img/q/t23-01.jpg"
+  },
+  {
+   "id": "t23-g209",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació entre símbol de les FOER i element és CORRECTA?",
+   "o": [
+    "2, ascensor d'emergència; 5, columna seca",
+    "1, BIE; 4, exutori",
+    "1, ruixador; 3, BIE",
+    "4, columna seca; 6, ruixador"
+   ],
+   "a": 1,
+   "e": "Simbologia de les FOER:\n• 1, BIE; 2, columna seca amb ràcord de connexió; 3, ruixador.\n• 4, exutori; 5, ascensor d'emergència; 6, comandament del sistema d'evacuació de fums. ✔",
+   "p": "34",
+   "niv": "N",
+   "img": "img/q/t23-11.jpg"
+  },
+  {
+   "id": "t23-g210",
+   "tema": 23,
+   "of": null,
+   "q": "Al plànol d'una FOER, quin símbol has de buscar per obrir l'evacuació de fums des del seu comandament?",
+   "o": [
+    "El 2",
+    "El 5",
+    "El 4",
+    "El 6"
+   ],
+   "a": 3,
+   "e": "Un requadre al voltant d'un símbol pot indicar-ne el comandament:\n• 4, exutori: l'obertura per on surten els fums.\n• 6, el mateix símbol dins d'un requadre: el comandament que l'acciona. ✔\n• 2, columna seca. 5, ascensor d'emergència.",
+   "p": "34",
+   "niv": "D",
+   "img": "img/q/t23-11.jpg"
+  },
+  {
+   "id": "t23-g211",
+   "tema": 23,
+   "of": null,
+   "q": "Al plànol d'una FOER, quin símbol marca per on pots entrar amb una escala, a través de la façana?",
+   "o": [
+    "El 3",
+    "L'1",
+    "El 2",
+    "El 4"
+   ],
+   "a": 2,
+   "e": "Simbologia de les FOER:\n• 1, fletxa verda: accés exterior.\n• 2, fletxa groga: accés exterior per façana accessible. ✔\n• 3, requadre blau: sector d'incendi. 4, línia vermella discontínua: àrea de risc.",
+   "p": "34",
+   "niv": "D",
+   "img": "img/q/t23-03.jpg"
   }
  ]
 }

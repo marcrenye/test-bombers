@@ -3119,6 +3119,108 @@
    "e": "Excepció a la cadena de comandament:\n• Regla general: +1 i −1.\n• Només es poden saltar nivells per un aspecte crític operatiu o de seguretat.\n• «Codi vermell» indica que l'emissor té un aspecte crític de seguretat. ✔",
    "p": "8-27",
    "niv": "M"
+  },
+  {
+   "id": "t17-g172",
+   "tema": 17,
+   "of": null,
+   "q": "A l'organització de les comunicacions en una gran emergència, quin canal falta i qui el fa servir?",
+   "o": [
+    "El d'aeronaus: el cap d'intervenció i els comandaments",
+    "El de repetidor: els equips que treballen a prop",
+    "El del servei: les dotacions que van cap al lloc",
+    "El del servei: el cap d'intervenció i els comandaments"
+   ],
+   "a": 3,
+   "e": "Canals, de dalt a baix:\n• Trànsit: vehicles i dotacions que es desplacen.\n• Servei, general o de comandament: cap d'intervenció, comandaments superiors i CCA. ✔\n• Sector: responsable del sector i els seus comandaments. Directe: equips propers.",
+   "p": "15-16",
+   "niv": "N",
+   "img": "img/q/t17-04.jpg"
+  },
+  {
+   "id": "t17-g173",
+   "tema": 17,
+   "of": null,
+   "q": "Quina associació entre número i element de l'emissora és CORRECTA?",
+   "o": [
+    "1, emergència; 4, botó per parlar (PTT)",
+    "2, botó per parlar (PTT); 4, volum i grups",
+    "1, led indicatiu; 3, emergència",
+    "3, volum i grups; 4, emergència"
+   ],
+   "a": 0,
+   "e": "Elements marcats:\n• 1, botó d'emergència. 4, PTT, per parlar. ✔\n• 2, botó giratori de grups i volum.\n• 3, led indicatiu.",
+   "p": "21",
+   "niv": "N",
+   "img": "img/q/t17-01.jpg"
+  },
+  {
+   "id": "t17-g174",
+   "tema": 17,
+   "of": null,
+   "q": "Quatre emissores treballen en mode directe. El quadret de color indica el canal i el cercle, la cobertura. Quina comunicació és possible?",
+   "o": [
+    "La de l'1, el 2 i el 3, tots amb tots",
+    "La del 2 amb l'1 i amb el 3",
+    "La del 3 amb el 4",
+    "La de l'1 amb el 3"
+   ],
+   "a": 1,
+   "e": "Cal que tinguin cobertura i el mateix canal:\n• 2 amb 1 i amb 3: hi ha cobertura i tots són al canal 2. ✔\n• 1 amb 3: mateix canal, però la cobertura no hi arriba.\n• 3 amb 4: tenen canals diferents, el 2 i l'1.",
+   "p": "22",
+   "niv": "M",
+   "img": "img/q/t17-03.jpg"
+  },
+  {
+   "id": "t17-g175",
+   "tema": 17,
+   "of": null,
+   "q": "El quadret de color indica el canal i el cercle, la cobertura. Si l'emissora 2 es posa en mode repetidor, quina comunicació nova serà possible?",
+   "o": [
+    "La de l'1 amb el 4",
+    "La de l'1 amb el 2",
+    "La de l'1 amb el 3",
+    "La del 3 amb el 4"
+   ],
+   "a": 2,
+   "e": "El repetidor retransmet tot el que sent al seu canal directe:\n• L'1 i el 3 són al canal 2, i tots dos tenen cobertura amb el 2. Ara es podran sentir. ✔\n• El 4 és al canal 1: el repetidor no hi arriba.\n• L'1 i el 2 ja es podien parlar abans.",
+   "p": "22-24",
+   "niv": "M",
+   "img": "img/q/t17-03.jpg"
+  },
+  {
+   "id": "t17-g176",
+   "tema": 17,
+   "of": null,
+   "q": "Quin mode fa servir l'aparell del mig de cada muntatge?",
+   "o": [
+    "1, pont ràdio; 2, repetidor",
+    "1, repetidor; 2, repetidor",
+    "1, pont ràdio; 2, pont ràdio",
+    "1, repetidor; 2, pont ràdio"
+   ],
+   "a": 0,
+   "e": "Cal mirar què uneix cada aparell:\n• 1: enllaça un canal directe amb un canal de la xarxa, pont ràdio. ✔\n• 2: enllaça dues emissores en mode directe que no se senten entre elles, repetidor.",
+   "p": "23-24",
+   "niv": "D",
+   "img": "img/q/t17-02.jpg"
+  },
+  {
+   "id": "t17-g177",
+   "tema": 17,
+   "of": null,
+   "q": "En quin dels dos muntatges l'aparell del mig també pot parlar i escoltar, a més de retransmetre?",
+   "o": [
+    "En tots dos",
+    "En cap dels dos",
+    "En l'1",
+    "En el 2"
+   ],
+   "a": 3,
+   "e": "Primer cal reconèixer el mode i després recordar-ne els límits:\n• 1, pont ràdio (directe amb xarxa): només retransmet, no pot participar en la conversa.\n• 2, repetidor (directe amb directe): sí que pot parlar i escoltar. ✔\n• Dels dos modes, només n'hi pot haver un d'actiu per canal i zona.",
+   "p": "23-24",
+   "niv": "M",
+   "img": "img/q/t17-02.jpg"
   }
  ]
 }

@@ -2601,6 +2601,74 @@
    "e": "Cal creuar punts forts i limitacions:\n• BRP: 4x4 reforçada, fora d'asfalt i en pendents, amb 3.000-4.000 litres.\n• BNP: 7.000-10.000 litres per a llocs sense hidrants, però amb poca capacitat d'accés en terreny difícil. ✔\n• BUL i BUP: són urbanes, normalment 4x2.",
    "p": "10-11-12",
    "niv": "M"
+  },
+  {
+   "id": "t18-g145",
+   "tema": 18,
+   "of": null,
+   "q": "En un incendi industrial sense hidrants a prop, quin d'aquests vehicles cal demanar i quanta aigua porta?",
+   "o": [
+    "El 2, entre 7.000 i 10.000 litres",
+    "El 2, entre 3.000 i 4.000 litres",
+    "L'1, entre 7.000 i 10.000 litres",
+    "El 3, entre 3.000 i 4.000 litres"
+   ],
+   "a": 0,
+   "e": "Vehicles dibuixats:\n• 2, bomba nodrissa pesada (BNP): tres eixos i cabina curta. Reforç d'aigua on no hi ha hidrants. ✔\n• 1, bomba urbana pesada (BUP): entre 3.000 i 4.000 litres.\n• 3, furgó de salvament (FSV): porta material de rescat.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t18-01.jpg"
+  },
+  {
+   "id": "t18-g146",
+   "tema": 18,
+   "of": null,
+   "q": "Aquest vehicle ha de pujar una rampa de 20º. Tocarà a terra pel davant?",
+   "o": [
+    "No, perquè el seu angle ventral és de 37º",
+    "Sí, perquè el seu angle de sortida és de 14º",
+    "Sí, perquè el seu angle d'atac és de 12º",
+    "No, perquè el seu angle d'atac és de 24º"
+   ],
+   "a": 3,
+   "e": "Cal llegir l'angle del davant a la figura:\n• L'angle d'atac és el màxim que pot superar sense tocar pel davant: 24º, més que els 20º de la rampa. ✔\n• L'angle de sortida, al darrere, també és de 24º.",
+   "p": "12",
+   "niv": "D",
+   "img": "img/q/t18-02.jpg"
+  },
+  {
+   "id": "t18-g147",
+   "tema": 18,
+   "of": null,
+   "q": "De quina tipologia és aquesta autoescala i quin avantatge té?",
+   "o": [
+    "Amb braç articulat: no li calen estabilitzadors",
+    "Amb braç articulat: maniobra millor en llocs complexos",
+    "Sense braç articulat: els trams són rígids i arriba més amunt",
+    "Sense braç articulat: maniobra millor en llocs complexos"
+   ],
+   "a": 1,
+   "e": "Tipologies d'autoescala:\n• Amb braç articulat: combina trams rígids i articulats, i millora la maniobrabilitat. ✔\n• Sense braç articulat: tots els trams són rígids.\n• Totes dues necessiten estabilitzadors.",
+   "p": "13",
+   "niv": "N",
+   "img": "img/q/t18-03.jpg"
+  },
+  {
+   "id": "t18-g148",
+   "tema": 18,
+   "of": null,
+   "q": "Quina associació entre número i mitjà aeri és CORRECTA?",
+   "o": [
+    "1, helicòpter de salvament; 2, avió d'extinció",
+    "1, avió d'extinció; 3, helicòpter sanitari",
+    "2, avió d'extinció; 3, helicòpter de salvament",
+    "2, helicòpter d'intervenció; 3, helicòpter de salvament"
+   ],
+   "a": 2,
+   "e": "Mitjans aeris de les fotos:\n• 1, helicòpter de transport i intervenció, que fa una descàrrega d'aigua.\n• 2, avió d'extinció, que llança retardant. 3, helicòpter de salvament, amb grua de rescat. ✔",
+   "p": "6",
+   "niv": "N",
+   "img": "img/q/t18-04.jpg"
   }
  ]
 }

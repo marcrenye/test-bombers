@@ -1586,6 +1586,74 @@
    "e": "Cal distingir ordres i informació:\n• Ordres: segueixen la cadena de comandament (+1/−1). Cada equip té un únic superior.\n• Demanar o compartir informació o suport: la cadena no ho ha d'impedir. ✔",
    "p": "7-11",
    "niv": "M"
+  },
+  {
+   "id": "t22-g084",
+   "tema": 22,
+   "of": null,
+   "q": "Quina d'aquestes organitzacions respecta el tram de control i per què?",
+   "o": [
+    "La 2, perquè ningú no dirigeix més de cinc línies de comunicació",
+    "L'1, perquè el tram de control ha de ser el més llarg possible",
+    "L'1, perquè totes les unitats reben ordres d'una sola persona",
+    "La 2, perquè hi ha menys unitats que a l'1"
+   ],
+   "a": 0,
+   "e": "Tram de control: línies de comunicació que reporten a una mateixa persona:\n• Normalment es manté entre tres i cinc.\n• A l'1, el cap d'intervenció en porta 7: són massa. A la 2 en porta 2, i cada comandament, 3. ✔",
+   "p": "8-9",
+   "niv": "D",
+   "img": "img/q/t22-01.jpg"
+  },
+  {
+   "id": "t22-g085",
+   "tema": 22,
+   "of": null,
+   "q": "A l'organigrama del SISCOM de Bombers, quines funcions van a l'1 i al 2?",
+   "o": [
+    "1, administració; 2, finances",
+    "1, suport; 2, comunicacions",
+    "1, suport; 2, planificació",
+    "1, planificació; 2, suport"
+   ],
+   "a": 2,
+   "e": "Organigrama SISCOM:\n• Del cap d'intervenció pengen Operacions i Suport.\n• Suport (1) engloba Planificació (2) i Logística. ✔\n• Finances i administració és de l'ICS original i no s'ha implementat a Bombers.",
+   "p": "9-10",
+   "niv": "N",
+   "img": "img/q/t22-02.jpg"
+  },
+  {
+   "id": "t22-g086",
+   "tema": 22,
+   "of": null,
+   "q": "Quina associació entre número i nivell d'organització dels recursos és CORRECTA?",
+   "o": [
+    "4, equip; 5, maniobra",
+    "2, sector; 3, grup",
+    "3, maniobra; 4, grup",
+    "1, sector; 2, zona"
+   ],
+   "a": 1,
+   "e": "De més gran a més petit:\n• 1, zona; 2, sector; 3, grup. ✔\n• 4, maniobra; 5, equip de treball, el més bàsic.",
+   "p": "11",
+   "niv": "N",
+   "img": "img/q/t22-03.jpg"
+  },
+  {
+   "id": "t22-g087",
+   "tema": 22,
+   "of": null,
+   "q": "Un binomi amb una línia d'aigua fa una tasca concreta. Quin número del dibuix li correspon?",
+   "o": [
+    "El 3",
+    "El 2",
+    "El 4",
+    "El 5"
+   ],
+   "a": 3,
+   "e": "Cal reconèixer el nivell i després buscar-lo al dibuix:\n• Un sol recurs, com un binomi o un vehicle, és un equip: el requadre més petit, el 5. ✔\n• 4, maniobra: conjunt d'accions tàctiques coordinades. 3, grup: diversos equips entorn d'una maniobra.\n• 2, sector: té comandament propi.",
+   "p": "11",
+   "niv": "D",
+   "img": "img/q/t22-03.jpg"
   }
  ]
 }

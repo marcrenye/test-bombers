@@ -4305,6 +4305,210 @@
    "e": "Cal creuar l'abatiment de núvols amb la polaritat (MAN.GRAL.004, de química):\n• L'aigua és polar i dissol bé les substàncies polars, com l'amoníac. ✔\n• Propà, metà i butà són hidrocarburs, no polars: l'aigua només els pot dispersar.\n• La densitat del gas no té res a veure amb si es dissol en l'aigua.",
    "p": "22",
    "niv": "M"
+  },
+  {
+   "id": "t27-g194",
+   "tema": 27,
+   "of": null,
+   "q": "En quin d'aquests dos vehicles accidentats és perillós fer servir aigua sobre el producte, i què ho indica?",
+   "o": [
+    "En el 2, per la X del codi de perill",
+    "En el 2, pel número ONU 1428",
+    "En l'1, pel número ONU 1203",
+    "En l'1, per la repetició del 3"
+   ],
+   "a": 0,
+   "e": "Placa taronja ADR:\n• La X al davant del codi vol dir que reacciona violentament amb l'aigua. X423: sòlid inflamable que desprèn gasos inflamables. ✔\n• 33: un número repetit indica més perill, líquid molt inflamable.\n• El número de baix, l'ONU, només identifica la substància. 1203 és gasolina.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t27-06.jpg"
+  },
+  {
+   "id": "t27-g195",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre pictograma i perill és CORRECTA?",
+   "o": [
+    "3, perill per a la salut; 4, perill greu per a la salut",
+    "1, inflamable; 2, explosiu",
+    "2, gas a pressió; 4, toxicitat aguda",
+    "1, comburent; 3, perill greu per a la salut"
+   ],
+   "a": 3,
+   "e": "Pictogrames CLP:\n• 1, comburent: flama sobre un cercle. 2, gas a pressió.\n• 3, perill greu per a la salut. ✔\n• 4, perill per a la salut. La toxicitat aguda és la calavera.",
+   "p": "11",
+   "niv": "N",
+   "img": "img/q/t27-07.jpg"
+  },
+  {
+   "id": "t27-g196",
+   "tema": 27,
+   "of": null,
+   "q": "Quina d'aquestes etiquetes ADR indica que la matèria desprèn gasos inflamables en contacte amb l'aigua?",
+   "o": [
+    "La 4",
+    "La 6",
+    "L'1",
+    "La 2"
+   ],
+   "a": 2,
+   "e": "Etiquetes de perill de l'ADR:\n• 1, blava, classe 4.3: perillosa amb la humitat. ✔\n• 2, blanca i vermella, 4.2: inflamació espontània. 4, ratlles, 4.1: sòlids inflamables.\n• 6, blanca i negra, classe 8: corrosius.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t27-01.jpg"
+  },
+  {
+   "id": "t27-g197",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre número i classe de matèria és CORRECTA?",
+   "o": [
+    "2, corrosiu; 6, sòlid inflamable",
+    "3, comburent; 5, gas no inflamable ni tòxic",
+    "5, comburent; 6, inflamació espontània",
+    "3, gas no inflamable ni tòxic; 4, comburent"
+   ],
+   "a": 1,
+   "e": "Etiquetes de perill de l'ADR:\n• 3, groga, 5.1: comburents. 5, verda, 2.2: gasos no inflamables ni tòxics. ✔\n• 2, 4.2: inflamació espontània. 4, 4.1: sòlids inflamables.\n• 6, classe 8: corrosius.",
+   "p": "11-12",
+   "niv": "N",
+   "img": "img/q/t27-01.jpg"
+  },
+  {
+   "id": "t27-g198",
+   "tema": 27,
+   "of": null,
+   "q": "Segons aquest rombe NFPA 704, quin és el risc més alt del producte?",
+   "o": [
+    "El risc per a la salut",
+    "La inflamabilitat",
+    "La reactivitat",
+    "El risc específic"
+   ],
+   "a": 1,
+   "e": "Lectura del rombe, de 0 a 4:\n• Vermell, inflamabilitat: 4, el màxim. ✔\n• Blau, salut: 3. Groc, reactivitat: 3.\n• Blanc, risc específic: cap.",
+   "p": "13-14",
+   "niv": "N",
+   "img": "img/q/t27-08.jpg"
+  },
+  {
+   "id": "t27-g199",
+   "tema": 27,
+   "of": null,
+   "q": "Segons aquest rombe NFPA 704, què pot passar si el recipient rep un cop fort o s'escalfa?",
+   "o": [
+    "Que exploti, per la seva alta toxicitat",
+    "Res, perquè només és tòxic i inflamable",
+    "Que exploti, per la seva alta reactivitat",
+    "Res, perquè la seva reactivitat és baixa"
+   ],
+   "a": 2,
+   "e": "Cal mirar el quadre groc:\n• Reactivitat 3: pot explotar en cas de xoc o escalfament. ✔\n• Blau, 3: molt perillós per a la salut. Vermell, 4: molt inflamable.\n• El blanc buit vol dir que no té cap risc específic, com ser incompatible amb l'aigua.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t27-08.jpg"
+  },
+  {
+   "id": "t27-g200",
+   "tema": 27,
+   "of": null,
+   "q": "Per la forma del dipòsit, quina d'aquestes cisternes pot portar un gas a pressió?",
+   "o": [
+    "La 2, de secció el·líptica",
+    "L'1, de secció el·líptica",
+    "L'1, de secció circular",
+    "La 2, de secció circular"
+   ],
+   "a": 3,
+   "e": "La forma dona pistes del contingut:\n• 2, circular: resisteix millor la pressió. GLP, amoníac, clor. ✔\n• 1, el·líptica: baixa el centre de gravetat, però no pot estar pressuritzada. És per a líquids.",
+   "p": "12-13",
+   "niv": "D",
+   "img": "img/q/t27-02.jpg"
+  },
+  {
+   "id": "t27-g201",
+   "tema": 27,
+   "of": null,
+   "q": "Per a què serveix la tècnica que mostren aquests dibuixos?",
+   "o": [
+    "Per evitar que el producte vessat entri al clavegueram",
+    "Per diluir el producte abans que arribi al riu",
+    "Per ventilar els gasos que surten del clavegueram",
+    "Per recollir el producte vessat i reutilitzar-lo"
+   ],
+   "a": 0,
+   "e": "Contenció amb lones i sorra:\n• Es fa un tap sobre el clavegueram per evitar la dispersió i que es creï una atmosfera explosiva al subsòl. ✔\n• Es fa davant de líquids contaminants o de productes inflamables i pesants.",
+   "p": "26",
+   "niv": "N",
+   "img": "img/q/t27-05.jpg"
+  },
+  {
+   "id": "t27-g202",
+   "tema": 27,
+   "of": null,
+   "q": "La cisterna perd gas liquat. Per què s'hi posa una lona a sobre?",
+   "o": [
+    "Perquè la pressió interior augmenti i tanqui la fuita",
+    "Perquè no agafi calor de l'ambient i en surti menys gas",
+    "Perquè el gas s'acumuli a sota i es pugui recollir",
+    "Perquè la lona tapona l'esquerda i atura la fuita"
+   ],
+   "a": 1,
+   "e": "Reducció de la fuita d'un gas liquat:\n• Cobrir el recipient evita que absorbeixi calor i en manté baixa la temperatura. ✔\n• Amb menys temperatura hi ha menys pressió i surt menys producte.\n• Les falques i els coixins de taponament són per a líquids a pressió atmosfèrica, no per a un gas liquat.",
+   "p": "23",
+   "niv": "D",
+   "img": "img/q/t27-09.jpg"
+  },
+  {
+   "id": "t27-g203",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre foto i maniobra és CORRECTA?",
+   "o": [
+    "3, absorció; 4, contenció en un recipient de fortuna",
+    "1, ventilació; 4, absorció",
+    "1, abatiment de núvol; 2, supressió de vapors",
+    "2, contenció en un recipient de fortuna; 3, supressió de vapors"
+   ],
+   "a": 3,
+   "e": "Maniobres de les fotos:\n• 1, absorció amb material absorbent. 2, recipient de fortuna fet amb lona i manegots.\n• 3, supressió de vapors: es cobreix el vessament amb escuma. ✔\n• 4, ventilació forçada.",
+   "p": "22-27",
+   "niv": "N",
+   "img": "img/q/t27-03.jpg"
+  },
+  {
+   "id": "t27-g204",
+   "tema": 27,
+   "of": null,
+   "q": "A l'esquema de l'àrea bàsica de descontaminació, quin control es fa al lloc marcat amb l'1?",
+   "o": [
+    "El control d'accessos i d'equips de respiració",
+    "La recollida de les eines contaminades",
+    "El triatge de les víctimes contaminades",
+    "La mesura de la direcció del vent"
+   ],
+   "a": 0,
+   "e": "Muntatge de l'ABD:\n• Just davant de l'ABD es fa el control d'accessos i d'ERA (CACE). ✔\n• L'ABD és la porta de sortida de la zona calenta cap a la zona tèbia.",
+   "p": "32",
+   "niv": "N",
+   "img": "img/q/t27-04.jpg"
+  },
+  {
+   "id": "t27-g205",
+   "tema": 27,
+   "of": null,
+   "q": "Hi ha una fuita de gas molt tòxic i concentrat. Quin d'aquests vestits cal per entrar-hi, i per què?",
+   "o": [
+    "L'1, perquè és estanc als gasos i té pressió positiva",
+    "El 2, perquè té protecció tèrmica contra les flames",
+    "El 2, perquè és estanc als gasos i té pressió positiva",
+    "L'1, perquè és més lleuger i permet moure's millor"
+   ],
+   "a": 2,
+   "e": "Vestits per a riscos NRBQ:\n• 2, protecció total: costures hermètiques i pressió positiva, que evita l'entrada de contaminants si es trenca. ✔\n• 1, antiesquitxos: protegeix de líquids, però no és estanc al gas ni pressuritzat.",
+   "p": "33-34",
+   "niv": "D",
+   "img": "img/q/t27-10.jpg"
   }
  ]
 }

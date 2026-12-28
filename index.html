@@ -461,7 +461,7 @@ function viewSetup(){
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
     <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["imatge","Amb imatge"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
-    <p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari.",imatge:"Preguntes amb una figura del temari que cal mirar per contestar. De moment, dels temes 3 i 8 a 15."}[cfg.tipus]}</p>
+    <p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari.",imatge:"Preguntes amb una figura del temari que cal mirar per contestar. N'hi ha als temes 3 i 8 a 34."}[cfg.tipus]}</p>
   </div>
   <div class="sec" id="secDif"><h2>Dificultat</h2>
     <div class="seg">${[["barra","Barra de dificultat"],["tria","Triar nivells"]].map(([k,l])=>`<button data-dm="${k}" aria-pressed="${cfg.dm===k}">${l}</button>`).join("")}</div>

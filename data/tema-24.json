@@ -3296,6 +3296,176 @@
    "e": "Balanç de cabals:\n• Consum: uns 400 l/min de la de 45 i uns 250 de la de 25: 650 l/min.\n• Hidrant: 1.000 l/min, més del que es gasta. La cisterna no baixa. ✔\n• Els 6 minuts serien sense hidrant: 4.000 / 650.",
    "p": "17",
    "niv": "M"
+  },
+  {
+   "id": "t24-g184",
+   "tema": 24,
+   "of": null,
+   "q": "Vista des de dalt, quina lletra correspon a la façana marcada amb el 4?",
+   "o": [
+    "Façana D",
+    "Façana B",
+    "Façana C",
+    "Façana A"
+   ],
+   "a": 0,
+   "e": "Nomenclatura de façanes:\n• La A (1) és la de l'accés principal o la que decideix el cap d'intervenció.\n• Es continua en sentit horari: B a l'esquerra (2), C al darrere (3) i D a la dreta (4). ✔",
+   "p": "8",
+   "niv": "N",
+   "img": "img/q/t24-03.jpg"
+  },
+  {
+   "id": "t24-g185",
+   "tema": 24,
+   "of": null,
+   "q": "Arribes a un incendi en un bloc d'habitatges a les 14 h. Segons la gràfica, quina ocupació hi pots esperar?",
+   "o": [
+    "Alta",
+    "Baixa",
+    "Mitjana",
+    "Nul·la"
+   ],
+   "a": 2,
+   "e": "Cal buscar la franja horària:\n• De 13 a 15 h la columna és taronja: ocupació mitjana. ✔\n• Alta, a la nit. Baixa, a mig matí i a mitja tarda.",
+   "p": "14-15",
+   "niv": "N",
+   "img": "img/q/t24-07.jpg"
+  },
+  {
+   "id": "t24-g186",
+   "tema": 24,
+   "of": null,
+   "q": "Quina associació entre número i part de la línia d'extinció interior és CORRECTA?",
+   "o": [
+    "1, tram d'aproximació; 2, tram vertical",
+    "2, tram d'aproximació; 3, tram vertical",
+    "3, tram d'atac; 4, tram vertical",
+    "2, tram d'atac; 4, tram d'aproximació"
+   ],
+   "a": 1,
+   "e": "Parts d'una línia interior, des de l'aigua fins al foc:\n• 1, punt de subministrament. 2, tram d'aproximació, a l'exterior o a peu de façana.\n• 3, tram vertical, per l'escala. ✔\n• 4, tram d'atac, que acaba en la llança.",
+   "p": "18",
+   "niv": "N",
+   "img": "img/q/t24-02.jpg"
+  },
+  {
+   "id": "t24-g187",
+   "tema": 24,
+   "of": null,
+   "q": "La línia 5 dona aigua al foc des del carrer abans que entri l'equip interior. Quina maniobra és?",
+   "o": [
+    "Una segona línia interior de seguretat",
+    "Una línia exterior de protecció, que és defensiva",
+    "Un atac transicional, que és una maniobra defensiva",
+    "Un atac transicional, que és una maniobra ofensiva"
+   ],
+   "a": 3,
+   "e": "Atac transicional:\n• S'aplica des de fora, a nivell de terra, per reduir la potència de l'incendi abans d'entrar.\n• És ofensiu perquè va directe al foc, encara que es faci des de l'exterior. ✔\n• No substitueix l'atac interior: el prepara i el fa més segur.",
+   "p": "18-19",
+   "niv": "D",
+   "img": "img/q/t24-02.jpg"
+  },
+  {
+   "id": "t24-g188",
+   "tema": 24,
+   "of": null,
+   "q": "Quina d'aquestes tècniques serveix per refredar les parets combustibles i limitar-ne la piròlisi?",
+   "o": [
+    "L'1, el pintat de parets",
+    "La 2, el pintat de parets",
+    "L'1, les pulsacions curtes",
+    "La 2, les pulsacions curtes"
+   ],
+   "a": 1,
+   "e": "Patrons de refredament:\n• 2, pintat de parets: es ruixa la superfície, per exemple en cases de fusta. ✔\n• 1, pulsacions molt curtes cap al sostre: refreden la capa de gasos sense generar massa vapor.",
+   "p": "19",
+   "niv": "D",
+   "img": "img/q/t24-04.jpg"
+  },
+  {
+   "id": "t24-g189",
+   "tema": 24,
+   "of": null,
+   "q": "Hi ha possibles víctimes en els cinc espais. En quin ordre s'han de registrar?",
+   "o": [
+    "3; després 1 i 4; després 2, i finalment 5",
+    "5; després 1 i 4; després 3, i finalment 2",
+    "3; després 2; després 1 i 4, i finalment 5",
+    "2; després 3; després 1 i 4, i finalment 5"
+   ],
+   "a": 0,
+   "e": "Primer cal classificar cada espai segons les portes i després aplicar l'ordre:\n• Pas 1: el 3 té la porta oberta cap al foc, supervivència baixa. L'1 i el 4 en queden separats per una porta tancada, mitja. El 2 és on hi ha el foc, mínima. El 5 en queda separat per dues portes, alta.\n• Pas 2: l'ordre és baixa, mitja, mínima i alta. ✔\n• La mínima no va primer perquè es considera gairebé incompatible amb la vida.",
+   "p": "22",
+   "niv": "M",
+   "img": "img/q/t24-08.jpg"
+  },
+  {
+   "id": "t24-g190",
+   "tema": 24,
+   "of": null,
+   "q": "Quin d'aquests espais té una probabilitat de supervivència baixa, i per què?",
+   "o": [
+    "El 4, perquè només el protegeix una porta",
+    "El 2, perquè és on ha començat el foc",
+    "El 5, perquè és el més lluny de la sortida",
+    "El 3, perquè té la porta oberta cap al foc"
+   ],
+   "a": 3,
+   "e": "Classificació dels espais:\n• 3, porta oberta cap al focus: baixa, de 6 a 10 minuts. ✔\n• 2, recinte de l'incendi: mínima, menys de 6 minuts.\n• 1 i 4, una porta tancada: mitja, més de 10 minuts. 5, dues portes tancades: alta, quasi il·limitada.",
+   "p": "22",
+   "niv": "D",
+   "img": "img/q/t24-08.jpg"
+  },
+  {
+   "id": "t24-g191",
+   "tema": 24,
+   "of": null,
+   "q": "Els números marquen l'ordre de recerca amb la tècnica d'escombrat. Què es fa a l'últim pas, el 5?",
+   "o": [
+    "Tornar a la porta d'entrada per relleu del binomi",
+    "Repassar la mateixa paret en sentit contrari",
+    "Revisar la zona central, camí de la porta següent",
+    "Entrar directament a la sala de l'incendi per la paret"
+   ],
+   "a": 2,
+   "e": "Tècnica d'escombrat:\n• Es pren com a referència una paret, dreta o esquerra, i es recorre tot el perímetre (2, 3 i 4).\n• Un cop de tornada a la porta, s'avança cap a la següent revisant el centre. ✔",
+   "p": "24-25",
+   "niv": "D",
+   "img": "img/q/t24-06.jpg"
+  },
+  {
+   "id": "t24-g192",
+   "tema": 24,
+   "of": null,
+   "q": "Quin tipus de ventilació mostra el dibuix?",
+   "o": [
+    "Per pressió positiva, amb una llança a prop de l'entrada",
+    "Natural, amb totes les portes i finestres obertes",
+    "Per pressió positiva, amb un ventilador fora de la porta",
+    "Per pressió negativa, amb una llança a prop de la sortida"
+   ],
+   "a": 3,
+   "e": "Cal mirar on és l'aigua i cap on va l'aire:\n• La llança és dins, dirigida cap a l'obertura de sortida, i arrossega els gasos cap a fora: ventilació hidràulica per pressió negativa. ✔\n• En la positiva, el ventilador és fora de l'entrada i empeny aire cap a dins.",
+   "p": "27-28",
+   "niv": "D",
+   "img": "img/q/t24-05.jpg"
+  },
+  {
+   "id": "t24-g193",
+   "tema": 24,
+   "of": null,
+   "q": "Aquesta nau industrial té una façana de 10 m d'alçària. Fins a quina distància de la nau arriba la zona calenta?",
+   "o": [
+    "10 m",
+    "20 m",
+    "15 m",
+    "40 m"
+   ],
+   "a": 1,
+   "e": "Zona calenta segons l'edifici:\n• Nau industrial: el doble de l'alçada de la façana, 2 × 10 = 20 m. ✔\n• Els 15 m de radi són per a habitatges i edificis convencionals.",
+   "p": "32",
+   "niv": "D",
+   "img": "img/q/t24-01.jpg"
   }
  ]
 }

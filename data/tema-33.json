@@ -2844,6 +2844,159 @@
    "e": "Cal recordar com es mou un ascensor hidràulic:\n• La vàlvula de descàrrega manual deixa sortir l'oli i la cabina baixa.\n• Sense la bomba en marxa no es pot pujar. Per tant, només pot arribar a plantes inferiors. ✔\n• El volant és propi dels ascensors electromecànics.",
    "p": "18",
    "niv": "M"
+  },
+  {
+   "id": "t33-g145",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre dibuix i nus és CORRECTA?",
+   "o": [
+    "2, Prusik; 3, ballestrinca",
+    "1, vuit resseguit; 2, Machard",
+    "2, ballestrinca; 4, vuit resseguit",
+    "3, vuit simple; 4, ballestrinca"
+   ],
+   "a": 2,
+   "e": "Nusos de rescat:\n• 1, vuit simple. 2, ballestrinca o pardal.\n• 3, Machard, autoblocant.\n• 4, vuit resseguit. ✔",
+   "p": "6",
+   "niv": "N",
+   "img": "img/q/t33-01.jpg"
+  },
+  {
+   "id": "t33-g146",
+   "tema": 33,
+   "of": null,
+   "q": "Quin d'aquests nusos es fa servir com a seguretat en un descens per corda, perquè es bloqueja quan rep la càrrega?",
+   "o": [
+    "El 3",
+    "L'1",
+    "El 4",
+    "El 2"
+   ],
+   "a": 0,
+   "e": "Funció de cada nus:\n• 3, Machard: autoblocant, sistema de seguretat en descensos i ascensos. ✔\n• 1, vuit simple: topall. 4, vuit resseguit: assegura l'ancoratge de la corda.\n• 2, ballestrinca: connexions ràpides a ancoratges provisionals.",
+   "p": "6",
+   "niv": "D",
+   "img": "img/q/t33-01.jpg"
+  },
+  {
+   "id": "t33-g147",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre foto i sistema d'ancoratge de seguretat (SAS) és CORRECTA?",
+   "o": [
+    "2, SAS simple; 4, SAS triangulat",
+    "1, SAS en línia; 2, SAS triangulat",
+    "1, SAS triangulat; 3, SAS en línia",
+    "3, SAS de corda; 4, SAS simple"
+   ],
+   "a": 1,
+   "e": "Modalitats de SAS:\n• 1, en línia: a la foto, la corda va d'un ancoratge a l'altre.\n• 2, triangulat: la corda queda unida als ancoratges en forma de triangle. ✔\n• 3, simple. 4, de corda, al voltant d'un pilar.",
+   "p": "7",
+   "niv": "N",
+   "img": "img/q/t33-04.jpg"
+  },
+  {
+   "id": "t33-g148",
+   "tema": 33,
+   "of": null,
+   "q": "Quin sistema mostra el dibuix 1 i per a què NO està pensat?",
+   "o": [
+    "De retenció; no serveix per limitar l'espai de treball",
+    "De suspensió; no serveix per limitar l'espai de treball",
+    "Anticaigudes; no serveix per parar una caiguda",
+    "De retenció; no serveix per parar una caiguda"
+   ],
+   "a": 3,
+   "e": "Sistemes contra caigudes:\n• Retenció: impedeix arribar a la zona amb risc de caiguda. No para una caiguda ni aguanta l'usuari en suspensió. ✔\n• Suspensió: permet treballar penjat, i sempre es complementa amb un anticaigudes.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t33-03.jpg"
+  },
+  {
+   "id": "t33-g149",
+   "tema": 33,
+   "of": null,
+   "q": "Al dibuix 2, si falla la corda blava, què atura la caiguda?",
+   "o": [
+    "La corda groga, que és el sistema anticaigudes",
+    "La corda groga, que és el sistema de retenció",
+    "Res, perquè cal un sol punt d'ancoratge",
+    "Res, perquè la corda groga només és de progressió"
+   ],
+   "a": 0,
+   "e": "Cal reconèixer la funció de cada corda:\n• Blava: el subjecta a l'estructura mentre treballa, suspensió o posicionament.\n• Groga: independent, unida a l'anella «A» de l'arnès. És l'anticaigudes, que limita la força del xoc. ✔\n• Amb risc de caiguda sempre cal estar ancorat a dos punts.",
+   "p": "11-12",
+   "niv": "M",
+   "img": "img/q/t33-03.jpg"
+  },
+  {
+   "id": "t33-g150",
+   "tema": 33,
+   "of": null,
+   "q": "Quina força cal fer, sense comptar el fregament, per pujar una càrrega de 120 kg amb el sistema de la dreta?",
+   "o": [
+    "40 kg",
+    "60 kg",
+    "30 kg",
+    "20 kg"
+   ],
+   "a": 3,
+   "e": "Cal deduir l'avantatge mecànic del tercer sistema:\n• És un sistema 3:1 que estira la corda d'un 2:1. Els avantatges es multipliquen: 3 × 2 = 6, sistema 6:1.\n• 120 / 6 = 20 kg. ✔\n• 60 kg són amb el 2:1, i 40 kg, amb el 3:1.",
+   "p": "10",
+   "niv": "M",
+   "img": "img/q/t33-05.jpg"
+  },
+  {
+   "id": "t33-g151",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre número i part de l'ascensor és CORRECTA?",
+   "o": [
+    "1, fre de seguretat; 3, contrapès",
+    "1, limitador de velocitat; 2, cabina",
+    "1, politja d'adherència; 2, contrapès",
+    "2, cabina; 3, motor elèctric"
+   ],
+   "a": 2,
+   "e": "Ascensor electromecànic d'adherència:\n• 1, politja d'adherència, que mou els cables. 2, contrapès. ✔\n• 3, cabina. 4, cables d'acer que uneixen cabina i contrapès.",
+   "p": "15",
+   "niv": "N",
+   "img": "img/q/t33-06.jpg"
+  },
+  {
+   "id": "t33-g152",
+   "tema": 33,
+   "of": null,
+   "q": "Durant un rescat, fas girar la politja i l'element 3 puja. Què fa l'element 2?",
+   "o": [
+    "Puja, perquè va unit al mateix cable",
+    "Baixa, perquè es mou en sentit contrari",
+    "No es mou, perquè només fa de contrapès",
+    "Baixa el doble de distància"
+   ],
+   "a": 1,
+   "e": "Ascensor d'adherència:\n• El contrapès (2) equilibra la cabina (3) i es mou en sentit oposat. ✔\n• Tots dos pengen dels mateixos cables, un a cada banda de la politja, i recorren la mateixa distància.",
+   "p": "15",
+   "niv": "D",
+   "img": "img/q/t33-06.jpg"
+  },
+  {
+   "id": "t33-g153",
+   "tema": 33,
+   "of": null,
+   "q": "Hi ha gent atrapada en un ascensor amb aquest mecanisme i no hi ha llum. Què s'ha de fer amb la cabina?",
+   "o": [
+    "Pujar-la a poc a poc, obrint la descàrrega manual",
+    "Baixar-la a poc a poc, obrint la descàrrega manual",
+    "Baixar-la a poc a poc, desbloquejant el fre del motor",
+    "Pujar-la a poc a poc, girant el volant del motor"
+   ],
+   "a": 1,
+   "e": "Rescat en un ascensor hidràulic:\n• El pistó, el cilindre i el dipòsit d'oli permeten reconèixer-lo.\n• Es talla la tensió i s'activa la vàlvula de descàrrega manual: la cabina baixa fins a la planta inferior. ✔\n• Sense la bomba no es pot pujar. El volant i el fre són dels ascensors d'adherència.",
+   "p": "18",
+   "niv": "D",
+   "img": "img/q/t33-02.jpg"
   }
  ]
 }

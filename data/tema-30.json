@@ -2860,6 +2860,176 @@
    "e": "Per això l'apuntalament porta un jaç de taulons:\n• Sense tauló: 1.000 / (10 × 10) = 10 kg/cm².\n• Amb tauló: 1.000 / (20 × 100) = 0,5 kg/cm², 20 vegades menys. ✔\n• El pes no canvia, però la superfície sí.",
    "p": "13",
    "niv": "M"
+  },
+  {
+   "id": "t30-g151",
+   "tema": 30,
+   "of": null,
+   "q": "Quina associació entre número i tipus de col·lapse és CORRECTA?",
+   "o": [
+    "1, secundari; 2, parcial",
+    "1, total; 3, secundari",
+    "1, parcial; 2, total",
+    "2, secundari; 3, parcial"
+   ],
+   "a": 1,
+   "e": "Tipus de col·lapse:\n• 1, total: cau tot l'edifici. 2, parcial: només en cedeix una part.\n• 3, secundari: passa després del primer, perquè el que queda és inestable. ✔",
+   "p": "7-9",
+   "niv": "N",
+   "img": "img/q/t30-06.jpg"
+  },
+  {
+   "id": "t30-g152",
+   "tema": 30,
+   "of": null,
+   "q": "Quina associació entre número i tipus d'apuntalament és CORRECTA?",
+   "o": [
+    "2, inclinat; 3, horitzontal",
+    "1, inclinat; 3, vertical",
+    "1, horitzontal; 2, vertical",
+    "1, vertical; 2, horitzontal"
+   ],
+   "a": 3,
+   "e": "Tipus segons la direcció de la càrrega:\n• 1, vertical: aguanta sostres, forjats o bigues.\n• 2, horitzontal: empenta lateral, com a les parets d'una rasa. ✔\n• 3, inclinat: aguanta murs amb risc de caure.",
+   "p": "13-17",
+   "niv": "N",
+   "img": "img/q/t30-04.jpg"
+  },
+  {
+   "id": "t30-g153",
+   "tema": 30,
+   "of": null,
+   "q": "Hi ha una persona atrapada al fons d'una rasa de terra. Quin d'aquests apuntalaments s'ha de fer mentre es va desenrunant?",
+   "o": [
+    "El 2, amb nivells successius a mesura que s'aprofundeix",
+    "El 2, amb un sol nivell just a la boca de la rasa",
+    "L'1, amb puntals que aguantin el pes des del fons",
+    "El 3, amb tornapuntes clavats al fons de la rasa"
+   ],
+   "a": 0,
+   "e": "Apuntalament horitzontal en rases i excavacions:\n• 2, horitzontal: els puntals van de paret a paret i eviten que la terra cedeixi. Se'n van afegint a mesura que es baixa. ✔\n• 1, vertical: per a sostres, forjats o bigues.\n• 3, inclinat: per a murs amb risc de caure.",
+   "p": "15-16",
+   "niv": "D",
+   "img": "img/q/t30-04.jpg"
+  },
+  {
+   "id": "t30-g154",
+   "tema": 30,
+   "of": null,
+   "q": "Segons els criteris de Bombers, quina càrrega màxima pot aguantar el conjunt de l'apuntalament 1?",
+   "o": [
+    "1.000 kg",
+    "500 kg",
+    "2.000 kg",
+    "4.000 kg"
+   ],
+   "a": 2,
+   "e": "Cal comptar els puntals i aplicar el criteri:\n• Es considera que cada puntal aguanta 1.000 kg com a màxim.\n• Al dibuix n'hi ha 2: 2 × 1.000 = 2.000 kg. ✔\n• A més, la distància entre puntals no pot superar el metre.",
+   "p": "13",
+   "niv": "M",
+   "img": "img/q/t30-04.jpg"
+  },
+  {
+   "id": "t30-g155",
+   "tema": 30,
+   "of": null,
+   "q": "En aquest apuntalament, quina peça recull la càrrega i quina la reparteix al terra?",
+   "o": [
+    "L'1 la recull i la 2 la reparteix",
+    "La 3 la recull i l'1 la reparteix",
+    "La 2 la recull i la 3 la reparteix",
+    "L'1 la recull i la 3 la reparteix"
+   ],
+   "a": 3,
+   "e": "Parts d'un apuntalament vertical:\n• 1, sotapont: tauló que recull la càrrega de l'element danyat.\n• 2, puntal: la trasllada cap avall.\n• 3, jaç de taulons: la reparteix a la base. ✔",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t30-01.jpg"
+  },
+  {
+   "id": "t30-g156",
+   "tema": 30,
+   "of": null,
+   "q": "Quina d'aquestes senyalitzacions prohibeix el pas?",
+   "o": [
+    "Cap de les dues",
+    "L'1",
+    "La 2",
+    "Totes dues"
+   ],
+   "a": 2,
+   "e": "Senyalització amb cintes, pintura o sticks:\n• La X prohibeix el pas. ✔\n• El vermell indica perill i el verd, rutes transitables.",
+   "p": "17",
+   "niv": "F",
+   "img": "img/q/t30-05.jpg"
+  },
+  {
+   "id": "t30-g157",
+   "tema": 30,
+   "of": null,
+   "q": "En una runa trobes aquesta marca. Què queda per treure?",
+   "o": [
+    "Tres víctimes vives i una de morta",
+    "Una víctima viva i una de morta",
+    "Dues víctimes mortes i una de viva",
+    "Dues víctimes vives i una de morta"
+   ],
+   "a": 1,
+   "e": "Lectura de la marca:\n• L, vives; D, mortes. La fletxa assenyala on són.\n• L-2 està ratllat: ja se n'ha rescatat una i s'ha escrit L-1. Queda 1 viva.\n• D-1 no està ratllat: queda 1 morta per evacuar. ✔",
+   "p": "18-19",
+   "niv": "D",
+   "img": "img/q/t30-07.jpg"
+  },
+  {
+   "id": "t30-g158",
+   "tema": 30,
+   "of": null,
+   "q": "Què vol dir aquesta marca en una estructura col·lapsada?",
+   "o": [
+    "Que totes les víctimes detectades han estat evacuades",
+    "Que s'ha d'abandonar la zona perquè no és segura",
+    "Que hi ha dues víctimes potencials sense confirmar",
+    "Que queden una víctima viva i una de morta"
+   ],
+   "a": 0,
+   "e": "Marcatge de víctimes:\n• L i D ratllades: ja s'han tret totes les víctimes, vives i mortes. La zona queda revisada. ✔\n• Una V sola vol dir víctima potencial sense confirmar.",
+   "p": "18-19",
+   "niv": "N",
+   "img": "img/q/t30-02.jpg"
+  },
+  {
+   "id": "t30-g159",
+   "tema": 30,
+   "of": null,
+   "q": "En un carrer amb pendent ha caigut un edifici. Quin dels dos vehicles està ben situat?",
+   "o": [
+    "L'1",
+    "El 2",
+    "Tots dos",
+    "Cap dels dos"
+   ],
+   "a": 1,
+   "e": "Emplaçament de vehicles:\n• En pendent, sempre per sobre de l'edifici afectat, perquè la runa pot baixar. ✔\n• Com a norma general, a una distància mínima de dues edificacions no afectades.",
+   "p": "19-20",
+   "niv": "N",
+   "img": "img/q/t30-08.jpg"
+  },
+  {
+   "id": "t30-g160",
+   "tema": 30,
+   "of": null,
+   "q": "Treballes en una estructura col·lapsada i sents aquest senyal de xiulet. Què has de fer?",
+   "o": [
+    "Evacuar la zona immediatament, per perill imminent",
+    "Anar a ajudar un company que demana socors",
+    "Reprendre la feina, perquè la situació és estable",
+    "Aturar la feina i quedar-te a la teva posició"
+   ],
+   "a": 2,
+   "e": "Senyals acústics de seguretat:\n• 1 toc llarg i 1 de curt: es reprenen les operacions. ✔\n• 1 toc llarg: s'aturen, mantenint posicions.\n• 3 tocs curts: evacuació immediata. Tocs curts repetits: socors.",
+   "p": "23",
+   "niv": "D",
+   "img": "img/q/t30-03.jpg"
   }
  ]
 }

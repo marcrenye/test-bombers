@@ -2956,6 +2956,193 @@
    "e": "Física del fregament (MAN.GRAL.003, de física):\n• La desacceleració màxima és μ·g, i la distància, v² / (2·μ·g): és inversa al coeficient.\n• 0,8 / 0,1 = 8 vegades menys adherència: 25 × 8 = 200 m. ✔",
    "p": "10-11",
    "niv": "M"
+  },
+  {
+   "id": "t19-g158",
+   "tema": 19,
+   "of": null,
+   "q": "Què indica aquest testimoni del quadre d'un camió?",
+   "o": [
+    "Que el diferencial posterior està bloquejat",
+    "Que el diferencial anterior està bloquejat",
+    "Que els tres diferencials estan bloquejats",
+    "Que el diferencial central està bloquejat"
+   ],
+   "a": 0,
+   "e": "Cal mirar quin eix surt ple, sense traços discontinus:\n• Les rodes del darrere i l'eix que les uneix surten sòlids: diferencial posterior bloquejat. ✔\n• L'eix del davant i el tram central surten a traços: no estan bloquejats.",
+   "p": "9",
+   "niv": "D",
+   "img": "img/q/t19-01.jpg"
+  },
+  {
+   "id": "t19-g159",
+   "tema": 19,
+   "of": null,
+   "q": "En quines condicions es pot activar en marxa el bloqueig que indica aquest testimoni?",
+   "o": [
+    "Fins a 40 km/h i en línia recta",
+    "Fins a 40 km/h, també en revolts",
+    "Fins a 5 km/h i en línia recta",
+    "Fins a 5 km/h, també en revolts"
+   ],
+   "a": 2,
+   "e": "Primer cal reconèixer el diferencial i després recordar-ne el límit:\n• Pas 1: l'eix que surt ple és el del darrere, diferencial posterior.\n• Pas 2: el posterior es bloqueja fins a 5 km/h i en línia recta. ✔\n• Els 40 km/h són per al central. L'anterior, també fins a 5 km/h.",
+   "p": "17-18",
+   "niv": "M",
+   "img": "img/q/t19-01.jpg"
+  },
+  {
+   "id": "t19-g160",
+   "tema": 19,
+   "of": null,
+   "q": "En aquest vehicle 4×4, en quin element hi sol haver la reductora?",
+   "o": [
+    "En el 4",
+    "En el 3",
+    "En l'1",
+    "En el 2"
+   ],
+   "a": 1,
+   "e": "Transmissió d'un 4×4:\n• 3, caixa de transferència: reparteix el parell entre els dos eixos i a dins hi sol haver la reductora. ✔\n• 1, motor. 2 i 4, diferencials: deixen que les rodes d'un eix girin a velocitats diferents.\n• 5, arbre de transmissió.",
+   "p": "16",
+   "niv": "D",
+   "img": "img/q/t19-03.jpg"
+  },
+  {
+   "id": "t19-g161",
+   "tema": 19,
+   "of": null,
+   "q": "El diferencial central d'aquest vehicle és a l'element 3. Abans d'entrar en un tram de fang, en quin ordre s'han de bloquejar els diferencials?",
+   "o": [
+    "2, 3 i 4",
+    "4, 2 i 3",
+    "3, 2 i 4",
+    "3, 4 i 2"
+   ],
+   "a": 3,
+   "e": "Cal passar de l'ordre dels noms als números del dibuix:\n• Ordre: primer el central, després el posterior i finalment l'anterior.\n• Central, 3; posterior, 4; anterior, 2. ✔\n• Amb l'anterior bloquejat no es pot girar.",
+   "p": "17-18",
+   "niv": "M",
+   "img": "img/q/t19-03.jpg"
+  },
+  {
+   "id": "t19-g162",
+   "tema": 19,
+   "of": null,
+   "q": "Quina d'aquestes suspensions permet ajustar l'altura del vehicle i la duresa segons la càrrega?",
+   "o": [
+    "La 2",
+    "Totes tres",
+    "La 3",
+    "L'1"
+   ],
+   "a": 3,
+   "e": "Tipus de molls:\n• 1, pneumàtica: bosses d'aire comprimit. Ajusta altura i duresa, però demana més manteniment. ✔\n• 2, molls de fulla o ballestes: làmines superposades.\n• 3, molls helicoïdals: en forma d'espiral.",
+   "p": "15",
+   "niv": "D",
+   "img": "img/q/t19-05.jpg"
+  },
+  {
+   "id": "t19-g163",
+   "tema": 19,
+   "of": null,
+   "q": "Quina d'aquestes suspensions és la més adequada per suportar pesos molt elevats i quin inconvenient té?",
+   "o": [
+    "La 3: transmet més vibracions a la cabina",
+    "La 2: transmet més vibracions a la cabina",
+    "La 3: no permet circular fora de l'asfalt",
+    "La 2: demana més manteniment que les altres"
+   ],
+   "a": 1,
+   "e": "Comparació de suspensions:\n• 2, ballestes: molt resistents i duradores, la millor opció per a camions de càrrega, però amb menys confort. ✔\n• 3, molls helicoïdals: més còmodes, però no tan adequats per a càrregues extremes.\n• 1, pneumàtica: és la més complexa i la que demana més manteniment.",
+   "p": "15",
+   "niv": "N",
+   "img": "img/q/t19-05.jpg"
+  },
+  {
+   "id": "t19-g164",
+   "tema": 19,
+   "of": null,
+   "q": "El vehicle gira en rodó. Quina roda motriu ha de girar més de pressa, i què ho permet?",
+   "o": [
+    "La vermella, gràcies al diferencial",
+    "La blava, gràcies a la reductora",
+    "La blava, gràcies al diferencial",
+    "Totes dues igual, gràcies a la reductora"
+   ],
+   "a": 2,
+   "e": "En un revolt, cada roda descriu un radi diferent:\n• La blava, la de fora, recorre una circumferència més llarga en el mateix temps.\n• El diferencial permet aquesta diferència de revolucions i continua transmetent la força. ✔\n• La reductora canvia velocitat per força, i no té a veure amb els revolts.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t19-04.jpg"
+  },
+  {
+   "id": "t19-g165",
+   "tema": 19,
+   "of": null,
+   "q": "Quina associació entre número i angle del vehicle és CORRECTA?",
+   "o": [
+    "1, angle d'atac; 2, angle de sortida",
+    "1, angle d'atac; 2, angle ventral",
+    "1, angle ventral; 2, angle de sortida",
+    "1, angle de sortida; 2, angle d'atac"
+   ],
+   "a": 0,
+   "e": "Angles d'un vehicle:\n• 1, atac: entre el terra i la part del davant. 2, sortida: el mateix, pel darrere. ✔\n• Ventral o de panxa: el màxim obstacle central, entre els dos eixos.",
+   "p": "18",
+   "niv": "N",
+   "img": "img/q/t19-07.jpg"
+  },
+  {
+   "id": "t19-g166",
+   "tema": 19,
+   "of": null,
+   "q": "Vas conduint i s'encén un d'aquests dos testimonis. Segons el seu color, què has de fer en cada cas?",
+   "o": [
+    "Amb tots dos, continuar i avisar el taller en acabar el servei",
+    "Amb l'1, continuar amb precaució; amb el 2, aturar-te de seguida",
+    "Amb tots dos, aturar-te de seguida",
+    "Amb l'1, aturar-te de seguida; amb el 2, continuar amb precaució"
+   ],
+   "a": 3,
+   "e": "El color diu la urgència:\n• Vermell, com l'1: cal aturar el vehicle immediatament.\n• Taronja, com el 2: es pot continuar amb precaució i s'ha de revisar aviat. ✔",
+   "p": "20",
+   "niv": "D",
+   "img": "img/q/t19-06.jpg"
+  },
+  {
+   "id": "t19-g167",
+   "tema": 19,
+   "of": null,
+   "q": "Quin sistema de seguretat representa el testimoni 2 i què fa?",
+   "o": [
+    "L'ABS: evita derrapatges i pèrdues de control",
+    "El control d'estabilitat: evita que les rodes es bloquegin en frenar",
+    "El control d'estabilitat: evita derrapatges i pèrdues de control",
+    "L'eCall: avisa el 112 si hi ha un accident"
+   ],
+   "a": 2,
+   "e": "Sistemes electrònics:\n• 2, control d'estabilitat (ESP, ESC): frena rodes concretes i redueix la potència per corregir la trajectòria. ✔\n• 1, ABS: evita que les rodes es bloquegin en una frenada forta.",
+   "p": "21",
+   "niv": "N",
+   "img": "img/q/t19-06.jpg"
+  },
+  {
+   "id": "t19-g168",
+   "tema": 19,
+   "of": null,
+   "q": "Quin sistema del vehicle representa el dibuix i de quin tipus de seguretat és?",
+   "o": [
+    "L'eCall, seguretat activa",
+    "L'eCall, seguretat passiva",
+    "L'assistent de frenada, seguretat passiva",
+    "L'ESP, seguretat activa"
+   ],
+   "a": 1,
+   "e": "Què mostra el dibuix:\n• eCall: amb el GPS i una targeta SIM, avisa el 112 amb la posició del vehicle.\n• Actua quan l'accident ja s'ha produït: és seguretat passiva. ✔\n• La seguretat activa ajuda a evitar l'accident, com l'ABS o l'ESP.",
+   "p": "22",
+   "niv": "D",
+   "img": "img/q/t19-02.jpg"
   }
  ]
 }
