@@ -2798,6 +2798,502 @@
    "e": "Apartat 9.1.2. Les tres situacions principals són:\n• No formem part del circuit: toquem un sol element sense tancar el circuit (l'ocell al cable).\n• Som el circuit (en sèrie): el cos és l'únic camí; màxim risc.\n• Som part del circuit (en paral·lel): el cos és un camí addicional (qui toca un camió grua en contacte amb una línia).\nErrors dels distractors: una opció intercanvia sèrie i paral·lel; la tensió de pas és un fenomen a part; contacte directe i indirecte són una altra classificació.",
    "p": "25",
    "niv": "D"
+  },
+  {
+   "id": "t11-g105",
+   "tema": 11,
+   "of": null,
+   "q": "Quina d'aquestes és una font de corrent altern?",
+   "o": [
+    "Un alternador",
+    "Un panell solar",
+    "Una bateria de cotxe",
+    "Una pila de llanterna"
+   ],
+   "a": 0,
+   "e": "Tipus de corrent segons la font:\n• Altern (AC): el dels alternadors de les centrals, que arriba a les llars. ✔\n• Continu (DC): bateries, piles i panells solars.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g106",
+   "tema": 11,
+   "of": null,
+   "q": "Què caracteritza el corrent altern?",
+   "o": [
+    "Els electrons circulen sempre en el mateix sentit",
+    "Els electrons es mantenen sempre en repòs",
+    "Els electrons inverteixen el sentit periòdicament",
+    "Els electrons circulen sense tensió"
+   ],
+   "a": 2,
+   "e": "Tipus de corrent elèctric:\n• Altern (AC): canvia de sentit periòdicament. ✔\n• Continu (DC): sempre va en el mateix sentit.\n• Càrregues en repòs: electricitat estàtica.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g107",
+   "tema": 11,
+   "of": null,
+   "q": "En 5 segons passen 20 coulombs per un conductor. Quina intensitat hi circula?",
+   "o": [
+    "15 A",
+    "100 A",
+    "0,25 A",
+    "4 A"
+   ],
+   "a": 3,
+   "e": "Intensitat = càrrega / temps:\n• 20 C / 5 s = 4 A. ✔\n• 1 ampere és el pas d'1 coulomb per segon.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g108",
+   "tema": 11,
+   "of": null,
+   "q": "Quina magnitud es mesura en volts?",
+   "o": [
+    "La resistència elèctrica",
+    "La diferència de potencial",
+    "La intensitat de corrent",
+    "La càrrega elèctrica"
+   ],
+   "a": 1,
+   "e": "Magnituds elèctriques i unitats:\n• Tensió o diferència de potencial: volt (V). ✔\n• Intensitat: ampere (A).\n• Càrrega: coulomb (C).\n• Resistència: ohm (Ω).",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g109",
+   "tema": 11,
+   "of": null,
+   "q": "Quin d'aquests elements ha de tenir una resistència molt baixa?",
+   "o": [
+    "El conductor d'un cable",
+    "La banqueta dielèctrica",
+    "La funda d'un cable",
+    "L'aïllador d'una torre"
+   ],
+   "a": 0,
+   "e": "Resistència dels elements d'una instal·lació:\n• Conductors dels cables: molt baixa, perquè el corrent passi bé. ✔\n• Fundes, aïlladors i banquetes dielèctriques: molt alta, perquè el corrent no passi.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g110",
+   "tema": 11,
+   "of": null,
+   "q": "Quina potència aproximada té un forn de cuina, segons el MAN.GRAL.005, d'electricitat?",
+   "o": [
+    "20 W",
+    "20.000 W",
+    "2.000 W",
+    "200 W"
+   ],
+   "a": 2,
+   "e": "Exemples de potència del manual:\n• Forn de cuina: uns 2.000 W (2 kW). ✔\n• Carregador de mòbil: 5-15 W.\n• Bombeta LED: 10-40 W.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g111",
+   "tema": 11,
+   "of": null,
+   "q": "Un forn de 2 kW funciona 3 hores. Quina energia consumeix?",
+   "o": [
+    "0,67 kWh",
+    "1,5 kWh",
+    "5 kWh",
+    "6 kWh"
+   ],
+   "a": 3,
+   "e": "Energia = potència × temps:\n• 2 kW × 3 h = 6 kWh. ✔\n• 1,5 i 0,67 surten de dividir en lloc de multiplicar.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g112",
+   "tema": 11,
+   "of": null,
+   "q": "Quina energia té una bateria de 12 V i 80 Ah?",
+   "o": [
+    "6,7 Wh",
+    "960 Wh",
+    "9.600 Wh",
+    "92 Wh"
+   ],
+   "a": 1,
+   "e": "Energia d'una bateria, Wh = V × Ah:\n• 12 × 80 = 960 Wh. ✔\n• 6,7 surt de dividir 80 entre 12.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g113",
+   "tema": 11,
+   "of": null,
+   "q": "Una resistència de 46 Ω es connecta a 230 V. Quina intensitat hi circula?",
+   "o": [
+    "184 A",
+    "0,2 A",
+    "10.580 A",
+    "5 A"
+   ],
+   "a": 3,
+   "e": "Llei d'Ohm, I = V / R:\n• 230 / 46 = 5 A. ✔\n• 0,2 surt de dividir al revés.\n• 10.580 surt de multiplicar.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g114",
+   "tema": 11,
+   "of": null,
+   "q": "Per una resistència de 15 Ω circulen 8 A. Quina tensió té als extrems?",
+   "o": [
+    "120 V",
+    "1,9 V",
+    "0,53 V",
+    "23 V"
+   ],
+   "a": 0,
+   "e": "Llei d'Ohm, V = I × R:\n• 8 × 15 = 120 V. ✔\n• 1,9 i 0,53 surten de dividir en lloc de multiplicar.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g115",
+   "tema": 11,
+   "of": null,
+   "q": "Si la tensió es manté i la resistència d'un circuit augmenta, què passa amb la intensitat?",
+   "o": [
+    "Augmenta",
+    "No canvia",
+    "Disminueix",
+    "S'anul·la"
+   ],
+   "a": 2,
+   "e": "Llei d'Ohm, I = V / R:\n• La intensitat és inversament proporcional a la resistència. ✔\n• Amb la mateixa resistència, si augmenta la tensió, augmenta la intensitat.\n• Només s'anul·la si el circuit s'obre.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g116",
+   "tema": 11,
+   "of": null,
+   "q": "Quina intensitat consumeix un radiador de 1.840 W connectat a 230 V?",
+   "o": [
+    "0,125 A",
+    "8 A",
+    "4 A",
+    "16 A"
+   ],
+   "a": 1,
+   "e": "Potència, P = V × I:\n• I = P / V = 1.840 / 230 = 8 A. ✔\n• 0,125 surt de dividir al revés.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g117",
+   "tema": 11,
+   "of": null,
+   "q": "Una línia de 230 V té una protecció de 16 A. Quina potència màxima s'hi pot connectar?",
+   "o": [
+    "14,4 W",
+    "3.680 W",
+    "1.840 W",
+    "7.360 W"
+   ],
+   "a": 1,
+   "e": "Potència, P = V × I:\n• 230 × 16 = 3.680 W. ✔\n• 14,4 surt de dividir en lloc de multiplicar.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g118",
+   "tema": 11,
+   "of": null,
+   "q": "Quina calor genera un corrent de 3 A en una resistència de 20 Ω durant 10 s?",
+   "o": [
+    "1.800 J",
+    "180 J",
+    "600 J",
+    "5.400 J"
+   ],
+   "a": 0,
+   "e": "Efecte Joule, Q = I² × R × t:\n• 3² × 20 × 10 = 9 × 200 = 1.800 J. ✔\n• 600 surt d'oblidar-se del quadrat de la intensitat.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g119",
+   "tema": 11,
+   "of": null,
+   "q": "Quina d'aquestes és una aplicació útil de l'efecte Joule?",
+   "o": [
+    "Una bateria de cotxe",
+    "Un transformador",
+    "Un radiador elèctric",
+    "Un panell solar"
+   ],
+   "a": 2,
+   "e": "Efecte Joule: el pas del corrent genera calor.\n• Útil: radiadors, torradores i planxes. ✔\n• Perjudicial: escalfament de cables, motors i transformadors.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g120",
+   "tema": 11,
+   "of": null,
+   "q": "Fins a quina tensió arriben les línies de transport elèctric, segons el MAN.GRAL.005, d'electricitat?",
+   "o": [
+    "24 kV",
+    "40 kV",
+    "230 kV",
+    "400 kV"
+   ],
+   "a": 3,
+   "e": "Transport d'electricitat:\n• Fins a 400 kV, per reduir la intensitat i les pèrdues en grans distàncies. ✔\n• 24 V, i no kV, és la tensió del sistema elèctric dels camions.\n• 230 V, i no kV, és la tensió domèstica.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g121",
+   "tema": 11,
+   "of": null,
+   "q": "Quina tensió té habitualment el sistema elèctric d'un camió, segons el MAN.GRAL.005, d'electricitat?",
+   "o": [
+    "24 V",
+    "48 V",
+    "12 V",
+    "230 V"
+   ],
+   "a": 0,
+   "e": "Tensió dels sistemes elèctrics:\n• Camions: 24 V, per tenir més potència amb el mateix cablejat. ✔\n• Cotxes: 12 V.\n• Xarxa domèstica: 230 V.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g122",
+   "tema": 11,
+   "of": null,
+   "q": "Quina funció fa un interruptor en un circuit?",
+   "o": [
+    "Reduir la resistència dels cables",
+    "Subministrar la tensió al circuit",
+    "Transformar el corrent en treball",
+    "Obrir o tancar el pas del corrent"
+   ],
+   "a": 3,
+   "e": "Components d'un circuit elèctric simple:\n• Interruptor: obre o tanca el circuit. ✔\n• Font: dona la tensió.\n• Receptor: transforma l'energia elèctrica.\n• Conductors: porten el corrent.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g123",
+   "tema": 11,
+   "of": null,
+   "q": "Tres resistències de 4 Ω, 6 Ω i 10 Ω es connecten en sèrie. Quina és la resistència total?",
+   "o": [
+    "240 Ω",
+    "1,9 Ω",
+    "20 Ω",
+    "6,7 Ω"
+   ],
+   "a": 2,
+   "e": "Resistències en sèrie:\n• Se sumen: 4 + 6 + 10 = 20 Ω. ✔\n• 1,9 Ω seria el resultat en paral·lel.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g124",
+   "tema": 11,
+   "of": null,
+   "q": "Tres resistències iguals de 12 Ω es connecten en paral·lel. Quina és l'equivalent?",
+   "o": [
+    "6 Ω",
+    "4 Ω",
+    "12 Ω",
+    "36 Ω"
+   ],
+   "a": 1,
+   "e": "Resistències iguals en paral·lel:\n• Valor d'una dividit pel nombre: 12 / 3 = 4 Ω. ✔\n• 36 Ω seria el resultat en sèrie.\n• Sempre és més petita que la més petita de totes.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g125",
+   "tema": 11,
+   "of": null,
+   "q": "Per què les làmpades d'un habitatge es connecten en paral·lel?",
+   "o": [
+    "Perquè cadascuna funcioni encara que una altra falli",
+    "Perquè totes tinguin exactament la mateixa resistència",
+    "Perquè la tensió es reparteixi entre totes elles",
+    "Perquè la intensitat total sigui la més petita possible"
+   ],
+   "a": 0,
+   "e": "Connexió en paral·lel:\n• Cada receptor té el seu propi camí i la mateixa tensió, i si un falla els altres segueixen. ✔\n• Repartir la tensió és propi de la connexió en sèrie.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g126",
+   "tema": 11,
+   "of": null,
+   "q": "En el símil hidràulic, a què equival el voltatge?",
+   "o": [
+    "A la rugositat de la canonada",
+    "A una vàlvula tancada",
+    "A la pressió de la bomba",
+    "Al cabal d'aigua"
+   ],
+   "a": 2,
+   "e": "Símil hidràulic de l'electricitat:\n• Voltatge: diferència de pressió. ✔\n• Intensitat: cabal.\n• Resistència: escanyament o rugositat.\n• Circuit obert: vàlvula tancada.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g127",
+   "tema": 11,
+   "of": null,
+   "q": "Quina freqüència té el corrent altern de la xarxa a Europa?",
+   "o": [
+    "100 Hz",
+    "50 Hz",
+    "230 Hz",
+    "60 Hz"
+   ],
+   "a": 1,
+   "e": "Corrent altern a Europa:\n• 50 Hz: 50 cicles per segon, de 20 ms cadascun. ✔\n• 230 és la tensió en volts, no la freqüència.\n• 100 són les inversions de sentit per segon.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g128",
+   "tema": 11,
+   "of": null,
+   "q": "Quin d'aquests aparells funciona habitualment amb corrent continu?",
+   "o": [
+    "Un forn elèctric domèstic",
+    "Una rentadora domèstica",
+    "Un ascensor d'un edifici",
+    "Una llanterna de piles"
+   ],
+   "a": 3,
+   "e": "Usos del corrent continu:\n• Aparells amb bateries o piles: llanternes, mòbils, portàtils i patinets elèctrics. ✔\n• Els altres aparells es connecten a la xarxa, que és de corrent altern.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g129",
+   "tema": 11,
+   "of": null,
+   "q": "Quins conductors actius té una instal·lació monofàsica?",
+   "o": [
+    "Tres fases sense neutre",
+    "Tres fases i el neutre",
+    "Una fase i el neutre",
+    "Dues fases i el terra"
+   ],
+   "a": 2,
+   "e": "Conductors segons el sistema:\n• Monofàsic: fase (L) i neutre (N). ✔\n• Trifàsic: tres fases i, si cal, neutre.\n• El terra és un conductor de protecció.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g130",
+   "tema": 11,
+   "of": null,
+   "q": "En quina unitat es mesura la potència aparent?",
+   "o": [
+    "Wh",
+    "VA",
+    "W",
+    "var"
+   ],
+   "a": 1,
+   "e": "Potències en corrent altern:\n• Aparent (S): VA o kVA. ✔\n• Activa (P): W o kW.\n• Reactiva (Q): var o kvar.\n• Wh és una unitat d'energia.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g131",
+   "tema": 11,
+   "of": null,
+   "q": "Un generador de 20 kVA alimenta una càrrega amb factor de potència de 0,8. Quina potència activa pot donar?",
+   "o": [
+    "16 kW",
+    "12 kW",
+    "25 kW",
+    "20 kW"
+   ],
+   "a": 0,
+   "e": "Factor de potència = potència activa / potència aparent:\n• P = 20 × 0,8 = 16 kW. ✔\n• 25 surt de dividir: l'activa mai no supera l'aparent.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g132",
+   "tema": 11,
+   "of": null,
+   "q": "Per què cal un inversor en una instal·lació solar connectada a la xarxa?",
+   "o": [
+    "Per emmagatzemar l'energia sobrant",
+    "Per convertir el corrent altern en continu",
+    "Per eliminar la tensió dels panells",
+    "Per convertir el corrent continu en altern"
+   ],
+   "a": 3,
+   "e": "Conversió de corrent:\n• Inversor (ondulador): de continu a altern, per injectar-lo a la xarxa. ✔\n• Rectificador: d'altern a continu.\n• Els panells mantenen tensió mentre hi toca la llum.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g133",
+   "tema": 11,
+   "of": null,
+   "q": "Què converteix un motor elèctric?",
+   "o": [
+    "Energia mecànica en elèctrica",
+    "Corrent altern en continu",
+    "Energia elèctrica en mecànica",
+    "Energia tèrmica en elèctrica"
+   ],
+   "a": 2,
+   "e": "Màquines basades en l'electromagnetisme:\n• Motor: d'elèctrica a mecànica. ✔\n• Generador o alternador: de mecànica a elèctrica.\n• Rectificador: de corrent altern a continu.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g134",
+   "tema": 11,
+   "of": null,
+   "q": "Un transformador té 1.000 espires al primari i 100 al secundari. Si al primari hi ha 230 V, quina tensió dona?",
+   "o": [
+    "230 V",
+    "23 V",
+    "130 V",
+    "2.300 V"
+   ],
+   "a": 1,
+   "e": "Transformador, relació entre espires i tensions:\n• Té 10 vegades menys espires al secundari: 230 / 10 = 23 V. ✔\n• 2.300 V seria a l'inrevés, com a transformador elevador.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t11-g135",
+   "tema": 11,
+   "of": null,
+   "q": "Quin efecte té tenir la pell mullada sobre el cos humà en un contacte elèctric?",
+   "o": [
+    "Redueix la resistència i hi passa més corrent",
+    "Augmenta la resistència i hi passa menys corrent",
+    "Redueix la tensió i hi passa menys corrent",
+    "No canvia res, perquè l'aigua és aïllant"
+   ],
+   "a": 0,
+   "e": "Resistència del cos humà:\n• La humitat de la pell la redueix i, per la llei d'Ohm, augmenta el corrent. ✔\n• Per això la tensió de seguretat baixa de 50 V a 25 V en ambient humit.",
+   "p": "24",
+   "niv": "N"
   }
  ]
 }

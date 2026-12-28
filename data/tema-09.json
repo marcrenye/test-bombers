@@ -3662,6 +3662,774 @@
    "e": "Apartat 4.1.5. Les magnituds pròpies del moviment circular són:\n• Velocitat angular (ω).\n• Acceleració angular (α), només en el MCUA.\n• Acceleració centrípeta (ac), que apunta al centre.\nErrors dels distractors: la «força centrífuga» és la reacció que percebem, no una magnitud; el moment d'inèrcia és de l'energia de rotació; velocitat i acceleració lineals són del moviment rectilini.",
    "p": "17-18",
    "niv": "D"
+  },
+  {
+   "id": "t09-g103",
+   "tema": 9,
+   "of": null,
+   "q": "Quina magnitud fonamental del Sistema Internacional es mesura en kelvins?",
+   "o": [
+    "La calor",
+    "L'energia",
+    "La intensitat lluminosa",
+    "La temperatura"
+   ],
+   "a": 3,
+   "e": "Magnituds fonamentals i unitats del SI:\n• Temperatura: kelvin (K). ✔\n• Intensitat lluminosa: candela (cd).\n• La calor i l'energia són magnituds derivades i es mesuren en joules.",
+   "p": "5",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g104",
+   "tema": 9,
+   "of": null,
+   "q": "Quina unitat del SI correspon a l'energia i també al treball?",
+   "o": [
+    "El newton",
+    "El joule",
+    "El pascal",
+    "El watt"
+   ],
+   "a": 1,
+   "e": "Unitats derivades del SI:\n• Joule (J): energia i treball. ✔\n• Watt (W): potència.\n• Newton (N): força.\n• Pascal (Pa): pressió.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g105",
+   "tema": 9,
+   "of": null,
+   "q": "Quants segons hi ha en 2 hores i mitja?",
+   "o": [
+    "9.000 s",
+    "7.200 s",
+    "5.400 s",
+    "150 s"
+   ],
+   "a": 0,
+   "e": "Conversió de temps:\n• 2,5 h × 3.600 s/h = 9.000 s. ✔\n• 7.200 s són 2 hores.\n• 150 són els minuts, no els segons.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g106",
+   "tema": 9,
+   "of": null,
+   "q": "Una bomba treballa a 8 bar. Quina pressió és en pascals?",
+   "o": [
+    "80.000 Pa",
+    "8.000 Pa",
+    "800.000 Pa",
+    "8.000.000 Pa"
+   ],
+   "a": 2,
+   "e": "Conversió de pressió:\n• 1 bar = 100.000 Pa.\n• 8 × 100.000 = 800.000 Pa. ✔",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g107",
+   "tema": 9,
+   "of": null,
+   "q": "Quina temperatura en graus Celsius correspon a 373 K, segons l'equivalència aproximada?",
+   "o": [
+    "646 ºC",
+    "100 ºC",
+    "273 ºC",
+    "73 ºC"
+   ],
+   "a": 1,
+   "e": "Conversió de temperatura:\n• ºC = K - 273.\n• 373 - 273 = 100 ºC, la temperatura d'ebullició de l'aigua. ✔",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g108",
+   "tema": 9,
+   "of": null,
+   "q": "Un motor de camió té 400 CV. Quina potència és aproximadament en kilowatts?",
+   "o": [
+    "294 kW",
+    "400 kW",
+    "544 kW",
+    "29 kW"
+   ],
+   "a": 0,
+   "e": "Conversió de potència:\n• 1 CV = 735,5 W = 0,7355 kW.\n• 400 × 0,7355 = 294 kW. ✔\n• 544 surt de dividir en lloc de multiplicar.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g109",
+   "tema": 9,
+   "of": null,
+   "q": "Quants litres caben en un dipòsit de 3,5 m³?",
+   "o": [
+    "35.000 l",
+    "350 l",
+    "3.500 l",
+    "35 l"
+   ],
+   "a": 2,
+   "e": "Conversió de volum:\n• 1 m³ = 1.000 l.\n• 3,5 × 1.000 = 3.500 l. ✔",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g110",
+   "tema": 9,
+   "of": null,
+   "q": "Un incendi ha cremat 25 hectàrees. Quina superfície és en metres quadrats?",
+   "o": [
+    "2.500 m²",
+    "25.000 m²",
+    "2.500.000 m²",
+    "250.000 m²"
+   ],
+   "a": 3,
+   "e": "Conversió de superfície:\n• 1 ha = 10.000 m².\n• 25 × 10.000 = 250.000 m². ✔",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g111",
+   "tema": 9,
+   "of": null,
+   "q": "Quin factor multiplicador correspon al prefix mega (M)?",
+   "o": [
+    "1.000",
+    "100",
+    "1.000.000",
+    "1.000.000.000"
+   ],
+   "a": 2,
+   "e": "Prefixos del SI:\n• Mega (M): × 1.000.000. ✔\n• Kilo (k): × 1.000.\n• Giga (G): × 1.000.000.000.\n• Hecto (h): × 100.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g112",
+   "tema": 9,
+   "of": null,
+   "q": "Un incendi allibera 5 MW. Quina potència és en kilowatts?",
+   "o": [
+    "500 kW",
+    "5.000 kW",
+    "5.000.000 kW",
+    "50 kW"
+   ],
+   "a": 1,
+   "e": "Conversió de prefixos:\n• 1 MW = 1.000 kW.\n• 5 × 1.000 = 5.000 kW. ✔\n• 5.000.000 seria el valor en watts.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g113",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle circula a 15 m/s. Quina velocitat és en km/h?",
+   "o": [
+    "15 km/h",
+    "150 km/h",
+    "4,2 km/h",
+    "54 km/h"
+   ],
+   "a": 3,
+   "e": "Conversió de velocitat:\n• De m/s a km/h es multiplica per 3,6.\n• 15 × 3,6 = 54 km/h. ✔\n• Dividir per 3,6 seria la conversió contrària.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g114",
+   "tema": 9,
+   "of": null,
+   "q": "Quina d'aquestes magnituds és escalar?",
+   "o": [
+    "El volum",
+    "L'acceleració",
+    "La força",
+    "La velocitat"
+   ],
+   "a": 0,
+   "e": "Magnituds segons la informació que necessiten:\n• Escalars: número i unitat, com el volum, la massa, el temps o la temperatura. ✔\n• Vectorials: també direcció i sentit, com la força, la velocitat o l'acceleració.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g115",
+   "tema": 9,
+   "of": null,
+   "q": "Dues persones estiren el mateix objecte en sentits contraris, amb 300 N i 200 N. Quina és la resultant?",
+   "o": [
+    "500 N, en el sentit de la força més gran",
+    "100 N, en el sentit de la força més gran",
+    "0 N, perquè les forces són oposades",
+    "100 N, en el sentit de la força més petita"
+   ],
+   "a": 1,
+   "e": "Suma de forces en la mateixa direcció:\n• Sentits contraris: es resten, 300 - 200 = 100 N, cap al sentit de la més gran. ✔\n• Mateix sentit: se sumarien, 500 N.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g116",
+   "tema": 9,
+   "of": null,
+   "q": "Amb una clau de 40 cm fem una força perpendicular de 150 N a l'extrem. Quin moment apliquem?",
+   "o": [
+    "60 Nm",
+    "190 Nm",
+    "375 Nm",
+    "6.000 Nm"
+   ],
+   "a": 0,
+   "e": "Moment d'una força = força × distància:\n• 150 N × 0,40 m = 60 Nm. ✔\n• La distància s'ha de passar a metres.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g117",
+   "tema": 9,
+   "of": null,
+   "q": "Quina superfície té un cercle de 2 m de radi (π = 3,14)?",
+   "o": [
+    "3,14 m²",
+    "6,28 m²",
+    "25,12 m²",
+    "12,56 m²"
+   ],
+   "a": 3,
+   "e": "Àrea del cercle = π × r²:\n• 3,14 × 2² = 12,56 m². ✔\n• És un error freqüent oblidar el quadrat (6,28).",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g118",
+   "tema": 9,
+   "of": null,
+   "q": "Una bassa rectangular fa 10 m per 5 m, i l'aigua hi té 2 m de fondària. Quants litres d'aigua hi ha?",
+   "o": [
+    "10.000 l",
+    "1.000 l",
+    "100.000 l",
+    "17.000 l"
+   ],
+   "a": 2,
+   "e": "Volum d'un prisma = llarg × ample × alt:\n• 10 × 5 × 2 = 100 m³.\n• 100 × 1.000 = 100.000 l. ✔",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g119",
+   "tema": 9,
+   "of": null,
+   "q": "En un triangle rectangle, com s'anomena el costat més llarg?",
+   "o": [
+    "Hipotenusa",
+    "Bisectriu",
+    "Catet oposat",
+    "Catet contigu"
+   ],
+   "a": 0,
+   "e": "Triangle rectangle:\n• Hipotenusa: el costat més llarg, oposat a l'angle recte. ✔\n• Catets: els dos costats que formen l'angle recte.\n• Bisectriu: la línia que parteix un angle per la meitat.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g120",
+   "tema": 9,
+   "of": null,
+   "q": "Una escala de 5 m té la base a 3 m de la paret. A quina alçada arriba?",
+   "o": [
+    "2 m",
+    "5,8 m",
+    "4 m",
+    "8 m"
+   ],
+   "a": 2,
+   "e": "Teorema de Pitàgores:\n• h² = 5² - 3² = 25 - 9 = 16, i per tant h = 4 m. ✔\n• L'escala és la hipotenusa.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g121",
+   "tema": 9,
+   "of": null,
+   "q": "Un cable fa un angle de 30º amb el terra i arriba a un punt a 12 m d'alçada. Quina longitud té?",
+   "o": [
+    "6 m",
+    "12 m",
+    "13,9 m",
+    "24 m"
+   ],
+   "a": 3,
+   "e": "Funció sinus = alçada / longitud:\n• sin 30º = 0,5.\n• Longitud = 12 / 0,5 = 24 m. ✔",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g122",
+   "tema": 9,
+   "of": null,
+   "q": "Quina branca de la mecànica estudia les causes del moviment, és a dir, les forces?",
+   "o": [
+    "L'òptica",
+    "La dinàmica",
+    "La cinemàtica",
+    "L'estàtica"
+   ],
+   "a": 1,
+   "e": "Branques de la mecànica:\n• Dinàmica: les forces que causen el moviment. ✔\n• Cinemàtica: descriu el moviment sense les causes.\n• Estàtica: cossos en equilibri.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g123",
+   "tema": 9,
+   "of": null,
+   "q": "Un camió va a 60 km/h constants. Quina distància recorre en 20 minuts?",
+   "o": [
+    "30 km",
+    "20 km",
+    "12 km",
+    "120 km"
+   ],
+   "a": 1,
+   "e": "Moviment rectilini uniforme, d = v × t:\n• 20 min = 1/3 h.\n• 60 × 1/3 = 20 km. ✔",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g124",
+   "tema": 9,
+   "of": null,
+   "q": "Un camió triga 40 minuts a fer 50 km. Quina velocitat mitjana porta?",
+   "o": [
+    "75 km/h",
+    "125 km/h",
+    "80 km/h",
+    "33 km/h"
+   ],
+   "a": 0,
+   "e": "Velocitat = distància / temps:\n• 40 min = 0,667 h.\n• 50 / 0,667 = 75 km/h. ✔",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g125",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle aturat accelera a 2 m/s² durant 6 s. Quina velocitat assoleix?",
+   "o": [
+    "8 m/s",
+    "36 m/s",
+    "12 m/s",
+    "3 m/s"
+   ],
+   "a": 2,
+   "e": "Moviment uniformement accelerat, v = v₀ + a × t:\n• 0 + 2 × 6 = 12 m/s. ✔\n• 36 m és la distància recorreguda, no la velocitat.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g126",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle aturat accelera a 2 m/s² durant 10 s. Quina distància recorre?",
+   "o": [
+    "50 m",
+    "200 m",
+    "20 m",
+    "100 m"
+   ],
+   "a": 3,
+   "e": "Moviment uniformement accelerat, d = ½ × a × t²:\n• ½ × 2 × 10² = 100 m. ✔\n• 20 seria la velocitat final, en m/s.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g127",
+   "tema": 9,
+   "of": null,
+   "q": "Una pedra cau lliurement des d'un pont i triga 3 s a arribar a l'aigua. Quina alçada té el pont (g = 10 m/s²)?",
+   "o": [
+    "45 m",
+    "15 m",
+    "30 m",
+    "90 m"
+   ],
+   "a": 0,
+   "e": "Caiguda lliure, h = ½ × g × t²:\n• ½ × 10 × 3² = 45 m. ✔\n• 30 seria la velocitat d'impacte, en m/s.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g128",
+   "tema": 9,
+   "of": null,
+   "q": "Quants radiants hi ha en un gir complet?",
+   "o": [
+    "360",
+    "2π",
+    "π",
+    "π/2"
+   ],
+   "a": 1,
+   "e": "Mesura dels angles:\n• Un gir complet = 360º = 2π radiants, aproximadament 6,28. ✔\n• π radiants són 180º, i π/2 són 90º.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g129",
+   "tema": 9,
+   "of": null,
+   "q": "Què expressa la velocitat angular?",
+   "o": [
+    "El canvi de radi per unitat de temps",
+    "La distància recorreguda per unitat de temps",
+    "La força que manté el gir del cos",
+    "L'angle recorregut per unitat de temps"
+   ],
+   "a": 3,
+   "e": "Moviment circular:\n• Velocitat angular: radiants per segon. ✔\n• Velocitat lineal: distància per unitat de temps, en m/s.\n• La força que manté el gir és la centrípeta.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g130",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força cal per donar a un cos de 1.500 kg una acceleració de 2 m/s²?",
+   "o": [
+    "750 N",
+    "6.000 N",
+    "3.000 N",
+    "1.502 N"
+   ],
+   "a": 2,
+   "e": "Segona llei de Newton, F = m × a:\n• 1.500 × 2 = 3.000 N. ✔\n• 750 surt de dividir en lloc de multiplicar.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g131",
+   "tema": 9,
+   "of": null,
+   "q": "La mateixa força s'aplica a una moto i a un cotxe de massa molt més gran. Què passa?",
+   "o": [
+    "El cotxe agafa més acceleració",
+    "La moto agafa més acceleració",
+    "La moto agafa més quantitat de matèria",
+    "Tots dos agafen la mateixa acceleració"
+   ],
+   "a": 1,
+   "e": "Segona llei de Newton, a = F / m:\n• Amb la mateixa força, menys massa vol dir més acceleració. ✔\n• Per igualar-les, caldria empènyer el cotxe amb més força.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g132",
+   "tema": 9,
+   "of": null,
+   "q": "Quant pesa a la Terra un cos de 80 kg de massa (g = 9,8 m/s²)?",
+   "o": [
+    "784 kg",
+    "80 N",
+    "8,2 N",
+    "784 N"
+   ],
+   "a": 3,
+   "e": "Pes = massa × gravetat:\n• 80 × 9,8 = 784 N. ✔\n• El pes és una força i es mesura en newtons; els quilograms són de massa.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g133",
+   "tema": 9,
+   "of": null,
+   "q": "Quina quantitat de moviment té un camió de 10.000 kg que va a 5 m/s?",
+   "o": [
+    "10.005 kg·m/s",
+    "125.000 kg·m/s",
+    "50.000 kg·m/s",
+    "2.000 kg·m/s"
+   ],
+   "a": 2,
+   "e": "Quantitat de moviment, p = m × v:\n• 10.000 × 5 = 50.000 kg·m/s. ✔\n• 125.000 seria l'energia cinètica, en joules.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g134",
+   "tema": 9,
+   "of": null,
+   "q": "Un camió de 9.000 kg va a 10 m/s i envesteix un cotxe aturat de 1.000 kg. Queden units. A quina velocitat van?",
+   "o": [
+    "9 m/s",
+    "10 m/s",
+    "5 m/s",
+    "1 m/s"
+   ],
+   "a": 0,
+   "e": "Conservació de la quantitat de moviment:\n• Abans: 9.000 × 10 = 90.000 kg·m/s.\n• Després: 90.000 / 10.000 kg = 9 m/s. ✔",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g135",
+   "tema": 9,
+   "of": null,
+   "q": "Quina unitat és equivalent a un joule?",
+   "o": [
+    "Watt per metre (W·m)",
+    "Newton per segon (N·s)",
+    "Newton per metre quadrat (N/m²)",
+    "Newton per metre (N·m)"
+   ],
+   "a": 3,
+   "e": "Definició de joule, W = F × d:\n• 1 J = 1 N × 1 m. ✔\n• N/m² és el pascal, unitat de pressió.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g136",
+   "tema": 9,
+   "of": null,
+   "q": "Un vehicle de 2.000 kg va a 20 m/s. Quina energia cinètica té?",
+   "o": [
+    "800 kJ",
+    "400 kJ",
+    "20 kJ",
+    "40 kJ"
+   ],
+   "a": 1,
+   "e": "Energia cinètica = ½ × m × v²:\n• ½ × 2.000 × 20² = 400.000 J = 400 kJ. ✔\n• 800 kJ és oblidar-se de dividir per 2.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g137",
+   "tema": 9,
+   "of": null,
+   "q": "Si un vehicle dobla la seva velocitat, què passa amb la seva energia cinètica?",
+   "o": [
+    "Es multiplica per 8",
+    "No canvia",
+    "Es multiplica per 4",
+    "Es multiplica per 2"
+   ],
+   "a": 2,
+   "e": "Energia cinètica = ½ × m × v²:\n• Depèn del quadrat de la velocitat: 2² = 4. ✔\n• Si es doblés la massa, l'energia només es multiplicaria per 2.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g138",
+   "tema": 9,
+   "of": null,
+   "q": "Quina energia potencial guanya un equip de 25 kg pujat a 12 m d'alçada (g = 10 m/s²)?",
+   "o": [
+    "3.000 J",
+    "250 J",
+    "300 J",
+    "1.800 J"
+   ],
+   "a": 0,
+   "e": "Energia potencial = m × g × h:\n• 25 × 10 × 12 = 3.000 J. ✔\n• 300 és oblidar-se de la gravetat.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g139",
+   "tema": 9,
+   "of": null,
+   "q": "Quin tipus d'energia emmagatzema una molla comprimida?",
+   "o": [
+    "Energia cinètica de rotació",
+    "Energia tèrmica",
+    "Energia potencial gravitatòria",
+    "Energia potencial elàstica"
+   ],
+   "a": 3,
+   "e": "Formes d'energia potencial:\n• Elàstica: una molla estirada o comprimida. ✔\n• Gravitatòria: per l'alçada del cos.\n• La cinètica depèn de la velocitat, no de la deformació.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g140",
+   "tema": 9,
+   "of": null,
+   "q": "Una bola baixa per una rampa sense fricció. Què passa amb la seva energia mecànica total?",
+   "o": [
+    "Disminueix mentre baixa",
+    "Augmenta mentre baixa",
+    "Es manté constant",
+    "És zero al punt més baix"
+   ],
+   "a": 2,
+   "e": "Conservació de l'energia sense fregament:\n• L'energia potencial que perd es transforma en cinètica, i el total no canvia. ✔\n• Al punt més baix la potencial és mínima, i la cinètica, màxima.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g141",
+   "tema": 9,
+   "of": null,
+   "q": "Un objecte cau des de 20 m sense fregament de l'aire. Amb quina velocitat arriba a terra (g = 10 m/s²)?",
+   "o": [
+    "20 m/s",
+    "14 m/s",
+    "40 m/s",
+    "200 m/s"
+   ],
+   "a": 0,
+   "e": "Conservació de l'energia, v = √(2 × g × h):\n• √(2 × 10 × 20) = √400 = 20 m/s. ✔\n• 14 surt d'oblidar el 2 dins de l'arrel.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g142",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força s'oposa al moviment quan un objecte ja llisca sobre una superfície?",
+   "o": [
+    "La força normal",
+    "El fregament dinàmic",
+    "El fregament estàtic",
+    "La força centrípeta"
+   ],
+   "a": 1,
+   "e": "Tipus de fregament:\n• Dinàmic: actua quan l'objecte ja es mou. ✔\n• Estàtic: actua en repòs, contra l'inici del moviment.\n• La força normal és perpendicular a la superfície.",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g143",
+   "tema": 9,
+   "of": null,
+   "q": "Cal arrossegar una caixa de 1.000 N de pes per un terra pla amb un coeficient de fregament de 0,3. Quina força cal?",
+   "o": [
+    "300 N",
+    "700 N",
+    "1.300 N",
+    "3.333 N"
+   ],
+   "a": 0,
+   "e": "Força de fregament = μ × força normal:\n• En un terra pla, la força normal és igual al pes, 1.000 N.\n• 0,3 × 1.000 = 300 N. ✔",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g144",
+   "tema": 9,
+   "of": null,
+   "q": "Una màquina fa un treball de 12.000 J en 4 s. Quina potència desenvolupa?",
+   "o": [
+    "12 kW",
+    "3 kW",
+    "0,3 kW",
+    "48 kW"
+   ],
+   "a": 1,
+   "e": "Potència = treball / temps:\n• 12.000 / 4 = 3.000 W = 3 kW. ✔\n• 48 surt de multiplicar en lloc de dividir.",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g145",
+   "tema": 9,
+   "of": null,
+   "q": "Un motor consumeix 5 kW i en dona 4 kW útils. Quin rendiment té?",
+   "o": [
+    "20 %",
+    "90 %",
+    "80 %",
+    "125 %"
+   ],
+   "a": 2,
+   "e": "Rendiment = potència útil / potència consumida:\n• 4 / 5 = 0,8 = 80 %. ✔\n• Un rendiment més gran del 100 % no és possible.\n• 20 % són les pèrdues.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g146",
+   "tema": 9,
+   "of": null,
+   "q": "Una màquina simple ideal té un avantatge mecànic de 4. Quina força d'entrada cal per vèncer una resistència de 2.000 N?",
+   "o": [
+    "2.000 N",
+    "400 N",
+    "8.000 N",
+    "500 N"
+   ],
+   "a": 3,
+   "e": "Avantatge mecànic = força de sortida / força d'entrada:\n• Força d'entrada = 2.000 / 4 = 500 N. ✔\n• A canvi, la força d'entrada recorre 4 vegades més distància.",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g147",
+   "tema": 9,
+   "of": null,
+   "q": "Una palanca té la resistència de 900 N a 0,5 m del fulcre. Quina força cal a 1,5 m del fulcre, a l'altra banda?",
+   "o": [
+    "300 N",
+    "600 N",
+    "2.700 N",
+    "450 N"
+   ],
+   "a": 0,
+   "e": "Llei de la palanca, F × d = R × r:\n• 900 × 0,5 = 450 Nm.\n• F = 450 / 1,5 = 300 N. ✔",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g148",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força cal, sense fregament, per pujar un cos de 3.000 N per una rampa de 6 m que salva 2 m d'alçada?",
+   "o": [
+    "9.000 N",
+    "1.500 N",
+    "1.000 N",
+    "3.000 N"
+   ],
+   "a": 2,
+   "e": "Pla inclinat, F = P × h / L:\n• 3.000 × 2 / 6 = 1.000 N. ✔\n• L'avantatge mecànic és L / h = 3.",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g149",
+   "tema": 9,
+   "of": null,
+   "q": "Quin efecte té una politja fixa sobre la força que cal fer?",
+   "o": [
+    "La redueix a la quarta part",
+    "La redueix a la meitat",
+    "La multiplica per dos",
+    "En canvia el sentit, però no el valor"
+   ],
+   "a": 3,
+   "e": "Politges sense fregament:\n• Fixa: avantatge mecànic 1, només canvia la direcció o el sentit de la força. ✔\n• Mòbil: redueix la força a la meitat.",
+   "p": "33",
+   "niv": "N"
+  },
+  {
+   "id": "t09-g150",
+   "tema": 9,
+   "of": null,
+   "q": "Una càrrega de 1.200 N penja de 4 trams de corda en un polispast ideal. Quina força cal fer?",
+   "o": [
+    "600 N",
+    "300 N",
+    "240 N",
+    "4.800 N"
+   ],
+   "a": 1,
+   "e": "Força en un polispast ideal:\n• Es divideix la càrrega pel nombre de trams que la sostenen.\n• 1.200 / 4 = 300 N. ✔",
+   "p": "33",
+   "niv": "N"
   }
  ]
 }

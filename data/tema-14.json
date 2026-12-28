@@ -2776,6 +2776,630 @@
    "e": "Segons l'apartat 2.3.4, els elements més habituals d'un mapa topogràfic són:\n• Relleu i altituds (corbes de nivell)\n• Elements naturals (cims, rius, llacs, boscos)\n• Infraestructures (carreteres, camins, ferrocarrils, edificacions)\n• Límits administratius (municipis, comarques)\n• Toponímia\nPuntuals, lineals, àrees i text és una altra classificació (per naturalesa), les coordenades SOC són pròpies de la COE i una opció omet els límits administratius.",
    "p": "14",
    "niv": "D"
+  },
+  {
+   "id": "t14-g106",
+   "tema": 14,
+   "of": null,
+   "q": "Per què un mapa no conté tota la informació possible del territori?",
+   "o": [
+    "Perquè les normes oficials limiten els símbols",
+    "Perquè la projecció n'elimina una part a l'atzar",
+    "Perquè els satèl·lits no veuen tot el terreny",
+    "Perquè el cartògraf la selecciona segons la finalitat"
+   ],
+   "a": 3,
+   "e": "El mapa com a model de la realitat:\n• És una representació on la informació se selecciona i es prioritza segons la finalitat del document. ✔\n• La projecció deforma la superfície, però no tria la informació.",
+   "p": "5",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g107",
+   "tema": 14,
+   "of": null,
+   "q": "Per a què serveixen les projeccions cartogràfiques?",
+   "o": [
+    "Per passar la superfície esfèrica de la Terra a un pla",
+    "Per corregir els errors dels sistemes de satèl·lits",
+    "Per determinar el nord magnètic en cada punt",
+    "Per calcular l'altitud dels punts sobre el nivell del mar"
+   ],
+   "a": 0,
+   "e": "Projeccions cartogràfiques:\n• Representen la superfície esfèrica de la Terra en un mapa pla. ✔\n• Totes tenen alguna distorsió, segons la forma i la posició de la superfície on es projecta.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g108",
+   "tema": 14,
+   "of": null,
+   "q": "Quines línies imaginàries uneixen el pol nord i el pol sud?",
+   "o": [
+    "Els paral·lels",
+    "Les corbes de nivell",
+    "Els meridians",
+    "Les bandes UTM"
+   ],
+   "a": 2,
+   "e": "Línies de les coordenades geogràfiques:\n• Meridians: van de pol a pol i serveixen per mesurar la longitud. ✔\n• Paral·lels: paral·lels a l'equador, per a la latitud.\n• Corbes de nivell: uneixen punts de la mateixa altitud.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g109",
+   "tema": 14,
+   "of": null,
+   "q": "Què mesura la longitud geogràfica d'un punt?",
+   "o": [
+    "L'altura en metres sobre el nivell del mar",
+    "L'angle respecte al meridià de Greenwich",
+    "L'angle respecte a l'equador terrestre",
+    "La distància en metres respecte al pol nord"
+   ],
+   "a": 1,
+   "e": "Coordenades geogràfiques:\n• Longitud: angle est o oest respecte al meridià de Greenwich. ✔\n• Latitud: angle nord o sud respecte a l'equador.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g110",
+   "tema": 14,
+   "of": null,
+   "q": "Què cal indicar, a més de la X i la Y, perquè una coordenada UTM sigui única?",
+   "o": [
+    "L'azimut i la distància",
+    "El fus i la zona",
+    "L'escala i l'equidistància",
+    "La latitud i la longitud"
+   ],
+   "a": 1,
+   "e": "Coordenades UTM:\n• Una mateixa parella (X, Y) es repeteix en diferents fusos i hemisferis, i cal indicar el fus i la zona, com 31T. ✔\n• La latitud i la longitud són d'un altre sistema.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g111",
+   "tema": 14,
+   "of": null,
+   "q": "En UTM, quina distància hi ha entre els punts (420.000, 4.600.000) i (423.000, 4.604.000)?",
+   "o": [
+    "5 km",
+    "7 km",
+    "3,5 km",
+    "1 km"
+   ],
+   "a": 0,
+   "e": "Distància en UTM, amb el teorema de Pitàgores:\n• Diferència de X: 3.000 m; diferència de Y: 4.000 m.\n• √(3² + 4²) = 5 km. ✔\n• 7 km seria sumar-les.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g112",
+   "tema": 14,
+   "of": null,
+   "q": "Un punt A té X = 412.000 i un punt B té X = 405.000, amb la mateixa Y. On és B respecte a A?",
+   "o": [
+    "7 km al nord",
+    "7 km al sud",
+    "7 km a l'est",
+    "7 km a l'oest"
+   ],
+   "a": 3,
+   "e": "Coordenades UTM:\n• La X augmenta cap a l'est, i B té una X menor: és a l'oest. ✔\n• 412.000 - 405.000 = 7.000 m = 7 km.\n• La Y, que és igual, indicaria nord o sud.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g113",
+   "tema": 14,
+   "of": null,
+   "q": "Quin datum s'utilitzava històricament a Espanya abans de l'actual?",
+   "o": [
+    "UTM31",
+    "ETRS89",
+    "ED50",
+    "WGS84"
+   ],
+   "a": 2,
+   "e": "Datums o sistemes de referència:\n• ED50: l'antic a Espanya i Europa. ✔\n• WGS84: el de la navegació per satèl·lit.\n• ETRS89: l'oficial actual a Europa.\n• UTM és un sistema de projecció i coordenades, no un datum.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g114",
+   "tema": 14,
+   "of": null,
+   "q": "Quin desavantatge tenen els mapes impresos?",
+   "o": [
+    "Que es pixelen en ampliar-los",
+    "Que necessiten cobertura de dades",
+    "Que no es poden actualitzar un cop impresos",
+    "Que depenen de la bateria"
+   ],
+   "a": 2,
+   "e": "Mapes segons el suport:\n• Impresos: no es poden modificar ni actualitzar, però no necessiten energia. ✔\n• Digitals: depenen de la tecnologia, de la bateria i, de vegades, de la cobertura.\n• Pixelar-se és propi dels mapes ràster digitals.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g115",
+   "tema": 14,
+   "of": null,
+   "q": "En un mapa 1:25.000, dos punts estan separats 6 cm. Quina distància real hi ha?",
+   "o": [
+    "2.400 m",
+    "1.500 m",
+    "15.000 m",
+    "150 m"
+   ],
+   "a": 1,
+   "e": "Distància real = distància del mapa × escala:\n• 6 cm × 25.000 = 150.000 cm = 1.500 m. ✔\n• A 1:25.000, cada centímetre són 250 m.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g116",
+   "tema": 14,
+   "of": null,
+   "q": "Un tallafoc fa 2 km. Quant mesura en un mapa 1:50.000?",
+   "o": [
+    "10 cm",
+    "8 cm",
+    "2 cm",
+    "4 cm"
+   ],
+   "a": 3,
+   "e": "Distància al mapa = distància real / escala:\n• 2 km = 200.000 cm; 200.000 / 50.000 = 4 cm. ✔\n• A 1:50.000, cada centímetre són 500 m.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g117",
+   "tema": 14,
+   "of": null,
+   "q": "Dos punts separats 3 km mesuren 30 cm en un mapa. Quina escala té?",
+   "o": [
+    "1:10.000",
+    "1:100.000",
+    "1:1.000",
+    "1:25.000"
+   ],
+   "a": 0,
+   "e": "Escala = distància del mapa / distància real:\n• 3 km = 300.000 cm; 300.000 / 30 = 10.000, i per tant 1:10.000. ✔",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g118",
+   "tema": 14,
+   "of": null,
+   "q": "Quin tipus d'escala és una línia dibuixada al mapa i dividida en segments?",
+   "o": [
+    "La vertical",
+    "La decimal",
+    "La numèrica",
+    "La gràfica"
+   ],
+   "a": 3,
+   "e": "Formes d'expressar l'escala:\n• Gràfica: una línia amb les distàncies reals, que es redimensiona amb el mapa. ✔\n• Numèrica: una fracció, com 1:25.000.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g119",
+   "tema": 14,
+   "of": null,
+   "q": "Entre dos punts d'un mapa hi ha 8 intervals de corbes amb una equidistància de 20 m. Quin desnivell hi ha?",
+   "o": [
+    "320 m",
+    "160 m",
+    "80 m",
+    "28 m"
+   ],
+   "a": 1,
+   "e": "Desnivell = nombre d'intervals × equidistància:\n• 8 × 20 = 160 m. ✔",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g120",
+   "tema": 14,
+   "of": null,
+   "q": "Quina informació porten de tant en tant les corbes mestres?",
+   "o": [
+    "El pendent en graus",
+    "La distància horitzontal",
+    "La cota d'altitud",
+    "El nom del municipi"
+   ],
+   "a": 2,
+   "e": "Corbes de nivell:\n• Corba mestra: més gruixuda, i sovint porta la cota altimètrica. ✔\n• El pendent s'ha de deduir de l'equidistància i de la separació entre corbes.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g121",
+   "tema": 14,
+   "of": null,
+   "q": "En una zona del mapa, les corbes de nivell estan molt separades. Com és el terreny?",
+   "o": [
+    "De pendent suau",
+    "De pendent fort",
+    "Un penya-segat",
+    "Un cim punxegut"
+   ],
+   "a": 0,
+   "e": "Interpretació de les corbes de nivell:\n• Separades: pendent suau o terreny pla. ✔\n• Juntes: pendent pronunciat.\n• Gairebé superposades: penya-segat.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g122",
+   "tema": 14,
+   "of": null,
+   "q": "Com ens ajuden els rius a saber cap on baixa el terreny en un mapa?",
+   "o": [
+    "Els afluents se separen en el sentit de baixada",
+    "Els afluents s'ajunten en el sentit de baixada",
+    "El riu segueix sempre una corba de nivell",
+    "El riu neix sempre al punt més baix"
+   ],
+   "a": 1,
+   "e": "Cursos d'aigua i relleu:\n• Neixen a la part alta, i els afluents s'ajunten per seguir avall. ✔\n• El riu talla les corbes de nivell; no en segueix cap.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g123",
+   "tema": 14,
+   "of": null,
+   "q": "Què cal saber, a més de l'escala, per calcular el pendent real amb un mapa?",
+   "o": [
+    "L'equidistància",
+    "La data d'edició",
+    "La declinació",
+    "El datum"
+   ],
+   "a": 0,
+   "e": "Pendent a partir de les corbes de nivell:\n• L'equidistància dona el desnivell i l'escala dona la distància horitzontal. ✔\n• La declinació serveix per a la brúixola, i el datum, per a les coordenades.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g124",
+   "tema": 14,
+   "of": null,
+   "q": "Quin element del mapa recull els noms dels llocs, muntanyes i rius?",
+   "o": [
+    "La llegenda",
+    "La planimetria",
+    "La simbologia",
+    "La toponímia"
+   ],
+   "a": 3,
+   "e": "Elements d'un mapa topogràfic:\n• Toponímia: els noms dels llocs. ✔\n• Llegenda: explica el significat dels símbols.\n• Simbologia: els signes i colors amb què es representen els elements.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g125",
+   "tema": 14,
+   "of": null,
+   "q": "Quin element d'un mapa topogràfic és una àrea?",
+   "o": [
+    "Una font",
+    "Un camí",
+    "Un bosc",
+    "Un riu petit"
+   ],
+   "a": 2,
+   "e": "Elements del mapa segons la seva forma:\n• Àrees: mar, llacs, boscos, camps i construccions grans. ✔\n• Lineals: camins, rius i corbes de nivell.\n• Puntuals: fonts, cims i ermites.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g126",
+   "tema": 14,
+   "of": null,
+   "q": "Mirem cap al sud amb el nord del mapa cap endavant. Quant està girat el mapa respecte al terreny?",
+   "o": [
+    "45º",
+    "0º",
+    "90º",
+    "180º"
+   ],
+   "a": 3,
+   "e": "Orientació del mapa:\n• El nord del mapa apunta al sud, i tot queda girat 180º. ✔\n• Per orientar-lo bé cal girar-lo fins que el nord del mapa apunti al nord real, encara que els textos quedin del revés.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g127",
+   "tema": 14,
+   "of": null,
+   "q": "Com podem orientar un mapa si no tenim brúixola?",
+   "o": [
+    "Seguint la direcció del vent dominant",
+    "Posant els textos del mapa de cara nostra",
+    "Fent-lo coincidir amb referències del terreny",
+    "Posant el nord del mapa cap al sol de migdia"
+   ],
+   "a": 2,
+   "e": "Orientar el mapa sense brúixola:\n• Es busquen referències com un turó, una carretera o un edifici, i es gira el mapa fins que coincideix. ✔\n• Al migdia solar, el sol és al sud, no al nord.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g128",
+   "tema": 14,
+   "of": null,
+   "q": "Quin nord assenyala l'agulla d'una brúixola?",
+   "o": [
+    "El nord geogràfic",
+    "El nord magnètic",
+    "El nord de la quadrícula",
+    "El nord del mapa"
+   ],
+   "a": 1,
+   "e": "Tipus de nord:\n• Magnètic: el que assenyala la brúixola. ✔\n• Geogràfic: el del pol nord, que assenyala l'estrella Polar.\n• De la quadrícula: el de les línies UTM.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g129",
+   "tema": 14,
+   "of": null,
+   "q": "Per què falla una brúixola si es col·loca sobre el capó d'un cotxe?",
+   "o": [
+    "Perquè el metall altera el camp magnètic",
+    "Perquè la vibració desgasta l'agulla",
+    "Perquè el capó reflecteix la llum del sol",
+    "Perquè la calor del motor la dilata"
+   ],
+   "a": 0,
+   "e": "Precaucions amb la brúixola:\n• Allunyar-la de metalls, cotxes, torres elèctriques i aparells electrònics. ✔\n• Mantenir-la horitzontal perquè l'agulla giri lliurement.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g130",
+   "tema": 14,
+   "of": null,
+   "q": "Un objecte es troba exactament a l'est de nosaltres. Quin azimut té?",
+   "o": [
+    "0º",
+    "270º",
+    "180º",
+    "90º"
+   ],
+   "a": 3,
+   "e": "Azimut: angle respecte al nord, en el sentit de les agulles del rellotge.\n• Nord: 0º.\n• Est: 90º. ✔\n• Sud: 180º.\n• Oest: 270º.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g131",
+   "tema": 14,
+   "of": null,
+   "q": "Quina direcció correspon a un azimut de 225º?",
+   "o": [
+    "Nord-est",
+    "Sud-oest",
+    "Sud-est",
+    "Nord-oest"
+   ],
+   "a": 1,
+   "e": "Azimuts de les direccions intermèdies:\n• Nord-est: 45º.\n• Sud-est: 135º.\n• Sud-oest: 225º. ✔\n• Nord-oest: 315º.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g132",
+   "tema": 14,
+   "of": null,
+   "q": "En la triangulació d'una columna de fum, on es troba el foc sobre el mapa?",
+   "o": [
+    "Al punt més alt de la zona observada",
+    "Al punt mitjà entre els dos observadors",
+    "On es creuen les visuals dels observadors",
+    "A la visual de l'observador més proper"
+   ],
+   "a": 2,
+   "e": "Triangulació:\n• Cada observador mesura l'azimut des d'una posició coneguda, i el foc és on es creuen les línies. ✔\n• Cal que els observadors estiguin prou separats.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g133",
+   "tema": 14,
+   "of": null,
+   "q": "A les 6 del matí, hora solar, cap on és aproximadament el sol?",
+   "o": [
+    "A l'est",
+    "A l'oest",
+    "Al sud-oest",
+    "Al sud"
+   ],
+   "a": 0,
+   "e": "Posició aproximada del sol en hores solars:\n• 6 h: est. ✔\n• 12 h: sud.\n• 15 h: sud-oest.\n• 18 h: oest.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g134",
+   "tema": 14,
+   "of": null,
+   "q": "Al nostre hemisferi, cap a quin punt cardinal és el sol al migdia solar?",
+   "o": [
+    "Al sud",
+    "Al nord",
+    "A l'est",
+    "A l'oest"
+   ],
+   "a": 0,
+   "e": "Posició del sol a les 12 h solars:\n• El sol és al sud, i l'ombra d'una estaca apunta al nord. ✔\n• A l'estiu són aproximadament les 14 h oficials, i a l'hivern, les 13 h.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g135",
+   "tema": 14,
+   "of": null,
+   "q": "Quina particularitat té l'estrella Polar respecte de les altres?",
+   "o": [
+    "És l'estrella més brillant del cel",
+    "Sembla fixa al cel durant tota la nit",
+    "Surt per l'est i es pon per l'oest",
+    "Només es veu a l'hemisferi sud"
+   ],
+   "a": 1,
+   "e": "Estrella Polar:\n• Queda fixa i assenyala el nord geogràfic. ✔\n• No és la més brillant: és de segona magnitud.\n• Es veu des de l'hemisferi nord.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g136",
+   "tema": 14,
+   "of": null,
+   "q": "Cap a quin costat del tronc sol créixer la molsa al nostre hemisferi?",
+   "o": [
+    "Cap a l'oest",
+    "Cap al sud",
+    "Cap a l'est",
+    "Cap al nord"
+   ],
+   "a": 3,
+   "e": "Referències aproximatives d'orientació:\n• Molsa: a la cara més ombrívola i humida, normalment el nord. ✔\n• És una referència poc precisa, que només serveix si no hi ha altres eines.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g137",
+   "tema": 14,
+   "of": null,
+   "q": "Cap a quin punt cardinal estan encarades les plaques solars fixes de les carreteres?",
+   "o": [
+    "Cap a l'est",
+    "Cap a l'oest",
+    "Cap al sud",
+    "Cap al nord"
+   ],
+   "a": 2,
+   "e": "Referències aproximatives d'orientació:\n• Plaques solars: encarades al sud, per rebre més sol. ✔\n• L'altar de les esglésies, en canvi, sol mirar a l'est.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g138",
+   "tema": 14,
+   "of": null,
+   "q": "Quina d'aquestes situacions bloqueja o debilita més el senyal GNSS?",
+   "o": [
+    "Ser dalt d'un cim",
+    "Ser en un camp obert",
+    "Ser dins d'un túnel",
+    "Ser enmig del mar"
+   ],
+   "a": 2,
+   "e": "Ocultació del senyal GNSS:\n• Edificis, barrancs, túnels i coves bloquegen o debiliten el senyal. ✔\n• En espais oberts, el receptor veu més satèl·lits i la posició és més precisa.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g139",
+   "tema": 14,
+   "of": null,
+   "q": "De quin país és el sistema GPS?",
+   "o": [
+    "De la Xina",
+    "Dels Estats Units",
+    "De la Unió Europea",
+    "De Rússia"
+   ],
+   "a": 1,
+   "e": "Sistemes de posicionament per satèl·lit:\n• GPS: Estats Units, d'origen militar. ✔\n• Galileo: Unió Europea.\n• GLONASS: Rússia.\n• BeiDou: Xina.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g140",
+   "tema": 14,
+   "of": null,
+   "q": "Què fa un navegador si el conductor es desvia de la ruta?",
+   "o": [
+    "En recalcula una de nova",
+    "S'atura fins que torna a la ruta",
+    "Esborra la destinació introduïda",
+    "Mostra només el punt de sortida"
+   ],
+   "a": 0,
+   "e": "Funcions dels navegadors:\n• Detecten la nova posició i recalculen la ruta cap a la destinació. ✔\n• També donen indicacions pas a pas i dades de trànsit en temps real.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g141",
+   "tema": 14,
+   "of": null,
+   "q": "A la COE, què vol dir que un camí figuri com a no classificat?",
+   "o": [
+    "Que és un camí privat i cal demanar-hi permís",
+    "Que no és apte per al pas de camions de bombers",
+    "Que és un corriol per on només es passa a peu",
+    "Que no s'ha revisat i no se'n saben les característiques"
+   ],
+   "a": 3,
+   "e": "Xarxa de camins de la COE:\n• No classificat: no revisat; potser hi passa un camió, però cal comprovar-ho abans d'entrar-hi. ✔\n• No accessible a BRP: revisat i no apte per a camions.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g142",
+   "tema": 14,
+   "of": null,
+   "q": "De quin color són les autovies a la Cartografia Operativa d'Emergències (COE)?",
+   "o": [
+    "Blau",
+    "Vermell",
+    "Negre",
+    "Groc"
+   ],
+   "a": 0,
+   "e": "Colors de la xarxa viària a la COE:\n• Autopistes i autovies: blau. ✔\n• Carreteres nacionals, comarcals i locals: vermell.\n• Camins primaris: groc.",
+   "p": "30",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g143",
+   "tema": 14,
+   "of": null,
+   "q": "Quins dos nivells de concreció té el codi SOC?",
+   "o": [
+    "Fus i zona",
+    "Full i sector",
+    "Quadrant i secció",
+    "Latitud i longitud"
+   ],
+   "a": 2,
+   "e": "Sistema d'Orientació Cartogràfica (SOC):\n• Quadrant: 5 × 5 km.\n• Secció: 1 × 1 km. ✔\n• Fus i zona són de les coordenades UTM.",
+   "p": "32",
+   "niv": "N"
+  },
+  {
+   "id": "t14-g144",
+   "tema": 14,
+   "of": null,
+   "q": "Com s'organitza la informació en un sistema d'informació geogràfica (SIG)?",
+   "o": [
+    "En llistats de text sense representació",
+    "En una sola imatge que no es pot modificar",
+    "En fulls impresos numerats de l'1 al 4",
+    "En capes que es poden activar o desactivar"
+   ],
+   "a": 3,
+   "e": "Sistemes d'informació geogràfica (SIG):\n• Cada capa té dades d'un tema, com camins, hidrografia o vehicles, i se superposa a un mapa base. ✔\n• Així només es mostra la informació necessària.",
+   "p": "35",
+   "niv": "N"
   }
  ]
 }

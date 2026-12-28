@@ -3110,6 +3110,678 @@
    "e": "Apartat 9. Les propietats físiques es mesuren sense alterar la composició. El manual en cita:\n• Punt de fusió.\n• Densitat.\n• Color.\n• Estat físic.\n• Conductivitat.\n• Solubilitat.\nCorrosió, oxidació, combustió i reactivitat amb àcids i bases són propietats químiques (impliquen reaccions).",
    "p": "26",
    "niv": "D"
+  },
+  {
+   "id": "t10-g109",
+   "tema": 10,
+   "of": null,
+   "q": "Quina càrrega elèctrica tenen els electrons?",
+   "o": [
+    "Variable segons l'element",
+    "Negativa",
+    "Neutra",
+    "Positiva"
+   ],
+   "a": 1,
+   "e": "Partícules de l'àtom:\n• Electrons: càrrega negativa, al voltant del nucli. ✔\n• Protons: càrrega positiva, al nucli.\n• Neutrons: sense càrrega, al nucli.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g110",
+   "tema": 10,
+   "of": null,
+   "q": "On es concentren els protons i els neutrons d'un àtom?",
+   "o": [
+    "Al nucli",
+    "A l'última capa",
+    "Als enllaços",
+    "Al núvol electrònic"
+   ],
+   "a": 0,
+   "e": "Estructura de l'àtom:\n• Nucli: protons i neutrons. ✔\n• Al voltant: els electrons, i els de la capa més externa formen els enllaços.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g111",
+   "tema": 10,
+   "of": null,
+   "q": "Quants àtoms hi ha en una molècula de propà (C3H8)?",
+   "o": [
+    "3",
+    "24",
+    "11",
+    "8"
+   ],
+   "a": 2,
+   "e": "Lectura d'una fórmula química:\n• Cada número indica quants àtoms hi ha de l'element anterior: 3 de carboni + 8 d'hidrogen = 11. ✔\n• 24 surt de multiplicar en lloc de sumar.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g112",
+   "tema": 10,
+   "of": null,
+   "q": "Un àtom de sodi té Z = 11 i A = 23. Quants protons, neutrons i electrons té si és neutre?",
+   "o": [
+    "23 protons, 11 neutrons i 23 electrons",
+    "12 protons, 11 neutrons i 12 electrons",
+    "11 protons, 23 neutrons i 11 electrons",
+    "11 protons, 12 neutrons i 11 electrons"
+   ],
+   "a": 3,
+   "e": "Composició d'un àtom neutre:\n• Protons = Z = 11, i electrons = protons = 11.\n• Neutrons = A - Z = 23 - 11 = 12. ✔",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g113",
+   "tema": 10,
+   "of": null,
+   "q": "En què es diferencien el carboni 12 i el carboni 14?",
+   "o": [
+    "En el nombre de neutrons",
+    "En el nombre atòmic",
+    "En el nombre d'electrons",
+    "En el nombre de protons"
+   ],
+   "a": 0,
+   "e": "Isòtops d'un mateix element:\n• Tenen el mateix nombre atòmic (Z) i diferent nombre màssic (A), perquè canvien els neutrons. ✔\n• Si canviés el nombre de protons, seria un altre element.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g114",
+   "tema": 10,
+   "of": null,
+   "q": "Una substància polar es posa en contacte amb l'aigua. Què és d'esperar?",
+   "o": [
+    "Que hi suri sempre",
+    "Que no s'hi barregi",
+    "Que s'hi dissolgui",
+    "Que hi reaccioni violentament"
+   ],
+   "a": 2,
+   "e": "Solubilitat i polaritat:\n• Les substàncies polars es dissolen en dissolvents polars, com l'aigua. ✔\n• Les no polars, com els olis i els hidrocarburs, no s'hi barregen.\n• Que suri depèn de la densitat, no de la polaritat.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g115",
+   "tema": 10,
+   "of": null,
+   "q": "En un enllaç iònic, com queda l'àtom que perd electrons?",
+   "o": [
+    "Com un isòtop, amb més neutrons",
+    "Com un catió, amb càrrega positiva",
+    "Com un àtom neutre, sense càrrega",
+    "Com un anió, amb càrrega negativa"
+   ],
+   "a": 1,
+   "e": "Enllaç iònic, amb transferència d'electrons:\n• El metall cedeix electrons i esdevé un catió (+). ✔\n• El no metall els capta i esdevé un anió (-).",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g116",
+   "tema": 10,
+   "of": null,
+   "q": "Quin tipus d'enllaç uneix els àtoms d'una biga d'acer?",
+   "o": [
+    "Pont d'hidrogen",
+    "Iònic",
+    "Covalent",
+    "Metàl·lic"
+   ],
+   "a": 3,
+   "e": "Enllaços químics:\n• Metàl·lic: entre metalls, amb electrons lliures. ✔\n• Iònic: entre un metall i un no metall.\n• Covalent: entre dos no metalls.\n• El pont d'hidrogen és una força entre molècules.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g117",
+   "tema": 10,
+   "of": null,
+   "q": "Quin tipus d'enllaç uneix els àtoms de la molècula de metà (CH4)?",
+   "o": [
+    "De Van der Waals",
+    "Metàl·lic",
+    "Iònic",
+    "Covalent"
+   ],
+   "a": 3,
+   "e": "Enllaços químics:\n• Carboni i hidrogen són no metalls i comparteixen electrons: covalent. ✔\n• Iònic: entre un metall i un no metall, com el NaCl.\n• Les forces de Van der Waals actuen entre molècules.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g118",
+   "tema": 10,
+   "of": null,
+   "q": "Com s'anomenen les substàncies que es formen en una reacció química?",
+   "o": [
+    "Catalitzadors",
+    "Productes",
+    "Isòtops",
+    "Reactius"
+   ],
+   "a": 1,
+   "e": "Reacció química, Reactius → Productes:\n• Productes: les substàncies que es formen. ✔\n• Reactius: les substàncies de partida.\n• En la reacció es trenquen uns enllaços i se'n formen de nous.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g119",
+   "tema": 10,
+   "of": null,
+   "q": "A quin tipus de reacció correspon l'esquema AB → A + B?",
+   "o": [
+    "Síntesi",
+    "Substitució simple",
+    "Descomposició",
+    "Substitució doble"
+   ],
+   "a": 2,
+   "e": "Tipus de reaccions químiques:\n• Descomposició: un compost es divideix en substàncies més simples, com la piròlisi. ✔\n• Síntesi: A + B → AB.\n• Substitució simple: A + BC → AC + B.\n• Substitució doble: AB + CD → AD + CB.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g120",
+   "tema": 10,
+   "of": null,
+   "q": "Quins productes dona la combustió completa d'un hidrocarbur?",
+   "o": [
+    "CO2 i H2O",
+    "C i H2O",
+    "CO i H2",
+    "CO2 i H2"
+   ],
+   "a": 0,
+   "e": "Reacció de combustió completa:\n• CxHy + O2 → CO2 + H2O + energia. ✔\n• Si falta oxigen, és incompleta i apareixen CO i sutge (C).",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g121",
+   "tema": 10,
+   "of": null,
+   "q": "Quina és la massa molar del CO2 (C = 12, O = 16)?",
+   "o": [
+    "38 g/mol",
+    "44 g/mol",
+    "32 g/mol",
+    "28 g/mol"
+   ],
+   "a": 1,
+   "e": "Massa molar = suma de les masses atòmiques:\n• 12 + 2 × 16 = 44 g/mol. ✔\n• 28 g/mol és la del CO (12 + 16).",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g122",
+   "tema": 10,
+   "of": null,
+   "q": "Quina massa tenen 3 mol d'oxigen (O2, 32 g/mol)?",
+   "o": [
+    "96 g",
+    "35 g",
+    "48 g",
+    "10,7 g"
+   ],
+   "a": 0,
+   "e": "Massa a partir dels mols, m = n × M:\n• 3 × 32 = 96 g. ✔\n• 48 surt d'usar la massa d'un sol àtom d'oxigen (16).",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g123",
+   "tema": 10,
+   "of": null,
+   "q": "Quin volum ocupen 5 mol de gas en condicions normals (0 ºC i 1 atm)?",
+   "o": [
+    "27,4 l",
+    "4,48 l",
+    "22,4 l",
+    "112 l"
+   ],
+   "a": 3,
+   "e": "Volum molar en condicions normals:\n• 1 mol de qualsevol gas ocupa 22,4 l.\n• 5 × 22,4 = 112 l. ✔",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g124",
+   "tema": 10,
+   "of": null,
+   "q": "En la combustió del metà, CH4 + 2 O2 → CO2 + 2 H2O, quants mols d'oxigen calen per cremar 4 mol de metà?",
+   "o": [
+    "4 mol",
+    "2 mol",
+    "8 mol",
+    "6 mol"
+   ],
+   "a": 2,
+   "e": "Proporcions de l'equació ajustada:\n• Cada mol de metà necessita 2 mol d'O2.\n• 4 × 2 = 8 mol. ✔",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g125",
+   "tema": 10,
+   "of": null,
+   "q": "Què passa amb el reactiu en excés en una reacció química?",
+   "o": [
+    "S'esgota abans que els altres reactius",
+    "En queda una part sense reaccionar",
+    "Es transforma en catalitzador",
+    "Determina la quantitat de producte"
+   ],
+   "a": 1,
+   "e": "Reactiu limitant i en excés:\n• Reactiu en excés: en sobra una part al final. ✔\n• Reactiu limitant: s'esgota primer i determina la quantitat de producte.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g126",
+   "tema": 10,
+   "of": null,
+   "q": "Com s'anomena el pas de sòlid a líquid?",
+   "o": [
+    "Condensació",
+    "Sublimació",
+    "Solidificació",
+    "Fusió"
+   ],
+   "a": 3,
+   "e": "Canvis d'estat:\n• Fusió: de sòlid a líquid. ✔\n• Solidificació: de líquid a sòlid.\n• Sublimació: de sòlid a gas.\n• Condensació: de gas a líquid.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g127",
+   "tema": 10,
+   "of": null,
+   "q": "Quin d'aquests canvis d'estat allibera calor?",
+   "o": [
+    "La fusió",
+    "La sublimació",
+    "La condensació",
+    "La vaporització"
+   ],
+   "a": 2,
+   "e": "Energia dels canvis d'estat:\n• Alliberen calor: condensació, solidificació i sublimació inversa. ✔\n• Absorbeixen calor: fusió, vaporització i sublimació.\n• Per això el vapor que condensa sobre la pell crema tant.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g128",
+   "tema": 10,
+   "of": null,
+   "q": "Quin d'aquests factors fa que un líquid s'evapori més de pressa?",
+   "o": [
+    "Una superfície de líquid més gran",
+    "Una humitat ambiental més alta",
+    "Una temperatura més baixa",
+    "Una ventilació més escassa"
+   ],
+   "a": 0,
+   "e": "Factors que afavoreixen l'evaporació:\n• Gran superfície de líquid, temperatura alta i bona ventilació. ✔\n• La humitat elevada i el fred l'alenteixen.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g129",
+   "tema": 10,
+   "of": null,
+   "q": "Un bassal d'aigua desapareix a l'hivern a 5 ºC. Quin fenomen ho explica?",
+   "o": [
+    "L'ebullició",
+    "La fusió",
+    "L'evaporació",
+    "La sublimació"
+   ],
+   "a": 2,
+   "e": "Pas de líquid a gas:\n• Evaporació: només a la superfície i a qualsevol temperatura. ✔\n• Ebullició: en tota la massa del líquid i a una temperatura fixa per a cada pressió.\n• Sublimació i fusió parteixen d'un sòlid.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g130",
+   "tema": 10,
+   "of": null,
+   "q": "Quina temperatura crítica té el metà, segons la taula del MAN.GRAL.004, de química?",
+   "o": [
+    "-82,1 ºC",
+    "152 ºC",
+    "-239,9 ºC",
+    "30,1 ºC"
+   ],
+   "a": 0,
+   "e": "Temperatures crítiques de la taula del manual:\n• Metà: -82,1 ºC. ✔\n• Diòxid de carboni: 30,1 ºC.\n• Butà: 152 ºC.\n• Hidrogen: -239,9 ºC.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g131",
+   "tema": 10,
+   "of": null,
+   "q": "Segons el punt crític, quin d'aquests gasos es classifica com a comprimit?",
+   "o": [
+    "Cap dels tres anteriors",
+    "L'acetilè",
+    "El diòxid de carboni",
+    "El nitrogen"
+   ],
+   "a": 3,
+   "e": "Classificació física dels gasos segons la temperatura crítica (Tc):\n• Comprimits: Tc inferior a -10 ºC, com el nitrogen (-146,8 ºC). ✔\n• Liquats: Tc entre -10 i 70 ºC, com el CO2 (30,1 ºC) o l'acetilè (35,2 ºC).",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g132",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la teoria cinètico-molecular, de què depèn la temperatura d'un gas?",
+   "o": [
+    "Del nombre total de partícules",
+    "De l'energia cinètica mitjana de les partícules",
+    "De la mida mitjana de les partícules",
+    "De la distància entre les partícules"
+   ],
+   "a": 1,
+   "e": "Postulats de la teoria cinètico-molecular:\n• La temperatura és proporcional a l'energia cinètica mitjana. ✔\n• La mida de les partícules es considera negligible.\n• Es mouen a l'atzar i xoquen de manera elàstica.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g133",
+   "tema": 10,
+   "of": null,
+   "q": "Un gas ocupa 12 l a 1 bar. Quin volum ocuparà a 3 bar, a la mateixa temperatura?",
+   "o": [
+    "9 l",
+    "4 l",
+    "15 l",
+    "36 l"
+   ],
+   "a": 1,
+   "e": "Llei de Boyle-Mariotte, P₁ × V₁ = P₂ × V₂:\n• 1 × 12 = 3 × V₂, i V₂ = 4 l. ✔\n• 36 surt de multiplicar: si augmenta la pressió, el volum disminueix.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g134",
+   "tema": 10,
+   "of": null,
+   "q": "Una ampolla d'aire de 9 l està a 300 bar. Quants litres d'aire conté a pressió atmosfèrica (1 bar)?",
+   "o": [
+    "2.700 l",
+    "33 l",
+    "27.000 l",
+    "300 l"
+   ],
+   "a": 0,
+   "e": "Llei de Boyle-Mariotte, P₁ × V₁ = P₂ × V₂:\n• 300 × 9 = 1 × V₂, i V₂ = 2.700 l. ✔\n• 33 surt de dividir en lloc de multiplicar.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g135",
+   "tema": 10,
+   "of": null,
+   "q": "Una ampolla a 200 bar i 300 K s'escalfa fins a 450 K. Quina pressió assoleix, sense variar el volum?",
+   "o": [
+    "350 bar",
+    "450 bar",
+    "300 bar",
+    "133 bar"
+   ],
+   "a": 2,
+   "e": "Llei de Gay-Lussac, P₁ / T₁ = P₂ / T₂:\n• 200 / 300 = P₂ / 450, i P₂ = 300 bar. ✔\n• La temperatura sempre ha d'anar en kelvins.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g136",
+   "tema": 10,
+   "of": null,
+   "q": "En quina unitat ha d'anar la temperatura en els càlculs amb les lleis dels gasos?",
+   "o": [
+    "En graus Fahrenheit",
+    "En graus Celsius",
+    "En qualsevol unitat",
+    "En kelvins"
+   ],
+   "a": 3,
+   "e": "Lleis dels gasos (Charles, Gay-Lussac i general):\n• La temperatura s'expressa en kelvins, que comencen al zero absolut. ✔\n• Amb graus Celsius les proporcions no es compleixen.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g137",
+   "tema": 10,
+   "of": null,
+   "q": "Segons la llei de Charles, què passa si escalfem un gas a pressió constant?",
+   "o": [
+    "Que el volum augmenta",
+    "Que la massa augmenta",
+    "Que el volum disminueix",
+    "Que la densitat augmenta"
+   ],
+   "a": 0,
+   "e": "Llei de Charles, a pressió constant:\n• El volum és directament proporcional a la temperatura absoluta. ✔\n• La massa no canvia, i per tant la densitat disminueix.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g138",
+   "tema": 10,
+   "of": null,
+   "q": "Com s'anomena una reacció que allibera calor a l'entorn?",
+   "o": [
+    "Endotèrmica",
+    "Isotèrmica",
+    "Adiabàtica",
+    "Exotèrmica"
+   ],
+   "a": 3,
+   "e": "Energia de les reaccions químiques:\n• Exotèrmica: allibera calor, com la combustió. ✔\n• Endotèrmica: absorbeix calor.\n• Isotèrmica: a temperatura constant.\n• Adiabàtica: sense intercanvi de calor.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g139",
+   "tema": 10,
+   "of": null,
+   "q": "Quants joules són 500 cal?",
+   "o": [
+    "504 J",
+    "2.090 J",
+    "20.900 J",
+    "120 J"
+   ],
+   "a": 1,
+   "e": "Relació entre calories i joules:\n• 1 cal = 4,18 J.\n• 500 × 4,18 = 2.090 J. ✔\n• 120 surt de dividir en lloc de multiplicar.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g140",
+   "tema": 10,
+   "of": null,
+   "q": "Quin d'aquests materials s'escalfa més ràpid amb la mateixa calor i la mateixa massa?",
+   "o": [
+    "La sorra (840 J/kgºC)",
+    "L'aigua (4.180 J/kgºC)",
+    "El coure (400 J/kgºC)",
+    "El ferro (460 J/kgºC)"
+   ],
+   "a": 2,
+   "e": "Calor específica: la calor per pujar 1 ºC la temperatura d'1 kg.\n• Com més baixa és, més s'escalfa el material amb la mateixa calor: el coure. ✔\n• L'aigua té la més alta i és la que s'escalfa menys.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g141",
+   "tema": 10,
+   "of": null,
+   "q": "Quanta calor cal per escalfar 3 kg d'aigua de 10 ºC a 100 ºC, sense vaporitzar-la?",
+   "o": [
+    "300 kcal",
+    "270 kcal",
+    "1.617 kcal",
+    "30 kcal"
+   ],
+   "a": 1,
+   "e": "Calor per variar la temperatura, Q = m × c × ΔT:\n• 3.000 g × 1 cal/gºC × 90 ºC = 270.000 cal = 270 kcal. ✔\n• 1.617 kcal seria la calor per vaporitzar-la després (3 × 539).",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g142",
+   "tema": 10,
+   "of": null,
+   "q": "Quanta calor absorbeixen 2 kg d'aigua a 100 ºC en vaporitzar-se del tot?",
+   "o": [
+    "1.078 kcal",
+    "200 kcal",
+    "539 kcal",
+    "1.238 kcal"
+   ],
+   "a": 0,
+   "e": "Calor latent de vaporització, Q = m × L:\n• 2 kg × 539 kcal/kg = 1.078 kcal. ✔\n• 539 kcal és per 1 kg.\n• 1.238 kcal seria partint d'aigua a 20 ºC (2 × 619).",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g143",
+   "tema": 10,
+   "of": null,
+   "q": "Quins elements formen els hidrocarburs?",
+   "o": [
+    "Hidrogen i oxigen",
+    "Carboni i oxigen",
+    "Carboni, hidrogen i nitrogen",
+    "Carboni i hidrogen"
+   ],
+   "a": 3,
+   "e": "Hidrocarburs:\n• Compostos formats només per carboni i hidrogen, com els alcans i els alquens. ✔\n• Si contenen oxigen o nitrogen, ja són altres compostos orgànics.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g144",
+   "tema": 10,
+   "of": null,
+   "q": "Quina és la fórmula de l'alcà amb 4 àtoms de carboni, el butà?",
+   "o": [
+    "C4H4",
+    "C4H8",
+    "C4H10",
+    "C4H12"
+   ],
+   "a": 2,
+   "e": "Fórmula general dels alcans, CnH2n+2:\n• n = 4 → 2 × 4 + 2 = 10 hidrògens. ✔\n• C4H8 seria un alquè, amb la fórmula CnH2n.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g145",
+   "tema": 10,
+   "of": null,
+   "q": "Quin d'aquests compostos és un alquè?",
+   "o": [
+    "Etè",
+    "Butà",
+    "Metà",
+    "Propà"
+   ],
+   "a": 0,
+   "e": "Hidrocarburs segons els enllaços:\n• Alquens: un doble enllaç C=C, acaben en -è, com l'etè (etilè). ✔\n• Alcans: enllaços senzills, acaben en -à, com el metà, el propà i el butà.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g146",
+   "tema": 10,
+   "of": null,
+   "q": "Quina massa tenen 200 l de gasolina (densitat de 0,72 g/cm³)?",
+   "o": [
+    "200 kg",
+    "144 kg",
+    "278 kg",
+    "72 kg"
+   ],
+   "a": 1,
+   "e": "Massa = densitat × volum:\n• 0,72 g/cm³ = 0,72 kg/l.\n• 0,72 × 200 = 144 kg. ✔\n• 278 surt de dividir en lloc de multiplicar.",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g147",
+   "tema": 10,
+   "of": null,
+   "q": "Una substància insoluble de densitat relativa 1,3 s'aboca en un dipòsit d'aigua. On es col·locarà?",
+   "o": [
+    "Repartida per tot el volum",
+    "A mitja alçada",
+    "Al fons",
+    "A la superfície"
+   ],
+   "a": 2,
+   "e": "Densitat relativa respecte a l'aigua:\n• Més gran que 1: s'enfonsa. ✔\n• Més petita que 1: sura, com la gasolina (0,72).\n• Repartir-se per tot el volum és propi dels líquids solubles.",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g148",
+   "tema": 10,
+   "of": null,
+   "q": "Quin d'aquests materials és un bon conductor tèrmic?",
+   "o": [
+    "L'aire sec",
+    "La roba",
+    "El poliuretà",
+    "El coure"
+   ],
+   "a": 3,
+   "e": "Conductivitat tèrmica dels materials:\n• Bons conductors: els metalls. ✔\n• Bons aïllants: la roba, el poliuretà, el porexpan i l'aire sec.",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g149",
+   "tema": 10,
+   "of": null,
+   "q": "Per què l'aigua de l'aixeta condueix l'electricitat?",
+   "o": [
+    "Perquè té una alta tensió superficial",
+    "Perquè conté ions de sals minerals",
+    "Perquè té una alta calor específica",
+    "Perquè conté oxigen dissolt"
+   ],
+   "a": 1,
+   "e": "Conductivitat elèctrica de l'aigua:\n• Les sals minerals dissoltes aporten ions, que faciliten el pas del corrent. ✔\n• L'aigua destil·lada no en té i és un bon aïllant.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t10-g150",
+   "tema": 10,
+   "of": null,
+   "q": "Què passa si augmenta la viscositat d'un líquid?",
+   "o": [
+    "Que flueix amb més dificultat",
+    "Que s'evapora més de pressa",
+    "Que bull a menys temperatura",
+    "Que pesa més per litre"
+   ],
+   "a": 0,
+   "e": "Viscositat: resistència d'un líquid a desplaçar-se.\n• Més viscositat, més dificultat per fluir, com l'oli fred. ✔\n• No té relació amb la densitat, tot i que sovint es confonen.",
+   "p": "29",
+   "niv": "N"
   }
  ]
 }

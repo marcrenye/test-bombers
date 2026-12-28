@@ -2760,6 +2760,422 @@
    "e": "Segons l'apartat 4.4, els elements no estructurals són:\n• Tancaments: façanes, cobertes, soleres i parets exteriors no portants\n• Divisions interiors: envans i falsos sostres\n• Altres elements auxiliars: revestiments, acabats, aïllaments i impermeabilitzacions\nLes pilastres són elements verticals de reforç, les instal·lacions no hi figuren i l'estructura és precisament la part resistent.",
    "p": "24",
    "niv": "D"
+  },
+  {
+   "id": "t15-g102",
+   "tema": 15,
+   "of": null,
+   "q": "Quin tipus d'acció és l'impacte d'un vehicle contra un pilar?",
+   "o": [
+    "Variable",
+    "Accidental",
+    "Permanent",
+    "Periòdica"
+   ],
+   "a": 1,
+   "e": "Accions sobre una edificació:\n• Accidentals: impactes, explosions i sismes. ✔\n• Permanents: pes propi.\n• Variables: ús, vent i neu.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g103",
+   "tema": 15,
+   "of": null,
+   "q": "Són sempre un senyal de perill les deformacions d'un element estructural?",
+   "o": [
+    "Sí, perquè indiquen un col·lapse proper",
+    "No, perquè no afecten la resistència",
+    "Sí, perquè un edifici no es pot deformar mai gens",
+    "No, si es mantenen dins els límits previstos"
+   ],
+   "a": 3,
+   "e": "Deformacions en una estructura:\n• Dins els límits de seguretat són previstes i acceptables. ✔\n• Si els superen, apareixen lesions i es parla de patologia estructural, que pot acabar en col·lapse.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g104",
+   "tema": 15,
+   "of": null,
+   "q": "Cap on s'acaben transmetent totes les càrregues d'un edifici?",
+   "o": [
+    "Cap al terreny, a través dels fonaments",
+    "Cap a les façanes, a través dels envans",
+    "Cap als forjats, a través de les jàsseres",
+    "Cap a la coberta, a través dels pilars"
+   ],
+   "a": 0,
+   "e": "Transmissió de les càrregues:\n• Van de dalt a baix, dels sostres als pilars o murs, als fonaments i al terreny. ✔\n• Els envans no són estructurals i no han de transmetre càrregues.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g105",
+   "tema": 15,
+   "of": null,
+   "q": "Quin esforç allarga un element estirant-lo pels extrems?",
+   "o": [
+    "La compressió",
+    "La torsió",
+    "La tracció",
+    "El tallant"
+   ],
+   "a": 2,
+   "e": "Tipus d'esforços:\n• Tracció: estira i allarga l'element. ✔\n• Compressió: l'aixafa i l'escurça.\n• Torsió: el retorça.\n• Tallant: fa lliscar una part respecte de l'altra.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g106",
+   "tema": 15,
+   "of": null,
+   "q": "A quin esforç treballa principalment un pilar que suporta un forjat?",
+   "o": [
+    "A torsió",
+    "A tracció",
+    "A tallant",
+    "A compressió"
+   ],
+   "a": 3,
+   "e": "Esforços habituals dels elements estructurals:\n• Pilars, murs i fonaments: compressió. ✔\n• Tirants i cables: tracció.\n• Bigues i jàsseres: flexió.\n• Zona dels recolzaments de les bigues: tallant.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g107",
+   "tema": 15,
+   "of": null,
+   "q": "En una biga recolzada als dos extrems i carregada al mig, quina part treballa a tracció?",
+   "o": [
+    "La part superior",
+    "Els dos extrems",
+    "La part inferior",
+    "Tota la secció"
+   ],
+   "a": 2,
+   "e": "Flexió d'una biga recolzada:\n• La part inferior s'estira (tracció) i la superior es comprimeix. ✔\n• Per això, en les bigues de formigó armat, l'armadura principal es posa a baix.\n• Als extrems domina l'esforç tallant.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g108",
+   "tema": 15,
+   "of": null,
+   "q": "Quin element treballa habitualment a flexió?",
+   "o": [
+    "Un arc de pedra",
+    "Una biga",
+    "Un cable tensat",
+    "Un fonament"
+   ],
+   "a": 1,
+   "e": "Esforços habituals dels elements estructurals:\n• Bigues, jàsseres i forjats: flexió. ✔\n• Cables i tirants: tracció.\n• Arcs, voltes i fonaments: compressió.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g109",
+   "tema": 15,
+   "of": null,
+   "q": "Quin dels elements següents té més risc de vinclament?",
+   "o": [
+    "Un pilar llarg i prim",
+    "Un pilar curt i gruixut",
+    "Un cable tensat",
+    "Una llosa de fonamentació"
+   ],
+   "a": 0,
+   "e": "Vinclament: deformació lateral d'una peça comprimida.\n• Augmenta amb l'esveltesa, és a dir, com més llarg i prim és l'element. ✔\n• Un cable treballa a tracció i no pot vinclar.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g110",
+   "tema": 15,
+   "of": null,
+   "q": "Què indica la tensió de ruptura d'un material?",
+   "o": [
+    "El límit de resistència abans de trencar-se",
+    "La temperatura a què perd la resistència",
+    "La càrrega que suporta en l'ús normal",
+    "La deformació que admet sense lesions"
+   ],
+   "a": 0,
+   "e": "Tensions de ruptura:\n• Límit que té un material abans de trencar-se, a tracció o a compressió. ✔\n• En ús normal es treballa molt per sota d'aquest valor, amb un marge de seguretat.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g111",
+   "tema": 15,
+   "of": null,
+   "q": "Quin material s'obté amb conglomerant, sorra i aigua?",
+   "o": [
+    "El formigó",
+    "El morter",
+    "La ceràmica",
+    "La pasta"
+   ],
+   "a": 1,
+   "e": "Mescles amb conglomerants:\n• Pasta: conglomerant i aigua.\n• Morter: conglomerant, sorra i aigua. ✔\n• Formigó: conglomerant, sorra, grava i aigua.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g112",
+   "tema": 15,
+   "of": null,
+   "q": "Per què es combina el formigó amb barres d'acer?",
+   "o": [
+    "Perquè l'acer acceleri l'enduriment del ciment",
+    "Perquè l'acer redueixi el pes de l'element",
+    "Perquè l'acer aporti la resistència al foc",
+    "Perquè l'acer aporti la resistència a tracció"
+   ],
+   "a": 3,
+   "e": "Formigó armat:\n• El formigó resisteix molt bé la compressió i malament la tracció, que l'assumeix l'acer. ✔\n• L'acer perd resistència amb la calor, i és el formigó el que el protegeix del foc.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g113",
+   "tema": 15,
+   "of": null,
+   "q": "En quin format arriba habitualment el ciment a l'obra?",
+   "o": [
+    "En barres, en paquets",
+    "En rotllos, en palets",
+    "En pols, en sacs o sitges",
+    "En peces, en motlles"
+   ],
+   "a": 2,
+   "e": "Formats dels materials de construcció:\n• Conglomerants: en pols, en sacs, saques o sitges, i el formigó també en formigonera. ✔\n• Barres: acer.\n• Rotllos: làmines impermeabilitzants.\n• Peces: ceràmica i pedra.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g114",
+   "tema": 15,
+   "of": null,
+   "q": "Quin tipus de maó s'usa habitualment en els envans?",
+   "o": [
+    "El carreu de pedra calcària",
+    "El maó lleuger, com el súper-maó",
+    "El maó massís de format català",
+    "El maó calat o gero per a murs de càrrega"
+   ],
+   "a": 1,
+   "e": "Tipus de maons:\n• Lleugers (en quart, encadellats i súper-maons): envans, que no suporten càrregues. ✔\n• Massissos i calats: parets més resistents, sovint estructurals.\n• El carreu és de pedra, no és un maó.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g115",
+   "tema": 15,
+   "of": null,
+   "q": "En quin material estructural es fan els perfils laminats de tipus I o H?",
+   "o": [
+    "En fusta",
+    "En formigó",
+    "En acer",
+    "En ceràmica"
+   ],
+   "a": 2,
+   "e": "Formats dels materials estructurals:\n• Acer: perfils laminats (I, H, U), tubs, barres corrugades i xapes. ✔\n• Formigó: elements prefabricats o fets a l'obra.\n• Fusta: bigues, taulons i taulers.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g116",
+   "tema": 15,
+   "of": null,
+   "q": "Quina funció té una làmina bituminosa en una coberta?",
+   "o": [
+    "Evitar el pas de l'aigua",
+    "Reduir el pas de la calor interior",
+    "Aguantar el pes de la neu",
+    "Reduir la transmissió del so"
+   ],
+   "a": 0,
+   "e": "Materials de coberta:\n• Làmines impermeabilitzants (bituminoses, PVC, multicapes): eviten el pas de l'aigua. ✔\n• Aïllaments: redueixen el pas de la calor o el so.\n• Les càrregues les aguanta l'estructura.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g117",
+   "tema": 15,
+   "of": null,
+   "q": "Quins elements formen l'esquelet resistent d'un edifici?",
+   "o": [
+    "Els de tancament",
+    "Les divisions interiors",
+    "Els revestiments i acabats",
+    "Els estructurals"
+   ],
+   "a": 3,
+   "e": "Elements d'un edifici:\n• Estructurals: suporten i transmeten les càrregues, com pilars, bigues i fonaments. ✔\n• No estructurals: tancaments, divisions interiors i revestiments, sense funció resistent principal.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g118",
+   "tema": 15,
+   "of": null,
+   "q": "De quins factors depèn el tipus de fonamentació d'un edifici?",
+   "o": [
+    "Del clima de la zona, el color de la façana i l'alçada dels sostres",
+    "De l'ús de l'edifici, l'orientació i el nombre de portes",
+    "Del terreny, el pes de l'edifici i el sistema estructural",
+    "De les instal·lacions, els tancaments i les divisions"
+   ],
+   "a": 2,
+   "e": "Tria de la fonamentació:\n• Depèn del tipus de terreny, del pes de l'edifici i del sistema estructural. ✔\n• Exemple: amb pilars en un bon terreny, sabates aïllades; en un terreny poc resistent, llosa o pilots.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g119",
+   "tema": 15,
+   "of": null,
+   "q": "Quin fonament transmet les càrregues a capes profundes del terreny?",
+   "o": [
+    "Les sabates corregudes",
+    "La llosa de fonamentació",
+    "Les sabates aïllades",
+    "Els pilots"
+   ],
+   "a": 3,
+   "e": "Tipus de fonaments:\n• Profunds: pilots i micropilots, quan les capes superficials no són resistents. ✔\n• Superficials: sabates aïllades, sabates corregudes i lloses, fins a uns 3 m.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g120",
+   "tema": 15,
+   "of": null,
+   "q": "Quin fonament és una gran placa de formigó armat sota tot l'edifici?",
+   "o": [
+    "La llosa",
+    "La sabata correguda",
+    "La biga de lligam",
+    "El micropilot"
+   ],
+   "a": 0,
+   "e": "Tipus de fonaments:\n• Llosa: placa que ocupa tota la superfície i reparteix les càrregues. ✔\n• Sabata correguda: contínua sota un mur.\n• Micropilot: element profund i esvelt.\n• Biga de lligam: uneix sabates o pilots.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g121",
+   "tema": 15,
+   "of": null,
+   "q": "Quin element vertical és puntual i concentra les càrregues dels forjats?",
+   "o": [
+    "La pantalla",
+    "El pilar",
+    "L'envà",
+    "El mur de càrrega"
+   ],
+   "a": 1,
+   "e": "Elements verticals:\n• Pilar: puntual, concentra i transmet les càrregues. ✔\n• Mur de càrrega i pantalla: continus.\n• Envà: divisió interior, no és estructural.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g122",
+   "tema": 15,
+   "of": null,
+   "q": "Quin és el sistema de forjat més estès avui dia, segons el MAN.GRAL.006, de construcció?",
+   "o": [
+    "El de bigues d'acer amb revoltons",
+    "El de volta de pedra",
+    "El de formigó armat",
+    "El de bigues de fusta"
+   ],
+   "a": 2,
+   "e": "Forjats:\n• Formigó armat (biguetes i entrebigat, o llosa): el més estès avui. ✔\n• Fusta: edificis antics.\n• Bigues d'acer amb revoltons ceràmics: dels segles XIX i XX.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g123",
+   "tema": 15,
+   "of": null,
+   "q": "Per què poden ser perillosos els elements no estructurals en una emergència?",
+   "o": [
+    "Perquè poden caure encara que l'estructura aguanti",
+    "Perquè suporten les càrregues principals de tot l'edifici",
+    "Perquè la seva caiguda fa col·lapsar tot l'edifici",
+    "Perquè transmeten el pes dels forjats al terreny"
+   ],
+   "a": 0,
+   "e": "Elements no estructurals:\n• Poden desprendre's o col·lapsar parcialment sense afectar l'estructura, però posen en perill intervinents i víctimes. ✔\n• No sostenen les càrregues de l'edifici.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g124",
+   "tema": 15,
+   "of": null,
+   "q": "Quina funció tenen els tancaments d'un edifici?",
+   "o": [
+    "Organitzar i separar els diferents espais interiors",
+    "Repartir el pes de l'edifici al terreny",
+    "Transmetre les càrregues als fonaments",
+    "Aïllar i protegir l'interior de l'exterior"
+   ],
+   "a": 3,
+   "e": "Parts principals d'un edifici:\n• Tancaments: aïllen i protegeixen, com la façana i la coberta. ✔\n• Divisions internes: organitzen l'espai interior.\n• Estructura: suporta les càrregues i les porta al terreny.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g125",
+   "tema": 15,
+   "of": null,
+   "q": "Què pot passar si es talla un mur de càrrega per obrir una porta sense reforçar-lo?",
+   "o": [
+    "Que només s'afecti l'aïllament tèrmic i acústic",
+    "Que es comprometi l'estabilitat de l'edifici",
+    "Que no passi res, perquè no és estructural",
+    "Que la càrrega es reparteixi millor"
+   ],
+   "a": 1,
+   "e": "Sistema tradicional de murs de càrrega:\n• El mur suporta els forjats i la coberta, i qualsevol obertura afecta l'estabilitat global. ✔\n• Un envà, en canvi, es pot obrir perquè no és estructural.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g126",
+   "tema": 15,
+   "of": null,
+   "q": "En quin tipus d'edificació s'utilitzen normalment els sistemes de grans llums?",
+   "o": [
+    "En habitatges unifamiliars",
+    "En blocs d'habitatges",
+    "En cases de cos antigues",
+    "En naus i pavellons esportius"
+   ],
+   "a": 3,
+   "e": "Sistemes estructurals segons la llum:\n• Grans llums: espais amplis sense pilars intermedis, com naus, magatzems i pavellons. ✔\n• Llums petites: habitatges, tant amb murs de càrrega com amb pilars i forjats.",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t15-g127",
+   "tema": 15,
+   "of": null,
+   "q": "En un edifici de pilars i forjats, quina funció estructural tenen les façanes?",
+   "o": [
+    "Suporten només el pes de la coberta",
+    "Traven els pilars en tota l'alçada",
+    "Cap, perquè són només tancaments",
+    "Suporten els forjats i jàsseres de cada planta"
+   ],
+   "a": 2,
+   "e": "Sistema de pilars i forjats (porticat):\n• L'esquelet resistent són els pilars i les jàsseres; façanes i envans no tenen funció estructural. ✔\n• En el sistema de murs de càrrega, en canvi, les façanes sí que solen suportar els forjats.",
+   "p": "31",
+   "niv": "N"
   }
  ]
 }
