@@ -4363,6 +4363,193 @@
    "p": "32-33",
    "niv": "M",
    "img": "img/q/t14-12.jpg"
+  },
+  {
+   "id": "t14-g205",
+   "tema": 14,
+   "of": null,
+   "q": "Quin d'aquests recorreguts fa el sol cap al 22 de desembre i per on es pon?",
+   "o": [
+    "L'1, i es pon pel nord-oest",
+    "El 3, i es pon pel sud-est",
+    "El 3, i es pon pel sud-oest",
+    "El 2, i es pon per l'oest"
+   ],
+   "a": 2,
+   "e": "Recorregut del sol segons l'època:\n• 3, solstici d'hivern (22 de desembre): el més curt i baix. Surt pel SE i es pon pel SO. ✔\n• 1, solstici d'estiu: surt pel NE i es pon pel NO. 2, equinoccis: surt per l'est i es pon per l'oest.",
+   "p": "19",
+   "niv": "N",
+   "img": "img/q/t14-22.jpg"
+  },
+  {
+   "id": "t14-g206",
+   "tema": 14,
+   "of": null,
+   "q": "Les fletxes marquen cap on baixa el terreny. Quina associació entre número i forma del relleu és CORRECTA?",
+   "o": [
+    "2, carena; 3, vall",
+    "1, turó; 4, coll",
+    "1, vall; 2, coll",
+    "2, vall; 3, carena"
+   ],
+   "a": 0,
+   "e": "Lectura de les corbes de nivell:\n• 2, carena: el terreny baixa cap a les dues bandes. 3, vall: hi baixen els vessants dels costats. ✔\n• 4, turó: al cim hi ha una corba tancada. 1, coll, entre els dos turons.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t14-21.jpg"
+  },
+  {
+   "id": "t14-g207",
+   "tema": 14,
+   "of": null,
+   "q": "Apuntes la brúixola cap a una columna de fum. Quina part has de girar després per llegir-ne l'azimut?",
+   "o": [
+    "La 4, l'agulla",
+    "L'1, la base",
+    "La 3, la fletxa de direcció",
+    "La 2, el limbe"
+   ],
+   "a": 3,
+   "e": "Per prendre un azimut:\n• S'apunta la fletxa de direcció (3) cap a l'objectiu.\n• Es gira el limbe (2) fins que l'agulla (4) quedi alineada amb el nord del limbe, i s'hi llegeix l'angle. ✔\n• La base (1) es queda quieta, apuntant a l'objectiu.",
+   "p": "17-18",
+   "niv": "D",
+   "img": "img/q/t14-25.jpg"
+  },
+  {
+   "id": "t14-g208",
+   "tema": 14,
+   "of": null,
+   "q": "Quina associació entre número i símbol de la cartografia operativa és CORRECTA?",
+   "o": [
+    "1, parc de bombers funcionaris; 5, base d'AVA",
+    "1, parc de bombers voluntaris; 2, punt de guaita",
+    "2, parc de bombers d'estiu; 6, parc de bombers voluntaris",
+    "3, base d'AVA; 4, heliport"
+   ],
+   "a": 1,
+   "e": "Llegenda de l'àmbit operatiu:\n• 1, parc de voluntaris, amb ratlles verdes. 2, punt de guaita, groc. ✔\n• 3, heliport. 4, base d'AVA. 5, repetidor de la xarxa Rescat.\n• 6, parc de funcionaris, amb ratlles blaves.",
+   "p": "30",
+   "niv": "N",
+   "img": "img/q/t14-19.jpg"
+  },
+  {
+   "id": "t14-g209",
+   "tema": 14,
+   "of": null,
+   "q": "Vas a un incendi en una vall i vols saber si hi ha un repetidor de la xarxa Rescat a prop. Quin símbol has de buscar al mapa?",
+   "o": [
+    "El 3",
+    "El 5",
+    "El 2",
+    "El 4"
+   ],
+   "a": 1,
+   "e": "Llegenda de l'àmbit operatiu:\n• 5, repetidor de la xarxa Rescat, en vermell. ✔\n• 2, punt de guaita. 3, heliport. 4, base d'AVA.",
+   "p": "29-30",
+   "niv": "D",
+   "img": "img/q/t14-19.jpg"
+  },
+  {
+   "id": "t14-g210",
+   "tema": 14,
+   "of": null,
+   "q": "El guaita A veu un fum amb un azimut de 45° i el guaita B, amb un azimut de 315°. En quin punt és el foc?",
+   "o": [
+    "En el 4",
+    "En el 3",
+    "En el 2",
+    "En l'1"
+   ],
+   "a": 3,
+   "e": "Triangulació:\n• A: 45° és cap al nord-est. B: 315° és cap al nord-oest.\n• Les dues visuals es creuen a X = 406 km i Y = 4.614 km, el punt 1. ✔\n• El 2 el veurien a 90° i 270°, a l'est i a l'oest.",
+   "p": "18, 21-22",
+   "niv": "D",
+   "img": "img/q/t14-16.jpg"
+  },
+  {
+   "id": "t14-g211",
+   "tema": 14,
+   "of": null,
+   "q": "A quina distància en línia recta i en quina direcció té l'equip la víctima?",
+   "o": [
+    "5 km, cap al sud-oest",
+    "7 km, cap al sud-est",
+    "5 km, cap al sud-est",
+    "5 km, cap al nord-oest"
+   ],
+   "a": 2,
+   "e": "Es compten els quadres i s'aplica Pitàgores:\n• 4 km cap a l'est i 3 km cap al sud: √(4² + 3²) = √25 = 5 km.\n• Est i sud alhora: sud-est. ✔\n• 7 km surt de sumar els dos costats.",
+   "p": "11-13, 18",
+   "niv": "D",
+   "img": "img/q/t14-17.jpg"
+  },
+  {
+   "id": "t14-g212",
+   "tema": 14,
+   "of": null,
+   "q": "Quin d'aquests perfils correspon al tall del terreny entre A i B?",
+   "o": [
+    "El 2",
+    "L'1",
+    "El 3",
+    "El 4"
+   ],
+   "a": 0,
+   "e": "Cal llegir les cotes de les corbes:\n• A l'esquerra hi ha un turó que passa de 600 m, amb les corbes més juntes. A la dreta, un de més baix, que passa de 560 m. ✔\n• L'1 té els dos turons canviats de lloc.\n• El 3 només en té un. El 4 són clots, no turons.",
+   "p": "12-13",
+   "niv": "D",
+   "img": "img/q/t14-20.jpg"
+  },
+  {
+   "id": "t14-g213",
+   "tema": 14,
+   "of": null,
+   "q": "Quin pendent mitjà hi ha entre A i B?",
+   "o": [
+    "20 %",
+    "50 %",
+    "5 %",
+    "4 %"
+   ],
+   "a": 0,
+   "e": "Pendent = desnivell / distància horitzontal:\n• Desnivell: de 700 a 800 m, 100 m.\n• Distància amb l'escala gràfica: 500 m.\n• 100 / 500 = 0,20, un 20 %. ✔",
+   "p": "12-13",
+   "niv": "D",
+   "img": "img/q/t14-24.jpg"
+  },
+  {
+   "id": "t14-g214",
+   "tema": 14,
+   "of": null,
+   "q": "Un equip ha anat des del parc fins a un foc seguint el rumb de la fletxa. Quin rumb ha de seguir per tornar pel mateix camí?",
+   "o": [
+    "120°",
+    "240°",
+    "300°",
+    "60°"
+   ],
+   "a": 2,
+   "e": "El rumb de tornada és el contrari:\n• Anada: 120°, cap al sud-est.\n• Tornada: 120 + 180 = 300°, cap al nord-oest. ✔",
+   "p": "18",
+   "niv": "N",
+   "img": "img/q/t14-23.jpg"
+  },
+  {
+   "id": "t14-g215",
+   "tema": 14,
+   "of": null,
+   "q": "En quin punt d'aquest turó el terreny baixa cap al sud-oest?",
+   "o": [
+    "En el 3",
+    "En el 2",
+    "En el 4",
+    "En l'1"
+   ],
+   "a": 3,
+   "e": "El terreny baixa des del cim cap enfora:\n• 1: és al sud-oest del cim i baixa cap al sud-oest. ✔\n• 2, cap al nord-est. 3, cap al sud-est. 4, cap al nord-oest.",
+   "p": "12-13",
+   "niv": "N",
+   "img": "img/q/t14-18.jpg"
   }
  ]
 }

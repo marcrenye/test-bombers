@@ -3466,6 +3466,57 @@
    "p": "32",
    "niv": "D",
    "img": "img/q/t24-01.jpg"
+  },
+  {
+   "id": "t24-g194",
+   "tema": 24,
+   "of": null,
+   "q": "Quina condició de la ventilació per pressió positiva compleix el ventilador d'aquest dibuix?",
+   "o": [
+    "El con d'aire tapa tota la porta d'entrada",
+    "El ventilador és a dins, a prop de l'obertura de sortida",
+    "El ventilador apunta directament al focus de l'incendi",
+    "El con d'aire passa pel mig de la porta sense tocar el marc"
+   ],
+   "a": 0,
+   "e": "Ventilació per pressió positiva:\n• El flux ha de tancar bé la porta d'entrada per fer sobrepressió a dins. ✔\n• Per això el ventilador es posa a una certa distància de la porta.\n• Mai no s'ha d'apuntar directament al focus.\n• A dins i a prop de la sortida és com es posa en la ventilació per pressió negativa.",
+   "p": "27",
+   "niv": "N",
+   "img": "img/q/t24-09.jpg"
+  },
+  {
+   "id": "t24-g195",
+   "tema": 24,
+   "of": null,
+   "q": "Els dos dibuixos mostren la ventilació per pressió negativa. Què arrossega els fums cap a l'exterior?",
+   "o": [
+    "El vapor que es forma quan l'aire o l'aigua toquen el focus",
+    "La sobrepressió que es crea a dins del local, darrere del ventilador",
+    "La depressió que es crea als costats marcats amb el signe menys",
+    "La sobrepressió que es crea als costats marcats amb el signe més"
+   ],
+   "a": 2,
+   "e": "Pressió negativa:\n• Darrere del flux d'aire o d'aigua queda una zona de menys pressió (−) que arrossega els gasos de l'interior. ✔\n• 1, amb un ventilador, mitjà mecànic. 2, amb una llança, mitjà hidràulic.\n• Els mitjans es posen a dins, a prop de l'obertura de sortida.",
+   "p": "27-28",
+   "niv": "D",
+   "img": "img/q/t24-11.jpg"
+  },
+  {
+   "id": "t24-g196",
+   "tema": 24,
+   "of": null,
+   "q": "Segons aquest desplegament, per a què es reserva l'espai de davant de la façana principal?",
+   "o": [
+    "Per aparcar-hi les ambulàncies",
+    "Per emplaçar-hi l'autoescala",
+    "Per emplaçar-hi la primera autobomba",
+    "Per concentrar-hi les persones evacuades"
+   ],
+   "a": 1,
+   "e": "Zona lliure davant de la façana A:\n• Ha de quedar lliure per emplaçar l'autoescala (2) i fer-hi salvaments o accedir en vertical. ✔\n• L'autobomba (1) queda fora d'aquest espai.\n• Els vehicles i el personal no essencials no l'han de bloquejar.",
+   "p": "32",
+   "niv": "N",
+   "img": "img/q/t24-10.jpg"
   }
  ]
 }

@@ -2705,6 +2705,40 @@
    "p": "17",
    "niv": "D",
    "img": "img/q/t26-01.jpg"
+  },
+  {
+   "id": "t26-g148",
+   "tema": 26,
+   "of": null,
+   "q": "Segons aquesta gràfica, després dels incendis en edificis, quins van ser els més freqüents en l'entorn urbà l'any 2023?",
+   "o": [
+    "Els d'indústries o magatzems",
+    "Els de contenidors i elements de rebuig urbà",
+    "Els de construccions diverses, com barraques",
+    "Els de vehicles a l'aire lliure"
+   ],
+   "a": 1,
+   "e": "Ordre segons la gràfica:\n• Edificis, 5.303; contenidors i elements de rebuig, 4.013. ✔\n• Vehicles, 2.102; construccions diverses, 2.075.\n• Infraestructures de transport i serveis, 1.138; indústria o magatzem, 717.",
+   "p": "3",
+   "niv": "N",
+   "img": "img/q/t26-05.jpg"
+  },
+  {
+   "id": "t26-g149",
+   "tema": 26,
+   "of": null,
+   "q": "Segons la gràfica, quina relació hi va haver el 2023 entre els incendis de contenidors i els de vehicles a l'aire lliure?",
+   "o": [
+    "Més o menys els mateixos dels dos tipus",
+    "Gairebé el triple de contenidors que de vehicles",
+    "Gairebé el doble de vehicles que de contenidors",
+    "Gairebé el doble de contenidors que de vehicles"
+   ],
+   "a": 3,
+   "e": "Es comparen les dues barres:\n• Contenidors i elements de rebuig: 4.013. Vehicles: 2.102.\n• 4.013 / 2.102 = 1,9, gairebé el doble. ✔",
+   "p": "3",
+   "niv": "D",
+   "img": "img/q/t26-05.jpg"
   }
  ]
 }

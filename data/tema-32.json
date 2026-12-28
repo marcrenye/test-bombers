@@ -3781,6 +3781,176 @@
    "p": "34",
    "niv": "N",
    "img": "img/q/t32-04.jpg"
+  },
+  {
+   "id": "t32-g209",
+   "tema": 32,
+   "of": null,
+   "q": "Són comandaments d'emergència de les portes d'un autocar. Quins permeten obrir des de fora?",
+   "o": [
+    "El 2 i el 4",
+    "L'1 i el 3",
+    "El 3 i el 4",
+    "L'1 i el 2"
+   ],
+   "a": 1,
+   "e": "Comandaments d'emergència:\n• Exteriors: 1, porta davantera; 3, porta posterior. ✔\n• Interiors: 2, tirador de la porta davantera; 4, tirador de la posterior.",
+   "p": "12-13",
+   "niv": "N",
+   "img": "img/q/t32-14.jpg"
+  },
+  {
+   "id": "t32-g210",
+   "tema": 32,
+   "of": null,
+   "q": "Quina d'aquestes dues parts d'un autobús està pensada per mantenir l'espai vital dels passatgers si bolca?",
+   "o": [
+    "La 2, el bastidor",
+    "L'1, la superestructura",
+    "L'1, el bastidor",
+    "La 2, la superestructura"
+   ],
+   "a": 3,
+   "e": "Estructura d'un autobús:\n• 2, superestructura: muntants i costelles que formen anells rígids per evitar que l'habitacle es deformi. ✔\n• 1, bastidor: l'esquelet inferior, on van el motor, la suspensió i la transmissió.\n• La norma ECE R66 fixa els mínims de la superestructura en cas de bolcada.",
+   "p": "11-13",
+   "niv": "D",
+   "img": "img/q/t32-11.jpg"
+  },
+  {
+   "id": "t32-g211",
+   "tema": 32,
+   "of": null,
+   "q": "Quina configuració d'eixos pot tenir el camió 2?",
+   "o": [
+    "8x4",
+    "4x2",
+    "6x2 o 6x4",
+    "3x1 o 3x2"
+   ],
+   "a": 2,
+   "e": "Es compten els eixos:\n• 2: tres eixos, 6x2 o 6x4. ✔\n• 1: dos eixos, 4x2.\n• 3 i 4: quatre eixos. Amb quatre o més es pot arribar a 8x4 o superiors.",
+   "p": "15",
+   "niv": "D",
+   "img": "img/q/t32-15.jpg"
+  },
+  {
+   "id": "t32-g212",
+   "tema": 32,
+   "of": null,
+   "q": "Quin d'aquests camions és articulat (tràiler)?",
+   "o": [
+    "El 4",
+    "El 2",
+    "L'1",
+    "El 3"
+   ],
+   "a": 0,
+   "e": "Camions segons l'estructura:\n• 4, articulat: cap tractor i semiremolc són dues parts separades. ✔\n• 1, 2 i 3, rígids: la cabina i la caixa van sobre la mateixa unitat.\n• L'articulació pot complicar l'estabilització en cas d'accident.",
+   "p": "14-15",
+   "niv": "N",
+   "img": "img/q/t32-15.jpg"
+  },
+  {
+   "id": "t32-g213",
+   "tema": 32,
+   "of": null,
+   "q": "Per a què serveixen aquests dos elements d'un camió, l'un a l'exterior i l'altre a la cabina?",
+   "o": [
+    "Per aturar el sistema pneumàtic",
+    "Per buidar el dipòsit de combustible",
+    "Per bascular la cabina",
+    "Per desconnectar la bateria"
+   ],
+   "a": 3,
+   "e": "Desconnectadors de bateria:\n• Tallen el corrent del sistema elèctric, que en un camió sol ser de 24 V amb bateries dobles. ✔\n• Així s'eviten curtcircuits i espurnes durant la intervenció.",
+   "p": "16",
+   "niv": "N",
+   "img": "img/q/t32-12.jpg"
+  },
+  {
+   "id": "t32-g214",
+   "tema": 32,
+   "of": null,
+   "q": "Quina associació entre número i part del tren és CORRECTA?",
+   "o": [
+    "1, bogi i rodes; 2, locomotora",
+    "2, bogi i rodes; 3, pantògraf",
+    "2, pantògraf; 3, bogi i rodes",
+    "1, pantògraf; 3, locomotora"
+   ],
+   "a": 2,
+   "e": "Parts d'un tren:\n• 2, pantògraf, al sostre, on el tren toca la catenària. 3, bogi: estructura amb rodes sota cada cotxe. ✔\n• 1, locomotora o cap de tren.",
+   "p": "18",
+   "niv": "N",
+   "img": "img/q/t32-07.jpg"
+  },
+  {
+   "id": "t32-g215",
+   "tema": 32,
+   "of": null,
+   "q": "Quin tipus d'estabilització mostra aquest vehicle, i què ho indica?",
+   "o": [
+    "Primària completa, perquè hi ha la cinquena falca",
+    "Secundària, perquè a més de falques hi ha un puntal",
+    "Manual d'emergència, perquè el vehicle és de costat",
+    "Primària, perquè només hi ha tacs i falques"
+   ],
+   "a": 1,
+   "e": "Estabilització en bolcada lateral:\n• La secundària complementa la primària amb puntals, eslingues, coixins pneumàtics o pistons. ✔\n• En bolcada lateral és la que cal triar si es pot, perquè la posició és molt inestable.\n• La cinquena falca és de l'estabilització en ordre de marxa.",
+   "p": "26-27",
+   "niv": "D",
+   "img": "img/q/t32-08.jpg"
+  },
+  {
+   "id": "t32-g216",
+   "tema": 32,
+   "of": null,
+   "q": "Per què en aquesta posició sol ser suficient posar cunyes als travessers longitudinals i sota els muntants A?",
+   "o": [
+    "Perquè el pes del vehicle ja estabilitza la posició",
+    "Perquè el vehicle no pot tenir víctimes a dins",
+    "Perquè els amortidors ja estan neutralitzats",
+    "Perquè el sostre ja fa de cinquena falca"
+   ],
+   "a": 0,
+   "e": "Estabilització primària en bolcada total:\n• El pes del vehicle, amb el sostre a terra, ja dona estabilitat; les cunyes el completen. ✔\n• En canvi, en bolcada lateral la posició és molt inestable i convé una estabilització secundària.",
+   "p": "26",
+   "niv": "D",
+   "img": "img/q/t32-13.jpg"
+  },
+  {
+   "id": "t32-g217",
+   "tema": 32,
+   "of": null,
+   "q": "Quina maniobra s'està fent en aquest camió i què permet alliberar?",
+   "o": [
+    "Desplaçament de muntant B; els braços del conductor",
+    "Desmunt total de sostre; les cames del conductor",
+    "Desplaçament de davantal; el cap del conductor",
+    "Desplaçament de davantal; les cames del conductor"
+   ],
+   "a": 3,
+   "e": "Desplaçament de davantal en un vehicle pesant:\n• S'obre la part davantera de la cabina amb un pistó i es guanya espai per a les extremitats inferiors. ✔\n• El desplaçament de sostre és per a la zona del cap, i el de muntant B, per als braços.",
+   "p": "31-32",
+   "niv": "D",
+   "img": "img/q/t32-10.jpg"
+  },
+  {
+   "id": "t32-g218",
+   "tema": 32,
+   "of": null,
+   "q": "Quins d'aquests elements són propis de l'estabilització secundària?",
+   "o": [
+    "El 2 i el 4",
+    "L'1 i el 3",
+    "El 3 i el 4",
+    "L'1 i el 2"
+   ],
+   "a": 2,
+   "e": "Material d'estabilització:\n• Secundària: 3, puntals; 4, eslingues i cintes. ✔\n• Primària: 1, tacs; 2, cunyes.",
+   "p": "25-27",
+   "niv": "D",
+   "img": "img/q/t32-09.jpg"
   }
  ]
 }

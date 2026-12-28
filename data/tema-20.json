@@ -2771,6 +2771,108 @@
    "p": "18",
    "niv": "D",
    "img": "img/q/t20-06.jpg"
+  },
+  {
+   "id": "t20-g156",
+   "tema": 20,
+   "of": null,
+   "q": "Quin d'aquests equips has de portar per entrar en un incendi d'habitatge i com se'n diu?",
+   "o": [
+    "L'1, nivell lleuger",
+    "El 2, nivell pesant",
+    "L'1, nivell pesant",
+    "El 2, nivell lleuger"
+   ],
+   "a": 1,
+   "e": "Nivells de protecció:\n• 2, pesant: incendis estructurals, amb alt risc tèrmic. ✔\n• 1, lleuger: incendis forestals, assistències tècniques o rescats en entorns urbans.\n• 3, aquàtic.",
+   "p": "11",
+   "niv": "N",
+   "img": "img/q/t20-10.jpg"
+  },
+  {
+   "id": "t20-g157",
+   "tema": 20,
+   "of": null,
+   "q": "Quin casc i quina llanterna són obligatoris amb l'equip de l'1?",
+   "o": [
+    "Casc F1 i llanterna frontal",
+    "Casc F1 i llanterna urbana",
+    "Casc F2 i llanterna urbana",
+    "Casc F2 i llanterna frontal"
+   ],
+   "a": 3,
+   "e": "L'1 és el nivell lleuger:\n• Casc d'intervenció lleuger (F2) i llanterna frontal; també ulleres i guants forestals. ✔\n• 2, nivell pesant: casc F1 i llanterna urbana.",
+   "p": "11",
+   "niv": "D",
+   "img": "img/q/t20-10.jpg"
+  },
+  {
+   "id": "t20-g158",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre conjunt de complements i risc és CORRECTA?",
+   "o": [
+    "1, caiguda d'alçada; 3, elèctric",
+    "2, elèctric; 3, caiguda d'alçada",
+    "2, caiguda d'alçada; 4, elèctric",
+    "1, tèrmic; 4, químic"
+   ],
+   "a": 2,
+   "e": "Complements segons el risc:\n• 2, arnès integral, MGO i casc F2: caigudes. 4, guants dielèctrics: risc elèctric. ✔\n• 1, pantalons i guants antitall, canyelleres i casc: tall amb motoserra.\n• 3, equip pesant amb sotacasc: risc tèrmic.",
+   "p": "12-15",
+   "niv": "N",
+   "img": "img/q/t20-12.jpg"
+  },
+  {
+   "id": "t20-g159",
+   "tema": 20,
+   "of": null,
+   "q": "Quin d'aquests conjunts és per a un risc biològic greu i quin element el distingeix?",
+   "o": [
+    "El 4, per la caputxa",
+    "L'1, per la mascareta FFP3",
+    "El 3, per la cinta química",
+    "El 2, pel vestit de tipus 5/6"
+   ],
+   "a": 0,
+   "e": "Risc biològic greu:\n• 4: vestit de tipus 3/4, caputxa, mascareta FFP3, ulleres, guants i botes de cautxú. ✔\n• 1: guants d'exploració, FFP3 i ulleres; és el conjunt biològic sense caputxa.\n• 2 i 3 són conjunts de risc químic; el 3 porta cinta química.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t20-11.jpg"
+  },
+  {
+   "id": "t20-g160",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre número i part de l'espatllera de l'ERA és CORRECTA?",
+   "o": [
+    "1, manoreductor; 3, placa dorsal",
+    "2, placa dorsal; 4, manoreductor",
+    "3, circuit pneumàtic; 4, placa dorsal",
+    "2, manoreductor; 5, circuit pneumàtic"
+   ],
+   "a": 1,
+   "e": "Parts de l'espatllera:\n• 1, circuit pneumàtic. 2, placa dorsal. ✔\n• 3, dispositiu de control electrònic. 4, manoreductor.\n• 5, arnès.",
+   "p": "17-19",
+   "niv": "N",
+   "img": "img/q/t20-09.jpg"
+  },
+  {
+   "id": "t20-g161",
+   "tema": 20,
+   "of": null,
+   "q": "Un bomber cau i es queda immòbil. Quin element ho detecta i al cap de quant activa l'alarma?",
+   "o": [
+    "El 3, al cap de 10 segons",
+    "El 4, al cap de 30 segons",
+    "L'1, al cap de 60 segons",
+    "El 3, al cap de 30 segons"
+   ],
+   "a": 3,
+   "e": "Alarma d'immobilitat o d'«home mort»:\n• 3, dispositiu de control electrònic: s'activa si no detecta moviment durant 30 segons. ✔\n• Si passen 10 segons més sense moviment, queda fixada i només es pot aturar a mà.\n• 4, manoreductor. 1, circuit pneumàtic.",
+   "p": "19-20",
+   "niv": "D",
+   "img": "img/q/t20-09.jpg"
   }
  ]
 }

@@ -3941,6 +3941,125 @@
    "p": "25-26",
    "niv": "D",
    "img": "img/q/t11-05.jpg"
+  },
+  {
+   "id": "t11-g176",
+   "tema": 11,
+   "of": null,
+   "q": "Quina associació entre número i element del circuit és CORRECTA?",
+   "o": [
+    "1, maniobra o control; 3, receptor",
+    "1, conductor; 2, receptor",
+    "2, generador; 3, conductor",
+    "3, generador; 4, maniobra o control"
+   ],
+   "a": 0,
+   "e": "Parts d'un circuit:\n• 1, interruptor o element de maniobra: obre i tanca el circuit. 3, receptor: transforma l'energia elèctrica. ✔\n• 2, generador. 4, conductor.",
+   "p": "11-12",
+   "niv": "N",
+   "img": "img/q/t11-11.jpg"
+  },
+  {
+   "id": "t11-g177",
+   "tema": 11,
+   "of": null,
+   "q": "Quina resistència total té aquest circuit?",
+   "o": [
+    "13 Ω",
+    "3 Ω",
+    "6 Ω",
+    "9 Ω"
+   ],
+   "a": 2,
+   "e": "Es redueix per passos:\n• 1 Ω i 2 Ω en sèrie: 3 Ω.\n• 3 Ω i 6 Ω en paral·lel: 3 · 6 / (3 + 6) = 2 Ω.\n• 2 Ω en sèrie amb la de 4 Ω: 6 Ω. ✔",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t11-10.jpg"
+  },
+  {
+   "id": "t11-g178",
+   "tema": 11,
+   "of": null,
+   "q": "L'amperímetre marca 2 A. Quant val la resistència R?",
+   "o": [
+    "4 Ω",
+    "2 Ω",
+    "10 Ω",
+    "6 Ω"
+   ],
+   "a": 1,
+   "e": "Circuit en sèrie:\n• Resistència total: 12 V / 2 A = 6 Ω.\n• R = 6 − 4 = 2 Ω. ✔\n• 6 Ω és la resistència de tot el circuit, no la de R.",
+   "p": "9, 13",
+   "niv": "D",
+   "img": "img/q/t11-14.jpg"
+  },
+  {
+   "id": "t11-g179",
+   "tema": 11,
+   "of": null,
+   "q": "Les tres bombetes estan enceses i se'n fon una. Què marcava l'amperímetre i què marca després?",
+   "o": [
+    "6 A i després 6 A",
+    "6 A i després 0 A",
+    "2 A i després 4 A",
+    "6 A i després 4 A"
+   ],
+   "a": 3,
+   "e": "Bombetes en paral·lel:\n• Cada una gasta 460 / 230 = 2 A. Amb tres enceses, 6 A.\n• Si se'n fon una, les altres dues continuen funcionant: 4 A. ✔\n• Només s'apagarien totes si estiguessin en sèrie.",
+   "p": "10, 14",
+   "niv": "D",
+   "img": "img/q/t11-09.jpg"
+  },
+  {
+   "id": "t11-g180",
+   "tema": 11,
+   "of": null,
+   "q": "Quines bombetes estan enceses amb els interruptors tal com es veuen al dibuix?",
+   "o": [
+    "Només l'1 i la 2",
+    "Només la 3",
+    "L'1, la 2 i la 3",
+    "Cap de les tres"
+   ],
+   "a": 0,
+   "e": "Cal seguir el camí del corrent:\n• L'interruptor I1 és tancat i dona corrent a la branca de l'1 i la 2, que estan en sèrie. ✔\n• L'interruptor I2 és obert i talla la branca de la 3.",
+   "p": "12-14",
+   "niv": "N",
+   "img": "img/q/t11-08.jpg"
+  },
+  {
+   "id": "t11-g181",
+   "tema": 11,
+   "of": null,
+   "q": "Les tres bombetes són iguals. Quina fa més llum?",
+   "o": [
+    "La 2 i la 3, perquè tenen un camí propi",
+    "La 3, perquè és l'última del circuit",
+    "L'1, perquè hi passa tot el corrent",
+    "Totes tres igual, perquè són iguals"
+   ],
+   "a": 2,
+   "e": "Cal comparar la intensitat de cada una:\n• Tot el corrent passa per l'1 i després es reparteix entre la 2 i la 3, la meitat per a cada una. ✔\n• Amb la mateixa resistència, P = I² · R: l'1 rep el doble d'intensitat i dona 4 vegades més potència.\n• La 2 i la 3 fan la mateixa llum entre elles.",
+   "p": "9-10, 13-14",
+   "niv": "M",
+   "img": "img/q/t11-13.jpg"
+  },
+  {
+   "id": "t11-g182",
+   "tema": 11,
+   "of": null,
+   "q": "S'encenen els tres aparells alhora. Què farà el magnetotèrmic?",
+   "o": [
+    "No saltarà, perquè cap aparell no passa de 16 A",
+    "No saltarà, perquè hi passen 13 A",
+    "Saltarà, perquè hi passen 53 A",
+    "Saltarà, perquè hi passen 23 A"
+   ],
+   "a": 3,
+   "e": "Els aparells de la regleta es connecten en paral·lel i les potències se sumen:\n• 2.300 + 1.840 + 1.150 = 5.290 W.\n• 5.290 / 230 = 23 A, per sobre dels 16 A del magnetotèrmic. ✔\n• Un de sol no el faria saltar: l'estufa gasta 10 A.",
+   "p": "10",
+   "niv": "D",
+   "img": "img/q/t11-12.jpg"
   }
  ]
 }

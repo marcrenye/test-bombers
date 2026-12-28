@@ -2669,6 +2669,74 @@
    "p": "6",
    "niv": "N",
    "img": "img/q/t18-04.jpg"
+  },
+  {
+   "id": "t18-g149",
+   "tema": 18,
+   "of": null,
+   "q": "Quina associació entre número i vehicle de comandament és CORRECTA?",
+   "o": [
+    "1, UCM; 3, UCL",
+    "1, UCL; 2, UCM",
+    "2, UCP; 3, UCM",
+    "1, UCP; 2, UCL"
+   ],
+   "a": 1,
+   "e": "Unitats de comandament, de més petita a més gran:\n• 1, lleugera (UCL): tot terreny 4x4. 2, mitjana (UCM): furgó. ✔\n• 3, pesada (UCP): la més gran.",
+   "p": "18-19",
+   "niv": "N",
+   "img": "img/q/t18-06.jpg"
+  },
+  {
+   "id": "t18-g150",
+   "tema": 18,
+   "of": null,
+   "q": "Ets el primer comandament que arriba a una emergència que tot just comença, al final d'una pista. Quin d'aquests vehicles està pensat per a això?",
+   "o": [
+    "L'1",
+    "El 2",
+    "El 3",
+    "Qualsevol dels tres"
+   ],
+   "a": 0,
+   "e": "L'1 és la Unitat de Comandament Lleugera (UCL):\n• És un 4x4 ràpid i maniobrable, per acostar-se i muntar un primer punt de comandament provisional. ✔\n• El 2, la mitjana, serveix per muntar un Centre de Comandament Avançat en emergències de mitjana complexitat.",
+   "p": "18",
+   "niv": "D",
+   "img": "img/q/t18-06.jpg"
+  },
+  {
+   "id": "t18-g151",
+   "tema": 18,
+   "of": null,
+   "q": "Hi ha una fuita d'un producte químic desconegut. Quin d'aquests vehicles porta equips de detecció i vestits de protecció de tipus 1?",
+   "o": [
+    "L'1",
+    "El 4",
+    "El 2",
+    "El 3"
+   ],
+   "a": 3,
+   "e": "Vehicles del dibuix:\n• 3, furgó de risc químic (FRQ): detecció, vestits de tipus 1, descontaminació i material per contenir fuites. ✔\n• 1, bomba nodrissa pesada. 2, autoescala automàtica. 4, autobomba.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t18-08.jpg"
+  },
+  {
+   "id": "t18-g152",
+   "tema": 18,
+   "of": null,
+   "q": "Aquesta autobomba ha de passar pel mig d'un carrer de 3 m d'ample. Sense comptar els retrovisors, quin espai li queda a cada costat (mides en mm)?",
+   "o": [
+    "Cap, perquè fa 3,17 m d'ample",
+    "Uns 45 cm",
+    "Uns 23 cm",
+    "Uns 91 cm"
+   ],
+   "a": 2,
+   "e": "Cal triar la mida bona:\n• L'amplada és 2.545 mm, a la vista del darrere. Els 3.170 mm són l'alçada.\n• 3.000 − 2.545 = 455 mm en total, que són uns 23 cm per banda. ✔\n• Els retrovisors sobresurten i encara redueixen més aquest marge.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t18-07.jpg"
   }
  ]
 }

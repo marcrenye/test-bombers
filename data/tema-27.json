@@ -4509,6 +4509,40 @@
    "p": "33-34",
    "niv": "D",
    "img": "img/q/t27-10.jpg"
+  },
+  {
+   "id": "t27-g206",
+   "tema": 27,
+   "of": null,
+   "q": "Què indica cada part d'aquest panell taronja?",
+   "o": [
+    "A dalt, matèria tòxica i inflamable; a baix, la classe de perill",
+    "A dalt, líquid molt inflamable; a baix, de quina matèria es tracta",
+    "A dalt, líquid molt inflamable; a baix, la quantitat de litres",
+    "A dalt, gas inflamable; a baix, de quina matèria es tracta"
+   ],
+   "a": 1,
+   "e": "Panell taronja ADR:\n• A dalt, codi de perill: 3 és inflamabilitat de líquids i la repetició n'indica un increment. A baix, número ONU: identifica la matèria concreta. ✔\n• La classe de perill va a les etiquetes en forma de rombe.",
+   "p": "11",
+   "niv": "N",
+   "img": "img/q/t27-11.jpg"
+  },
+  {
+   "id": "t27-g207",
+   "tema": 27,
+   "of": null,
+   "q": "Són dues maneres de descontaminar amb aigua. En quina cal recollir l'aigua que cau, i per què?",
+   "o": [
+    "En l'1, perquè es fa amb baix cabal",
+    "En l'1, perquè es fa amb alt cabal",
+    "En la 2, perquè es fa amb baix cabal",
+    "En la 2, perquè es fa amb alt cabal"
+   ],
+   "a": 2,
+   "e": "Descontaminació amb aigua:\n• 2, baix cabal: l'aigua contaminada s'ha de recollir, i per això hi ha la bassa a terra. ✔\n• 1, alt cabal: es fa sense recollida.",
+   "p": "31",
+   "niv": "D",
+   "img": "img/q/t27-12.jpg"
   }
  ]
 }

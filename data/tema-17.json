@@ -3221,6 +3221,23 @@
    "p": "23-24",
    "niv": "M",
    "img": "img/q/t17-02.jpg"
+  },
+  {
+   "id": "t17-g178",
+   "tema": 17,
+   "of": null,
+   "q": "En aquest esquema de la xarxa RESCAT, quina funció tenen els elements marcats amb l'1?",
+   "o": [
+    "Són repetidors mòbils que es despleguen quan no hi ha cobertura",
+    "Són les antenes repetidores que connecten les emissores amb la xarxa",
+    "Són les línies elèctriques que alimenten les sales de control",
+    "Són antenes per parlar en mode directe entre dos vehicles"
+   ],
+   "a": 1,
+   "e": "Mode xarxa:\n• 1, TBS: totes les comunicacions passen per aquestes antenes, que uneixen els terminals amb la xarxa i les sales. ✔\n• En mode directe les emissores parlen entre elles sense la xarxa, a una distància de 500 m a 1 km.",
+   "p": "19-20",
+   "niv": "N",
+   "img": "img/q/t17-05.jpg"
   }
  ]
 }

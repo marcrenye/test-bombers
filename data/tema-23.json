@@ -4869,6 +4869,74 @@
    "p": "34",
    "niv": "D",
    "img": "img/q/t23-03.jpg"
+  },
+  {
+   "id": "t23-g212",
+   "tema": 23,
+   "of": null,
+   "q": "En aquesta columna seca hi ha una boca a la planta 9 i cap a la 7. Per què?",
+   "o": [
+    "Perquè a la 7 el recorregut fins a la columna supera els 60 m",
+    "Perquè per sota de la vuitena només n'hi ha a les plantes parelles",
+    "Perquè la 7 s'alimenta des de la vàlvula de seccionament de la 4",
+    "Perquè només n'hi ha una cada quatre plantes, a partir de la baixa"
+   ],
+   "a": 1,
+   "e": "Boques d'una columna seca ascendent:\n• Fins a la vuitena, a les plantes parelles; a partir de la vuitena, a totes. ✔\n• Per a la planta 7, la boca més propera per sota és la de la 6.\n• Cada quatre plantes hi ha una vàlvula de seccionament, no una boca.",
+   "p": "22-23",
+   "niv": "D",
+   "img": "img/q/t23-13.jpg"
+  },
+  {
+   "id": "t23-g213",
+   "tema": 23,
+   "of": null,
+   "q": "Són símbols de talls, riscos i accessos de les FOER. Quina associació és CORRECTA?",
+   "o": [
+    "2, element de tall elèctric; 5, element de tall de gas",
+    "1, risc elèctric; 3, element de tall elèctric",
+    "4, risc de gasos a pressió; 6, hidrant",
+    "2, element de tall de gas; 6, ascensor d'emergència"
+   ],
+   "a": 3,
+   "e": "Símbols de les FOER:\n• 2, tall de gas. 6, ascensor d'emergència. ✔\n• 1, tall elèctric. 3, risc elèctric.\n• 4, risc per alta càrrega de foc. 5, risc de gasos a pressió.",
+   "p": "33-34",
+   "niv": "N",
+   "img": "img/q/t23-14.jpg"
+  },
+  {
+   "id": "t23-g214",
+   "tema": 23,
+   "of": null,
+   "q": "Abans d'entrar en un local has de tallar el corrent. Quin símbol has de buscar al plànol de la FOER?",
+   "o": [
+    "El 2",
+    "El 5",
+    "L'1",
+    "El 3"
+   ],
+   "a": 2,
+   "e": "No s'han de confondre dos símbols amb un llamp:\n• 1, blau: element de tall elèctric. ✔\n• 3, triangle groc: avisa d'un risc elèctric, però no és on es talla.\n• 2, tall de gas. 5, risc de gasos a pressió.",
+   "p": "33-34",
+   "niv": "D",
+   "img": "img/q/t23-14.jpg"
+  },
+  {
+   "id": "t23-g215",
+   "tema": 23,
+   "of": null,
+   "q": "Vols connectar una mànega a la columna seca i, des del mateix lloc, tancar l'aigua cap a les plantes de sobre. Quin símbol has de buscar a la FOER?",
+   "o": [
+    "El 3",
+    "L'1",
+    "El 4",
+    "El 2"
+   ],
+   "a": 0,
+   "e": "Símbols de la columna seca:\n• 3: amb ràcord de connexió i vàlvula de secció. ✔\n• 2: amb ràcord, però sense vàlvula. 1: sense ràcord.\n• 4: comandament dels ruixadors.",
+   "p": "22, 33-34",
+   "niv": "D",
+   "img": "img/q/t23-12.jpg"
   }
  ]
 }

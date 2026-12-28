@@ -5401,6 +5401,159 @@
    "p": "31-33",
    "niv": "D",
    "img": "img/q/t09-04.jpg"
+  },
+  {
+   "id": "t09-g211",
+   "tema": 9,
+   "of": null,
+   "q": "Un terrat pla té la forma i les mides del dibuix i s'hi han acumulat 10 cm d'aigua. Quants litres hi ha?",
+   "o": [
+    "7.200 litres",
+    "1.500 litres",
+    "1.800 litres",
+    "3.000 litres"
+   ],
+   "a": 1,
+   "e": "Càlcul per passos:\n• Superfície del trapezi: (4 + 6) / 2 · 3 = 15 m².\n• Volum: 15 · 0,10 = 1,5 m³, que són 1.500 litres. ✔\n• Si es fa 6 · 3, com si fos un rectangle, surten 1.800 litres.",
+   "p": "11-12",
+   "niv": "D",
+   "img": "img/q/t09-12.jpg"
+  },
+  {
+   "id": "t09-g212",
+   "tema": 9,
+   "of": null,
+   "q": "Quin volum té aquest dipòsit esfèric (π = 3,14)?",
+   "o": [
+    "113 m³",
+    "28 m³",
+    "339 m³",
+    "85 m³"
+   ],
+   "a": 0,
+   "e": "Volum d'una esfera:\n• V = 4/3 · π · R³ = 4/3 · 3,14 · 27 = 113 m³. ✔\n• Si es deixa de multiplicar per 4/3, surten 85 m³.\n• 28 m³ surt d'elevar el radi al quadrat en lloc d'al cub i no fer servir els 4/3.",
+   "p": "12",
+   "niv": "D",
+   "img": "img/q/t09-17.jpg"
+  },
+  {
+   "id": "t09-g213",
+   "tema": 9,
+   "of": null,
+   "q": "Sense fregament, quina de les components del pes s'ha de vèncer per pujar el cotxe i quant val?",
+   "o": [
+    "La 3, que val P · sin α",
+    "La 2, que val P · cos α",
+    "La 3, que val P · cos α",
+    "La 2, que val P · sin α"
+   ],
+   "a": 3,
+   "e": "El pes (1) es descompon en dues parts:\n• 2, paral·lela al pla: és la que fa baixar el cotxe i val P · sin α. ✔\n• 3, perpendicular al pla: val P · cos α i és la que intervé en el fregament.\n• 4, la força que fem per pujar-lo.",
+   "p": "31-33",
+   "niv": "D",
+   "img": "img/q/t09-19.jpg"
+  },
+  {
+   "id": "t09-g214",
+   "tema": 9,
+   "of": null,
+   "q": "La gràfica mostra la velocitat d'un vehicle. Quina distància recorre en total?",
+   "o": [
+    "400 m",
+    "700 m",
+    "550 m",
+    "500 m"
+   ],
+   "a": 2,
+   "e": "La distància és la suma dels tres trams:\n• 1: velocitat mitjana de 10 m/s durant 10 s, 100 m.\n• 2: 20 m/s durant 20 s, 400 m.\n• 3: velocitat mitjana de 10 m/s durant 5 s, 50 m. En total, 550 m. ✔",
+   "p": "14-16",
+   "niv": "D",
+   "img": "img/q/t09-18.jpg"
+  },
+  {
+   "id": "t09-g215",
+   "tema": 9,
+   "of": null,
+   "q": "Quina acceleració té el vehicle al tram 3?",
+   "o": [
+    "0 m/s²",
+    "−4 m/s²",
+    "−0,6 m/s²",
+    "−2 m/s²"
+   ],
+   "a": 1,
+   "e": "Acceleració = canvi de velocitat / temps:\n• Tram 3: de 20 a 0 m/s en 5 s, −20 / 5 = −4 m/s². Frena. ✔\n• Tram 1: de 0 a 20 m/s en 10 s, 2 m/s². Tram 2: velocitat constant, 0.",
+   "p": "14-16",
+   "niv": "N",
+   "img": "img/q/t09-18.jpg"
+  },
+  {
+   "id": "t09-g216",
+   "tema": 9,
+   "of": null,
+   "q": "La vagoneta surt aturada del punt A i baixa sense fregament. Quina velocitat porta al punt B (g = 10 m/s²)?",
+   "o": [
+    "22 m/s",
+    "400 m/s",
+    "10 m/s",
+    "20 m/s"
+   ],
+   "a": 3,
+   "e": "L'energia potencial que perd es transforma en cinètica:\n• Baixa de 25 a 5 m: el desnivell és de 20 m.\n• v = √(2 · g · h) = √(2 · 10 · 20) = √400 = 20 m/s. ✔\n• Si es fan servir els 25 m sencers surten uns 22 m/s.",
+   "p": "23-26",
+   "niv": "D",
+   "img": "img/q/t09-15.jpg"
+  },
+  {
+   "id": "t09-g217",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força aguanta cada suport, sense comptar el pes de la biga?",
+   "o": [
+    "1, 600 N; 2, 200 N",
+    "1, 200 N; 2, 600 N",
+    "1, 400 N; 2, 400 N",
+    "1, 800 N; 2, 0 N"
+   ],
+   "a": 0,
+   "e": "Equilibri de forces i de moments:\n• Moments respecte del suport 1: 800 · 1 = R₂ · 4, i per tant R₂ = 200 N.\n• Les dues reaccions han de sumar 800 N: R₁ = 800 − 200 = 600 N. ✔\n• Carrega més el suport que té el pes més a prop.",
+   "p": "21-22",
+   "niv": "M",
+   "img": "img/q/t09-14.jpg"
+  },
+  {
+   "id": "t09-g218",
+   "tema": 9,
+   "of": null,
+   "q": "S'ha de pujar la mateixa càrrega per cada rampa, sense fregament. Què canvia si es fa servir la rampa 2 en lloc de l'1?",
+   "o": [
+    "Cal la meitat de força i la meitat de treball",
+    "Cal la mateixa força i el doble de treball",
+    "Cal la meitat de força i el treball és el mateix",
+    "Cal el doble de força i el treball és el mateix"
+   ],
+   "a": 2,
+   "e": "Força = pes · h / L:\n• 1: 2.000 · 1 / 4 = 500 N. 2: 2.000 · 1 / 8 = 250 N, la meitat.\n• Treball: 500 · 4 = 250 · 8 = 2.000 J, el mateix en totes dues. ✔",
+   "p": "24-25, 31-32",
+   "niv": "D",
+   "img": "img/q/t09-16.jpg"
+  },
+  {
+   "id": "t09-g219",
+   "tema": 9,
+   "of": null,
+   "q": "El punt blau és el centre de masses de cada vehicle, aturat en un pendent lateral. Quin bolcarà?",
+   "o": [
+    "Tots dos, perquè el pendent és el mateix en els dos casos",
+    "El 2, perquè la vertical del centre de masses cau fora de la base",
+    "L'1, perquè té el centre de masses més a prop de la roda de baix",
+    "Cap dels dos, perquè el centre de masses queda dins del vehicle"
+   ],
+   "a": 1,
+   "e": "Estabilitat:\n• Un vehicle no bolca mentre la vertical del centre de masses cau dins de la base de recolzament.\n• 2: el centre de masses és alt i la vertical surt fora de les rodes. ✔\n• 1: és baix i la vertical cau entre les rodes.",
+   "p": "21-22",
+   "niv": "N",
+   "img": "img/q/t09-13.jpg"
   }
  ]
 }

@@ -3030,6 +3030,40 @@
    "p": "23",
    "niv": "D",
    "img": "img/q/t30-03.jpg"
+  },
+  {
+   "id": "t30-g161",
+   "tema": 30,
+   "of": null,
+   "q": "Les ratlles curtes són tocs curts i les llargues, tocs llargs de xiulet. Quina associació és CORRECTA en una estructura col·lapsada?",
+   "o": [
+    "3, aturar les operacions i fer silenci; 4, continuar les operacions",
+    "2, continuar les operacions; 4, evacuar la zona",
+    "1, evacuar la zona; 2, aturar les operacions i fer silenci",
+    "1, SOS; 3, evacuar la zona"
+   ],
+   "a": 2,
+   "e": "Senyals acústics:\n• 1, tres tocs curts: evacuar. 2, un toc llarg: aturar-ho tot i fer silenci. ✔\n• 3, un toc llarg i un de curt: continuar les operacions.\n• 4, tocs curts repetits: SOS.",
+   "p": "23",
+   "niv": "N",
+   "img": "img/q/t30-10.jpg"
+  },
+  {
+   "id": "t30-g162",
+   "tema": 30,
+   "of": null,
+   "q": "Què ha passat entre el dibuix 1 i el 2?",
+   "o": [
+    "S'ha produït un segon ensorrament en una estructura ja caiguda",
+    "S'ha superat el límit resistent i elàstic de l'estructura",
+    "L'estructura s'ha deformat, però encara aguanta la càrrega",
+    "L'estructura ha recuperat la forma després de la càrrega"
+   ],
+   "a": 1,
+   "e": "De la deformació al col·lapse:\n• 1: la càrrega deforma l'estructura, que encara resisteix.\n• 2: amb més càrrega, els elements superen el límit resistent i elàstic i l'estructura cau. ✔\n• Un segon ensorrament després del primer seria un col·lapse secundari.",
+   "p": "7",
+   "niv": "D",
+   "img": "img/q/t30-09.jpg"
   }
  ]
 }

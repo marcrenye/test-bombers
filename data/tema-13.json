@@ -6010,6 +6010,278 @@
    "p": "48",
    "niv": "D",
    "img": "img/q/t13-09.jpg"
+  },
+  {
+   "id": "t13-g273",
+   "tema": 13,
+   "of": null,
+   "q": "Les barres mostren la pressió a cada punt quan l'aigua surt del dipòsit. Què representa la part blava?",
+   "o": [
+    "La pressió dinàmica, deguda a la velocitat de l'aigua",
+    "La pressió potencial, deguda a l'alçada",
+    "La pressió estàtica, que mesura el manòmetre",
+    "La pressió que es perd pel fregament"
+   ],
+   "a": 0,
+   "e": "Quan l'aigua es mou:\n• Part de la pressió estàtica es transforma en dinàmica: és la part blava dels punts 2, 3 i 4. ✔\n• La part vermella és l'estàtica, la que marquen els manòmetres; per això baixen.\n• Al punt 1, dins del dipòsit, l'aigua gairebé no es mou.",
+   "p": "15-16",
+   "niv": "N",
+   "img": "img/q/t13-39.jpg"
+  },
+  {
+   "id": "t13-g274",
+   "tema": 13,
+   "of": null,
+   "q": "Les barres mostren el repartiment de la pressió en cada punt de la canonada. Quina associació és CORRECTA?",
+   "o": [
+    "1, dinàmica; 2, estàtica",
+    "1, potencial; 3, estàtica",
+    "2, potencial; 3, dinàmica",
+    "1, estàtica; 3, potencial"
+   ],
+   "a": 3,
+   "e": "Cal relacionar les barres amb la canonada:\n• 3, la marró, creix quan la canonada puja: és la potencial. 1, la vermella, és l'estàtica. ✔\n• 2, la blava, creix quan el tub s'estreny i l'aigua va més de pressa: és la dinàmica.\n• La suma de totes tres no canvia, perquè no es tenen en compte les pèrdues.",
+   "p": "17-18",
+   "niv": "D",
+   "img": "img/q/t13-30.jpg"
+  },
+  {
+   "id": "t13-g275",
+   "tema": 13,
+   "of": null,
+   "q": "Els punts 3 i 4 són gairebé a la mateixa alçada. Per què el manòmetre del 4 marca menys que el del 3?",
+   "o": [
+    "Perquè el tub s'eixampla i l'aigua hi va més a poc a poc",
+    "Perquè el tub s'estreny i l'aigua hi va més de pressa",
+    "Perquè l'aigua ha pujat i ha guanyat pressió potencial",
+    "Perquè entre el 3 i el 4 hi ha una pèrdua de càrrega"
+   ],
+   "a": 1,
+   "e": "Cal comparar les dues barres:\n• La part marró és igual, perquè són a la mateixa alçada.\n• La blava creix, perquè la secció es redueix i la velocitat augmenta; la vermella, que és la que marca el manòmetre, baixa. ✔\n• En aquest gràfic no es compten pèrdues: la pressió total és la mateixa als dos punts.",
+   "p": "16-18",
+   "niv": "M",
+   "img": "img/q/t13-30.jpg"
+  },
+  {
+   "id": "t13-g276",
+   "tema": 13,
+   "of": null,
+   "q": "Entre els punts 3 i 4, la càrrega total cau de cop. Quina pèrdua marca l'interrogant?",
+   "o": [
+    "Una pèrdua singular, pel canvi d'alçada",
+    "Una pèrdua lineal, per la llargada del tub",
+    "Una pèrdua singular, pel canvi de secció",
+    "Una pèrdua lineal, per la rugositat del tub"
+   ],
+   "a": 2,
+   "e": "Tipus de pèrdues de càrrega:\n• Singular: en un punt concret, com un colze, una vàlvula o una reducció. Aquí, l'estrenyiment entre el 3 i el 4. ✔\n• Lineal: es reparteix al llarg del tub, com el pendent suau de la línia als altres trams.\n• Els canvis d'alçada no fan perdre càrrega: l'energia es transforma i es pot recuperar.",
+   "p": "20-21",
+   "niv": "D",
+   "img": "img/q/t13-25.jpg"
+  },
+  {
+   "id": "t13-g277",
+   "tema": 13,
+   "of": null,
+   "q": "Què s'aconsegueix fent passar l'aigua per una bomba centrífuga muntada d'aquesta manera?",
+   "o": [
+    "Més pressió",
+    "Que l'aigua surti més freda",
+    "Que la bomba s'encebi sola",
+    "Més cabal amb la mateixa pressió"
+   ],
+   "a": 0,
+   "e": "Bomba de dues etapes:\n• L'aigua que surt del primer rodet entra al segon, que la torna a impulsar i en fa pujar la pressió. ✔\n• Es pot repetir tantes vegades com calgui: són les bombes multietapa.",
+   "p": "29",
+   "niv": "N",
+   "img": "img/q/t13-28.jpg"
+  },
+  {
+   "id": "t13-g278",
+   "tema": 13,
+   "of": null,
+   "q": "Segons les corbes d'aquesta bomba (l'alçada d'aspiració, a baix), què passa amb el cabal màxim si l'alçada d'aspiració puja d'1,5 a 7,5 m?",
+   "o": [
+    "Baixa d'uns 3.000 a uns 2.500 l/min",
+    "Baixa d'uns 3.000 a uns 1.200 l/min",
+    "No canvia, només baixa la pressió",
+    "Puja d'uns 1.200 a uns 3.000 l/min"
+   ],
+   "a": 1,
+   "e": "Cal seguir les corbes blaves fins a baix:\n• 1,5 m (1.5M): arriba a una mica més de 3.000 l/min. 7,5 m (7.5M): cau cap als 1.200 l/min. ✔\n• Com més alçada d'aspiració, menys energia queda per moure l'aigua i menys cabal.",
+   "p": "35-36",
+   "niv": "D",
+   "img": "img/q/t13-27.jpg"
+  },
+  {
+   "id": "t13-g279",
+   "tema": 13,
+   "of": null,
+   "q": "Quina d'aquestes peces és un peu d'hidrant?",
+   "o": [
+    "La 2",
+    "La 3",
+    "La 4",
+    "L'1"
+   ],
+   "a": 2,
+   "e": "Accessoris per a mànegues:\n• 4, peu d'hidrant. ✔\n• 1, bifurcació. 2, derivació en T.",
+   "p": "41",
+   "niv": "N",
+   "img": "img/q/t13-34.jpg"
+  },
+  {
+   "id": "t13-g280",
+   "tema": 13,
+   "of": null,
+   "q": "Quina associació entre foto i tipus de raig és CORRECTA?",
+   "o": [
+    "1, cortina de protecció; 3, con d'atac",
+    "2, cortina de protecció; 3, raig tens",
+    "1, con d'atac; 2, raig tens",
+    "1, raig tens; 3, cortina de protecció"
+   ],
+   "a": 3,
+   "e": "Tipus de raig:\n• 1, raig tens: màxima distància i força d'impacte. 3, cortina de protecció: con molt obert, protegeix de la radiació. ✔\n• 2, con d'atac: fins a uns 50º d'obertura.",
+   "p": "43-44",
+   "niv": "N",
+   "img": "img/q/t13-35.jpg"
+  },
+  {
+   "id": "t13-g281",
+   "tema": 13,
+   "of": null,
+   "q": "El raig surt en con. Per què les forces de les fletxes blau fosc no les ha d'aguantar el bomber?",
+   "o": [
+    "Perquè són iguals i contràries i es contraresten",
+    "Perquè amb el con obert surt menys cabal",
+    "Perquè les absorbeix l'empunyadura de la llança",
+    "Perquè van en el mateix sentit que el raig"
+   ],
+   "a": 0,
+   "e": "Reacció del raig amb un con obert:\n• Les components transversals d'una banda i de l'altra es contraresten. ✔\n• El bomber només aguanta la component longitudinal, les fletxes vermelles.\n• Per això, amb la mateixa pressió i el mateix cabal, la reacció és menor que amb raig tens.",
+   "p": "44",
+   "niv": "D",
+   "img": "img/q/t13-29.jpg"
+  },
+  {
+   "id": "t13-g282",
+   "tema": 13,
+   "of": null,
+   "q": "En aquest manòmetre desmuntat, quina peça s'estira quan augmenta la pressió?",
+   "o": [
+    "La 3",
+    "L'1",
+    "La 4",
+    "La 2"
+   ],
+   "a": 3,
+   "e": "Manòmetre de tipus Bourdon:\n• 2, tub metàl·lic corbat: s'estira amb la pressió i mou l'agulla. ✔\n• 1, la carcassa. 3, l'esfera graduada, amb l'agulla. 4, el vidre i els anells de tancament.",
+   "p": "9",
+   "niv": "N",
+   "img": "img/q/t13-31.jpg"
+  },
+  {
+   "id": "t13-g283",
+   "tema": 13,
+   "of": null,
+   "q": "Quina pressió arriba a la llança?",
+   "o": [
+    "10,5 bar",
+    "7,5 bar",
+    "13,5 bar",
+    "9 bar"
+   ],
+   "a": 1,
+   "e": "Cal restar les pèrdues i el desnivell:\n• Mànegues: 3 · 0,5 = 1,5 bar.\n• Desnivell: 30 m cap amunt són 3 bar.\n• 12 − 1,5 − 3 = 7,5 bar. ✔",
+   "p": "18, 24",
+   "niv": "D",
+   "img": "img/q/t13-26.jpg"
+  },
+  {
+   "id": "t13-g284",
+   "tema": 13,
+   "of": null,
+   "q": "Els tres recipients tenen aigua fins a la mateixa alçada. En quin punt vermell hi ha més pressió?",
+   "o": [
+    "En el 2, perquè té més aigua a sobre",
+    "En l'1",
+    "És la mateixa en els tres",
+    "En el 3, perquè la base és més ampla"
+   ],
+   "a": 2,
+   "e": "Pressió hidrostàtica:\n• Només depèn de l'alçada de la columna i de la densitat del líquid: P = ρ · g · h. ✔\n• No hi influeixen ni la forma del recipient ni la quantitat d'aigua.",
+   "p": "10-11",
+   "niv": "N",
+   "img": "img/q/t13-33.jpg"
+  },
+  {
+   "id": "t13-g285",
+   "tema": 13,
+   "of": null,
+   "q": "Quin cabal passa per aquesta canonada i a quina velocitat va l'aigua a l'estrenyiment?",
+   "o": [
+    "120 l/min i 8 m/s",
+    "1.920 l/min i 2 m/s",
+    "480 l/min i 0,5 m/s",
+    "480 l/min i 8 m/s"
+   ],
+   "a": 3,
+   "e": "Q = S · v i el cabal és el mateix a tot arreu:\n• 40 cm² = 0,004 m². 0,004 · 2 = 0,008 m³/s, que són 8 l/s o 480 l/min.\n• La secció és 4 vegades més petita i la velocitat, 4 vegades més gran: 8 m/s. ✔",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t13-37.jpg"
+  },
+  {
+   "id": "t13-g286",
+   "tema": 13,
+   "of": null,
+   "q": "La columna és plena d'aigua en repòs. Un dels quatre manòmetres està espatllat. Quin?",
+   "o": [
+    "El 3",
+    "L'1",
+    "El 4",
+    "El 2"
+   ],
+   "a": 0,
+   "e": "Cada 10 m de pujada es perd 1 bar:\n• A 0 m, 6 bar. A 10 m, 5 bar. A 40 m, 2 bar: aquests tres quadren.\n• A 25 m hi hauria d'haver 6 − 2,5 = 3,5 bar, i el 3 en marca 4,5. ✔",
+   "p": "8, 10-11",
+   "niv": "D",
+   "img": "img/q/t13-32.jpg"
+  },
+  {
+   "id": "t13-g287",
+   "tema": 13,
+   "of": null,
+   "q": "En el cas 2, el mateix cabal es reparteix entre dues línies iguals. Quina pressió es perd?",
+   "o": [
+    "1 bar",
+    "0,5 bar",
+    "4 bar",
+    "2 bar"
+   ],
+   "a": 1,
+   "e": "Cal pensar en una sola línia:\n• Cada línia porta la meitat del cabal, 250 l/min.\n• Les pèrdues van amb el quadrat del cabal: la meitat de cabal, 4 vegades menys pèrdua. 2 / 4 = 0,5 bar. ✔\n• Les pèrdues de les dues línies no se sumen, perquè estan en paral·lel.",
+   "p": "14, 21, 24",
+   "niv": "M",
+   "img": "img/q/t13-38.jpg"
+  },
+  {
+   "id": "t13-g288",
+   "tema": 13,
+   "of": null,
+   "q": "La bomba aspira a 4 m per sobre de l'aigua. Quina pressió relativa marca, aproximadament, l'aparell?",
+   "o": [
+    "+0,5 bar",
+    "−0,4 bar",
+    "−0,5 bar",
+    "−5 bar"
+   ],
+   "a": 2,
+   "e": "La depressió ha de vèncer l'alçada i les pèrdues:\n• 4 m d'alçada + 1 m de pèrdues = 5 m de columna d'aigua, que són 0,5 bar.\n• És per sota de la pressió atmosfèrica: −0,5 bar. ✔\n• −0,4 bar surt si s'obliden les pèrdues.",
+   "p": "26-27",
+   "niv": "D",
+   "img": "img/q/t13-36.jpg"
   }
  ]
 }

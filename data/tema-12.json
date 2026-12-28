@@ -5073,6 +5073,227 @@
    "p": "47",
    "niv": "D",
    "img": "img/q/t12-13.jpg"
+  },
+  {
+   "id": "t12-g245",
+   "tema": 12,
+   "of": null,
+   "q": "Quina associació entre torre i tensió de la línia és CORRECTA?",
+   "o": [
+    "2, 400 kV; 3, 45 kV",
+    "1, 400 kV; 4, 45 kV",
+    "1, 45 kV; 4, 400 kV",
+    "3, 400 kV; 1, 220 kV"
+   ],
+   "a": 2,
+   "e": "Com més tensió, més alçada:\n• 1, la més baixa, 45 kV; 4, la més alta i amb els cables més separats, 400 kV. ✔\n• 2, 132 kV. 3, 220 kV.",
+   "p": "13-14",
+   "niv": "N",
+   "img": "img/q/t12-23.jpg"
+  },
+  {
+   "id": "t12-g246",
+   "tema": 12,
+   "of": null,
+   "q": "Quina associació entre número i element de la xarxa elèctrica és CORRECTA?",
+   "o": [
+    "1, subestació elevadora; 2, caixa general de protecció",
+    "2, armari de distribució urbana; 3, caixa general de protecció",
+    "1, caixa general de protecció; 3, comptador intel·ligent",
+    "2, centre de transformació; 3, armari de distribució urbana"
+   ],
+   "a": 1,
+   "e": "De la mitjana a la baixa tensió:\n• 1, centre de transformació (CT): abaixa la tensió a 400 V.\n• 2, armari de distribució urbana (ADU): reparteix els circuits, amb fusibles. 3, caixa general de protecció (CGP): final de l'escomesa. ✔",
+   "p": "15-17",
+   "niv": "N",
+   "img": "img/q/t12-16.jpg"
+  },
+  {
+   "id": "t12-g247",
+   "tema": 12,
+   "of": null,
+   "q": "En quin element es connecta el neutre a terra i què s'aconsegueix amb això?",
+   "o": [
+    "Al 2; que els fusibles no es fonguin amb una sobrecàrrega",
+    "Al 3; que els aparells de detecció de fuites funcionin",
+    "A l'1; que no hi pugui haver mai cap contacte elèctric",
+    "A l'1; que els aparells de detecció de fuites funcionin"
+   ],
+   "a": 3,
+   "e": "Al centre de transformació (1):\n• El neutre es connecta a terra per tenir una referència de tensions i perquè els diferencials detectin les fuites. ✔\n• Té una conseqüència: el terra passa a ser un camí de retorn si algú toca un element en tensió.",
+   "p": "15, 23-24",
+   "niv": "D",
+   "img": "img/q/t12-16.jpg"
+  },
+  {
+   "id": "t12-g248",
+   "tema": 12,
+   "of": null,
+   "q": "El dibuix 1 és un magnetotèrmic tancat. Quin dels altres dos mostra un tret per curtcircuit, i per què?",
+   "o": [
+    "El 3, perquè actua l'electroimant",
+    "El 2, perquè actua la làmina bimetàl·lica",
+    "El 2, perquè actua l'electroimant",
+    "El 3, perquè actua la làmina bimetàl·lica"
+   ],
+   "a": 0,
+   "e": "Un magnetotèrmic té dos mecanismes:\n• 3, curtcircuit: l'electroimant obre el circuit gairebé a l'instant. ✔\n• 2, sobrecàrrega: la làmina bimetàl·lica s'escalfa i obre el circuit al cap d'un temps.",
+   "p": "21-22",
+   "niv": "D",
+   "img": "img/q/t12-24.jpg"
+  },
+  {
+   "id": "t12-g249",
+   "tema": 12,
+   "of": null,
+   "q": "Has de mesurar la tensió de les bateries de 24 V d'un camió. Quin aparell et dona el valor precís i quina posició has de triar?",
+   "o": [
+    "El 2, que no en té cap",
+    "El 4, a 200 V DC",
+    "El 4, a 500 V AC",
+    "El 4, a 20 V DC"
+   ],
+   "a": 1,
+   "e": "4, voltímetre o tester:\n• Les bateries donen corrent continu (DC) i l'escala de 20 V es queda curta: 200 V DC. ✔\n• L'escala AC és per al corrent altern de la xarxa.\n• 1, detector sense contacte. 2, buscapols. 3, discriminador de tensió.",
+   "p": "27-28",
+   "niv": "D",
+   "img": "img/q/t12-18.jpg"
+  },
+  {
+   "id": "t12-g250",
+   "tema": 12,
+   "of": null,
+   "q": "Quin d'aquests aparells es fa servir tancant el circuit a través del cos i només serveix per a 230 V entre fase i terra?",
+   "o": [
+    "L'1",
+    "El 4",
+    "El 2",
+    "El 3"
+   ],
+   "a": 2,
+   "e": "2, tornavís buscapols:\n• Una resistència molt gran limita el corrent que passa pel cos a dècimes de mA. ✔\n• 1, detector sense contacte. 3, discriminador: cal tocar dos punts amb les puntes.\n• 4, voltímetre o tester.",
+   "p": "27",
+   "niv": "N",
+   "img": "img/q/t12-18.jpg"
+  },
+  {
+   "id": "t12-g251",
+   "tema": 12,
+   "of": null,
+   "q": "En aquesta escomesa d'aigua, quins números són el collet de presa en càrrega i la clau de tall?",
+   "o": [
+    "2, collet de presa; 6, clau de tall",
+    "1, collet de presa; 5, clau de tall",
+    "3, collet de presa; 7, clau de tall",
+    "6, collet de presa; 2, clau de tall"
+   ],
+   "a": 0,
+   "e": "Parts de l'escomesa:\n• 2, collet de presa: connecta amb la canonada de distribució. 6, clau de tall, dins de l'arqueta. ✔\n• 1, llit de sorra. 3, tub d'escomesa. 4, arqueta. 5, tapa. 7, solera de formigó.",
+   "p": "33",
+   "niv": "N",
+   "img": "img/q/t12-17.jpg"
+  },
+  {
+   "id": "t12-g252",
+   "tema": 12,
+   "of": null,
+   "q": "Quina d'aquestes dues vàlvules pot provocar més fàcilment un cop d'ariet si es tanca de pressa?",
+   "o": [
+    "La 2, que és de comporta",
+    "L'1, que és de comporta",
+    "L'1, que és d'esfera",
+    "La 2, que és d'esfera"
+   ],
+   "a": 3,
+   "e": "Vàlvules de tall:\n• 2, d'esfera o de bola: es tanca de cop amb la palanca, i per això s'ha de fer a poc a poc. ✔\n• 1, de comporta: es tanca fent girar el volant, i això ja obliga a anar a poc a poc.",
+   "p": "34 (i tema 13, 28)",
+   "niv": "D",
+   "img": "img/q/t12-22.jpg"
+  },
+  {
+   "id": "t12-g253",
+   "tema": 12,
+   "of": null,
+   "q": "Quina associació entre número i element d'aquest muntant d'aigua és CORRECTA?",
+   "o": [
+    "3, vàlvula de retenció; 8, clau de tall",
+    "1, vàlvula de retenció; 7, purgador",
+    "2, aixeta de comprovació; 3, purgador",
+    "1, purgador; 7, vàlvula de retenció"
+   ],
+   "a": 1,
+   "e": "Muntant o ascendent:\n• A la base: 1, vàlvula de retenció; 2, clau de tall; 3, aixeta de comprovació.\n• A dalt: 7, purgador. ✔\n• 8, aixeta de pas.",
+   "p": "35",
+   "niv": "N",
+   "img": "img/q/t12-21.jpg"
+  },
+  {
+   "id": "t12-g254",
+   "tema": 12,
+   "of": null,
+   "q": "Quina pressió correspon a l'interrogant?",
+   "o": [
+    "Més de 0,05 i fins a 0,4 bar",
+    "Més de 4 i fins a 16 bar",
+    "Més de 16 i fins a 45 bar",
+    "Més de 0,4 i fins a 4 bar"
+   ],
+   "a": 3,
+   "e": "Xarxa de gas, de més a menys pressió:\n• L'interrogant és la mitjana pressió B, entre l'alta pressió A i la mitjana pressió A: més de 0,4 i fins a 4 bar. ✔\n• La baixa pressió, fins a 0,05 bar, és la de la instal·lació receptora.",
+   "p": "42",
+   "niv": "D",
+   "img": "img/q/t12-20.jpg"
+  },
+  {
+   "id": "t12-g255",
+   "tema": 12,
+   "of": null,
+   "q": "Quina associació entre número i element de la xarxa de gas és CORRECTA?",
+   "o": [
+    "1, estació de regulació i mesura; 3, regulador de pressió",
+    "1, regulador de pressió; 3, estació de regulació i mesura",
+    "2, instal·lació receptora; 4, xarxa de distribució",
+    "1, xarxa de distribució; 2, regulador de pressió"
+   ],
+   "a": 0,
+   "e": "Camí del gas:\n• 1, estació de regulació i mesura (ERM). 3, regulador de pressió, just abans de la instal·lació receptora. ✔\n• 2, xarxa de distribució. 4, instal·lació receptora.",
+   "p": "42, 46",
+   "niv": "N",
+   "img": "img/q/t12-15.jpg"
+  },
+  {
+   "id": "t12-g256",
+   "tema": 12,
+   "of": null,
+   "q": "Hi ha una fuita al tub que va a la cuina i cal que l'escalfador continuï funcionant. Quina clau s'ha de tancar?",
+   "o": [
+    "La 3",
+    "L'1 i la 3",
+    "La 2",
+    "L'1"
+   ],
+   "a": 2,
+   "e": "Cal mirar què talla cada clau:\n• 2, només el ramal de la cuina. ✔\n• 1, la sortida de la bombona: deixaria sense gas tots dos aparells.\n• 3, només l'escalfador.",
+   "p": "41, 44",
+   "niv": "D",
+   "img": "img/q/t12-14.jpg"
+  },
+  {
+   "id": "t12-g257",
+   "tema": 12,
+   "of": null,
+   "q": "En aquesta instal·lació de gas, quina clau és l'1?",
+   "o": [
+    "La clau de connexió d'aparell",
+    "La clau d'escomesa",
+    "La clau de muntant col·lectiu",
+    "La clau d'usuari"
+   ],
+   "a": 1,
+   "e": "Claus de gas segons la ubicació:\n• 1, clau d'escomesa: talla el gas de tota la instal·lació receptora des de l'exterior. ✔\n• La de muntant és en zones comunes, la d'usuari és l'inici de la instal·lació individual i la d'aparell és al costat de cada aparell.",
+   "p": "44",
+   "niv": "N",
+   "img": "img/q/t12-19.jpg"
   }
  ]
 }
