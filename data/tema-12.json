@@ -4835,6 +4835,244 @@
    "e": "Condició perquè un diferencial funcioni:\n• El corrent de fuita ha de poder tornar al generador pel terra; per això el neutre dels transformadors s'hi connecta.\n• Sense aquesta connexió, no hi ha diferència entre el corrent que entra i el que surt. ✔",
    "p": "8-23",
    "niv": "M"
+  },
+  {
+   "id": "t12-g231",
+   "tema": 12,
+   "of": null,
+   "q": "A la foto d'una línia de tren, quin dels tres cables és el feeder i com es reconeix?",
+   "o": [
+    "El 2, perquè és el que toca el pantògraf del tren",
+    "L'1, perquè porta aïlladors allà on se subjecta al pal",
+    "El 2, perquè porta aïlladors allà on se subjecta al pal",
+    "El 3, perquè és el que toca el pantògraf del tren"
+   ],
+   "a": 1,
+   "e": "Els tres cables de la foto:\n• 1, feeder: cable auxiliar de potència, paral·lel a la catenària. Es reconeix pels aïlladors de la subjecció. ✔\n• 2, conductor de terra: sense aïlladors.\n• 3, catenària: és la que toca el pantògraf.",
+   "p": "9",
+   "niv": "D",
+   "img": "img/q/t12-08.jpg"
+  },
+  {
+   "id": "t12-g232",
+   "tema": 12,
+   "of": null,
+   "q": "Quina de les dues torres és d'una línia de transport i què ho indica?",
+   "o": [
+    "La 2: té sis cables conductors, de dos circuits",
+    "L'1: té els cables aïllats i no li calen aïlladors",
+    "La 2: té aïlladors llargs i un cable de protecció a dalt",
+    "L'1: té aïlladors llargs i un cable de protecció a dalt"
+   ],
+   "a": 3,
+   "e": "Pistes per distingir l'alta tensió de la mitja:\n• Més tensió: aïlladors més llargs, cables més separats i torre més alta. A dalt, un o dos cables de protecció. ✔\n• La 2 és de mitja tensió: tres conductors i aïlladors curts.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t12-09.jpg"
+  },
+  {
+   "id": "t12-g233",
+   "tema": 12,
+   "of": null,
+   "q": "Quants cables amb tensió porta la torre 1?",
+   "o": [
+    "6, de dos circuits trifàsics",
+    "7, de dos circuits i el neutre",
+    "3, d'un sol circuit trifàsic",
+    "1, el de la part més alta"
+   ],
+   "a": 0,
+   "e": "Transport en corrent trifàsic sense neutre:\n• Cada circuit té 3 conductors. A la foto n'hi ha 6, un per aïllador: són dos circuits. ✔\n• El cable de dalt de tot està connectat a terra i protegeix dels llamps.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t12-09.jpg"
+  },
+  {
+   "id": "t12-g234",
+   "tema": 12,
+   "of": null,
+   "q": "La xarxa és de 400 V entre fases. Quina tensió rep, aproximadament, la persona del dibuix?",
+   "o": [
+    "400 V, entre dues fases",
+    "0 V, perquè no toca el neutre",
+    "230 V, entre la fase i el terra",
+    "400 V, entre la fase i el terra"
+   ],
+   "a": 2,
+   "e": "Cal mirar entre quins dos punts queda la persona:\n• Pas 1: amb la mà toca L3 i amb els peus, el terra. No toca cap altra fase.\n• Pas 2: el neutre del transformador està connectat a terra i el circuit es tanca: 400 / √3 = 230 V. ✔\n• Els 400 V serien entre dues fases.",
+   "p": "15-16",
+   "niv": "D",
+   "img": "img/q/t12-04.jpg"
+  },
+  {
+   "id": "t12-g235",
+   "tema": 12,
+   "of": null,
+   "q": "Quina associació entre número i tram de la instal·lació és CORRECTA?",
+   "o": [
+    "1, derivació individual; 2, línia general d'alimentació",
+    "1, escomesa; 3, línia general d'alimentació",
+    "2, escomesa; 3, derivació individual",
+    "1, línia general d'alimentació; 2, derivació individual"
+   ],
+   "a": 3,
+   "e": "Camí de l'electricitat, de baix a dalt:\n• 3, escomesa: de la xarxa a la CGP.\n• 1, línia general d'alimentació: de la CGP als comptadors.\n• 2, derivació individual: del comptador al quadre de cada usuari. ✔",
+   "p": "17-18",
+   "niv": "D",
+   "img": "img/q/t12-12.jpg"
+  },
+  {
+   "id": "t12-g236",
+   "tema": 12,
+   "of": null,
+   "q": "Quin tipus de fusible són els de la imatge 3 i quin avantatge tenen?",
+   "o": [
+    "Cilíndrics: es canvien sense portafusibles",
+    "De ganiveta amb BUC: la tapa serveix per extreure'ls",
+    "De pala: es poden extreure amb càrrega",
+    "De ganiveta amb BUC: es poden tornar a fer servir"
+   ],
+   "a": 1,
+   "e": "Fusibles de ganiveta tipus BUC:\n• La tapa del portafusibles fa d'extractor i la manipulació és més segura. ✔\n• Cap fusible es pot reutilitzar un cop fos.\n• No s'han de manipular mai amb càrrega, perquè es pot generar un arc elèctric.",
+   "p": "21",
+   "niv": "D",
+   "img": "img/q/t12-02.jpg"
+  },
+  {
+   "id": "t12-g237",
+   "tema": 12,
+   "of": null,
+   "q": "Hi ha una fuita a terra de 40 mA al circuit C9 i els diferencials són de 30 mA. Quins circuits es queden sense corrent?",
+   "o": [
+    "C1, C2, C3, C4 i C6",
+    "Només C9",
+    "C7, C9 i C12",
+    "Tots"
+   ],
+   "a": 2,
+   "e": "Cal veure quina protecció actua i què en penja:\n• Pas 1: una fuita a terra la detecta el diferencial, no el PIA del C9.\n• Pas 2: el C9 penja del diferencial 2: en saltar, talla C7, C9 i C12. ✔\n• L'IGA protegeix de sobrecàrregues i curtcircuits, no de fuites.",
+   "p": "23-26",
+   "niv": "M",
+   "img": "img/q/t12-06.jpg"
+  },
+  {
+   "id": "t12-g238",
+   "tema": 12,
+   "of": null,
+   "q": "Acostes aquest aparell a un cable i ni s'il·lumina ni pita. Què en pots concloure?",
+   "o": [
+    "Que ho has de comprovar amb un voltímetre",
+    "Que l'has de posar en contacte amb el conductor nu",
+    "Que el cable és de corrent continu",
+    "Que no hi ha tensió i pots tocar el cable"
+   ],
+   "a": 0,
+   "e": "Detector sense contacte:\n• Si pita, és raonablement segur que hi ha tensió.\n• Si no pita, no se'n pot estar segur al 100 %: cal una segona comprovació. ✔\n• Funciona només per proximitat, sense tocar el conductor.",
+   "p": "26-27",
+   "niv": "D",
+   "img": "img/q/t12-05.jpg"
+  },
+  {
+   "id": "t12-g239",
+   "tema": 12,
+   "of": null,
+   "q": "Quan es fa servir aquesta eina, el circuit es tanca a través del cos. Per què no ens enrampem?",
+   "o": [
+    "Perquè només funciona amb menys de 24 V",
+    "Perquè porta una resistència molt gran en sèrie",
+    "Perquè el mànec de plàstic no deixa passar corrent",
+    "Perquè porta un diferencial de 30 mA a dins"
+   ],
+   "a": 1,
+   "e": "Tornavís buscapols:\n• Es toca amb el dit la part metàl·lica del mànec: el corrent passa pel cos.\n• La resistència el limita a dècimes de mA: encén el llumet, però no es nota. ✔\n• Només serveix per a les tensions usuals de la xarxa, 230 V entre fase i terra.",
+   "p": "27",
+   "niv": "D",
+   "img": "img/q/t12-11.jpg"
+  },
+  {
+   "id": "t12-g240",
+   "tema": 12,
+   "of": null,
+   "q": "Què mesura principalment aquest aparell i quin avantatge té?",
+   "o": [
+    "La intensitat, sense tallar el cable",
+    "La potència, sense abraçar el cable",
+    "La tensió, sense tocar el conductor",
+    "La resistència, amb el circuit en marxa"
+   ],
+   "a": 0,
+   "e": "Pinça amperimètrica:\n• Abraça el cable i mesura la intensitat que hi circula. ✔\n• Amb un multímetre caldria obrir el circuit i posar-lo en sèrie.",
+   "p": "28",
+   "niv": "N",
+   "img": "img/q/t12-10.jpg"
+  },
+  {
+   "id": "t12-g241",
+   "tema": 12,
+   "of": null,
+   "q": "Per quina part s'ha d'agafar aquesta perxa de salvament i per què?",
+   "o": [
+    "Per qualsevol, perquè tota la perxa és aïllant",
+    "Per la groga, perquè la negra és conductora",
+    "Per la groga, perquè la negra es connecta a terra",
+    "Per la negra, per mantenir la distància a l'element en tensió"
+   ],
+   "a": 3,
+   "e": "Perxa de salvament dielèctrica:\n• Tota la perxa és aïllant, però la protecció depèn de la llargada que queda entre les mans i la tensió.\n• Un anell de guarda marca el final del mànec, la part negra. ✔",
+   "p": "31",
+   "niv": "D",
+   "img": "img/q/t12-07.jpg"
+  },
+  {
+   "id": "t12-g242",
+   "tema": 12,
+   "of": null,
+   "q": "En aquest armari del comptador d'aigua, quins elements són el 2 i el 5?",
+   "o": [
+    "El filtre i la clau de sortida",
+    "L'aixeta de prova i el comptador",
+    "El filtre i la vàlvula de retenció",
+    "La vàlvula de retenció i el filtre"
+   ],
+   "a": 2,
+   "e": "Ordre dels elements, en el sentit de l'aigua:\n• 1, clau general; 2, filtre; 3, comptador; 4, aixeta de prova; 5, vàlvula de retenció; 6, clau de sortida. ✔\n• El filtre és la peça en forma de Y, i la vàlvula de retenció porta una fletxa.",
+   "p": "34",
+   "niv": "D",
+   "img": "img/q/t12-03.jpg"
+  },
+  {
+   "id": "t12-g243",
+   "tema": 12,
+   "of": null,
+   "q": "Aquest tub és ple d'aigua. Quina condició fa que continuï buidant el dipòsit?",
+   "o": [
+    "Que la corba de dalt queda per sota de la superfície de l'aigua",
+    "Que la pressió de l'aire és més baixa a la sortida",
+    "Que la sortida queda per sota de la superfície de l'aigua",
+    "Que l'aigua del dipòsit està més calenta que l'aire"
+   ],
+   "a": 2,
+   "e": "Funcionament d'un sifó:\n• Ha d'estar ple: el pes de l'aigua de la branca llarga arrossega la de l'altra.\n• Funciona mentre la sortida és més avall que la superfície lliure del dipòsit. ✔\n• La corba sí que pot quedar per sobre del nivell, com al dibuix.",
+   "p": "38",
+   "niv": "D",
+   "img": "img/q/t12-01.jpg"
+  },
+  {
+   "id": "t12-g244",
+   "tema": 12,
+   "of": null,
+   "q": "D'on agafa l'aire per a la combustió aquest aparell de gas i de quin tipus és?",
+   "o": [
+    "De l'exterior; és de circuit obert",
+    "De l'habitació; és de circuit estanc",
+    "De l'habitació; és de circuit obert",
+    "De l'exterior; és de circuit estanc"
+   ],
+   "a": 3,
+   "e": "Cal seguir les fletxes del conducte que travessa la paret:\n• Els fums surten per dins i l'aire entra pel conducte de fora.\n• No es barregen amb l'aire de l'habitació: circuit estanc. ✔\n• Un aparell de circuit obert, com una cuina, consumeix l'aire del local.",
+   "p": "47",
+   "niv": "D",
+   "img": "img/q/t12-13.jpg"
   }
  ]
 }

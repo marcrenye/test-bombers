@@ -5585,6 +5585,431 @@
    "e": "La pressió es transforma en velocitat (P = ½·ρ·v²):\n• Pas 1: la velocitat, i per tant el cabal, depèn de l'arrel de la pressió.\n• Pas 2: 1,5 / 6 = 1/4, i √(1/4) = 1/2.\n• Pas 3: 200 / 2 = 100 l/min. ✔\n• 50 l/min surt de fer la proporció directa.",
    "p": "15-26-46",
    "niv": "M"
+  },
+  {
+   "id": "t13-g248",
+   "tema": 13,
+   "of": null,
+   "q": "Dins d'un manegot la pressió absoluta baixa fins a 0,2 bar. Segons la corba de l'aigua, a partir de quina temperatura cavitarà?",
+   "o": [
+    "Uns 85 °C",
+    "Uns 20 °C",
+    "Uns 60 °C",
+    "Uns 100 °C"
+   ],
+   "a": 2,
+   "e": "Cal relacionar la cavitació amb la pressió de vapor:\n• L'aigua forma bombolles quan la seva pressió de vapor iguala la pressió que l'envolta.\n• A la corba, 0,2 bar correspon a uns 60 °C. ✔\n• 100 °C és quan la pressió és d'1 bar, l'atmosfèrica.",
+   "p": "6-28",
+   "niv": "M",
+   "img": "img/q/t13-06.jpg"
+  },
+  {
+   "id": "t13-g249",
+   "tema": 13,
+   "of": null,
+   "q": "El traç negre de baix és el buit absolut. Quina d'aquestes pressions llegim en un manòmetre convencional?",
+   "o": [
+    "La 3, l'absoluta",
+    "L'1, la relativa",
+    "La 2, l'atmosfèrica",
+    "La suma de l'1 i la 3"
+   ],
+   "a": 1,
+   "e": "Pressió absoluta = relativa + atmosfèrica:\n• 1: relativa o manomètrica, mesurada a partir de l'atmosfèrica. És la que marca el manòmetre. ✔\n• 2: atmosfèrica. 3: absoluta, mesurada des del buit.",
+   "p": "9-10",
+   "niv": "N",
+   "img": "img/q/t13-16.jpg"
+  },
+  {
+   "id": "t13-g250",
+   "tema": 13,
+   "of": null,
+   "q": "En quin punt d'una autobomba trobem aquest instrument i què mesura?",
+   "o": [
+    "A l'aspiració; pressió i depressió",
+    "A la llança; pressió i cabal",
+    "A la cisterna; el nivell d'aigua",
+    "A la impulsió; només pressió"
+   ],
+   "a": 0,
+   "e": "Manovacuòmetre:\n• La part negra marca pressió i la vermella, depressió, fins a −1 bar. ✔\n• És important en l'aspiració, perquè cal crear una depressió dins dels manegots.",
+   "p": "10",
+   "niv": "N",
+   "img": "img/q/t13-13.jpg"
+  },
+  {
+   "id": "t13-g251",
+   "tema": 13,
+   "of": null,
+   "q": "Quin règim de circulació mostra la imatge 2 i quin efecte té en una instal·lació de mànegues?",
+   "o": [
+    "Laminar, amb més pèrdua d'energia",
+    "Laminar, amb menys pèrdua d'energia",
+    "Turbulent, amb menys pèrdua d'energia",
+    "Turbulent, amb més pèrdua d'energia"
+   ],
+   "a": 3,
+   "e": "Règims de circulació:\n• 1, laminar: capes ordenades, sense barrejar-se.\n• 2, turbulent: remolins i desordre. L'energia es perd més de pressa. ✔\n• És el règim més habitual a les nostres instal·lacions.",
+   "p": "12",
+   "niv": "N",
+   "img": "img/q/t13-02.jpg"
+  },
+  {
+   "id": "t13-g252",
+   "tema": 13,
+   "of": null,
+   "q": "Per què l'aigua puja menys al tub del punt 2 que al del punt 1?",
+   "o": [
+    "Perquè hi va més de pressa i la pressió és més baixa",
+    "Perquè hi passa menys cabal que al punt 1",
+    "Perquè hi va més a poc a poc i la pressió és més baixa",
+    "Perquè hi va més de pressa i la pressió és més alta"
+   ],
+   "a": 0,
+   "e": "Efecte Venturi:\n• El cabal és el mateix als dos punts. A l'estretament, l'aigua ha d'anar més de pressa.\n• Si augmenta la pressió dinàmica, disminueix l'estàtica, que és la que fa pujar l'aigua pel tub. ✔",
+   "p": "24-25",
+   "niv": "D",
+   "img": "img/q/t13-17.jpg"
+  },
+  {
+   "id": "t13-g253",
+   "tema": 13,
+   "of": null,
+   "q": "La canonada és horitzontal i sense pèrdues. En quin punt marca més pressió el manòmetre i en quin menys?",
+   "o": [
+    "Més a l'1 i menys al 4",
+    "La mateixa als quatre punts",
+    "Més al 3 i menys al 2",
+    "Més al 2 i menys al 3"
+   ],
+   "a": 3,
+   "e": "El manòmetre marca la pressió estàtica:\n• Punt 2, el més ample: l'aigua hi va a poc a poc i la pressió estàtica és la més alta.\n• Punt 3, el més estret: hi va més de pressa i la pressió estàtica és la més baixa. ✔\n• La pressió total sí que és la mateixa a tots quatre.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t13-08.jpg"
+  },
+  {
+   "id": "t13-g254",
+   "tema": 13,
+   "of": null,
+   "q": "La canonada té el mateix diàmetre a tot arreu. Sense pèrdues, on marca més pressió el manòmetre i on, menys?",
+   "o": [
+    "La mateixa als quatre punts",
+    "Més al 2 i menys al 3",
+    "Més al 3 i menys al 2",
+    "Més a l'1 i menys al 4"
+   ],
+   "a": 1,
+   "e": "Si el diàmetre no canvia, la velocitat tampoc. Només compta l'altura:\n• Punt 2, el més baix: menys pressió potencial i més estàtica.\n• Punt 3, el més alt: més potencial i menys estàtica. ✔\n• Cada 10 m de diferència són 1 bar.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t13-11.jpg"
+  },
+  {
+   "id": "t13-g255",
+   "tema": 13,
+   "of": null,
+   "q": "La gràfica dona la pèrdua d'una mànega de 20 m. Quina pèrdua tenen 3 mànegues de 45 mm i 2 de 70 mm en sèrie, amb 700 l/min?",
+   "o": [
+    "Uns 2 bar",
+    "Uns 9,8 bar",
+    "Uns 5,7 bar",
+    "Uns 4,1 bar"
+   ],
+   "a": 2,
+   "e": "Cal llegir cada corba a 700 l/min i sumar:\n• 45 mm: uns 1,75 bar per mànega. 3 × 1,75 = 5,25 bar.\n• 70 mm: uns 0,2 bar per mànega. 2 × 0,2 = 0,4 bar.\n• En sèrie se sumen: 5,25 + 0,4 = 5,65 bar. ✔",
+   "p": "23-24",
+   "niv": "D",
+   "img": "img/q/t13-07.jpg"
+  },
+  {
+   "id": "t13-g256",
+   "tema": 13,
+   "of": null,
+   "q": "Amb una alçada h de 5 m surten 100 l/min pel punt 2. Quina alçada cal perquè en surtin 200 l/min pel mateix forat?",
+   "o": [
+    "25 m",
+    "20 m",
+    "10 m",
+    "15 m"
+   ],
+   "a": 1,
+   "e": "Llei de Torricelli, v = √(2·g·h):\n• Pas 1: el doble de cabal pel mateix forat vol dir el doble de velocitat.\n• Pas 2: la velocitat depèn de l'arrel de l'alçada: per doblar-la cal 2² = 4 vegades més alçada.\n• Pas 3: 5 × 4 = 20 m. ✔",
+   "p": "25-26",
+   "niv": "M",
+   "img": "img/q/t13-24.jpg"
+  },
+  {
+   "id": "t13-g257",
+   "tema": 13,
+   "of": null,
+   "q": "Quina associació entre número i part de la bomba centrífuga és CORRECTA?",
+   "o": [
+    "2, voluta; 4, entrada axial",
+    "1, rodet; 2, voluta",
+    "3, sortida tangencial; 4, rodet",
+    "1, voluta; 3, entrada axial"
+   ],
+   "a": 3,
+   "e": "L'aigua entra pel centre i surt per la perifèria:\n• 3, entrada axial; 2, rodet; 1, voluta o col·lector; 4, sortida tangencial. ✔\n• La voluta transforma la velocitat de l'aigua en pressió.",
+   "p": "29-30",
+   "niv": "N",
+   "img": "img/q/t13-05.jpg"
+  },
+  {
+   "id": "t13-g258",
+   "tema": 13,
+   "of": null,
+   "q": "S'ha d'esgotar aigua amb sediments. Quin d'aquests rodets és més adequat?",
+   "o": [
+    "L'1, un rodet obert",
+    "El 2, un rodet obert",
+    "L'1, un rodet tancat",
+    "El 2, un rodet tancat"
+   ],
+   "a": 0,
+   "e": "Tipus de rodet:\n• 1, obert: senzill, econòmic i adequat per a líquids amb sediments. ✔\n• 2, tancat: té més bon rendiment, però és més car.",
+   "p": "30",
+   "niv": "N",
+   "img": "img/q/t13-21.jpg"
+  },
+  {
+   "id": "t13-g259",
+   "tema": 13,
+   "of": null,
+   "q": "Quina associació entre número i bomba volumètrica és CORRECTA?",
+   "o": [
+    "1, de lòbuls; 2, d'engranatges",
+    "1, de paletes; 4, d'engranatges",
+    "2, de lòbuls; 3, de paletes",
+    "3, peristàltica; 4, de paletes"
+   ],
+   "a": 2,
+   "e": "Bombes volumètriques rotatives:\n• 1, d'engranatges; 2, de lòbuls; 3, de paletes; 4, peristàltica. ✔\n• Totes atrapen una porció de líquid i l'empenyen fins a la sortida.",
+   "p": "31-32",
+   "niv": "N",
+   "img": "img/q/t13-01.jpg"
+  },
+  {
+   "id": "t13-g260",
+   "tema": 13,
+   "of": null,
+   "q": "S'ha de transvasar un producte corrosiu sense que toqui cap peça de la bomba. Quina és la més adequada?",
+   "o": [
+    "L'1",
+    "La 4",
+    "La 3",
+    "La 2"
+   ],
+   "a": 1,
+   "e": "Cal reconèixer la bomba peristàltica:\n• 4: uns rodets premen un tub flexible, i el líquid només toca l'interior del tub. ✔\n• A les altres, el líquid toca els engranatges, els lòbuls o les paletes.\n• El furgó de risc químic en porta una.",
+   "p": "31-32",
+   "niv": "D",
+   "img": "img/q/t13-01.jpg"
+  },
+  {
+   "id": "t13-g261",
+   "tema": 13,
+   "of": null,
+   "q": "La bomba gira a 2.400 rpm i es tanquen totes les sortides. Quina pressió dona, aproximadament?",
+   "o": [
+    "20 bar",
+    "40 bar",
+    "33 bar",
+    "0 bar"
+   ],
+   "a": 2,
+   "e": "Sortides tancades vol dir cabal zero: cal mirar l'eix vertical:\n• La corba de 2.400 rpm el talla a uns 33 bar. ✔\n• A 1.800 rpm serien 30 bar, i a 3.600 rpm, 40 bar.\n• 20 bar és el que dona amb 300 l/min.",
+   "p": "34-35",
+   "niv": "D",
+   "img": "img/q/t13-12.jpg"
+  },
+  {
+   "id": "t13-g262",
+   "tema": 13,
+   "of": null,
+   "q": "Una autobomba necessita 900 l/min. Quin d'aquests dos hidrants convé més i per què?",
+   "o": [
+    "El 2, perquè pot donar aquest cabal",
+    "L'1, perquè dona més pressió",
+    "Qualsevol, perquè la bomba hi posa el cabal",
+    "L'1, perquè la corba cau més de pressa"
+   ],
+   "a": 0,
+   "e": "D'un hidrant interessa sobretot el cabal:\n• 1: més de 5 bar en estàtic, però no passa de 500 l/min.\n• 2: només 2 bar, però arriba a uns 2.500 l/min. ✔\n• La pressió que falta la posa la nostra bomba.",
+   "p": "36",
+   "niv": "D",
+   "img": "img/q/t13-20.jpg"
+  },
+  {
+   "id": "t13-g263",
+   "tema": 13,
+   "of": null,
+   "q": "Quin tipus de bomba té aquesta corba característica?",
+   "o": [
+    "Centrífuga, perquè el cabal gairebé no depèn de la pressió",
+    "Centrífuga, perquè la pressió és sempre la mateixa",
+    "Volumètrica, perquè la pressió baixa quan augmenta el cabal",
+    "Volumètrica, perquè el cabal gairebé no depèn de la pressió"
+   ],
+   "a": 3,
+   "e": "Corba P/Q gairebé vertical:\n• A cada velocitat de gir impulsa un cabal fix, encara que la pressió pugi. ✔\n• En una centrífuga, la corba baixa: a més cabal, menys pressió.",
+   "p": "36",
+   "niv": "D",
+   "img": "img/q/t13-03.jpg"
+  },
+  {
+   "id": "t13-g264",
+   "tema": 13,
+   "of": null,
+   "q": "La corba blava és de la bomba i la vermella, de la instal·lació. Podem treure 400 l/min sense canviar res?",
+   "o": [
+    "No: la instal·lació demana uns 21 bar i la bomba només en dona 10",
+    "No: la bomba no pot passar de 340 l/min amb cap instal·lació",
+    "Sí: la bomba encara dona 10 bar i arriba fins a 470 l/min",
+    "Sí: la bomba dona uns 21 bar i la instal·lació només en demana 10"
+   ],
+   "a": 0,
+   "e": "Cal llegir les dues corbes a 400 l/min:\n• Vermella, el que demana la instal·lació: uns 21 bar. Blava, el que dona la bomba: 10 bar. No hi arriba. ✔\n• Només funcionen juntes on es tallen: uns 17 bar i 340 l/min.\n• Per tenir més cabal, caldria pujar les revolucions o reduir les pèrdues.",
+   "p": "37",
+   "niv": "D",
+   "img": "img/q/t13-22.jpg"
+  },
+  {
+   "id": "t13-g265",
+   "tema": 13,
+   "of": null,
+   "q": "La corba vermella de la instal·lació passa de la discontínua a la contínua. Què ha canviat?",
+   "o": [
+    "S'ha tancat una mica la llança",
+    "S'hi han afegit mànegues, sense cap desnivell",
+    "S'ha augmentat la velocitat de la bomba",
+    "S'hi ha afegit un desnivell de 100 m"
+   ],
+   "a": 3,
+   "e": "Cal mirar què demana la instal·lació quan el cabal és zero:\n• Abans, 0 bar; ara, 10 bar. A cabal zero no hi ha pèrdues de càrrega: és pressió d'altura.\n• 10 bar equivalen a 100 m de desnivell. ✔\n• Amb més mànegues, la corba s'inclinaria més, però continuaria sortint de zero.",
+   "p": "38",
+   "niv": "M",
+   "img": "img/q/t13-04.jpg"
+  },
+  {
+   "id": "t13-g266",
+   "tema": 13,
+   "of": null,
+   "q": "La bomba passa de 2.400 a 2.800 rpm sense tocar la instal·lació. Quin és, aproximadament, el nou punt de treball?",
+   "o": [
+    "22 bar i 270 l/min",
+    "26 bar i 325 l/min",
+    "36 bar i 0 l/min",
+    "26 bar i 200 l/min"
+   ],
+   "a": 1,
+   "e": "És on la corba nova de la bomba talla la de la instal·lació:\n• La corba de 2.800 rpm i la vermella es tallen a uns 26 bar i 325 l/min. ✔\n• 22 bar i 270 l/min era el punt a 2.400 rpm: han pujat la pressió i el cabal.\n• 36 bar i 0 l/min seria amb les sortides tancades.",
+   "p": "38",
+   "niv": "N",
+   "img": "img/q/t13-23.jpg"
+  },
+  {
+   "id": "t13-g267",
+   "tema": 13,
+   "of": null,
+   "q": "Quin avantatge té aquest ràcord a l'hora d'empalmar mànegues de la mateixa mida?",
+   "o": [
+    "Que es pot obrir amb la mànega sota pressió",
+    "Que té mascle i femella i no es pot confondre",
+    "Que és simètric i encaixa per qualsevol extrem",
+    "Que és estanc quan s'aspira aigua"
+   ],
+   "a": 2,
+   "e": "Ràcord Barcelona:\n• És lleuger, simètric i ràpid d'acoblar sense eines. ✔\n• Sota pressió no es pot desconnectar.\n• Per aspirar cal el ràcord Storz.",
+   "p": "39",
+   "niv": "N",
+   "img": "img/q/t13-15.jpg"
+  },
+  {
+   "id": "t13-g268",
+   "tema": 13,
+   "of": null,
+   "q": "Quina funció té la capa grisa de teixit de la mànega?",
+   "o": [
+    "Resistir la pressió de treball",
+    "Protegir-la de talls i abrasió",
+    "Reduir la pèrdua de càrrega",
+    "Fer-la impermeable"
+   ],
+   "a": 0,
+   "e": "Les quatre capes, de dins a fora:\n• Primera i tercera, vermelles: impermeables i llises.\n• Segona, de fibres sintètiques: dona la resistència a la pressió. ✔\n• Exterior, groga: protegeix de talls, abrasió i calor.",
+   "p": "39-40",
+   "niv": "N",
+   "img": "img/q/t13-18.jpg"
+  },
+  {
+   "id": "t13-g269",
+   "tema": 13,
+   "of": null,
+   "q": "Quin d'aquests plegats serveix per ficar una mànega de 25 mm a la motxilla de transport?",
+   "o": [
+    "L'1, en simple",
+    "El 3, en madeixa",
+    "El 2, en doble",
+    "L'1, en doble"
+   ],
+   "a": 2,
+   "e": "Plegats de la mànega de 25 mm:\n• 1, rotlle simple. 2, rotlle doble, el que cap a la motxilla. ✔\n• 3, madeixa, de manera provisional.",
+   "p": "40-41",
+   "niv": "N",
+   "img": "img/q/t13-14.jpg"
+  },
+  {
+   "id": "t13-g270",
+   "tema": 13,
+   "of": null,
+   "q": "Per a què serveix aquest conducte semirígid i quin ràcord porta?",
+   "o": [
+    "Per aspirar aigua, amb ràcord Barcelona",
+    "Per aspirar aigua, amb ràcord Storz",
+    "Per alimentar un monitor, amb ràcord Storz",
+    "Per impulsar aigua, amb ràcord Barcelona"
+   ],
+   "a": 1,
+   "e": "Manegot d'aspiració:\n• Té espires de fil d'acer perquè no es col·lapsi amb la depressió.\n• El Storz és estanc amb pressió negativa; el Barcelona, no. ✔",
+   "p": "42",
+   "niv": "N",
+   "img": "img/q/t13-10.jpg"
+  },
+  {
+   "id": "t13-g271",
+   "tema": 13,
+   "of": null,
+   "q": "Per què aquest aparell no pot treballar amb un angle inferior a 30-35º respecte de l'horitzontal?",
+   "o": [
+    "Perquè el raig no arribaria prou lluny",
+    "Perquè l'aigua no sortiria polvoritzada",
+    "Perquè es perdria massa pressió dins del monitor",
+    "Perquè la reacció el podria fer lliscar enrere"
+   ],
+   "a": 3,
+   "e": "Monitor portàtil:\n• Amb prou angle, part de la reacció l'empeny contra el terra i el fregament l'aguanta.\n• Si l'angle és petit, la reacció és gairebé horitzontal i el pot arrossegar enrere. ✔",
+   "p": "47-48",
+   "niv": "D",
+   "img": "img/q/t13-19.jpg"
+  },
+  {
+   "id": "t13-g272",
+   "tema": 13,
+   "of": null,
+   "q": "Quina d'aquestes llances d'escuma projecta més lluny i de quina expansió és?",
+   "o": [
+    "L'1, de baixa expansió",
+    "La 2, de baixa expansió",
+    "La 2, de mitja expansió",
+    "L'1, de mitja expansió"
+   ],
+   "a": 1,
+   "e": "Expansió de l'escuma:\n• 2, baixa expansió: poc aire, més distància de projecció. ✔\n• 1, mitja expansió: molt més volum d'escuma, però arriba menys lluny.",
+   "p": "48",
+   "niv": "D",
+   "img": "img/q/t13-09.jpg"
   }
  ]
 }

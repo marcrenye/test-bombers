@@ -5214,6 +5214,193 @@
    "e": "L'acceleració centrípeta màxima (v² / r) és la mateixa als dos revolts:\n• Pas 1: el radi és 4 vegades més petit.\n• Pas 2: v² també ha de ser 4 vegades més petita, i per tant v és la meitat: 30 km/h. ✔",
    "p": "18",
    "niv": "M"
+  },
+  {
+   "id": "t09-g200",
+   "tema": 9,
+   "of": null,
+   "q": "Quin moment fa la força del dibuix sobre la femella?",
+   "o": [
+    "40 N·m",
+    "10 N·m",
+    "400 N·m",
+    "4.000 N·m"
+   ],
+   "a": 0,
+   "e": "Moment = força × distància, amb la distància en metres:\n• 20 cm = 0,2 m.\n• 200 × 0,2 = 40 N·m. ✔\n• 4.000 surt de no passar els centímetres a metres.",
+   "p": "10",
+   "niv": "N",
+   "img": "img/q/t09-11.jpg"
+  },
+  {
+   "id": "t09-g201",
+   "tema": 9,
+   "of": null,
+   "q": "Quants metres ha de fer el costat marcat amb l'interrogant perquè l'angle sigui recte?",
+   "o": [
+    "6",
+    "25",
+    "5",
+    "7"
+   ],
+   "a": 2,
+   "e": "Teorema de Pitàgores:\n• 3² + 4² = 9 + 16 = 25, i √25 = 5. ✔\n• 7 surt de sumar els costats, i 25, d'oblidar l'arrel.",
+   "p": "12-13",
+   "niv": "N",
+   "img": "img/q/t09-01.jpg"
+  },
+  {
+   "id": "t09-g202",
+   "tema": 9,
+   "of": null,
+   "q": "A quina alçada respecte de la base arriba la punta de l'escala (sin 60º = 0,87; cos 60º = 0,5)?",
+   "o": [
+    "34 m",
+    "26 m",
+    "15 m",
+    "30 m"
+   ],
+   "a": 1,
+   "e": "L'alçada és el catet oposat a l'angle de 60º:\n• 30 × sin 60º = 30 × 0,87 = 26 m. ✔\n• 15 m, amb el cosinus, és la distància horitzontal.\n• 34 m surt de dividir en lloc de multiplicar.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t09-07.jpg"
+  },
+  {
+   "id": "t09-g203",
+   "tema": 9,
+   "of": null,
+   "q": "El cable estira el vehicle amb 1.000 N. Quina força fa cap endavant, en la direcció del vehicle (sin 60º = 0,87; cos 60º = 0,5)?",
+   "o": [
+    "600 N",
+    "1.000 N",
+    "870 N",
+    "500 N"
+   ],
+   "a": 3,
+   "e": "Cal trobar la component que va en la direcció del vehicle:\n• És el catet contigu a l'angle: 1.000 × cos 60º = 500 N. ✔\n• 870 N és la component lateral, que l'estira de costat.",
+   "p": "23",
+   "niv": "D",
+   "img": "img/q/t09-10.jpg"
+  },
+  {
+   "id": "t09-g204",
+   "tema": 9,
+   "of": null,
+   "q": "L'home empeny una caixa que no es mou. Quina associació entre número i força és CORRECTA?",
+   "o": [
+    "3, pes; 4, fregament",
+    "1, fregament; 3, empenta",
+    "2, pes; 3, força normal",
+    "2, pes; 4, força normal"
+   ],
+   "a": 3,
+   "e": "Forces sobre la caixa:\n• 1: empenta de l'home. 3: fregament, en sentit contrari.\n• 2: pes. 4: força normal, la reacció del terra. ✔",
+   "p": "26",
+   "niv": "N",
+   "img": "img/q/t09-08.jpg"
+  },
+  {
+   "id": "t09-g205",
+   "tema": 9,
+   "of": null,
+   "q": "Amb les dades del dibuix, què passa quan l'home empeny la caixa aturada?",
+   "o": [
+    "No es mou, i el fregament és de 200 N",
+    "Es mou, i el fregament és de 40 N",
+    "Es mou, perquè la força supera el fregament",
+    "No es mou, i el fregament és de 240 N"
+   ],
+   "a": 0,
+   "e": "Cal comparar l'empenta amb el fregament màxim:\n• Pas 1: fregament màxim, μ × N = 0,4 × 600 = 240 N.\n• Pas 2: l'empenta, 200 N, no hi arriba: la caixa no es mou.\n• Pas 3: si està aturada, les forces s'equilibren: el fregament val 200 N, igual que l'empenta. ✔\n• 240 N és el màxim que podria arribar a fer.",
+   "p": "26",
+   "niv": "M",
+   "img": "img/q/t09-02.jpg"
+  },
+  {
+   "id": "t09-g206",
+   "tema": 9,
+   "of": null,
+   "q": "Quina associació entre columna i gènere de palanca és CORRECTA?",
+   "o": [
+    "1, segon gènere; 2, primer gènere",
+    "1, tercer gènere; 3, primer gènere",
+    "2, segon gènere; 3, tercer gènere",
+    "2, tercer gènere; 3, segon gènere"
+   ],
+   "a": 2,
+   "e": "Mana l'element que queda al mig:\n• 1: el fulcre (triangle) és al mig, primer gènere.\n• 2: la resistència (fletxa vermella) és al mig, segon gènere. ✔\n• 3: la potència (fletxa verda) és al mig, tercer gènere.",
+   "p": "29-31",
+   "niv": "D",
+   "img": "img/q/t09-06.jpg"
+  },
+  {
+   "id": "t09-g207",
+   "tema": 9,
+   "of": null,
+   "q": "La fletxa verda és la força que fem i la vermella, el pes de la càrrega. En quina de les tres politges cal fer més força que aquest pes?",
+   "o": [
+    "En l'1",
+    "En la 3",
+    "En cap de les tres",
+    "En la 2"
+   ],
+   "a": 1,
+   "e": "Cal mirar quants trams de corda aguanten la càrrega i on estirem:\n• 1, politja fixa: fem la mateixa força que el pes.\n• 2, politja mòbil: la càrrega penja de l'eix i dos trams se la reparteixen. Fem la meitat.\n• 3, politja mòbil al revés: estirem de l'eix i un tram està lligat a terra. Fem el doble, però la càrrega puja el doble del que estirem. ✔",
+   "p": "34-35",
+   "niv": "M",
+   "img": "img/q/t09-09.jpg"
+  },
+  {
+   "id": "t09-g208",
+   "tema": 9,
+   "of": null,
+   "q": "Sense comptar el fregament, quina força F cal fer per aguantar la càrrega i quanta corda s cal recollir per pujar-la 10 cm?",
+   "o": [
+    "33 N i 30 cm",
+    "50 N i 20 cm",
+    "25 N i 40 cm",
+    "25 N i 10 cm"
+   ],
+   "a": 2,
+   "e": "Cal comptar els trams de corda que aguanten la càrrega:\n• Són 4 trams: 100 / 4 = 25 N.\n• El que es guanya en força es paga en recorregut: 10 × 4 = 40 cm. ✔\n• 33 N i 30 cm serien amb 3 trams, i 50 N i 20 cm, amb 2.",
+   "p": "35",
+   "niv": "D",
+   "img": "img/q/t09-05.jpg"
+  },
+  {
+   "id": "t09-g209",
+   "tema": 9,
+   "of": null,
+   "q": "L'escala s'allarga i la càrrega Q s'allunya del vehicle. Quina de les forces del dibuix disminueix, i si arriba a zero el vehicle comença a bolcar?",
+   "o": [
+    "Q",
+    "R₁",
+    "R₂",
+    "P"
+   ],
+   "a": 1,
+   "e": "Equilibri de moments respecte del punt 0:\n• Si la distància c augmenta, també augmenta el moment de Q.\n• R₁, la reacció de l'estabilitzador del costat contrari, es descarrega. Si arriba a zero, el vehicle comença a bolcar. ✔\n• R₂, a la banda de la càrrega, augmenta. P, el pes del vehicle, i Q no canvien.",
+   "p": "21",
+   "niv": "D",
+   "img": "img/q/t09-03.jpg"
+  },
+  {
+   "id": "t09-g210",
+   "tema": 9,
+   "of": null,
+   "q": "Quina força cal fer per pujar el cotxe pel pendent, sense comptar el fregament?",
+   "o": [
+    "1.000 N",
+    "10.000 N",
+    "2.000 N",
+    "500 N"
+   ],
+   "a": 0,
+   "e": "Pla inclinat: F × L = P × h:\n• F = 10.000 × 2 / 20 = 1.000 N. ✔\n• Pujar-lo en vertical costaria 10.000 N.",
+   "p": "31-33",
+   "niv": "D",
+   "img": "img/q/t09-04.jpg"
   }
  ]
 }

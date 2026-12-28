@@ -3822,6 +3822,125 @@
    "e": "La potència es conserva i la intensitat canvia:\n• Secundari: 120 / 12 = 10 A.\n• Primari: 120 / 230 = 0,52 A. ✔\n• A més tensió, menys intensitat per a la mateixa potència.",
    "p": "10-23",
    "niv": "M"
+  },
+  {
+   "id": "t11-g169",
+   "tema": 11,
+   "of": null,
+   "q": "Quina intensitat circula pel circuit i quina tensió cau a la resistència de 5 Ω?",
+   "o": [
+    "2 A i 10 V",
+    "4 A i 20 V",
+    "10 A i 5 V",
+    "2 A i 20 V"
+   ],
+   "a": 0,
+   "e": "Resistències en sèrie:\n• Total: 2 + 3 + 5 = 10 Ω. I = 20 / 10 = 2 A, la mateixa a totes.\n• Tensió: 2 × 5 = 10 V. ✔\n• 20 V és la tensió total, repartida entre totes tres.",
+   "p": "12",
+   "niv": "D",
+   "img": "img/q/t11-01.jpg"
+  },
+  {
+   "id": "t11-g170",
+   "tema": 11,
+   "of": null,
+   "q": "Quina intensitat total dona la font?",
+   "o": [
+    "3 A",
+    "0,5 A",
+    "6 A",
+    "2 A"
+   ],
+   "a": 2,
+   "e": "En paral·lel, cada branca rep els 12 V:\n• 12 / 12 = 1 A; 12 / 6 = 2 A; 12 / 4 = 3 A.\n• 1 + 2 + 3 = 6 A. ✔\n• 0,5 A surt de sumar les resistències com si fossin en sèrie.",
+   "p": "13",
+   "niv": "D",
+   "img": "img/q/t11-06.jpg"
+  },
+  {
+   "id": "t11-g171",
+   "tema": 11,
+   "of": null,
+   "q": "Quina intensitat passa per la resistència marcada amb la X?",
+   "o": [
+    "2 A",
+    "3 A",
+    "6 A",
+    "1 A"
+   ],
+   "a": 3,
+   "e": "Circuit mixt, de dins cap a fora:\n• Pas 1: branca de la dreta, 1 + 2 = 3 Ω. En paral·lel amb 6 Ω: 6 × 3 / (6 + 3) = 2 Ω.\n• Pas 2: total, 2 + 2 = 4 Ω. I = 12 / 4 = 3 A.\n• Pas 3: el paral·lel rep 3 × 2 = 6 V. Per la de 6 Ω passen 6 / 6 = 1 A. ✔\n• 3 A és la intensitat total, i 2 A, la de l'altra branca.",
+   "p": "13-14",
+   "niv": "M",
+   "img": "img/q/t11-03.jpg"
+  },
+  {
+   "id": "t11-g172",
+   "tema": 11,
+   "of": null,
+   "q": "Quina freqüència té el corrent altern d'aquesta gràfica?",
+   "o": [
+    "250 Hz",
+    "125 Hz",
+    "50 Hz",
+    "80 Hz"
+   ],
+   "a": 1,
+   "e": "Freqüència = 1 / període:\n• Un cicle complet dura 8 ms = 0,008 s: 1 / 0,008 = 125 Hz. ✔\n• 250 Hz surt de comptar només mig cicle, 4 ms.\n• 50 Hz és la de la xarxa elèctrica: el cicle duraria 20 ms.",
+   "p": "16",
+   "niv": "N",
+   "img": "img/q/t11-02.jpg"
+  },
+  {
+   "id": "t11-g173",
+   "tema": 11,
+   "of": null,
+   "q": "Quant de temps, aproximadament, separa el punt més alt d'una fase del de la següent?",
+   "o": [
+    "20 ms",
+    "5 ms",
+    "6,7 ms",
+    "10 ms"
+   ],
+   "a": 2,
+   "e": "Són tres fases iguals dins d'un cicle de 20 ms:\n• 20 / 3 = 6,7 ms, que equival a 360 / 3 = 120º. ✔\n• 5 ms és un quart de cicle, i 10 ms, mig cicle.",
+   "p": "17",
+   "niv": "D",
+   "img": "img/q/t11-04.jpg"
+  },
+  {
+   "id": "t11-g174",
+   "tema": 11,
+   "of": null,
+   "q": "La gerra compara les potències del corrent altern. Quina associació és CORRECTA?",
+   "o": [
+    "1, activa (W); 2, reactiva (var)",
+    "2, aparent (VA); 3, activa (W)",
+    "1, aparent (VA); 3, reactiva (var)",
+    "1, reactiva (var); 2, activa (W)"
+   ],
+   "a": 3,
+   "e": "Comparació de la gerra:\n• Cervesa (2): potència activa, la que fa la feina, en watts. ✔\n• Escuma (1): reactiva, en var. Ocupa lloc però no alimenta.\n• Tota la gerra (3): aparent, en VA.",
+   "p": "20",
+   "niv": "N",
+   "img": "img/q/t11-07.jpg"
+  },
+  {
+   "id": "t11-g175",
+   "tema": 11,
+   "of": null,
+   "q": "Ha caigut un cable amb tensió i cap de les dues persones el toca. Per què la 2 corre més perill que l'1, si són gairebé a la mateixa distància del punt de contacte?",
+   "o": [
+    "Perquè té els peus més separats i el terra hi condueix millor",
+    "Perquè té els peus més separats i hi ha més tensió entre l'un i l'altre",
+    "Perquè és més alta i es troba més a prop de la línia",
+    "Perquè no toca el terra amb els dos peus alhora"
+   ],
+   "a": 1,
+   "e": "Tensió de pas:\n• La tensió del terra baixa a mesura que ens allunyem del cable, com mostra la corba.\n• Com més separats estan els peus, més diferència de tensió hi ha entre l'un i l'altre. ✔\n• Per això s'ha de sortir amb passes molt curtes o amb els peus junts.",
+   "p": "25-26",
+   "niv": "D",
+   "img": "img/q/t11-05.jpg"
   }
  ]
 }

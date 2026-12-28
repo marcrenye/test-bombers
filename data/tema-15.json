@@ -3560,6 +3560,244 @@
    "e": "Dilatació del metall i murs de càrrega:\n• El metall s'allarga amb la calor. Si els extrems estan encastats, empeny els murs. ✔\n• El mur de càrrega no tolera bé la degradació ni el desplaçament: hi recolza tota l'estructura.",
    "p": "19-21",
    "niv": "M"
+  },
+  {
+   "id": "t15-g152",
+   "tema": 15,
+   "of": null,
+   "q": "Quin esforç és el 5 i on és especialment important en una biga?",
+   "o": [
+    "Tallant, a prop dels recolzaments",
+    "Tallant, al mig de la llum",
+    "Torsió, a prop dels recolzaments",
+    "Flexió, al mig de la llum"
+   ],
+   "a": 0,
+   "e": "Esforços del dibuix:\n• 5, tallant: una part vol lliscar respecte de l'altra. Cal vigilar-lo a prop dels suports. ✔\n• 3, flexió: és màxima cap al mig de la biga. 4, torsió: gir.",
+   "p": "7-8",
+   "niv": "D",
+   "img": "img/q/t15-12.jpg"
+  },
+  {
+   "id": "t15-g153",
+   "tema": 15,
+   "of": null,
+   "q": "El 6 és una barra llarga i prima que rep una càrrega des de dalt. Quin esforç representa i en quins elements apareix sobretot?",
+   "o": [
+    "Tracció, en cables i tirants",
+    "Torsió, en murs de càrrega",
+    "Vinclament, en pilars esvelts",
+    "Tallant, en pilars esvelts"
+   ],
+   "a": 2,
+   "e": "Vinclament:\n• Un element llarg i comprimit es corba de cop cap a un costat. ✔\n• Depèn de l'esveltesa: com més llarg i prim, més risc.",
+   "p": "7-8",
+   "niv": "N",
+   "img": "img/q/t15-12.jpg"
+  },
+  {
+   "id": "t15-g154",
+   "tema": 15,
+   "of": null,
+   "q": "La biga del pont es corba com indica la línia vermella. Quina cara treballa a tracció?",
+   "o": [
+    "Cap, només hi ha compressió",
+    "La de baix",
+    "La de dalt",
+    "Totes dues"
+   ],
+   "a": 1,
+   "e": "La flexió combina compressió i tracció:\n• La cara de baix s'estira: tracció. La de dalt s'escurça: compressió. ✔\n• Per això, en una biga de formigó, l'acer es posa a baix.",
+   "p": "5-8",
+   "niv": "D",
+   "img": "img/q/t15-02.jpg"
+  },
+  {
+   "id": "t15-g155",
+   "tema": 15,
+   "of": null,
+   "q": "Quin número correspon al maó calat, conegut com a gero?",
+   "o": [
+    "L'1",
+    "El 6",
+    "El 2",
+    "El 5"
+   ],
+   "a": 3,
+   "e": "Formats de maó:\n• 5, calat o gero: massís amb forats que el travessen de dalt a baix. ✔\n• 1, ordinari; 2, totxana; 3, de queixal; 4, foradat; 6, encadellat.",
+   "p": "12",
+   "niv": "N",
+   "img": "img/q/t15-09.jpg"
+  },
+  {
+   "id": "t15-g156",
+   "tema": 15,
+   "of": null,
+   "q": "Pel gruix i la col·locació dels maons, quina d'aquestes parets és més probable que sigui de càrrega?",
+   "o": [
+    "La 3",
+    "L'1",
+    "La 2",
+    "Totes per igual"
+   ],
+   "a": 0,
+   "e": "Com es llegeix una paret des de fora:\n• 1: maons drets, paret molt prima. És un envà.\n• 2: paret de 15 cm.\n• 3: maons creuats en les dues direccions, de 30 cm o més. És la més resistent. ✔",
+   "p": "12",
+   "niv": "D",
+   "img": "img/q/t15-11.jpg"
+  },
+  {
+   "id": "t15-g157",
+   "tema": 15,
+   "of": null,
+   "q": "Quina associació entre número i perfil d'acer és CORRECTA?",
+   "o": [
+    "1, HEB; 2, IPN",
+    "3, IPN; 5, angular",
+    "1, IPN; 3, HEB",
+    "2, en T; 4, en U"
+   ],
+   "a": 2,
+   "e": "Perfils laminats:\n• 1, IPN: alt i d'ales estretes. 3, HEB: tan ample com alt. ✔\n• 2, en U; 4, angular o en L; 5, en T.",
+   "p": "14",
+   "niv": "N",
+   "img": "img/q/t15-08.jpg"
+  },
+  {
+   "id": "t15-g158",
+   "tema": 15,
+   "of": null,
+   "q": "Quin tipus de fonament és cada número?",
+   "o": [
+    "1, llosa; 2, mur pantalla",
+    "1, pilot; 2, sabata aïllada",
+    "1, sabata correguda; 2, sabata aïllada",
+    "1, sabata aïllada; 2, sabata correguda"
+   ],
+   "a": 3,
+   "e": "Fonaments superficials, fins a 3 m:\n• 1, aïllada: una per pilar, en sistemes de pilars i forjats.\n• 2, correguda: al llarg de tot el mur de càrrega. ✔",
+   "p": "16-17",
+   "niv": "N",
+   "img": "img/q/t15-01.jpg"
+  },
+  {
+   "id": "t15-g159",
+   "tema": 15,
+   "of": null,
+   "q": "El terreny resistent és molt avall i l'edifici no té soterrani ni ha de retenir terres. Quin d'aquests fonaments és el més adequat?",
+   "o": [
+    "El 3, de mur de contenció",
+    "L'1, de pilots",
+    "Qualsevol dels tres",
+    "El 2, de mur pantalla"
+   ],
+   "a": 1,
+   "e": "Fonaments profunds:\n• 1, pilots o pilons: elements clavats o perforats que porten la càrrega fins a capes més profundes i resistents. ✔\n• 2, mur pantalla, i 3, mur de contenció: es fan quan cal retenir terres o fer soterranis.",
+   "p": "16-18",
+   "niv": "D",
+   "img": "img/q/t15-10.jpg"
+  },
+  {
+   "id": "t15-g160",
+   "tema": 15,
+   "of": null,
+   "q": "Quina associació entre número i tipus de mur és CORRECTA?",
+   "o": [
+    "1, de tàpia; 2, de pedra",
+    "2, de fàbrica ceràmica; 4, de blocs de formigó",
+    "3, de pedra; 4, de tàpia",
+    "1, de blocs de formigó; 3, de tàpia"
+   ],
+   "a": 2,
+   "e": "Murs de la foto:\n• 1, de maons o fàbrica ceràmica; 2, de blocs de formigó.\n• 3, de paredat o pedra; 4, de tàpia, terra premsada. ✔",
+   "p": "19",
+   "niv": "N",
+   "img": "img/q/t15-03.jpg"
+  },
+  {
+   "id": "t15-g161",
+   "tema": 15,
+   "of": null,
+   "q": "Quin d'aquests sostres aguanta el pes treballant sobretot a compressió?",
+   "o": [
+    "El 2",
+    "El 4",
+    "L'1",
+    "El 3"
+   ],
+   "a": 1,
+   "e": "Cal creuar el tipus de sostre amb l'esforç:\n• 4, volta: les peces s'aixafen les unes contra les altres i porten la càrrega cap als costats. ✔\n• 1, 2 i 3 tenen bigues, de formigó, d'acer i de fusta: treballen a flexió.",
+   "p": "8-23",
+   "niv": "D",
+   "img": "img/q/t15-07.jpg"
+  },
+  {
+   "id": "t15-g162",
+   "tema": 15,
+   "of": null,
+   "q": "En quin d'aquests sostres les bigues poden cremar i alimentar l'incendi?",
+   "o": [
+    "En el 4",
+    "En l'1",
+    "En el 2",
+    "En el 3"
+   ],
+   "a": 3,
+   "e": "Materials de les bigues:\n• 3, bigues de fusta amb revoltó: la fusta és combustible. ✔\n• 1, bigues de formigó prefabricades. 2, bigues metàl·liques: no cremen, però perden resistència.\n• 4, volta de maó: sense bigues.",
+   "p": "21-23",
+   "niv": "N",
+   "img": "img/q/t15-07.jpg"
+  },
+  {
+   "id": "t15-g163",
+   "tema": 15,
+   "of": null,
+   "q": "En quin dels dos edificis enderrocar una paret interior hauria d'afectar menys l'estabilitat, i per què?",
+   "o": [
+    "En el 2, perquè les parets no tenen funció estructural",
+    "En l'1, perquè els murs reparteixen millor el pes",
+    "En l'1, perquè els forjats són de formigó",
+    "En el 2, perquè les parets són més gruixudes"
+   ],
+   "a": 0,
+   "e": "Cal reconèixer el sistema estructural:\n• 1, tradicional: els murs aguanten forjats i coberta. Tocar-los compromet l'edifici.\n• 2, de pilars i forjats: les parets són tancaments o divisions. ✔\n• Al 2, el punt crític són els pilars.",
+   "p": "28",
+   "niv": "M",
+   "img": "img/q/t15-04.jpg"
+  },
+  {
+   "id": "t15-g164",
+   "tema": 15,
+   "of": null,
+   "q": "Els tres pòrtics són de materials diferents. Quin pot caure de cop en un incendi, perquè perd resistència amb molta rapidesa?",
+   "o": [
+    "El 2, que és de fusta",
+    "L'1, que és metàl·lic",
+    "El 2, que és metàl·lic",
+    "El 3, que és de formigó"
+   ],
+   "a": 1,
+   "e": "Pòrtics per cobrir més de 8 m sense pilars al mig:\n• 1, metàl·lic: barres primes i lleugeres. L'acer perd resistència amb molta rapidesa. ✔\n• 2, de fusta: peces gruixudes que es corben al canto. Té un comportament més previsible.\n• 3, d'elements prefabricats de formigó: resisteix bé el foc, però pesa molt.",
+   "p": "29",
+   "niv": "D",
+   "img": "img/q/t15-06.jpg"
+  },
+  {
+   "id": "t15-g165",
+   "tema": 15,
+   "of": null,
+   "q": "Al dibuix, el mur i la jàssera aguanten les bigues de dalt. Si cedeix un dels dos pilars, què és el primer que es queda sense suport?",
+   "o": [
+    "Les sabates dels dos pilars",
+    "El mur i la seva sabata",
+    "La jàssera i les bigues que hi recolzen",
+    "Només l'altre pilar"
+   ],
+   "a": 2,
+   "e": "La càrrega baixa per aquest ordre: bigues, jàssera, pilars i fonaments:\n• Si falla un pilar, cau el que té a sobre: la jàssera i, amb ella, les bigues. ✔\n• El mur continua dret, però les bigues perden un dels dos suports.",
+   "p": "27",
+   "niv": "D",
+   "img": "img/q/t15-05.jpg"
   }
  ]
 }

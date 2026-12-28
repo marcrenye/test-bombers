@@ -5682,6 +5682,74 @@
    "e": "Mecanisme del boil-over:\n• L'aigua del fons supera els 100 °C sense bullir, per la pressió del combustible que té a sobre.\n• Quan el combustible es consumeix, la pressió baixa i l'aigua bull de cop. ✔\n• L'aigua queda a sota perquè és més densa que l'hidrocarbur.",
    "p": "29",
    "niv": "M"
+  },
+  {
+   "id": "t08-g202",
+   "tema": 8,
+   "of": null,
+   "q": "Les boles grises són carboni; les vermelles, hidrogen, i les blaves, oxigen. Quina reacció representa el dibuix?",
+   "o": [
+    "La combustió completa del propà",
+    "La combustió completa del metà",
+    "La combustió incompleta del metà",
+    "La combustió completa de l'hidrogen"
+   ],
+   "a": 1,
+   "e": "Cal comptar els àtoms de cada molècula:\n• A l'esquerra: 1 carboni amb 4 hidrògens (CH₄, metà) i 2 molècules d'O₂.\n• A la dreta: 1 CO₂ i 2 H₂O. Tot el carboni passa a CO₂: és completa. ✔\n• Si fos incompleta, sortiria CO o sutge.",
+   "p": "7",
+   "niv": "D",
+   "img": "img/q/t08-01.jpg"
+  },
+  {
+   "id": "t08-g203",
+   "tema": 8,
+   "of": null,
+   "q": "La gràfica mostra la intensitat de la combustió segons la concentració de gas a l'aire. Què marca el punt 2?",
+   "o": [
+    "La mescla ideal",
+    "El límit superior d'inflamabilitat",
+    "El límit inferior d'inflamabilitat",
+    "El punt d'inflamació"
+   ],
+   "a": 0,
+   "e": "Punts de la gràfica:\n• 1: límit inferior (LII). Per sota, la barreja és massa pobra.\n• 2: mescla ideal, on la combustió és més intensa. ✔\n• 3: límit superior (LSI). Per sobre, la barreja és massa rica.",
+   "p": "12",
+   "niv": "N",
+   "img": "img/q/t08-03.jpg"
+  },
+  {
+   "id": "t08-g204",
+   "tema": 8,
+   "of": null,
+   "q": "Un local té un 10 % de butà repartit a l'aire. En quina zona de la gràfica es troba?",
+   "o": [
+    "A l'esquerra del punt 1",
+    "Entre els punts 2 i 3",
+    "A la dreta del punt 3",
+    "Entre els punts 1 i 2"
+   ],
+   "a": 2,
+   "e": "Cal situar el 10 % respecte dels límits del butà:\n• Pas 1: LII, 1,8 %, i LSI, 8,4 %. Són els punts 1 i 3.\n• Pas 2: el 10 % supera el LSI: massa ric, a la dreta del 3. ✔\n• No és segur: en ventilar, la barreja travessarà tota la zona inflamable.",
+   "p": "12",
+   "niv": "M",
+   "img": "img/q/t08-03.jpg"
+  },
+  {
+   "id": "t08-g205",
+   "tema": 8,
+   "of": null,
+   "q": "Quina associació entre número i forma de transmissió de la calor és CORRECTA?",
+   "o": [
+    "2, radiació; 3, conducció",
+    "1, radiació; 3, convecció",
+    "1, conducció; 2, convecció",
+    "1, convecció; 2, conducció"
+   ],
+   "a": 3,
+   "e": "Formes de transmissió del dibuix:\n• 1: l'aire calent puja, convecció. ✔\n• 2: la calor avança per dins de la barra, conducció.\n• 3: arriba de costat, sense que calgui cap medi, radiació.",
+   "p": "19-20",
+   "niv": "N",
+   "img": "img/q/t08-02.jpg"
   }
  ]
 }

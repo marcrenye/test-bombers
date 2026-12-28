@@ -4040,6 +4040,329 @@
    "e": "Trigonometria del MAN.GRAL.003, de física, aplicada a la visual:\n• Desviació = distància × tangent de l'angle = 10.000 × 0,035 = 350 m. ✔\n• Per això la triangulació necessita visuals precises i observadors ben separats.",
    "p": "17-18",
    "niv": "M"
+  },
+  {
+   "id": "t14-g186",
+   "tema": 14,
+   "of": null,
+   "q": "En quina d'aquestes projeccions es basa el sistema de coordenades UTM?",
+   "o": [
+    "En la 3, cilíndrica obliqua",
+    "En l'1, cilíndrica transversal",
+    "En la 2, cilíndrica transversal",
+    "En l'1, cilíndrica normal"
+   ],
+   "a": 2,
+   "e": "UTM vol dir Universal Transverse Mercator:\n• 1, normal: el cilindre té l'eix vertical. És la de Mercator per a la navegació.\n• 2, transversal: l'eix és horitzontal. Cada fus és un cilindre girat. ✔",
+   "p": "6-8",
+   "niv": "D",
+   "img": "img/q/t14-08.jpg"
+  },
+  {
+   "id": "t14-g187",
+   "tema": 14,
+   "of": null,
+   "q": "Quina coordenada geogràfica és cada número i des d'on es mesura?",
+   "o": [
+    "2, longitud, des del pol Nord",
+    "1, latitud, des de l'equador",
+    "2, latitud, des del meridià de Greenwich",
+    "1, longitud, des de l'equador"
+   ],
+   "a": 1,
+   "e": "Coordenades geogràfiques:\n• 1, latitud: angle respecte de l'equador, amb els paral·lels. ✔\n• 2, longitud: angle respecte del meridià de Greenwich, amb els meridians.",
+   "p": "7",
+   "niv": "N",
+   "img": "img/q/t14-04.jpg"
+  },
+  {
+   "id": "t14-g188",
+   "tema": 14,
+   "of": null,
+   "q": "Si el punt P té una X de 620.000 m, a quina distància i en quina direcció és del meridià central?",
+   "o": [
+    "A 120 km, cap a l'est",
+    "A 120 km, cap a l'oest",
+    "A 12 km, cap a l'est",
+    "A 620 km, cap a l'est"
+   ],
+   "a": 0,
+   "e": "Al meridià central del fus se li assigna X = 500.000 m:\n• 620.000 − 500.000 = 120.000 m = 120 km.\n• Si la X passa de 500.000, el punt és a l'est, com al dibuix. ✔",
+   "p": "8",
+   "niv": "D",
+   "img": "img/q/t14-05.jpg"
+  },
+  {
+   "id": "t14-g189",
+   "tema": 14,
+   "of": null,
+   "q": "La Y del punt P és 4.600.000 m. Quina distància hi ha, aproximadament, des de P fins al pol nord, si del pol a l'equador n'hi ha uns 10.000 km?",
+   "o": [
+    "5.000 km",
+    "14.600 km",
+    "4.600 km",
+    "5.400 km"
+   ],
+   "a": 3,
+   "e": "A l'hemisferi nord, la Y és la distància a l'equador:\n• 4.600.000 m = 4.600 km des de l'equador.\n• Fins al pol: 10.000 − 4.600 = 5.400 km. ✔",
+   "p": "8",
+   "niv": "M",
+   "img": "img/q/t14-05.jpg"
+  },
+  {
+   "id": "t14-g190",
+   "tema": 14,
+   "of": null,
+   "q": "Quina forma del relleu hi ha al punt 1?",
+   "o": [
+    "Un clot",
+    "Un coll",
+    "Una vall",
+    "Un cim"
+   ],
+   "a": 1,
+   "e": "Lectura de les corbes de nivell:\n• A banda i banda del punt 1 hi ha dos turons, amb corbes tancades. El punt més baix entre tots dos és un coll. ✔\n• El 2 és en un dels turons.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t14-15.jpg"
+  },
+  {
+   "id": "t14-g191",
+   "tema": 14,
+   "of": null,
+   "q": "En quin dels tres punts el terreny és més pla?",
+   "o": [
+    "Al 2",
+    "Igual a tots tres",
+    "Al 3",
+    "A l'1"
+   ],
+   "a": 2,
+   "e": "Pendent segons la separació de les corbes:\n• Corbes molt separades: pendent suau. Al voltant del 3 gairebé no n'hi ha. ✔\n• Corbes molt juntes: pendent fort, com a dalt del mapa, on hi ha un penya-segat.",
+   "p": "13-14",
+   "niv": "N",
+   "img": "img/q/t14-15.jpg"
+  },
+  {
+   "id": "t14-g192",
+   "tema": 14,
+   "of": null,
+   "q": "El camí en vermell va de l'esquerra a la dreta. En quin tram té més pendent?",
+   "o": [
+    "Al principi, perquè creua més corbes",
+    "Al final, perquè creua més corbes",
+    "En cap, perquè els camins no creuen corbes",
+    "Al mig, perquè va paral·lel a les corbes"
+   ],
+   "a": 0,
+   "e": "Pendent d'un camí:\n• Si creua corbes, puja o baixa. A l'esquerra en creua moltes en poc tros. ✔\n• Si va paral·lel a una corba, és gairebé pla, com a la dreta.",
+   "p": "13-14",
+   "niv": "D",
+   "img": "img/q/t14-09.jpg"
+  },
+  {
+   "id": "t14-g193",
+   "tema": 14,
+   "of": null,
+   "q": "El rellotge marca l'hora solar i la maneta de les hores apunta al sol. Cap a quina hora de l'esfera queda l'est?",
+   "o": [
+    "Cap a les 4",
+    "Cap a la 1",
+    "Cap a les 7",
+    "Cap a les 10"
+   ],
+   "a": 3,
+   "e": "Orientació amb un rellotge de manetes:\n• Pas 1: la bisectriu entre la maneta de les hores i les 12 assenyala el sud. És la línia llarga del dibuix: el sud queda cap a la 1.\n• Pas 2: mirant al sud, l'est és a l'esquerra, a 90º. A l'esfera, 90º són 3 hores: de la 1 cap enrere, les 10. ✔\n• Les 7 són el nord, i les 4, l'oest.",
+   "p": "20",
+   "niv": "M",
+   "img": "img/q/t14-02.jpg"
+  },
+  {
+   "id": "t14-g194",
+   "tema": 14,
+   "of": null,
+   "q": "Mires la Lluna tal com es veu al dibuix i vols caminar cap a l'est. Cap a on has d'anar?",
+   "o": [
+    "Enrere, d'esquena a la Lluna",
+    "Cap a la dreta",
+    "Recte, cap a l'interrogant",
+    "Cap a l'esquerra"
+   ],
+   "a": 3,
+   "e": "Orientació amb la Lluna:\n• Pas 1: la línia que uneix els dos extrems, allargada fins a l'horitzó, marca aproximadament el sud. És l'interrogant.\n• Pas 2: mirant al sud, l'est queda a l'esquerra. ✔\n• A la dreta hi ha l'oest, i a l'esquena, el nord.",
+   "p": "21",
+   "niv": "D",
+   "img": "img/q/t14-13.jpg"
+  },
+  {
+   "id": "t14-g195",
+   "tema": 14,
+   "of": null,
+   "q": "Quines constel·lacions són l'1 i la 2, que ajuden a trobar l'estel Polar?",
+   "o": [
+    "Cassiopea i l'Ossa Major",
+    "L'Ossa Menor i l'Ossa Major",
+    "Cassiopea i Orió",
+    "L'Ossa Major i Cassiopea"
+   ],
+   "a": 0,
+   "e": "Com es localitza la Polar:\n• 2, Ossa Major o Carro: les dues estrelles de l'extrem de la cullera hi apunten.\n• 1, Cassiopea, en forma de W: serveix quan l'Ossa Major no es veu. ✔\n• La Polar és a l'Ossa Menor.",
+   "p": "20",
+   "niv": "N",
+   "img": "img/q/t14-14.jpg"
+  },
+  {
+   "id": "t14-g196",
+   "tema": 14,
+   "of": null,
+   "q": "Quin tipus de camí de la cartografia operativa representa el dibuix 2?",
+   "o": [
+    "Primari",
+    "Terciari",
+    "Secundari",
+    "No accessible a BRP"
+   ],
+   "a": 2,
+   "e": "Camins segons si s'hi poden creuar dues BRP:\n• 1, primari: en qualsevol punt.\n• 2, secundari: només als trams més amples, cada 100-150 m. ✔\n• 3, terciari: no s'hi poden creuar.",
+   "p": "27",
+   "niv": "N",
+   "img": "img/q/t14-03.jpg"
+  },
+  {
+   "id": "t14-g197",
+   "tema": 14,
+   "of": null,
+   "q": "A la llegenda del mapa operatiu, quina fila marca un camí per on NO pot passar una BRP?",
+   "o": [
+    "La 3",
+    "La 4",
+    "La 5",
+    "La 2"
+   ],
+   "a": 1,
+   "e": "Files de la llegenda:\n• 4, no accessible a BRP: traç vermell discontinu. ✔\n• 1, primari; 2, secundari; 3, terciari: la BRP hi passa.\n• 5, no classificat: no se sap, cal comprovar-ho abans d'entrar-hi.",
+   "p": "28",
+   "niv": "D",
+   "img": "img/q/t14-10.jpg"
+  },
+  {
+   "id": "t14-g198",
+   "tema": 14,
+   "of": null,
+   "q": "Quina associació entre símbol i punt d'aigua és CORRECTA?",
+   "o": [
+    "2, dipòsit cobert; 4, bassa no accessible a helicòpters",
+    "3, dipòsit cobert; 5, punt natural accessible a helicòpters",
+    "1, punt d'aigua natural; 3, bassa o piscina",
+    "5, bassa d'ús públic; 6, dipòsit cobert"
+   ],
+   "a": 1,
+   "e": "Llegenda dels punts d'aigua:\n• Quadrat, bassa o piscina; triangle, punt natural; quadrat partit, dipòsit cobert.\n• Una T a sobre: accessible a helicòpters. Fons groc: ús públic. ✔",
+   "p": "28",
+   "niv": "D",
+   "img": "img/q/t14-06.jpg"
+  },
+  {
+   "id": "t14-g199",
+   "tema": 14,
+   "of": null,
+   "q": "Un helicòpter busca una piscina d'ús públic per carregar aigua. Quin símbol ha de buscar al mapa?",
+   "o": [
+    "El 6",
+    "L'1",
+    "El 4",
+    "El 5"
+   ],
+   "a": 0,
+   "e": "Cal que el símbol compleixi tres condicions:\n• Quadrat: bassa o piscina. T a sobre: accessible a helicòpters. Fons groc: ús públic. ✔\n• El 4 també és accessible, però no és d'ús públic.",
+   "p": "28",
+   "niv": "M",
+   "img": "img/q/t14-06.jpg"
+  },
+  {
+   "id": "t14-g200",
+   "tema": 14,
+   "of": null,
+   "q": "Arribes de nit a un carrer. Quin d'aquests símbols indica l'hidrant en servei més difícil de localitzar sobre el terreny?",
+   "o": [
+    "L'1",
+    "El 3",
+    "El 2",
+    "El 4"
+   ],
+   "a": 2,
+   "e": "Símbols dels hidrants:\n• 1, de columna: fàcil de veure.\n• 2, d'arqueta: queda a terra i costa més de localitzar. ✔\n• 3, no classificat: no se'n sap el tipus. 4, amb aspa: fa temps que no s'ha revisat.",
+   "p": "28",
+   "niv": "D",
+   "img": "img/q/t14-07.jpg"
+  },
+  {
+   "id": "t14-g201",
+   "tema": 14,
+   "of": null,
+   "q": "El full 342 a escala 1:50.000 es divideix en quatre mapes 1:25.000. Quin número té el de l'interrogant?",
+   "o": [
+    "342-2",
+    "342-1",
+    "342-4",
+    "342-3"
+   ],
+   "a": 3,
+   "e": "Els quatre mapes es numeren d'esquerra a dreta i de dalt a baix:\n• 1, nord-oest; 2, nord-est; 3, sud-oest; 4, sud-est.\n• L'interrogant és al sud-oest: 342-3. ✔",
+   "p": "31-32",
+   "niv": "N",
+   "img": "img/q/t14-01.jpg"
+  },
+  {
+   "id": "t14-g202",
+   "tema": 14,
+   "of": null,
+   "q": "Quines coordenades UTM té el punt P?",
+   "o": [
+    "X 398.750 i Y 4.608.350",
+    "X 397.250 i Y 4.608.650",
+    "X 398.350 i Y 4.608.750",
+    "X 399.750 i Y 4.609.350"
+   ],
+   "a": 0,
+   "e": "Se suma la distància dins del quadrat a la coordenada del seu origen:\n• Origen, cantonada inferior esquerra: X 398.000, Y 4.608.000.\n• X: 398.000 + 750. Y: 4.608.000 + 350. ✔",
+   "p": "30-31",
+   "niv": "D",
+   "img": "img/q/t14-11.jpg"
+  },
+  {
+   "id": "t14-g203",
+   "tema": 14,
+   "of": null,
+   "q": "Quin codi SOC té la secció marcada en vermell?",
+   "o": [
+    "28BJ04",
+    "29BJ09",
+    "09BJ28",
+    "28BJ09"
+   ],
+   "a": 3,
+   "e": "Codi SOC = quadrant + secció:\n• Quadrant 28BJ: 5 × 5 km, dos números i dues lletres.\n• Secció 09: un dels 25 quadrats d'1 × 1 km. ✔",
+   "p": "32-33",
+   "niv": "N",
+   "img": "img/q/t14-12.jpg"
+  },
+  {
+   "id": "t14-g204",
+   "tema": 14,
+   "of": null,
+   "q": "Quin codi SOC té el quadrat d'1 × 1 km que toca per l'est amb el 28BJ10?",
+   "o": [
+    "27BJ06",
+    "29BJ06",
+    "28BK06",
+    "28BJ11"
+   ],
+   "a": 1,
+   "e": "Cal passar al quadrant del costat:\n• Pas 1: la secció 10 és la darrera de la segona fila. A l'est comença un altre quadrant.\n• Pas 2: els números creixen d'oest a est: el quadrant següent és el 29BJ.\n• Pas 3: la primera secció de la segona fila és la 06. ✔\n• La 11 és a l'inici de la fila de sota.",
+   "p": "32-33",
+   "niv": "M",
+   "img": "img/q/t14-12.jpg"
   }
  ]
 }

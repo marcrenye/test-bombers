@@ -4390,6 +4390,108 @@
    "e": "Llei de Charles, amb la temperatura en kelvins:\n• Pas 1: 100 °C = 373 K; 473 °C = 746 K.\n• Pas 2: 746 / 373 = 2: el volum es duplica, 3.400 litres. ✔\n• 8.000 surt de fer la proporció amb graus Celsius.",
    "p": "20-24",
    "niv": "M"
+  },
+  {
+   "id": "t10-g189",
+   "tema": 10,
+   "of": null,
+   "q": "Quina partícula de l'àtom assenyala l'1 i quina càrrega té?",
+   "o": [
+    "L'electró, negativa",
+    "L'electró, positiva",
+    "El protó, positiva",
+    "El neutró, sense càrrega"
+   ],
+   "a": 0,
+   "e": "Parts de l'àtom:\n• Electrons: giren al voltant del nucli i tenen càrrega negativa. ✔\n• Protons (positius) i neutrons (sense càrrega): són al nucli.",
+   "p": "6",
+   "niv": "F",
+   "img": "img/q/t10-01.jpg"
+  },
+  {
+   "id": "t10-g190",
+   "tema": 10,
+   "of": null,
+   "q": "Quina associació entre dibuix i enllaç químic és CORRECTA?",
+   "o": [
+    "1, metàl·lic; 2, covalent",
+    "1, covalent; 2, iònic",
+    "2, metàl·lic; 3, covalent",
+    "1, iònic; 3, metàl·lic"
+   ],
+   "a": 3,
+   "e": "Tipus d'enllaç:\n• 1: el sodi cedeix un electró al clor, iònic.\n• 2: dos no-metalls comparteixen electrons, covalent.\n• 3: xarxa d'àtoms metàl·lics amb electrons lliures, metàl·lic. ✔",
+   "p": "8-9",
+   "niv": "N",
+   "img": "img/q/t10-05.jpg"
+  },
+  {
+   "id": "t10-g191",
+   "tema": 10,
+   "of": null,
+   "q": "Quin canvi d'estat és l'1 i què fa la substància amb l'energia?",
+   "o": [
+    "Sublimació, i en cedeix",
+    "Vaporització, i n'absorbeix",
+    "Sublimació, i n'absorbeix",
+    "Condensació a sòlid, i en cedeix"
+   ],
+   "a": 2,
+   "e": "El número 1 va directament de sòlid a gas:\n• És la sublimació. Passar a un estat menys ordenat demana energia. ✔\n• Vaporització (2): de líquid a gas. Condensació a sòlid (4): de gas a sòlid.",
+   "p": "16",
+   "niv": "N",
+   "img": "img/q/t10-04.jpg"
+  },
+  {
+   "id": "t10-g192",
+   "tema": 10,
+   "of": null,
+   "q": "En quins canvis d'estat la substància cedeix energia a l'entorn?",
+   "o": [
+    "1, 4 i 5",
+    "3, 4 i 6",
+    "1, 2 i 5",
+    "2, 3 i 4"
+   ],
+   "a": 1,
+   "e": "Les fletxes que baixen cap al sòlid cedeixen energia:\n• 3, condensació; 4, condensació a sòlid; 6, solidificació. ✔\n• 1, sublimació; 2, vaporització; 5, fusió: n'absorbeixen.",
+   "p": "16",
+   "niv": "D",
+   "img": "img/q/t10-04.jpg"
+  },
+  {
+   "id": "t10-g193",
+   "tema": 10,
+   "of": null,
+   "q": "Tenim CO₂ líquid a −40 °C. Si baixem la pressió fins a 1 atm i mantenim la temperatura, en quin estat queda segons el diagrama?",
+   "o": [
+    "Líquid",
+    "Sòlid",
+    "Sòlid i líquid alhora",
+    "Vapor"
+   ],
+   "a": 3,
+   "e": "Cal situar el punt final, −40 °C i 1 atm:\n• A 1 atm, la línia que separa sòlid i vapor és a −78,2 °C.\n• −40 °C queda a la dreta d'aquest punt: és vapor. ✔\n• De líquid no n'hi pot haver: a menys de 5,11 atm, la pressió del punt triple, no existeix.",
+   "p": "17-18",
+   "niv": "D",
+   "img": "img/q/t10-02.jpg"
+  },
+  {
+   "id": "t10-g194",
+   "tema": 10,
+   "of": null,
+   "q": "Segons aquest diagrama de l'aigua, en quin estat és a 200 °C i 220 atm?",
+   "o": [
+    "Sòlid",
+    "Líquid",
+    "Equilibri de sòlid i vapor",
+    "Vapor"
+   ],
+   "a": 1,
+   "e": "Cal situar el punt al diagrama:\n• 220 atm és la línia de dalt, i 200 °C queda entre 100 i 374 °C.\n• El punt és a l'esquerra de la corba, a la zona de líquid: la pressió impedeix que bulli. ✔\n• A 1 atm, a 200 °C seria vapor.",
+   "p": "17-18",
+   "niv": "D",
+   "img": "img/q/t10-03.jpg"
   }
  ]
 }

@@ -131,6 +131,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .timer{font:700 20px/1 "Barlow Condensed",system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:6px 10px;border-radius:10px;background:var(--line);white-space:nowrap}
 .timer.low{background:var(--red);color:#fff}
 .qimg{display:block;max-width:100%;max-height:70vh;margin:0 auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.qimg.inq{max-height:44vh;margin:0 auto 14px}
 .mini{display:flex;flex-direction:column;gap:6px;margin:8px 0}.mini div{padding:8px 10px;border:1px solid var(--line);border-radius:10px}
 .mini .ok{border-color:var(--ok);background:var(--okbg)}.mini .ko{border-color:var(--ko);background:var(--kobg,#fdecee)}
 .rev p{margin:4px 0}
@@ -228,6 +229,8 @@ const FUSIO={21:6};const tLab=t=>{t=+t;const f=Object.keys(FUSIO).filter(a=>FUSI
 const grpOf=q=>q.grp||FUSIO[q.tema]||q.tema;
 /* Simulacres importats per l'usuari: es guarden a store.sims (navegador + Drive), no al repositori públic */
 const imgSrc=v=>/^data:image\//.test(v)?v:"data/"+v;
+const imgQ=q=>q.img?`<a href="${esc(imgSrc(q.img))}" target="_blank" rel="noopener" title="Obrir la imatge a mida completa"><img class="qimg inq" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta"></a>`:"";
+const imgNext=()=>{const x=run&&run.items[run.i+1],q=x&&byId[x.id];if(q&&q.img)new Image().src=imgSrc(q.img)};
 function regSims(){
   const imp=Object.values(store.sims||{}).filter(m=>!m.del&&m.preguntes);
   SIMS=[...SIMS_WEB,...imp];
@@ -375,7 +378,7 @@ function repart(P,n){
   falta.forEach(([i,m])=>[0,1,2,3].filter(j=>j!==i).sort((a,b)=>Math.abs(a-i)-Math.abs(b-i)||(cfg.dif>=3?b-a:a-b)).forEach(j=>{const d=Math.min(m,hi[j]-c[j]);c[j]+=d;m-=d}));
   return K.map((k,i)=>[k,c[i],hi[i]]);
 }
-const filtT=q=>cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?!q.of:true;
+const filtT=q=>cfg.tipus==="imatge"?!!q.img:cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?!q.of:true;
 const filt=q=>filtT(q)&&(cfg.dm==="barra"||!cfg.niv.size||cfg.niv.has(nivOf(q)));
 let uiSave=false,uiDel=null,justDragged=false;
 const presetList=()=>Object.entries(store.presets).filter(([,v])=>!v.del).sort((a,b)=>(a[1].o??1e15+(a[1].c||0))-(b[1].o??1e15+(b[1].c||0)));
@@ -457,8 +460,8 @@ function viewSetup(){
     <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
-    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
-    <p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari."}[cfg.tipus]}</p>
+    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["imatge","Amb imatge"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
+    <p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari.",imatge:"Preguntes amb una figura del temari que cal mirar per contestar. De moment, dels temes 3 i 8 a 15."}[cfg.tipus]}</p>
   </div>
   <div class="sec" id="secDif"><h2>Dificultat</h2>
     <div class="seg">${[["barra","Barra de dificultat"],["tria","Triar nivells"]].map(([k,l])=>`<button data-dm="${k}" aria-pressed="${cfg.dm===k}">${l}</button>`).join("")}</div>
@@ -537,12 +540,14 @@ function viewQ(){
   <div class="card">
     <div class="tags">${tagHtml(q)}${vistaTag(q.id,!done)}${run.mode==="errors"?`<span class="tag">Repàs d'errors</span>`:""}</div>
     <p class="q">${esc(q.q)}</p>
+    ${imgQ(q)}
     ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
       return oRow(it,oi,`<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`,!done)}).join("")}
     ${done?`${fb}<p style="white-space:pre-line">${esc(q.e)}</p>${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
   </div>`;
   if(!done){app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;if(isX(it,v))return;it.pick=v;viewQ()});bindX(it,viewQ)}
   if(!done)mountPad(run.items[run.i]);
+  imgNext();
   const last=run.i===N-1;
   const pv=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior" title="Pregunta anterior">‹</button>`;
   barIn.innerHTML=pv+(done
@@ -574,19 +579,14 @@ function viewQ(){
   }
 }
 /* ---------- PISSARRA (només mentre la pregunta no està validada; no es guarda res) ---------- */
-let padShow=false,padEl=null,padItem=null,imgShow=false;
+let padShow=false,padEl=null,padItem=null;
 function mountPad(item){
   const slot=document.getElementById("padSlot");if(!slot)return;
-  if(padItem!==item){padItem=item;padEl=null;padShow=false;imgShow=false}
-  const q=byId[item.id],hasImg=!!(q&&q.img);
-  if(imgShow&&hasImg){slot.innerHTML=`<div class="row" style="margin-bottom:8px"><button class="pill" id="padOpen">✎ Obrir pissarra</button><button class="pill" id="imgHide">Amagar imatge</button></div><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta">`;
-    document.getElementById("padOpen").onclick=()=>{padShow=true;imgShow=false;mountPad(item)};
-    document.getElementById("imgHide").onclick=()=>{imgShow=false;mountPad(item)};return}
-  if(!padShow){slot.innerHTML=`<div class="row"><button class="pill" id="padOpen">✎ Obrir pissarra</button>${hasImg?`<button class="pill" id="imgOpen">🖼 Veure imatge</button>`:""}</div>`;
-    document.getElementById("padOpen").onclick=()=>{padShow=true;imgShow=false;mountPad(item)};
-    if(hasImg)document.getElementById("imgOpen").onclick=()=>{imgShow=true;padShow=false;mountPad(item)};return}
+  if(padItem!==item){padItem=item;padEl=null;padShow=false}
+  if(!padShow){slot.innerHTML=`<div class="row"><button class="pill" id="padOpen">✎ Obrir pissarra</button></div>`;
+    document.getElementById("padOpen").onclick=()=>{padShow=true;mountPad(item)};return}
   if(!padEl)padEl=makePad();
-  slot.innerHTML="";if(hasImg){const r=document.createElement("div");r.className="row";r.style.marginBottom="8px";r.innerHTML=`<button class="pill" id="imgOpen">🖼 Veure imatge</button>`;slot.appendChild(r);r.querySelector("button").onclick=()=>{imgShow=true;padShow=false;mountPad(item)}}
+  slot.innerHTML="";
   slot.appendChild(padEl);
   if(!padEl._sized)sizePad(padEl);
 }
@@ -661,11 +661,12 @@ function viewExam(){
   <div class="card">
     <div class="tags"><span class="tag">Pregunta ${run.i+1}</span>${it.res?`<span class="tag of">Reserva</span>`:""}<span class="tag code">${esc(q.id)}</span></div>
     <p class="q">${esc(q.q)}</p>
+    ${imgQ(q)}
     ${it.order.map((oi,k)=>oRow(it,oi,`<button class="opt${oi===it.pick?" sel":""}" data-o="${oi}"><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`,true)).join("")}
     <div id="padSlot"></div>
   </div>`;
   app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;if(isX(it,v))return;it.pick=it.pick===v?null:v;viewExam()});bindX(it,viewExam);
-  mountPad(it);
+  mountPad(it);imgNext();
   barIn.innerHTML=`<button class="btn s nav" id="pv" ${run.i===0?"disabled":""} aria-label="Pregunta anterior">‹</button><button class="btn p" id="fin">Finalitzar</button><button class="btn s nav" id="nx" ${run.i===N-1?"disabled":""} aria-label="Pregunta següent">›</button>`;
   bar.hidden=false;
   document.getElementById("pv").onclick=()=>{if(run.i>0){run.i--;viewExam();scrollTo(0,0)}};
@@ -736,7 +737,7 @@ function viewResult(){
     <p class="formula">Criteri de la convocatòria: Q = (A − E/4) × 8 / N = (${A} − ${E}/4) × 8 / ${N}${raw<0?" (resultat negatiu, es mostra 0)":""}.</p>
   </div>
   <div class="card"><h2 style="font-size:22px">Repàs: ${bad.length?bad.length+" preguntes per revisar":"cap error, perfecte!"}</h2>
-    ${bad.map(x=>{const q=byId[x.id];return `<div class="rev"><div class="tags">${tagHtml(q)}</div><p><b>${esc(q.q)}</b></p>
+    ${bad.map(x=>{const q=byId[x.id];return `<div class="rev"><div class="tags">${tagHtml(q)}</div><p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
       ${x.pick!==null?`<p style="color:var(--ko)">La teva: ${esc(q.o[x.pick])}</p>`:`<p class="hint">En blanc</p>`}
       <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint" style="white-space:pre-line">${esc(q.e)}</p><span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
     ${bad.length?`<p class="hint" style="margin-top:12px">Totes aquestes preguntes ja són a l'apartat Errors.</p>`:""}
