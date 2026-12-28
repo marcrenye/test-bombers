@@ -19,7 +19,8 @@
    ],
    "a": 1,
    "e": "El diferencial permet que les rodes motrius girin a velocitats diferents, perquè en un revolt cada roda dibuixa un radi diferent (apartat 5.5):\n• Roda exterior al gir: fa més recorregut i va més ràpida. ✔\n• Roda interior al gir: fa menys recorregut i va més lenta.\n• Rodes solidàries: és el que passa quan es bloqueja el diferencial, no la seva funció.\nParany: una opció inverteix les velocitats (interior més ràpida).",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-o002",
@@ -37,7 +38,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 6.1, cal distingir:\n• Seguretat activa (ajuda a prevenir l'accident): frens, pneumàtics, suspensió, direcció assistida, ABS, control de tracció, ESP.\n• Seguretat passiva (redueix les lesions un cop el xoc és inevitable): vidres laminats, cinturons, airbags, reposacaps, carrosseria deformable, eCall.\nPer tant, el coixí de seguretat (airbag) és l'element de seguretat passiva. ✔",
-   "p": "20-22"
+   "p": "20-22",
+   "niv": "F"
   },
   {
    "id": "t19-o003",
@@ -55,7 +57,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 6.1, cal distingir:\n• Seguretat activa (ajuda a prevenir l'accident): frens, pneumàtics, suspensió, direcció assistida, ABS, control de tracció, ESP.\n• Seguretat passiva (redueix les lesions un cop el xoc és inevitable): airbags, cinturons, reposacaps, carrosseria deformable que absorbeix energia, vidres laminats, eCall.\nPer tant, l'ABS és l'element de seguretat activa. ✔",
-   "p": "20-21"
+   "p": "20-21",
+   "niv": "F"
   },
   {
    "id": "t19-o004",
@@ -73,7 +76,8 @@
    ],
    "a": 0,
    "e": "En els 4x4 opcionals la tracció total no s'ha d'usar sobre asfalt o superfícies molt adherents perquè pot causar trencaments o desgast prematur; en el 4x4 permanent no augmenta el risc de trencament en terrenys adherents.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-o005",
@@ -91,7 +95,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 6.1, cada sistema electrònic té una funció:\n• ABS: evita el bloqueig de les rodes en frenades fortes; allibera i aplica pressió als frens moltes vegades per segon.\n• ESP (ESC, VDC, VSC...): control d'estabilitat; evita derrapatges frenant rodes concretes i corregeix la trajectòria si no coincideix amb el volant. ✔\n• Control de tracció (ASR, TCS, TC): evita que les rodes patinin en acceleracions fortes; redueix parell, talla injecció o frena la roda.\nL'HHC no surt al manual.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t19-o006",
@@ -109,7 +114,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.1, la cadena cinemàtica segueix aquest ordre:\n• Motor: genera l'energia.\n• Embragatge: connecta o desconnecta el motor de la resta de la transmissió.\n• Caixa de canvis: adapta les revolucions del motor per obtenir més força o més velocitat.\n• Palier i arbre de transmissió: transmeten el moviment de la caixa de canvis cap als eixos.\n• Pont diferencial: reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents.\n• Rodes: on l'energia es transforma en moviment.\nPer tant, l'ordre correcte és motor, embragatge, caixa de canvis, arbre de transmissió, diferencial, semieixos i rodes. ✔\nParany: una opció posa l'embragatge després de la caixa de canvis.",
-   "p": "12-13"
+   "p": "12-13",
+   "niv": "N"
   },
   {
    "id": "t19-g001",
@@ -124,7 +130,8 @@
    ],
    "a": 1,
    "e": "La conducció d'emergència és el desplaçament quan el vehicle actua com a prioritari en serveis que requereixen resposta ràpida i immediata per protegir vides, béns o el medi.",
-   "p": "5"
+   "p": "5",
+   "niv": "F"
   },
   {
    "id": "t19-g002",
@@ -139,7 +146,8 @@
    ],
    "a": 3,
    "e": "El manual diu que la finalitat no és escurçar el temps a qualsevol preu, sinó reduir els riscos en el trajecte i minimitzar el temps global de la intervenció.",
-   "p": "5"
+   "p": "5",
+   "niv": "F"
   },
   {
    "id": "t19-g003",
@@ -154,7 +162,8 @@
    ],
    "a": 0,
    "e": "Els vehicles de bombers són molt més pesats, voluminosos i amb un centre de gravetat elevat, la qual cosa afecta la maniobrabilitat, el fre i l'estabilitat.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t19-g004",
@@ -169,7 +178,8 @@
    ],
    "a": 2,
    "e": "Circular en comboi requereix mantenir distàncies de seguretat i adaptar la velocitat al vehicle més lent o al més condicionat per la via.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t19-g005",
@@ -184,7 +194,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 2.4, la circulació en comboi exigeix una disciplina operativa estricta:\n• No fer avançaments innecessaris; avançar entre vehicles del comboi per guanyar temps és el contrari. ✔\n• Mantenir la línia de visió entre vehicles.\n• Facilitar la incorporació a vies ràpides.\n• No bloquejar cruïlles o interseccions.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t19-g006",
@@ -199,7 +210,8 @@
    ],
    "a": 2,
    "e": "Segons els apartats 3.1.1 i 3.2, l'ús de les sirenes té aquestes regles:\n• Només en serveis d'urgència i sempre simultàniament amb els llums. ✔\n• No s'han de fer servir sols, sense llums.\n• No s'han d'usar de forma continuada: només quan siguin realment necessàries.\n• Cal reduir-ne l'ús en zones escolars, de nit i en la fase final d'un servei d'autòlisi.",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t19-g007",
@@ -214,7 +226,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 3.1.2, els llums de senyalització visual han de ser:\n• Color: blau, segons la normativa estatal.\n• Ubicació obligatòria: a la part superior i davantera del vehicle. ✔\n• Ubicació opcional: a la part posterior, si no és visible el frontal.\nEls colors ambre i vermell no són els que diu el manual.",
-   "p": "7"
+   "p": "7",
+   "niv": "N"
   },
   {
    "id": "t19-g008",
@@ -229,7 +242,8 @@
    ],
    "a": 1,
    "e": "La prioritat de pas només és efectiva quan el vehicle circula amb els senyals lluminosos i acústics activats simultàniament.",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t19-g009",
@@ -244,7 +258,8 @@
    ],
    "a": 2,
    "e": "Es recomana reduir-ne l'ús en zones escolars o durant la nit, quan pot generar alarma innecessària o confusió.",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t19-g010",
@@ -259,7 +274,8 @@
    ],
    "a": 0,
    "e": "Es recomana desactivar sirenes i llums prioritaris en la fase final, sempre que no comprometi la seguretat viària, per reduir l'impacte emocional i afavorir una aproximació discreta.",
-   "p": "7-8"
+   "p": "7-8",
+   "niv": "N"
   },
   {
    "id": "t19-g011",
@@ -274,7 +290,8 @@
    ],
    "a": 1,
    "e": "En els vehicles amb tracció 4x4 opcional és responsabilitat del conductor activar-la abans d'entrar en camins on hi hagi baixa adherència.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t19-g012",
@@ -289,7 +306,8 @@
    ],
    "a": 3,
    "e": "Per activar la reductora cal aturar completament el vehicle perquè els engranatges de la caixa de transferència no pateixin danys; mai s'ha de connectar en moviment.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t19-g013",
@@ -304,7 +322,8 @@
    ],
    "a": 3,
    "e": "Als camins forestals és fàcil trobar situacions on una roda pot perdre el contacte amb el terra (encreuament de ponts).",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t19-g014",
@@ -319,7 +338,8 @@
    ],
    "a": 1,
    "e": "Sempre s'han de bloquejar abans d'entrar en una zona complicada i mai quan el vehicle ja està encallat, ja que es poden danyar els mecanismes.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t19-g015",
@@ -334,7 +354,8 @@
    ],
    "a": 0,
    "e": "Mai no s'han de bloquejar diferencials en asfalt o terreny amb bona adherència: pot generar desgast prematur, sobreescalfament o ruptura de paliers.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t19-g016",
@@ -349,7 +370,8 @@
    ],
    "a": 2,
    "e": "Es recomana mantenir una marxa llarga amb revolucions baixes, no aturar-se a mitja pujada i usar el fre motor en baixades prolongades.",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t19-g017",
@@ -364,7 +386,8 @@
    ],
    "a": 0,
    "e": "Cal utilitzar sempre que sigui possible el fre motor en baixades prolongades per prevenir el sobreescalfament dels frens.",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t19-g018",
@@ -379,7 +402,8 @@
    ],
    "a": 3,
    "e": "Cal verificar profunditat i força de l'aigua: un vehicle pot perdre l'adherència amb molt poca fondària si hi ha velocitat lateral.",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t19-g019",
@@ -394,7 +418,8 @@
    ],
    "a": 2,
    "e": "Els talussos amb terra sobreposada poden no tenir la resistència esperada i es pot córrer el risc de bolcada en cas de fallada del terreny.",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t19-g020",
@@ -409,7 +434,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 4.2, amb pluja la il·luminació ha de ser:\n• Llums curts i, si cal, antiboira posteriors. ✔\n• Llums llargs: cal evitar-los si la pluja és intensa, perquè es reflecteixen.\nEls llums de posició sols o els antiboira davanters no són el que diu el manual.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t19-g021",
@@ -424,7 +450,8 @@
    ],
    "a": 0,
    "e": "En condicions de pluja un mal estat dels pneumàtics pot accentuar l'hidroplanatge o aquaplaning.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t19-g022",
@@ -439,7 +466,8 @@
    ],
    "a": 3,
    "e": "Segons l'art. 106 del Codi de circulació cal utilitzar la il·luminació adequada, evitar els llums llargs, reduir molt la velocitat i ampliar la distància de seguretat.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t19-g023",
@@ -454,7 +482,8 @@
    ],
    "a": 1,
    "e": "Per sota dels 7 °C els pneumàtics convencionals perden gran part de la seva capacitat d'adherència.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t19-g024",
@@ -469,7 +498,8 @@
    ],
    "a": 2,
    "e": "El manual recomana col·locar les cadenes correctament: al darrere en vehicles pesants.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t19-g025",
@@ -484,7 +514,8 @@
    ],
    "a": 3,
    "e": "Amb cadenes cal evitar superar els 40 o 50 km/h, conduir suaument, usar-les només sobre neu o gel i muntar-les abans d'entrar a la zona complicada.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t19-g026",
@@ -499,7 +530,8 @@
    ],
    "a": 0,
    "e": "El risc és especialment alt en trams elevats, ponts, túnels o zones exposades de carretera.",
-   "p": "12"
+   "p": "12",
+   "niv": "F"
   },
   {
    "id": "t19-g027",
@@ -514,7 +546,8 @@
    ],
    "a": 2,
    "e": "La cadena cinemàtica és el conjunt de components que transmeten la força generada pel motor fins a les rodes, transformant l'energia mecànica en moviment.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t19-g028",
@@ -529,7 +562,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.1, cada element de la cadena cinemàtica té una funció:\n• Motor: genera l'energia.\n• Embragatge: connecta o desconnecta el motor de la resta de la transmissió. ✔\n• Caixa de canvis: adapta les revolucions del motor per obtenir més força o més velocitat.\n• Palier i arbre de transmissió: transmeten el moviment de la caixa de canvis cap als eixos.\n• Pont diferencial: reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents.\n• Rodes: on l'energia es transforma en moviment.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t19-g029",
@@ -544,7 +578,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.1, cada element de la cadena cinemàtica té una funció:\n• Motor: genera l'energia.\n• Embragatge: connecta o desconnecta el motor de la resta de la transmissió.\n• Caixa de canvis: adapta les revolucions del motor per obtenir més força o més velocitat.\n• Palier i arbre de transmissió: transmeten el moviment de la caixa de canvis cap als eixos.\n• Pont diferencial: reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents. ✔\n• Rodes: on l'energia es transforma en moviment.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t19-g030",
@@ -559,7 +594,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.2, els tipus de tracció són:\n• Tracció posterior (propulsió): habitual en vehicles pesants; millor estabilitat amb càrrega. ✔\n• Tracció davantera: més comuna en vehicles lleugers; eficient però menys estable en pendents i amb càrrega.\n• Tracció total (4x4 o AWD): reparteix el moviment a les quatre rodes; essencial en fang, neu o camins forestals.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t19-g031",
@@ -574,7 +610,8 @@
    ],
    "a": 3,
    "e": "És habitual l'ús del fre motor i del retardador o «intarder» com a dispositiu auxiliar en vehicles pesants.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t19-g032",
@@ -589,7 +626,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.3.2, cada element de la suspensió té una funció:\n• Amortidors: treballen amb oli o gas comprimit i controlen el moviment dels molls. ✔\n• Molls: suporten el pes del vehicle i absorbeixen els impactes.\n• Barres estabilitzadores: eixos metàl·lics flexibles que uneixen les suspensions de les rodes d'un mateix eix i redueixen el balanceig.\nLes bosses d'aire són dels molls pneumàtics.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t19-g033",
@@ -604,7 +642,8 @@
    ],
    "a": 3,
    "e": "El mal estat dels amortidors provoca augment del temps de frenada, desgast irregular dels pneumàtics i pèrdua d'estabilitat en corbes.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t19-g034",
@@ -619,7 +658,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions. ✔\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes.\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment.\nLes barres estabilitzadores no són molls.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t19-g035",
@@ -634,7 +674,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions.\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes. ✔\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t19-g036",
@@ -649,7 +690,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions.\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes.\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment. ✔\nUnir les rodes d'un mateix eix per evitar el balanceig és la funció de les barres estabilitzadores.",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t19-g037",
@@ -664,7 +706,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.3.2, cada element de la suspensió té una funció:\n• Amortidors: treballen amb oli o gas comprimit i controlen el moviment dels molls.\n• Molls: suporten el pes del vehicle i absorbeixen els impactes.\n• Barres estabilitzadores: eixos metàl·lics flexibles que uneixen les suspensions de les rodes d'un mateix eix i redueixen el balanceig. ✔\nLes làmines superposades són les ballestes.",
-   "p": "15-16"
+   "p": "15-16",
+   "niv": "N"
   },
   {
    "id": "t19-g038",
@@ -679,7 +722,8 @@
    ],
    "a": 3,
    "e": "Cada mecanisme de la transmissió té una funció (apartats 5.1, 5.4, 5.5 i 5.7):\n• Caixa de transferència: reparteix el parell motor de la caixa de canvis cap als eixos davanter i posterior. ✔\n• Diferencial: permet que les rodes d'un mateix eix girin a velocitats diferents en una corba.\n• Embragatge: connecta o desconnecta el motor de la resta de la transmissió.\n• Presa de força: mou elements auxiliars com la bomba d'aigua.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-g039",
@@ -694,7 +738,8 @@
    ],
    "a": 2,
    "e": "La reductora és útil fora d'asfalt, en marxa enrere a llargues distàncies o quan cal moure's a baixa velocitat sense canviar constantment de marxa.",
-   "p": "16"
+   "p": "16",
+   "niv": "F"
   },
   {
    "id": "t19-g040",
@@ -709,7 +754,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.4, els canvis a la caixa de transferència es fan així:\n• De 2H a 4H (4x4 opcional): en marxa, a menys de 40 km/h i en línia recta. ✔\n• De 4H a 4L o de 4L a 4H: cal aturar-se completament i passar per punt mort.\n• De 4H a 2H: no cal aturar el vehicle.\n• 4x4 permanent, entre marxes llargues i curtes: sempre cal aturar-se i passar per punt mort.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-g041",
@@ -724,7 +770,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.4, els canvis a la caixa de transferència es fan així:\n• De 2H a 4H (4x4 opcional): en marxa, a menys de 40 km/h i en línia recta.\n• De 4H a 4L o de 4L a 4H: cal aturar-se completament i passar per punt mort. ✔\n• De 4H a 2H: no cal aturar el vehicle.\n• 4x4 permanent, entre marxes llargues i curtes: sempre cal aturar-se i passar per punt mort.",
-   "p": "16"
+   "p": "16",
+   "niv": "F"
   },
   {
    "id": "t19-g042",
@@ -739,7 +786,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.5.1, hi ha tres tipus de diferencials:\n• Diferencials que no es bloquegen: sense mecanisme de bloqueig; si una roda perd adherència, tota la força va a aquesta roda i el vehicle queda aturat (turismes 4x2 convencionals). ✔\n• De bloqueig manual: els activa el conductor; habituals en vehicles pesants de la DGPEIS, fins a tres diferencials amb sistema pneumàtic; les rodes giren solidàriament.\n• Autoblocants: es bloquegen automàticament quan detecten pèrdua de tracció (cons de fricció, discos de fricció, viscoacoblador, Torsen, Haldex).",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-g043",
@@ -754,7 +802,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.5.1, hi ha tres tipus de diferencials:\n• Diferencials que no es bloquegen: sense mecanisme de bloqueig; si una roda perd adherència, tota la força va a aquesta roda i el vehicle queda aturat (turismes 4x2 convencionals).\n• De bloqueig manual: els activa el conductor; habituals en vehicles pesants de la DGPEIS, fins a tres diferencials amb sistema pneumàtic; les rodes giren solidàriament. ✔\n• Autoblocants: es bloquegen automàticament quan detecten pèrdua de tracció (cons de fricció, discos de fricció, viscoacoblador, Torsen, Haldex).",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-g044",
@@ -769,7 +818,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.5.1, els diferencials autoblocants poden ser:\n• De cons de fricció.\n• De discos de fricció.\n• Viscoacoblador.\n• Torsen.\n• Haldex.\nL'intarder no és un diferencial, sinó un retardador de frenada. ✔",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-g045",
@@ -784,7 +834,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.5.2, el bloqueig dels diferencials en moviment segueix aquestes regles:\n• Ordre: primer el central (o longitudinal), després el posterior i finalment l'anterior. ✔\n• Central: es pot bloquejar fins a 40 km/h i en línia recta.\n• Posterior: fins a 5 km/h i en línia recta.\n• Anterior: fins a 5 km/h i en línia recta, però impedeix qualsevol gir.",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-g046",
@@ -799,7 +850,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.5.2, el bloqueig dels diferencials en moviment segueix aquestes regles:\n• Ordre: primer el central (o longitudinal), després el posterior i finalment l'anterior.\n• Central: es pot bloquejar fins a 40 km/h i en línia recta. ✔\n• Posterior: fins a 5 km/h i en línia recta.\n• Anterior: fins a 5 km/h i en línia recta, però impedeix qualsevol gir.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-g047",
@@ -814,7 +866,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.5.2, el bloqueig dels diferencials en moviment segueix aquestes regles:\n• Ordre: primer el central (o longitudinal), després el posterior i finalment l'anterior.\n• Central: es pot bloquejar fins a 40 km/h i en línia recta.\n• Posterior: fins a 5 km/h i en línia recta.\n• Anterior: fins a 5 km/h i en línia recta, però impedeix qualsevol gir. ✔",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-g048",
@@ -829,7 +882,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.6, hi ha tres angles principals:\n• Angle d'atac (frontal): angle màxim entre el terra i la part frontal abans que el para-xocs toqui l'obstacle. ✔\n• Angle de sortida (posterior): el mateix a la part del darrere; indica si es pot baixar d'un pendent sense tocar la part posterior.\n• Angle ventral o de panxa: permet superar un obstacle central (com una cresta) sense que el xassís toqui el terra.\nL'angle de bolcada no és cap dels tres.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t19-g049",
@@ -844,7 +898,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.6, hi ha tres angles principals:\n• Angle d'atac (frontal): angle màxim entre el terra i la part frontal abans que el para-xocs toqui l'obstacle.\n• Angle de sortida (posterior): el mateix a la part del darrere; indica si es pot baixar d'un pendent sense tocar la part posterior.\n• Angle ventral o de panxa: permet superar un obstacle central (com una cresta) sense que el xassís toqui el terra. ✔\nL'angle de deriva no surt al manual.",
-   "p": "19"
+   "p": "19",
+   "niv": "F"
   },
   {
    "id": "t19-g050",
@@ -859,7 +914,8 @@
    ],
    "a": 0,
    "e": "Cada mecanisme té una funció (apartats 5.4, 6.1 i 5.7):\n• Presa de força: aprofita l'energia de la cadena cinemàtica per moure elements auxiliars (bomba d'aigua, sistemes hidràulics). ✔\n• Caixa de transferència: reparteix el parell entre els eixos davanter i posterior.\n• Reductora: augmenta la força sacrificant velocitat.\n• Control de tracció: evita que les rodes patinin en acceleracions fortes.",
-   "p": "19"
+   "p": "19",
+   "niv": "F"
   },
   {
    "id": "t19-g051",
@@ -874,7 +930,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.8, les alertes del quadre de comandament són de dos colors:\n• Taronja: cal continuar amb precaució i revisar el problema aviat.\n• Vermell: cal aturar el vehicle immediatament. ✔",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t19-g052",
@@ -889,7 +946,8 @@
    ],
    "a": 3,
    "e": "Un bon conductor no ha de solucionar l'avaria (tasca del taller), però sí detectar-la, descriure-la i actuar de manera segura; el manteniment preventiu és responsabilitat directa seva.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t19-g053",
@@ -904,7 +962,8 @@
    ],
    "a": 3,
    "e": "Malgrat frens, pneumàtics, ABS, ESP, etc., el factor més important de seguretat continua sent la conducció del propi conductor.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t19-g054",
@@ -919,7 +978,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 6.1, les dates d'obligatorietat són:\n• ABS: obligatori als vehicles nous de la UE des del 2004. ✔\n• Airbags: obligatoris als vehicles fabricats a la UE des del 2006.\n• ESP: obligatori a la UE des del 2014.\n• eCall: obligatori a Europa des del 2018.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t19-g055",
@@ -934,7 +994,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 6.1, les dates d'obligatorietat són:\n• ABS: obligatori als vehicles nous de la UE des del 2004.\n• Airbags: obligatoris als vehicles fabricats a la UE des del 2006.\n• ESP: obligatori a la UE des del 2014. ✔\n• eCall: obligatori a Europa des del 2018.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t19-g056",
@@ -949,7 +1010,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 6.1, cada sistema electrònic té una funció:\n• ABS: evita el bloqueig de les rodes en frenades fortes; allibera i aplica pressió als frens moltes vegades per segon.\n• ESP (ESC, VDC, VSC...): control d'estabilitat; evita derrapatges frenant rodes concretes i corregeix la trajectòria si no coincideix amb el volant.\n• Control de tracció (ASR, TCS, TC): evita que les rodes patinin en acceleracions fortes; redueix parell, talla injecció o frena la roda. ✔\nL'avís de canvi involuntari de carril és una altra ajuda a la conducció.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t19-g057",
@@ -964,7 +1026,8 @@
    ],
    "a": 1,
    "e": "Els vidres laminats tenen dues capes de vidre unides amb una làmina adhesiva i, en cas d'impacte, es mantenen enganxats.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t19-g058",
@@ -979,7 +1042,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 6.1, les dates d'obligatorietat són:\n• ABS: obligatori als vehicles nous de la UE des del 2004.\n• Airbags: obligatoris als vehicles fabricats a la UE des del 2006. ✔\n• ESP: obligatori a la UE des del 2014.\n• eCall: obligatori a Europa des del 2018.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t19-g059",
@@ -994,7 +1058,8 @@
    ],
    "a": 2,
    "e": "El centre del reposacaps ha de quedar a l'alçada de les orelles i en posició vertical.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g060",
@@ -1009,7 +1074,8 @@
    ],
    "a": 3,
    "e": "L'eCall és un sistema automàtic d'avís que, mitjançant GPS i targeta SIM, envia una trucada al 112 amb la posició exacta i dades del vehicle.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g061",
@@ -1024,7 +1090,8 @@
    ],
    "a": 3,
    "e": "La carrosseria té zones d'absorció programada, però la cabina de seguretat es manté rígida per evitar intrusions: és la «cel·la de supervivència».",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g062",
@@ -1039,7 +1106,8 @@
    ],
    "a": 1,
    "e": "El manual diu que tots els ocupants han de portar el cinturó cordat durant tot el trajecte, sense excepció, i remarca que molts accidents de trànsit a Bombers es produeixen en trajectes no urgents. L'EPI s'ha de posar abans de sortir, no en marxa.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t19-g063",
@@ -1054,7 +1122,8 @@
    ],
    "a": 1,
    "e": "El cap de sortida és qui valora si cal portar tot l'EPI abans del trajecte o es pot completar en arribar.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t19-g064",
@@ -1069,7 +1138,8 @@
    ],
    "a": 2,
    "e": "El conductor no pot utilitzar taps ni protectors d'oïda que redueixin la seva capacitat auditiva, ja que ha de percebre els senyals i sorolls.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t19-g065",
@@ -1084,7 +1154,8 @@
    ],
    "a": 2,
    "e": "El conductor i el cap de sortida han de definir prèviament l'itinerari més segur i ràpid amb eines operatives (cartografia, fitxes de risc FOER...).",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t19-g066",
@@ -1099,7 +1170,8 @@
    ],
    "a": 0,
    "e": "El conductor ha de mantenir les mans a les posicions de les «9 i les 3» del volant.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t19-g067",
@@ -1114,7 +1186,8 @@
    ],
    "a": 3,
    "e": "A l'arribada cal restaurar l'operativitat, garantir combustible i AdBlue suficients i deixar endollats els vehicles de nova generació.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t19-g068",
@@ -1129,7 +1202,8 @@
    ],
    "a": 0,
    "e": "La conducció d'emergència autoritza l'ús de senyals acústics i lluminosos i permet aplicar excepcions a la normativa general del trànsit, sempre amb criteri i responsabilitat; no és una via lliure absoluta.",
-   "p": "5"
+   "p": "5",
+   "niv": "F"
   },
   {
    "id": "t19-g069",
@@ -1144,7 +1218,8 @@
    ],
    "a": 1,
    "e": "La càrrega (aigua, eines, personal i accessoris elevats) genera inèrcies importants i un risc més alt de bolcada; el centre de gravetat dels vehicles de bombers és elevat, no baix.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t19-g070",
@@ -1159,7 +1234,8 @@
    ],
    "a": 2,
    "e": "El manual diu que el conductor assumeix una doble responsabilitat: la seguretat de tot l'equip i la correcta arribada al lloc del servei.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t19-g071",
@@ -1174,7 +1250,8 @@
    ],
    "a": 3,
    "e": "El comboi és una formació organitzada que permet desplaçar més d'un vehicle d'emergència de forma coordinada.",
-   "p": "6"
+   "p": "6",
+   "niv": "F"
   },
   {
    "id": "t19-g072",
@@ -1189,7 +1266,8 @@
    ],
    "a": 0,
    "e": "L'ús excessiu o inadequat de la sirena pot resultar contraproduent: genera confusió, reaccions inesperades o estrès en altres conductors.",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t19-g073",
@@ -1204,7 +1282,8 @@
    ],
    "a": 1,
    "e": "Cal aturar el vehicle perquè el sistema d'engranatges de la caixa de transferència no pateixi danys i pugui encaixar correctament; connectar-la en moviment pot provocar avaries greus.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t19-g074",
@@ -1219,7 +1298,8 @@
    ],
    "a": 2,
    "e": "Els bloquejadors permeten repartir de manera equilibrada la força del motor a les rodes, evitant que només girin les que tenen menys adherència.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t19-g075",
@@ -1234,7 +1314,8 @@
    ],
    "a": 3,
    "e": "En la travessa de guals o torrents cal verificar prèviament la profunditat i la força de l'aigua.",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t19-g076",
@@ -1249,7 +1330,8 @@
    ],
    "a": 0,
    "e": "La pluja disminueix considerablement l'adherència dels pneumàtics, allarga la distància de frenada i redueix notablement la visibilitat.",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t19-g077",
@@ -1264,7 +1346,8 @@
    ],
    "a": 1,
    "e": "Amb pluja cal utilitzar el fre motor i la retenció mecànica en comptes de frenar bruscament amb el pedal, per evitar bloquejos de rodes.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t19-g078",
@@ -1279,7 +1362,8 @@
    ],
    "a": 2,
    "e": "El volum i el pes del vehicle poden fer pensar que pot travessar zones inundades, però l'aigua arrossegada pot tenir molta més força de la que sembla i desestabilitzar-lo fàcilment.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t19-g079",
@@ -1294,7 +1378,8 @@
    ],
    "a": 3,
    "e": "El gel, sobretot quan no és visible (gel negre), pot causar una pèrdua total d'adherència.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t19-g080",
@@ -1309,7 +1394,8 @@
    ],
    "a": 0,
    "e": "L'apartat 4.4 recomana, per a la conducció amb neu i gel:\n• Evitar les frenades brusques.\n• Utilitzar marxes llargues; per tant, «marxes curtes amb revolucions altes» és la que no recull. ✔\n• Col·locar les cadenes correctament (al darrere en vehicles pesants).\n• Ajustar la pressió dels pneumàtics segons el gruix de neu.\n• Conduir sobre les roderes d'altres vehicles.\n• Usar el fre motor amb precaució.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t19-g081",
@@ -1324,7 +1410,8 @@
    ],
    "a": 1,
    "e": "Les cadenes s'han de muntar abans d'entrar a la zona complicada, només s'usen sobre neu o gel i cal revisar-ne periòdicament la tensió.",
-   "p": "12"
+   "p": "12",
+   "niv": "F"
   },
   {
    "id": "t19-g082",
@@ -1339,7 +1426,8 @@
    ],
    "a": 2,
    "e": "Amb vent fort cal reduir la velocitat, anticipar els cops de vent segons la morfologia del terreny i mantenir una presa ferma del volant.",
-   "p": "12"
+   "p": "12",
+   "niv": "F"
   },
   {
    "id": "t19-g083",
@@ -1354,7 +1442,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.1, cada element de la cadena cinemàtica té una funció:\n• Motor: genera l'energia.\n• Embragatge: connecta o desconnecta el motor de la resta de la transmissió.\n• Caixa de canvis: adapta les revolucions del motor per obtenir més força o més velocitat. ✔\n• Palier i arbre de transmissió: transmeten el moviment de la caixa de canvis cap als eixos.\n• Pont diferencial: reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents.\n• Rodes: on l'energia es transforma en moviment.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t19-g084",
@@ -1369,7 +1458,8 @@
    ],
    "a": 0,
    "e": "L'apartat 5.1 demana identificar aquests indicis de problema a la cadena cinemàtica:\n• Dificultat per canviar de marxa o engranatge que «rasca».\n• Vibracions o cops en arrencar o frenar.\n• Sons metàl·lics o anòmals a la zona del motor o de la transmissió.\n• Pèrdua de força o resposta lenta a l'accelerador.\nL'avís de cinturó no cordat no hi té relació. ✔",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t19-g085",
@@ -1384,7 +1474,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.2, els tipus de tracció són:\n• Tracció posterior (propulsió): habitual en vehicles pesants; millor estabilitat amb càrrega.\n• Tracció davantera: més comuna en vehicles lleugers; eficient però menys estable en pendents i amb càrrega. ✔\n• Tracció total (4x4 o AWD): reparteix el moviment a les quatre rodes; essencial en fang, neu o camins forestals.",
-   "p": "13"
+   "p": "13",
+   "niv": "F"
   },
   {
    "id": "t19-g086",
@@ -1399,7 +1490,8 @@
    ],
    "a": 2,
    "e": "Un pedal excessivament tou o dur, la pèrdua de resposta, els sorolls en frenar o la desviació del vehicle poden indicar pressions desiguals o desgast de les pastilles.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t19-g087",
@@ -1414,7 +1506,8 @@
    ],
    "a": 3,
    "e": "Els amortidors controlen el moviment dels molls; sense ells, el vehicle continuaria rebotant després de passar per un sotrac.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t19-g088",
@@ -1429,7 +1522,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions. ✔\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes.\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment.\nEl cilindre amb oli o gas comprimit és un amortidor.",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t19-g089",
@@ -1444,7 +1538,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions.\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes.\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment. ✔",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t19-g090",
@@ -1459,7 +1554,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions.\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes. ✔\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t19-g091",
@@ -1474,7 +1570,8 @@
    ],
    "a": 3,
    "e": "En una corba el pes tendeix a desplaçar-se cap a un costat (balanceig); la barra estabilitzadora reparteix aquesta força entre ambdues rodes i redueix la inclinació.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-g092",
@@ -1489,7 +1586,8 @@
    ],
    "a": 0,
    "e": "La reductora disminueix la velocitat de gir de les rodes respecte del motor per obtenir màxima tracció, de manera similar a posar el plat petit en una bicicleta.",
-   "p": "16"
+   "p": "16",
+   "niv": "F"
   },
   {
    "id": "t19-g093",
@@ -1504,7 +1602,8 @@
    ],
    "a": 1,
    "e": "En els 4x4 opcionals la reductora sol anar vinculada a la tracció total; per això sobre asfalt pot causar trencaments o desgast prematur.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-g094",
@@ -1519,7 +1618,8 @@
    ],
    "a": 2,
    "e": "En el 4x4 permanent l'ús de la reductora és independent dels bloquejos de diferencial i no augmenta el risc de trencament en terrenys adherents.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-g095",
@@ -1534,7 +1634,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.4, els canvis a la caixa de transferència es fan així:\n• De 2H a 4H (4x4 opcional): en marxa, a menys de 40 km/h i en línia recta.\n• De 4H a 4L o de 4L a 4H: cal aturar-se completament i passar per punt mort.\n• De 4H a 2H: no cal aturar el vehicle.\n• 4x4 permanent, entre marxes llargues i curtes: sempre cal aturar-se i passar per punt mort. ✔",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t19-g096",
@@ -1549,7 +1650,8 @@
    ],
    "a": 0,
    "e": "En els eixos no motrius les rodes giren lliures i cadascuna a la seva velocitat; el diferencial és necessari en les motrius perquè estan connectades entre elles i al motor.",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-g097",
@@ -1564,7 +1666,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.5.1, hi ha tres tipus de diferencials:\n• Diferencials que no es bloquegen: sense mecanisme de bloqueig; si una roda perd adherència, tota la força va a aquesta roda i el vehicle queda aturat (turismes 4x2 convencionals).\n• De bloqueig manual: els activa el conductor; habituals en vehicles pesants de la DGPEIS, fins a tres diferencials amb sistema pneumàtic; les rodes giren solidàriament. ✔\n• Autoblocants: es bloquegen automàticament quan detecten pèrdua de tracció (cons de fricció, discos de fricció, viscoacoblador, Torsen, Haldex).\nGirar lliures, cadascuna a la seva velocitat, és el que fan les rodes d'un eix no motriu.",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-g098",
@@ -1579,7 +1682,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.5.1, hi ha tres tipus de diferencials:\n• Diferencials que no es bloquegen: sense mecanisme de bloqueig; si una roda perd adherència, tota la força va a aquesta roda i el vehicle queda aturat (turismes 4x2 convencionals).\n• De bloqueig manual: els activa el conductor; habituals en vehicles pesants de la DGPEIS, fins a tres diferencials amb sistema pneumàtic; les rodes giren solidàriament.\n• Autoblocants: es bloquegen automàticament quan detecten pèrdua de tracció (cons de fricció, discos de fricció, viscoacoblador, Torsen, Haldex). ✔",
-   "p": "17"
+   "p": "17",
+   "niv": "F"
   },
   {
    "id": "t19-g099",
@@ -1594,7 +1698,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.5.2, el bloqueig dels diferencials en moviment segueix aquestes regles:\n• Ordre: primer el central (o longitudinal), després el posterior i finalment l'anterior.\n• Central: es pot bloquejar fins a 40 km/h i en línia recta.\n• Posterior: fins a 5 km/h i en línia recta. ✔\n• Anterior: fins a 5 km/h i en línia recta, però impedeix qualsevol gir.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-g100",
@@ -1609,7 +1714,8 @@
    ],
    "a": 0,
    "e": "Circular amb diferencials bloquejats en terreny adherent pot trencar paliers, desgastar les rodes i augmentar el radi de gir, fent la conducció més perillosa.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-g101",
@@ -1624,7 +1730,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.6, hi ha tres angles principals:\n• Angle d'atac (frontal): angle màxim entre el terra i la part frontal abans que el para-xocs toqui l'obstacle.\n• Angle de sortida (posterior): el mateix a la part del darrere; indica si es pot baixar d'un pendent sense tocar la part posterior. ✔\n• Angle ventral o de panxa: permet superar un obstacle central (com una cresta) sense que el xassís toqui el terra.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t19-g102",
@@ -1639,7 +1746,8 @@
    ],
    "a": 2,
    "e": "A més de la presa de força mecànica, molts vehicles pesants disposen de preses de força hidràuliques, que fan funcionar una bomba d'oli per alimentar pistons i altres accessoris.",
-   "p": "19"
+   "p": "19",
+   "niv": "N"
   },
   {
    "id": "t19-g103",
@@ -1654,7 +1762,8 @@
    ],
    "a": 3,
    "e": "El manteniment preventiu és una tasca diària i una responsabilitat directa del conductor, especialment en la revisió del vehicle abans de començar el servei.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t19-g104",
@@ -1669,7 +1778,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 5.8, les alertes del quadre de comandament són de dos colors:\n• Taronja: cal continuar amb precaució i revisar el problema aviat. ✔\n• Vermell: cal aturar el vehicle immediatament.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t19-g105",
@@ -1684,7 +1794,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 6.1, cada sistema electrònic té una funció:\n• ABS: evita el bloqueig de les rodes en frenades fortes; allibera i aplica pressió als frens moltes vegades per segon. ✔\n• ESP (ESC, VDC, VSC...): control d'estabilitat; evita derrapatges frenant rodes concretes i corregeix la trajectòria si no coincideix amb el volant.\n• Control de tracció (ASR, TCS, TC): evita que les rodes patinin en acceleracions fortes; redueix parell, talla injecció o frena la roda.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t19-g106",
@@ -1699,7 +1810,8 @@
    ],
    "a": 2,
    "e": "L'ESP rep informació constant de sensors de gir, direcció i forces laterals i corregeix la trajectòria si no coincideix amb la indicada pel volant.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t19-g107",
@@ -1714,7 +1826,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 6.1, cada sistema electrònic té una funció:\n• ABS: evita el bloqueig de les rodes en frenades fortes; allibera i aplica pressió als frens moltes vegades per segon.\n• ESP (ESC, VDC, VSC...): control d'estabilitat; evita derrapatges frenant rodes concretes i corregeix la trajectòria si no coincideix amb el volant.\n• Control de tracció (ASR, TCS, TC): evita que les rodes patinin en acceleracions fortes; redueix parell, talla injecció o frena la roda. ✔",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t19-g108",
@@ -1729,7 +1842,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 6.1, cal distingir:\n• Seguretat activa: ABS, ESP, control de tracció i ajudes a la conducció com la detecció d'angle mort. ✔\n• Seguretat passiva: sistema eCall, vidres laminats i carrosseria deformable, entre altres.",
-   "p": "21-22"
+   "p": "21-22",
+   "niv": "N"
   },
   {
    "id": "t19-g109",
@@ -1744,7 +1858,8 @@
    ],
    "a": 1,
    "e": "L'apartat 6.1 distingeix dos tipus de seguretat:\n• Seguretat passiva: no evita el xoc, però redueix la gravetat dels danys als ocupants i a tercers. ✔\n• Seguretat activa: ajuda a prevenir l'accident; inclou frens, pneumàtics, suspensió, direcció assistida i sistemes electrònics.\nLa seguretat passiva protegeix tots els ocupants, no només el conductor.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t19-g110",
@@ -1759,7 +1874,8 @@
    ],
    "a": 2,
    "e": "Els pretensors s'activen automàticament en detectar una frenada brusca, tensant el cinturó i augmentant la protecció.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g111",
@@ -1774,7 +1890,8 @@
    ],
    "a": 3,
    "e": "Els airbags s'inflen amb aire en qüestió de mil·lisegons quan la centraleta detecta una desacceleració sobtada.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g112",
@@ -1789,7 +1906,8 @@
    ],
    "a": 0,
    "e": "Els reposacaps protegeixen de la fuetada cervical en impactes frontals i posteriors, si estan correctament ajustats.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g113",
@@ -1804,7 +1922,8 @@
    ],
    "a": 1,
    "e": "La carrosseria deformable té zones d'absorció programada d'energia que es deformen progressivament i redueixen la força que arriba a l'habitacle; la que es manté rígida és la cabina.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g114",
@@ -1819,7 +1938,8 @@
    ],
    "a": 2,
    "e": "L'eCall envia automàticament una trucada al 112 amb la posició i les dades del vehicle i també permet al conductor activar-lo manualment si cal.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t19-g115",
@@ -1834,7 +1954,8 @@
    ],
    "a": 3,
    "e": "Si l'EPI complet no és viable, s'han de portar equips mínims que no interfereixin amb el cinturó ni obliguin a adoptar postures insegures.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t19-g116",
@@ -1849,7 +1970,8 @@
    ],
    "a": 0,
    "e": "Està prohibit descordar-se el cinturó durant la marxa per posar-se guants, emissora o altres elements; els ajustaments s'han de fer sense comprometre la seguretat.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t19-g117",
@@ -1864,7 +1986,8 @@
    ],
    "a": 1,
    "e": "El nivell de concentració no pot disminuir durant el retorn al parc i cal mantenir la conducció preventiva.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t19-d001",
@@ -1880,7 +2003,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 6.1, les dates d'obligatorietat, de la més antiga a la més recent, són:\n• ABS: obligatori als vehicles nous de la UE des del 2004.\n• Airbags: obligatoris als vehicles fabricats a la UE des del 2006.\n• ESP: obligatori a la UE des del 2014.\n• eCall: obligatori a Europa des del 2018.\nPer tant, l'ordre és ABS, airbags, ESP, eCall. ✔",
-   "p": "21-22"
+   "p": "21-22",
+   "niv": "D"
   },
   {
    "id": "t19-d002",
@@ -1896,7 +2020,8 @@
    ],
    "a": 2,
    "e": "La caixa de transferència reparteix el parell motor cap als eixos davanter i posterior i, segons el manual, la tenen tots els vehicles 4x4, de tracció permanent o opcional. Els distractors restringeixen l'afirmació a un sol tipus de vehicle.",
-   "p": "16"
+   "p": "16",
+   "niv": "D"
   },
   {
    "id": "t19-d003",
@@ -1912,7 +2037,8 @@
    ],
    "a": 0,
    "e": "Segons l'apartat 3.1.2, els llums blaus se situen així:\n• Obligatori: a la part superior i davantera. ✔\n• Opcional: a la part posterior, només si no és visible el frontal.\nEls distractors inverteixen davant i darrere, fan obligatòria la part posterior o hi afegeixen els laterals.",
-   "p": "7"
+   "p": "7",
+   "niv": "D"
   },
   {
    "id": "t19-d004",
@@ -1928,7 +2054,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.3.2, els tipus de molls són:\n• Molls de fulla (ballestes): làmines metàl·liques superposades; molt resistents, la millor opció per a camions pesants, però transmeten més vibracions. ✔\n• Molls helicoïdals: forma d'espiral; conducció més suau; vehicles de mida mitjana o eixos davanters dels camions; no tan adequats per a càrregues extremes.\n• Molls pneumàtics: bosses d'aire comprimit; permeten ajustar l'altura i la duresa; més complexos i amb més manteniment.\nEls distractors intercanvien aquestes característiques.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t19-d005",
@@ -1944,7 +2071,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.5.1, hi ha tres tipus de diferencials:\n• Diferencials que no es bloquegen: sense mecanisme de bloqueig; si una roda perd adherència, tota la força va a aquesta roda i el vehicle queda aturat (turismes 4x2 convencionals). ✔\n• De bloqueig manual: els activa el conductor; habituals en vehicles pesants de la DGPEIS, fins a tres diferencials amb sistema pneumàtic; les rodes giren solidàriament.\n• Autoblocants: es bloquegen automàticament quan detecten pèrdua de tracció (cons de fricció, discos de fricció, viscoacoblador, Torsen, Haldex).",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t19-d006",
@@ -1960,7 +2088,8 @@
    ],
    "a": 2,
    "e": "Segons l'apartat 5.5.1, els diferencials autoblocants són de cons de fricció, discos de fricció, viscoacoblador, Torsen o Haldex. Els intrusos de les altres llistes són:\n• ASR: control de tracció.\n• Intarder: retardador de frenada.\n• ESC: control d'estabilitat.\nPer tant, l'única llista correcta és cons de fricció, discos de fricció i Torsen. ✔",
-   "p": "17"
+   "p": "17",
+   "niv": "D"
   },
   {
    "id": "t19-d007",
@@ -1976,7 +2105,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 6.1, cada element és de seguretat activa o passiva:\n• Passiva: vidres laminats, cinturons, airbags, reposacaps, carrosseria deformable i sistema eCall.\n• Activa: ESP, assistència a la frenada d'emergència i suspensió, entre altres.\nPer tant, l'única llista només de passiva és vidres laminats, reposacaps i sistema eCall. ✔",
-   "p": "21-22"
+   "p": "21-22",
+   "niv": "D"
   },
   {
    "id": "t19-d008",
@@ -1992,7 +2122,8 @@
    ],
    "a": 3,
    "e": "Tots els vehicles porten vidre laminat al parabrisa; només alguns models de gamma alta també el porten als vidres laterals i al darrere. Els distractors generalitzen a tots els vehicles el que només fan alguns.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t19-d009",
@@ -2008,7 +2139,8 @@
    ],
    "a": 1,
    "e": "Entre els símptomes d'avaria imminent el manual esmenta el fum de color anòmal blau, blanc o negre. Cada distractor substitueix un d'aquests colors per un altre de semblant (gris o groc).",
-   "p": "20"
+   "p": "20",
+   "niv": "N"
   },
   {
    "id": "t19-d010",
@@ -2024,7 +2156,8 @@
    ],
    "a": 3,
    "e": "Segons l'apartat 5.5.2, el bloqueig dels diferencials en moviment segueix aquestes regles:\n• Ordre: primer el central (o longitudinal), després el posterior i finalment l'anterior.\n• Central: es pot bloquejar fins a 40 km/h i en línia recta.\n• Posterior: fins a 5 km/h i en línia recta.\n• Anterior: fins a 5 km/h i en línia recta, però impedeix qualsevol gir.\nSi no es poden complir aquestes condicions, és preferible aturar-se, bloquejar-los i reiniciar la marxa suaument. ✔",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-d011",
@@ -2040,7 +2173,8 @@
    ],
    "a": 1,
    "e": "El manual adverteix que amb pluja cal evitar maniobres brusques perquè poden provocar pèrdua de control, sobretot si el camió viatja parcialment buit. El dipòsit ple genera inèrcies i risc de bolcada en general, però no és el cas que el manual destaca per a la pluja.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t19-d012",
@@ -2056,7 +2190,8 @@
    ],
    "a": 0,
    "e": "El manual diu que la boira sovint genera situacions de risc durant maniobres com avançaments, encreuaments o incorporacions, i que en carreteres ràpides o comarcals pot derivar en accidents múltiples. Les rotondes i els túnels apareixen en altres apartats (centre de gravetat i vent lateral), no en el de la boira.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t19-d013",
@@ -2072,7 +2207,8 @@
    ],
    "a": 3,
    "e": "El manual recorda que alguns 4x4 opcionals no disposen de bloquejos de diferencial, cosa que limita la seva capacitat en situacions extremes i obliga el conductor a aplicar altres tècniques de conducció. En els 4x4 opcionals la reductora no s'ha d'utilitzar sobre asfalt o superfícies molt adherents.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-d014",
@@ -2088,7 +2224,8 @@
    ],
    "a": 1,
    "e": "Segons l'apartat 5.5.2, convé bloquejar els diferencials en:\n• Pujades o baixades amb risc de perdre el contacte amb el terra.\n• Encreuament de ponts.\n• Superfícies amb molt poca adherència.\n• Camins desconeguts amb pendents.\nEn carreteres normals o mullades no s'han de bloquejar: sobre ferm adherent poden trencar paliers i augmentar el radi de gir. ✔",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t19-d015",
@@ -2105,7 +2242,8 @@
    ],
    "a": 0,
    "e": "Apartat 5.3.2 (Suspensió). La suspensió està formada per:\n• Amortidors (treballen amb oli o gas comprimit)\n• Molls (de fulla o ballestes, helicoïdals i pneumàtics)\n• Barres estabilitzadores\nEls bloquejadors de diferencial (5.5.2) i la caixa de transferència (5.4) formen part de la transmissió, no de la suspensió; i la reductora (apartat 5.4) tampoc no és un element de la suspensió.",
-   "p": "14-16"
+   "p": "14-16",
+   "niv": "N"
   },
   {
    "id": "t19-d016",
@@ -2122,7 +2260,8 @@
    ],
    "a": 0,
    "e": "Apartat 5.6 (Angles d'atac). Els tres angles principals són:\n• Angle d'atac (frontal)\n• Angle de sortida (posterior)\n• Angle ventral o de panxa (obstacle central, com una cresta)\nL'angle de bolcada lateral i l'angle de gir no figuren entre els tres angles del manual (el primer substitueix o s'afegeix a la llista, i el segon ocupa el lloc de l'angle de sortida).",
-   "p": "18-19"
+   "p": "18-19",
+   "niv": "N"
   },
   {
    "id": "t19-d017",
@@ -2139,7 +2278,8 @@
    ],
    "a": 1,
    "e": "Apartat 4.1.5 (Zones amb risc) de la conducció en camins forestals:\n• Trams de fang, gel o sorra: més distància de seguretat i suavitat\n• Pendents molt pronunciades: reductora i bloquejadors si cal\n• Travessa de guals o torrents: verificar profunditat i força de l'aigua\n• Talussos amb poca consistència: risc de bolcada si falla el terreny\nLa boira (apartat 4.3) i els ponts o túnels amb vent (apartat 4.5) són situacions de conducció adversa d'altres apartats, no zones amb risc dels camins forestals; i la llista de tres s'ha deixat la travessa de guals o torrents.",
-   "p": "10"
+   "p": "10",
+   "niv": "D"
   },
   {
    "id": "t19-d018",
@@ -2156,7 +2296,8 @@
    ],
    "a": 0,
    "e": "Apartat 6.1 (Elements de seguretat activa i passiva), ajudes a la conducció de la seguretat activa:\n• Avisador de canvi involuntari de carril\n• Detecció de circulació en sentit contrari\n• Detecció d'angle mort\n• Fars adaptatius\n• Assistència a la frenada d'emergència\nEl sistema eCall i els pretensors dels cinturons són elements de seguretat passiva (actuen un cop l'accident ja s'ha produït); i la llista de quatre s'ha deixat la detecció de circulació en sentit contrari.",
-   "p": "21"
+   "p": "21",
+   "niv": "D"
   },
   {
    "id": "t19-d019",
@@ -2173,7 +2314,8 @@
    ],
    "a": 2,
    "e": "Apartat 5.8 (Manteniment mínim i detecció d'avaries). Els símptomes més habituals són:\n• Sons estranys com cops o grinyols\n• Vibracions o canvis en la resposta del volant\n• Fum de color anòmal (blau, blanc o negre)\n• Pèrdua sobtada de potència\n• Temperatura del motor més alta del normal\n• Olor de cremat\nUn consum de combustible més baix no figura entre els símptomes (substitueix l'olor de cremat); el símptoma és una temperatura del motor més ALTA del normal, no més baixa; i la llista de cinc s'ha deixat la pèrdua sobtada de potència.",
-   "p": "20"
+   "p": "20",
+   "niv": "D"
   }
  ]
 }

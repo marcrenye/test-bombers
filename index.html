@@ -87,7 +87,10 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:6px;background:var(--line)}
 .tag.code{font-weight:500;color:var(--mute);background:transparent;border:1px solid var(--line);user-select:all}
 .tag.of{background:var(--yel);color:#1b1617}
-.tag.dif{background:#6b0f1a;color:#fff}
+.tag.nF{background:#1f6b3a;color:#fff}
+.tag.nN{background:#2f5583;color:#fff}
+.tag.nD{background:#9a1f2b;color:#fff}
+.tag.nM{background:#1b1617;color:#fff;box-shadow:0 0 0 1px #fff5}
 .seg.wrap{flex-wrap:wrap}.seg.wrap button{flex:1 1 30%}
 .q{font-size:clamp(20px,4.6vw,25px);font-weight:600;line-height:1.3;margin:0 0 16px;font-family:Barlow,system-ui,sans-serif}
 .opt{display:flex;gap:12px;width:100%;text-align:start;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;min-height:52px;line-height:1.4}
@@ -344,10 +347,14 @@ function setSync(m){syncMsg=m;refreshSyncCard()}
 const dueList=()=>Object.entries(store.errors).filter(([id,e])=>byId[id]&&e.due<=Date.now()).map(([id])=>id);
 function updBadge(){const b=document.getElementById("errBadge");const n=dueList().length;b.textContent=n;b.hidden=!n}
 
-let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves",pct:50,psel:new Set()};
+let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves",pct:50,psel:new Set(),niv:new Set()};
 try{const v=+localStorage.getItem("bombers_pct");if([25,50,75].includes(v))cfg.pct=v}catch(e){}
-/* Tipus: totes · oficials · generades (sense difícils) · dificils · barrejat (totes, amb un % de difícils) */
-const filt=q=>cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?(!q.of&&!q.d):cfg.tipus==="dificils"?!!q.d:true;
+/* Tipus: totes · oficials · generades · barrejat (totes, amb un % de difícils i molt difícils).
+   Nivell: camp "niv" (F, N, D, M). Els temes encara sense nivell fan servir la marca antiga d:1 com a Difícil. */
+const NIV={F:"Fàcil",N:"Normal",D:"Difícil",M:"Molt difícil"};
+const nivOf=q=>q.niv||(q.d?"D":""),dura=q=>nivOf(q)==="D"||nivOf(q)==="M";
+const filtT=q=>cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?!q.of:true;
+const filt=q=>filtT(q)&&(cfg.tipus==="barrejat"||!cfg.niv.size||cfg.niv.has(nivOf(q)));
 let uiSave=false,uiDel=null,justDragged=false;
 const presetList=()=>Object.entries(store.presets).filter(([,v])=>!v.del).sort((a,b)=>(a[1].o??1e15+(a[1].c||0))-(b[1].o??1e15+(b[1].c||0)));
 /* Arrossegar per reordenar: mantenir premut ~0,45 s i moure */
@@ -382,7 +389,7 @@ function seenCount(){const c={};for(const h of store.hist)c[h[1]]=(c[h[1]]||0)+1
 const dupKey=q=>q.of?q.of.conv+"|"+q.q.toLowerCase().replace(/[^a-z0-9à-ü]+/g," ").trim():q.id;
 const uniq=L=>{const s=new Set();return L.filter(q=>{const k=dupKey(q);if(s.has(k))return false;s.add(k);return true})};
 function pickIds(P,n){
-  if(cfg.tipus==="barrejat"){const D=P.filter(q=>q.d),R=P.filter(q=>!q.d);
+  if(cfg.tipus==="barrejat"){const D=P.filter(dura),R=P.filter(q=>!dura(q));
     let nd=Math.min(D.length,Math.round(n*cfg.pct/100)),nr=Math.min(R.length,n-nd);nd=Math.min(D.length,n-nr);
     return [...pick1(D,nd),...pick1(R,nr)]}
   return pick1(P,n);
@@ -396,7 +403,7 @@ let run=null,errTema="tots";
 const app=document.getElementById("app"),bar=document.getElementById("bar"),barIn=document.getElementById("barIn");
 
 const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.grp)&&filt(q)));
-const tagHtml=q=>(q.tema?`<span class="tag">Tema ${q.tema}</span>`:"")+(q.sim?`<span class="tag">Simulacre ${esc(q.sim)}</span>`:q.d?`<span class="tag dif">Difícil</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+`<span class="tag code">${esc(q.id)}</span>`;
+const tagHtml=q=>(q.tema?`<span class="tag">Tema ${q.tema}</span>`:"")+(q.sim?`<span class="tag">Simulacre ${esc(q.sim)}</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+(!q.sim&&nivOf(q)?`<span class="tag n${nivOf(q)}">${NIV[nivOf(q)]}</span>`:"")+`<span class="tag code">${esc(q.id)}</span>`;
 const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id)n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
 
 function setTab(t){
@@ -430,12 +437,18 @@ function viewSetup(){
     <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
-    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["dificils","Difícils"],["barrejat","Barreja amb difícils"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
+    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["barrejat","Barreja amb difícils"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
     ${cfg.tipus==="barrejat"?`<p style="margin:12px 0 6px;font-weight:600">Percentatge de preguntes difícils</p>
       <div class="seg">${[25,50,75].map(v=>`<button data-pc="${v}" aria-pressed="${cfg.pct===v}">${v}%</button>`).join("")}</div>
-      <p class="hint">${(()=>{const P=pool(),d=P.filter(q=>q.d).length;const nd=Math.min(d,Math.round(cfg.n*cfg.pct/100));return `En un test de ${cfg.n}: ${nd} difícils i ${cfg.n-nd} de la resta (oficials i generades). Hi ha ${d} difícils als temes triats.`})()}</p>`
-    :`<p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari (sense les difícils).",dificils:"Preguntes elaborades amb l'estil dels exàmens: opcions molt semblants, incompletes o amb una dada canviada."}[cfg.tipus]}</p>`}
+      <p class="hint">${(()=>{const P=pool(),d=P.filter(dura).length;const nd=Math.min(d,Math.round(cfg.n*cfg.pct/100));return `En un test de ${cfg.n}: ${nd} difícils o molt difícils i ${cfg.n-nd} de la resta. Hi ha ${d} difícils o molt difícils als temes triats.`})()}</p>`
+    :`<p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari."}[cfg.tipus]}</p>`}
   </div>
+  ${cfg.tipus==="barrejat"?"":`<div class="sec"><h2>Nivell</h2>
+    <div class="seg wrap"><button data-nv="" aria-pressed="${!cfg.niv.size}">Tots</button>${Object.entries(NIV).map(([k,l])=>`<button data-nv="${k}" aria-pressed="${cfg.niv.has(k)}">${l}</button>`).join("")}</div>
+    <p class="hint">${(()=>{const P=uniq(BANC.filter(q=>cfg.temes.has(q.grp)&&filtT(q))),c=k=>P.filter(q=>nivOf(q)===k).length,s=P.filter(q=>!q.niv);
+      const ts=[...new Set(s.map(q=>q.tema))].sort((a,b)=>a-b),llT=ts.length>2&&ts[ts.length-1]-ts[0]===ts.length-1?`del ${ts[0]} al ${ts[ts.length-1]}`:ts.join(", ");
+      return `Pots marcar-ne més d'un. Amb els temes i el tipus triats: ${c("F")} fàcils, ${c("N")} normals, ${c("D")} difícils i ${c("M")} molt difícils.${ts.length?` ${ts.length===1?"El tema "+ts[0]+" encara no té":"Els temes "+llT+" encara no tenen"} els nivells posats: les preguntes fàcils i normals d'aquests temes només surten amb «Tots».`:""}`})()}</p>
+  </div>`}
   <div class="sec"><h2>Selecció de preguntes</h2>
     <div class="seg">${[["noves","Primer les no vistes"],["aleatori","Totalment aleatori"]].map(([k,l])=>`<button data-s="${k}" aria-pressed="${cfg.sel===k}">${l}</button>`).join("")}</div>
     <p class="hint">${(()=>{const c=seenCount(),P=pool(),nv=P.filter(q=>!c[q.id]).length;
@@ -446,7 +459,7 @@ function viewSetup(){
     <div class="num"><input id="nq" type="number" inputmode="numeric" min="1" max="${max}" value="${cfg.n}" aria-label="Nombre de preguntes">
       <span class="hint">de ${max} disponibles</span></div>
     <div class="row" style="margin-top:10px">${[5,10,20,40,70].map(v=>`<button class="pill" data-n="${v}" ${v>max?"disabled style='opacity:.4'":""}>${v}</button>`).join("")}</div>
-    <p class="hint">L'examen oficial té 70 preguntes. Nota sobre 8; cada error resta 1/4 d'encert. Un test de 70 preguntes, amb tots els temes i tipus «Totes», compta com a simulacre d'examen a les estadístiques.</p>
+    <p class="hint">L'examen oficial té 70 preguntes. Nota sobre 8; cada error resta 1/4 d'encert. Un test de 70 preguntes, amb tots els temes, tipus «Totes» i nivell «Tots», compta com a simulacre d'examen a les estadístiques.</p>
   </div>
   ${sync.linked?`<p class="hint" style="text-align:center">Google Drive connectat. <button class="lnk" id="syncOff">Desconnectar</button></p>`:""}`;
   bindSync();
@@ -465,7 +478,8 @@ function viewSetup(){
   const pok=document.getElementById("pOk");if(pok){const doSave=()=>{const name=(document.getElementById("pName").value.trim()||defName()).slice(0,40);const now=Date.now();
       store.presets[now.toString(36)+Math.random().toString(36).slice(2,5)]={name,temes:[...cfg.temes].sort((a,b)=>a-b),c:now,t:now,o:presetList().length};save();uiSave=false;viewSetup()};
     pok.onclick=doSave;document.getElementById("pName").onkeydown=e=>{if(e.key==="Enter")doSave();if(e.key==="Escape"){uiSave=false;viewSetup()}}}
-  app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
+  app.querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{cfg.tipus=b.dataset.k;viewSetup()});
+  app.querySelectorAll("[data-nv]").forEach(b=>b.onclick=()=>{const k=b.dataset.nv;if(!k)cfg.niv.clear();else cfg.niv.has(k)?cfg.niv.delete(k):cfg.niv.add(k);if(cfg.niv.size===4)cfg.niv.clear();viewSetup()});
   app.querySelectorAll("[data-pc]").forEach(b=>b.onclick=()=>{cfg.pct=+b.dataset.pc;try{localStorage.setItem("bombers_pct",cfg.pct)}catch(e){}viewSetup()});
   app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{cfg.sel=b.dataset.s;try{localStorage.setItem("bombers_sel",cfg.sel)}catch(e){}viewSetup()});
   app.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{if(+b.dataset.n<=max){cfg.n=+b.dataset.n;viewSetup()}});
@@ -485,7 +499,7 @@ function bindX(it,redraw){app.querySelectorAll("[data-x]").forEach(b=>b.onclick=
 /* ---------- TEST ---------- */
 function start(ids,mode,conv){
   const allT=Object.keys(TEMES).every(t=>cfg.temes.has(+t));
-  run={mode,items:ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null})),i:0,sim:!conv&&mode==="test"&&ids.length===70&&cfg.tipus==="totes"&&allT,conv:conv||null};
+  run={mode,items:ids.map(id=>({id,order:shuffle([0,1,2,3]),pick:null,state:null})),i:0,sim:!conv&&mode==="test"&&ids.length===70&&cfg.tipus==="totes"&&!cfg.niv.size&&allT,conv:conv||null};
   viewQ();
 }
 function viewQ(){
@@ -849,7 +863,7 @@ function viewStats(){
   const tRows="";
   /* Oficials vs generades */
   const og=f=>{const a=H.filter(h=>f(byId[h[1]]));return {n:a.length,p:pc(a.filter(h=>h[2]===1).length,a.length)}};
-  const O=og(q=>q.of),G=og(q=>!q.of&&!q.d),Df=og(q=>q.d);
+  const O=og(q=>q.of),G=og(q=>!q.of),NV=Object.keys(NIV).map(k=>["Nivell "+NIV[k].toLowerCase(),og(q=>nivOf(q)===k)]);
   /* Simulacres */
   const S=store.tests.filter(t=>t.sim);
   /* Més fallades */
@@ -890,8 +904,8 @@ function viewStats(){
 
     <h3 style="font-size:17px;margin:14px 0 6px">Evolució de la nota dels simulacres</h3>${simChart}
   </div>
-  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Oficials, generades i difícils</h2>
-    ${[["Preguntes oficials",O],["Preguntes generades",G],["Preguntes difícils",Df]].map(([l,x])=>`<div class="trow"><div class="h"><b>${l}</b><span>${x.n?x.p+"%":"–"}</span></div>${x.n?`<div class="trk"><i style="width:${x.p}%;background:${col(x.p)}"></i></div>`:""}<span class="hint">${x.n} respostes</span></div>`).join("")}
+  <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Per tipus i nivell</h2>
+    ${[["Preguntes oficials",O],["Preguntes generades",G],...NV].map(([l,x])=>`<div class="trow"><div class="h"><b>${l}</b><span>${x.n?x.p+"%":"–"}</span></div>${x.n?`<div class="trk"><i style="width:${x.p}%;background:${col(x.p)}"></i></div>`:""}<span class="hint">${x.n} respostes</span></div>`).join("")}
   </div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Encert per setmanes</h2>${wHtml||`<p class="hint">Sense dades.</p>`}</div>
   <div class="card sec"><h2 style="font-size:22px;margin-bottom:4px">Per tema</h2><p class="hint" style="margin:0">Encert: verd ≥70%, groc 50-69%, vermell &lt;50%. Cobertura (blau): percentatge de preguntes del tema que ja has vist. Els temes no practicats surten sempre al final quan ordenes per encert.</p><div id="tSort">${srtHtml()}</div><div id="tList">${sortRows()}</div></div>

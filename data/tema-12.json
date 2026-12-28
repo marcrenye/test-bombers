@@ -19,7 +19,8 @@
    ],
    "a": 2,
    "e": "8 · 42 V · 13 A = 4.368 W = 4,368 kW. La fotovoltaica genera corrent continu (DC), que l'inversor transforma en AC.",
-   "p": "8 i 10"
+   "p": "8 i 10",
+   "niv": "D"
   },
   {
    "id": "t12-o002",
@@ -37,7 +38,8 @@
    ],
    "a": 1,
    "e": "Cada protecció del quadre actua davant d'una fallada diferent:\n• Diferencial: detecta fuites de corrent a terra, com la d'un allargador que es mulla. ✔\n• PIA: protegeix cada circuit contra sobrecàrregues i curtcircuits, no contra fuites.\n• ICP: limitava la potència contractada (avui ho fa el comptador intel·ligent).\n• Els pics de tensió per llamps els deriven a terra els protectors de sobretensions, no el PIA.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t12-o003",
@@ -55,7 +57,8 @@
    ],
    "a": 0,
    "e": "La fotovoltaica converteix la llum en electricitat en DC i la transforma a AC mitjançant inversors.",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t12-o004",
@@ -73,7 +76,8 @@
    ],
    "a": 1,
    "e": "Cada infraestructura fa un canvi de tensió diferent:\n• Centre de transformació (CT): redueix la tensió que arriba d'una línia d'alta (mitja) tensió als 400 V trifàsics d'ús final. ✔\n• Transformadors de sortida de les centrals: eleven la tensió per al transport.\n• Subestacions de transformació: adapten la tensió entre línies de transport i de distribució (elevadores o reductores).",
-   "p": "15"
+   "p": "15",
+   "niv": "F"
   },
   {
    "id": "t12-o005",
@@ -91,7 +95,8 @@
    ],
    "a": 1,
    "e": "Cada dispositiu protegeix d'una cosa:\n• Magnetotèrmic: sobrecàrregues (part tèrmica) i curtcircuits o sobreintensitats (part magnètica). ✔\n• Diferencial: fuites de corrent a terra.\nLes opcions que inclouen les fuites barregen el magnetotèrmic amb el diferencial.",
-   "p": "21-22"
+   "p": "21-22",
+   "niv": "F"
   },
   {
    "id": "t12-o006",
@@ -109,7 +114,8 @@
    ],
    "a": 2,
    "e": "Segons el manual:\n• Quadre general de comandament i protecció: permet tallar i protegir el conjunt de la instal·lació i els diferents circuits interiors. ✔\n• La mesura del consum la fa el comptador, no el quadre.\n• No protegeix la instal·lació d'enllaç: és a l'inici de la instal·lació interior, on acaba la derivació individual.\n• És un element imprescindible de la instal·lació interior.",
-   "p": "19-20"
+   "p": "19-20",
+   "niv": "F"
   },
   {
    "id": "t12-o007",
@@ -127,7 +133,8 @@
    ],
    "a": 2,
    "e": "Sensibilitats de diferencial segons el manual:\n• 30 mA (0,03 A): obligatori a habitatges, protecció per a persones. ✔\n• 100 o 300 mA: indústries i enllumenat públic.\n• 10 mA: ambients especialment humits o de risc alt.\n• 30 A no és una sensibilitat de diferencial (és 1.000 vegades més).",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t12-o008",
@@ -145,7 +152,8 @@
    ],
    "a": 1,
    "e": "Les instal·lacions d'enllaç comencen a la CGP:\n• Connexió de servei (escomesa): tram final de la xarxa de distribució que arriba a la CGP; no és instal·lació d'enllaç. ✔\n• Caixa general de protecció (CGP): inici de la instal·lació d'enllaç.\n• Línia general d'alimentació (LGA): instal·lació d'enllaç.\n• Derivació individual: instal·lació d'enllaç.",
-   "p": "17-18"
+   "p": "17-18",
+   "niv": "D"
   },
   {
    "id": "t12-o009",
@@ -163,7 +171,8 @@
    ],
    "a": 1,
    "e": "Colors dels conductors:\n• Conductor de protecció (PE): groc i verd, no vermell. ✔ És l'afirmació incorrecta.\n• Les altres tres (marró i gris per a fases, blau per al neutre) són correctes segons el REBT; el manual només esmenta el groc i verd.",
-   "p": "20"
+   "p": "20",
+   "niv": "N"
   },
   {
    "id": "t12-o010",
@@ -181,7 +190,8 @@
    ],
    "a": 1,
    "e": "Dispositius del quadre i la seva funció:\n• Diferencial: desconnecta quan detecta una fuita de corrent a terra (contactes indirectes i directes cap a terra). ✔\n• Magnetotèrmics (IGA, PIA): curtcircuits i sobrecàrregues.\n• ICP o comptador intel·ligent: limita la potència contractada.",
-   "p": "20 i 23-24"
+   "p": "20 i 23-24",
+   "niv": "F"
   },
   {
    "id": "t12-o011",
@@ -199,7 +209,8 @@
    ],
    "a": 1,
    "e": "Ordre dels elements de la centralització de comptadors:\n• Embarrat general: d'aquí surt cada derivació individual, a través dels seus fusibles de seguretat. ✔\n• Després dels fusibles hi ha l'equip de mesura (comptador) i els conductors.\nPer tant, els fusibles són a l'embarrat, abans de cada comptador, i no dins del comptador ni després.",
-   "p": "18"
+   "p": "18",
+   "niv": "D"
   },
   {
    "id": "t12-o012",
@@ -217,7 +228,8 @@
    ],
    "a": 3,
    "e": "El diferencial compara el corrent que entra i el que surt:\n• Cap dispositiu obrirà el circuit: aïllats de terra, el corrent va de fase a neutre a través del cos i no hi ha fuita. ✔\n• Diferencial: no dispara, perquè no hi ha diferència entre entrada i sortida.\n• IGA i PIA: el corrent que passa pel cos no és cap sobrecàrrega ni curtcircuit per a ells.",
-   "p": "23"
+   "p": "23",
+   "niv": "M"
   },
   {
    "id": "t12-o013",
@@ -235,7 +247,8 @@
    ],
    "a": 2,
    "e": "Segons el manual, la funció de l'antic ICP (limitar la potència contractada) avui la fa el comptador intel·ligent.\n• Tallar el subministrament si se supera la potència contractada: correcta. ✔\n• Avisar els bombers: no és una funció del comptador.\n• La comunicació amb la companyia o la qualitat del corrent no són la seva mesura de seguretat principal.",
-   "p": "20 i 22"
+   "p": "20 i 22",
+   "niv": "N"
   },
   {
    "id": "t12-o014",
@@ -253,7 +266,8 @@
    ],
    "a": 2,
    "e": "El conductor de terra (groc i verd) connecta les carcasses metàl·liques a la presa de terra:\n• Desvia el corrent de defecte a terra i evita que les carcasses quedin electrificades. ✔\n• És imprescindible perquè funcionin els diferencials (no l'IGA).\n• No estabilitza el corrent.\n• No redueix la tensió: això ho fan els transformadors.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t12-o015",
@@ -271,7 +285,8 @@
    ],
    "a": 1,
    "e": "Dispositius del quadre:\n• Diferencial: la protecció més important per a les persones; detecta fuites a terra. ✔\n• IGA (magnetotèrmic general): protegeix la instal·lació de sobrecàrregues i curtcircuits.\n• Protector de sobretensions: protegeix la instal·lació i els aparells de pics de tensió.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t12-o016",
@@ -289,7 +304,8 @@
    ],
    "a": 1,
    "e": "Al quadre general de comandament i protecció hi trobem:\n• ICP (quan n'hi hagi).\n• IGA.\n• Protectors de sobretensions.\n• Diferencials (ID).\n• PIA.\nL'opció correcta és la que inclou IGA, ICP, ID i PIA. ✔ El comptador no forma part del quadre i els fusibles són a la CGP i a la centralització.",
-   "p": "20"
+   "p": "20",
+   "niv": "D"
   },
   {
    "id": "t12-o017",
@@ -307,7 +323,8 @@
    ],
    "a": 2,
    "e": "Els transformadors de sortida eleven la tensió a centenars de kV per minimitzar les pèrdues en el transport.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t12-o018",
@@ -325,7 +342,8 @@
    ],
    "a": 0,
    "e": "El diferencial compara el corrent que entra i el que surt:\n• Desconnecta quan detecta una derivació (fuita) de corrent. ✔\n• Dos pols que es toquen (també amb unes tisores): és un curtcircuit, que fa saltar el magnetotèrmic.\n• Superar la potència contractada: és cosa de l'ICP o del comptador intel·ligent.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t12-o019",
@@ -343,7 +361,8 @@
    ],
    "a": 2,
    "e": "Nombre de cables segons la xarxa:\n• Mitja tensió: 3 conductors (un per fase), en trifàsica sense neutre; 6 si hi ha dos circuits. ✔\n• Baixa tensió: 4 cables (3 fases + neutre), o 2 si ja és monofàsica.\n• Els cables de protecció de la part alta de les torres són de les línies de transport, no fases.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t12-o020",
@@ -361,7 +380,8 @@
    ],
    "a": 0,
    "e": "Conceptes del manual:\n• Contacte directe: amb una part activa del circuit (fase). ✔\n• Contacte indirecte: tocar una carcassa que s'ha posat en tensió per un defecte d'aïllament.\n• Electrocució: quan el dany del xoc causa la mort (aquí no hi ha efecte greu).",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t12-o021",
@@ -379,7 +399,8 @@
    ],
    "a": 0,
    "e": "Claus de tall del gas segons el manual:\n• Clau d'escomesa: al límit de propietat i accessible des de l'exterior; talla tota la instal·lació receptora de l'edifici. ✔\n• Clau d'abonat: només talla un abonat.\n• Clau d'habitatge: només l'habitatge.\n• Clau d'aparell: només un aparell.",
-   "p": "44"
+   "p": "44",
+   "niv": "F"
   },
   {
    "id": "t12-o022",
@@ -397,7 +418,8 @@
    ],
    "a": 2,
    "e": "Tipus d'aparells segons el circuit de combustió:\n• Circuit estanc: l'entrada d'aire i la sortida de fums no tenen comunicació amb el recinte. ✔\n• Circuit obert: agafa l'aire de combustió del recinte on és.\n• Els fums no van al recinte: en el circuit estanc, aire i fums no es barregen amb l'ambient interior.",
-   "p": "47"
+   "p": "47",
+   "niv": "F"
   },
   {
    "id": "t12-o023",
@@ -415,7 +437,8 @@
    ],
    "a": 1,
    "e": "Materials de les canonades de gas segons el manual:\n• Acer, polietilè i coure: els més utilitzats. ✔\n• Acer galvanitzat: només en instal·lacions antigues.\n• PVC i poliestirè: no hi figuren.\n• Ferro: no hi figura com a tal.",
-   "p": "43"
+   "p": "43",
+   "niv": "N"
   },
   {
    "id": "t12-o024",
@@ -433,7 +456,8 @@
    ],
    "a": 0,
    "e": "Claus de gas segons el manual:\n• Clau d'escomesa (connexió de servei): accessible des de l'exterior de la propietat; interromp el pas a tota la instal·lació receptora. ✔\n• Clau d'edifici: talla la instal·lació comuna; sovint no existeix.\n• Clau de comptador i clau d'usuari: tallen només un abonat.",
-   "p": "44"
+   "p": "44",
+   "niv": "N"
   },
   {
    "id": "t12-o025",
@@ -451,7 +475,8 @@
    ],
    "a": 0,
    "e": "Graus d'accessibilitat de les claus de gas:\n• Grau 1: sense obrir panys i amb accés directe. ✔\n• Grau 2: protegida per un armari, registre o pany normalitzat.\n• Grau 3: calen escales o mitjans mecànics, o passar per zona privada.",
-   "p": "44"
+   "p": "44",
+   "niv": "N"
   },
   {
    "id": "t12-o026",
@@ -469,7 +494,8 @@
    ],
    "a": 0,
    "e": "La bombona d'acer emmagatzema el butà a pressió però en estat líquid: és un GLP (gas liquat).",
-   "p": "40"
+   "p": "40",
+   "niv": "N"
   },
   {
    "id": "t12-g001",
@@ -484,7 +510,8 @@
    ],
    "a": 0,
    "e": "Aquestes etapes poden arribar als 400.000 volts (400 kV).",
-   "p": "6"
+   "p": "6",
+   "niv": "N"
   },
   {
    "id": "t12-g002",
@@ -499,7 +526,8 @@
    ],
    "a": 0,
    "e": "Segons el manual, depèn de l'etapa de la xarxa:\n• Alta tensió, subestacions i centres de transformació: sempre acompanyats de personal de la companyia elèctrica. ✔\n• Instal·lacions finals de consum: podem tallar de forma autònoma, seguint els procediments.\nLes 5 regles d'or no substitueixen la presència de la companyia a la xarxa.",
-   "p": "6-7"
+   "p": "6-7",
+   "niv": "N"
   },
   {
    "id": "t12-g003",
@@ -514,7 +542,8 @@
    ],
    "a": 1,
    "e": "Aquí la tensió ja és de 230/400 V i podem tallar de forma autònoma si cal.",
-   "p": "7"
+   "p": "7",
+   "niv": "N"
   },
   {
    "id": "t12-g004",
@@ -529,7 +558,8 @@
    ],
    "a": 2,
    "e": "Tipus d'instal·lacions aïllades:\n• Generadors sense acumulació (grups electrògens sota demanda): obres, fires i esdeveniments. ✔\n• Fotovoltaiques amb acumulació (plaques i bateries): habitatges aïllats, autocaravanes, vaixells.",
-   "p": "7"
+   "p": "7",
+   "niv": "N"
   },
   {
    "id": "t12-g005",
@@ -544,7 +574,8 @@
    ],
    "a": 2,
    "e": "Autoconsum sense acumulació (on-grid) quan cau la xarxa:\n• L'inversor s'atura (protecció anti-illa) i no alimenta la instal·lació.\n• Però la part DC (plaques i cables fins a l'inversor) continua en tensió mentre hi hagi llum. ✔\n• Les bateries que mantenen les càrregues essencials són de l'autoconsum amb acumulació (híbrid).",
-   "p": "8"
+   "p": "8",
+   "niv": "D"
   },
   {
    "id": "t12-g006",
@@ -559,7 +590,8 @@
    ],
    "a": 2,
    "e": "Tensions de bateries d'autoconsum segons el manual:\n• Domèstiques: solen ser de 48 V DC. ✔\n• Industrials: poden ser d'alta tensió, fins a 800 V DC.\nLes bateries són de corrent continu, no altern.",
-   "p": "8"
+   "p": "8",
+   "niv": "N"
   },
   {
    "id": "t12-g007",
@@ -574,7 +606,8 @@
    ],
    "a": 2,
    "e": "Tipus de grups electrògens:\n• Portàtils: proteccions molt limitades (sovint només sobrecàrregues) i sense diferencial. ✔\n• Fixos: formen part d'una instal·lació completa i protegida, però poden arrencar sols quan falla la xarxa.",
-   "p": "8"
+   "p": "8",
+   "niv": "N"
   },
   {
    "id": "t12-g008",
@@ -589,7 +622,8 @@
    ],
    "a": 3,
    "e": "Tipus de grups electrògens:\n• Fixos: poden arrencar automàticament quan falla la xarxa i tornar a posar la instal·lació en tensió. ✔\n• Portàtils: tenen proteccions molt limitades i sovint no tenen diferencial.\nEls grups electrògens generen corrent altern.",
-   "p": "8"
+   "p": "8",
+   "niv": "N"
   },
   {
    "id": "t12-g009",
@@ -604,7 +638,8 @@
    ],
    "a": 1,
    "e": "Tensions ferroviàries segons el manual:\n• Tramvia: 750 V DC.\n• Metro i FGC: 1.500 V DC. ✔\n• ADIF convencional: 3.000 V DC.\n• AVE: 25.000 V AC.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t12-g010",
@@ -619,7 +654,8 @@
    ],
    "a": 1,
    "e": "Tensions ferroviàries segons el manual:\n• AVE: 25.000 V AC, l'únic en corrent altern. ✔\n• ADIF convencional: 3.000 V DC.\n• Metro i FGC: 1.500 V DC.\n• 400.000 V és la tensió màxima de la xarxa de transport.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t12-g011",
@@ -634,7 +670,8 @@
    ],
    "a": 3,
    "e": "Elements ferroviaris segons el manual:\n• Pantògraf: aparell del tren que capta el corrent de la catenària. ✔\n• Feeder: cable auxiliar paral·lel a la catenària que l'alimenta.\n• Tercer carril: carril addicional que alimenta alguns trens (Tren Groc).\n• Seccionador: element de maniobra de subestacions, no del tren.",
-   "p": "9"
+   "p": "9",
+   "niv": "F"
   },
   {
    "id": "t12-g012",
@@ -649,7 +686,8 @@
    ],
    "a": 0,
    "e": "Cables paral·lels a la catenària:\n• Feeder: porta aïlladors a la subjecció al pal. ✔\n• Si el cable no té aïlladors, pot ser un cable de terra o de comunicacions.\nEl manual no el distingeix per colors ni diu que vagi soterrat.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t12-g013",
@@ -664,7 +702,8 @@
    ],
    "a": 0,
    "e": "Tipus de centrals segons el manual:\n• Màquines no rotatives (sense parts mòbils): fotovoltaica. ✔\n• Rotatives no tèrmiques: eòlica i hidràulica.\n• Rotatives tèrmiques: nuclear (la fissió produeix vapor per a la turbina).",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t12-g014",
@@ -679,7 +718,8 @@
    ],
    "a": 0,
    "e": "Tipus particulars de centrals:\n• Cicle combinat: turbina de gas + turbina de vapor que aprofita la calor residual. ✔\n• Hidràulica reversible: bomba aigua entre dos embassaments.\n• Nuclear: la fissió de l'urani produeix vapor.\n• Solar i eòlica combinades: no és cap tipus del manual.",
-   "p": "10"
+   "p": "10",
+   "niv": "F"
   },
   {
    "id": "t12-g015",
@@ -694,7 +734,8 @@
    ],
    "a": 2,
    "e": "Tipus particulars de centrals:\n• Hidràulica reversible: genera o bomba aigua entre dos embassaments, com una «bateria» a gran escala. ✔\n• Cogeneració: turbines de gas que aprofiten la calor per a processos industrials.\n• Nuclear: central de fons.\n• Turbina de gas: tèrmica rotativa.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t12-g016",
@@ -709,7 +750,8 @@
    ],
    "a": 2,
    "e": "Paper de les centrals en l'equilibri generació-demanda:\n• De fons (demanda mínima contínua): sobretot nuclears. ✔\n• De regulació: hidràuliques i cicle combinat.\n• De punta: algunes hidràuliques i motors de combustió interna.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t12-g017",
@@ -724,7 +766,8 @@
    ],
    "a": 0,
    "e": "Paper de les centrals en l'equilibri generació-demanda:\n• De punta: s'activen i s'aturen ràpidament per als pics sobtats. ✔\n• De fons: funcionen de manera contínua (nuclears).\n• De regulació: s'ajusten a les variacions previstes (hidràuliques, cicle combinat).\n• Cogeneració: és un tipus de central, no un paper en l'equilibri.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t12-g018",
@@ -739,7 +782,8 @@
    ],
    "a": 2,
    "e": "Límits de la xarxa de transport i distribució:\n• Comença: a la sortida dels centres de transformació de les centrals.\n• Acaba: a les caixes generals de protecció (CGP), on es connecten els consumidors. ✔\nComptadors i quadres ja són de la instal·lació de l'usuari.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t12-g019",
@@ -754,7 +798,8 @@
    ],
    "a": 3,
    "e": "Segons el REBT, baixa tensió és fins a:\n• 1.000 V en corrent altern. ✔\n• 1.500 V en corrent continu. ✔\nParany: és fàcil intercanviar les dues xifres.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t12-g020",
@@ -769,7 +814,8 @@
    ],
    "a": 3,
    "e": "Nivells de tensió de les xarxes:\n• Baixa tensió (BT): fins a 1.000 V AC.\n• Mitja tensió (MT): generalment entre 1 kV i 36 kV. ✔\n• Alta tensió (AT): per sobre; el transport funciona sobretot a 220 i 400 kV.",
-   "p": "11-12"
+   "p": "11-12",
+   "niv": "N"
   },
   {
    "id": "t12-g021",
@@ -784,7 +830,8 @@
    ],
    "a": 0,
    "e": "La xarxa de transport és d'alta tensió, principalment 220 i 400 kV.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t12-g022",
@@ -799,7 +846,8 @@
    ],
    "a": 3,
    "e": "Qui opera cada xarxa:\n• Xarxa de transport: Red Eléctrica de España (REE), en exclusiva. ✔\n• Xarxa de distribució (MT i BT): empreses distribuïdores; a Catalunya, majoritàriament e-distribución (Endesa) i algunes de petites.",
-   "p": "12"
+   "p": "12",
+   "niv": "F"
   },
   {
    "id": "t12-g023",
@@ -814,7 +862,8 @@
    ],
    "a": 2,
    "e": "Qui opera cada xarxa:\n• Distribució a Catalunya: majoritàriament e-distribución (Endesa). ✔\n• Peusa, Electra Caldense, Bassols o Electra del Cardener: distribuïdores petites d'abast molt localitzat.\n• REE: opera la xarxa de transport.",
-   "p": "12-13"
+   "p": "12-13",
+   "niv": "F"
   },
   {
    "id": "t12-g024",
@@ -829,7 +878,8 @@
    ],
    "a": 3,
    "e": "Ho cita com a curiositat.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t12-g025",
@@ -844,7 +894,8 @@
    ],
    "a": 3,
    "e": "20 peces · 11 kV ≈ 220 kV.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t12-g026",
@@ -859,7 +910,8 @@
    ],
    "a": 0,
    "e": "Cables de protecció o guarda:\n• Són a la part alta de les torres de transport, connectats a terra, i les protegeixen dels llamps. ✔\n• Les línies de MT normalment no en porten (per raó econòmica).\n• La MT no té neutre.\n• El feeder és el cable amb aïlladors que alimenta la catenària.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t12-g027",
@@ -874,7 +926,8 @@
    ],
    "a": 3,
    "e": "En els encreuaments s'apliquen distàncies i condicions reglamentàries.",
-   "p": "14"
+   "p": "14",
+   "niv": "F"
   },
   {
    "id": "t12-g028",
@@ -889,7 +942,8 @@
    ],
    "a": 0,
    "e": "També al centre de transformació es connecta el neutre a terra.",
-   "p": "15"
+   "p": "15",
+   "niv": "N"
   },
   {
    "id": "t12-g029",
@@ -904,7 +958,8 @@
    ],
    "a": 3,
    "e": "Connectar el neutre a terra al CT té dues cares:\n• Avantatge: dona una referència de les tensions i permet que funcionin els aparells de detecció de fuites (diferencials).\n• Conseqüència: el terra esdevé un camí de retorn del corrent cap al transformador si es toca un element en tensió. ✔\nPer això no desapareix la tensió de pas ni el terra queda aïllat.",
-   "p": "15-16"
+   "p": "15-16",
+   "niv": "N"
   },
   {
    "id": "t12-g030",
@@ -919,7 +974,8 @@
    ],
    "a": 0,
    "e": "Nombre de cables segons la xarxa:\n• Baixa tensió trifàsica: 4 (tres fases + neutre). ✔\n• Baixa tensió ja monofàsica: 2 (fase i neutre).\n• Mitja tensió: 3 (sense neutre), o 6 amb dos circuits.",
-   "p": "16"
+   "p": "16",
+   "niv": "F"
   },
   {
    "id": "t12-g031",
@@ -934,7 +990,8 @@
    ],
    "a": 3,
    "e": "Elements de la xarxa de baixa tensió:\n• ADU (armaris de distribució urbana): reparteixen circuits amb els seus fusibles de protecció i tall. ✔\n• CT: conté el transformador que redueix la tensió a 400/230 V.\n• Centralització de comptadors: conté els comptadors.\n• La xarxa de distribució no utilitza diferencials.",
-   "p": "16-17"
+   "p": "16-17",
+   "niv": "N"
   },
   {
    "id": "t12-g032",
@@ -949,7 +1006,8 @@
    ],
    "a": 3,
    "e": "Segons el manual:\n• Caixa general de protecció (CGP): punt frontera entre la distribució i la instal·lació del client. ✔\n• Centre de transformació: inici de la xarxa de baixa tensió.\n• Comptador i IGA: ja són dins la instal·lació de l'usuari.",
-   "p": "17-18"
+   "p": "17-18",
+   "niv": "F"
   },
   {
    "id": "t12-g033",
@@ -964,7 +1022,8 @@
    ],
    "a": 0,
    "e": "De qui és cada part de la xarxa:\n• Instal·lacions d'enllaç: de l'usuari o abonat, que les ha de conservar i mantenir. ✔\n• Xarxa de distribució: de les empreses distribuïdores.\n• Xarxa de transport: operada per REE.",
-   "p": "17"
+   "p": "17",
+   "niv": "N"
   },
   {
    "id": "t12-g034",
@@ -979,7 +1038,8 @@
    ],
    "a": 1,
    "e": "Se situa entre la línia general d'alimentació i l'embarrat general.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t12-g035",
@@ -994,7 +1054,8 @@
    ],
    "a": 2,
    "e": "Elements de les instal·lacions d'enllaç:\n• Caixa de protecció i mesura (CPM): agrupa CGP i equip de mesura quan hi ha un únic usuari. ✔\n• LGA: uneix la CGP amb la centralització de comptadors (amb un sol usuari no n'hi ha).\n• IGM: deixa fora de servei la centralització.\n• Embarrat general: distribueix l'alimentació entre els subministraments.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t12-g036",
@@ -1009,7 +1070,8 @@
    ],
    "a": 0,
    "e": "Elements de les instal·lacions d'enllaç i on comencen i acaben:\n• LGA: de la CGP a la centralització de comptadors. ✔\n• Escomesa: tram final de la xarxa de distribució que arriba a la CGP.\n• Derivació individual: de l'embarrat general fins als dispositius de comandament i protecció de l'usuari.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t12-g037",
@@ -1024,7 +1086,8 @@
    ],
    "a": 1,
    "e": "La derivació individual:\n• Comença a l'embarrat general (amb els fusibles de seguretat i l'equip de mesura).\n• Acaba al quadre general de comandament i protecció de l'usuari. ✔\nLa CGP és l'inici de la instal·lació d'enllaç, i el CT és de la xarxa de distribució.",
-   "p": "18-19"
+   "p": "18-19",
+   "niv": "F"
   },
   {
    "id": "t12-g038",
@@ -1039,7 +1102,8 @@
    ],
    "a": 1,
    "e": "Les instal·lacions receptores tenen com a finalitat utilitzar l'energia:\n• Centre de transformació: és de la xarxa de distribució, no receptor. ✔\n• Enllumenat públic: receptora.\n• Semàfors: receptora.\n• Instal·lacions comunitàries d'un edifici: receptora.",
-   "p": "15 i 19"
+   "p": "15 i 19",
+   "niv": "F"
   },
   {
    "id": "t12-g039",
@@ -1054,7 +1118,8 @@
    ],
    "a": 1,
    "e": "Exemple del manual: si crema la campana de la cuina, es baixa només el magnetotèrmic corresponent.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t12-g040",
@@ -1069,7 +1134,8 @@
    ],
    "a": 1,
    "e": "El fil conductor es fon per efecte Joule; els magnetotèrmics, en canvi, són reutilitzables.",
-   "p": "21"
+   "p": "21",
+   "niv": "F"
   },
   {
    "id": "t12-g041",
@@ -1084,7 +1150,8 @@
    ],
    "a": 3,
    "e": "Fusibles segons el manual:\n• No es manipulen sota càrrega: en retirar-los es pot generar un arc elèctric, més perillós en DC (en AC el corrent passa per zero). ✔\n• El fusible es fon per efecte Joule quan el corrent supera el nominal, no a les mans.\n• No té relació amb el diferencial ni amb la presa de terra.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t12-g042",
@@ -1099,7 +1166,8 @@
    ],
    "a": 0,
    "e": "Fusibles segons el manual:\n• Ganiveta tipus BUC: la tapa del portafusibles fa d'extractor i facilita una manipulació més segura. ✔\n• Els fusibles no es rearmen: quan actuen s'han de substituir.\n• No són exclusius de la fotovoltaica.\n• No detecten fuites a terra: això ho fa el diferencial.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t12-g043",
@@ -1114,7 +1182,8 @@
    ],
    "a": 2,
    "e": "Mecanismes interns d'un magnetotèrmic:\n• Magnètic (electroimant): actua gairebé instantàniament en cas de curtcircuit. ✔\n• Tèrmic (bimetàl·lic): actua davant sobrecàrregues mantingudes en el temps.\n• Cambra d'extinció d'arc: permet obrir circuits sota càrrega amb seguretat.\n• El botó de test és dels diferencials.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t12-g044",
@@ -1129,7 +1198,8 @@
    ],
    "a": 0,
    "e": "Designació C25 1P+N d'un magnetotèrmic:\n• C: corba d'actuació (rapidesa de la desconnexió magnètica).\n• 25: corrent nominal en amperes.\n• 1P+N: protecció en un pol, però desconnexió simultània de fase i neutre.\nL'opció correcta recull aquests tres elements. ✔ Els mA són de la sensibilitat dels diferencials, no dels magnetotèrmics.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t12-g045",
@@ -1144,7 +1214,8 @@
    ],
    "a": 3,
    "e": "I si l'avaria continua, tornarà a desconnectar en rearmar-lo.",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t12-g046",
@@ -1159,7 +1230,8 @@
    ],
    "a": 0,
    "e": "Dispositius del quadre:\n• IGA: magnetotèrmic al principi del quadre que protegeix tota la instal·lació (sobrecàrregues i curtcircuits). ✔\n• Diferencial: protegeix les persones (fuites a terra).\n• Fusibles de la CGP: protegeixen la LGA.\n• Limitar la potència: ICP o comptador intel·ligent.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t12-g047",
@@ -1174,7 +1246,8 @@
    ],
    "a": 1,
    "e": "Segons el manual, la protecció de les persones davant fuites depèn del conjunt:\n• Neutre connectat a terra (perquè el corrent tingui camí de retorn al generador).\n• Diferencial.\n• Presa de terra de les masses.\nAquesta és l'opció correcta. ✔ IGA, PIA, fusibles i sobretensions protegeixen la instal·lació, no les persones davant fuites.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t12-g048",
@@ -1189,7 +1262,8 @@
    ],
    "a": 2,
    "e": "No detecta res del que hi ha abans; la xarxa de distribució no utilitza diferencials.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t12-g049",
@@ -1204,7 +1278,8 @@
    ],
    "a": 3,
    "e": "Sensibilitats de diferencial segons el manual:\n• 100 o 300 mA: indústries i enllumenat públic (un de 30 mA hi dispararia massa sovint). ✔\n• 30 mA: obligatori a habitatges.\n• 10 mA: ambients especialment humits o de risc alt.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t12-g050",
@@ -1219,7 +1294,8 @@
    ],
    "a": 3,
    "e": "Alguns models són d'autorearmament, amb un mecanisme motoritzat.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t12-g051",
@@ -1234,7 +1310,8 @@
    ],
    "a": 1,
    "e": "Escenaris del diferencial segons el manual:\n• Defecte sense bona presa de terra: el diferencial actua quan la persona fa de camí a terra, amb un xoc d'uns 30 mA durant un instant. ✔\n• Defecte amb bona presa de terra: el diferencial dispara abans que ningú toqui la carcassa.\n• Contacte directe: el cos tanca el circuit cap a terra i el diferencial dispara.\nEl PIA no hi actua: no hi ha sobrecàrrega.",
-   "p": "24"
+   "p": "24",
+   "niv": "D"
   },
   {
    "id": "t12-g052",
@@ -1249,7 +1326,8 @@
    ],
    "a": 1,
    "e": "Conceptes del manual:\n• Contacte indirecte: tocar una carcassa o part metàl·lica posada en tensió per un defecte d'aïllament. ✔\n• Contacte directe: tocar una part activa del circuit (fase).\n• Tensió de pas: diferència de potencial entre els peus prop d'un cable caigut.\n• Arc elèctric: el corrent salta per l'aire.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t12-g053",
@@ -1264,7 +1342,8 @@
    ],
    "a": 3,
    "e": "Tipus de protectors de sobretensions:\n• Transitòries: deriven a terra els pics breus (llamps, maniobres); vida limitada i indicador visual. ✔\n• Permanents: obren el circuit davant increments sostinguts de tensió.\n• Cap dels dos protegeix d'un impacte directe de llamp: calen parallamps.\n• Limitar la potència és cosa de l'ICP o el comptador.",
-   "p": "25"
+   "p": "25",
+   "niv": "D"
   },
   {
    "id": "t12-g054",
@@ -1279,7 +1358,8 @@
    ],
    "a": 0,
    "e": "Segons el manual, en un quadre elèctric com a mínim sempre hi ha d'haver:\n• L'IGA. ✔\n• Un diferencial. ✔\nL'ICP pot no existir (avui ho fa el comptador), i els protectors de sobretensions encara falten en moltes instal·lacions antigues.",
-   "p": "26"
+   "p": "26",
+   "niv": "F"
   },
   {
    "id": "t12-g055",
@@ -1294,7 +1374,8 @@
    ],
    "a": 3,
    "e": "Detector de tensió sense contacte:\n• Si pita: raonablement hi ha tensió.\n• Si no pita: no podem assegurar al 100% que no n'hi hagi (posició, distància); cal confirmar-ho amb un voltímetre. ✔\nEl manual no diu que no detecti el corrent continu ni que el silenci indiqui bateria descarregada.",
-   "p": "27"
+   "p": "27",
+   "niv": "F"
   },
   {
    "id": "t12-g056",
@@ -1309,7 +1390,8 @@
    ],
    "a": 1,
    "e": "Segons el manual:\n• Tornavís buscapols: només per a les tensions usuals de la xarxa, 230 V entre fase i terra; fora d'aquest rang no és útil ni segur. ✔\n• Per a continu o altres tensions s'usen el discriminador o el voltímetre.\n• Mitja tensió: cal la companyia elèctrica.",
-   "p": "27"
+   "p": "27",
+   "niv": "N"
   },
   {
    "id": "t12-g057",
@@ -1324,7 +1406,8 @@
    ],
    "a": 1,
    "e": "El circuit del buscapols es tanca a través del nostre cos:\n• Porta una resistència molt gran en sèrie que limita el corrent a dècimes de mA: encén el llumet i el cos ni ho nota. ✔\n• Sí que passa corrent pel cos, tot i que és insignificant.\n• Està dissenyat per a 230 V de la xarxa (altern), no per a continu.\n• No deriva el corrent a terra per la punta.",
-   "p": "27"
+   "p": "27",
+   "niv": "N"
   },
   {
    "id": "t12-g058",
@@ -1339,7 +1422,8 @@
    ],
    "a": 0,
    "e": "Aparells de mesura del manual:\n• Discriminador de tensió: puntes de prova i escala lluminosa del nivell aproximat de voltatge. ✔\n• Detector sense contacte: s'il·lumina i sona només apropant-lo.\n• Buscapols: tornavís amb un llum al mànec.\n• Pinça amperimètrica: mesura la intensitat abraçant el cable.",
-   "p": "27"
+   "p": "27",
+   "niv": "N"
   },
   {
    "id": "t12-g059",
@@ -1354,7 +1438,8 @@
    ],
    "a": 1,
    "e": "Al multímetre cal triar un rang superior a la tensió que es vol mesurar:\n• Bateries d'un camió (24 V DC): 200 V DC, perquè la de 20 V DC es queda curta. ✔\n• Tensions de xarxa: 500 V AC.\nLes bateries són de corrent continu, per això no s'usa cap posició AC.",
-   "p": "28"
+   "p": "28",
+   "niv": "N"
   },
   {
    "id": "t12-g060",
@@ -1369,7 +1454,8 @@
    ],
    "a": 1,
    "e": "Aparells de mesura del manual:\n• Pinça amperimètrica: mesura la intensitat d'un cable sense tallar-lo, abraçant-lo. ✔\n• Detector sense contacte: detecta tensió només apropant-lo.\n• Verificar l'absència de tensió es fa amb discriminador o voltímetre (en AT, amb la companyia).\n• Posar a terra i en curtcircuit és la 4a regla d'or, amb elements específics.",
-   "p": "28"
+   "p": "28",
+   "niv": "F"
   },
   {
    "id": "t12-g061",
@@ -1384,7 +1470,8 @@
    ],
    "a": 3,
    "e": "Les 5 regles d'or, en ordre:\n• 1. Desconnectar totes les fonts d'alimentació.\n• 2. Prevenir qualsevol possible realimentació (cadenats, bloquejos, senyals). ✔\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar la zona de treball.",
-   "p": "29"
+   "p": "29",
+   "niv": "F"
   },
   {
    "id": "t12-g062",
@@ -1399,7 +1486,8 @@
    ],
    "a": 2,
    "e": "Tercera regla d'or (verificar l'absència de tensió):\n• S'ha de fer en tots els conductors (fases i neutre) i respecte a terra. ✔\n• Abans, cal comprovar que l'aparell funciona i és adequat a la tensió i al tipus de corrent.\nFer-ho només en la fase, entre fase i neutre o només respecte a terra és incomplet.",
-   "p": "29"
+   "p": "29",
+   "niv": "N"
   },
   {
    "id": "t12-g063",
@@ -1414,7 +1502,8 @@
    ],
    "a": 2,
    "e": "Els elements s'escullen segons el corrent de curtcircuit de la instal·lació.",
-   "p": "29"
+   "p": "29",
+   "niv": "F"
   },
   {
    "id": "t12-g064",
@@ -1429,7 +1518,8 @@
    ],
    "a": 2,
    "e": "A altes tensions el corrent pot saltar per l'aire (arc voltaic) sense tocar la línia.",
-   "p": "30"
+   "p": "30",
+   "niv": "F"
   },
   {
    "id": "t12-g065",
@@ -1444,7 +1534,8 @@
    ],
    "a": 3,
    "e": "Eines per treballar amb tensió:\n• Eines «normals» amb mànecs de goma o plàstic: no són dielèctriques i no s'han d'usar amb tensió. ✔\n• Eines dielèctriques: marcades amb els símbols d'aïllament, voltatge màxim i normativa.\n• Els guants de cuir no són aïllants, i molt menys si estan molls.",
-   "p": "30-31"
+   "p": "30-31",
+   "niv": "F"
   },
   {
    "id": "t12-g066",
@@ -1459,7 +1550,8 @@
    ],
    "a": 3,
    "e": "Perxa de salvament:\n• S'agafa només pel mànec, delimitat per l'anell de guarda.\n• Agafar-la fora del mànec redueix la distància a l'element en tensió i la resistència que ens dona la perxa, i surt de les condicions de disseny i assaig. ✔\nLa perxa és dielèctrica: no deriva el corrent a terra.",
-   "p": "31"
+   "p": "31",
+   "niv": "N"
   },
   {
    "id": "t12-g067",
@@ -1474,7 +1566,8 @@
    ],
    "a": 2,
    "e": "Equips de protecció de les mans:\n• Guants d'intervenció de cuir: no són aïllants, i molt menys si estan molls. ✔\n• Guants dielèctrics: aïllen; cal una classe adequada al voltatge i revisar-los abans d'usar-los.\n• Els 440 V són de l'aïllament del casc d'intervenció pesant.",
-   "p": "31"
+   "p": "31",
+   "niv": "F"
   },
   {
    "id": "t12-g068",
@@ -1489,7 +1582,8 @@
    ],
    "a": 0,
    "e": "La pantalla facial protegeix d'un arc elèctric i de projeccions de material fos.",
-   "p": "32"
+   "p": "32",
+   "niv": "N"
   },
   {
    "id": "t12-g069",
@@ -1504,7 +1598,8 @@
    ],
    "a": 3,
    "e": "Segons el manual, les instal·lacions d'aigua d'un edifici es divideixen en:\n• Xarxa d'aigua sanitària (potable): la distribueix. ✔\n• Xarxa de sanejament: evacua les aigües residuals i pluvials. ✔\nFreda i calenta són parts de la xarxa sanitària, i la fossa sèptica és un sistema de sanejament.",
-   "p": "32"
+   "p": "32",
+   "niv": "F"
   },
   {
    "id": "t12-g070",
@@ -1519,7 +1614,8 @@
    ],
    "a": 2,
    "e": "L'escomesa d'aigua és la connexió amb la xarxa exterior. En formen part:\n• La clau o collet de presa.\n• El tub d'escomesa.\n• La clau de tall exterior.\nEl comptador divisionari no: és a les zones comunes de l'edifici. ✔",
-   "p": "33 i 35"
+   "p": "33 i 35",
+   "niv": "N"
   },
   {
    "id": "t12-g071",
@@ -1534,7 +1630,8 @@
    ],
    "a": 2,
    "e": "Amb malla inoxidable, tractament antibacterià i autoneteja; ha de permetre el manteniment sense tallar el subministrament.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t12-g072",
@@ -1549,7 +1646,8 @@
    ],
    "a": 2,
    "e": "Ordre dels elements dins l'armari del comptador general d'aigua:\n• 1. Clau de tall general.\n• 2. Filtre.\n• 3. Comptador.\n• 4. Aixeta o ràcord de prova. ✔ (just després del comptador)\n• 5. Vàlvula de retenció.\n• 6. Clau de sortida.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t12-g073",
@@ -1564,7 +1662,8 @@
    ],
    "a": 0,
    "e": "Així s'evita deixar l'edifici sense aigua en cas d'avaria.",
-   "p": "35"
+   "p": "35",
+   "niv": "N"
   },
   {
    "id": "t12-g074",
@@ -1579,7 +1678,8 @@
    ],
    "a": 3,
    "e": "Elements dels ascendents o muntants d'aigua:\n• A dalt: dispositius de purga automàtics o manuals. ✔\n• A la base: vàlvula de retenció, clau de tall de manteniment i clau de pas amb aixeta de buidatge.\nComptadors divisionaris i filtres no van als muntants.",
-   "p": "35"
+   "p": "35",
+   "niv": "N"
   },
   {
    "id": "t12-g075",
@@ -1594,7 +1694,8 @@
    ],
    "a": 0,
    "e": "Comptadors divisionaris d'aigua:\n• Davant: una clau de tall.\n• Darrere: una vàlvula de retenció. ✔\n• Situació: zones comunes, accessibles i amb lectura a distància (no dins de l'habitatge).",
-   "p": "35"
+   "p": "35",
+   "niv": "N"
   },
   {
    "id": "t12-g076",
@@ -1609,7 +1710,8 @@
    ],
    "a": 3,
    "e": "Tipus d'aigües residuals segons el manual:\n• Grises: piques, dutxes, banyeres, cuines i rentadores. ✔\n• Negres: vàters.\n• Pluvials: cobertes, terrasses, patis i carrers.\n«Aigües blanques» no és cap tipus del manual.",
-   "p": "36"
+   "p": "36",
+   "niv": "F"
   },
   {
    "id": "t12-g077",
@@ -1624,7 +1726,8 @@
    ],
    "a": 3,
    "e": "Tipus de xarxes de sanejament:\n• Separativa: una xarxa per a negres i grises, i una altra per a pluvials. ✔\n• Unitària: totes les aigües van juntes en un mateix col·lector.\n• Hi ha xarxes que només recullen negres i grises.",
-   "p": "37"
+   "p": "37",
+   "niv": "N"
   },
   {
    "id": "t12-g078",
@@ -1639,7 +1742,8 @@
    ],
    "a": 0,
    "e": "Elements del clavegueram:\n• Embornals: recullen l'aigua de calçades i voreres i la porten a la claveguera. ✔\n• Pous de registre: permeten l'accés.\n• Sobreeixidors: deriven l'excés d'aigua de pluja.\n• Càmeres de neteja: no són les que recullen l'aigua del carrer.",
-   "p": "37"
+   "p": "37",
+   "niv": "F"
   },
   {
    "id": "t12-g079",
@@ -1654,7 +1758,8 @@
    ],
    "a": 1,
    "e": "Elements del clavegueram:\n• Ràpids: s'intercalen en pendents massa pronunciats per controlar la velocitat de l'aigua i evitar erosions. ✔\n• Sobreeixidors: en xarxes unitàries, deriven l'excés de pluja a un curs natural.\n• Sifons i càmeres de neteja no són la solució per als pendents.",
-   "p": "37-38"
+   "p": "37-38",
+   "niv": "N"
   },
   {
    "id": "t12-g080",
@@ -1669,7 +1774,8 @@
    ],
    "a": 3,
    "e": "És un tub en forma d'U invertida que desguassa per gravetat.",
-   "p": "38"
+   "p": "38",
+   "niv": "N"
   },
   {
    "id": "t12-g081",
@@ -1684,7 +1790,8 @@
    ],
    "a": 3,
    "e": "Amb un diàmetre inferior a 20 cm; poden integrar-se a façanes o columnes.",
-   "p": "38"
+   "p": "38",
+   "niv": "N"
   },
   {
    "id": "t12-g082",
@@ -1699,7 +1806,8 @@
    ],
    "a": 1,
    "e": "També s'han de preveure registres cada 15 metres.",
-   "p": "39"
+   "p": "39",
+   "niv": "N"
   },
   {
    "id": "t12-g083",
@@ -1714,7 +1822,8 @@
    ],
    "a": 1,
    "e": "A més, cada arqueta només pot rebre un col·lector per cada cara.",
-   "p": "39"
+   "p": "39",
+   "niv": "N"
   },
   {
    "id": "t12-g084",
@@ -1729,7 +1838,8 @@
    ],
    "a": 2,
    "e": "Segons el manual:\n• Bombona domèstica UD-125: conté 12,5 kg de butà. ✔\n• És un recipient d'acer que conté el butà a pressió en estat líquid.",
-   "p": "40"
+   "p": "40",
+   "niv": "F"
   },
   {
    "id": "t12-g085",
@@ -1744,7 +1854,8 @@
    ],
    "a": 3,
    "e": "Elements de la instal·lació domèstica de butà:\n• Regulador: subministra el gas a pressió baixa i constant i porta una clau de pas. ✔\n• Tub flexible de seguretat: talla el gas si es desprèn.\n• El regulador redueix la pressió, no l'augmenta, i no mesura el consum.",
-   "p": "40 i 43"
+   "p": "40 i 43",
+   "niv": "F"
   },
   {
    "id": "t12-g086",
@@ -1759,7 +1870,8 @@
    ],
    "a": 0,
    "e": "També pot contenir petites quantitats de nitrogen, CO2 i altres gasos.",
-   "p": "41"
+   "p": "41",
+   "niv": "F"
   },
   {
    "id": "t12-g087",
@@ -1774,7 +1886,8 @@
    ],
    "a": 1,
    "e": "Propietats del gas natural segons el manual:\n• No és tòxic, però pot causar asfíxia si desplaça l'oxigen. ✔\n• És menys dens que l'aire (no s'acumula a terra).\n• És inodor: s'hi afegeix un odoritzant per detectar fuites.",
-   "p": "41"
+   "p": "41",
+   "niv": "F"
   },
   {
    "id": "t12-g088",
@@ -1789,7 +1902,8 @@
    ],
    "a": 3,
    "e": "Pressions de les xarxes de gas natural:\n• Transport bàsic: més de 60 bar.\n• Transport secundari: entre 16 i 60 bar. ✔\n• Distribució: fins a 16 bar en trams principals.\n• Aparells domèstics: uns 20 mbar.",
-   "p": "42"
+   "p": "42",
+   "niv": "N"
   },
   {
    "id": "t12-g089",
@@ -1804,7 +1918,8 @@
    ],
    "a": 0,
    "e": "Pressions de gas natural segons el manual:\n• Aparells domèstics: uns 20 mbar (0,020 bar). ✔\n• Distribució: fins a 4 bar (16 bar en trams principals).\n• 200 mbar o 2 bar: no són la pressió d'utilització habitual.",
-   "p": "42"
+   "p": "42",
+   "niv": "N"
   },
   {
    "id": "t12-g090",
@@ -1819,7 +1934,8 @@
    ],
    "a": 3,
    "e": "Materials de les canonades de gas:\n• Polietilè: xarxes enterrades i escomeses, unit per electrofusió o termofusió; no s'instal·la als trams interiors dels edificis. ✔\n• Coure: el més habitual a l'interior dels habitatges.\n• El polietilè s'uneix per electrofusió o termofusió (no roscat), i el que requereix protecció contra la corrosió és l'acer.",
-   "p": "43"
+   "p": "43",
+   "niv": "N"
   },
   {
    "id": "t12-g091",
@@ -1834,7 +1950,8 @@
    ],
    "a": 1,
    "e": "Incorporen sistemes d'autotall en cas de despreniment.",
-   "p": "43"
+   "p": "43",
+   "niv": "N"
   },
   {
    "id": "t12-g092",
@@ -1849,7 +1966,8 @@
    ],
    "a": 2,
    "e": "La beina dona protecció mecànica i permet ventilar o controlar possibles fuites.",
-   "p": "43"
+   "p": "43",
+   "niv": "F"
   },
   {
    "id": "t12-g093",
@@ -1864,7 +1982,8 @@
    ],
    "a": 1,
    "e": "Graus d'accessibilitat de les claus de gas:\n• Grau 3: calen escales o mitjans mecànics, o passar per zona privada. ✔\n• Grau 2: protegida per armari, registre o pany normalitzat.\n• Grau 1: accés directe sense panys.",
-   "p": "44"
+   "p": "44",
+   "niv": "N"
   },
   {
    "id": "t12-g094",
@@ -1879,7 +1998,8 @@
    ],
    "a": 2,
    "e": "Claus de gas segons el manual:\n• Clau d'usuari: separa la instal·lació comuna de la individual; talla només un abonat. ✔\n• Clau d'escomesa: talla tota la instal·lació receptora de l'edifici.\n• Clau d'edifici: talla la instal·lació comuna (sovint no existeix).\n• Clau de muntant col·lectiu: talla un muntant.",
-   "p": "45"
+   "p": "45",
+   "niv": "F"
   },
   {
    "id": "t12-g095",
@@ -1894,7 +2014,8 @@
    ],
    "a": 1,
    "e": "S'instal·la el més a prop possible de cada aparell; no s'ha de confondre amb la vàlvula incorporada a l'aparell.",
-   "p": "45"
+   "p": "45",
+   "niv": "N"
   },
   {
    "id": "t12-g096",
@@ -1909,7 +2030,8 @@
    ],
    "a": 2,
    "e": "A l'apartat de reguladors, el manual diu literalment que la distribució de gas natural pot arribar fins a 4 bar i que per això cal reduir la pressió fins a la de servei dels aparells:\n• 4 bar: pressió màxima de distribució que esmenta l'apartat de reguladors. ✔\n• 60 bar: límit entre el transport secundari (16-60 bar) i el transport bàsic (més de 60 bar).\n• 25 bar: és dins del rang del transport secundari (16-60 bar), no de la distribució.\n• 0,02 bar (20 mbar): pressió de servei dels aparells domèstics.\n⚠ El mateix manual, en descriure les xarxes, diu que la distribució «pot operar a pressions de fins a 16 bar en trams principals». Per això el 16 bar s'ha tret de les opcions: la pregunta es refereix a la frase de l'apartat de reguladors.",
-   "p": "46"
+   "p": "46",
+   "niv": "N"
   },
   {
    "id": "t12-g097",
@@ -1924,7 +2046,8 @@
    ],
    "a": 0,
    "e": "Evacuen a l'exterior els gasos de la combustió.",
-   "p": "46"
+   "p": "46",
+   "niv": "N"
   },
   {
    "id": "t12-g098",
@@ -1939,7 +2062,8 @@
    ],
    "a": 2,
    "e": "Són un element essencial de seguretat davant el monòxid de carboni.",
-   "p": "46"
+   "p": "46",
+   "niv": "N"
   },
   {
    "id": "t12-g099",
@@ -1954,7 +2078,8 @@
    ],
    "a": 0,
    "e": "Tipus d'aparells segons el circuit de combustió:\n• Circuit obert: capten l'aire de l'ambient (cuines de gas i estufes mòbils) i necessiten ventilació. ✔\n• Circuit estanc: l'entrada d'aire i la sortida de fums no comuniquen amb el recinte.",
-   "p": "47"
+   "p": "47",
+   "niv": "F"
   },
   {
    "id": "t12-g100",
@@ -1969,7 +2094,8 @@
    ],
    "a": 3,
    "e": "Té una flama curta de color blau, típica de les cuines de gas.",
-   "p": "47"
+   "p": "47",
+   "niv": "F"
   },
   {
    "id": "t12-g101",
@@ -1984,7 +2110,8 @@
    ],
    "a": 2,
    "e": "Tipus d'instal·lacions segons el manual:\n• Fotovoltaiques aïllades amb acumulació: habitatges aïllats, autocaravanes i vaixells. ✔\n• Generadors sense acumulació: obres, fires i esdeveniments.\n• Enllumenat públic i semàfors: instal·lacions receptores.\n• Subestacions, CT i ADU: infraestructures de la xarxa.",
-   "p": "7"
+   "p": "7",
+   "niv": "F"
   },
   {
    "id": "t12-g102",
@@ -1999,7 +2126,8 @@
    ],
    "a": 1,
    "e": "Proteccions que surten al manual:\n• Anti-illa: atura l'inversor on-grid quan cau la xarxa. ✔\n• Autorearmament: mecanisme motoritzat d'alguns diferencials.\n• Diferencial: detecta fuites a terra.\n• Sobretensions: protegeix de pics de tensió.",
-   "p": "8"
+   "p": "8",
+   "niv": "N"
   },
   {
    "id": "t12-g103",
@@ -2014,7 +2142,8 @@
    ],
    "a": 2,
    "e": "Tensions de bateries d'autoconsum:\n• Indústries: fins a 800 V DC. ✔\n• Domèstiques: solen ser de 48 V DC.\n1.500 V DC és el límit de baixa tensió en continu del REBT.",
-   "p": "8"
+   "p": "8",
+   "niv": "N"
   },
   {
    "id": "t12-g104",
@@ -2029,7 +2158,8 @@
    ],
    "a": 1,
    "e": "Autoconsum segons si té bateries:\n• Amb acumulació (híbrid): si cau la xarxa, manté les càrregues essencials i desconnecta les no essencials. ✔\n• Sense acumulació (on-grid): l'inversor s'atura (anti-illa).\n• Els grups electrògens fixos són els que poden arrencar sols quan falla la xarxa.",
-   "p": "8"
+   "p": "8",
+   "niv": "F"
   },
   {
    "id": "t12-g105",
@@ -2044,7 +2174,8 @@
    ],
    "a": 1,
    "e": "Tensions ferroviàries segons el manual:\n• Tramvia (TRAM): 750 V DC. ✔\n• Metro i FGC: 1.500 V DC.\n• ADIF convencional: 3.000 V DC.\n• AVE: 25.000 V AC.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t12-g106",
@@ -2059,7 +2190,8 @@
    ],
    "a": 1,
    "e": "Sistemes d'alimentació ferroviària:\n• Tercer carril, al costat de la via: el Tren Groc de la Catalunya Nord. ✔\n• Catenària a 25.000 V AC: AVE.\n• Catenària amb feeder: línies amb molta demanda o trams llargs sense subestacions.",
-   "p": "9"
+   "p": "9",
+   "niv": "N"
   },
   {
    "id": "t12-g107",
@@ -2074,7 +2206,8 @@
    ],
    "a": 0,
    "e": "Classificació de les centrals segons el manual:\n• Rotatives no tèrmiques: hidràuliques i eòliques (energia mecànica directa). ✔\n• Rotatives tèrmiques: nuclears, tèrmiques convencionals, turbines de gas...\n• No rotatives: fotovoltaica.\n• Cogeneració: tipus particular (turbines de gas).",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t12-g108",
@@ -2089,7 +2222,8 @@
    ],
    "a": 0,
    "e": "Tipus particulars de centrals i papers:\n• Cogeneració: turbines de gas que aprofiten la calor per a processos industrials; els excedents van a la xarxa. ✔\n• Hidràulica reversible: genera o bomba aigua entre embassaments.\n• Cicle combinat: turbina de gas + turbina de vapor.\n• Central de fons: cobreix la demanda mínima de manera contínua.",
-   "p": "10"
+   "p": "10",
+   "niv": "N"
   },
   {
    "id": "t12-g109",
@@ -2104,7 +2238,8 @@
    ],
    "a": 3,
    "e": "Els transformadors de sortida eleven el voltatge dels generadors (unes desenes de kV) al de la línia de transport (centenars de kV) per minimitzar pèrdues.",
-   "p": "11"
+   "p": "11",
+   "niv": "F"
   },
   {
    "id": "t12-g110",
@@ -2119,7 +2254,8 @@
    ],
    "a": 3,
    "e": "Paper de les centrals en l'equilibri generació-demanda:\n• De regulació: hidràuliques i cicle combinat. ✔\n• De fons: nuclears (estables però poc flexibles).\n• De punta: algunes hidràuliques i motors de combustió interna.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t12-g111",
@@ -2134,7 +2270,8 @@
    ],
    "a": 0,
    "e": "A Austràlia o els EUA ja funcionen grans BESS; a Catalunya encara no n'hi ha, però hi ha projectes previstos que poden suposar nous reptes per als serveis d'emergència.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t12-g112",
@@ -2149,7 +2286,8 @@
    ],
    "a": 3,
    "e": "La xarxa de transport (operada per REE) fa les interconnexions amb els països veïns: França, Portugal i Marroc.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t12-g113",
@@ -2164,7 +2302,8 @@
    ],
    "a": 2,
    "e": "Cables de guarda segons el manual:\n• Transport: sí que en porten, perquè una descàrrega hi té conseqüències molt greus.\n• Distribució de MT: normalment no, per raons econòmiques (molts més km i menys afectació). ✔\nLa MT és trifàsica sense neutre i en altern.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t12-g114",
@@ -2179,7 +2318,8 @@
    ],
    "a": 2,
    "e": "Connectar el neutre a terra al CT:\n• Motiu: garantir una referència de les tensions i que funcionin els aparells de detecció de fuites. ✔\n• Conseqüència: el terra SÍ que esdevé camí de retorn cap al transformador.\n• La BT es distribueix amb 4 cables (3 fases + neutre).",
-   "p": "15-16"
+   "p": "15-16",
+   "niv": "N"
   },
   {
    "id": "t12-g115",
@@ -2194,7 +2334,8 @@
    ],
    "a": 3,
    "e": "Cables aeris segons la xarxa:\n• Baixa tensió aèria: aïllats; la normativa permet nus en aplicacions especials justificades (encara n'hi ha en instal·lacions antigues, «guitarra»). ✔\n• Alta i mitja tensió: cables nus suspesos per torres.\n• Els cables de guarda són de les línies de transport.",
-   "p": "16"
+   "p": "16",
+   "niv": "N"
   },
   {
    "id": "t12-g116",
@@ -2209,7 +2350,8 @@
    ],
    "a": 0,
    "e": "Elements de les instal·lacions d'enllaç:\n• CGP: conté els fusibles que protegeixen la LGA. ✔\n• IGM: a la centralització de comptadors.\n• IGA: al quadre de cada usuari.\n• La xarxa no fa servir diferencials, i els comptadors són a la centralització.",
-   "p": "18"
+   "p": "18",
+   "niv": "F"
   },
   {
    "id": "t12-g117",
@@ -2224,7 +2366,8 @@
    ],
    "a": 0,
    "e": "Ordre dels elements de la centralització:\n• CGP → LGA → IGM → embarrat general → fusibles → comptador → derivació individual.\n• IGM: entre la LGA i l'embarrat general. ✔",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t12-g118",
@@ -2239,7 +2382,8 @@
    ],
    "a": 1,
    "e": "Segons el manual:\n• Enllumenat públic i semàfors: instal·lacions receptores connectades a la BT, amb comptadors i quadres propis, gestionades per ajuntaments o altres administracions. ✔\n• No formen part de la xarxa de distribució.\n• No són instal·lacions aïllades amb grups electrògens (aquestes són obres, fires i esdeveniments).",
-   "p": "19"
+   "p": "19",
+   "niv": "F"
   },
   {
    "id": "t12-g119",
@@ -2254,7 +2398,8 @@
    ],
    "a": 0,
    "e": "Dades principals d'un fusible:\n• Poder de tall: corrent màxim que pot interrompre de manera segura. ✔\n• Corrent nominal: valor a partir del qual el fil es fon.\n• Tensió nominal.\n• Tipus d'ús i si és per a AC o DC.",
-   "p": "21"
+   "p": "21",
+   "niv": "N"
   },
   {
    "id": "t12-g120",
@@ -2269,7 +2414,8 @@
    ],
    "a": 0,
    "e": "Elements d'un magnetotèrmic i d'altres proteccions:\n• Cambra d'extinció d'arc: permet obrir circuits sota càrrega amb seguretat. ✔\n• Bimetàl·lic tèrmic: actua davant sobrecàrregues.\n• Visor: indica si un fusible està fos.\n• Botó Test/T: és dels diferencials.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t12-g121",
@@ -2284,7 +2430,8 @@
    ],
    "a": 0,
    "e": "Dades principals d'un magnetotèrmic:\n• Corba d'actuació: rapidesa de la desconnexió magnètica. ✔\n• Poder de tall: corrent màxim que pot tallar amb seguretat.\n• Tensió màxima.\n• Nombre de pols (1P, 1P+N, 2P...).",
-   "p": "22"
+   "p": "22",
+   "niv": "N"
   },
   {
    "id": "t12-g122",
@@ -2299,7 +2446,8 @@
    ],
    "a": 2,
    "e": "El diferencial només protegeix el que hi ha aigües avall, i el manual remarca que la xarxa de distribució no utilitza diferencials.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t12-g123",
@@ -2314,7 +2462,8 @@
    ],
    "a": 3,
    "e": "Sensibilitats de diferencial segons el manual:\n• 10 mA: ambients especialment humits o de risc alt. ✔\n• 30 mA: obligatori a habitatges.\n• 100 o 300 mA: indústries i enllumenat públic.\n• La xarxa de distribució no utilitza diferencials.",
-   "p": "23"
+   "p": "23",
+   "niv": "F"
   },
   {
    "id": "t12-g124",
@@ -2329,7 +2478,8 @@
    ],
    "a": 1,
    "e": "Aparell combinat diferencial + magnetotèrmic:\n• Magnetotèrmic: protegeix la instal·lació (sobrecàrregues i curtcircuits).\n• Diferencial: protegeix les persones (fuites a terra).\nL'opció correcta és la que fa aquesta associació. ✔ Segons quin dels dos dispari, s'identifica l'origen de la fallada.",
-   "p": "24"
+   "p": "24",
+   "niv": "F"
   },
   {
    "id": "t12-g125",
@@ -2344,7 +2494,8 @@
    ],
    "a": 3,
    "e": "Escenaris del diferencial segons el manual:\n• Defecte amb bona presa de terra: el corrent va de seguida a terra, el diferencial dispara abans que ningú toqui la carcassa i no hi ha risc. ✔\n• Defecte sense bona presa de terra: el corrent és petit i el diferencial no actua fins que una persona fa de camí a terra.\n• Sí que hi ha fuita a terra: és el diferencial qui actua, no el magnetotèrmic.",
-   "p": "24"
+   "p": "24",
+   "niv": "N"
   },
   {
    "id": "t12-g126",
@@ -2359,7 +2510,8 @@
    ],
    "a": 1,
    "e": "Tipus de sobretensions:\n• Transitòries: pics molt elevats i breus (mil·lisegons) per llamps o maniobres a la xarxa. ✔\n• Permanents: increments sostinguts de tensió per problemes de la xarxa.\n• Les fuites a terra les detecta el diferencial i les sobrecàrregues, el magnetotèrmic.",
-   "p": "25"
+   "p": "25",
+   "niv": "N"
   },
   {
    "id": "t12-g127",
@@ -2374,7 +2526,8 @@
    ],
    "a": 1,
    "e": "Protecció contra llamps en fotovoltaica:\n• Protectors de sobretensions transitòries en DC: protegeixen l'inversor dels pics induïts pels llamps.\n• Impacte directe: no en protegeixen; calen parallamps específics, més complexos i costosos. ✔",
-   "p": "25"
+   "p": "25",
+   "niv": "N"
   },
   {
    "id": "t12-g128",
@@ -2389,7 +2542,8 @@
    ],
    "a": 2,
    "e": "La prioritat no és fer una mesura acurada, sinó detectar la presència de tensió per protegir-nos i verificar-ne l'absència per actuar.",
-   "p": "26"
+   "p": "26",
+   "niv": "F"
   },
   {
    "id": "t12-g129",
@@ -2404,7 +2558,8 @@
    ],
    "a": 3,
    "e": "Aparells de mesura del manual:\n• Discriminador de tensió: a més de la tensió alterna, detecta corrent continu (amb polaritat) i continuïtat. ✔\n• Detector sense contacte: detecta tensió a distància.\n• Pinça amperimètrica: mesura intensitat sense tocar el conductor.\n• Multímetre: mesura també resistència, freqüència, temperatura...",
-   "p": "27"
+   "p": "27",
+   "niv": "N"
   },
   {
    "id": "t12-g130",
@@ -2419,7 +2574,8 @@
    ],
    "a": 2,
    "e": "Cal desconnectar totes les fonts d'alimentació i tenir especial atenció a les instal·lacions amb elements que emmagatzemen energia, com bateries o condensadors.",
-   "p": "29"
+   "p": "29",
+   "niv": "F"
   },
   {
    "id": "t12-g131",
@@ -2434,7 +2590,8 @@
    ],
    "a": 3,
    "e": "Les 5 regles d'or i la funció de cadascuna:\n• 2a, prevenir la realimentació: cadenats, bloquejos i senyals.\n• 3a, verificar l'absència de tensió: amb discriminador o voltímetre.\n• 4a, posar a terra i en curtcircuit: si hi ha una realimentació accidental, la descàrrega va a terra i salten les proteccions. ✔\n• 1a, desconnectar: amb atenció especial a bateries i condensadors.",
-   "p": "29"
+   "p": "29",
+   "niv": "N"
   },
   {
    "id": "t12-g132",
@@ -2449,7 +2606,8 @@
    ],
    "a": 2,
    "e": "Cada eina i equip aïlla fins a un voltatge màxim; si la tensió és superior, ens hem d'abstenir d'actuar: la seguretat no és negociable.",
-   "p": "30"
+   "p": "30",
+   "niv": "F"
   },
   {
    "id": "t12-g133",
@@ -2464,7 +2622,8 @@
    ],
    "a": 0,
    "e": "Abans de fer-los servir s'han de verificar visualment (esquerdes, talls, deformacions, deteriorament) i s'han de revisar periòdicament. La classe ha de ser l'adequada per al voltatge.",
-   "p": "31"
+   "p": "31",
+   "niv": "F"
   },
   {
    "id": "t12-g134",
@@ -2479,7 +2638,8 @@
    ],
    "a": 3,
    "e": "Ordre a l'armari del comptador general d'aigua: clau de tall general → filtre → comptador → aixeta de prova → vàlvula de retenció → clau de sortida.\n• Filtre: després de la clau general, preferentment dins l'armari del comptador. ✔\n• Davant de cada comptador divisionari: clau de tall (i darrere, vàlvula de retenció).\n• Part superior dels muntants: purga.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t12-g135",
@@ -2494,7 +2654,8 @@
    ],
    "a": 0,
    "e": "Elements de l'armari del comptador general d'aigua:\n• Clau de sortida: talla el subministrament a l'edifici i facilita muntar i desmuntar el comptador. ✔\n• Vàlvula de retenció: evita que l'aigua retorni a la xarxa pública.\n• Aixeta o ràcord de prova: permet fer proves sense desmuntar el comptador.\n• Buidar els muntants: clau de pas amb aixeta de buidatge a la seva base.",
-   "p": "34"
+   "p": "34",
+   "niv": "N"
   },
   {
    "id": "t12-g136",
@@ -2509,7 +2670,8 @@
    ],
    "a": 2,
    "e": "Els tubs d'alimentació han d'anar per zones comunitàries i, si són encastats, han d'incloure registres d'inspecció als extrems i als canvis de direcció.",
-   "p": "35"
+   "p": "35",
+   "niv": "N"
   },
   {
    "id": "t12-g137",
@@ -2524,7 +2686,8 @@
    ],
    "a": 2,
    "e": "La instal·lació particular inclou la clau de pas interior, derivacions d'aigua freda i calenta amb claus pròpies, i tots els aparells han de disposar d'una clau de tall individual.",
-   "p": "36"
+   "p": "36",
+   "niv": "F"
   },
   {
    "id": "t12-g138",
@@ -2539,7 +2702,8 @@
    ],
    "a": 0,
    "e": "Per facilitar la neteja s'eviten les corbes: entre cada dos pous l'alineació ha de ser recta en planta i alçat, i cal un pou de registre als canvis de pendent.",
-   "p": "37"
+   "p": "37",
+   "niv": "N"
   },
   {
    "id": "t12-g139",
@@ -2554,7 +2718,8 @@
    ],
    "a": 3,
    "e": "Elements del clavegueram:\n• Càmeres de neteja: acumulen petites aportacions d'aigua i les alliberen de cop per netejar les canonades. ✔\n• Ventilació: evita l'acumulació de gasos.\n• Embornals: recullen l'aigua de calçades i voreres.\n• Ràpids: controlen la velocitat en pendents pronunciats.",
-   "p": "37"
+   "p": "37",
+   "niv": "N"
   },
   {
    "id": "t12-g140",
@@ -2569,7 +2734,8 @@
    ],
    "a": 3,
    "e": "Elements de sanejament segons el manual:\n• Escomesa de sanejament: ramal que connecta l'edifici amb la claveguera municipal, del pou de registre al col·lector general. ✔\n• Collet de presa i clau exterior: escomesa d'aigua potable.\n• Fossa sèptica: s'usa on no hi ha clavegueram.\n• Conducte vertical de pluvials: baixant.",
-   "p": "38"
+   "p": "38",
+   "niv": "N"
   },
   {
    "id": "t12-g141",
@@ -2584,7 +2750,8 @@
    ],
    "a": 3,
    "e": "Xifres de sanejament i clavegueram segons el manual:\n• Registres als col·lectors soterrats: cada 15 m. ✔\n• Ventilació de clavegueres: cada 250 m (alçada mínima de 9 m).\n• Pendent mínim dels col·lectors soterrats: 2%.",
-   "p": "39"
+   "p": "39",
+   "niv": "N"
   },
   {
    "id": "t12-g142",
@@ -2599,7 +2766,8 @@
    ],
    "a": 1,
    "e": "Instal·lacions de gas segons el manual:\n• Butà domèstic: bombona (UD-125), regulador de pressió i tub flexible. ✔\n• Comptador, clau d'escomesa, clau d'edifici, d'usuari i muntant: són de les instal·lacions de gas canalitzat.",
-   "p": "40"
+   "p": "40",
+   "niv": "F"
   },
   {
    "id": "t12-g143",
@@ -2614,7 +2782,8 @@
    ],
    "a": 1,
    "e": "El gas també es pot obtenir per descomposició anaeròbia de matèria orgànica en plantes de tractament de residus; en aquest cas s'anomena biogàs.",
-   "p": "41"
+   "p": "41",
+   "niv": "F"
   },
   {
    "id": "t12-g144",
@@ -2629,7 +2798,8 @@
    ],
    "a": 2,
    "e": "Pressions de les xarxes de gas natural:\n• Xarxa bàsica (transport primari): més de 60 bar. ✔\n• Transport secundari: 16-60 bar.\n• Distribució: fins a 16 bar en trams principals.",
-   "p": "42"
+   "p": "42",
+   "niv": "N"
   },
   {
    "id": "t12-g145",
@@ -2644,7 +2814,8 @@
    ],
    "a": 0,
    "e": "Tipus de xarxes de distribució de gas:\n• Mallada: el gas pot arribar per més d'un itinerari; millor continuïtat i menys talls. ✔\n• Ramificada: un únic camí.\nLes pressions superiors a 60 bar són de la xarxa bàsica de transport.",
-   "p": "42"
+   "p": "42",
+   "niv": "F"
   },
   {
    "id": "t12-g146",
@@ -2659,7 +2830,8 @@
    ],
    "a": 1,
    "e": "Materials de les canonades de gas segons el manual:\n• Coure: el més habitual a l'interior dels habitatges. ✔\n• Polietilè: xarxes enterrades i escomeses; no s'instal·la als trams interiors.\n• Acer galvanitzat: en desús, només en instal·lacions antigues.\n• PVC: no és material de gas (el PVC gris és de desguassos).",
-   "p": "43"
+   "p": "43",
+   "niv": "N"
   },
   {
    "id": "t12-g147",
@@ -2674,7 +2846,8 @@
    ],
    "a": 1,
    "e": "Claus de gas segons el manual:\n• Clau de muntant col·lectiu: s'instal·la quan hi ha més d'un muntant col·lectiu; talla els usuaris d'un muntant o sector (grau 2 o 3). ✔\n• Clau d'escomesa: al límit de propietat, talla tota la instal·lació.\n• Clau d'usuari: talla un sol abonat.",
-   "p": "44"
+   "p": "44",
+   "niv": "F"
   },
   {
    "id": "t12-g148",
@@ -2689,7 +2862,8 @@
    ],
    "a": 1,
    "e": "Claus de gas segons el manual:\n• Clau de comptador: immediatament a l'entrada del comptador; pot coincidir amb la clau d'usuari. ✔\n• Clau d'escomesa: al límit de la propietat, accessible des de l'exterior.\n• Clau d'aparell: al costat de cada aparell (no confondre amb la vàlvula de l'aparell).",
-   "p": "45"
+   "p": "45",
+   "niv": "N"
   },
   {
    "id": "t12-g149",
@@ -2704,7 +2878,8 @@
    ],
    "a": 2,
    "e": "Cada regulador ha de tenir una clau de pas pròpia situada just abans del dispositiu, en el mateix recinte, accessible amb grau 1 o 2 per a l'usuari i la companyia.",
-   "p": "46"
+   "p": "46",
+   "niv": "N"
   },
   {
    "id": "t12-g150",
@@ -2719,7 +2894,8 @@
    ],
    "a": 3,
    "e": "Elements de les instal·lacions de gas:\n• Cremador: barreja el gas amb l'aire (comburent) per a una combustió correcta. ✔\n• Conductes d'evacuació: treuen a l'exterior els productes de la combustió.\n• Tub flexible de seguretat: talla el gas si es desprèn.\n• Regulador: redueix la pressió a la de servei.",
-   "p": "47"
+   "p": "47",
+   "niv": "F"
   },
   {
    "id": "t12-o027",
@@ -2737,7 +2913,8 @@
    ],
    "a": 3,
    "e": "Les 5 regles d'or per treballar sense tensió són:\n• 1. Desconnectar.\n• 2. Prevenir la realimentació.\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar la zona.\nL'ús de casc, guants i calçat aïllant no és cap de les cinc etapes. ✔",
-   "p": "28 i 29"
+   "p": "28 i 29",
+   "niv": "F"
   },
   {
    "id": "t12-o028",
@@ -2755,7 +2932,8 @@
    ],
    "a": 3,
    "e": "Càlcul i protecció:\n• Pas 1: I = P/V = 5.000 / 230 ≈ 21,7 A.\n• Pas 2: el PIA del circuit és de 16 A, i 21,7 A el superen.\n• Resultat: el PIA desconnectarà el circuit. ✔\nL'ICP limita la potència de tota la instal·lació i no substitueix la protecció de cada circuit.",
-   "p": "20 i 21"
+   "p": "20 i 21",
+   "niv": "N"
   },
   {
    "id": "t12-o029",
@@ -2773,7 +2951,8 @@
    ],
    "a": 3,
    "e": "Ordre de les 5 regles d'or:\n• 1. Desconnectar.\n• 2. Prevenir la realimentació.\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar.\nPer reposar la tensió es desfan en ordre invers. ✔ Els distractors posen la senyalització primer, la posada a terra abans de verificar o la realimentació al final.",
-   "p": "28 i 29"
+   "p": "28 i 29",
+   "niv": "N"
   },
   {
    "id": "t12-o030",
@@ -2791,7 +2970,8 @@
    ],
    "a": 1,
    "e": "Segons el manual, els fusibles:\n• Es fonen quan el corrent supera el nominal i protegeixen contra sobreintensitats (sobrecàrregues i curtcircuits).\n• Protegeixen el que alimenten, el cablejat aigües avall (els de la CGP protegeixen la LGA). ✔\n• No protegeixen de sobrevoltatges (això ho fan els protectors de sobretensions) ni de contactes indirectes (el diferencial).",
-   "p": "21"
+   "p": "21",
+   "niv": "D"
   },
   {
    "id": "t12-o031",
@@ -2809,7 +2989,8 @@
    ],
    "a": 0,
    "e": "Ordre de la derivació individual:\n• 1. Embarrat general amb els fusibles de seguretat.\n• 2. Equip de mesura (comptador).\n• 3. Quadre de l'usuari, el primer element del qual és l'ICP (quan n'hi ha), i després l'IGA.\nPer tant, el comptador queda entre el fusible de seguretat i l'ICP. ✔",
-   "p": "18"
+   "p": "18",
+   "niv": "D"
   },
   {
    "id": "t12-o032",
@@ -2827,7 +3008,8 @@
    ],
    "a": 1,
    "e": "Segons el manual:\n• CGP: fusibles als conductors de fase, que protegeixen la LGA. ✔\n• El conductor de terra no s'interromp mai amb fusibles.\n• Diferencials i ICP són al quadre interior de cada usuari; la xarxa no fa servir diferencials.",
-   "p": "18"
+   "p": "18",
+   "niv": "N"
   },
   {
    "id": "t12-o033",
@@ -2845,7 +3027,8 @@
    ],
    "a": 3,
    "e": "Sobre l'interruptor diferencial:\n• Situat a les façanes exteriors: FALSA, és al quadre general de comandament i protecció de cada usuari. ✔\n• Pot haver-hi un diferencial per circuit en lloc d'un de general: certa.\n• 30 mA com a protecció complementària en habitatges: certa.\n• El botó de test provoca una fuita interna per comprovar-lo: certa.",
-   "p": "20"
+   "p": "20",
+   "niv": "F"
   },
   {
    "id": "t12-o034",
@@ -2863,7 +3046,8 @@
    ],
    "a": 1,
    "e": "Dispositius i funcions:\n• Diferencial: detecta fuites a terra i desconnecta; el de 30 mA dels habitatges correspon al llindar crític de fibril·lació ventricular. ✔\n• Limitar el consum: ICP o comptador intel·ligent.\n• La resistència de la presa de terra no la verifica el diferencial.",
-   "p": "23"
+   "p": "23",
+   "niv": "N"
   },
   {
    "id": "t12-o035",
@@ -2881,7 +3065,8 @@
    ],
    "a": 3,
    "e": "Segons el manual:\n• ICP: el nom antic de l'IGA, un magnetotèrmic, que a més limitava la potència contractada (avui ho fa el comptador intel·ligent). ✔\n• Diferencial: és un altre dispositiu (fuites a terra).\nLes altres opcions no tenen relació amb el material elèctric.",
-   "p": "22"
+   "p": "22",
+   "niv": "F"
   },
   {
    "id": "t12-o036",
@@ -2899,7 +3084,8 @@
    ],
    "a": 1,
    "e": "Funcions de l'ICP i dels PIA:\n• ICP: limita la potència contractada: P = 220 V × 50 A = 11.000 W = 11 kW. ✔\n• No hi poden circular 60 A: l'ICP talla abans.\n• Cada PIA protegeix el seu circuit; no actua segons el corrent total.",
-   "p": "20"
+   "p": "20",
+   "niv": "N"
   },
   {
    "id": "t12-o037",
@@ -2917,7 +3103,8 @@
    ],
    "a": 2,
    "e": "Els reguladors redueixen la pressió de la xarxa (fins a 4 bar en gas natural) a la pressió de servei adequada per als aparells, i en el butà subministren el gas a una pressió baixa i constant. Per tant, totes les funcions proposades són correctes.",
-   "p": "46"
+   "p": "46",
+   "niv": "F"
   },
   {
    "id": "t12-d001",
@@ -2933,7 +3120,8 @@
    ],
    "a": 2,
    "e": "Tensions ferroviàries segons el manual:\n• Tramvia (TRAM): 750 V DC.\n• Metro i FGC: 1.500 V DC.\n• ADIF convencional: 3.000 V DC. ✔\n• AVE: 25.000 V AC (altern, no continu).\nEls distractors intercanvien tramvia i metro, o canvien el tipus de corrent de l'AVE.",
-   "p": "9"
+   "p": "9",
+   "niv": "D"
   },
   {
    "id": "t12-d002",
@@ -2949,7 +3137,8 @@
    ],
    "a": 0,
    "e": "Classificació de centrals segons el manual:\n• Solar-tèrmica: rotativa tèrmica (la calor del sol produeix vapor que fa girar turbines). ✔\n• No rotativa: fotovoltaica (sense parts mòbils).\n• Rotativa no tèrmica: eòlica i hidràulica.\n• Tipus particulars: cicle combinat, cogeneració i hidràulica reversible.",
-   "p": "10"
+   "p": "10",
+   "niv": "D"
   },
   {
    "id": "t12-d003",
@@ -2965,7 +3154,8 @@
    ],
    "a": 1,
    "e": "Paper de les centrals en l'equilibri generació-demanda:\n• Motors de combustió interna: només de punta. ✔\n• Hidràuliques: de regulació i també (algunes) de punta.\n• Cicle combinat: de regulació.\n• Nuclears: de fons.",
-   "p": "11"
+   "p": "11",
+   "niv": "D"
   },
   {
    "id": "t12-d004",
@@ -2981,7 +3171,8 @@
    ],
    "a": 3,
    "e": "El transport i la distribució en MT es fan en trifàsica sense neutre:\n• 3 cables: un circuit trifàsic.\n• 6 cables: dos circuits trifàsics. ✔\nEl manual no parla de conductors duplicats per fase ni de neutre en aquestes línies, i l'HVDC només surt per a una interconnexió soterrada amb França.",
-   "p": "13"
+   "p": "13",
+   "niv": "N"
   },
   {
    "id": "t12-d005",
@@ -2997,7 +3188,8 @@
    ],
    "a": 0,
    "e": "Regla aproximada del manual: uns 11 kV per peça o disc.\n• 12 discos · 11 kV = 132 kV. ✔\n• 120 kV: surt de comptar 10 kV per disc.\n• 220 kV: és l'exemple del manual, amb 20 peces.",
-   "p": "14"
+   "p": "14",
+   "niv": "N"
   },
   {
    "id": "t12-d006",
@@ -3013,7 +3205,8 @@
    ],
    "a": 1,
    "e": "Ordre de la instal·lació d'enllaç amb comptadors centralitzats:\n• 1. CGP: inici de la instal·lació de l'usuari.\n• 2. LGA: uneix la CGP amb la centralització.\n• 3. IGM: entre la LGA i l'embarrat general.\n• 4. Embarrat general.\n• 5. Derivacions individuals.\nAquest és l'ordre correcte. ✔ Els distractors canvien la posició de l'IGM o de la LGA.",
-   "p": "18"
+   "p": "18",
+   "niv": "D"
   },
   {
    "id": "t12-d007",
@@ -3029,7 +3222,8 @@
    ],
    "a": 2,
    "e": "Dispositius del quadre interior i funcions:\n• PIA: protegeix el seu circuit de sobrecàrregues i curtcircuits; NO detecta fuites a terra. ✔ És l'associació incorrecta.\n• IGA: talla tota la instal·lació i la protegeix de sobrecàrregues i curtcircuits.\n• ID (diferencial): contactes indirectes i fuites a terra.\n• ICP: limita la potència contractada.",
-   "p": "20"
+   "p": "20",
+   "niv": "N"
   },
   {
    "id": "t12-d008",
@@ -3045,7 +3239,8 @@
    ],
    "a": 3,
    "e": "Mecanismes d'un magnetotèrmic:\n• Tèrmic: bimetàl·lic; actua quan circula massa corrent durant un temps (sobrecàrrega). ✔\n• Magnètic: electroimant; actua gairebé instantàniament en un curtcircuit.\n• Les fuites a terra les detecta el diferencial.\nEls distractors intercanvien les característiques dels dos mecanismes.",
-   "p": "21-22"
+   "p": "21-22",
+   "niv": "N"
   },
   {
    "id": "t12-d009",
@@ -3061,7 +3256,8 @@
    ],
    "a": 0,
    "e": "Arc en retirar un fusible sota càrrega:\n• En AC: més fàcil d'extingir, perquè el corrent passa per zero.\n• En DC (i a tensions elevades): més perillós. ✔\nEn AC també hi pot haver arc; simplement s'extingeix amb més facilitat.",
-   "p": "21"
+   "p": "21",
+   "niv": "D"
   },
   {
    "id": "t12-d010",
@@ -3077,7 +3273,8 @@
    ],
    "a": 1,
    "e": "Escenaris del diferencial segons el manual:\n• Contacte directe: el cos tanca el circuit cap a terra; hi ha xoc, però el diferencial en redueix la durada i la intensitat. ✔\n• Defecte d'aïllament amb bona presa de terra: el diferencial dispara abans que algú toqui la carcassa.\n• Defecte sense bona presa de terra: actua quan la persona fa de camí a terra (uns 30 mA un instant).",
-   "p": "24"
+   "p": "24",
+   "niv": "N"
   },
   {
    "id": "t12-d011",
@@ -3093,7 +3290,8 @@
    ],
    "a": 2,
    "e": "Aparells de mesura segons el manual:\n• Voltímetre o tester (multímetre): dona un valor precís de la magnitud. ✔\n• Discriminador: indica sobre una escala lluminosa el nivell aproximat.\n• Buscapols: només s'encén si hi ha tensió.\n• Detector sense contacte: només avisa (llum i so).",
-   "p": "27-28"
+   "p": "27-28",
+   "niv": "F"
   },
   {
    "id": "t12-d012",
@@ -3109,7 +3307,8 @@
    ],
    "a": 3,
    "e": "Posicions del multímetre segons el manual (rang superior al valor esperat):\n• Tensió de xarxa (230/400 V AC): 500 V AC. ✔\n• Bateries d'un camió (24 V DC): 200 V DC.\n• 200 V AC es quedaria curt per a la xarxa.\n• 500 V DC és corrent continu, i la xarxa és alterna.",
-   "p": "28"
+   "p": "28",
+   "niv": "N"
   },
   {
    "id": "t12-d013",
@@ -3125,7 +3324,8 @@
    ],
    "a": 2,
    "e": "Elements del clavegueram:\n• Sobreeixidors: en xarxes unitàries, deriven l'excés de pluja a un curs natural. ✔\n• Ràpids: controlen la velocitat en pendents pronunciats.\n• Càmeres de neteja: acumulen aigua i l'alliberen de cop per netejar.\n• Embornals: recullen l'aigua de calçades i voreres.",
-   "p": "37-38"
+   "p": "37-38",
+   "niv": "N"
   },
   {
    "id": "t12-d014",
@@ -3141,7 +3341,8 @@
    ],
    "a": 1,
    "e": "Arquetes i col·lectors de sanejament segons el manual:\n• Cada arqueta només pot rebre un col·lector per cada cara: correcta. ✔\n• L'angle entre entrada i sortida ha de ser superior a 90° (no inferior).\n• L'arqueta de peu de baixant ha de ser no sifònica.\n• Els registres van cada 15 m (no 25).",
-   "p": "39"
+   "p": "39",
+   "niv": "N"
   },
   {
    "id": "t12-d015",
@@ -3157,7 +3358,8 @@
    ],
    "a": 2,
    "e": "Elements dels muntants d'aigua i de l'armari del comptador:\n• Base del muntant: vàlvula de retenció, clau de tall de manteniment i clau de pas amb aixeta o tap de buidatge. ✔\n• Part superior del muntant: dispositius de purga.\n• Davant de cada comptador divisionari: clau de tall (i darrere, vàlvula de retenció).\n• Filtre i clau de sortida: a l'armari del comptador general.",
-   "p": "35"
+   "p": "35",
+   "niv": "D"
   },
   {
    "id": "t12-d016",
@@ -3173,7 +3375,8 @@
    ],
    "a": 3,
    "e": "Accessibilitat de les claus de gas segons el manual:\n• Clau d'usuari: grau 2 per a la subministradora, des de zones comunes. ✔\n• Clau d'escomesa: grau 1 o 2 des de zona pública.\n• Clau d'edifici: habitualment grau 2 o 3.\n• Clau de connexió d'aparell: grau 1 per a l'usuari.",
-   "p": "44-45"
+   "p": "44-45",
+   "niv": "D"
   },
   {
    "id": "t12-d017",
@@ -3189,7 +3392,8 @@
    ],
    "a": 0,
    "e": "Claus de gas segons el manual:\n• Clau d'edifici: sovint no es col·loca en instal·lacions domèstiques perquè la seva funció ja la fa la clau d'escomesa. ✔\n• Clau de muntant col·lectiu: s'instal·la quan hi ha més d'un muntant.\n• Clau de comptador: pot coincidir amb la clau d'usuari.\n• Clau d'usuari: separa la instal·lació comuna de la individual.",
-   "p": "44"
+   "p": "44",
+   "niv": "D"
   },
   {
    "id": "t12-d018",
@@ -3205,7 +3409,8 @@
    ],
    "a": 1,
    "e": "Qui es connecta a cada xarxa:\n• Mitja tensió: centrals mitjanes i petites, i consumidors mitjans (ferrocarril, grans indústries). ✔\n• Transport (REE): grans centrals i, excepcionalment, grans consumidors (metal·lúrgiques, químiques, refineries).\n• Baixa tensió: llars, comerços i indústries petites.",
-   "p": "12"
+   "p": "12",
+   "niv": "N"
   },
   {
    "id": "t12-d019",
@@ -3221,7 +3426,8 @@
    ],
    "a": 2,
    "e": "Materials de canonada de gas i tipus d'unió:\n• Polietilè: electrofusió o termofusió. ✔\n• Acer: unions soldades o embridades.\n• Coure: soldat o amb accessoris mecànics homologats.\n• Acer galvanitzat: sol tenir unions roscades.",
-   "p": "43"
+   "p": "43",
+   "niv": "N"
   },
   {
    "id": "t12-d020",
@@ -3237,7 +3443,8 @@
    ],
    "a": 3,
    "e": "Recorregut de l'alimentació al quadre general, segons el manual:\n• 1. ICP (si n'hi ha).\n• 2. IGA.\n• 3. Protecció contra sobretensions (al costat de l'IGA, a l'entrada).\n• 4. Diferencials.\n• 5. PIA de cada circuit.\nOrdre correcte: IGA, sobretensions, diferencials i PIA. ✔",
-   "p": "20, 25"
+   "p": "20, 25",
+   "niv": "D"
   },
   {
    "id": "t12-d021",
@@ -3254,7 +3461,8 @@
    ],
    "a": 3,
    "e": "Apartat 2.5. Les 5 regles d'or, en l'ordre establert:\n• 1. Desconnectar la font d'alimentació.\n• 2. Prevenir qualsevol possible realimentació.\n• 3. Verificar l'absència de tensió.\n• 4. Posar a terra i en curtcircuit.\n• 5. Protegir i senyalitzar la zona de treball.\nErrors dels distractors: una opció avança la verificació, una altra posa a terra abans de verificar, i el botó de test del diferencial no és cap regla.",
-   "p": "28-29"
+   "p": "28-29",
+   "niv": "D"
   },
   {
    "id": "t12-d022",
@@ -3271,7 +3479,8 @@
    ],
    "a": 3,
    "e": "Apartat 2.2.4 a). Trucs per distingir alta i mitja tensió:\n• L'alçada de la torre.\n• La separació entre els cables.\n• La llargada dels aïlladors (uns 11 kV per disc).\n• Els cables de protecció o guarda.\n• Les plaques d'identificació.\n• La disposició en l'espai (les de transport passen per sobre).\nErrors dels distractors: el color dels aïlladors no és cap criteri; la llista de cinc omet els cables de guarda; els quatre cables són de la baixa tensió.",
-   "p": "13-14"
+   "p": "13-14",
+   "niv": "D"
   },
   {
    "id": "t12-d023",
@@ -3288,7 +3497,8 @@
    ],
    "a": 2,
    "e": "Apartat 2.2.2. Segons el seu paper en l'equilibri generació-demanda:\n• Centrals de fons: cobreixen la demanda mínima de manera contínua (sobretot nuclears).\n• Centrals de regulació: s'ajusten a les variacions previstes (hidràuliques i cicle combinat).\n• Centrals de punta: s'activen i s'aturen ràpidament davant pics sobtats.\nErrors dels distractors: el cicle combinat és un tipus particular de central; les «de reserva» no hi surten; les no rotatives són una altra classificació.",
-   "p": "11"
+   "p": "11",
+   "niv": "N"
   },
   {
    "id": "t12-d024",
@@ -3305,7 +3515,8 @@
    ],
    "a": 2,
    "e": "Apartat 4.2.1 b). Segons la ubicació, les claus de pas de gas són:\n• Clau d'escomesa.\n• Clau d'edifici (no sempre existeix).\n• Clau de muntant col·lectiu.\n• Clau d'usuari.\n• Clau de comptador.\n• Clau de connexió d'aparell.\nErrors dels distractors: la clau de tall exterior i la clau de sortida són de la instal·lació d'aigua; la llista de cinc omet la clau d'edifici.",
-   "p": "44-45"
+   "p": "44-45",
+   "niv": "D"
   },
   {
    "id": "t12-d025",
@@ -3322,7 +3533,8 @@
    ],
    "a": 3,
    "e": "Apartat 2.4. Els aparells de mesura del manual són:\n• Detector sense contacte.\n• Tornavís buscapols.\n• Discriminador de tensió.\n• Voltímetre/tester (multímetre).\n• Pinça amperimètrica.\nErrors dels distractors: l'explosímetre no és un aparell elèctric d'aquest apartat; la llista de quatre omet el discriminador; la perxa de salvament és una eina de protecció.",
-   "p": "26-28"
+   "p": "26-28",
+   "niv": "D"
   },
   {
    "id": "t12-d026",
@@ -3339,7 +3551,8 @@
    ],
    "a": 2,
    "e": "Apartat 2.2.1 c). Els tipus particulars de centrals són:\n• Cicle combinat: turbina de gas i de vapor aprofitant la calor residual.\n• Cogeneració: aprofiten la calor per a processos industrials.\n• Hidràuliques reversibles: generen o bomben aigua entre dos embassaments.\nErrors dels distractors: les solar-tèrmiques són rotatives tèrmiques; les de punta són d'una altra classificació; les piles d'hidrogen són sistemes no rotatius en desenvolupament.",
-   "p": "10-11"
+   "p": "10-11",
+   "niv": "D"
   },
   {
    "id": "t12-d027",
@@ -3356,7 +3569,8 @@
    ],
    "a": 0,
    "e": "Apartat 3.2. Segons el municipi, les xarxes de sanejament poden ser:\n• Separatives: una per a aigües negres i grises, i una altra per a pluvials.\n• Unitàries: totes juntes.\n• Només per a aigües negres i grises.\nErrors dels distractors: les grises van amb les negres (no amb les pluvials); no hi ha la modalitat «només pluvials»; mallades i ramificades són xarxes de gas.",
-   "p": "37"
+   "p": "37",
+   "niv": "D"
   }
  ]
 }
