@@ -2401,7 +2401,7 @@
    "id": "t30-g122",
    "tema": 30,
    "of": null,
-   "q": "Una façana s'ha desplomat cap al carrer i amenaça de caure. Quin apuntalament hi convé?",
+   "q": "Unes obres han descalçat un mur, que ara pot caure. Quin apuntalament hi convé?",
    "o": [
     "Vertical",
     "Inclinat",
@@ -2409,7 +2409,7 @@
     "Horitzontal"
    ],
    "a": 1,
-   "e": "Tipus d'apuntalament:\n• Inclinat: murs desplomats o amb esquerdes. ✔\n• Vertical: sostres, bigues i forjats.\n• Horitzontal: entre dues parets oposades.",
+   "e": "Tipus d'apuntalament:\n• Inclinat: elements descalçats per obres i murs amb desplom o esquerdes. ✔\n• Vertical: sostres, bigues i forjats.\n• Horitzontal: entre dues parets oposades.",
    "p": "16",
    "niv": "N"
   },
@@ -2709,7 +2709,7 @@
    "o": [
     "La canina, i la física",
     "La instrumentalitzada, i la canina",
-    "La física, i la instrumentalitzada",
+    "La física, i la de crida i escolta",
     "La física, i la canina"
    ],
    "a": 3,
@@ -2785,7 +2785,7 @@
    "id": "t30-g146",
    "tema": 30,
    "of": null,
-   "q": "Un forjat de 5 × 8 m, amb un pes propi de 300 kg/m², té 20 cm d'aigua acumulada a sobre. Quants puntals calen, com a mínim, per aguantar-ho tot?",
+   "q": "Un forjat de 5 × 8 m, amb un pes propi de 300 kg/m², té 20 cm d'aigua acumulada a sobre. Quants puntals calen, com a mínim, només per la resistència que té cada puntal?",
    "o": [
     "40",
     "8",
@@ -2793,7 +2793,7 @@
     "20"
    ],
    "a": 3,
-   "e": "Cal sumar les càrregues i dividir per la resistència de cada puntal:\n• Pas 1: superfície, 5 × 8 = 40 m². L'aigua fa 0,2 m³ per m², 200 kg/m².\n• Pas 2: càrrega total, 40 × (300 + 200) = 20.000 kg.\n• Pas 3: cada puntal aguanta com a màxim 1.000 kg: 20 puntals. ✔\n• 12 surt de no comptar l'aigua.",
+   "e": "Cal sumar les càrregues i dividir per la resistència de cada puntal:\n• Pas 1: superfície, 5 × 8 = 40 m². L'aigua fa 0,2 m³ per m², 200 kg/m².\n• Pas 2: càrrega total, 40 × (300 + 200) = 20.000 kg.\n• Pas 3: cada puntal aguanta com a màxim 1.000 kg: 20 puntals. ✔\n• 12 surt de no comptar l'aigua.\n• A la pràctica en caldrien més, perquè entre puntals no hi pot haver més d'1 m.",
    "p": "13",
    "niv": "M"
   },

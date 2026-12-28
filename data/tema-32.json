@@ -3572,12 +3572,12 @@
    "q": "Un cotxe ha quedat tombat sobre un costat amb una víctima estable a dins. Quina maniobra dona un accés gran sense canviar-ne la posició?",
    "o": [
     "Desplaçar el davantal amb pistons",
-    "Treure els muntants i les portes d'un lateral",
+    "Desmuntar el capó i els parafangs",
     "Retirar el lateral que toca a terra",
     "Abatre el sostre cap al terra"
    ],
    "a": 3,
-   "e": "Cal triar la maniobra segons la posició del vehicle:\n• En bolcada lateral, el sostre queda vertical: abatut cap al terra, deixa un gran accés. ✔\n• El desmunt lateral, segons la Guia corregida, és per a vehicles en ordre de marxa.\n• Desplaçar el davantal allibera cames, no dona accés.",
+   "e": "Cal triar la maniobra segons la posició del vehicle:\n• En bolcada lateral, el sostre queda vertical: abatut cap al terra, deixa un gran accés. ✔\n• El lateral que toca a terra no es pot retirar, i el capó i els parafangs no donen accés a l'habitacle.\n• Desplaçar el davantal allibera cames, no dona accés.",
    "p": "22-30",
    "niv": "M"
   },

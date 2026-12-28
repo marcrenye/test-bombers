@@ -1559,15 +1559,15 @@
    "id": "t22-g082",
    "tema": 22,
    "of": null,
-   "q": "En una intervenció amb 36 equips, cap comandament no pot tenir més de 4 línies directes. Quants comandaments intermedis calen, com a mínim, entre els equips i el cap d'intervenció?",
+   "q": "En una intervenció amb 64 equips, cap comandament no pot tenir més de 4 línies directes. Quants comandaments intermedis calen, com a mínim, entre els equips i el cap d'intervenció?",
    "o": [
     "4, en un sol nivell",
-    "16, en dos nivells",
-    "9, en un sol nivell",
-    "12, en dos nivells"
+    "21, en dos nivells",
+    "16, en un sol nivell",
+    "20, en dos nivells"
    ],
    "a": 3,
-   "e": "El tram de control s'aplica a tothom, també al cap d'intervenció:\n• Pas 1: 36 equips / 4 = 9 comandaments.\n• Pas 2: el cap d'intervenció no en pot tenir 9 de directes: 9 / 4 = 2,25, és a dir, 3 comandaments més.\n• Pas 3: 9 + 3 = 12, en dos nivells. ✔",
+   "e": "El tram de control s'aplica a tothom, també al cap d'intervenció:\n• Pas 1: 64 equips / 4 = 16 comandaments.\n• Pas 2: el cap d'intervenció no en pot tenir 16 de directes: 16 / 4 = 4 comandaments més.\n• Pas 3: 16 + 4 = 20, en dos nivells. ✔\n• 21 surt de comptar també el cap d'intervenció.",
    "p": "8-9",
    "niv": "M"
   },

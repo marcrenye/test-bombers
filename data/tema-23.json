@@ -4316,12 +4316,12 @@
    "id": "t23-g178",
    "tema": 23,
    "of": null,
-   "q": "A quina distància màxima d'un hidrant ha de ser una façana?",
+   "q": "Fins a quina distància de la façana cobreix cada tipus d'hidrant?",
    "o": [
-    "Via pública, 100 m; indústria, 15 m",
-    "Via pública, 200 m; indústria, 80 m",
-    "Via pública, 40 m; indústria, 100 m",
-    "Via pública, 100 m; indústria, 40 m"
+    "Omplerta de camions, 100 m; propi d'indústria, 15 m",
+    "Omplerta de camions, 200 m; propi d'indústria, 80 m",
+    "Omplerta de camions, 40 m; propi d'indústria, 100 m",
+    "Omplerta de camions, 100 m; propi d'indústria, 40 m"
    ],
    "a": 3,
    "e": "Cobertura dels hidrants:\n• Omplerta de camions: menys de 100 m de qualsevol façana accessible.\n• Impulsió directa: radi de 40 m, i col·locats entre 5 i 15 m de l'edifici. ✔",
@@ -4476,7 +4476,7 @@
    "id": "t23-g188",
    "tema": 23,
    "of": null,
-   "q": "Quin codi de FOER està ben construït?",
+   "q": "Un hospital és a la zona del parc de Badalona. Quin codi de FOER està ben construït?",
    "o": [
     "BADALONA-HOS-001",
     "BAD-00001-HOS",

@@ -2212,12 +2212,12 @@
    "id": "t17-g114",
    "tema": 17,
    "of": null,
-   "q": "Dos bombers parlen alhora pel mateix canal. Què passa?",
+   "q": "Per què no poden parlar dos bombers alhora pel mateix canal?",
    "o": [
-    "Que s'interfereixen",
-    "Que el sistema en crea un altre",
-    "Que se senten tots dos",
-    "Que se sent qui parla més fort"
+    "Perquè només hi pot haver un emissor",
+    "Perquè el sistema crearia un altre canal",
+    "Perquè la sala deixaria de sentir els dos",
+    "Perquè se sentiria el que parla més fort"
    ],
    "a": 0,
    "e": "Particularitats de la comunicació per ràdio:\n• Només un emissor pot parlar alhora, i cal evitar les interferències. ✔\n• Per això s'ha d'esperar que acabin les transmissions en curs.",
@@ -2817,22 +2817,6 @@
    "niv": "D"
   },
   {
-   "id": "t17-g152",
-   "tema": 17,
-   "of": null,
-   "q": "Qui és responsable del pla de comunicacions i de quin document forma part?",
-   "o": [
-    "El cap de guàrdia central, i forma part del pla d'emergència",
-    "La Sala de Control Territorial, i forma part del PAI",
-    "El cap d'intervenció, i forma part de la memòria del servei",
-    "El cap d'intervenció, i forma part del PAI"
-   ],
-   "a": 3,
-   "e": "Pla de comunicacions:\n• El desplega el cap d'intervenció, dins del pla d'acció de la intervenció (PAI). ✔",
-   "p": "13",
-   "niv": "D"
-  },
-  {
    "id": "t17-g153",
    "tema": 17,
    "of": null,
@@ -3108,7 +3092,7 @@
    "id": "t17-g170",
    "tema": 17,
    "of": null,
-   "q": "Reps aquest missatge: «Tenim un Zulu Delta i un Zulu 5». Quins serveis cal que hi vagin, en codi i per ordre?",
+   "q": "Reps aquest missatge: «Tenim un Zulu Delta i un Zulu 5». Quins serveis cal que hi vagin, en codi i en el mateix ordre que el missatge?",
    "o": [
     "Zulu Papa i Zulu Mike",
     "Zulu Mike i Zulu Papa",

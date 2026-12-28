@@ -2914,22 +2914,6 @@
    "niv": "D"
   },
   {
-   "id": "t24-g158",
-   "tema": 24,
-   "of": null,
-   "q": "Quin és l'ordre dels trams d'una línia interior, des del subministrament?",
-   "o": [
-    "Vertical, aproximació i atac",
-    "Atac, vertical i aproximació",
-    "Aproximació, vertical i atac",
-    "Aproximació, atac i vertical"
-   ],
-   "a": 2,
-   "e": "Línia d'extinció interior:\n• Aproximació: fins a l'accés a l'edifici.\n• Vertical: per escales o patis fins a la planta incendi.\n• Atac: fins al punt on es llança l'aigua. ✔",
-   "p": "18",
-   "niv": "D"
-  },
-  {
    "id": "t24-g159",
    "tema": 24,
    "of": null,
@@ -3055,22 +3039,6 @@
    "a": 3,
    "e": "Zona calenta en incendis estructurals:\n• Naus: el doble de l'alçada de la façana, 2 × 9 = 18 m.\n• Habitatges: 15 m al voltant de l'entrada i de la projecció del foc a la façana. ✔",
    "p": "32",
-   "niv": "D"
-  },
-  {
-   "id": "t24-g167",
-   "tema": 24,
-   "of": null,
-   "q": "Quines dades es registren en el control d'accessos amb ERA?",
-   "o": [
-    "Hora d'entrada, binomi, zona i tasca",
-    "Hora d'entrada, edat, zona i relleu",
-    "Hora de sortida, talla de màscara i tasca",
-    "Pressió final, binomi i nom del cap de parc"
-   ],
-   "a": 0,
-   "e": "Control d'accés i d'ERA:\n• Hora d'entrada, membres del binomi, zona de treball i objectiu. ✔\n• Serveix per als relleus i per actuar si es perd el contacte.",
-   "p": "33",
    "niv": "D"
   },
   {
@@ -3317,15 +3285,15 @@
    "id": "t24-g183",
    "tema": 24,
    "of": null,
-   "q": "Una BUP amb 4.000 litres alimenta una línia de 45 mm i una de 25 mm, i rep aigua d'un hidrant d'omplerta que compleix el mínim de la norma. Quan es quedarà sense aigua?",
+   "q": "Una BUP amb 4.000 litres alimenta una línia de 45 mm i una de 25 mm, amb els cabals habituals, i rep 1.000 l/min d'un hidrant. Quan es quedarà sense aigua?",
    "o": [
     "Al cap d'uns 6 minuts",
     "Al cap d'uns 16 minuts",
-    "Mai, perquè l'hidrant dona més del que es gasta",
+    "No s'hi quedarà mentre l'hidrant ragi",
     "Al cap d'uns 11 minuts, quan es buidi la cisterna"
    ],
    "a": 2,
-   "e": "Balanç de cabals:\n• Consum: uns 400 l/min de la de 45 i uns 250 de la de 25: 650 l/min.\n• Hidrant d'omplerta de camions (MAN.SP.000, de prevenció d'incendis bàsica): 1.000 l/min com a mínim. ✔\n• Els 6 minuts serien sense hidrant: 4.000 / 650.",
+   "e": "Balanç de cabals:\n• Consum: uns 400 l/min de la de 45 i uns 250 de la de 25: 650 l/min.\n• Hidrant: 1.000 l/min, més del que es gasta. La cisterna no baixa. ✔\n• Els 6 minuts serien sense hidrant: 4.000 / 650.",
    "p": "17",
    "niv": "M"
   }
