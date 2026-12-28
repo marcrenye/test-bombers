@@ -2736,6 +2736,486 @@
    "e": "Entrada segura:\n• L'aire exterior podria reactivar el foc, i el fum passaria a altres zones. ✔\n• La mànega queda passada per la porta ajustada.",
    "p": "36",
    "niv": "N"
+  },
+  {
+   "id": "t24-g147",
+   "tema": 24,
+   "of": null,
+   "q": "Hi ha tres habitacions: A, amb una porta tancada; B, amb la porta oberta al foc; C, darrere de dues portes. En quin ordre es fa la recerca?",
+   "o": [
+    "A, B i C",
+    "B, A i C",
+    "C, A i B",
+    "B, C i A"
+   ],
+   "a": 1,
+   "e": "Prioritat de recerca:\n• 1. Baixa (B). 2. Mitja (A). 3. Mínima, el recinte del foc. 4. Alta (C). ✔\n• Primer es va on el temps s'acaba, però encara hi ha possibilitats.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g148",
+   "tema": 24,
+   "of": null,
+   "q": "Per què els espais de probabilitat mínima NO són els primers en la recerca?",
+   "o": [
+    "Perquè hi sol haver menys gent",
+    "Perquè primer cal ventilar-los",
+    "Perquè hi ha més temps per arribar-hi",
+    "Perquè es consideren no compatibles amb la vida"
+   ],
+   "a": 3,
+   "e": "Prioritat de recerca:\n• Mínima: dins del recinte del foc; només si no hi ha altres opcions o hi ha indicis clars de víctimes. ✔\n• Alta: l'última, perquè està protegida.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g149",
+   "tema": 24,
+   "of": null,
+   "q": "Des de la façana principal, l'incendi surt per la façana que queda a l'esquerra. Com s'anomena?",
+   "o": [
+    "Façana B",
+    "Façana C",
+    "Façana D",
+    "Façana A"
+   ],
+   "a": 0,
+   "e": "Nomenclatura de façanes, en sentit horari:\n• A: principal. B: a l'esquerra d'A. ✔\n• C: oposada. D: a la dreta.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g150",
+   "tema": 24,
+   "of": null,
+   "q": "Quina associació entre fum i interpretació és CORRECTA?",
+   "o": [
+    "Gris clar, calent i turbulent: fase de control",
+    "Gris fosc: només plàstics i petroquímics",
+    "Gris clar, dens i fred: vapor d'aigua o fase de control",
+    "Negre: combustió completa i ben ventilada"
+   ],
+   "a": 2,
+   "e": "Lectura del color del fum:\n• Negre: combustió incompleta, plàstics i poca ventilació.\n• Gris fosc: matèria orgànica, ventilació parcial.\n• Clar: si és fred, vapor o control; si és calent i turbulent, foc que comença. ✔",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g151",
+   "tema": 24,
+   "of": null,
+   "q": "Quin conjunt de senyals del fum anuncia un possible flashover o backdraft?",
+   "o": [
+    "Lleuger, transparent i ràpid",
+    "Clar, lent i que puja recte",
+    "Dens, blanc, lent i fred",
+    "Dens, opac, ràpid i turbulent"
+   ],
+   "a": 3,
+   "e": "Senyals de perill:\n• Densitat alta: poca ventilació i molt combustible.\n• Velocitat i turbulència: pressió interna i temperatura altes. ✔",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g152",
+   "tema": 24,
+   "of": null,
+   "q": "Quina associació entre mecanisme de propagació i exemple és CORRECTA?",
+   "o": [
+    "Degoteig: flama que surt per la finestra cap amunt",
+    "Convecció: fum que puja per l'escala",
+    "Radiació: fum que s'acumula en un celobert",
+    "Convecció: plàstic fos que cau a la planta de sota"
+   ],
+   "a": 1,
+   "e": "Mecanismes de propagació:\n• Flames: radiació i contacte directe, com per la façana.\n• Fums calents: convecció, amb l'efecte xemeneia. ✔\n• Degoteig: materials encesos que cauen cap avall.",
+   "p": "13-14",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g153",
+   "tema": 24,
+   "of": null,
+   "q": "Per què els incendis de façana ventilada s'anomenen «envoltants»?",
+   "o": [
+    "Perquè van de l'exterior cap a l'interior",
+    "Perquè afecten les quatre façanes alhora",
+    "Perquè van de l'interior cap a l'exterior",
+    "Perquè baixen de la coberta a la planta baixa"
+   ],
+   "a": 0,
+   "e": "Propagació per façana:\n• La càmera de la façana ventilada accelera el foc, que entra als pisos des de fora. ✔",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g154",
+   "tema": 24,
+   "of": null,
+   "q": "Quina maniobra és defensiva?",
+   "o": [
+    "L'atac des de l'autoescala a una coberta col·lapsada",
+    "L'atac transicional per una finestra",
+    "Pressuritzar l'escala amb un ventilador",
+    "L'atac interior amb línia de 25 mm"
+   ],
+   "a": 2,
+   "e": "Maniobres d'extinció:\n• Ofensives: actuen sobre el focus.\n• Defensives: eviten la propagació i protegeixen altres zones. ✔",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g155",
+   "tema": 24,
+   "of": null,
+   "q": "Quin cabal genèric dona cada línia i quan s'usa?",
+   "o": [
+    "De 45 mm, uns 250 l/min, en primers atacs ràpids",
+    "De 45 mm, uns 400 l/min, amb alta càrrega tèrmica",
+    "De 25 mm, uns 400 l/min, amb alta càrrega tèrmica",
+    "De 25 mm, uns 150 l/min, en incendis d'alt potencial"
+   ],
+   "a": 1,
+   "e": "Línies interiors:\n• 25 mm: 250 l/min, molta mobilitat i primers atacs.\n• 45 mm: uns 400 l/min, alta càrrega tèrmica o alt potencial. ✔",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g156",
+   "tema": 24,
+   "of": null,
+   "q": "Què pot provocar un cabal excessiu dins d'un recinte?",
+   "o": [
+    "L'efecte xemeneia, que n'accelera la sortida",
+    "L'efecte Joule, que escalfa l'aigua",
+    "L'efecte Venturi, que aspira aire net",
+    "L'efecte pistó, que desplaça els fums"
+   ],
+   "a": 3,
+   "e": "Cabal en incendis estructurals:\n• Excessiu: satura l'espai, empeny els fums a altres zones, fa danys i dificulta la maniobra. ✔\n• Insuficient: el foc progressa i els gasos no es refreden.",
+   "p": "17",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g157",
+   "tema": 24,
+   "of": null,
+   "q": "Una dotació porta 3.000 litres i munta dues línies de 25 mm. Quant de temps tenen sense alimentació?",
+   "o": [
+    "6 minuts",
+    "7,5 minuts",
+    "12 minuts",
+    "3 minuts"
+   ],
+   "a": 0,
+   "e": "Autonomia de l'aigua:\n• Dues línies de 250 l/min: 500 l/min.\n• 3.000 / 500 = 6 minuts. ✔\n• 12 minuts seria amb una sola línia, i 7,5, amb una de 45 mm.",
+   "p": "17-19",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g158",
+   "tema": 24,
+   "of": null,
+   "q": "Quin és l'ordre dels trams d'una línia interior, des del subministrament?",
+   "o": [
+    "Vertical, aproximació i atac",
+    "Atac, vertical i aproximació",
+    "Aproximació, vertical i atac",
+    "Aproximació, atac i vertical"
+   ],
+   "a": 2,
+   "e": "Línia d'extinció interior:\n• Aproximació: fins a l'accés a l'edifici.\n• Vertical: per escales o patis fins a la planta incendi.\n• Atac: fins al punt on es llança l'aigua. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g159",
+   "tema": 24,
+   "of": null,
+   "q": "Quina durada de les pulsacions correspon a cada espai?",
+   "o": [
+    "Passadís, menys d'1 s; espai ampli, d'1 a 5 s",
+    "Passadís, menys de 5 s; espai ampli, més de 10 s",
+    "Passadís, d'1 a 5 s; espai ampli, contínues",
+    "Passadís, d'1 a 5 s; espai ampli, menys d'1 s"
+   ],
+   "a": 0,
+   "e": "Refredament de gasos:\n• Espais petits: pulsacions molt curtes cap al sostre, sense gaire vapor.\n• Espais grans: una mica més llargues. ✔",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g160",
+   "tema": 24,
+   "of": null,
+   "q": "Què NO és cert de l'atac transicional?",
+   "o": [
+    "Que és una maniobra ofensiva",
+    "Que redueix la temperatura abans d'entrar",
+    "Que substitueix l'atac interior",
+    "Que es fa des de l'exterior a nivell de terra"
+   ],
+   "a": 2,
+   "e": "Atac transicional:\n• Ofensiu i exterior, per finestres o portes obertes.\n• Prepara l'atac interior i el fa més segur, però no el substitueix. ✔",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g161",
+   "tema": 24,
+   "of": null,
+   "q": "Un monitor llança aigua a l'edifici del costat perquè no s'encengui. Quin tipus de maniobra és?",
+   "o": [
+    "Transicional",
+    "Defensiva",
+    "Ofensiva",
+    "De ventilació hidràulica"
+   ],
+   "a": 1,
+   "e": "Ús de monitors:\n• Ofensiva si ataca el foc; defensiva si protegeix. ✔\n• Depèn de l'objectiu, no de l'eina.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g162",
+   "tema": 24,
+   "of": null,
+   "q": "Hi ha un incendi actiu i no se sap si hi ha víctimes. Què es fa primer?",
+   "o": [
+    "Evacuar totes les plantes per l'ascensor",
+    "Ventilar l'escala i les plantes superiors",
+    "Fer la recerca completa de totes les habitacions",
+    "Buscar i controlar el motor de l'incendi"
+   ],
+   "a": 3,
+   "e": "Sense coneixement de víctimes:\n• Primer, el motor de l'incendi.\n• Un cop controlat, recerca paral·lela a la ventilació. ✔",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g163",
+   "tema": 24,
+   "of": null,
+   "q": "Quina ventilació convé si el foc està en combustió incompleta i l'equip encara no està a punt?",
+   "o": [
+    "L'antiventilació",
+    "La de pressió negativa",
+    "La de pressió positiva",
+    "La natural"
+   ],
+   "a": 0,
+   "e": "Tipus de ventilació:\n• Antiventilació: mantenir-ho tancat fins que l'atac estigui preparat. ✔\n• Natural: amb un atac interior actiu o imminent.\n• Pressió positiva: espais aïllats del foc o un cop extingit.",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g164",
+   "tema": 24,
+   "of": null,
+   "q": "En quin cas és correcta la ventilació per pressió positiva?",
+   "o": [
+    "Un pis en combustió incompleta, abans de l'atac",
+    "Un local sense cap sortida de fum localitzada",
+    "L'escala plena de fum, amb la porta del pis tancada",
+    "El pis en flames, amb el ventilador encarat al foc"
+   ],
+   "a": 2,
+   "e": "Pressió positiva (VPP):\n• Mai cap al focus ni sense un punt de sortida clar.\n• Defensiva: per netejar espais aïllats del foc, com l'escala. ✔\n• També es fa servir un cop extingit l'incendi.",
+   "p": "27",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g165",
+   "tema": 24,
+   "of": null,
+   "q": "Què és el smoke stopper i per a quina maniobra serveix?",
+   "o": [
+    "Un extractor per a la pressió negativa",
+    "Una cortina per a l'antiventilació",
+    "Un ventilador per a la pressió positiva",
+    "Una llança per refredar gasos"
+   ],
+   "a": 1,
+   "e": "Cortina bloquejadora de fum:\n• Es posa a l'accés de la línia i limita l'entrada d'aire i la sortida de fum. ✔",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g166",
+   "tema": 24,
+   "of": null,
+   "q": "Quin radi té la zona calenta davant d'una nau de 9 m d'alçada i davant d'un bloc de pisos?",
+   "o": [
+    "18 m i 30 m",
+    "27 m i 10 m",
+    "9 m i 15 m",
+    "18 m i 15 m"
+   ],
+   "a": 3,
+   "e": "Zona calenta en incendis estructurals:\n• Naus: el doble de l'alçada de la façana, 2 × 9 = 18 m.\n• Habitatges: 15 m al voltant de l'entrada i de la projecció del foc a la façana. ✔",
+   "p": "32",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g167",
+   "tema": 24,
+   "of": null,
+   "q": "Quines dades es registren en el control d'accessos amb ERA?",
+   "o": [
+    "Hora d'entrada, binomi, zona i tasca",
+    "Hora d'entrada, edat, zona i relleu",
+    "Hora de sortida, talla de màscara i tasca",
+    "Pressió final, binomi i nom del cap de parc"
+   ],
+   "a": 0,
+   "e": "Control d'accés i d'ERA:\n• Hora d'entrada, membres del binomi, zona de treball i objectiu. ✔\n• Serveix per als relleus i per actuar si es perd el contacte.",
+   "p": "33",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g168",
+   "tema": 24,
+   "of": null,
+   "q": "Quina és la primera acció en activar el codi vermell?",
+   "o": [
+    "Evacuar tots els bombers de l'edifici",
+    "Preparar l'assistència sanitària a l'exterior",
+    "Comunicar-ho al cap d'intervenció i a tot el dispositiu",
+    "Enviar l'equip SOS a buscar el bomber"
+   ],
+   "a": 2,
+   "e": "Codi vermell, en ordre:\n• 1. Comunicació immediata, i s'aturen maniobres que puguin posar en risc el rescat. ✔\n• 2. Equip SOS. 3. Preparació a l'exterior.",
+   "p": "33-34",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g169",
+   "tema": 24,
+   "of": null,
+   "q": "Un bomber es queda sense company perquè l'altre surt per falta d'aire. Què ha de fer?",
+   "o": [
+    "Afegir-se a un altre binomi",
+    "Sortir amb ell",
+    "Esperar el relleu a la porta del pis",
+    "Continuar i informar per ràdio"
+   ],
+   "a": 1,
+   "e": "Treball en binomi:\n• Es manté durant tota la intervenció.\n• No es fan equips de tres ni es canvia de binomi sense autorització. ✔",
+   "p": "34",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g170",
+   "tema": 24,
+   "of": null,
+   "q": "Quin patró d'aigua es fa servir per refredar gasos a curta distància?",
+   "o": [
+    "El raig a baixa pressió",
+    "El con de protecció",
+    "El raig tens",
+    "El con d'atac"
+   ],
+   "a": 3,
+   "e": "Patrons de la llança:\n• Raig tens: arribar a distància.\n• Con d'atac: extinció a curta distància i refredar gasos. ✔\n• Con de protecció: pantalla entre el foc i l'equip.",
+   "p": "35",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g171",
+   "tema": 24,
+   "of": null,
+   "q": "Quin és l'ordre de l'entrada segura?",
+   "o": [
+    "Obrir una mica amb pols d'aigua, avaluar, entrar i tancar",
+    "Tancar i valorar, avaluar, obrir del tot i entrar",
+    "Avaluar, obrir una mica amb pols d'aigua, tancar i valorar, i entrar",
+    "Avaluar, obrir del tot, polvoritzar cap al terra i entrar"
+   ],
+   "a": 2,
+   "e": "Fases de l'entrada segura:\n• Avaluació de la porta: fum, temperatura i flama.\n• Obertura parcial amb pols d'aigua cap al sostre.\n• Tancament i valoració, i després entrada progressiva. ✔",
+   "p": "35-36",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g172",
+   "tema": 24,
+   "of": null,
+   "q": "En un incendi en un soterrani, per on convé accedir?",
+   "o": [
+    "Per la ruta calenta",
+    "Per on surt el fum",
+    "Per l'ascensor",
+    "Per la ruta freda"
+   ],
+   "a": 3,
+   "e": "Plantes soterrani:\n• Cal buscar una ruta freda per evitar l'exposició al fum. ✔\n• La ruta calenta exposa l'equip a la calor i sense visibilitat.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g173",
+   "tema": 24,
+   "of": null,
+   "q": "Quina associació entre espai i supervivència estimada és CORRECTA, segons la Guia corregida?",
+   "o": [
+    "Dues portes tancades: de 6 a 10 minuts",
+    "Una porta tancada: més de 10 minuts",
+    "Una porta EI: menys de 10 minuts",
+    "Una porta tancada: de 6 a 10 minuts"
+   ],
+   "a": 1,
+   "e": "Supervivència, amb la correcció de la Guia:\n• Dues portes tancades o una porta EI: quasi il·limitada.\n• Una porta tancada: més de 10 minuts. ✔\n• Porta oberta al foc: de 6 a 10 minuts. Dins del recinte: menys de 6.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g174",
+   "tema": 24,
+   "of": null,
+   "q": "Hi ha una víctima al costat del focus i el binomi té aigua. Què ha de prioritzar?",
+   "o": [
+    "Treure la víctima abans d'atacar el focus",
+    "Obrir totes les finestres abans d'entrar",
+    "Atacar el focus i després treure la víctima",
+    "Refredar la víctima amb un raig tens"
+   ],
+   "a": 0,
+   "e": "Víctimes a prop del focus:\n• L'aigua sobre el focus genera vapor que pot causar cremades greus. ✔",
+   "p": "36",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g175",
+   "tema": 24,
+   "of": null,
+   "q": "S'ha obert la porta uns centímetres i surt flama viva i gas molt calent. Què cal fer?",
+   "o": [
+    "Deixar-la entreoberta i demanar ventilació",
+    "Tancar, refredar de nou i esperar",
+    "Obrir del tot perquè es ventili",
+    "Entrar de pressa i tancar la porta"
+   ],
+   "a": 1,
+   "e": "Entrada segura:\n• Comportament agressiu: es tanca, es refreda i s'espera. ✔\n• Comportament estable: s'entra i es tanca la porta al darrere.",
+   "p": "36",
+   "niv": "D"
+  },
+  {
+   "id": "t24-g176",
+   "tema": 24,
+   "of": null,
+   "q": "Segons el decàleg, quina situació és la més perillosa per al binomi?",
+   "o": [
+    "Trobar una zona sense fum",
+    "Deixar l'incendi a sobre",
+    "Avançar per la ruta freda",
+    "Deixar l'incendi a sota"
+   ],
+   "a": 3,
+   "e": "Decàleg de la intervenció:\n• Deixar l'incendi enrere és perillós; deixar-lo a sota pot ser mortal. ✔\n• L'absència de fum no indica absència d'incendi.",
+   "p": "37",
+   "niv": "D"
   }
  ]
 }

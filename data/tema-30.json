@@ -2572,6 +2572,214 @@
    "e": "Incendis latents:\n• Brases o combustibles sense oxigen poden encendre's quan es retiren elements. ✔",
    "p": "24",
    "niv": "N"
+  },
+  {
+   "id": "t30-g133",
+   "tema": 30,
+   "of": null,
+   "q": "Un sostre de 7.500 kg s'apuntala en una sola línia de 6 m, amb un puntal a cada extrem. Quants puntals calen com a mínim?",
+   "o": [
+    "15, perquè se sumen tots dos criteris",
+    "6, perquè mana la longitud",
+    "7, perquè mana la separació",
+    "8, perquè mana la càrrega"
+   ],
+   "a": 3,
+   "e": "Dos criteris, i val el més exigent:\n• Separació màxima d'1 m: 6 trams i 7 puntals.\n• Càrrega màxima de 1.000 kg per puntal: 7,5, és a dir, 8 puntals. ✔",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g134",
+   "tema": 30,
+   "of": null,
+   "q": "Un forjat ha cedit 4 cm. Què s'ha de fer en apuntalar-lo?",
+   "o": [
+    "Deixar un espai de 4 cm perquè s'assenti",
+    "Aguantar-lo on és, sense intentar aixecar-lo",
+    "Aixecar-lo només 2 cm i aguantar-lo",
+    "Aixecar-lo els 4 cm amb els puntals"
+   ],
+   "a": 1,
+   "e": "Criteris d'apuntalament:\n• No s'ha d'intentar restituir la posició de l'element danyat. ✔\n• Els puntals entren en càrrega de manera uniforme i sense vibracions.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g135",
+   "tema": 30,
+   "of": null,
+   "q": "Quina associació entre part de l'apuntalament vertical i funció és CORRECTA?",
+   "o": [
+    "Sotapont: recull la càrrega de l'element danyat",
+    "Puntal: reparteix el pes a terra",
+    "Sotapont: reparteix el pes a terra",
+    "Jaç de taulons: recull la càrrega de l'element danyat"
+   ],
+   "a": 0,
+   "e": "Apuntalament vertical, de dalt a baix:\n• Sotapont: recull i reparteix la càrrega de l'element. ✔\n• Puntals: la transmeten cap avall. Jaç de taulons: la reparteix a la base.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g136",
+   "tema": 30,
+   "of": null,
+   "q": "Quin apuntalament correspon a cada cas?",
+   "o": [
+    "Rasa: inclinat; mur amb desplom: vertical",
+    "Forjat: inclinat; mur amb desplom: vertical",
+    "Rasa: horitzontal; mur amb desplom: inclinat",
+    "Rasa: vertical; forjat: horitzontal"
+   ],
+   "a": 2,
+   "e": "Tipus d'apuntalament:\n• Vertical: forjats, sostres i bigues. Horitzontal: rases i murs mitgers.\n• Inclinat: murs amb desplom o descalçats. ✔",
+   "p": "13-17",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g137",
+   "tema": 30,
+   "of": null,
+   "q": "Sota la V d'una zona hi ha «L - 2» ratllat i «L - 1» i «D - 2» sense ratllar. Què vol dir?",
+   "o": [
+    "Queden tres víctimes vives i dues de mortes per treure",
+    "Queden una víctima viva i dues de mortes per treure",
+    "S'han tret una víctima viva i dues de mortes",
+    "Queda una víctima viva i ja s'han tret les mortes"
+   ],
+   "a": 1,
+   "e": "Marcatge de víctimes:\n• L: vives. D: mortes. Una línia ratllada ja no val.\n• Es queden pendents les línies sense ratllar: 1 viva i 2 mortes. ✔",
+   "p": "17-18",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g138",
+   "tema": 30,
+   "of": null,
+   "q": "Quina associació entre senyal de colors i significat és CORRECTA?",
+   "o": [
+    "Vermell: ruta d'evacuació",
+    "X: punt de trobada",
+    "Verd: ruta transitable",
+    "Verd: zona ja revisada"
+   ],
+   "a": 2,
+   "e": "Senyalització de seguretat:\n• Vermell: perill. Verd: ruta transitable. X: prohibit. ✔\n• Les víctimes es marquen amb una V.",
+   "p": "17-18",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g139",
+   "tema": 30,
+   "of": null,
+   "q": "Un mur de càrrega cau hores després que hagi cedit una part de la coberta. Quin tipus de col·lapse és?",
+   "o": [
+    "Secundari",
+    "Progressiu primari",
+    "Parcial",
+    "Total"
+   ],
+   "a": 0,
+   "e": "Tipus de col·lapse:\n• Total: cau tota l'estructura principal. Parcial: només una part.\n• Secundari: posterior al primer i causat per la inestabilitat que ha deixat. ✔",
+   "p": "7-9",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g140",
+   "tema": 30,
+   "of": null,
+   "q": "Quin signe pot anunciar un col·lapse secundari?",
+   "o": [
+    "Vidres trencats i portes bloquejades",
+    "Silenci complet i temperatura estable a la runa",
+    "Olor de gas i fum blanc fred",
+    "Caiguda de pols i canvis en les esquerdes"
+   ],
+   "a": 3,
+   "e": "Signes premonitoris:\n• Pols que cau, sorolls secs, moviments de runa i esquerdes que canvien. ✔",
+   "p": "8-9",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g141",
+   "tema": 30,
+   "of": null,
+   "q": "Quina recerca es fa primer i quina necessita retirar els equips de la zona calenta?",
+   "o": [
+    "La canina, i la física",
+    "La instrumentalitzada, i la canina",
+    "La física, i la instrumentalitzada",
+    "La física, i la canina"
+   ],
+   "a": 3,
+   "e": "Fases de la recerca:\n• Física: vista i oïda, la primera i sense equips.\n• Canina: s'atura l'activitat i es retiren els equips per no interferir en l'olor. ✔",
+   "p": "10-12",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g142",
+   "tema": 30,
+   "of": null,
+   "q": "Quina associació entre mitjà de recerca i allò que detecta és CORRECTA?",
+   "o": [
+    "Geòfon: vibracions i cops",
+    "Geòfon: calor corporal",
+    "Càmera: olor humana",
+    "Gos: vibracions i cops"
+   ],
+   "a": 0,
+   "e": "Mitjans de recerca:\n• Geòfons: vibracions o sorolls; necessiten silenci. ✔\n• Càmeres: imatge a través de forats. Gossos: olor humana.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g143",
+   "tema": 30,
+   "of": null,
+   "q": "On s'han d'aturar els vehicles en arribar a un edifici col·lapsat?",
+   "o": [
+    "A la cantonada més propera, encara que sigui de l'edifici del costat",
+    "A dues edificacions no afectades de distància",
+    "Davant de l'edifici, a 15 metres",
+    "A una edificació no afectada de distància"
+   ],
+   "a": 1,
+   "e": "Emplaçament de vehicles:\n• Com a mínim, a dues edificacions no afectades del col·lapse. ✔\n• Redueix el risc d'un col·lapse secundari i deixa lliure l'accés.",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g144",
+   "tema": 30,
+   "of": null,
+   "q": "Se senten un toc llarg i un de curt a la zona calenta. Què s'ha de fer?",
+   "o": [
+    "Evacuar la zona immediatament",
+    "Anar a socórrer un company",
+    "Reprendre les operacions",
+    "Aturar-se i mantenir la posició"
+   ],
+   "a": 2,
+   "e": "Senyals acústics:\n• 3 tocs curts: evacuació. 1 toc llarg: aturada, mantenint posicions.\n• 1 toc llarg i 1 de curt: es reprenen les operacions. ✔\n• Tocs curts repetitius: socors.",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t30-g145",
+   "tema": 30,
+   "of": null,
+   "q": "Quina protecció respiratòria mínima cal pel pols en suspensió, i què s'ha de fer si pot haver-hi amiant?",
+   "o": [
+    "Mascareta FFP1, i reforçar la protecció",
+    "Mascareta FFP3, i reforçar la protecció",
+    "Mascareta FFP3, i mullar-la amb aigua",
+    "Mascareta quirúrgica, i ventilar la zona"
+   ],
+   "a": 1,
+   "e": "Protecció respiratòria en estructures col·lapsades:\n• Pols en suspensió: FFP3.\n• Amiant o partícules tòxiques: cal una protecció superior. ✔",
+   "p": "21-24",
+   "niv": "D"
   }
  ]
 }

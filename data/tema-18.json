@@ -2281,6 +2281,294 @@
    "e": "Revisió diària:\n• Primer, inspecció visual exterior i interior: fuites i anomalies. ✔\n• Després, amb el motor en marxa, el funcionament mecànic i la bomba d'aigua.",
    "p": "22",
    "niv": "N"
+  },
+  {
+   "id": "t18-g124",
+   "tema": 18,
+   "of": null,
+   "q": "Segons la taula resum, quina associació entre vehicle i capacitat d'aigua és CORRECTA?",
+   "o": [
+    "BUP: 10.000 l",
+    "BRP: 3.000 l",
+    "BNP: 4.000 l",
+    "BUL: 3.000 l"
+   ],
+   "a": 1,
+   "e": "Capacitats de la taula resum:\n• BUL: 1.000 l. BUP: 4.000 l.\n• BRP: 3.000 l. BNP: 10.000 l. ✔",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g125",
+   "tema": 18,
+   "of": null,
+   "q": "Quina autobomba porta normalment menys personal?",
+   "o": [
+    "La BNP",
+    "La BRP",
+    "La BUP",
+    "La BUL"
+   ],
+   "a": 0,
+   "e": "Personal transportat:\n• BUL, BUP i BRP: entre 3 i 6 bombers.\n• BNP: 2 o 3 bombers. ✔",
+   "p": "8-12",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g126",
+   "tema": 18,
+   "of": null,
+   "q": "Un incendi en una indústria aïllada, amb accés asfaltat i sense hidrants. Quin vehicle aporta més aigua i cabal?",
+   "o": [
+    "La BUP",
+    "La BRP",
+    "La BUL",
+    "La BNP"
+   ],
+   "a": 3,
+   "e": "Elecció de l'autobomba:\n• BNP: de 7.000 a 10.000 l i fins a 5.000 l/min a 10 bar. ✔\n• BRP i BUP: de 3.000 a 4.000 l. BUL: de 1.000 a 1.650 l.",
+   "p": "9-12",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g127",
+   "tema": 18,
+   "of": null,
+   "q": "Quina característica té la BRP i NO la BUP?",
+   "o": [
+    "La dotació d'entre 3 i 6 bombers",
+    "La bomba d'alta i baixa pressió",
+    "Els ruixadors d'autoprotecció",
+    "La cisterna de 3.000 a 4.000 litres"
+   ],
+   "a": 2,
+   "e": "BUP i BRP:\n• Comparteixen capacitat d'aigua, dotació i tipus de bomba.\n• La BRP té tracció 4x4 reforçada, suspensió elevada, ruixadors i barres antibolcada. ✔",
+   "p": "10-11",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g128",
+   "tema": 18,
+   "of": null,
+   "q": "Quant de temps duraria una BNP de 10.000 litres treballant a 2.500 l/min sense alimentació?",
+   "o": [
+    "25 minuts",
+    "2 minuts",
+    "4 minuts",
+    "40 minuts"
+   ],
+   "a": 2,
+   "e": "Temps = volum / cabal:\n• 10.000 / 2.500 = 4 minuts. ✔\n• 2 minuts seria al cabal màxim de la bomba, 5.000 l/min.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g129",
+   "tema": 18,
+   "of": null,
+   "q": "Quina limitació correspon a cada autobomba?",
+   "o": [
+    "BUL: capacitat d'extinció limitada",
+    "BNP: volum d'aigua reduït",
+    "BUP: poca capacitat de càrrega",
+    "BRP: capacitat d'extinció limitada"
+   ],
+   "a": 0,
+   "e": "Limitacions:\n• BUL: poca capacitat d'extinció. ✔\n• BUP: menys maniobrable en llocs estrets. BRP: menys maniobrable en ciutat.\n• BNP: mal accés en terreny difícil i poc material.",
+   "p": "8-9",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g130",
+   "tema": 18,
+   "of": null,
+   "q": "Una càrrega penja de l'extrem de l'últim tram de l'autoescala. Quin tipus de grua és?",
+   "o": [
+    "Pont",
+    "Lleugera",
+    "Articulada",
+    "Pesada"
+   ],
+   "a": 1,
+   "e": "Funció de grua de l'autoescala:\n• Pesada: es fa servir el primer tram, amb els altres recollits.\n• Lleugera: tot el braç subjecta la càrrega per l'extrem. ✔",
+   "p": "14-15",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g131",
+   "tema": 18,
+   "of": null,
+   "q": "On es pot emplaçar una autoescala?",
+   "o": [
+    "En una rampa pronunciada amb estabilitzadors",
+    "Sobre una tapa de clavegueram si és plana",
+    "Damunt de la vorera per acostar-se a la façana",
+    "En una calçada inclinada dins dels límits"
+   ],
+   "a": 3,
+   "e": "Emplaçament de l'autoescala:\n• Base sòlida i plana, o inclinada dins d'uns límits. ✔\n• Mai sobre tapes de clavegueram, voreres, rampes inestables o pendents pronunciats.",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g132",
+   "tema": 18,
+   "of": null,
+   "q": "Quin personal porta com a mínim cada vehicle sanitari?",
+   "o": [
+    "Tipus B, dos TES; tipus C, un TES i un infermer",
+    "Tipus B, un TES; tipus C, un TES i un metge",
+    "Tipus B, dos infermers; tipus C, dos metges",
+    "Tipus B, un TES i un infermer; tipus C, dos TES"
+   ],
+   "a": 0,
+   "e": "Vehicles sanitaris:\n• A1 i A2: un TES. B: dos TES, suport vital bàsic.\n• C: un TES i un infermer, i també pot portar metge; suport vital avançat. ✔\n• VIR: un TES i un metge.",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g133",
+   "tema": 18,
+   "of": null,
+   "q": "Quin vehicle sanitari dona assistència però NO transporta pacients?",
+   "o": [
+    "L'ambulància de tipus A1",
+    "El vehicle d'intervenció ràpida",
+    "L'ambulància de tipus B",
+    "L'ambulància de tipus C"
+   ],
+   "a": 1,
+   "e": "Vehicles sanitaris:\n• VIR: atenció sanitària al lloc, sense transport. ✔\n• A1: llitera. A2: transport col·lectiu. B i C: suport vital bàsic i avançat.",
+   "p": "17-18",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g134",
+   "tema": 18,
+   "of": null,
+   "q": "Quina ambulància fa transport col·lectiu no urgent?",
+   "o": [
+    "La C",
+    "La A1",
+    "La A2",
+    "La B"
+   ],
+   "a": 2,
+   "e": "Vehicles sanitaris:\n• A1: transport de pacients en llitera.\n• A2: transport col·lectiu no urgent. ✔\n• B: suport vital bàsic. C: suport vital avançat.",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g135",
+   "tema": 18,
+   "of": null,
+   "q": "Quina associació entre unitat de comandament i vehicle és CORRECTA?",
+   "o": [
+    "UCL: furgó amb espais per a reunions",
+    "UCP: tot terreny 4x4 ràpid i maniobrable",
+    "UCM: camió amb connexió per satèl·lit",
+    "UCM: furgó per a emergències de complexitat mitjana"
+   ],
+   "a": 3,
+   "e": "Unitats de comandament:\n• UCL: tot terreny 4x4, primer punt de comandament.\n• UCM: furgó, complexitat mitjana. ✔\n• UCP: camió amb un CCA complet per a grans emergències.",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g136",
+   "tema": 18,
+   "of": null,
+   "q": "En un gran incendi forestal, quin vehicle serveix per dirigir un àmbit geogràfic i quin, per recepcionar els recursos?",
+   "o": [
+    "UCL i UCM",
+    "UCM i UCL",
+    "UCL i UCP",
+    "UCP i UCL"
+   ],
+   "a": 0,
+   "e": "Funcions en grans emergències:\n• UCL: comandament d'un àmbit geogràfic.\n• UCM: pot assumir la recepció de recursos. ✔\n• UCP: centre de comandament avançat complet.",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g137",
+   "tema": 18,
+   "of": null,
+   "q": "Quina diferència hi ha entre una UPC i una UCP?",
+   "o": [
+    "La UPC és un camió grua; la UCP, un furgó de salvament",
+    "La UPC és de comandament; la UCP porta personal i càrrega",
+    "Són el mateix vehicle amb dos noms",
+    "La UPC porta personal i càrrega; la UCP és de comandament"
+   ],
+   "a": 3,
+   "e": "Sigles que es confonen:\n• UPC: unitat de personal i càrrega.\n• UCP: unitat de comandament pesada. ✔",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g138",
+   "tema": 18,
+   "of": null,
+   "q": "Quina capacitat de càrrega té cada mitjà aeri d'extinció?",
+   "o": [
+    "Helicòpter, 1.500-3.000 l; avió, 6.000-12.000 l",
+    "Helicòpter, 500-1.500 l; avió, 3.000-6.000 l",
+    "Helicòpter, 200-500 l; avió, 1.500-3.000 l",
+    "Helicòpter, 3.000-6.000 l; avió, 500-1.500 l"
+   ],
+   "a": 1,
+   "e": "Mitjans aeris d'extinció:\n• Helicòpter: entre 500 i 1.500 litres, amb la màxima precisió.\n• Avió: entre 3.000 i 6.000 litres. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g139",
+   "tema": 18,
+   "of": null,
+   "q": "Quantes descàrregues d'un helicòpter de 1.200 litres calen per igualar una d'un avió de 6.000?",
+   "o": [
+    "4",
+    "6",
+    "5",
+    "12"
+   ],
+   "a": 2,
+   "e": "Relació entre càrregues:\n• 6.000 / 1.200 = 5. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g140",
+   "tema": 18,
+   "of": null,
+   "q": "Quin avantatge té l'helicòpter d'extinció sobre l'avió?",
+   "o": [
+    "Més precisió i pot portar brigades",
+    "Més càrrega i menys cost",
+    "Més càrrega i més velocitat",
+    "Més precisió, però no agafa aigua de basses"
+   ],
+   "a": 0,
+   "e": "Mitjans aeris d'extinció:\n• Helicòpter: precisió màxima, transport de brigades i càrrega en basses, rius o piscines. ✔\n• Avió: més litres per descàrrega.",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t18-g141",
+   "tema": 18,
+   "of": null,
+   "q": "Un vehicle de Bombers té el codi 2.15.40. Què indica cada part?",
+   "o": [
+    "2, el parc; 15, la regió; 40, el tipus de vehicle",
+    "2, la regió; 15, el parc; 40, el tipus de vehicle",
+    "2, el tipus de vehicle; 15, el parc; 40, la regió",
+    "2, la regió; 15, el tipus de vehicle; 40, el parc"
+   ],
+   "a": 1,
+   "e": "Codi de 5 dígits, X.YY.ZZ:\n• X: regió o subdirecció. YY: parc, seu o grup operatiu.\n• ZZ: tipologia del vehicle. ✔",
+   "p": "4-5",
+   "niv": "D"
   }
  ]
 }

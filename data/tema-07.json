@@ -2730,6 +2730,342 @@
    "e": "Esquema del Departament d'Interior (Decret 12/2023):\n• Direccions generals: Policia, Prevenció, Extinció d'Incendis i Salvaments, Protecció Civil, Agents Rurals… ✔\n• L'ISPC, el Servei Català de Trànsit i el 112 hi consten com a organismes a part de les direccions generals.",
    "p": "136",
    "niv": "N"
+  },
+  {
+   "id": "t07-g136",
+   "tema": 7,
+   "of": null,
+   "q": "Quina associació entre posició de l'àmbit operatiu i torn rotatori és CORRECTA?",
+   "o": [
+    "Cap territorial: sotsinspector, oficial i sergent",
+    "Cap de sortida: oficial, sergent i caporal",
+    "Cap operatiu: inspector i sotsinspector",
+    "Sotscap territorial: sotsinspector, oficial i sergent"
+   ],
+   "a": 3,
+   "e": "Àmbit operatiu, categories del torn:\n• Cap operatiu: inspector.\n• Cap territorial: inspector i sotsinspector.\n• Sotscap territorial: sotsinspector, oficial i sergent. ✔\n• Cap de sortida: sergent, caporal i bomber de primera.",
+   "p": "130",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g137",
+   "tema": 7,
+   "of": null,
+   "q": "Quina posició de l'àmbit operatiu fa la guàrdia només en disponibilitat immediata (DI)?",
+   "o": [
+    "El subdirector general operatiu",
+    "El sotscap territorial",
+    "El cap territorial",
+    "El cap operatiu"
+   ],
+   "a": 1,
+   "e": "Modalitats de guàrdia:\n• Sotscap territorial i cap de sortida: DI. ✔\n• Cap operatiu i cap territorial: DLMI-DI.\n• Subdirector general operatiu: DLMI permanent.",
+   "p": "130",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g138",
+   "tema": 7,
+   "of": null,
+   "q": "Quin comandament i nivell corresponen al cap territorial?",
+   "o": [
+    "Alt comandament operatiu, nivell 4",
+    "Comandament operatiu intermedi, nivell 3",
+    "Alt comandament operatiu, nivell 3",
+    "Màxim comandament operatiu, nivell 4"
+   ],
+   "a": 2,
+   "e": "Rang i nivell de comandament:\n• Cap operatiu: màxim comandament, 4.\n• Cap territorial: alt comandament, 3. ✔\n• Sotscap territorial: intermedi, 2.\n• Cap de sortida: bàsic, 1.",
+   "p": "130",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g139",
+   "tema": 7,
+   "of": null,
+   "q": "Quina categoria i modalitat té el cap de coordinació de la Sala Central?",
+   "o": [
+    "Inspector, en disponibilitat immediata",
+    "Inspector, en disponibilitat de localització",
+    "Sotsinspector, en disponibilitat de localització",
+    "Inspector o sotsinspector, en disponibilitat immediata"
+   ],
+   "a": 0,
+   "e": "Àmbit de coordinació:\n• Cap de coordinació de la SCB: inspector, DI. ✔\n• Caps de coordinació territorial: inspector i sotsinspector, DI.\n• Caps de torn: sergent, caporal i bomber de primera, DI.",
+   "p": "131",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g140",
+   "tema": 7,
+   "of": null,
+   "q": "Quin rang té cada centre de guàrdia de l'àmbit de coordinació?",
+   "o": [
+    "La SCB és centre territorial; la SCT, centre superior; el parc, unitat bàsica",
+    "La SCB és centre superior; la SCT, centre territorial; el parc, unitat bàsica",
+    "La SCB és unitat bàsica; la SCT, centre territorial; el parc, centre superior",
+    "La SCB és centre superior; la SCT, unitat bàsica; el parc, centre territorial"
+   ],
+   "a": 1,
+   "e": "Centres de guàrdia:\n• Sala Central de Bombers: centre superior de coordinació.\n• Sales de control territorial: centre de la guàrdia territorial.\n• Parcs: unitat territorial bàsica. ✔",
+   "p": "131",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g141",
+   "tema": 7,
+   "of": null,
+   "q": "De qui depèn funcionalment el cap de torn d'un parc?",
+   "o": [
+    "Del cap de coordinació territorial",
+    "Del cap operatiu",
+    "Del cap de coordinació de la SCB",
+    "Del cap territorial"
+   ],
+   "a": 0,
+   "e": "Dependències:\n• Cap de torn: funcionalment, del cap de coordinació territorial. ✔\n• Sales de control territorial: operativament, de la SCB.",
+   "p": "130-131",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g142",
+   "tema": 7,
+   "of": null,
+   "q": "Quina sala informa directament el CECAT dels serveis que afecten la protecció civil?",
+   "o": [
+    "La sala de control territorial",
+    "El Centre de Comandament de Bombers",
+    "La Sala Central de Bombers",
+    "El Centre 112"
+   ],
+   "a": 2,
+   "e": "Funcions de les sales:\n• SCB: informa el CECAT, sobretot si s'activen plans de protecció civil. ✔\n• SCT: informa el cap territorial i la SCB.",
+   "p": "132",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g143",
+   "tema": 7,
+   "of": null,
+   "q": "Què és la TRI i qui l'elabora?",
+   "o": [
+    "La taula de relleus d'intervenció, i l'elabora el cap de torn",
+    "La taula de riscos industrials, i l'elabora la SCB cada dia",
+    "La taula de recursos d'intervenció, i l'elabora cada SCT cada mes",
+    "La taula de recursos d'intervenció, i l'elabora la SCB cada dia"
+   ],
+   "a": 3,
+   "e": "Funcions pròpies de la SCB:\n• Elabora i dona a conèixer cada dia la taula de recursos d'intervenció. ✔\n• El cap de coordinació de la SCB en supervisa l'elaboració.",
+   "p": "132",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g144",
+   "tema": 7,
+   "of": null,
+   "q": "Qui dirigeix els brífings diaris de la SCB i qui hi participa per adaptar la resposta?",
+   "o": [
+    "Els dirigeix el cap de coordinació territorial i hi participa el de la SCB",
+    "Els dirigeix el subdirector general operatiu i hi participa el cap de sortida",
+    "Els dirigeix el cap operatiu i hi participa el cap de torn",
+    "Els dirigeix el cap de coordinació de la SCB i hi participa el territorial"
+   ],
+   "a": 3,
+   "e": "Brífings diaris:\n• Dirigeix: cap de coordinació de la SCB.\n• Participa: cap de coordinació territorial, que adapta la resposta al risc. ✔",
+   "p": "133",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g145",
+   "tema": 7,
+   "of": null,
+   "q": "Qui activa el Centre de Comandament de Bombers (CCB)?",
+   "o": [
+    "El cap territorial de la zona",
+    "El cap de coordinació de la SCB",
+    "El cap de coordinació territorial",
+    "El cap de torn del parc"
+   ],
+   "a": 1,
+   "e": "Funcions pròpies del cap de coordinació de la SCB:\n• Supervisar la TRI i activar el CCB. ✔",
+   "p": "134",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g146",
+   "tema": 7,
+   "of": null,
+   "q": "Es demana canviar el nivell de comandament d'un servei. Qui ho decideix?",
+   "o": [
+    "El SGO, a través del cap de coordinació de la SCB",
+    "El director general, a través del cap operatiu",
+    "El cap d'intervenció, a través del cap de torn",
+    "El cap de coordinació territorial, a través de la SCT"
+   ],
+   "a": 0,
+   "e": "Nivell de comandament del SISCOM:\n• El determina d'entrada el cap de coordinació territorial.\n• Es varia a petició del cap d'intervenció o del de coordinació territorial, per decisió del SGO. ✔",
+   "p": "135",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g147",
+   "tema": 7,
+   "of": null,
+   "q": "Quina associació entre grup de suport i especialitat és CORRECTA?",
+   "o": [
+    "GRIT: actuacions forestals",
+    "GRAF: incendis tecnològics",
+    "GREC: estructures col·lapsades",
+    "GROS: actuacions especials"
+   ],
+   "a": 2,
+   "e": "Àmbit de suport:\n• GRAF: forestals. GRAE: especials.\n• GRIT: tecnològics. GREC: col·lapses. ✔\n• GROS: suport logístic.",
+   "p": "134",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g148",
+   "tema": 7,
+   "of": null,
+   "q": "Quina associació entre nivell de l'estructura i tipus de direcció és CORRECTA?",
+   "o": [
+    "Divisions: direcció tàctica, decidir com fer-ho",
+    "Àrees: direcció tàctica, decidir com fer-ho",
+    "Àrees: direcció operativa, fer-ho a la pràctica",
+    "Unitats: direcció estratègica, decidir què fer"
+   ],
+   "a": 1,
+   "e": "Estructura del cos de Bombers:\n• Divisió o regió: estratègica (què fer).\n• Àrea: tàctica (com fer-ho). ✔\n• Unitat: operativa (a la pràctica).",
+   "p": "138",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g149",
+   "tema": 7,
+   "of": null,
+   "q": "De quina divisió depèn l'Àrea del Grup d'Actuació Forestal?",
+   "o": [
+    "De la de Planificació i Gestió",
+    "De la d'Operacions",
+    "De la d'Emergències Climàtiques i GOE",
+    "De la de Coordinació d'Emergències"
+   ],
+   "a": 2,
+   "e": "Divisió d'Emergències Climàtiques i GOE:\n• Hi pengen gestió dels GOE, emergències meteorològiques, GRAF, GRAE i GEM. ✔",
+   "p": "139",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g150",
+   "tema": 7,
+   "of": null,
+   "q": "Quina associació entre àrea i divisió és CORRECTA?",
+   "o": [
+    "Mitjans Aeris: Divisió de Coordinació d'Emergències",
+    "Bombers Voluntaris: Divisió d'Operacions",
+    "Logística: Divisió de Coordinació d'Emergències",
+    "Àrea Tècnica d'Emergències: Divisió de Planificació i Gestió"
+   ],
+   "a": 0,
+   "e": "Àrees de cada divisió:\n• Planificació i Gestió: recursos, bombers voluntaris i logística.\n• Operacions: innovació i Àrea Tècnica d'Emergències.\n• Coordinació d'Emergències: mitjans aeris i Sala Central. ✔",
+   "p": "139-140",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g151",
+   "tema": 7,
+   "of": null,
+   "q": "Quines unitats depenen de l'Àrea Tècnica d'Emergències?",
+   "o": [
+    "Riscos Tecnològics, Col·lapses Estructurals i Prevenció Operativa",
+    "Recerques de Muntanya, Aquàtica i Grup d'Emergències Mèdiques",
+    "Incendis Estructurals, Suport Operatiu i Prevenció Tècnica",
+    "Riscos Tecnològics, Col·lapses Estructurals i Incendis Estructurals"
+   ],
+   "a": 3,
+   "e": "Àrea Tècnica d'Emergències:\n• Riscos Tecnològics, Col·lapses Estructurals i Incendis Estructurals. ✔\n• Prevenció Operativa depèn de la Divisió d'Operacions i Prevenció Tècnica, de la SGT.",
+   "p": "140",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g152",
+   "tema": 7,
+   "of": null,
+   "q": "Quines regions d'emergències tenen adscrites tres unitats territorials?",
+   "o": [
+    "Metropolitana Sud, Lleida i Tarragona",
+    "Metropolitana Nord, Girona i Tarragona",
+    "Metropolitana Nord, Metropolitana Sud i Centre",
+    "Metropolitana Nord, Metropolitana Sud i Girona"
+   ],
+   "a": 3,
+   "e": "Unitats territorials per regió:\n• Tres: Metropolitana Nord, Metropolitana Sud i Girona. ✔\n• Dues: Centre, Tarragona, Lleida, Pirineus i Terres de l'Ebre.",
+   "p": "141",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g153",
+   "tema": 7,
+   "of": null,
+   "q": "Quin òrgan de la SGT s'encarrega de cada recurs?",
+   "o": [
+    "Mobilitat Operativa, els vehicles; Tecnologia, les comunicacions",
+    "Infraestructures, el vestuari; Equipaments Operatius, els edificis",
+    "Mobilitat Operativa, les comunicacions; Tecnologia, els vehicles",
+    "Equipaments Operatius, els vehicles; Mobilitat Operativa, el vestuari"
+   ],
+   "a": 0,
+   "e": "Àrees de la Subdirecció General Tècnica:\n• Tecnologia: TIC, comunicacions i cartografia.\n• Mobilitat Operativa: vehicles, embarcacions i aeronaus. ✔\n• Equipaments Operatius: equips, materials i vestuari. Infraestructures: edificis.",
+   "p": "142-143",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g154",
+   "tema": 7,
+   "of": null,
+   "q": "Què diferencia la Unitat de Prevenció Operativa de la de Prevenció Tècnica?",
+   "o": [
+    "La tècnica és de la SGT i fixa fitxes d'elements de risc",
+    "L'operativa és de la SGO i fixa fitxes d'elements de risc",
+    "La tècnica és de la SGO i organitza la rereguarda",
+    "L'operativa és de la SGT i fa inspeccions de projectes"
+   ],
+   "a": 1,
+   "e": "Unitats de prevenció:\n• Operativa (SGO, Divisió d'Operacions): rereguarda, simulacres i fitxes operatives. ✔\n• Tècnica (SGT): normativa, informes, projectes i inspeccions.",
+   "p": "140-142",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g155",
+   "tema": 7,
+   "of": null,
+   "q": "Quina d'aquestes és una direcció general del Departament d'Interior segons el Decret 12/2023?",
+   "o": [
+    "Institut de Seguretat Pública",
+    "Servei Català del Trànsit",
+    "Administració de Seguretat",
+    "Centre d'atenció de trucades 112"
+   ],
+   "a": 2,
+   "e": "Departament d'Interior:\n• Direccions generals: Policia, DGPEIS, Protecció Civil, Administració de Seguretat, Policies Locals i Agents Rurals. ✔\n• El Servei Català del Trànsit, l'ISPC i el 112 són organismes adscrits.",
+   "p": "136",
+   "niv": "D"
+  },
+  {
+   "id": "t07-g156",
+   "tema": 7,
+   "of": null,
+   "q": "Qui té el comandament i la direcció superior del cos i qui, el comandament operatiu?",
+   "o": [
+    "El conseller, el superior; la Subdirecció General Operativa, l'operatiu",
+    "El president, el superior; el director general, l'operatiu",
+    "El director general, el superior; el conseller, l'operatiu",
+    "El conseller, el superior; la Subdirecció General Tècnica, l'operatiu"
+   ],
+   "a": 0,
+   "e": "Nivells de comandament del cos:\n• Conseller d'Interior: comandament i direcció superior.\n• Director general: comandament del cos i direcció dels serveis.\n• Subdirecció General Operativa: comandament operatiu. ✔",
+   "p": "135",
+   "niv": "D"
   }
  ]
 }

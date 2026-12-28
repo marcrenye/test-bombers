@@ -3176,6 +3176,326 @@
    "e": "Sistema de pilars i forjats (porticat):\n• L'esquelet resistent són els pilars i les jàsseres; façanes i envans no tenen funció estructural. ✔\n• En el sistema de murs de càrrega, en canvi, les façanes sí que solen suportar els forjats.",
    "p": "31",
    "niv": "N"
+  },
+  {
+   "id": "t15-g128",
+   "tema": 15,
+   "of": null,
+   "q": "Quina associació entre acció i tipus és CORRECTA?",
+   "o": [
+    "Un sisme: variable",
+    "El mobiliari: variable",
+    "El pes propi: variable",
+    "La neu: accidental"
+   ],
+   "a": 1,
+   "e": "Accions sobre un edifici:\n• Permanents: el pes propi.\n• Variables: persones, mobiliari, vent i neu. ✔\n• Accidentals: explosions, impactes i sismes.",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g129",
+   "tema": 15,
+   "of": null,
+   "q": "Una explosió de gas i una nevada sobre la coberta són, respectivament, accions:",
+   "o": [
+    "Variable i permanent",
+    "Accidental i permanent",
+    "Accidental i variable",
+    "Variable i accidental"
+   ],
+   "a": 2,
+   "e": "Accions sobre un edifici:\n• Explosió: accidental. Neu: variable. ✔\n• Permanent: el pes propi de l'edifici.",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g130",
+   "tema": 15,
+   "of": null,
+   "q": "Quin concepte correspon a les forces internes que apareixen dins d'un element quan rep una càrrega?",
+   "o": [
+    "Assentaments",
+    "Accions",
+    "Reaccions",
+    "Esforços"
+   ],
+   "a": 3,
+   "e": "Conceptes que es confonen:\n• Accions: forces externes sobre l'edifici.\n• Reaccions: resposta als punts de recolzament o d'unió.\n• Esforços: resposta interna dels materials. ✔",
+   "p": "6-7",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g131",
+   "tema": 15,
+   "of": null,
+   "q": "Quina associació entre element i esforç principal és CORRECTA?",
+   "o": [
+    "Tirant: tracció; mènsula: flexió",
+    "Tirant: compressió; mènsula: tracció",
+    "Arc: flexió; tirant: torsió",
+    "Arc: tracció; pilar: flexió"
+   ],
+   "a": 0,
+   "e": "Esforços i elements:\n• Tracció: tirants, cables i barres.\n• Compressió: pilars, parets, arcs, voltes i fonaments.\n• Flexió: bigues, jàsseres i mènsules. ✔",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g132",
+   "tema": 15,
+   "of": null,
+   "q": "Quina diferència hi ha entre la compressió i el vinclament d'un pilar?",
+   "o": [
+    "La compressió només afecta peces llargues i primes",
+    "El vinclament és una deformació lateral sobtada",
+    "La compressió depèn de l'esveltesa i el vinclament no",
+    "El vinclament és un escurçament progressiu"
+   ],
+   "a": 1,
+   "e": "Compressió i vinclament:\n• Compressió: aixafa la peça.\n• Vinclament: la peça llarga comprimida es doblega de costat de cop, i depèn de l'esveltesa. ✔",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g133",
+   "tema": 15,
+   "of": null,
+   "q": "Dos pilars del mateix material i secció suporten la mateixa càrrega, però un és el doble de llarg. Quin té més risc de vinclament?",
+   "o": [
+    "Tots dos igual, perquè la secció és la mateixa",
+    "El curt, perquè concentra més tensió",
+    "El llarg, perquè és més esvelt",
+    "Tots dos igual, perquè la càrrega és la mateixa"
+   ],
+   "a": 2,
+   "e": "Vinclament:\n• Depèn molt de l'esveltesa, la relació entre llargada i secció. ✔\n• La calor i la pèrdua de secció també n'augmenten el risc.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g134",
+   "tema": 15,
+   "of": null,
+   "q": "Quin esforç combina tracció i compressió en una mateixa peça?",
+   "o": [
+    "El tallant",
+    "El vinclament",
+    "La torsió",
+    "La flexió"
+   ],
+   "a": 3,
+   "e": "Flexió:\n• Una cara de la peça es comprimeix i l'altra s'estira. ✔\n• La torsió retorça i el tallant fa lliscar una part respecte de l'altra.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g135",
+   "tema": 15,
+   "of": null,
+   "q": "Quin material suporta bé la compressió, però no surt entre els que resisteixen bé la flexió?",
+   "o": [
+    "La pedra",
+    "L'acer",
+    "El formigó armat",
+    "La fusta"
+   ],
+   "a": 0,
+   "e": "Resistència dels materials:\n• Compressió: pedra, ceràmica, formigó i terra. ✔\n• Flexió: acer, fusta i formigó armat.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g136",
+   "tema": 15,
+   "of": null,
+   "q": "Quina associació entre fonament i ús és CORRECTA?",
+   "o": [
+    "Sabata correguda: sota un mur de càrrega",
+    "Sabata correguda: sota un pilar aïllat",
+    "Pilots: en terreny superficial resistent",
+    "Llosa: per unir pilots entre si"
+   ],
+   "a": 0,
+   "e": "Tipus de fonaments:\n• Sabata aïllada: pilars. Sabata correguda: murs de càrrega. ✔\n• Llosa: terreny poc resistent. Encepats: uneixen sabates o pilots.\n• Pilots: terreny superficial feble.",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g137",
+   "tema": 15,
+   "of": null,
+   "q": "El terreny superficial és feble, però a 12 m de fondària hi ha roca. Quin fonament és el més adequat?",
+   "o": [
+    "Bigues de lligam",
+    "Pilots",
+    "Sabates aïllades",
+    "Sabates corregudes"
+   ],
+   "a": 1,
+   "e": "Fonaments profunds:\n• Els pilots transmeten les càrregues a capes més fondes i resistents. ✔\n• Les sabates són superficials, i les bigues de lligam només uneixen elements.",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g138",
+   "tema": 15,
+   "of": null,
+   "q": "Quin d'aquests fonaments és superficial?",
+   "o": [
+    "El mur pantalla",
+    "El pilot de formigó",
+    "El micropilot",
+    "La sabata aïllada"
+   ],
+   "a": 3,
+   "e": "Classificació dels fonaments:\n• Superficials: sabates aïllades i corregudes. ✔\n• Profunds: pilots i murs pantalla.",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g139",
+   "tema": 15,
+   "of": null,
+   "q": "Quin és l'ordre de transmissió de les càrregues en una estructura porticada?",
+   "o": [
+    "Biga, forjat, pilar, jàssera i fonament",
+    "Forjat, jàssera, biga, pilar i fonament",
+    "Forjat, biga, jàssera, pilar i fonament",
+    "Forjat, pilar, jàssera, biga i fonament"
+   ],
+   "a": 2,
+   "e": "Jerarquia estructural, de dalt a baix:\n• Les bigues recullen les càrregues del forjat i les jàsseres agrupen les bigues. ✔\n• Els pilars reben les jàsseres i ho passen als fonaments.",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g140",
+   "tema": 15,
+   "of": null,
+   "q": "Quina fallada pot afectar més plantes d'un edifici de pilars?",
+   "o": [
+    "La d'una bigueta de la planta baixa",
+    "La d'un pilar de la planta baixa",
+    "La d'una biga de la planta primera",
+    "La d'un pilar de l'última planta"
+   ],
+   "a": 1,
+   "e": "Jerarquia estructural:\n• Com més avall és l'element, més càrrega acumula i més greu és que falli. ✔",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g141",
+   "tema": 15,
+   "of": null,
+   "q": "En quin edifici es pot obrir un pas en una paret interior amb menys risc per a l'estructura?",
+   "o": [
+    "En un de pilars de formigó dels anys 90",
+    "En un de murs de tàpia de 50 cm",
+    "En un de murs de pedra amb bigues de fusta",
+    "En una casa de cos de maó massís"
+   ],
+   "a": 0,
+   "e": "Funció de les parets:\n• Porticat (habitual des dels anys 70): les parets són tancaments o divisions. ✔\n• Murs de càrrega: qualsevol obertura afecta l'estabilitat global.",
+   "p": "28-31",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g142",
+   "tema": 15,
+   "of": null,
+   "q": "A quin sistema correspon cada llum?",
+   "o": [
+    "Murs de càrrega, de 2 a 4 m; pòrtics, de 4 a 8 m",
+    "Pilars i forjats, més de 8 m; pòrtics, de 4 a 8 m",
+    "Murs de càrrega, de 4 a 8 m; pòrtics, més de 8 m",
+    "Murs de càrrega, més de 8 m; pòrtics, de 4 a 8 m"
+   ],
+   "a": 2,
+   "e": "Sistemes estructurals:\n• Llums petites (4-8 m): murs de càrrega i pilars amb forjats.\n• Grans llums (més de 8 m): pòrtics. ✔",
+   "p": "28-29",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g143",
+   "tema": 15,
+   "of": null,
+   "q": "Quina associació entre tipus de pòrtic i risc en incendi és CORRECTA?",
+   "o": [
+    "Metàl·lic: comportament més previsible que la fusta",
+    "Fusta: col·lapse sobtat per pèrdua ràpida de resistència",
+    "Formigó prefabricat: combustió dels recolzaments",
+    "Metàl·lic: col·lapse sobtat per pèrdua ràpida de resistència"
+   ],
+   "a": 3,
+   "e": "Pòrtics de grans llums:\n• Metàl·lic: perd resistència molt de pressa. ✔\n• Fusta: més previsible al foc.\n• Formigó prefabricat: robust, però molt greu si fallen recolzaments o unions.",
+   "p": "29",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g144",
+   "tema": 15,
+   "of": null,
+   "q": "Quina diferència hi ha entre un pilar i una pilastra?",
+   "o": [
+    "La pilastra va adossada a un mur i no sempre és estructural",
+    "El pilar va adossat a un mur i no sempre és estructural",
+    "El pilar només és de formigó i la pilastra, de fusta",
+    "La pilastra és aïllada i sempre és estructural"
+   ],
+   "a": 0,
+   "e": "Pilars i pilastres:\n• Pilar: element vertical aïllat i crític.\n• Pilastra: adossada al mur; pot no formar part de l'estructura i donar una falsa seguretat. ✔",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g145",
+   "tema": 15,
+   "of": null,
+   "q": "Un forjat antic té bigues d'acer amb revoltons ceràmics. Què cal esperar en un incendi?",
+   "o": [
+    "Que els revoltons cremin i alimentin el foc",
+    "Que l'acer es dilati i caiguin trossos de sostre",
+    "Que l'acer s'escurci i el forjat quedi més tibant",
+    "Que el forjat aguanti com un de fusta protegida"
+   ],
+   "a": 1,
+   "e": "Forjats metàl·lics:\n• El metall es dilata amb la calor i pot provocar despreniments. ✔\n• Els forjats de fusta es deformen i poden fallar de pressa.",
+   "p": "21-23",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g146",
+   "tema": 15,
+   "of": null,
+   "q": "Un envà fet amb maó en quart, una paret de 15 cm i un mur de 30 cm: quin NO sol tenir funció estructural?",
+   "o": [
+    "Cap dels tres no en té",
+    "La paret de 15 cm",
+    "L'envà de maó en quart",
+    "El mur de 30 cm"
+   ],
+   "a": 2,
+   "e": "Gruix i funció de les parets:\n• Els maons lleugers (en quart, encadellats, supermaons) són per a envans. ✔\n• El gruix ajuda a valorar la capacitat portant.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t15-g147",
+   "tema": 15,
+   "of": null,
+   "q": "En quina dècada es va començar a generalitzar el sistema de pilars i forjats, i què canvia en les parets?",
+   "o": [
+    "Anys 90, i deixen de ser estructurals",
+    "Anys 70, i passen a ser estructurals",
+    "Anys 50, i passen a ser estructurals",
+    "Anys 70, i deixen de ser estructurals"
+   ],
+   "a": 3,
+   "e": "Sistema porticat:\n• Habitual a partir dels anys 70.\n• Les parets fan de tancament o de divisió, sense funció estructural. ✔",
+   "p": "28",
+   "niv": "D"
   }
  ]
 }

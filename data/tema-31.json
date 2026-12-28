@@ -2609,6 +2609,230 @@
    "e": "Evacuació del propi equip:\n• S'activa si un membre resulta ferit o si la situació es torna insegura. ✔",
    "p": "25",
    "niv": "N"
+  },
+  {
+   "id": "t31-g138",
+   "tema": 31,
+   "of": null,
+   "q": "Un excursionista perdut, il·lès i amb telèfon arriba a la pista seguint les indicacions de la sala. Quin tipus d'intervenció és?",
+   "o": [
+    "Una evacuació",
+    "Un guiatge",
+    "Un acompanyament",
+    "Un rescat"
+   ],
+   "a": 1,
+   "e": "Tipus d'intervenció al medi natural:\n• Guiatge: Bombers l'adreça de manera remota. ✔\n• Acompanyament: hi va una dotació.\n• Rescat: persona ferida, atrapada o en risc.",
+   "p": "10-13",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g139",
+   "tema": 31,
+   "of": null,
+   "q": "S'apropa una tempesta i es treu un grup sencer d'un càmping de muntanya abans que arribi. Quin tipus d'intervenció és?",
+   "o": [
+    "Un rescat",
+    "Un guiatge",
+    "Una recerca",
+    "Una evacuació"
+   ],
+   "a": 3,
+   "e": "Tipus d'intervenció al medi natural:\n• Evacuació: treure persones d'una zona amb risc, abans o durant el perill. ✔\n• Recerca: persona que no es pot localitzar ni contactar.",
+   "p": "10-13",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g140",
+   "tema": 31,
+   "of": null,
+   "q": "Quina associació entre tipus de recerca i característiques és CORRECTA?",
+   "o": [
+    "Per línies naturals: poca efectivitat de nit",
+    "Per sectors: poc personal i molta velocitat",
+    "Extensiva: poc personal i molta velocitat",
+    "Extensiva: molt personal i molta minuciositat"
+   ],
+   "a": 2,
+   "e": "Comparació de recerques:\n• Extensiva: poc personal, molta cobertura i velocitat. ✔\n• Línies naturals: més personal, ràpida i molt efectiva de nit.\n• Sectors: molt personal, lenta i molt minuciosa.",
+   "p": "18-21",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g141",
+   "tema": 31,
+   "of": null,
+   "q": "Falten dues hores perquè es faci fosc i ja s'ha fet la recerca extensiva. Quina recerca serà la més efectiva de nit?",
+   "o": [
+    "La intensiva per línies naturals",
+    "La de contenció amb poc personal",
+    "L'extensiva amb helicòpter",
+    "La intensiva per sectors"
+   ],
+   "a": 0,
+   "e": "Efectivitat nocturna:\n• Alta: línies naturals i punts probables. ✔\n• Baixa: per sectors. L'helicòpter és més útil de dia en zones obertes.",
+   "p": "18-21",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g142",
+   "tema": 31,
+   "of": null,
+   "q": "Quina recerca parteix de la hipòtesi que la persona es mou per vies transitables?",
+   "o": [
+    "La de línies naturals",
+    "La de venteig",
+    "La de sectors",
+    "L'extensiva"
+   ],
+   "a": 3,
+   "e": "Hipòtesi de cada recerca:\n• Extensiva: persona en moviment per camins i carreteres. ✔\n• Línies naturals i sectors: persona estàtica.",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g143",
+   "tema": 31,
+   "of": null,
+   "q": "Un nen de 4 anys ha desaparegut fa mitja hora i hi ha molt personal disponible. Quina recerca hi encaixa millor?",
+   "o": [
+    "La de punts probables",
+    "L'extensiva amb un sol vehicle",
+    "La de contenció",
+    "La de rastreig amb helicòpter"
+   ],
+   "a": 2,
+   "e": "Recerca per contenció:\n• Es tanca l'àrea des de fora cap endins, amb molt personal en poc temps i un terreny reduït. ✔",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g144",
+   "tema": 31,
+   "of": null,
+   "q": "Què necessita la recerca canina per rastreig i què, la de venteig?",
+   "o": [
+    "Rastreig, silenci absolut; venteig, un objecte de la persona",
+    "Rastreig, una olor de referència; venteig, una zona sense gent",
+    "Rastreig, una zona sense gent; venteig, una olor de referència",
+    "Rastreig, vent fort a favor; venteig, terreny cobert de neu"
+   ],
+   "a": 1,
+   "e": "Recerca amb gossos:\n• Rastreig: segueix el recorregut d'una persona concreta.\n• Venteig: detecta qualsevol olor humana a l'aire, i cal que no hi hagi ningú més a la zona. ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g145",
+   "tema": 31,
+   "of": null,
+   "q": "On s'ha d'instal·lar el Centre de Comandament d'una recerca?",
+   "o": [
+    "A prop de la zona de recerca, però lluny de l'UPA",
+    "Al mateix UPA, per tenir-hi la informació",
+    "Al punt més alt de la zona de recerca",
+    "A la sala de control més propera"
+   ],
+   "a": 0,
+   "e": "Centre de Comandament en recerques:\n• Prop de la zona, però sense contaminar l'Últim Punt d'Albirament. ✔\n• L'UPA s'ha de preservar, també per al treball dels gossos.",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g146",
+   "tema": 31,
+   "of": null,
+   "q": "Quina associació entre maniobra de corda i funció és CORRECTA?",
+   "o": [
+    "Polispast: assegurar el pas horitzontal de l'equip",
+    "Tirolina: baixar controladament amb un fre",
+    "Passamans: transportar una llitera per sobre d'un riu",
+    "Polispast: reduir l'esforç per pujar una càrrega"
+   ],
+   "a": 3,
+   "e": "Maniobres amb cordes:\n• Ràpel: descens amb fre. Tirolina: transport entre dos punts.\n• Polispast: politges que multipliquen la força. ✔\n• Passamans: progressió assegurada en zones exposades.",
+   "p": "15-17",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g147",
+   "tema": 31,
+   "of": null,
+   "q": "Cal passar una víctima d'un costat a l'altre d'un barranc. Quina maniobra és la més adequada?",
+   "o": [
+    "L'ascens per corda fixa",
+    "La tirolina",
+    "El passamans",
+    "El ràpel"
+   ],
+   "a": 1,
+   "e": "Maniobres amb cordes:\n• Tirolina: transport entre dos punts separats per un obstacle. ✔\n• Passamans: per al desplaçament del personal en una zona exposada.",
+   "p": "15-17",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g148",
+   "tema": 31,
+   "of": null,
+   "q": "Quina associació entre grup i any és CORRECTA?",
+   "o": [
+    "GRAE, 1986; GRCR, 2022",
+    "GRAE, 1999; GRCR, 2021",
+    "GRAE, 1997; GRCR, 2007",
+    "GRAE, 2007; GRCR, 1997"
+   ],
+   "a": 2,
+   "e": "Grups especials:\n• GRAE: 1997, fusió del grup de muntanya i el subaquàtic.\n• GRCR: 2007, amb seus fixes a Lleida i Vic des del 2022. ✔",
+   "p": "5-6",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g149",
+   "tema": 31,
+   "of": null,
+   "q": "Qui demana els recursos especials i a qui, en un rescat de muntanya?",
+   "o": [
+    "La Sala de Control Territorial, a la Sala Central",
+    "El cap d'intervenció, al SEM",
+    "El GRAE, a la Sala de Control Territorial",
+    "La Sala Central, al CECAT"
+   ],
+   "a": 0,
+   "e": "Activació del dispositiu:\n• La SCT rep l'avís i activa els recursos territorials.\n• Els recursos especials els demana a la Sala Central de Bombers. ✔",
+   "p": "4-5",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g150",
+   "tema": 31,
+   "of": null,
+   "q": "Quin factor pot impedir l'accés amb helicòpter encara que faci bon temps?",
+   "o": [
+    "L'hora de la posta de sol",
+    "La cobertura telefònica",
+    "El nombre de víctimes",
+    "El desnivell acumulat"
+   ],
+   "a": 0,
+   "e": "Accés amb helicòpter:\n• Depèn de la meteorologia, la disponibilitat, la sortida i la posta de sol, la visibilitat i una zona segura. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t31-g151",
+   "tema": 31,
+   "of": null,
+   "q": "Quina norma sobre cordes i ancoratges és CORRECTA?",
+   "o": [
+    "Fer servir la mateixa corda per a treball i seguretat",
+    "Separar la corda de treball i la de seguretat",
+    "Comprovar els ancoratges un cop en càrrega",
+    "Posar un sol ancoratge, si és molt sòlid"
+   ],
+   "a": 1,
+   "e": "Seguretat amb cordes:\n• Cordes de treball i de seguretat separades, sense nusos, talls ni abrasions. ✔\n• Ancoratges sòlids, redundants i verificats abans d'usar-los.",
+   "p": "24",
+   "niv": "D"
   }
  ]
 }

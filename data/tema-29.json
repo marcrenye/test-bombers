@@ -2394,6 +2394,214 @@
    "e": "Atenció postincident:\n• Víctimes mortals, infants o violència afecten emocionalment els intervinents. ✔\n• Ajuda a mantenir la salut dels equips a llarg termini.",
    "p": "22",
    "niv": "N"
+  },
+  {
+   "id": "t29-g131",
+   "tema": 29,
+   "of": null,
+   "q": "Una víctima no camina, respira a 26 rpm, no té pols radial i segueix ordres. Quin color li correspon amb el START?",
+   "o": [
+    "Verd",
+    "Groc",
+    "Negre",
+    "Vermell"
+   ],
+   "a": 3,
+   "e": "Mètode START, per ordre:\n• No camina. Respira a menys de 30: pas següent.\n• Sense pols radial: vermell, encara que l'estat mental sigui bo. ✔",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g132",
+   "tema": 29,
+   "of": null,
+   "q": "Una víctima no respira, li obres la via aèria i torna a respirar. Quin color li correspon i què fas?",
+   "o": [
+    "Vermell, i passes a la víctima següent",
+    "Negre, i passes a la víctima següent",
+    "Vermell, i comences la RCP",
+    "Groc, i li comptes la freqüència respiratòria"
+   ],
+   "a": 0,
+   "e": "Mètode START:\n• Si respira després d'obrir la via aèria: vermell, directament. ✔\n• Si no: negre. Durant el triatge no es fa RCP.",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g133",
+   "tema": 29,
+   "of": null,
+   "q": "Un home camina i té una ferida al braç que sagna una mica. Una dona no camina, respira a 18 rpm, té pols i segueix ordres. Quins colors els corresponen?",
+   "o": [
+    "Ell, groc; ella, vermell",
+    "Ell, verd; ella, groc",
+    "Ell, groc; ella, verd",
+    "Ell, verd; ella, vermell"
+   ],
+   "a": 1,
+   "e": "Mètode START:\n• Camina: verd, encara que tingui lesions lleus.\n• No camina, però respiració, pols i estat mental correctes: groc. ✔",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g134",
+   "tema": 29,
+   "of": null,
+   "q": "Quina dada sola ja classifica una víctima que no camina com a vermella?",
+   "o": [
+    "Una fractura oberta de fèmur",
+    "28 respiracions per minut",
+    "32 respiracions per minut",
+    "Pols radial ràpid però present"
+   ],
+   "a": 2,
+   "e": "Criteris de vermell en el START:\n• Més de 30 rpm, sense pols radial o sense seguir ordres. ✔\n• Les lesions concretes no es valoren.",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g135",
+   "tema": 29,
+   "of": null,
+   "q": "Quant de temps es necessita com a màxim per fer el triatge START de 24 víctimes amb 4 bombers que treballen per separat?",
+   "o": [
+    "12 minuts",
+    "24 minuts",
+    "6 minuts",
+    "4 minuts"
+   ],
+   "a": 2,
+   "e": "Temps de triatge START:\n• Màxim recomanat: 1 minut per víctima.\n• 24 víctimes / 4 bombers = 6 víctimes, i per tant 6 minuts. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g136",
+   "tema": 29,
+   "of": null,
+   "q": "Quina maniobra es pot fer durant el triatge START?",
+   "o": [
+    "Controlar una hemorràgia externa greu",
+    "Posar una via venosa",
+    "Immobilitzar la columna cervical",
+    "Fer compressions toràciques"
+   ],
+   "a": 0,
+   "e": "Maniobres salvadores en el START:\n• Només dues: obrir la via aèria i controlar una hemorràgia externa greu. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g137",
+   "tema": 29,
+   "of": null,
+   "q": "Dubtes entre groc i vermell per a una víctima. Què has de fer?",
+   "o": [
+    "Classificar-la com a groga i revisar-la després",
+    "Deixar-la sense etiqueta fins que arribi el SEM",
+    "Tornar a fer tot el triatge des del principi",
+    "Classificar-la com a vermella"
+   ],
+   "a": 3,
+   "e": "Dubte en el triatge:\n• Es tria sempre el color de prioritat superior, per no infravalorar-la. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g138",
+   "tema": 29,
+   "of": null,
+   "q": "Quina diferència hi ha entre el START i el META?",
+   "o": [
+    "El START té en compte diagnòstics i tractaments",
+    "El META el fa personal mèdic a l'Àrea Sanitària",
+    "El META el fan els bombers a la zona calenta",
+    "El START decideix a quin hospital va cada víctima"
+   ],
+   "a": 1,
+   "e": "Triatge bàsic i avançat:\n• START: ràpid, funcions vitals, qualsevol intervinent.\n• META: avançat, diagnòstics, tractament i ordre d'evacuació. ✔",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g139",
+   "tema": 29,
+   "of": null,
+   "q": "Quina associació entre mètode de triatge i tipus és CORRECTA?",
+   "o": [
+    "RTS: funcional",
+    "SALT: funcional",
+    "CareFlight: basat en lesions",
+    "SALT: mixt"
+   ],
+   "a": 3,
+   "e": "Mètodes de triatge:\n• Funcionals: START i CareFlight. Basats en lesions: TSI i RTS.\n• Mixtos: SALT. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g140",
+   "tema": 29,
+   "of": null,
+   "q": "Qui té el comandament operatiu en l'esfondrament accidental d'un edifici i qui, en un tiroteig?",
+   "o": [
+    "SEM, i Mossos d'Esquadra",
+    "Bombers, en tots dos casos",
+    "Bombers, i Mossos d'Esquadra",
+    "Mossos d'Esquadra, i Bombers"
+   ],
+   "a": 2,
+   "e": "Comandament operatiu segons l'APCAT:\n• Sense indicis de delicte: Bombers.\n• Il·lícit penal amb risc per als operatius: Mossos d'Esquadra. ✔",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g141",
+   "tema": 29,
+   "of": null,
+   "q": "A quina zona de Bombers equival el segon cercle de seguretat dels Mossos i què s'hi instal·la?",
+   "o": [
+    "A la tèbia, amb l'Àrea Sanitària i el CCA",
+    "A la freda, amb l'Àrea Sanitària i el CCA",
+    "A la tèbia, amb els punts logístics",
+    "A la calenta, amb la cèl·lula d'avaluació"
+   ],
+   "a": 1,
+   "e": "Equivalència de zonatges:\n• Primer cercle: zones calenta i tèbia.\n• Segon cercle: zona freda. ✔",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g142",
+   "tema": 29,
+   "of": null,
+   "q": "Què passa amb la cèl·lula d'avaluació quan arriben els caps de cada servei?",
+   "o": [
+    "Que la relleva el Centre de Comandament Avançat",
+    "Que assumeix l'evacuació hospitalària",
+    "Que passa a dirigir el triatge avançat",
+    "Que es trasllada a la sala de control"
+   ],
+   "a": 0,
+   "e": "Cèl·lula d'avaluació:\n• La formen un representant del SEM, un de Bombers i un de Mossos.\n• Només actua en la fase inicial, i el CCA n'és la continuació. ✔",
+   "p": "15-18",
+   "niv": "D"
+  },
+  {
+   "id": "t29-g143",
+   "tema": 29,
+   "of": null,
+   "q": "Qui gestiona l'Àrea Sanitària i qui decideix a quin hospital va cada víctima?",
+   "o": [
+    "El SEM, l'àrea; Mossos, l'hospital",
+    "Bombers, l'àrea; el SEM, l'hospital",
+    "Bombers, totes dues coses",
+    "El SEM, totes dues coses"
+   ],
+   "a": 3,
+   "e": "Funcions sanitàries en un IMV:\n• L'Àrea Sanitària la gestiona el SEM; Bombers hi dona suport logístic.\n• La distribució hospitalària també la decideix el SEM. ✔",
+   "p": "18-19",
+   "niv": "D"
   }
  ]
 }

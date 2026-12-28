@@ -3905,6 +3905,326 @@
    "e": "Vestits NRBQ estancs a gasos:\n• Dues ampolles allarguen el temps de treball, perquè entrar, sortir i descontaminar-se és llarg. ✔",
    "p": "34",
    "niv": "N"
+  },
+  {
+   "id": "t27-g169",
+   "tema": 27,
+   "of": null,
+   "q": "Què diferencia un panell amb el número 33 d'un amb el número 30?",
+   "o": [
+    "El 33 indica un gas inflamable a pressió",
+    "El 33 indica un sòlid inflamable",
+    "El 33 indica una reacció violenta amb l'aigua",
+    "El 33 indica un líquid molt inflamable"
+   ],
+   "a": 3,
+   "e": "Número de perill ADR:\n• El 3 és líquid inflamable; un 0 al final vol dir que no hi ha perill secundari.\n• Repetir la xifra augmenta el perill. ✔\n• La reacció violenta amb l'aigua s'indica amb una X al davant.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g170",
+   "tema": 27,
+   "of": null,
+   "q": "Un camió bolcat porta el número X423. Què s'ha d'evitar?",
+   "o": [
+    "Aplicar-hi aigua",
+    "Aturar el trànsit",
+    "Fer servir pols de classe D",
+    "Cobrir-lo amb terra seca"
+   ],
+   "a": 0,
+   "e": "Codi X423:\n• X: reacciona violentament amb l'aigua.\n• 423: sòlid inflamable que desprèn gasos inflamables en contacte amb l'aigua. ✔",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g171",
+   "tema": 27,
+   "of": null,
+   "q": "En un panell taronja «606/2814», què indica cada número?",
+   "o": [
+    "606, la substància concreta; 2814, matèria infecciosa",
+    "606, el país d'origen; 2814, el perill principal",
+    "606, matèria infecciosa; 2814, la substància concreta",
+    "606, el perill principal; 2814, la quantitat en litres"
+   ],
+   "a": 2,
+   "e": "Panell taronja ADR:\n• A dalt, número de perill: 606 és matèria infecciosa.\n• A baix, número ONU de quatre xifres, que identifica la substància. ✔",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g172",
+   "tema": 27,
+   "of": null,
+   "q": "Una cisterna de secció circular ha tingut un accident. Què en podem deduir?",
+   "o": [
+    "Que és buida o neta",
+    "Que pot portar un producte a pressió",
+    "Que porta un sòlid a granel",
+    "Que porta un líquid sense pressió"
+   ],
+   "a": 1,
+   "e": "Forma de la cisterna:\n• El·líptica: líquids sense pressió i centre de gravetat baix.\n• Circular: resisteix la pressió, com GLP, amoníac o clor. ✔\n• Amb aïllament tèrmic: gasos criogènics.",
+   "p": "12-13",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g173",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre aparell i mesura és CORRECTA?",
+   "o": [
+    "Dosímetre: nivell de radiació ambiental",
+    "Dosímetre: exposició acumulada de la persona",
+    "Detector d'isòtops: exposició acumulada",
+    "Radiòmetre: tipus d'isòtop radioactiu"
+   ],
+   "a": 1,
+   "e": "Detecció radiològica:\n• Dosímetre: exposició acumulada del personal. ✔\n• Radiòmetre: radiació ambiental. Detector d'isòtops: tipus de material.",
+   "p": "14-15",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g174",
+   "tema": 27,
+   "of": null,
+   "q": "Una fuita d'amoníac avança cap a un barri. Quin ordre d'actuació segueix el mètode de la valoració inversa?",
+   "o": [
+    "Confinar el barri, tapar la fuita i abatre el núvol",
+    "Tapar la fuita, abatre el núvol i confinar el barri",
+    "Confinar el barri, abatre el núvol i tapar la fuita",
+    "Abatre el núvol, confinar el barri i tapar la fuita"
+   ],
+   "a": 2,
+   "e": "Font, flux i diana:\n• Es reconeix: font → flux → diana.\n• S'actua a l'inrevés: diana (barri) → flux (núvol) → font (fuita). ✔",
+   "p": "16-18",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g175",
+   "tema": 27,
+   "of": null,
+   "q": "En el mètode font, flux i diana, què és el núvol tòxic que empeny el vent?",
+   "o": [
+    "El flux",
+    "La diana",
+    "La zona calenta",
+    "La font"
+   ],
+   "a": 0,
+   "e": "Font, flux i diana:\n• Font: origen, com la canonada trencada.\n• Flux: com es propaga el risc. ✔\n• Diana: persones, instal·lacions o entorn que es poden veure afectats.",
+   "p": "16-18",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g176",
+   "tema": 27,
+   "of": null,
+   "q": "Quina acció actua sobre el flux i NO sobre la font?",
+   "o": [
+    "Tancar la vàlvula de pas",
+    "Posar una mordassa a la canonada trencada",
+    "Transvasar el producte",
+    "Ruixar el núvol amb aigua polvoritzada"
+   ],
+   "a": 3,
+   "e": "Accions segons on actuen:\n• Diana: confinar, evacuar i avisar.\n• Flux: abatre el núvol, contenir i ventilar. ✔\n• Font: embridar, taponar, tancar i transvasar.",
+   "p": "17-18",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g177",
+   "tema": 27,
+   "of": null,
+   "q": "Quina maniobra correspon a cada fuita?",
+   "o": [
+    "Canonada: dilució; esquerda sense pressió: absorció",
+    "Canonada: taponament; esquerda sense pressió: embridament",
+    "Canonada: transvasament; esquerda sense pressió: venteig",
+    "Canonada: embridament; esquerda sense pressió: taponament"
+   ],
+   "a": 3,
+   "e": "Maniobres de contenció:\n• Embridament: mordasses o collars en canonades o tubs.\n• Taponament: falques o coixins en un recipient a pressió atmosfèrica. ✔",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g178",
+   "tema": 27,
+   "of": null,
+   "q": "Per què en una fuita de gas liquat es cobreix la cisterna amb una lona?",
+   "o": [
+    "Perquè no absorbeixi calor de l'ambient",
+    "Perquè augmenti la temperatura del producte",
+    "Perquè el gas es dissolgui a la lona",
+    "Perquè la fuita quedi totalment estanca"
+   ],
+   "a": 0,
+   "e": "Reducció de fuita d'un gas liquat:\n• El canvi d'estat refreda el producte; si no entra calor, baixa la pressió i la fuita es redueix. ✔",
+   "p": "22-23",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g179",
+   "tema": 27,
+   "of": null,
+   "q": "Un vessament petit de producte líquid a terra. Per què es prefereix absorbir i no diluir?",
+   "o": [
+    "Perquè absorbir no deixa residu",
+    "Perquè diluir genera més residu",
+    "Perquè absorbir neutralitza el producte",
+    "Perquè diluir només serveix per a gasos"
+   ],
+   "a": 1,
+   "e": "Mitigació del risc:\n• Diluir: cal molta aigua i augmenta la quantitat per gestionar. ✔\n• Absorbir: el material utilitzat també és un residu contaminat.",
+   "p": "23-24",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g180",
+   "tema": 27,
+   "of": null,
+   "q": "En un local amb una atmosfera explosiva, quina ventilació és preferible?",
+   "o": [
+    "La forçada, amb un ventilador sense certificar a fora",
+    "La forçada, amb qualsevol ventilador",
+    "La natural, obrint punts alts i baixos",
+    "Cap, perquè l'aire alimenta la fuita"
+   ],
+   "a": 2,
+   "e": "Ventilació en ambients explosius:\n• Un ventilador sense certificat ATEX pot generar una ignició. ✔",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g181",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre maniobra i tipus és CORRECTA?",
+   "o": [
+    "Confinament: contenció",
+    "Taponament d'una esquerda: mitigació",
+    "Absorció: contenció",
+    "Abatiment de núvol: mitigació"
+   ],
+   "a": 3,
+   "e": "Resum de maniobres:\n• Protecció: confinament i evacuació.\n• Contenció: embridament, taponament, transvasament i tancament.\n• Mitigació: abatiment de núvol, dilució, absorció i ventilació. ✔",
+   "p": "27",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g182",
+   "tema": 27,
+   "of": null,
+   "q": "Segons la Guia corregida, on se situa l'àrea bàsica de descontaminació (ABD)?",
+   "o": [
+    "A la zona tèbia, com a pas cap a la freda",
+    "Fora de l'àrea general d'operacions",
+    "A la zona calenta, com a pas cap a la tèbia",
+    "A la zona freda, al costat del CCA"
+   ],
+   "a": 2,
+   "e": "Àrea bàsica de descontaminació, amb la correcció de la Guia:\n• És dins de la zona calenta i n'és la porta de sortida. ✔\n• A la tèbia hi ha la preparació logística, i a la freda, el CCA.",
+   "p": "28-29",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g183",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre zona i element és CORRECTA?",
+   "o": [
+    "Zona freda: Centre de Comandament Avançat",
+    "Zona tèbia: Centre de Comandament Avançat",
+    "Zona freda: equips de relleu",
+    "Zona calenta: comandaments intermedis"
+   ],
+   "a": 0,
+   "e": "Zonatge NRBQ:\n• Calenta: maniobres directes i ABD.\n• Tèbia: comandaments intermedis, relleus i recanvi d'EPI.\n• Freda: CCA, coordinació i personal en reserva. ✔",
+   "p": "28-29",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g184",
+   "tema": 27,
+   "of": null,
+   "q": "Quan ha d'estar a punt l'ABD?",
+   "o": [
+    "Quan hi hagi la primera víctima contaminada",
+    "Abans que entri el primer equip a la zona calenta",
+    "Quan s'hagi identificat el producte",
+    "Quan surti el primer equip de la zona calenta"
+   ],
+   "a": 1,
+   "e": "Muntatge de l'ABD:\n• Ha de ser una de les primeres accions: el primer equip ha de tenir garantida la sortida. ✔",
+   "p": "30-33",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g185",
+   "tema": 27,
+   "of": null,
+   "q": "Quin tipus de descontaminació correspon a cada cas?",
+   "o": [
+    "Bacteris: hipoclorit al 5 %; amoníac: encapsulament",
+    "Bacteris: hipoclorit al 0,5 %; amoníac: venteig",
+    "Bacteris: encapsulament; amoníac: hipoclorit al 5 %",
+    "Bacteris: venteig; amoníac: hipoclorit al 0,5 %"
+   ],
+   "a": 1,
+   "e": "Tipus de descontaminació:\n• Venteig: substàncies molt volàtils, com l'amoníac.\n• Biològica: hipoclorit sòdic diluït al 0,5 %. ✔\n• Encapsulament: conté, però no elimina el contaminant.",
+   "p": "31-32",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g186",
+   "tema": 27,
+   "of": null,
+   "q": "Quin vestit pot fer servir qui descontamina els companys, i quin, qui entra en un núvol de clor?",
+   "o": [
+    "Antiesquitxos en tots dos casos",
+    "EPI d'intervenció, i antiesquitxos",
+    "Estanc a gasos, i antiesquitxos",
+    "Antiesquitxos, i estanc a gasos"
+   ],
+   "a": 3,
+   "e": "Vestits de protecció NRBQ:\n• Antiesquitxos (tipus 3 o 4): líquids i descontaminació; no són estancs al gas.\n• Estancs a gasos (tipus 1 ET): atmosferes amb gasos tòxics. ✔",
+   "p": "33-34",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g187",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació sobre vestits de la norma EN 943-1 és CORRECTA?",
+   "o": [
+    "1a: aire extern; 1c: ERA a fora",
+    "1a: ERA a fora; 1b: ERA a dins",
+    "1a: ERA a dins; 1b: ERA a fora",
+    "1b: aire extern; 1c: ERA a dins"
+   ],
+   "a": 2,
+   "e": "Vestits encapsulats:\n• 1a: ERA a dins, molt segur i menys autonomia.\n• 1b: ERA a fora, es pot canviar. ✔\n• 1c: aire extern, més confort i menys moviment.",
+   "p": "34",
+   "niv": "D"
+  },
+  {
+   "id": "t27-g188",
+   "tema": 27,
+   "of": null,
+   "q": "Quina associació entre accident i pla és CORRECTA?",
+   "o": [
+    "Bolcada d'una cisterna de clor: TRANSCAT",
+    "Fuita en un reactor nuclear: PLASEQCAT",
+    "Explosió en una planta Seveso: TRANSCAT",
+    "Bolcada d'una cisterna de clor: PLASEQCAT"
+   ],
+   "a": 0,
+   "e": "Plans per a riscos NRBQ:\n• TRANSCAT: transport de mercaderies perilloses per carretera i tren. ✔\n• PLASEQCAT: indústria química. PENTA: nuclear a Tarragona.",
+   "p": "5-9",
+   "niv": "D"
   }
  ]
 }

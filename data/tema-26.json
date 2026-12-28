@@ -2332,6 +2332,230 @@
    "e": "Incendis en abocadors:\n• El foc entra en profunditat, fa fums tòxics i pot durar molt de temps. ✔\n• Per això cal remoure el material.",
    "p": "21",
    "niv": "N"
+  },
+  {
+   "id": "t26-g125",
+   "tema": 26,
+   "of": null,
+   "q": "Quina associació entre combustible i actuació amb aigua és CORRECTA?",
+   "o": [
+    "GLP: refredar el dipòsit",
+    "Hidrogen: atacar directament la flama",
+    "GNC: refredar directament els cilindres",
+    "GNL: refredar directament els cilindres"
+   ],
+   "a": 0,
+   "e": "Aigua segons el combustible:\n• GLP: sí que es refreden els dipòsits. ✔\n• GNC i GNL: aigua directa desaconsellada; només per protegir el que hi ha al voltant.\n• Hidrogen: refredar l'entorn i no atacar la flama.",
+   "p": "5-14",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g126",
+   "tema": 26,
+   "of": null,
+   "q": "Per què amb el GNC no s'ha de mullar el cilindre i amb el GLP sí?",
+   "o": [
+    "Perquè en el GNC l'aigua reacciona amb el gas i genera hidrogen",
+    "Perquè en el GLP el dipòsit és criogènic i cal escalfar-lo",
+    "Perquè en el GLP l'aigua dissol el gas que s'escapa",
+    "Perquè en el GNC l'aigua pot anul·lar l'alleujament per temperatura"
+   ],
+   "a": 3,
+   "e": "Dispositius d'alleujament del GNC:\n• S'activen per temperatura i alliberen el gas; si es refreden, el cilindre es pot trencar de cop. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g127",
+   "tema": 26,
+   "of": null,
+   "q": "Un vehicle perd gas en un pàrquing soterrani i el detector marca més a prop del terra. Quin combustible és més probable?",
+   "o": [
+    "GNC",
+    "GLP",
+    "Hidrogen",
+    "GNL ja evaporat i calent"
+   ],
+   "a": 1,
+   "e": "Comportament dels gasos:\n• GLP (propà i butà): més pesant que l'aire, s'acumula a baix. ✔\n• GNC (metà) i hidrogen: més lleugers que l'aire, s'acumulen a dalt.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g128",
+   "tema": 26,
+   "of": null,
+   "q": "Quina associació entre propulsió i risc és INCORRECTA, segons la Guia corregida?",
+   "o": [
+    "GLP: efecte torxa",
+    "Hidrogen: flama invisible",
+    "GNC: BLEVE",
+    "GNL: fred criogènic"
+   ],
+   "a": 2,
+   "e": "Riscos per propulsió, amb la correcció de la Guia:\n• BLEVE: només s'atribueix al GLP. ✔\n• GNC: alta pressió i ruptura violenta amb projecció de fragments.",
+   "p": "5-9",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g129",
+   "tema": 26,
+   "of": null,
+   "q": "La tapa del dipòsit d'un vehicle porta l'etiqueta XTL. Quin combustible fa servir?",
+   "o": [
+    "GLP",
+    "Benzina",
+    "Dièsel",
+    "Hidrogen"
+   ],
+   "a": 2,
+   "e": "Etiquetes del dipòsit:\n• Dièsel: B7, B10 i XTL. ✔\n• Benzina: E5, E10 i E85. Gas: LPG, CNG i LNG.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g130",
+   "tema": 26,
+   "of": null,
+   "q": "Quina associació entre etiqueta i combustible és CORRECTA?",
+   "o": [
+    "LPG: gas natural liquat",
+    "CNG: gas liquat del petroli",
+    "LNG: gas natural comprimit",
+    "LNG: gas natural liquat"
+   ],
+   "a": 3,
+   "e": "Etiquetes dels gasos:\n• LPG: GLP, gas liquat del petroli.\n• CNG: GNC, comprimit. LNG: GNL, liquat. ✔",
+   "p": "10-11",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g131",
+   "tema": 26,
+   "of": null,
+   "q": "Un cotxe crema en una pujada i el trànsit ve de darrere. On s'ha de posar l'autobomba?",
+   "o": [
+    "A la part baixa del pendent i en diagonal",
+    "A la part alta del pendent i en diagonal",
+    "A la part baixa per recollir el vessament",
+    "A la part alta del pendent i al costat del vehicle"
+   ],
+   "a": 1,
+   "e": "Emplaçament en pendent:\n• A dalt, perquè el combustible vessat baixa.\n• En diagonal al vehicle afectat, fora del radi de risc, per protegir l'equip. ✔",
+   "p": "11-13",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g132",
+   "tema": 26,
+   "of": null,
+   "q": "Quina seqüència d'extinció d'un vehicle és CORRECTA?",
+   "o": [
+    "Raig directe de lluny, aproximació i remat amb con d'atac",
+    "Raig directe de prop, retirada i remat amb escuma",
+    "Con de protecció de lluny i espera fins que s'apagui",
+    "Con d'atac de lluny, aproximació i remat amb raig directe"
+   ],
+   "a": 0,
+   "e": "Extinció amb línia de 25 mm en alta pressió:\n• Primer, raig directe a la màxima distància efectiva.\n• Després, aproximació progressiva; el con d'atac protegeix i refreda. ✔",
+   "p": "12-13",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g133",
+   "tema": 26,
+   "of": null,
+   "q": "En un cotxe elèctric apagat fa 20 minuts, quina actuació és correcta?",
+   "o": [
+    "Obrir la bateria amb eines hidràuliques per comprovar-ne les cel·les",
+    "Donar el servei per acabat si no es veu fum ni flama durant 20 minuts",
+    "Seguir mesurant la temperatura de la bateria, com a mínim, fins a una hora",
+    "Portar-lo dins d'un garatge tancat perquè la bateria no es mulli"
+   ],
+   "a": 2,
+   "e": "Vehicles elèctrics:\n• Es refreda la bateria i se'n controla la temperatura almenys 1 hora.\n• Hi pot haver reignició hores després, i cal traslladar-lo a una zona segura. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g134",
+   "tema": 26,
+   "of": null,
+   "q": "Quina associació entre material i gas tòxic és CORRECTA?",
+   "o": [
+    "Pneumàtics: hidrogen",
+    "Escumes dels seients: clorur d'hidrogen",
+    "Plàstics: cianur d'hidrogen, sobretot",
+    "Escumes dels seients: cianur d'hidrogen"
+   ],
+   "a": 3,
+   "e": "Gasos en un incendi de vehicle:\n• Escumes dels seients: cianur d'hidrogen (HCN). ✔\n• Plàstics: clorur d'hidrogen (HCl). En general, monòxid de carboni.",
+   "p": "7-8",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g135",
+   "tema": 26,
+   "of": null,
+   "q": "Quina associació entre contingut del contenidor i comportament és CORRECTA?",
+   "o": [
+    "Envasos: poca intensitat i molt fum",
+    "Orgànica: poca intensitat i molt fum",
+    "Orgànica: inflamabilitat molt alta i ràpida",
+    "Rebuig: combustió regular i previsible"
+   ],
+   "a": 1,
+   "e": "Comportament segons el contingut:\n• Rebuig: irregular i imprevisible. Orgànica: menys intensa, molt fum. ✔\n• Envasos: propagació ràpida i molta calor. Paper: ignició fàcil.",
+   "p": "17",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g136",
+   "tema": 26,
+   "of": null,
+   "q": "Un contenidor en flames comença a fer sorolls i xiulets per dins. Què cal fer?",
+   "o": [
+    "Allunyar-se i esperar que s'estabilitzi",
+    "Abocar el contingut a la via",
+    "Acostar-se amb raig difós per apagar-lo abans",
+    "Remoure el contingut de seguida"
+   ],
+   "a": 0,
+   "e": "Senyals d'explosió imminent:\n• Crepitacions, xiulets o fum dens i irregular: pot haver-hi aerosols o recipients a pressió.\n• S'augmenta la distància i s'espera abans d'atacar. ✔",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g137",
+   "tema": 26,
+   "of": null,
+   "q": "Quin risc té un contenidor soterrat que no té un de superfície?",
+   "o": [
+    "La reignició per brases al fons",
+    "La caiguda o fallada de la plataforma hidràulica",
+    "El degoteig de plàstic que encén vehicles",
+    "La presència d'aerosols al contingut"
+   ],
+   "a": 1,
+   "e": "Contenidors soterrats:\n• Plataforma, circuits elèctrics i oli hidràulic. ✔\n• El degoteig, les brases i els aerosols es donen també en els de superfície.",
+   "p": "16-18",
+   "niv": "D"
+  },
+  {
+   "id": "t26-g138",
+   "tema": 26,
+   "of": null,
+   "q": "Quina associació entre incendi i tàctica és CORRECTA?",
+   "o": [
+    "Pila de fusta: només escuma de mitjana expansió",
+    "Abocador: no remoure el material",
+    "Gran pila de pneumàtics: apagar-la del tot amb aigua",
+    "Gran pila de pneumàtics: contenir i deixar consumir"
+   ],
+   "a": 3,
+   "e": "Altres incendis urbans:\n• Pneumàtics: tallafocs, control de la propagació i, si cal, combustió controlada. ✔\n• Fusta: aigua polvoritzada, amb humectants o escuma si n'hi ha molta.\n• Abocador: remoure el material mentre s'hi aplica aigua.",
+   "p": "20-21",
+   "niv": "D"
   }
  ]
 }

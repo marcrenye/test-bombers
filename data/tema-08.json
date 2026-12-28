@@ -4946,6 +4946,582 @@
    "e": "Agents gasosos que actuen per sufocació:\n• CO2: possible xoc tèrmic, i tòxic per a les persones. ✔\n• Gasos inerts (nitrogen, argó, IG-55, IG-541): no provoquen xoc tèrmic.",
    "p": "34",
    "niv": "N"
+  },
+  {
+   "id": "t08-g155",
+   "tema": 8,
+   "of": null,
+   "q": "S'escapen 3 m³ de butà en un local tancat de 100 m³. Si es reparteix de manera uniforme, com és la barreja?",
+   "o": [
+    "Massa pobra, perquè no arriba al 5 %",
+    "No inflamable, perquè no arriba al 8,4 %",
+    "Massa rica, perquè supera l'1,8 %",
+    "Inflamable, perquè és entre l'1,8 i el 8,4 %"
+   ],
+   "a": 3,
+   "e": "Rang d'inflamabilitat del butà (LII 1,8 % i LSI 8,4 %):\n• 3 m³ de 100 m³ = 3 %, dins del rang. ✔\n• El 5 % és el LII del metà, no del butà.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g156",
+   "tema": 8,
+   "of": null,
+   "q": "Quin volum de metà cal, com a mínim, perquè un local de 60 m³ arribi al límit inferior d'inflamabilitat?",
+   "o": [
+    "9 m³",
+    "3 m³",
+    "12 m³",
+    "1,26 m³"
+   ],
+   "a": 1,
+   "e": "LII del metà: 5 %.\n• 60 × 5 / 100 = 3 m³. ✔\n• 9 m³ correspon al LSI (15 %).\n• 1,26 m³ surt del LII del propà (2,1 %).",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g157",
+   "tema": 8,
+   "of": null,
+   "q": "Quin gas té el rang d'inflamabilitat més ampli després de l'hidrogen?",
+   "o": [
+    "El butà",
+    "El metà (gas natural)",
+    "El monòxid de carboni",
+    "El propà"
+   ],
+   "a": 2,
+   "e": "Rang d'inflamabilitat (LSI − LII):\n• Hidrogen 71. Monòxid de carboni 61,5. ✔\n• Metà 10. Propà 7,4. Butà 6,6. Gasolina 6,2.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g158",
+   "tema": 8,
+   "of": null,
+   "q": "Quina substància té el LII més alt i, tot i així, un rang d'inflamabilitat molt ampli?",
+   "o": [
+    "El monòxid de carboni",
+    "El metà (gas natural)",
+    "L'hidrogen",
+    "La gasolina"
+   ],
+   "a": 0,
+   "e": "Límits d'inflamabilitat:\n• Monòxid de carboni: LII 12,5 % i rang de 61,5. ✔\n• Hidrogen: LII 4 % i rang de 71.\n• Metà: LII 5 % i rang de 10. Gasolina: LII 1,4 % i rang de 6,2.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g159",
+   "tema": 8,
+   "of": null,
+   "q": "Quin líquid té el punt d'inflamació més alt, segons la taula del temari?",
+   "o": [
+    "L'acetona",
+    "L'aiguarràs",
+    "L'alcohol etílic",
+    "El gasoil"
+   ],
+   "a": 3,
+   "e": "Punts d'inflamació:\n• Gasoil 60 °C. ✔\n• Aiguarràs 35 °C. Alcohol etílic 12 °C.\n• Acetona −19 °C. Gasolina per sota de −20 °C.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g160",
+   "tema": 8,
+   "of": null,
+   "q": "A 20 °C, quin d'aquests líquids NO emet prou vapors per inflamar-se amb una guspira?",
+   "o": [
+    "L'acetona",
+    "L'aiguarràs",
+    "La gasolina",
+    "L'alcohol etílic"
+   ],
+   "a": 1,
+   "e": "Punt d'inflamació i temperatura ambient:\n• Aiguarràs: 35 °C, per sobre dels 20 °C. ✔\n• Alcohol 12 °C, acetona −19 °C i gasolina per sota de −20 °C: ja emeten vapors a 20 °C.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g161",
+   "tema": 8,
+   "of": null,
+   "q": "Quina comparació entre la gasolina i l'acetona és CORRECTA?",
+   "o": [
+    "La gasolina s'autoinflama a una temperatura més baixa",
+    "Totes dues s'autoinflamen a la mateixa temperatura",
+    "La gasolina té un punt d'inflamació més alt",
+    "L'acetona s'autoinflama a una temperatura més baixa"
+   ],
+   "a": 0,
+   "e": "Taula de punts d'inflamació i d'autoinflamació:\n• Gasolina: per sota de −20 °C i uns 220 °C. ✔\n• Acetona: −19 °C i 465 °C.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g162",
+   "tema": 8,
+   "of": null,
+   "q": "Quina parella de substàncies s'autoinflama a la mateixa temperatura?",
+   "o": [
+    "Butà i acetilè",
+    "Metà i hidrogen",
+    "Propà i acetona",
+    "Etilè i alcohol etílic"
+   ],
+   "a": 2,
+   "e": "Temperatures d'autoinflamació:\n• Propà 465 °C i acetona 465 °C. ✔\n• Metà 540 i hidrogen 560. Butà 360 i acetilè 350. Etilè 425 i alcohol etílic 370.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g163",
+   "tema": 8,
+   "of": null,
+   "q": "Quin gas té la temperatura d'autoinflamació més baixa?",
+   "o": [
+    "L'etilè",
+    "El butà",
+    "L'acetilè",
+    "El propà"
+   ],
+   "a": 2,
+   "e": "Autoinflamació dels gasos:\n• Acetilè 350 °C. ✔\n• Butà 360, etilè 425, propà 465, metà 540 i hidrogen 560 °C.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g164",
+   "tema": 8,
+   "of": null,
+   "q": "On s'acumularan el metà i el propà d'una fuita en un soterrani sense ventilar?",
+   "o": [
+    "El metà, a prop del sostre; el propà, a prop del terra",
+    "Tots dos, a prop del terra",
+    "El metà, a prop del terra; el propà, a prop del sostre",
+    "Tots dos, a prop del sostre"
+   ],
+   "a": 0,
+   "e": "Densitat relativa de vapors:\n• Metà 0,55: puja. Propà 1,55: baixa. ✔\n• L'hidrogen (0,07) també puja, i el butà (2,0) baixa.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g165",
+   "tema": 8,
+   "of": null,
+   "q": "Quina associació entre substància i densitat de vapor és CORRECTA?",
+   "o": [
+    "Hidrogen: aproximadament 0,97",
+    "Vapors de gasolina: entre 3 i 4",
+    "Butà: aproximadament 0,55",
+    "Monòxid de carboni: aproximadament 1,55"
+   ],
+   "a": 1,
+   "e": "Densitat de vapor relativa a l'aire:\n• Gasolina 3-4. Toluè 3,1. Butà 2,0. ✔\n• Propà 1,55. CO 0,97. Metà 0,55. Hidrogen 0,07.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g166",
+   "tema": 8,
+   "of": null,
+   "q": "Quina energia allibera la combustió completa de 200 kg de fusta de pi seca?",
+   "o": [
+    "8.800 MJ",
+    "370 MJ",
+    "10.000 MJ",
+    "3.700 MJ"
+   ],
+   "a": 3,
+   "e": "Poder calorífic inferior de la fusta de pi: 18,5 MJ/kg.\n• 200 × 18,5 = 3.700 MJ. ✔\n• 8.800 MJ correspon a 200 kg de gasolina (44 MJ/kg).",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g167",
+   "tema": 8,
+   "of": null,
+   "q": "Quants quilos de fusta de pi alliberen la mateixa energia que 37 kg de gasolina?",
+   "o": [
+    "16 kg",
+    "74 kg",
+    "100 kg",
+    "88 kg"
+   ],
+   "a": 3,
+   "e": "Equivalència d'energia:\n• Gasolina: 37 × 44 = 1.628 MJ.\n• Fusta: 1.628 / 18,5 = 88 kg. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g168",
+   "tema": 8,
+   "of": null,
+   "q": "Quin ordre de poder calorífic, de MENYS a MÉS, és correcte?",
+   "o": [
+    "Gasoil, fusta, metà i propà",
+    "Fusta, gasoil, propà i metà",
+    "Fusta, metà, propà i gasoil",
+    "Metà, propà, gasoil i fusta"
+   ],
+   "a": 1,
+   "e": "Poder calorífic inferior (MJ/kg):\n• Fusta 18,5. Gasoil 43. Propà 46,3. Metà 50. ✔\n• Gasolina 44, butà 45,7 i hidrogen 120.",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g169",
+   "tema": 8,
+   "of": null,
+   "q": "Quin material pot cremar sense oxigen de l'aire perquè en porta en la seva estructura?",
+   "o": [
+    "El nitrat d'amoni",
+    "La fusta de pi",
+    "El polietilè",
+    "El gasoil"
+   ],
+   "a": 0,
+   "e": "Oxigen en compostos:\n• Nitrats, clorats, peròxids i càtodes de bateries de liti alliberen oxigen. ✔\n• La resta necessita l'oxigen de l'aire.",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g170",
+   "tema": 8,
+   "of": null,
+   "q": "Què diferencia una deflagració d'una detonació?",
+   "o": [
+    "La deflagració va a menys d'1 m/s i la detonació, a més",
+    "La deflagració fa una ona de xoc i la detonació, no",
+    "La deflagració és subsònica i la detonació, supersònica",
+    "La deflagració és supersònica i la detonació, subsònica"
+   ],
+   "a": 2,
+   "e": "Tipus d'explosió:\n• Deflagració: més d'1 m/s, però per sota de la velocitat del so, sense ona de xoc potent.\n• Detonació: per sobre de la velocitat del so, amb ona de xoc destructiva. ✔",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g171",
+   "tema": 8,
+   "of": null,
+   "q": "Quina classificació de materials segons la reacció al foc és CORRECTA?",
+   "o": [
+    "Gasoil, inflamable; acetona, molt inflamable; gasolina, combustible",
+    "Gasoil, inflamable; acetona, combustible; gasolina, molt inflamable",
+    "Gasoil, combustible; acetona, inflamable; gasolina, molt inflamable",
+    "Gasoil, combustible; acetona, molt inflamable; gasolina, inflamable"
+   ],
+   "a": 2,
+   "e": "Classificació bàsica:\n• Combustibles: fusta, cartró, plàstics i gasoil.\n• Inflamables: alcohol i acetona.\n• Molt inflamables: gasolina, gas natural, porexpan i pols de farina. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g172",
+   "tema": 8,
+   "of": null,
+   "q": "Què passa en un líquid que s'escalfa just fins al seu punt d'inflamació i se li acosta una flama?",
+   "o": [
+    "S'encén sense necessitat de la flama",
+    "S'encén un moment i s'apaga",
+    "S'encén i continua cremant",
+    "No s'encén, perquè no emet vapors"
+   ],
+   "a": 1,
+   "e": "Temperatures característiques:\n• Punt d'inflamació: ignició momentània. ✔\n• Punt de combustió: flama mantinguda.\n• Punt d'autoinflamació: ignició sense font externa.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g173",
+   "tema": 8,
+   "of": null,
+   "q": "Què distingeix un backdraft d'un flashover?",
+   "o": [
+    "El backdraft el provoca la calor; el flashover, l'entrada d'aire",
+    "El backdraft passa amb flames actives; el flashover, amb foc latent",
+    "El backdraft només passa a l'exterior; el flashover, a l'interior",
+    "El backdraft el provoca l'entrada d'aire; el flashover, la calor"
+   ],
+   "a": 3,
+   "e": "Fenòmens extrems:\n• Backdraft: foc latent sense oxigen, amb una entrada sobtada d'aire.\n• Flashover: fenomen tèrmic, per radiació i acumulació de calor. ✔",
+   "p": "22-23",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g174",
+   "tema": 8,
+   "of": null,
+   "q": "Quins signes poden avisar d'un backdraft darrere d'una porta?",
+   "o": [
+    "Fum marronós o groguenc i «respiracions» a les escletxes",
+    "Flames altes al sostre i fum blanc molt lleuger",
+    "Fum negre que surt amb força per una finestra oberta",
+    "Vidres nets i corrent d'aire fred cap a fora"
+   ],
+   "a": 0,
+   "e": "Backdraft:\n• Compartiment tancat, sense flama activa, fum espès marronós o groguenc i pulsacions a les escletxes. ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g175",
+   "tema": 8,
+   "of": null,
+   "q": "Què protegeix temporalment l'interior d'una biga de fusta en un incendi?",
+   "o": [
+    "La capa carbonitzada de la superfície",
+    "L'evaporació de l'aigua interna",
+    "La dilatació de les fibres exteriors",
+    "L'aparició de l'spalling"
+   ],
+   "a": 0,
+   "e": "Comportament dels materials:\n• Fusta: la capa carbonitzada fa d'aïllant tèrmic. ✔\n• Formigó: l'evaporació de l'aigua interna provoca despreniments (spalling).",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g176",
+   "tema": 8,
+   "of": null,
+   "q": "Fins a quina concentració d'oxigen pot continuar cremant un foc latent sense flama?",
+   "o": [
+    "Fins al 18-21 %",
+    "Fins al 14-16 %",
+    "Fins al 5-8 %",
+    "Fins a l'1-2 %"
+   ],
+   "a": 2,
+   "e": "Oxigen i combustió:\n• La majoria de materials necessiten un 16 % per mantenir flama i s'apaguen cap al 14 %.\n• La combustió sense flama pot seguir amb un 5-8 %. ✔",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g177",
+   "tema": 8,
+   "of": null,
+   "q": "Quina classe de foc correspon a cada combustible?",
+   "o": [
+    "Cera, classe A; titani, classe F; oli de fregidora, classe D",
+    "Cera, classe B; titani, classe C; oli de fregidora, classe F",
+    "Cera, classe A; titani, classe D; oli de fregidora, classe B",
+    "Cera, classe B; titani, classe D; oli de fregidora, classe F"
+   ],
+   "a": 3,
+   "e": "Classes de foc (UNE-EN 2):\n• A: sòlids amb brases. B: líquids i sòlids liquables, com la cera.\n• C: gasos. D: metalls. F: olis i greixos de cuina. ✔",
+   "p": "27",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g178",
+   "tema": 8,
+   "of": null,
+   "q": "Quin foc correspon a un quadre elèctric amb tensió i cables de plàstic que cremen fent brases?",
+   "o": [
+    "Classe C en presència d'electricitat",
+    "Classe A en presència d'electricitat",
+    "Classe E, pròpia dels focs elèctrics",
+    "Classe D, pel metall dels cables"
+   ],
+   "a": 1,
+   "e": "Focs amb electricitat:\n• No hi ha classe E: l'electricitat no crema.\n• Es classifica pel combustible, i es tria un agent no conductor. ✔",
+   "p": "27-28",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g179",
+   "tema": 8,
+   "of": null,
+   "q": "Quants litres de vapor es formen, aproximadament, en vaporitzar 3 litres d'aigua?",
+   "o": [
+    "5.100",
+    "510",
+    "3.400",
+    "1.700"
+   ],
+   "a": 0,
+   "e": "Vaporització de l'aigua:\n• 1 litre d'aigua fa uns 1.700 litres de vapor: 3 × 1.700 = 5.100. ✔",
+   "p": "28",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g180",
+   "tema": 8,
+   "of": null,
+   "q": "Què fa que l'aigua sigui poc eficaç en un bidó de gasolina en flames?",
+   "o": [
+    "L'aigua es vaporitza abans d'arribar a la gasolina",
+    "L'aigua reacciona amb la gasolina i desprèn hidrogen",
+    "La gasolina es dissol en l'aigua i augmenta el seu volum",
+    "La gasolina sura i continua emetent vapors per sota de 100 °C"
+   ],
+   "a": 3,
+   "e": "Aigua en focs de classe B:\n• Líquids més lleugers: suren i es dispersen.\n• Emeten vapors a temperatures inferiors a la de vaporització de l'aigua. ✔\n• L'hidrogen es desprèn amb metalls com el magnesi.",
+   "p": "29",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g181",
+   "tema": 8,
+   "of": null,
+   "q": "Quin additiu convé per fer que l'aigua s'adhereixi a una paret vertical?",
+   "o": [
+    "Un escumogen",
+    "Un encapsulant",
+    "Un espesseïdor",
+    "Un humectant"
+   ],
+   "a": 2,
+   "e": "Additius de l'aigua:\n• Espesseïdors: més viscositat i adherència. ✔\n• Humectants: menys tensió superficial i més penetració.\n• Encapsulants: envolten les partícules de combustible.",
+   "p": "29",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g182",
+   "tema": 8,
+   "of": null,
+   "q": "Un equip d'escuma dona 400 l/min d'escumant amb un escumogen al 3 %. Quant dura un bidó de 60 litres d'escumogen?",
+   "o": [
+    "12 minuts",
+    "5 minuts",
+    "2,5 minuts",
+    "20 minuts"
+   ],
+   "a": 1,
+   "e": "Consum d'escumogen:\n• 400 × 3 / 100 = 12 l/min.\n• 60 / 12 = 5 minuts. ✔",
+   "p": "31",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g183",
+   "tema": 8,
+   "of": null,
+   "q": "Quants litres d'escumogen al 6 % calen per omplir un espai de 800 m³ amb escuma d'expansió 400?",
+   "o": [
+    "12 litres",
+    "120 litres",
+    "2.000 litres",
+    "48 litres"
+   ],
+   "a": 1,
+   "e": "Càlcul en dos passos:\n• Escumant: 800.000 / 400 = 2.000 litres.\n• Escumogen: 2.000 × 6 / 100 = 120 litres. ✔",
+   "p": "31",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g184",
+   "tema": 8,
+   "of": null,
+   "q": "Amb 10 litres d'escumogen al 3 % s'obtenen 5.000 litres d'escuma. Quin tipus d'expansió té?",
+   "o": [
+    "Mitjana, perquè el coeficient és 50",
+    "Alta, perquè el coeficient és 500",
+    "Baixa, perquè el coeficient és 15",
+    "Mitjana, perquè el coeficient és 150"
+   ],
+   "a": 2,
+   "e": "Coeficient d'expansió:\n• Escumant: 10 / 0,03 = 333 litres.\n• Expansió: 5.000 / 333 = 15, per sota de 20: baixa. ✔\n• Mitjana: de 20 a 200. Alta: més de 200.",
+   "p": "31",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g185",
+   "tema": 8,
+   "of": null,
+   "q": "Quina escuma protegeix millor un vessament d'alcohol?",
+   "o": [
+    "La resistent a alcohols (AR)",
+    "La proteínica convencional (P)",
+    "La sintètica d'alta expansió (S)",
+    "La polivalent sense característica AR"
+   ],
+   "a": 0,
+   "e": "Combustibles polars:\n• Alcohols, cetones i èsters destrueixen les escumes convencionals.\n• Les AR formen una barrera de polímers entre l'escuma i el combustible. ✔",
+   "p": "30",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g186",
+   "tema": 8,
+   "of": null,
+   "q": "Quines escumes contenen PFAS i estan prohibides des del 4 de juliol de 2025?",
+   "o": [
+    "Les FFF i les P",
+    "Les 3F i les AR-FFF",
+    "Les proteíniques i les sintètiques S",
+    "Les AFFF i les FFFP"
+   ],
+   "a": 3,
+   "e": "Escumes amb compostos fluorats:\n• AFFF, FP i FFFP: contenen tensioactius fluorats. ✔\n• FFF o 3F: lliures de fluor. P: proteïnes sense additius fluorats.",
+   "p": "30",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g187",
+   "tema": 8,
+   "of": null,
+   "q": "En quin sistema s'injecta l'aire a la línia de mànegues abans de la llança?",
+   "o": [
+    "En el CAF",
+    "En el prebarrejador en línia",
+    "En el generador d'alta expansió",
+    "En la dosificació en bomba"
+   ],
+   "a": 0,
+   "e": "Producció d'escuma:\n• CAF: aire comprimit injectat a la mànega. ✔\n• Prebarrejador i dosificació en bomba: preparen l'escumant, i l'aire entra a la llança.\n• Generador d'alta expansió: ventiladors.",
+   "p": "31",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g188",
+   "tema": 8,
+   "of": null,
+   "q": "Quina associació entre agent extintor i mecanisme principal és CORRECTA?",
+   "o": [
+    "Escuma: inhibició",
+    "Diòxid de carboni: refredament",
+    "Gasos inerts: refredament",
+    "Pols química: inhibició"
+   ],
+   "a": 3,
+   "e": "Mecanisme principal de cada agent:\n• Aigua: refredament. Escuma: sufocació.\n• Pols: inhibició. ✔\n• CO₂ i gasos inerts: sufocació. Substituts dels halons: inhibició.",
+   "p": "28-35",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g189",
+   "tema": 8,
+   "of": null,
+   "q": "Quina pols convé per a una fuita de gas en flames i NO per a un foc de fusta amb brases?",
+   "o": [
+    "L'especial per a magnesi",
+    "La de bicarbonat de sodi",
+    "La polivalent ABC",
+    "La de fosfat monoamònic"
+   ],
+   "a": 1,
+   "e": "Tipus de pols química:\n• BC (bicarbonat de sodi o potassi): líquids i gasos. ✔\n• ABC (fosfat monoamònic): sòlids, líquids i gasos.\n• Especials: classe D.",
+   "p": "32-33",
+   "niv": "D"
+  },
+  {
+   "id": "t08-g190",
+   "tema": 8,
+   "of": null,
+   "q": "Quin agent gasós és millor per a una sala de control ocupada amb equips delicats?",
+   "o": [
+    "El diòxid de carboni a alta pressió",
+    "Un haló nou de fàbrica",
+    "Una mescla de gasos inerts, com l'IG-541",
+    "La pols química polivalent"
+   ],
+   "a": 2,
+   "e": "Protecció d'espais ocupats amb equips sensibles:\n• Gasos inerts: sense toxicitat directa ni xoc tèrmic. ✔\n• CO₂: tòxic a les concentracions extintores i amb risc de xoc tèrmic.\n• Pols: deixa residu. Halons: prohibits, llevat dels usos crítics amb reciclats.",
+   "p": "34",
+   "niv": "D"
   }
  ]
 }

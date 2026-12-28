@@ -2662,6 +2662,310 @@
    "e": "Risc elèctric:\n• Cables submergits o línies caigudes poden electrocutar: cal tallar el corrent abans. ✔",
    "p": "26",
    "niv": "N"
+  },
+  {
+   "id": "t34-g142",
+   "tema": 34,
+   "of": null,
+   "q": "Una zona té un període de retorn de 50 anys. Quina probabilitat hi ha que s'inundi cada any?",
+   "o": [
+    "El 2 %",
+    "El 5 %",
+    "El 0,2 %",
+    "El 50 %"
+   ],
+   "a": 0,
+   "e": "Probabilitat anual = 1 / període de retorn:\n• 1 / 50 = 0,02 = 2 %. ✔\n• 10 anys: 10 %. 100 anys: 1 %. 500 anys: 0,2 %.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g143",
+   "tema": 34,
+   "of": null,
+   "q": "Quina associació entre zona inundable i afectació és CORRECTA?",
+   "o": [
+    "T500: camins i zones rústiques, cada pocs anys",
+    "T10 o T25: autovies i línies de tren",
+    "T50 o T100: camins i conreus, sobretot",
+    "T50 o T100: nuclis baixos i polígons"
+   ],
+   "a": 3,
+   "e": "Zones inundables:\n• T10 o T25, freqüent: camins, conreus i zones rústiques.\n• T50 o T100, ocasional: nuclis baixos, polígons i infraestructures. ✔\n• T500, excepcional: àrees urbanes extenses, tren i autovies.",
+   "p": "10-11",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g144",
+   "tema": 34,
+   "of": null,
+   "q": "Quina associació entre tram de riu i inundació és CORRECTA?",
+   "o": [
+    "Tram alt: inundació extensa i persistent",
+    "Tram alt: avinguda sobtada amb molt arrossegament",
+    "Tram mitjà: pendent mínim i aigua quieta",
+    "Tram baix: avinguda sobtada amb pedres i fang"
+   ],
+   "a": 1,
+   "e": "Trams d'un riu:\n• Alt: molt pendent, velocitat i arrossegament. ✔\n• Mitjà: meandres i desbordaments. Baix: inundacions extenses i persistents.",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g145",
+   "tema": 34,
+   "of": null,
+   "q": "En quina part d'un meandre és més probable que cedeixi el marge?",
+   "o": [
+    "A la part interior de la corba",
+    "A l'inici de la corba, a tots dos costats",
+    "A la part exterior de la corba",
+    "Al fons de la llera"
+   ],
+   "a": 2,
+   "e": "Parts del riu:\n• A l'exterior del meandre, el corrent erosiona el marge i pot col·lapsar. ✔\n• Punts crítics: també l'aiguabarreig i els ponts que fan embut.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g146",
+   "tema": 34,
+   "of": null,
+   "q": "Quina part d'un riu pot servir de refugi en una crescuda?",
+   "o": [
+    "El marge",
+    "L'aiguabarreig",
+    "La terrassa fluvial",
+    "La llera"
+   ],
+   "a": 2,
+   "e": "Parts del riu:\n• Terrassa: elevació al costat del riu. ✔\n• Marge: s'inunda fàcilment. Aiguabarreig: el cabal s'hi pot multiplicar.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g147",
+   "tema": 34,
+   "of": null,
+   "q": "Una riera seca porta de cop una onada destructiva en pocs minuts. Quin tipus d'inundació és?",
+   "o": [
+    "Costanera",
+    "Urbana",
+    "Fluvial de crescuda lenta",
+    "Per avinguda sobtada"
+   ],
+   "a": 3,
+   "e": "Tipus d'inundació:\n• Avinguda sobtada (flash flood): conques petites i molt pendent. ✔\n• Fluvial: conques grans i crescuda progressiva. Urbana: clavegueram col·lapsat.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g148",
+   "tema": 34,
+   "of": null,
+   "q": "Quina mesura és NO estructural?",
+   "o": [
+    "Prohibir construir en una zona inundable",
+    "Fer una bassa de laminació aigües amunt",
+    "Ampliar el clavegueram pluvial",
+    "Reforçar un pont"
+   ],
+   "a": 0,
+   "e": "Mesures per reduir el risc:\n• Estructurals: obres com dics, murs, basses o clavegueram.\n• No estructurals: cartografia, urbanisme, alertes, plans i educació. ✔",
+   "p": "5-6",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g149",
+   "tema": 34,
+   "of": null,
+   "q": "Quina és la mesura més important per reduir el risc d'inundació, segons el manual?",
+   "o": [
+    "La construcció de dics i murs de contenció",
+    "La regulació urbanística de les zones inundables",
+    "La neteja anual de les lleres dels rius",
+    "La millora dels avisos per telèfon mòbil"
+   ],
+   "a": 1,
+   "e": "Mesures no estructurals:\n• Cartografia i regulació urbanística: és l'acció més important. ✔\n• Els dics són una mesura estructural, cara i amb manteniment constant.",
+   "p": "5-6",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g150",
+   "tema": 34,
+   "of": null,
+   "q": "Per què un incendi forestal a la capçalera augmenta el risc d'inundació?",
+   "o": [
+    "Perquè la cendra fa que el sòl absorbeixi més aigua",
+    "Perquè sense vegetació l'aigua corre més de pressa",
+    "Perquè el foc fa baixar el nivell de la llera",
+    "Perquè el fum augmenta la pluja de la zona"
+   ],
+   "a": 1,
+   "e": "Factors que augmenten el risc:\n• La vegetació fa d'esponja i frena l'escorrentia. ✔\n• També compten el sòl saturat, la urbanització i les lleres brutes.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g151",
+   "tema": 34,
+   "of": null,
+   "q": "Un pont estret queda tapat de canyes durant una crescuda. On puja primer l'aigua?",
+   "o": [
+    "A la capçalera del riu",
+    "A la desembocadura",
+    "Aigües avall del pont",
+    "Aigües amunt del pont"
+   ],
+   "a": 3,
+   "e": "Efecte de represa:\n• L'aigua s'embassa abans de l'obstacle fins que desborda. ✔\n• Amb marees altes, el mateix efecte es dona al tram baix del riu.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g152",
+   "tema": 34,
+   "of": null,
+   "q": "Quina bomba correspon a cada cas?",
+   "o": [
+    "Lloc sense accés de vehicles: autobomba",
+    "Interior amb corrent elèctric: autobomba",
+    "Interior amb corrent elèctric: electrobomba",
+    "Fang espès: motobomba d'aigua neta"
+   ],
+   "a": 2,
+   "e": "Bombes per a inundacions:\n• Autobomba: aigües clares. Motobomba: llocs de difícil accés.\n• Electrobomba: interiors amb electricitat. Especials: llots i aigües greixoses. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g153",
+   "tema": 34,
+   "of": null,
+   "q": "Quins són els dos processos per fer potable l'aigua en una emergència, per ordre?",
+   "o": [
+    "Clarificació i desinfecció",
+    "Bombeig i evaporació",
+    "Desinfecció i congelació",
+    "Desinfecció i clarificació"
+   ],
+   "a": 0,
+   "e": "Potabilització:\n• Clarificació: treu les partícules per filtració o decantació.\n• Desinfecció: elimina els microorganismes. ✔",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g154",
+   "tema": 34,
+   "of": null,
+   "q": "Una víctima conscient s'aguanta en un arbre enmig del corrent. Quina maniobra s'intenta primer?",
+   "o": [
+    "Entrar-hi lligat a l'armilla",
+    "Nedar fins a ella i remolcar-la",
+    "Llançar-li una corda amb bossa",
+    "Esperar que baixi el nivell"
+   ],
+   "a": 2,
+   "e": "Maniobres de rescat aquàtic:\n• Indirectes: preferents si la víctima és conscient i col·labora. ✔\n• Directes: alt risc, si no hi ha alternativa. Combinades: contacte i assegurament des de terra.",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g155",
+   "tema": 34,
+   "of": null,
+   "q": "Quina associació entre maniobra i tipus és CORRECTA?",
+   "o": [
+    "Armilla lligada a la bossa de corda: indirecta",
+    "Perxa des de la riba: directa",
+    "Remolc de la víctima nedant: indirecta",
+    "Armilla lligada a la bossa de corda: combinada"
+   ],
+   "a": 3,
+   "e": "Tipus de maniobra segons l'exposició:\n• Indirecta: ningú no entra a l'aigua. Directa: natació i remolc.\n• Combinada: contacte més recuperació des de terra. ✔",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g156",
+   "tema": 34,
+   "of": null,
+   "q": "Quin rastreig convé si la víctima pot estar inconscient i mig tapada?",
+   "o": [
+    "L'intensiu",
+    "L'extensiu",
+    "L'extensiu amb megàfon",
+    "El que segueix només els camins"
+   ],
+   "a": 0,
+   "e": "Recerca per la riba:\n• Extensiu: ràpid; confia que la víctima respongui.\n• Intensiu: lent i detallat, per a víctimes que no poden respondre. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g157",
+   "tema": 34,
+   "of": null,
+   "q": "Segons les pautes de seguretat, a partir de quines condicions no hi poden entrar rescatadors NO especialitzats?",
+   "o": [
+    "Onades de més d'1 m o rius de grau superior a 1",
+    "Onades de més de 2,5 m o rius de grau superior a 3",
+    "Onades de més de 4 m o rius de grau superior a 5",
+    "Onades de més de 2,5 m o rius de grau superior a 5"
+   ],
+   "a": 1,
+   "e": "Límits per a personal no especialitzat:\n• Onatge superior a 2,5 m, graus superiors a 3 i maniobres de desembossament. ✔",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g158",
+   "tema": 34,
+   "of": null,
+   "q": "On s'ha de posar el guaita i on, els recursos de recuperació en un rescat en un riu?",
+   "o": [
+    "El guaita, aigües amunt; la recuperació, aigües avall",
+    "Tots dos, al costat de la víctima",
+    "El guaita, aigües avall; la recuperació, aigües amunt",
+    "Tots dos, aigües amunt de la víctima"
+   ],
+   "a": 0,
+   "e": "Dispositiu de seguretat en rius:\n• El guaita veu venir objectes o crescudes.\n• Aigües avall es recull qui sigui arrossegat. ✔",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g159",
+   "tema": 34,
+   "of": null,
+   "q": "Un bomber és a la riba molla, sense voluntat d'entrar a l'aigua. En quina zona és?",
+   "o": [
+    "A la zona d'aigua, dins de la calenta",
+    "A la zona humida, dins de la calenta",
+    "A la zona tèbia",
+    "A la zona freda"
+   ],
+   "a": 1,
+   "e": "Zona calenta en el medi aquàtic:\n• Zona d'aigua o crítica: contacte voluntari amb l'aigua.\n• Zona humida: marges i ribes amb risc de caiguda. ✔",
+   "p": "24-25",
+   "niv": "D"
+  },
+  {
+   "id": "t34-g160",
+   "tema": 34,
+   "of": null,
+   "q": "Què exigeix la norma «un dins, un fora»?",
+   "o": [
+    "Un vehicle a cada riba del riu",
+    "Un relleu cada vegada que surt un bomber",
+    "Un bomber equipat a fora per cada un que entra",
+    "Un comandament dins de l'aigua i un altre fora"
+   ],
+   "a": 2,
+   "e": "Seguretat en el medi aquàtic:\n• El de fora porta l'equip complet i té la línia de recuperació a punt. ✔",
+   "p": "24",
+   "niv": "D"
   }
  ]
 }

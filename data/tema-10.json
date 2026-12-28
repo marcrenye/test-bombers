@@ -3782,6 +3782,486 @@
    "e": "Viscositat: resistència d'un líquid a desplaçar-se.\n• Més viscositat, més dificultat per fluir, com l'oli fred. ✔\n• No té relació amb la densitat, tot i que sovint es confonen.",
    "p": "29",
    "niv": "N"
+  },
+  {
+   "id": "t10-g151",
+   "tema": 10,
+   "of": null,
+   "q": "Quina associació entre tipus d'enllaç i característica és CORRECTA?",
+   "o": [
+    "Covalent: dos no-metalls comparteixen electrons",
+    "Covalent: un metall cedeix electrons a un no-metall",
+    "Iònic: dos metalls comparteixen electrons lliures",
+    "Metàl·lic: un metall cedeix electrons a un no-metall"
+   ],
+   "a": 0,
+   "e": "Enllaços interatòmics:\n• Iònic: un metall cedeix electrons a un no-metall.\n• Covalent: compartició entre dos no-metalls. ✔\n• Metàl·lic: electrons lliures entre metalls.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g152",
+   "tema": 10,
+   "of": null,
+   "q": "Quin ordre de força, de MÉS a MENYS, és correcte?",
+   "o": [
+    "Pont d'hidrogen, enllaç covalent i forces de Van der Waals",
+    "Enllaç covalent, pont d'hidrogen i forces de Van der Waals",
+    "Enllaç covalent, forces de Van der Waals i pont d'hidrogen",
+    "Forces de Van der Waals, pont d'hidrogen i enllaç covalent"
+   ],
+   "a": 1,
+   "e": "Forces dins i entre molècules:\n• Els enllaços interatòmics són molt més forts que les forces intermoleculars.\n• Entre molècules, el pont d'hidrogen supera les forces de Van der Waals. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g153",
+   "tema": 10,
+   "of": null,
+   "q": "Quines partícules té l'ió Na⁺ si el sodi té Z = 11 i A = 23?",
+   "o": [
+    "10 protons, 12 neutrons i 11 electrons",
+    "11 protons, 23 neutrons i 11 electrons",
+    "11 protons, 12 neutrons i 10 electrons",
+    "11 protons, 12 neutrons i 12 electrons"
+   ],
+   "a": 2,
+   "e": "Catió sodi:\n• Protons: Z = 11. Neutrons: 23 − 11 = 12.\n• Ha perdut un electró: en té 10. ✔",
+   "p": "6-9",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g154",
+   "tema": 10,
+   "of": null,
+   "q": "L'urani té Z = 92. Quina diferència hi ha entre l'U-235 i l'U-238?",
+   "o": [
+    "El primer té 143 protons i el segon, 146",
+    "El primer té 235 neutrons i el segon, 238",
+    "El primer té 92 neutrons i el segon, 95",
+    "El primer té 143 neutrons i el segon, 146"
+   ],
+   "a": 3,
+   "e": "Isòtops de l'urani:\n• Tots dos tenen 92 protons.\n• Neutrons: 235 − 92 = 143, i 238 − 92 = 146. ✔",
+   "p": "7-8",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g155",
+   "tema": 10,
+   "of": null,
+   "q": "Quina associació entre reacció i tipus és CORRECTA?",
+   "o": [
+    "Calç viva amb aigua: síntesi",
+    "Aigua dura amb escumogen: descomposició",
+    "Zinc amb sulfat de coure: substitució doble",
+    "Cel·lulosa que es degrada amb la calor: síntesi"
+   ],
+   "a": 0,
+   "e": "Tipus de reacció:\n• Síntesi: calç viva i aigua formen hidròxid de calci. ✔\n• Descomposició: cel·lulosa amb la calor.\n• Substitució simple: zinc i sulfat de coure. Doble: aigua dura i escumogen.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g156",
+   "tema": 10,
+   "of": null,
+   "q": "Quants mols d'oxigen calen per cremar completament 1 mol de butà (C₄H₁₀)?",
+   "o": [
+    "4",
+    "13",
+    "6,5",
+    "5"
+   ],
+   "a": 2,
+   "e": "Equació ajustada: 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.\n• Per a 2 mols de butà en calen 13; per a 1, 6,5. ✔\n• 5 són els que necessita el propà.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g157",
+   "tema": 10,
+   "of": null,
+   "q": "Quina massa d'oxigen cal per cremar del tot 88 g de propà (C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O; C = 12, H = 1, O = 16)?",
+   "o": [
+    "160 g",
+    "80 g",
+    "440 g",
+    "320 g"
+   ],
+   "a": 3,
+   "e": "Càlcul estequiomètric:\n• Propà: 88 / 44 = 2 mols.\n• Oxigen: 2 × 5 = 10 mols, i 10 × 32 = 320 g. ✔",
+   "p": "13-14",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g158",
+   "tema": 10,
+   "of": null,
+   "q": "Reaccionen 32 g de metà amb 96 g d'oxigen (CH₄ + 2 O₂ → CO₂ + 2 H₂O). Quina massa de CO₂ es forma (C = 12, H = 1, O = 16)?",
+   "o": [
+    "44 g",
+    "66 g",
+    "88 g",
+    "132 g"
+   ],
+   "a": 1,
+   "e": "Reactiu limitant:\n• Metà: 2 mols. Oxigen: 3 mols, i en caldrien 4: l'oxigen limita.\n• CO₂: 3 / 2 = 1,5 mols, i 1,5 × 44 = 66 g. ✔\n• 88 g sortiria si limités el metà.",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g159",
+   "tema": 10,
+   "of": null,
+   "q": "Quin volum ocupen, en condicions normals, els 4,4 kg de CO₂ d'un extintor (C = 12, O = 16)?",
+   "o": [
+    "4.400 l",
+    "985 l",
+    "224 l",
+    "2.240 l"
+   ],
+   "a": 3,
+   "e": "Mols i volum molar:\n• 4.400 / 44 = 100 mols.\n• 100 × 22,4 = 2.240 l. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g160",
+   "tema": 10,
+   "of": null,
+   "q": "Quin volum ocupa el vapor d'1 litre d'aigua a 100 ºC i 1 atm (H = 1, O = 16; R = 0,0821)?",
+   "o": [
+    "Uns 456 l",
+    "Uns 1.000 l",
+    "Uns 1.700 l",
+    "Uns 1.245 l"
+   ],
+   "a": 2,
+   "e": "Llei dels gasos ideals:\n• 1.000 g / 18 = 55,6 mols.\n• V = 55,6 × 0,0821 × 373 / 1 = uns 1.700 l. ✔\n• 1.245 l surt d'usar els 22,4 l/mol, que només valen a 0 ºC.",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g161",
+   "tema": 10,
+   "of": null,
+   "q": "Quin volum d'aire es necessita, aproximadament, per cremar del tot 1 m³ de propà (C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O)?",
+   "o": [
+    "5 m³",
+    "24 m³",
+    "105 m³",
+    "10 m³"
+   ],
+   "a": 1,
+   "e": "Volums de gasos en les mateixes condicions:\n• 1 m³ de propà necessita 5 m³ d'oxigen.\n• L'aire té un 21 % d'oxigen: 5 / 0,21 = 24 m³. ✔",
+   "p": "13-14",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g162",
+   "tema": 10,
+   "of": null,
+   "q": "Una ampolla d'ERA és a 300 bar i 27 ºC. Quina pressió marcarà si s'escalfa fins a 57 ºC?",
+   "o": [
+    "330 bar",
+    "633 bar",
+    "273 bar",
+    "315 bar"
+   ],
+   "a": 0,
+   "e": "Llei de Gay-Lussac amb temperatures en kelvins:\n• 27 ºC = 300 K i 57 ºC = 330 K.\n• 300 × 330 / 300 = 330 bar. ✔\n• 633 bar surt d'usar els graus Celsius.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g163",
+   "tema": 10,
+   "of": null,
+   "q": "Un gas ocupa 30 l a 2 bar i 300 K. Quin volum ocupa a 4 bar i 400 K?",
+   "o": [
+    "15 l",
+    "40 l",
+    "20 l",
+    "80 l"
+   ],
+   "a": 2,
+   "e": "Llei combinada: P₁·V₁ / T₁ = P₂·V₂ / T₂.\n• V₂ = 2 × 30 × 400 / (300 × 4) = 20 l. ✔\n• 15 l surt si s'oblida el canvi de temperatura.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g164",
+   "tema": 10,
+   "of": null,
+   "q": "Una ampolla de 9 l a 300 bar i 300 K es refreda fins a 270 K. Quants litres d'aire a 1 bar i 300 K conté?",
+   "o": [
+    "2.700 l",
+    "2.970 l",
+    "2.430 l",
+    "3.000 l"
+   ],
+   "a": 0,
+   "e": "Quantitat de gas en un recipient tancat:\n• Refredar l'ampolla baixa la pressió (270 bar), però la quantitat d'aire no canvia.\n• 9 × 300 = 2.700 l en les condicions inicials. ✔",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g165",
+   "tema": 10,
+   "of": null,
+   "q": "A 33 ºC, quin gas encara es pot liquar augmentant la pressió, segons la taula de punts crítics?",
+   "o": [
+    "El diòxid de carboni",
+    "L'acetilè",
+    "L'oxigen",
+    "El metà"
+   ],
+   "a": 1,
+   "e": "Punt crític: per sobre d'aquesta temperatura no es pot liquar.\n• Acetilè: 35,2 ºC, encara es pot liquar. ✔\n• CO₂: 30,1 ºC. Metà: −82,1 ºC. Oxigen: −118,4 ºC.",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g166",
+   "tema": 10,
+   "of": null,
+   "q": "Quin ordre de temperatura crítica, de MÉS a MENYS, és correcte?",
+   "o": [
+    "Acetilè, butà, metà i diòxid de carboni",
+    "Metà, diòxid de carboni, acetilè i butà",
+    "Butà, diòxid de carboni, acetilè i metà",
+    "Butà, acetilè, diòxid de carboni i metà"
+   ],
+   "a": 3,
+   "e": "Temperatures crítiques:\n• Butà 152,0 ºC, acetilè 35,2 ºC, CO₂ 30,1 ºC i metà −82,1 ºC. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g167",
+   "tema": 10,
+   "of": null,
+   "q": "Quina substància de la taula necessita menys pressió per liquar-se a la seva temperatura crítica?",
+   "o": [
+    "L'hidrogen",
+    "L'heli",
+    "El nitrogen",
+    "El butà"
+   ],
+   "a": 1,
+   "e": "Pressions crítiques:\n• Heli 3,3 atm. ✔\n• Hidrogen 12,8. Nitrogen 33,5. Butà 37,5 atm.",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g168",
+   "tema": 10,
+   "of": null,
+   "q": "Quina sèrie de canvis d'estat absorbeix calor?",
+   "o": [
+    "Fusió, vaporització i sublimació",
+    "Solidificació, condensació i sublimació inversa",
+    "Solidificació, vaporització i sublimació",
+    "Fusió, condensació i sublimació"
+   ],
+   "a": 0,
+   "e": "Canvis d'estat:\n• Endotèrmics: fusió, vaporització i sublimació. ✔\n• Exotèrmics: solidificació, condensació i sublimació inversa.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g169",
+   "tema": 10,
+   "of": null,
+   "q": "Quanta calor cal per passar 1 kg de gel a 0 ºC a vapor a 100 ºC (fusió 80 cal/g, vaporització 539 cal/g)?",
+   "o": [
+    "639 kcal",
+    "619 kcal",
+    "719 kcal",
+    "539 kcal"
+   ],
+   "a": 2,
+   "e": "Suma de tres etapes:\n• Fondre: 80 kcal. Escalfar de 0 a 100 ºC: 100 kcal. Vaporitzar: 539 kcal.\n• Total: 719 kcal. ✔",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g170",
+   "tema": 10,
+   "of": null,
+   "q": "Quanta calor cal per convertir 2 kg de gel a −10 ºC en aigua a 0 ºC (gel 0,5 cal/g·ºC, fusió 80 cal/g)?",
+   "o": [
+    "160 kcal",
+    "180 kcal",
+    "85 kcal",
+    "170 kcal"
+   ],
+   "a": 3,
+   "e": "Suma de dues etapes:\n• Escalfar el gel: 2.000 × 0,5 × 10 = 10 kcal.\n• Fondre'l: 2.000 × 80 = 160 kcal. Total: 170 kcal. ✔",
+   "p": "23-24",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g171",
+   "tema": 10,
+   "of": null,
+   "q": "Es llancen 10 kg d'aigua a 20 ºC sobre un foc i només se'n vaporitza la meitat; la resta arriba a 100 ºC. Quanta calor s'absorbeix (539 cal/g)?",
+   "o": [
+    "2.695 kcal",
+    "3.495 kcal",
+    "3.095 kcal",
+    "6.190 kcal"
+   ],
+   "a": 1,
+   "e": "Escalfament i vaporització parcial:\n• Escalfar 10 kg de 20 a 100 ºC: 800 kcal.\n• Vaporitzar 5 kg: 2.695 kcal. Total: 3.495 kcal. ✔\n• 6.190 kcal seria amb tota l'aigua vaporitzada.",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g172",
+   "tema": 10,
+   "of": null,
+   "q": "Es barregen 2 kg d'aigua a 80 ºC amb 6 kg d'aigua a 20 ºC. Quina temperatura final té la mescla?",
+   "o": [
+    "35 ºC",
+    "65 ºC",
+    "25 ºC",
+    "50 ºC"
+   ],
+   "a": 0,
+   "e": "Equilibri tèrmic amb el mateix material:\n• (2 × 80 + 6 × 20) / 8 = 280 / 8 = 35 ºC. ✔\n• 50 ºC seria amb masses iguals.",
+   "p": "22-23",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g173",
+   "tema": 10,
+   "of": null,
+   "q": "Quina massa de ferro s'escalfa 10 ºC amb la mateixa calor que 1 kg d'aigua (aigua 4.180 i ferro 460 J/kg·ºC)?",
+   "o": [
+    "Uns 18 kg",
+    "Uns 5 kg",
+    "Uns 9 kg",
+    "1 kg"
+   ],
+   "a": 2,
+   "e": "Calor específica:\n• Aigua: 1 × 4.180 × 10 = 41.800 J.\n• Ferro: 41.800 / (460 × 10) = 9,1 kg. ✔",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g174",
+   "tema": 10,
+   "of": null,
+   "q": "Un sistema cedeix 400 J de calor i l'entorn fa 150 J de treball sobre ell. Quina és la variació d'energia interna?",
+   "o": [
+    "+250 J",
+    "+550 J",
+    "−550 J",
+    "−250 J"
+   ],
+   "a": 3,
+   "e": "Primera llei: ΔU = Q + W.\n• Calor cedida: −400 J. Treball rebut: +150 J.\n• ΔU = −400 + 150 = −250 J. ✔",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g175",
+   "tema": 10,
+   "of": null,
+   "q": "Una cisterna porta 1.000 l de gasolina (0,72 g/cm³) i 500 l d'alcohol (0,79 g/cm³) en compartiments separats. Quina massa transporta?",
+   "o": [
+    "755 kg",
+    "1.115 kg",
+    "1.132 kg",
+    "1.500 kg"
+   ],
+   "a": 1,
+   "e": "Massa = densitat × volum:\n• Gasolina: 720 kg. Alcohol: 395 kg.\n• Total: 1.115 kg. ✔",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g176",
+   "tema": 10,
+   "of": null,
+   "q": "Quina densitat relativa a l'aire té el butà si la seva massa molar és de 58 g/mol i la de l'aire, de 29 g/mol?",
+   "o": [
+    "2",
+    "0,5",
+    "87",
+    "29"
+   ],
+   "a": 0,
+   "e": "Densitat relativa d'un gas:\n• A la mateixa pressió i temperatura, és el quocient de masses molars: 58 / 29 = 2. ✔\n• És més pesant que l'aire i s'acumula a les zones baixes.",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g177",
+   "tema": 10,
+   "of": null,
+   "q": "Quina diferència entre alcans i alquens és CORRECTA?",
+   "o": [
+    "Els alcans tenen un doble enllaç i acaben en -à",
+    "Els alcans són més polars i més densos que els alquens",
+    "Els alquens tenen només enllaços simples i acaben en -è",
+    "Els alquens tenen un doble enllaç i acaben en -è"
+   ],
+   "a": 3,
+   "e": "Hidrocarburs:\n• Alcans: enllaços simples, CnH2n+2, terminació -à.\n• Alquens: un doble enllaç C=C, CnH2n, terminació -è, una mica més polars i densos. ✔",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g178",
+   "tema": 10,
+   "of": null,
+   "q": "En quin estat es troba a temperatura ambient un alcà de 20 carbonis i quina fórmula té?",
+   "o": [
+    "Líquid, C₂₀H₄₀",
+    "Líquid, C₂₀H₄₂",
+    "Sòlid, C₂₀H₄₂",
+    "Sòlid, C₂₀H₄₀"
+   ],
+   "a": 2,
+   "e": "Alcans, CnH2n+2:\n• De C₁ a C₄: gasos. De C₅ a C₁₇: líquids. A partir de C₁₈: sòlids.\n• 20 carbonis: 2 × 20 + 2 = 42 hidrògens. ✔",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g179",
+   "tema": 10,
+   "of": null,
+   "q": "Quina afirmació sobre les propietats dels líquids és INCORRECTA?",
+   "o": [
+    "Un líquid calent sol ser menys viscós que un de fred",
+    "Un tensioactiu redueix la tensió superficial de l'aigua",
+    "Un líquid insoluble de densitat relativa 0,8 sura a l'aigua",
+    "Un oli molt viscós és sempre més dens que l'aigua"
+   ],
+   "a": 3,
+   "e": "Densitat i viscositat:\n• Són propietats independents: l'oli és més viscós que l'aigua, però menys dens (0,92). ✔\n• La viscositat baixa amb la temperatura, i els tensioactius redueixen la tensió superficial.",
+   "p": "26-29",
+   "niv": "D"
+  },
+  {
+   "id": "t10-g180",
+   "tema": 10,
+   "of": null,
+   "q": "Per què un bomber es pot cremar en tirar aigua en un foc confinat, tot i portar l'EPI?",
+   "o": [
+    "Perquè el vapor desplaça l'aire de l'interior de l'ERA",
+    "Perquè l'aigua fa pujar la temperatura de la combustió",
+    "Perquè l'aire amb vapor d'aigua condueix molt millor la calor",
+    "Perquè l'EPI mullat allibera la calor que ha acumulat"
+   ],
+   "a": 2,
+   "e": "Conductivitat tèrmica:\n• L'aire sec aïlla, però l'aire humit passa a ser un bon conductor. ✔\n• L'aigua és unes 20 vegades més conductora que l'aire.",
+   "p": "27",
+   "niv": "D"
   }
  ]
 }

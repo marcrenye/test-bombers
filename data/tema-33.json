@@ -2508,6 +2508,262 @@
    "e": "Obertura de portes i extracció:\n• Primer es confirma la posició segura de la cabina i després s'obren manualment. ✔",
    "p": "20",
    "niv": "N"
+  },
+  {
+   "id": "t33-g124",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre norma i contingut és CORRECTA?",
+   "o": [
+    "RD 2177/2004: equips per a treballs temporals en alçada",
+    "RD 2177/2004: condicions mínimes dels llocs de treball",
+    "Llei 31/1995: escales, bastides i línies de vida",
+    "RD 486/1997: prevenció de riscos laborals, base legal"
+   ],
+   "a": 0,
+   "e": "Marc normatiu de l'alçada:\n• Llei 31/1995: base legal de la prevenció. RD 486/1997: llocs de treball, risc a més de 2 m.\n• RD 1215/1997, modificat pel RD 2177/2004: equips de treball en alçada. ✔",
+   "p": "4-5",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g125",
+   "tema": 33,
+   "of": null,
+   "q": "Cal pujar per una corda fixa amb un nus que mossegui la corda quan hi ha pes. Quin nus serveix?",
+   "o": [
+    "El de vuit simple",
+    "El Prusik",
+    "El de vuit resseguit",
+    "La ballestrinca"
+   ],
+   "a": 1,
+   "e": "Nusos de rescat:\n• Autoblocants: Prusik i Machard. ✔\n• Vuit simple: topall. Vuit resseguit: ancoratge a l'arnès o a un punt fix.\n• Ballestrinca: connexió ràpida i ajustable.",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g126",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre nus i ús és CORRECTA?",
+   "o": [
+    "Machard: topall en un descensor",
+    "Vuit simple: ancoratge a l'arnès",
+    "Vuit simple: topall al final de la corda",
+    "Vuit resseguit: seguretat autoblocant"
+   ],
+   "a": 2,
+   "e": "Nusos de rescat:\n• Vuit simple: evita que la corda s'escapi d'un dispositiu. ✔\n• Vuit resseguit: assegura l'ancoratge. Machard: autoblocant en ascensos i descensos.",
+   "p": "6-12",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g127",
+   "tema": 33,
+   "of": null,
+   "q": "Quina corda és pensada per aturar caigudes i quina, per pujar i baixar de manera controlada?",
+   "o": [
+    "La principal, i la secundària",
+    "La semiestàtica, i la dinàmica",
+    "L'estàtica, i la dinàmica",
+    "La dinàmica, i l'estàtica"
+   ],
+   "a": 3,
+   "e": "Tipus de corda:\n• Dinàmica: absorbeix l'impacte d'una caiguda.\n• Estàtica: poca elasticitat, per a maniobres, descens i ascens. ✔\n• Principal i secundària indiquen la funció: suspensió i seguretat.",
+   "p": "5-6",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g128",
+   "tema": 33,
+   "of": null,
+   "q": "Amb un polispast de 6:1 ideal, quina força cal per pujar 120 kg? (g = 10 m/s²)",
+   "o": [
+    "1.200 N",
+    "20 N",
+    "720 N",
+    "200 N"
+   ],
+   "a": 3,
+   "e": "Avantatge mecànic:\n• Pes: 120 × 10 = 1.200 N.\n• 1.200 / 6 = 200 N, sense comptar el fregament. ✔\n• 20 N surt d'oblidar la gravetat.",
+   "p": "7-10",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g129",
+   "tema": 33,
+   "of": null,
+   "q": "Per pujar una llitera 5 m amb un polispast de 4:1, quants metres de corda cal estirar?",
+   "o": [
+    "20 m",
+    "9 m",
+    "1,25 m",
+    "5 m"
+   ],
+   "a": 0,
+   "e": "Polispast ideal:\n• El que es guanya en força es perd en recorregut: 4 × 5 = 20 m. ✔",
+   "p": "7-10",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g130",
+   "tema": 33,
+   "of": null,
+   "q": "Una bomber treballa en una coberta amb una corda curta que no la deixa arribar a la vora. Quin sistema és?",
+   "o": [
+    "De progressió",
+    "Anticaigudes",
+    "De retenció",
+    "De suspensió"
+   ],
+   "a": 2,
+   "e": "Sistemes contra caigudes:\n• Retenció: impedeix entrar a la zona de caiguda. ✔\n• Suspensió: subjecta l'usuari; cal afegir-hi l'anticaigudes.\n• Anticaigudes: atura la caiguda, no la impedeix.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g131",
+   "tema": 33,
+   "of": null,
+   "q": "Quin sistema necessita sempre un espai sota l'usuari anomenat «alçada lliure»?",
+   "o": [
+    "El de retenció",
+    "L'anticaigudes",
+    "El de suspensió",
+    "Tots tres"
+   ],
+   "a": 1,
+   "e": "Sistema anticaigudes:\n• No impedeix la caiguda: l'atura limitant la força de xoc, i cal distància per frenar. ✔\n• Es connecta a l'anella «A» de l'arnès integral.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g132",
+   "tema": 33,
+   "of": null,
+   "q": "Un bomber penja d'una corda per rescatar una persona en una façana. A quants punts ha d'estar ancorat i quins són?",
+   "o": [
+    "A tres: el de suspensió, el de retenció i l'anticaigudes",
+    "A dos: el de suspensió i l'anticaigudes",
+    "A dos: el de suspensió i el de retenció",
+    "A un: l'anticaigudes"
+   ],
+   "a": 1,
+   "e": "Ancoratge a dos punts, si hi ha risc de caiguda:\n• Punt de progressió o suspensió, i sistema anticaigudes. ✔\n• La suspensió sempre s'ha de complementar amb l'anticaigudes.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g133",
+   "tema": 33,
+   "of": null,
+   "q": "En quin cas es pot fer servir un company com a punt fix per despenjar un bomber?",
+   "o": [
+    "Sense ancoratge fiable, encara que no hi hagi pressa",
+    "En qualsevol ràpel de menys de 5 metres",
+    "Sense ancoratge fiable i amb risc vital imminent",
+    "Amb un ancoratge fiable i risc vital imminent"
+   ],
+   "a": 2,
+   "e": "Ràpel del bomber:\n• Maniobra crítica: cal que no hi hagi cap punt fiable i que perilli la vida d'algú. ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g134",
+   "tema": 33,
+   "of": null,
+   "q": "Quina mesura és correcta per moure's pels trams d'una autoescala?",
+   "o": [
+    "Motor aturat i assegurar-se amb l'MGO",
+    "Motor en marxa i assegurar-se amb l'MGO",
+    "Motor aturat i les eines a la mà",
+    "Motor en marxa i les mans lliures"
+   ],
+   "a": 0,
+   "e": "Seguretat amb l'autoescala:\n• Motor aturat, sistema MGO i mans lliures. ✔\n• Les eines van en bosses penjades. Un bomber es queda al control de la torreta.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g135",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre tipus d'ascensor i característica és CORRECTA?",
+   "o": [
+    "D'adherència: pistó impulsat per oli",
+    "Hidràulic: motor a la part alta de l'edifici",
+    "Sense cambra de màquines: pistó sota la cabina",
+    "Sense cambra de màquines: motor dins del recinte"
+   ],
+   "a": 3,
+   "e": "Tipus d'ascensor:\n• Adherència: motor, politja, cables i contrapès; cambra normalment a dalt.\n• Hidràulic: pistó i oli; armari tècnic normalment a baix.\n• Sense cambra: motor gearless dins del recinte. ✔",
+   "p": "14-17",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g136",
+   "tema": 33,
+   "of": null,
+   "q": "Quin ascensor es rescata baixant la cabina amb la vàlvula de descàrrega manual?",
+   "o": [
+    "El d'adherència amb reductor",
+    "L'hidràulic",
+    "El d'adherència sense reductor",
+    "El sense cambra de màquines"
+   ],
+   "a": 1,
+   "e": "Rescat segons el tipus:\n• Hidràulic: tall de tensió i vàlvula de descàrrega; només pot baixar, perquè pujar demana la bomba. ✔\n• Adherència: desbloqueig del fre. Sense cambra: desbloqueig automàtic.",
+   "p": "15-18",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g137",
+   "tema": 33,
+   "of": null,
+   "q": "Quina associació entre element de l'ascensor i funció és CORRECTA?",
+   "o": [
+    "Contrapès: transmet el moviment per adherència",
+    "Politja: bloqueja la cabina quan no hi ha corrent",
+    "Limitador de velocitat: equilibra el pes de la cabina",
+    "Limitador de velocitat: activa el fre si va massa de pressa"
+   ],
+   "a": 3,
+   "e": "Parts de l'ascensor d'adherència:\n• Contrapès: equilibra i redueix l'esforç. Politja: nexe entre motor i cables.\n• Fre: bloqueja la cabina sense corrent. Limitador: actua sobre el fre. ✔",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g138",
+   "tema": 33,
+   "of": null,
+   "q": "Abans del rescat has obert la porta d'una planta. Quantes accions de seguretat més calen, com a mínim, per garantir el tall elèctric del motor?",
+   "o": [
+    "Una més",
+    "Cap més",
+    "Dues més",
+    "Tres més"
+   ],
+   "a": 0,
+   "e": "Sèries de seguretat de l'ascensor:\n• Obrir una porta de planta, polsador del fossat i polsador de sobre la cabina.\n• Cal activar-ne, com a mínim, 2: n'hi falta una. ✔",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t33-g139",
+   "tema": 33,
+   "of": null,
+   "q": "Quin és l'ordre correcte en un rescat d'ascensor?",
+   "o": [
+    "Obrir les portes, tallar la tensió i bloquejar l'armari",
+    "Bloquejar l'armari, obrir les portes i tallar la tensió",
+    "Tallar la tensió, bloquejar l'armari i obrir les portes",
+    "Tallar la tensió, obrir les portes i localitzar la cabina"
+   ],
+   "a": 2,
+   "e": "Pautes de seguretat en ascensors:\n• Identificar el tipus, tallar la tensió, bloquejar i senyalitzar, localitzar la cabina i obrir. ✔\n• Al final es deixa fora de servei fins a la revisió de l'empresa.",
+   "p": "19-20",
+   "niv": "D"
   }
  ]
 }

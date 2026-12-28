@@ -3523,6 +3523,390 @@
    "e": "Infraccions de la Llei 4/1997:\n• Lleu: portar insígnies i distintius quan no se n'ha autoritzat l'ús. ✔\n• Greu: per exemple, negar-se a fer les prestacions personals ordenades.\n• Molt greu: per exemple, no adoptar els plans d'autoprotecció.",
    "p": "131",
    "niv": "N"
+  },
+  {
+   "id": "t06-g142",
+   "tema": 6,
+   "of": null,
+   "q": "Quin òrgan aprova i quin homologa un pla d'actuació municipal (PAM)?",
+   "o": [
+    "L'aprova el ple municipal i l'homologa la Comissió de Protecció Civil de Catalunya",
+    "L'aprova el ple municipal i l'homologa la Comissió Nacional de Protecció Civil",
+    "L'aprova el Govern i l'homologa la Comissió de Protecció Civil de Catalunya",
+    "L'aprova l'alcalde i l'homologa la Comissió Municipal de Protecció Civil"
+   ],
+   "a": 0,
+   "e": "Tràmit dels plans de protecció civil:\n• Municipals (PBEM, PAM i PEM): aprovació del ple municipal i homologació de la CPCC. ✔\n• Generalitat (PROCICAT i especials): aprovació del Govern i homologació de la CNPC.",
+   "p": "126",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g143",
+   "tema": 6,
+   "of": null,
+   "q": "Quin és el tràmit complet del PROCICAT?",
+   "o": [
+    "Informe de la CPCC, aprovació del Parlament i homologació de la CNPC",
+    "Informe de la CPCC, aprovació del Govern i homologació de la CNPC",
+    "Informe del Govern, aprovació de la CPCC i homologació del Parlament",
+    "Informe de la CNPC, aprovació del Govern i homologació de la CPCC"
+   ],
+   "a": 1,
+   "e": "Tràmit del PROCICAT:\n• Informe previ de la Comissió de Protecció Civil de Catalunya, aprovació del Govern i homologació de la Comissió Nacional. ✔\n• El Parlament només en rep informació anual.",
+   "p": "126",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g144",
+   "tema": 6,
+   "of": null,
+   "q": "Quina associació entre pla especial i risc és CORRECTA?",
+   "o": [
+    "AEROCAT: allaus de neu",
+    "RADCAT: centrals nuclears",
+    "TRANSCAT: accidents ferroviaris de viatgers",
+    "CAMCAT: contaminació del mar"
+   ],
+   "a": 3,
+   "e": "Plans especials de la Generalitat:\n• CAMCAT: contaminació del mar. ✔\n• AEROCAT: emergències aeronàutiques; allaus, ALLAUCAT.\n• RADCAT: riscos radiològics; les centrals nuclears tenen el PENTA.\n• TRANSCAT: transport de matèries perilloses.",
+   "p": "126",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g145",
+   "tema": 6,
+   "of": null,
+   "q": "Un municipi té una planta química afectada pel PLASEQCAT. Quin pla municipal ha de fer per a aquest risc?",
+   "o": [
+    "Un PBEM",
+    "Un PEM",
+    "Un PAM",
+    "Un PAU"
+   ],
+   "a": 2,
+   "e": "Plans municipals segons el risc:\n• PAM: aplica al municipi un pla especial de la Generalitat. ✔\n• PEM: risc concret sense pla especial.\n• PBEM: aplica el PROCICAT, amb caràcter general.\n• PAU: l'autoprotecció del mateix centre.",
+   "p": "126",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g146",
+   "tema": 6,
+   "of": null,
+   "q": "Quins municipis estan obligats a tenir un pla bàsic d'emergència (PBEM)?",
+   "o": [
+    "Els de més de 20.000 habitants i els que tenen centres amb autoprotecció",
+    "Els de més de 50.000 habitants i els que tenen centres amb autoprotecció",
+    "Els de més de 50.000 habitants, els turístics i els de risc especial",
+    "Els de més de 20.000 habitants, els turístics i els de risc especial"
+   ],
+   "a": 3,
+   "e": "Llindars de la Llei 4/1997:\n• PBEM: més de 20.000 habitants, turístics o de risc especial. ✔\n• Comissió municipal de protecció civil: més de 50.000 habitants, centres amb autoprotecció o caràcter especial.",
+   "p": "124",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g147",
+   "tema": 6,
+   "of": null,
+   "q": "A partir de quants habitants és obligatòria la comissió municipal de protecció civil?",
+   "o": [
+    "Més de 100.000",
+    "Més de 50.000",
+    "Més de 10.000",
+    "Més de 20.000"
+   ],
+   "a": 1,
+   "e": "Comissió municipal de protecció civil:\n• Obligatòria amb més de 50.000 habitants, amb centres obligats a l'autoprotecció o en municipis de caràcter especial. ✔\n• 20.000 habitants és el llindar del PBEM i dels SPEIS.",
+   "p": "130",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g148",
+   "tema": 6,
+   "of": null,
+   "q": "Quina d'aquestes funcions pot delegar l'alcalde?",
+   "o": [
+    "L'elaboració del catàleg de recursos i serveis",
+    "La potestat sancionadora en protecció civil",
+    "L'activació dels plans de protecció civil municipals",
+    "L'elaboració del pla bàsic d'emergència municipal"
+   ],
+   "a": 2,
+   "e": "Funcions de l'alcalde (Llei 4/1997):\n• Delegables: activar i desactivar plans, direcció del CECOPAL, requerir col·laboració, inspecció. ✔\n• Indelegables: elaborar plans i catàleg, direcció superior dels serveis i potestat sancionadora.",
+   "p": "130",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g149",
+   "tema": 6,
+   "of": null,
+   "q": "Fins a quina quantitat pot sancionar un alcalde d'un municipi de 15.000 habitants?",
+   "o": [
+    "12.020 €",
+    "60.101 €",
+    "6.010 €",
+    "150.253 €"
+   ],
+   "a": 0,
+   "e": "Potestat sancionadora (Llei 4/1997):\n• Alcalde, menys de 20.000 habitants: fins a 12.020 €. ✔\n• Alcalde, més de 20.000: fins a 60.101 €.\n• Conseller: fins a 150.253 €. Govern: fins a 601.012 €.",
+   "p": "131",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g150",
+   "tema": 6,
+   "of": null,
+   "q": "Quina sanció màxima correspon a cada tipus d'infracció de la Llei 4/1997?",
+   "o": [
+    "Lleu, 6.010 €; greu, 60.101 €; molt greu, 150.253 €",
+    "Lleu, 12.020 €; greu, 150.253 €; molt greu, 601.012 €",
+    "Lleu, 12.020 €; greu, 60.101 €; molt greu, 601.012 €",
+    "Lleu, 6.010 €; greu, 150.253 €; molt greu, 601.012 €"
+   ],
+   "a": 3,
+   "e": "Sancions de protecció civil:\n• Lleus: fins a 6.010 €. Greus: fins a 150.253 €. Molt greus: fins a 601.012 €. ✔\n• 12.020 i 60.101 € són els límits dels alcaldes.",
+   "p": "131",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g151",
+   "tema": 6,
+   "of": null,
+   "q": "Quina infracció de protecció civil és MOLT GREU?",
+   "o": [
+    "No seguir les instruccions en un simulacre",
+    "Negar-se a fer una prestació personal",
+    "La negativa d'una ràdio a emetre els avisos",
+    "Denegar informació per a la planificació"
+   ],
+   "a": 2,
+   "e": "Infraccions de la Llei 4/1997:\n• Molt greu: negativa dels mitjans de comunicació a difondre avisos. ✔\n• Greus: negar-se a prestacions personals i denegar informació per a la planificació.\n• Lleu: no seguir les instruccions en els simulacres.",
+   "p": "131",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g152",
+   "tema": 6,
+   "of": null,
+   "q": "Què passa si es cometen dues faltes lleus de protecció civil en dos anys?",
+   "o": [
+    "Equivalen a una falta molt greu",
+    "Equivalen a una falta greu",
+    "Se sumen les dues sancions lleus",
+    "Es clausura el centre afectat"
+   ],
+   "a": 1,
+   "e": "Reincidència (Llei 4/1997):\n• Dues lleus en 2 anys: greu. ✔\n• Dues greus en 2 anys: molt greu.",
+   "p": "131",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g153",
+   "tema": 6,
+   "of": null,
+   "q": "Un bomber fora de servei no acudeix a prestar auxili tot i rebre'n l'ordre. Quina falta comet?",
+   "o": [
+    "Greu",
+    "Lleu",
+    "Molt greu",
+    "Cap falta"
+   ],
+   "a": 0,
+   "e": "No acudir a un sinistre (Llei 5/1994):\n• Estant de servei: falta molt greu.\n• Estant lliure de servei: falta greu. ✔",
+   "p": "120",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g154",
+   "tema": 6,
+   "of": null,
+   "q": "Quina d'aquestes conductes és falta GREU segons la Llei 5/1994?",
+   "o": [
+    "Sostreure material del parc de bombers",
+    "Fer servir l'uniforme en situacions alienes al servei",
+    "Sol·licitar una gratificació a la ciutadania",
+    "Presentar-se a la guàrdia sense l'uniforme"
+   ],
+   "a": 1,
+   "e": "Faltes de la Llei 5/1994:\n• Greu: ús de l'uniforme o el material en situacions alienes. ✔\n• Molt greus: sostreure material i demanar gratificacions.\n• Lleu: no presentar-se amb l'uniforme.",
+   "p": "120",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g155",
+   "tema": 6,
+   "of": null,
+   "q": "Quina diferència hi ha entre la sanció d'una falta greu i la d'una molt greu en el Cos de Bombers?",
+   "o": [
+    "Totes dues les imposa el conseller, amb expedients diferents",
+    "La greu l'imposa el cap de regió i la molt greu, el director general",
+    "La greu l'imposa el conseller i la molt greu, el Govern",
+    "La greu l'imposa el director general i la molt greu, el conseller"
+   ],
+   "a": 3,
+   "e": "Règim disciplinari (Llei 5/1994):\n• Incoació: sempre el director general.\n• Sanció: lleus i greus, el director general; molt greus, el conseller. ✔",
+   "p": "120",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g156",
+   "tema": 6,
+   "of": null,
+   "q": "Com es forma el tribunal mèdic de la segona activitat?",
+   "o": [
+    "Un metge d'Interior, un de l'interessat i un per sorteig del CatSalut",
+    "Dos metges d'Interior i un de designat per l'interessat",
+    "Tres metges escollits per sorteig entre els del CatSalut",
+    "Un metge d'Interior, un del sindicat i un de la mútua"
+   ],
+   "a": 0,
+   "e": "Segona activitat:\n• 3 metges: Departament d'Interior, interessat i un per sorteig entre els facultatius del Servei Català de la Salut. ✔",
+   "p": "120",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g157",
+   "tema": 6,
+   "of": null,
+   "q": "Quina antiguitat i titulació es demana per a la promoció interna a sergent?",
+   "o": [
+    "3 anys i batxillerat o grau mitjà",
+    "2 anys i grau universitari",
+    "2 anys i batxillerat o grau mitjà",
+    "3 anys i grau universitari"
+   ],
+   "a": 2,
+   "e": "Quadre de promoció interna:\n• Caporal, sergent i oficial: escala tècnica, C1, 2 anys. ✔\n• Sotsinspector i inspector: grau universitari i 3 anys.",
+   "p": "118",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g158",
+   "tema": 6,
+   "of": null,
+   "q": "Quina associació entre categoria, escala i grup és CORRECTA?",
+   "o": [
+    "Inspector: escala executiva, grup A1",
+    "Oficial: escala executiva, grup C1",
+    "Sergent: escala tècnica, grup A2",
+    "Sotsinspector: escala executiva, grup A2"
+   ],
+   "a": 3,
+   "e": "Quadre de categories:\n• Escala superior: inspector (A1).\n• Escala executiva: sotsinspector (A2). ✔\n• Escala tècnica: oficial, sergent, caporal i bomber de primera (C1).",
+   "p": "118",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g159",
+   "tema": 6,
+   "of": null,
+   "q": "Quina categoria de l'escala de suport és del grup C2?",
+   "o": [
+    "El tècnic especialista d'operacions de vol (TEOV)",
+    "El tècnic de gestió logística (TELOG)",
+    "L'auxiliar de l'equip de prevenció activa forestal (EPAF)",
+    "El tècnic gestor de sala de coordinació (TECOR)"
+   ],
+   "a": 2,
+   "e": "Escala de suport:\n• TECOR, TEOV i TELOG: grup C1, batxillerat o grau mitjà.\n• EPAF: grup C2, amb l'ESO. ✔",
+   "p": "118",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g160",
+   "tema": 6,
+   "of": null,
+   "q": "Quina funció correspon a l'escala executiva i NO a la superior?",
+   "o": [
+    "Coordinar i comandar unitats tècniques i operatives",
+    "Fer tasques operatives de prevenció i extinció d'incendis",
+    "Dirigir, coordinar i orientar unitats tècniques i operatives",
+    "Inspeccionar i comandar unitats operatives i logístiques"
+   ],
+   "a": 0,
+   "e": "Funcions de cada escala:\n• Superior: direcció, coordinació i orientació.\n• Executiva: coordinació i comandament. ✔\n• Tècnica: tasques operatives, inspecció i comandament d'unitats operatives i logístiques.",
+   "p": "118",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g161",
+   "tema": 6,
+   "of": null,
+   "q": "Què diu la Llei 5/1994 dels SPEIS en un municipi de 25.000 habitants?",
+   "o": [
+    "Pot triar si en té, perquè no arriba als 50.000 habitants",
+    "N'ha de tenir, però pot acordar que els presti la Generalitat",
+    "N'ha de tenir, sense possibilitat que els presti la Generalitat",
+    "No n'ha de tenir, perquè els presta sempre la Generalitat"
+   ],
+   "a": 1,
+   "e": "Serveis municipals (art. 46-47):\n• Més de 20.000 habitants: obligatori, amb possibilitat d'acord i aportació econòmica. ✔\n• 20.000 o menys: voluntari.",
+   "p": "120",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g162",
+   "tema": 6,
+   "of": null,
+   "q": "Qui fa cada cosa en relació amb els bombers d'empresa?",
+   "o": [
+    "L'ISPC determina la formació i Interior expedeix l'acreditació",
+    "Interior determina la formació i l'empresa expedeix l'acreditació",
+    "L'ISPC determina la formació i el Cos de Bombers, l'acreditació",
+    "Interior determina la formació i l'ISPC expedeix l'acreditació"
+   ],
+   "a": 3,
+   "e": "Bombers d'empresa (art. 53-54):\n• Departament d'Interior: condicions de formació.\n• ISPC: acreditació. ✔\n• Cos de Bombers: coordina i dirigeix si hi intervé.",
+   "p": "121",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g163",
+   "tema": 6,
+   "of": null,
+   "q": "Quina condició tenen els bombers voluntaris de la Generalitat?",
+   "o": [
+    "No són funcionaris ni personal laboral",
+    "Són personal eventual del Departament d'Interior",
+    "Són funcionaris interins de l'escala tècnica",
+    "Són personal laboral a temps parcial"
+   ],
+   "a": 0,
+   "e": "Bombers voluntaris (art. 51-52):\n• Servei altruista, sense relació funcionarial ni laboral, amb dret a assegurança i defensa jurídica. ✔",
+   "p": "120",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g164",
+   "tema": 6,
+   "of": null,
+   "q": "Cada quant s'ha d'informar el Parlament del Mapa de protecció civil de Catalunya?",
+   "o": [
+    "Cada dos anys",
+    "Cada any",
+    "Només quan es revisa",
+    "Cada quatre anys"
+   ],
+   "a": 1,
+   "e": "Mapa de protecció civil:\n• Revisió periòdica pel Departament d'Interior i informació anual al Parlament. ✔",
+   "p": "124",
+   "niv": "D"
+  },
+  {
+   "id": "t06-g165",
+   "tema": 6,
+   "of": null,
+   "q": "Quins són, com a mínim, els grups d'actuació d'un pla de protecció civil?",
+   "o": [
+    "Intervenció, ordre, sanitari i informació",
+    "Extinció, rescat, sanitari i logístic",
+    "Intervenció, ordre, sanitari i logístic",
+    "Intervenció, comandament, control i logístic"
+   ],
+   "a": 2,
+   "e": "Contingut mínim dels plans:\n• Serveis operatius: grups d'intervenció, d'ordre, sanitari i logístic. ✔\n• El gabinet d'informació forma part del comitè d'emergència.",
+   "p": "126",
+   "niv": "D"
   }
  ]
 }

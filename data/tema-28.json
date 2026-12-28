@@ -3899,6 +3899,470 @@
    "e": "Comunicació i control emocional:\n• En situacions d'alt impacte es pot demanar suport psicològic. ✔",
    "p": "31",
    "niv": "N"
+  },
+  {
+   "id": "t28-g168",
+   "tema": 28,
+   "of": null,
+   "q": "Una víctima obre els ulls quan li parles, està desorientada i localitza el dolor. Quina puntuació de Glasgow té?",
+   "o": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "a": 2,
+   "e": "Escala de Glasgow:\n• Ocular, a la veu: 3. Verbal, confusa: 4. Motora, localitza: 5.\n• 3 + 4 + 5 = 12, traumatisme moderat. ✔",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g169",
+   "tema": 28,
+   "of": null,
+   "q": "Una víctima no obre els ulls, fa sons incomprensibles i es retira davant del dolor. Quina puntuació i quina gravetat té?",
+   "o": [
+    "6, greu",
+    "8, moderada",
+    "7, moderada",
+    "7, greu"
+   ],
+   "a": 3,
+   "e": "Escala de Glasgow:\n• Ocular: 1. Verbal, sons incomprensibles: 2. Motora, es retira: 4.\n• 1 + 2 + 4 = 7, i 8 punts o menys és greu. ✔",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g170",
+   "tema": 28,
+   "of": null,
+   "q": "Quina és la puntuació més baixa possible a l'escala de Glasgow?",
+   "o": [
+    "1",
+    "3",
+    "0",
+    "5"
+   ],
+   "a": 1,
+   "e": "Escala de Glasgow:\n• Cada resposta val, com a mínim, 1 punt: 1 + 1 + 1 = 3. ✔\n• Màxim: 4 + 5 + 6 = 15.",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g171",
+   "tema": 28,
+   "of": null,
+   "q": "Una persona no contesta quan li parles, però retira la mà si la pessigues. Quin nivell té a l'escala AVDN?",
+   "o": [
+    "D",
+    "N",
+    "V",
+    "A"
+   ],
+   "a": 0,
+   "e": "Escala AVDN:\n• A: alerta. V: respon a la veu.\n• D: només respon al dolor. N: no respon a res. ✔",
+   "p": "16-17",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g172",
+   "tema": 28,
+   "of": null,
+   "q": "Un adult té 24 respiracions, 110 batecs i un 92 % de saturació. Quines alteracions té?",
+   "o": [
+    "Respiració normal, taquicàrdia i hipòxia lleu",
+    "Taquipnea, freqüència cardíaca normal i hipòxia lleu",
+    "Taquipnea, taquicàrdia i hipòxia greu",
+    "Taquipnea, taquicàrdia i hipòxia lleu"
+   ],
+   "a": 3,
+   "e": "Constants de l'adult:\n• Respiració: 12-20 rpm. Pols: 60-100 bpm.\n• Saturació: 95-100 % normal, 90-94 % hipòxia lleu, menys de 90 % greu. ✔",
+   "p": "13-17",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g173",
+   "tema": 28,
+   "of": null,
+   "q": "Quina constant d'un adult és normal?",
+   "o": [
+    "Freqüència respiratòria de 22 rpm",
+    "Freqüència cardíaca de 55 bpm",
+    "Ompliment capil·lar d'1,5 segons",
+    "Saturació d'oxigen del 93 %"
+   ],
+   "a": 2,
+   "e": "Valors normals:\n• Ompliment capil·lar: menys de 2 segons. ✔\n• Pols: 60-100. Respiració: 12-20. Saturació: 95-100 %.",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g174",
+   "tema": 28,
+   "of": null,
+   "q": "Quina temperatura corporal es considera hipotèrmia i quina, hipertèrmia?",
+   "o": [
+    "34 ºC o menys, i 40 ºC o més",
+    "35 ºC o menys, i 38 ºC o més",
+    "35 ºC o menys, i 37 ºC o més",
+    "36 ºC o menys, i 37 ºC o més"
+   ],
+   "a": 1,
+   "e": "Temperatura corporal:\n• Normal: entre 36 i 37,5 ºC.\n• Hipotèrmia: ≤ 35 ºC. Hipertèrmia: ≥ 38 ºC. ✔",
+   "p": "17",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g175",
+   "tema": 28,
+   "of": null,
+   "q": "Una víctima inconscient té les pupil·les molt petites. Què ho pot explicar?",
+   "o": [
+    "Una intoxicació per opioides",
+    "Una hipòxia greu",
+    "Una intoxicació per estimulants",
+    "Una aturada cardiorespiratòria"
+   ],
+   "a": 0,
+   "e": "Alteracions de les pupil·les:\n• Miosi (petites): opioides, antipsicòtics o hemorràgia intracranial. ✔\n• Midriasi (grans): hipòxia, estimulants, traumatisme greu o aturada.\n• Anisocòria: mida desigual.",
+   "p": "17",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g176",
+   "tema": 28,
+   "of": null,
+   "q": "Quin soroll respiratori sona en inspirar?",
+   "o": [
+    "L'estridor",
+    "Els batecs",
+    "Les sibilàncies",
+    "Els crepitants"
+   ],
+   "a": 0,
+   "e": "Sorolls respiratoris:\n• Estridor: xiulet en la inspiració. ✔\n• Sibilàncies: xiulet en l'expiració. Crepitants: petits cruixits.",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g177",
+   "tema": 28,
+   "of": null,
+   "q": "Un home rescatat d'un garatge amb fum té la pell vermella cirera i el pulsioxímetre marca 99 %. Què s'ha de fer?",
+   "o": [
+    "Tractar-lo com una reacció al·lèrgica",
+    "Descartar la intoxicació, perquè satura bé",
+    "Repetir la lectura en un altre dit i esperar",
+    "Desconfiar de la lectura i sospitar monòxid"
+   ],
+   "a": 3,
+   "e": "Intoxicació per monòxid de carboni:\n• La pell vermella cirera n'és un signe.\n• El pulsioxímetre no és fiable: cal un pulsicooxímetre. ✔",
+   "p": "14-26",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g178",
+   "tema": 28,
+   "of": null,
+   "q": "Un motorista sagna molt per la cuixa i fa ronc en respirar. Què s'atén primer?",
+   "o": [
+    "La columna cervical",
+    "El nivell de consciència",
+    "L'hemorràgia massiva",
+    "La via aèria"
+   ],
+   "a": 2,
+   "e": "Seqüència XABCDE:\n• X: hemorràgia massiva, el primer de tot. ✔\n• A: via aèria. B: respiració. C: circulació. D: disfunció. E: exposició.",
+   "p": "12-13",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g179",
+   "tema": 28,
+   "of": null,
+   "q": "On s'ha de col·locar el torniquet, segons la Guia corregida, si la ferida és a tocar del genoll?",
+   "o": [
+    "Damunt del genoll mateix",
+    "Per sobre del genoll",
+    "Per sota de la ferida",
+    "A l'engonal, sempre"
+   ],
+   "a": 1,
+   "e": "Torniquet, amb la correcció de la Guia:\n• De 5 a 7 cm per sobre de la lesió, mai sobre una articulació.\n• Si hi coincideix, es posa per sobre de l'articulació. ✔\n• Cal registrar l'hora.",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g180",
+   "tema": 28,
+   "of": null,
+   "q": "La gasa d'una ferida que sagna s'ha amarat. Què cal fer?",
+   "o": [
+    "Deixar de pressionar i aixecar la cama",
+    "Treure-la i posar-ne una de neta",
+    "Afegir-n'hi una altra a sobre i continuar pressionant",
+    "Treure-la i rentar la ferida amb aigua"
+   ],
+   "a": 2,
+   "e": "Pressió directa:\n• L'element en contacte amb la ferida no es retira; se n'hi afegeixen més. ✔\n• Elevar l'extremitat ja no és una tècnica prioritària.",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g181",
+   "tema": 28,
+   "of": null,
+   "q": "Quina maniobra obre la via aèria d'un ciclista inconscient que ha caigut?",
+   "o": [
+    "La maniobra front-mentó",
+    "La posició lateral de seguretat",
+    "La posició neutra del lactant",
+    "La tracció mandibular"
+   ],
+   "a": 3,
+   "e": "Obertura de la via aèria:\n• Víctima no traumàtica: front-mentó.\n• Víctima traumàtica: tracció mandibular. ✔\n• Si no n'hi ha prou, la via aèria té prioritat sobre la columna.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g182",
+   "tema": 28,
+   "of": null,
+   "q": "Una criatura de 8 mesos s'ennuega i no pot tossir. Què cal fer?",
+   "o": [
+    "5 cops a l'esquena i 5 compressions abdominals",
+    "5 cops a l'esquena i 5 compressions toràciques",
+    "5 compressions abdominals i 2 ventilacions",
+    "30 compressions toràciques i 2 ventilacions"
+   ],
+   "a": 1,
+   "e": "Obstrucció de la via aèria en un lactant:\n• Cops interescapulars i compressions toràciques, mai abdominals. ✔\n• 30:2 és per a la RCP, si perd la consciència.",
+   "p": "22-23",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g183",
+   "tema": 28,
+   "of": null,
+   "q": "En quina víctima ennuegada i conscient es fan compressions toràciques en comptes de la maniobra de Heimlich?",
+   "o": [
+    "En una dona embarassada",
+    "En un nen de 6 anys",
+    "En un adolescent que pot tossir",
+    "En un home gran amb pes normal"
+   ],
+   "a": 0,
+   "e": "Obstrucció de la via aèria:\n• Embarassades, obesitat i lactants: compressions toràciques. ✔\n• Nens: el mateix protocol que els adults. Si pot tossir: animar-lo a fer-ho.",
+   "p": "22-23",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g184",
+   "tema": 28,
+   "of": null,
+   "q": "Un nen de 5 anys no respira i ets sol. Quina seqüència és correcta?",
+   "o": [
+    "5 ventilacions, 1 minut de RCP i demanar ajuda",
+    "30 compressions, 2 ventilacions i demanar ajuda",
+    "Demanar ajuda, 5 ventilacions i RCP",
+    "5 ventilacions, 5 minuts de RCP i demanar ajuda"
+   ],
+   "a": 0,
+   "e": "RCP en pediatria:\n• 5 ventilacions inicials, perquè l'origen sol ser respiratori.\n• Si s'està sol, 1 minut de RCP abans d'anar a demanar ajuda. ✔",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g185",
+   "tema": 28,
+   "of": null,
+   "q": "Amb quina tècnica es fan preferentment les compressions en un lactant, segons la Guia corregida?",
+   "o": [
+    "Amb les dues mans entrellaçades",
+    "Amb dos dits, pressionant al centre del tòrax",
+    "Amb els dos polzes, envoltant el tòrax",
+    "Amb el taló d'una mà"
+   ],
+   "a": 2,
+   "e": "Compressions pediàtriques, a la meitat inferior de l'estèrnum:\n• Lactants: encerclament amb dos polzes. ✔\n• Majors d'1 any: una o dues mans, segons la mida.",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g186",
+   "tema": 28,
+   "of": null,
+   "q": "En quins casos la RCP d'un adult comença amb 5 ventilacions?",
+   "o": [
+    "En víctimes d'allaus i d'infart",
+    "En tots els adults",
+    "En ofegats i en electrocutats",
+    "En ofegats i en víctimes d'allaus"
+   ],
+   "a": 3,
+   "e": "RCP segons la causa:\n• Ofegats i allaus: la causa sol ser la falta d'oxigen. ✔\n• La resta d'adults: es comença per les compressions, 30:2.",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g187",
+   "tema": 28,
+   "of": null,
+   "q": "El DEA diu «descàrrega no recomanada». Què cal fer?",
+   "o": [
+    "Posar la víctima de costat",
+    "Reprendre la RCP de seguida",
+    "Repetir l'anàlisi immediatament",
+    "Comprovar el pols durant 1 minut"
+   ],
+   "a": 1,
+   "e": "Ús del DEA:\n• Hi hagi descàrrega o no, es reprèn la RCP amb compressions, uns 2 minuts, fins a l'anàlisi següent. ✔",
+   "p": "24-25",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g188",
+   "tema": 28,
+   "of": null,
+   "q": "Quan s'aturen les compressions durant l'ús del DEA?",
+   "o": [
+    "Quan el DEA analitza o dona la descàrrega",
+    "Quan s'engega l'aparell",
+    "Quan ha passat 1 minut de RCP",
+    "Quan es col·loquen els pegats"
+   ],
+   "a": 0,
+   "e": "Compressions i DEA:\n• No s'aturen mentre es posen els pegats.\n• Només s'interrompen quan ho indica el DEA, i ningú no toca la víctima. ✔",
+   "p": "24-25",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g189",
+   "tema": 28,
+   "of": null,
+   "q": "En quina víctima inconscient que respira NO s'ha de fer la posició lateral de seguretat, en principi?",
+   "o": [
+    "En algú que acaba de tenir una convulsió",
+    "En un motorista accidentat",
+    "En una persona amb un coma etílic",
+    "En una embarassada"
+   ],
+   "a": 1,
+   "e": "Posició lateral de seguretat:\n• Inconscient, respira i sense sospita de traumatisme. ✔\n• En embarassades, millor sobre el costat esquerre.",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g190",
+   "tema": 28,
+   "of": null,
+   "q": "Quina actuació correspon a cada cremada?",
+   "o": [
+    "Primer grau: aplicar gel fins que no faci mal",
+    "Segon grau: rebentar les butllofes i netejar",
+    "Segon grau: no rebentar les butllofes i cobrir",
+    "Tercer grau: refredar amb crema i embenar"
+   ],
+   "a": 2,
+   "e": "Cremades:\n• Primer grau: aigua freda uns minuts, sense gel.\n• Segon grau: no rebentar les butllofes i apòsit no adherent. ✔\n• Tercer grau: cap substància, gasa estèril i evitar el fred.",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g191",
+   "tema": 28,
+   "of": null,
+   "q": "Quina mesura és correcta amb una víctima en hipotèrmia greu?",
+   "o": [
+    "Escalfar-la de cop amb una font directa",
+    "Donar-li una beguda calenta si està adormida",
+    "Fer-li friccions a braços i cames",
+    "Moure-la amb suavitat i en horitzontal"
+   ],
+   "a": 3,
+   "e": "Hipotèrmia:\n• Els moviments bruscos poden desencadenar arítmies. ✔\n• Escalfament progressiu, i cap beguda si la consciència està alterada.",
+   "p": "27-28",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g192",
+   "tema": 28,
+   "of": null,
+   "q": "Quants rescatadors calen com a mínim per a cada maniobra?",
+   "o": [
+    "Pont, tres; pont millorat, cinc",
+    "Pont, quatre; pont millorat, tres",
+    "Pont, tres; pont millorat, quatre",
+    "Pont, dos; pont millorat, tres"
+   ],
+   "a": 2,
+   "e": "Mobilització de la víctima:\n• Pont: tres rescatadors.\n• Pont millorat: quatre, amb més control de la columna. ✔",
+   "p": "28-29",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g193",
+   "tema": 28,
+   "of": null,
+   "q": "Quin material permet recollir una víctima del terra sense girar-la?",
+   "o": [
+    "La dama d'Elx",
+    "La llitera de cullera",
+    "El matalàs de buit",
+    "La fusta espinal"
+   ],
+   "a": 1,
+   "e": "Material de mobilització:\n• Llitera de cullera: s'obre en dues meitats i es tanca per sota. ✔\n• Fusta espinal: s'hi posa amb la maniobra del pont o el volteig.",
+   "p": "28-29",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g194",
+   "tema": 28,
+   "of": null,
+   "q": "Una ferida és prop del canell i una altra, prop del colze. Com es descriuen entre elles?",
+   "o": [
+    "La del canell és més distal",
+    "La del canell és més proximal",
+    "La del canell és més cranial",
+    "La del canell és més superficial"
+   ],
+   "a": 0,
+   "e": "Termes topogràfics en extremitats:\n• Proximal: més a prop del tronc. Distal: més lluny. ✔\n• Cranial: cap al cap. Superficial: a prop de la pell.",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g195",
+   "tema": 28,
+   "of": null,
+   "q": "Un pacient conscient i sense traumatisme respira malament. Quina posició l'ajuda?",
+   "o": [
+    "Decúbit pron",
+    "Decúbit supí",
+    "Trendelenburg",
+    "Fowler"
+   ],
+   "a": 3,
+   "e": "Posicions:\n• Fowler: tronc elevat entre 30 i 90 graus, facilita la respiració. ✔\n• Trendelenburg: cap més avall que els peus, per a la hipotensió.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t28-g196",
+   "tema": 28,
+   "of": null,
+   "q": "Quina combinació de signes fa pensar en una fractura de la base del crani?",
+   "o": [
+    "«Ulls de mapatxe» i líquid transparent pel nas",
+    "Abdomen rígid i dolor en pressionar",
+    "Pell vermella cirera i mal de cap",
+    "Pell freda i suada i pols ràpid"
+   ],
+   "a": 0,
+   "e": "Signes que orienten:\n• Base del crani: hematomes periorbitaris i sortida de sang o líquid per nas o orelles. ✔\n• Pell cirera: monòxid. Pell suada i pols ràpid: xoc. Abdomen rígid: hemorràgia interna.",
+   "p": "16-20",
+   "niv": "D"
   }
  ]
 }

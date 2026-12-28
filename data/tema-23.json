@@ -4071,6 +4071,454 @@
    "e": "Ocupació i aforament:\n• Ocupació: càlcul amb densitats per determinar el nombre i l'amplada de les sortides. ✔\n• Aforament: nombre màxim de persones autoritzades.",
    "p": "40",
    "niv": "N"
+  },
+  {
+   "id": "t23-g163",
+   "tema": 23,
+   "of": null,
+   "q": "Què vol dir la classificació B-s1,d2 d'un material?",
+   "o": [
+    "Combustible, molt fum i sense degoteig inflamat",
+    "No combustible, poc fum i degoteig inflamat no classificat",
+    "Combustible, poc fum i degoteig inflamat no classificat",
+    "Combustible, poc fum i sense degoteig inflamat"
+   ],
+   "a": 2,
+   "e": "Lectura de la reacció al foc:\n• B: combustible amb contribució molt limitada.\n• s1: poc fum. d2: caiguda de gotes no classificada (ni d0 ni d1). ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g164",
+   "tema": 23,
+   "of": null,
+   "q": "Quin material té millor reacció al foc?",
+   "o": [
+    "C-s1,d0",
+    "E",
+    "D-s1,d0",
+    "B-s2,d0"
+   ],
+   "a": 3,
+   "e": "Ordre de les classes, de millor a pitjor:\n• A1, A2, B, C, D, E i F. ✔\n• La lletra indica la contribució al foc; s i d descriuen el fum i el degoteig.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g165",
+   "tema": 23,
+   "of": null,
+   "q": "Quines classes de reacció al foc equivalen a «no combustible»?",
+   "o": [
+    "A1 i A2",
+    "A1 i F",
+    "Només A1",
+    "A1, A2 i B"
+   ],
+   "a": 0,
+   "e": "Euroclasses:\n• A1 i A2: equivalents a no combustible. ✔\n• B, C, D i E: combustibles. F: no determinat.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g166",
+   "tema": 23,
+   "of": null,
+   "q": "Quina resistència al foc s'exigeix a una porta d'ascensor que comunica dos sectors?",
+   "o": [
+    "EI2-t-C5",
+    "E-t",
+    "REI-t",
+    "EI-t"
+   ],
+   "a": 1,
+   "e": "Resistència segons l'element:\n• Porta d'ascensor o muntacàrregues: només integritat (E). ✔\n• Porta de pas: EI2-t-C5. Paret no portant: EI. Forjat i paret portant: REI.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g167",
+   "tema": 23,
+   "of": null,
+   "q": "Una paret no portant separa dos sectors i està classificada REI 90. Compleix una exigència d'EI 60?",
+   "o": [
+    "Sí, perquè dona integritat i aïllament més de 60 minuts",
+    "No, perquè la R és incompatible amb una paret no portant",
+    "No, perquè els números han de ser iguals",
+    "Sí, però només si la porta també és REI 90"
+   ],
+   "a": 0,
+   "e": "Resistència al foc:\n• Paret no portant entre sectors: cal EI-t.\n• REI 90 inclou EI durant 90 minuts, més dels 60 exigits. ✔",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g168",
+   "tema": 23,
+   "of": null,
+   "q": "En un element EI 30, què passa als 30 minuts d'assaig?",
+   "o": [
+    "Que l'element perd la capacitat portant",
+    "Que l'element comença a cremar",
+    "Que la cara exposada arriba a la temperatura màxima",
+    "Que ja no es garanteix la integritat ni l'aïllament"
+   ],
+   "a": 3,
+   "e": "Lectura d'EI 30:\n• E: no passen flames ni gasos. I: la cara no exposada no s'escalfa massa.\n• Tots dos es garanteixen, com a mínim, 30 minuts. ✔\n• La capacitat portant seria la R, que aquí no s'indica.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g169",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació entre símbol i significat és CORRECTA?",
+   "o": [
+    "C5: resistència de 5 minuts",
+    "E: estabilitat estructural",
+    "C5: tancament automàtic de la porta",
+    "I: impermeabilitat a l'aigua d'extinció"
+   ],
+   "a": 2,
+   "e": "Símbols de resistència al foc:\n• R: capacitat portant. E: integritat. I: aïllament tèrmic.\n• C5: mecanisme de tancament automàtic. ✔",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g170",
+   "tema": 23,
+   "of": null,
+   "q": "Un hospital té una alçada d'evacuació de 18 m i un bloc de pisos, de 22 m. Quin ha de tenir columna seca?",
+   "o": [
+    "El bloc de pisos",
+    "L'hospital",
+    "Tots dos",
+    "Cap dels dos"
+   ],
+   "a": 1,
+   "e": "Quan cal columna seca:\n• Hospitalari: més de 15 m. ✔\n• Habitatge, administratiu, docent, comercial i pública concurrència: més de 24 m.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g171",
+   "tema": 23,
+   "of": null,
+   "q": "Quin d'aquests aparcaments ha de tenir columna seca?",
+   "o": [
+    "El que té 4 plantes sobre rasant",
+    "El que té 4 plantes sota rasant",
+    "El que té 2 plantes sota rasant i 2 sobre rasant",
+    "El que té 3 plantes sota rasant"
+   ],
+   "a": 1,
+   "e": "Columna seca en aparcaments:\n• Més de 3 plantes sota rasant (a partir de 4). ✔\n• Més de 4 plantes sobre rasant (a partir de 5).",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g172",
+   "tema": 23,
+   "of": null,
+   "q": "En un edifici d'11 plantes amb columna seca, a quines plantes hi ha boques de sortida?",
+   "o": [
+    "2, 4, 6, 8, 9, 10 i 11",
+    "1, 3, 5, 7, 9 i 11",
+    "2, 4, 6, 8 i 10",
+    "Totes, de la 1 a l'11"
+   ],
+   "a": 0,
+   "e": "Boques de la columna seca:\n• Plantes parelles fins a la vuitena i totes a partir d'aquesta. ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g173",
+   "tema": 23,
+   "of": null,
+   "q": "Quina pressió de prova correspon a cada columna seca?",
+   "o": [
+    "Totes dues, 1.470 kPa",
+    "De 25 m, 980 kPa; de 40 m, 1.470 kPa",
+    "De 25 m, 2.450 kPa; de 40 m, 1.470 kPa",
+    "De 25 m, 1.470 kPa; de 40 m, 2.450 kPa"
+   ],
+   "a": 3,
+   "e": "Prova de la columna seca, durant 2 hores:\n• Fins a 30 m: 1.470 kPa (15 kg/cm²).\n• Més de 30 m: 2.450 kPa (25 kg/cm²). ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g174",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació de diàmetres d'una columna seca és CORRECTA?",
+   "o": [
+    "Canonada, 80 mm; boques de planta, 70 mm",
+    "Canonada, 70 mm; boques de planta, 25 mm",
+    "Canonada, 80 mm; boques de planta, 45 mm",
+    "Canonada, 100 mm; boques de planta, 45 mm"
+   ],
+   "a": 2,
+   "e": "Diàmetres de la columna seca:\n• Presa de façana: 70 mm, amb purga de 25 mm.\n• Canonada ascendent: 80 mm. Boques de planta: 45 mm. ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g175",
+   "tema": 23,
+   "of": null,
+   "q": "Una boca de la planta 6 d'una columna seca queda oberta. Per què encara es pot alimentar la planta 4?",
+   "o": [
+    "Perquè cada planta té una columna pròpia",
+    "Perquè la presa de façana regula cada planta",
+    "Perquè hi ha una vàlvula de seccionament cada 4 plantes",
+    "Perquè hi ha una vàlvula de seccionament a cada planta"
+   ],
+   "a": 2,
+   "e": "Columna seca:\n• Cada 4 plantes hi ha una vàlvula de seccionament, per sobre de la sortida corresponent. ✔\n• Tancant-la, s'aïlla la part de dalt.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g176",
+   "tema": 23,
+   "of": null,
+   "q": "Quina pressió mínima ha de donar cada tipus d'hidrant?",
+   "o": [
+    "Tots dos, 5 bar",
+    "Omplerta de camions, 1 bar; impulsió directa, 5 bar",
+    "Omplerta de camions, 2 bar; impulsió directa, 8 bar",
+    "Omplerta de camions, 5 bar; impulsió directa, 1 bar"
+   ],
+   "a": 1,
+   "e": "Tipus d'hidrant:\n• Omplerta de camions: més de 100 kPa (1 bar).\n• Impulsió directa: 500 kPa (5 bar) amb el cabal exigit. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g177",
+   "tema": 23,
+   "of": null,
+   "q": "D'on surten els 240 m³ de reserva mínima per als hidrants d'omplerta de camions?",
+   "o": [
+    "De 2 hidrants de 1.000 l/min durant 2 hores",
+    "De 2 hidrants de 500 l/min durant 2 hores",
+    "D'1 hidrant de 1.000 l/min durant 2 hores",
+    "De 4 hidrants de 1.000 l/min durant 2 hores"
+   ],
+   "a": 0,
+   "e": "Reserva pròpia mínima:\n• 2 × 1.000 l/min × 120 min = 240.000 l = 240 m³. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g178",
+   "tema": 23,
+   "of": null,
+   "q": "A quina distància màxima d'un hidrant ha de ser una façana?",
+   "o": [
+    "Via pública, 100 m; indústria, 15 m",
+    "Via pública, 200 m; indústria, 80 m",
+    "Via pública, 40 m; indústria, 100 m",
+    "Via pública, 100 m; indústria, 40 m"
+   ],
+   "a": 3,
+   "e": "Cobertura dels hidrants:\n• Omplerta de camions: menys de 100 m de qualsevol façana accessible.\n• Impulsió directa: radi de 40 m, i col·locats entre 5 i 15 m de l'edifici. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g179",
+   "tema": 23,
+   "of": null,
+   "q": "Un establiment industrial és aïllat, sense contacte amb cap altre edifici. De quin tipus és?",
+   "o": [
+    "B",
+    "C",
+    "A",
+    "D"
+   ],
+   "a": 1,
+   "e": "Tipus d'establiment industrial:\n• Ah i Av: comparteixen edifici. B: adossat.\n• C: aïllat. D: àrea exterior. ✔",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g180",
+   "tema": 23,
+   "of": null,
+   "q": "Qui para el sistema de bombeig principal contra incendis un cop s'ha engegat?",
+   "o": [
+    "Una persona, manualment",
+    "La bomba jockey, en agafar el relleu",
+    "La central d'alarmes, després de 2 hores",
+    "El pressòstat, en recuperar la pressió"
+   ],
+   "a": 0,
+   "e": "Sistema de bombeig:\n• Engegada: automàtica, quan baixa la pressió.\n• Aturada de la bomba principal: sempre manual. ✔",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g181",
+   "tema": 23,
+   "of": null,
+   "q": "Una canonada de la xarxa contra incendis té una petita pèrdua i baixa una mica la pressió. Quina bomba actua?",
+   "o": [
+    "La principal elèctrica",
+    "Les dues principals alhora",
+    "La jockey",
+    "La principal dièsel"
+   ],
+   "a": 2,
+   "e": "Bombes del sistema:\n• Jockey: compensa les petites pèrdues i manté la pressió. ✔\n• Principal: si la demanda supera la de la jockey i la pressió baixa del mínim.",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g182",
+   "tema": 23,
+   "of": null,
+   "q": "Una cambra frigorífica té risc de glaçada i risc greu si s'aboca aigua per error. Quin sistema de ruixadors és el més adequat?",
+   "o": [
+    "D'aigua nebulitzada manual",
+    "De canonada mullada",
+    "De canonada mullada amb anticongelant",
+    "D'acció prèvia"
+   ],
+   "a": 3,
+   "e": "Tipus de ruixadors:\n• Mullada: sempre amb aigua; no serveix si hi ha glaçades.\n• Seca: amb aire a pressió fins que s'obre un ruixador.\n• Acció prèvia: seca i, a més, amb un sistema de detecció que actua abans. ✔",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g183",
+   "tema": 23,
+   "of": null,
+   "q": "Què hi ha en una canonada seca de ruixadors, després de la vàlvula de control, en condicions normals?",
+   "o": [
+    "Gas inert a pressió atmosfèrica",
+    "Aire a pressió",
+    "Aigua sense pressió",
+    "Res, perquè és buida i oberta"
+   ],
+   "a": 1,
+   "e": "Ruixadors de canonada seca:\n• En obrir-se un ruixador, baixa la pressió d'aire i s'obre la vàlvula, que deixa entrar l'aigua. ✔",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g184",
+   "tema": 23,
+   "of": null,
+   "q": "Per què un sistema d'extinció per gas espera el senyal de dues zones de detecció?",
+   "o": [
+    "Per donar temps a tancar la ventilació",
+    "Per repartir el gas entre dos recintes",
+    "Per evitar un tret per una falsa alarma",
+    "Per avisar primer la central receptora"
+   ],
+   "a": 2,
+   "e": "Extinció per agents gasosos:\n• La central necessita el senyal simultani de totes dues zones per disparar. ✔\n• L'atmosfera pot esdevenir irrespirable, i un tret innecessari seria perillós.",
+   "p": "27",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g185",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació entre foc i classe és CORRECTA?",
+   "o": [
+    "Oli d'una fregidora: F",
+    "Magnesi: C",
+    "Butà: B",
+    "Oli d'una fregidora: B"
+   ],
+   "a": 0,
+   "e": "Classes de foc segons el combustible:\n• A: sòlids. B: líquids inflamables. C: gasos. D: metalls.\n• F: olis i greixos de cuina. ✔",
+   "p": "36-37",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g186",
+   "tema": 23,
+   "of": null,
+   "q": "Una flama es propaga a 50 m/s per una barreja de pols i aire. Quina combustió és?",
+   "o": [
+    "Simple",
+    "Detonant",
+    "Lenta",
+    "Deflagrant"
+   ],
+   "a": 3,
+   "e": "Combustió segons la velocitat:\n• Simple: menys d'1 m/s.\n• Deflagrant: més d'1 m/s. ✔\n• Detonant: més que la velocitat del so, 340 m/s.",
+   "p": "36",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g187",
+   "tema": 23,
+   "of": null,
+   "q": "Quin d'aquests elements entra segur al catàleg d'elements de risc?",
+   "o": [
+    "Un túnel ferroviari de 350 m de longitud",
+    "Un edifici d'oficines amb 52 m d'alçada d'evacuació",
+    "Un càmping a 700 m del bosc, fora de zona inundable",
+    "Un hotel de 18 places sense dificultat d'intervenció"
+   ],
+   "a": 1,
+   "e": "Criteris del catàleg (CER):\n• Alçada d'evacuació de 50 m o més, sigui quin sigui l'ús. ✔\n• Residencial públic: més de 20 places. Túnels: a partir de 400 m.\n• Càmpings: a menys de 500 m del bosc o en zona inundable, amb dificultats d'intervenció.",
+   "p": "28",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g188",
+   "tema": 23,
+   "of": null,
+   "q": "Quin codi de FOER està ben construït?",
+   "o": [
+    "BADALONA-HOS-001",
+    "BAD-00001-HOS",
+    "HOS-BAD-00001",
+    "BAD-HOS-00001"
+   ],
+   "a": 3,
+   "e": "Codi de la FOER, amb la correcció de la Guia:\n• Parc (3 o 4 lletres), establiment (3 lletres) i número del GIS (5 xifres). ✔",
+   "p": "30",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g189",
+   "tema": 23,
+   "of": null,
+   "q": "Quina associació entre norma i contingut és CORRECTA?",
+   "o": [
+    "RD 164/2025: seguretat en establiments industrials",
+    "RD 513/2017: seguretat en establiments industrials",
+    "RD 314/2006: instal·lacions de protecció contra incendis",
+    "Llei 3/2010: Codi tècnic de l'edificació"
+   ],
+   "a": 0,
+   "e": "Normativa de prevenció:\n• RD 314/2006: CTE. RD 513/2017: RIPCI.\n• RD 164/2025: RSCIEI. Llei 3/2010: prevenció i seguretat en matèria d'incendis. ✔",
+   "p": "6-7",
+   "niv": "D"
+  },
+  {
+   "id": "t23-g190",
+   "tema": 23,
+   "of": null,
+   "q": "Un forjat de sectorització industrial ha de ser EI 120. Quina franja vertical ha de tenir la façana on arriba?",
+   "o": [
+    "0,5 m amb EI 60",
+    "2 m amb EI 30",
+    "1 m amb EI 60",
+    "1 m amb EI 120"
+   ],
+   "a": 2,
+   "e": "Trobada entre forjat i façana (RSCIEI):\n• Franja d'almenys 1 m amb la meitat de la resistència del forjat, EI t/2. ✔\n• 120 / 2 = 60.",
+   "p": "14",
+   "niv": "D"
   }
  ]
 }

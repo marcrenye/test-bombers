@@ -2655,6 +2655,406 @@
    "e": "Codis de l'annex 2:\n• ZULU 5: ferit greu. ✔\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.",
    "p": "28",
    "niv": "N"
+  },
+  {
+   "id": "t17-g142",
+   "tema": 17,
+   "of": null,
+   "q": "Com s'ha de transmetre per ràdio el nombre 236 en un entorn sorollós?",
+   "o": [
+    "«Dos-cents trenta-sis»",
+    "«Vint-i-tres-sis»",
+    "«Dos-trenta-sis»",
+    "«Dos-tres-sis»"
+   ],
+   "a": 3,
+   "e": "Comunicació en entorns difícils:\n• Els dígits es pronuncien separats, com «u-cinc-zero» per 150. ✔\n• També cal parlar més a poc a poc i repetir les dades importants.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g143",
+   "tema": 17,
+   "of": null,
+   "q": "Reps alhora tres missatges: falta aigua en una línia, un bomber no respon i cal reposar gasoil demà. Quin ordre de prioritat segueixes?",
+   "o": [
+    "Bomber, aigua i gasoil",
+    "Aigua, gasoil i bomber",
+    "Bomber, gasoil i aigua",
+    "Aigua, bomber i gasoil"
+   ],
+   "a": 0,
+   "e": "Prioritat dels missatges:\n• 1. Seguretat de les persones: el bomber.\n• 2. Aspectes operatius: l'aigua.\n• 3. Gestions no operatives: el gasoil. ✔",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g144",
+   "tema": 17,
+   "of": null,
+   "q": "Què vol dir el principi +1/−1 en les comunicacions?",
+   "o": [
+    "Es repeteix una vegada cada missatge i s'espera una resposta",
+    "Es pot parlar amb un nivell per sobre i un per sota, sense restriccions",
+    "S'informa el comandament directe i es donen ordres als subordinats directes",
+    "S'informa els subordinats directes i es donen ordres al comandament directe"
+   ],
+   "a": 2,
+   "e": "Cadena de comandament:\n• +1: informar el comandament immediat.\n• −1: donar ordres només a qui depèn directament de mi. ✔\n• Només se salten nivells per un aspecte operatiu crític o de seguretat.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g145",
+   "tema": 17,
+   "of": null,
+   "q": "Quin marcador NO cal en la primera crida, com ara «Control, per 10.40»?",
+   "o": [
+    "L'indicatiu de l'emissor",
+    "CANVI",
+    "L'indicatiu del receptor",
+    "Cap, perquè tots són obligatoris"
+   ],
+   "a": 1,
+   "e": "Inici de la comunicació:\n• Es diu qui és cridat i qui crida.\n• No cal «canvi»: ja s'entén que se cedeix la paraula. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g146",
+   "tema": 17,
+   "of": null,
+   "q": "La SCT diu: «10.40, incendi al carrer Major 5, canvi». Quina resposta és la més adequada?",
+   "o": [
+    "«Endavant 10.40, incendi al carrer Major 5»",
+    "«Rebut, canvi i tallo»",
+    "«Rebut per 10.40, incendi al carrer Major 5»",
+    "«Rebut per Control, incendi al carrer Major 5»"
+   ],
+   "a": 2,
+   "e": "Confirmació d'un missatge crític:\n• «Rebut per» va seguit de l'indicatiu propi, i es repeteix un breu resum. ✔\n• «Endavant» indica que s'està llest per escoltar.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g147",
+   "tema": 17,
+   "of": null,
+   "q": "Quin marcador acaba la conversa i quin només cedeix el torn?",
+   "o": [
+    "Acaba «canvi i tallo»; cedeix «canvi»",
+    "Acaba «tallo i rebut»; cedeix «esperi»",
+    "Acaba «rebut»; cedeix «endavant»",
+    "Acaba «canvi»; cedeix «canvi i tallo»"
+   ],
+   "a": 0,
+   "e": "Marcadors:\n• Canvi: finalitza l'enunciat propi i espera resposta.\n• Canvi i tallo: finalitza la conversa. ✔",
+   "p": "9-11",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g148",
+   "tema": 17,
+   "of": null,
+   "q": "Quina matrícula es lletreja «Bravo – Mike – November»?",
+   "o": [
+    "BNM",
+    "VMN",
+    "DMN",
+    "BMN"
+   ],
+   "a": 3,
+   "e": "Alfabet radiofònic internacional:\n• B: Bravo. M: Mike. N: November. ✔\n• D: Delta. V: Victor.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g149",
+   "tema": 17,
+   "of": null,
+   "q": "Quina associació de l'alfabet radiofònic és INCORRECTA?",
+   "o": [
+    "Q: Quebec",
+    "S: Sigma",
+    "X: X-ray",
+    "K: Kilo"
+   ],
+   "a": 1,
+   "e": "Alfabet radiofònic internacional:\n• La S és Sierra. ✔\n• Kilo, Quebec i X-ray són correctes.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g150",
+   "tema": 17,
+   "of": null,
+   "q": "Has cridat Control i no contesta. Quant de temps has d'esperar abans de repetir?",
+   "o": [
+    "2 minuts",
+    "10 segons",
+    "30 segons",
+    "5 segons"
+   ],
+   "a": 2,
+   "e": "Comunicacions en espera:\n• S'esperen uns 30 segons i, si no hi ha resposta, es repeteix. ✔\n• Qui rep la crida i no pot atendre-la ha de dir «esperi».",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g151",
+   "tema": 17,
+   "of": null,
+   "q": "En una comprovació d'emissora, el senyal s'entén però amb esforç. Quin valor correspon?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "a": 1,
+   "e": "Escala de qualitat del senyal:\n• 1: inintel·ligible. 2: intermitent.\n• 3: intel·ligible amb dificultat. ✔\n• 4: intel·ligible. 5: fort i clar.",
+   "p": "12-13",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g152",
+   "tema": 17,
+   "of": null,
+   "q": "Qui és responsable del pla de comunicacions i de quin document forma part?",
+   "o": [
+    "El cap de guàrdia central, i forma part del pla d'emergència",
+    "La Sala de Control Territorial, i forma part del PAI",
+    "El cap d'intervenció, i forma part de la memòria del servei",
+    "El cap d'intervenció, i forma part del PAI"
+   ],
+   "a": 3,
+   "e": "Pla de comunicacions:\n• El desplega el cap d'intervenció, dins del pla d'acció de la intervenció (PAI). ✔",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g153",
+   "tema": 17,
+   "of": null,
+   "q": "En una intervenció ordinària, quin canal correspon a cada comunicació?",
+   "o": [
+    "Informe a la SCT, canal d'agrupació; ordre dins del binomi, mode directe",
+    "Informe a la SCT, mode directe; ordre dins del binomi, canal d'agrupació",
+    "Informe a la SCT, canal de sector; ordre dins del binomi, canal de trànsit",
+    "Informe a la SCT, canal de trànsit; ordre dins del binomi, canal de sector"
+   ],
+   "a": 0,
+   "e": "Intervencions habituals:\n• Canal d'agrupació: vehicles, parcs, SCT i informes entre comandaments.\n• Mode directe: coordinació interna dels equips. ✔\n• Els canals de trànsit i de sector són de les grans emergències.",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g154",
+   "tema": 17,
+   "of": null,
+   "q": "En una gran emergència, un vehicle en camí demana on ha d'aturar-se. Per quin canal ho fa?",
+   "o": [
+    "Pel canal directe",
+    "Pel canal del servei",
+    "Pel canal del sector",
+    "Pel canal de trànsit"
+   ],
+   "a": 3,
+   "e": "Canals en una gran emergència:\n• Trànsit: vehicles en desplaçament, rutes, arribada i relleus. ✔\n• Servei: comandament i coordinació general.\n• Sector: coordinació interna del sector.",
+   "p": "15-16",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g155",
+   "tema": 17,
+   "of": null,
+   "q": "Quina associació entre canal i ús en una gran emergència és CORRECTA?",
+   "o": [
+    "Directe: enllaç amb el Centre de Comandament Avançat",
+    "Sector: ordres i informes interns del flanc",
+    "Servei: coordinació interna de cada flanc",
+    "Trànsit: evolució general de l'emergència"
+   ],
+   "a": 1,
+   "e": "Canals en una gran emergència:\n• Trànsit: descongestiona el canal del servei.\n• Servei: evolució, ordres generals i informes dels sectors.\n• Sector: gestió interna de cada sector. ✔",
+   "p": "15-16",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g156",
+   "tema": 17,
+   "of": null,
+   "q": "Quin és el risc més greu d'una unitat que no ha canviat de canal?",
+   "o": [
+    "Que gasti la bateria més de pressa",
+    "Que perdi la localització GPS",
+    "Que no pugui demanar ajuda si la necessita",
+    "Que ocupi el canal d'una altra agrupació"
+   ],
+   "a": 2,
+   "e": "Migració de canals:\n• La unitat queda aïllada, sense rebre ordres ni poder demanar suport. ✔\n• El responsable de cada grup ha de confirmar que tothom ha canviat.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g157",
+   "tema": 17,
+   "of": null,
+   "q": "Quina funció té el mode xarxa i NO el mode directe?",
+   "o": [
+    "L'enviament de la posició GPS",
+    "El funcionament sense repetidors",
+    "La trucada d'emergència",
+    "La comunicació amb terminals propers"
+   ],
+   "a": 0,
+   "e": "Mode xarxa i mode directe:\n• Xarxa: missatges, GPS, trucades individuals i telefòniques. ✔\n• Directe: només proximitat, sense GPS ni missatges. Té trucada d'emergència, però no arriba a la sala.",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g158",
+   "tema": 17,
+   "of": null,
+   "q": "Quina diferència hi ha entre la trucada d'emergència en mode xarxa i en mode directe?",
+   "o": [
+    "En mode directe no té prioritat sobre les altres",
+    "En mode directe no arriba a la sala de control",
+    "En mode xarxa només arriba als terminals propers",
+    "En mode xarxa no arriba a la sala de control"
+   ],
+   "a": 1,
+   "e": "Trucada d'emergència:\n• Totes dues tenen la màxima prioritat dins del seu canal.\n• En mode directe no arriba a la sala ni activa serveis centralitzats. ✔",
+   "p": "20-22",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g159",
+   "tema": 17,
+   "of": null,
+   "q": "Qui pot iniciar i qui pot rebre una trucada individual?",
+   "o": [
+    "Iniciar, només alguns terminals; rebre, tots els portàtils",
+    "Iniciar i rebre, tots els portàtils",
+    "Iniciar, tots els portàtils; rebre, només alguns terminals",
+    "Iniciar i rebre, només els comandaments"
+   ],
+   "a": 0,
+   "e": "Trucada individual en mode xarxa:\n• Només la inicien terminals autoritzats, però tots la poden rebre. ✔\n• Mentre dura, el terminal no sent el canal operatiu.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g160",
+   "tema": 17,
+   "of": null,
+   "q": "Dos bombers estan en mode directe a 2 km l'un de l'altre, sense obstacles. Què és el més probable?",
+   "o": [
+    "Que es comuniquin amb normalitat",
+    "Que es comuniquin només amb missatges de text",
+    "Que no es puguin comunicar",
+    "Que la sala de control els enllaci"
+   ],
+   "a": 2,
+   "e": "Mode directe:\n• L'abast normal és d'entre 500 m i 1 km. ✔\n• No admet missatges de text ni passa per la xarxa.",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g161",
+   "tema": 17,
+   "of": null,
+   "q": "Quina característica és del mode repetidor i NO del pont ràdio?",
+   "o": [
+    "Cal activar-lo en un terminal concret",
+    "Només n'hi pot haver un d'actiu per canal i zona",
+    "Enllaça el mode directe amb el mode xarxa",
+    "El terminal que fa la funció pot parlar i escoltar"
+   ],
+   "a": 3,
+   "e": "Pont ràdio i repetidor:\n• Pont ràdio: uneix directe i xarxa, i el terminal només retransmet.\n• Repetidor: amplia l'abast del mode directe, i el terminal pot parlar. ✔",
+   "p": "23-24",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g162",
+   "tema": 17,
+   "of": null,
+   "q": "Dos equips en mode directe no se senten per una carena, però no cal parlar amb la sala. Quina funció cal activar?",
+   "o": [
+    "El mode repetidor en un punt elevat",
+    "El pont ràdio en un punt elevat",
+    "La trucada individual entre equips",
+    "El mode repetidor i el pont ràdio alhora"
+   ],
+   "a": 0,
+   "e": "Ampliar la cobertura:\n• Repetidor: uneix terminals en mode directe que no s'arriben. ✔\n• Pont ràdio: uneix el directe amb la xarxa.\n• No es poden activar tots dos al mateix canal.",
+   "p": "23-24",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g163",
+   "tema": 17,
+   "of": null,
+   "q": "Quants caràcters pot tenir com a màxim un missatge curt SDS i en quin mode funciona?",
+   "o": [
+    "160, en mode directe",
+    "120, en mode xarxa",
+    "160, en mode xarxa",
+    "120, en mode directe"
+   ],
+   "a": 1,
+   "e": "Missatges curts (SDS):\n• Fins a 120 caràcters i només en mode xarxa. ✔\n• 160 és la mida clàssica d'un SMS de telèfon.",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g164",
+   "tema": 17,
+   "of": null,
+   "q": "Quina associació entre codi i significat és INCORRECTA?",
+   "o": [
+    "ZULU DELTA: situació delictiva",
+    "ZULU 5: ferit greu",
+    "ZULU 6: persona morta",
+    "ZULU MIKE: serveis policials"
+   ],
+   "a": 3,
+   "e": "Codis de l'annex 2:\n• ZULU MIKE: serveis sanitaris. Els policials són ZULU PAPA. ✔\n• ZULU 5: ferit greu. ZULU 55: bomber ferit greu. ZULU 6: èxitus.",
+   "p": "28",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g165",
+   "tema": 17,
+   "of": null,
+   "q": "Vols dir al teu superior que la línia d'aigua ja ha arribat a la carena que t'havia assignat. Quin marcador fas servir?",
+   "o": [
+    "Avaluant",
+    "Informe de situació",
+    "Informe de progrés",
+    "Incidència"
+   ],
+   "a": 2,
+   "e": "Marcadors que es confonen:\n• Informe de progrés: avenç d'una maniobra o tasca assignada. ✔\n• Informe de situació: estat general de l'incident.\n• Incidència: fet rellevant no previst.",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t17-g166",
+   "tema": 17,
+   "of": null,
+   "q": "Has dit que el fum era al nord i era al sud. Quin marcador uses per corregir-ho?",
+   "o": [
+    "Rectifico",
+    "Negatiu",
+    "Avaluant",
+    "Repeteixi"
+   ],
+   "a": 0,
+   "e": "Marcadors:\n• Rectifico: corregeix una informació pròpia errònia. ✔\n• Negatiu: resposta negativa. Repeteixi: demana que es repeteixi un missatge.\n• Avaluant: informació pendent de confirmar.",
+   "p": "26-27",
+   "niv": "D"
   }
  ]
 }

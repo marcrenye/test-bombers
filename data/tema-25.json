@@ -3235,6 +3235,422 @@
    "e": "Final de la fase crítica:\n• Es comunica immediatament l'estat de la dotació, el vehicle i el material. ✔",
    "p": "40",
    "niv": "N"
+  },
+  {
+   "id": "t25-g175",
+   "tema": 25,
+   "of": null,
+   "q": "El foc va amb 3/3 per un solell i entrarà en una obaga amb menys pendent. On convé actuar?",
+   "o": [
+    "Al cap, mentre puja amb 3/3",
+    "Al solell, abans que canviï l'alineació",
+    "A l'obaga, on el foc es debilitarà",
+    "A la cua, quan arribi a la carena"
+   ],
+   "a": 2,
+   "e": "Punts de canvi d'alineació:\n• Canvi a millor: menys pendent, menys sol o menys vent. És l'oportunitat. ✔\n• Canvi a pitjor: punt crític on cal defensar-se o replegar-se.",
+   "p": "26-27",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g176",
+   "tema": 25,
+   "of": null,
+   "q": "Quina associació entre generació d'incendis i problema és CORRECTA?",
+   "o": [
+    "Segona: simultaneïtat de grans incendis",
+    "Cinquena: velocitat de propagació",
+    "Primera: focus secundaris a gran distància",
+    "Quarta: interfície urbana i forestal"
+   ],
+   "a": 3,
+   "e": "Generacions d'incendis forestals:\n• 1a: continuïtat del combustible. 2a: velocitat.\n• 3a: intensitat i focus secundaris. 4a: interfície urbana i forestal. ✔\n• 5a: simultaneïtat. 6a: intensitat extrema i dinàmica pròpia.",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g177",
+   "tema": 25,
+   "of": null,
+   "q": "Quina resposta correspon als incendis de primera generació i quina, als de tercera?",
+   "o": [
+    "Defensa de nuclis habitats, i més recursos",
+    "Tallafocs, i foc tècnic amb anàlisi",
+    "Foc tècnic amb anàlisi, i tallafocs",
+    "Més recursos, i tallafocs"
+   ],
+   "a": 1,
+   "e": "Resposta a cada generació:\n• 1a: tallafocs. 2a: més recursos i desplegament immediat.\n• 3a: anàlisi i foc tècnic. 4a: defensa de nuclis habitats. ✔",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g178",
+   "tema": 25,
+   "of": null,
+   "q": "Quina fita del sistema català és de l'any 1999?",
+   "o": [
+    "La creació del GRAF",
+    "El naixement de les ADF",
+    "La regulació de l'ús del foc",
+    "El programa Foc Verd"
+   ],
+   "a": 0,
+   "e": "Fites dels incendis forestals a Catalunya:\n• 1986: ADF. 1994: Foc Verd.\n• 1999: GRAF. 2006: regulació de l'ús del foc. ✔",
+   "p": "5",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g179",
+   "tema": 25,
+   "of": null,
+   "q": "Què diu la paradoxa de l'extinció?",
+   "o": [
+    "Que com més recursos hi ha, més incendis es declaren cada any",
+    "Que com més aigua s'aplica, més focus secundaris es generen",
+    "Que com més intens és un foc, menys superfície acaba cremant",
+    "Que com més eficaç és l'extinció, més intensos són els pocs focs que s'escapen"
+   ],
+   "a": 3,
+   "e": "Paradoxa de l'extinció:\n• S'apaga gairebé tot de petit i s'acumula combustible.\n• Els pocs que s'escapen són més intensos i destructius. ✔",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g180",
+   "tema": 25,
+   "of": null,
+   "q": "En un incendi que avança cap a l'est, quin flanc és el del nord i quins números porten els seus sectors?",
+   "o": [
+    "L'esquerre, amb números parells",
+    "L'esquerre, amb números senars",
+    "El dret, amb números parells",
+    "El dret, amb números senars"
+   ],
+   "a": 1,
+   "e": "Flancs i sectors, mirant de la cua al cap:\n• Mirant a l'est, el nord queda a l'esquerra.\n• Flanc esquerre: senars. Flanc dret: parells. ✔",
+   "p": "10-11",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g181",
+   "tema": 25,
+   "of": null,
+   "q": "Unes flames de 2,5 m salten una pista i afecten alguna capçada. Quina intensitat té el foc de superfície?",
+   "o": [
+    "Baixa",
+    "Alta",
+    "Mitjana",
+    "Extrema"
+   ],
+   "a": 2,
+   "e": "Focs de superfície segons la intensitat:\n• Baixa: flames de menys d'1 m. Mitjana: fins a 3 m. ✔\n• Alta: més de 5 m, salten carreteres i generen focus secundaris.",
+   "p": "14-15",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g182",
+   "tema": 25,
+   "of": null,
+   "q": "El foc avança de copa en copa sense dependre del foc de terra. Què és?",
+   "o": [
+    "Foc de capçades actiu",
+    "Foc de capçades passiu",
+    "Antorxeig",
+    "Foc convectiu"
+   ],
+   "a": 0,
+   "e": "Focs de capçades:\n• Antorxeig: copes esporàdiques. Passiu: superfície i copes alhora.\n• Actiu: es propaga per les copes, sovint amb independència de la superfície. ✔",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g183",
+   "tema": 25,
+   "of": null,
+   "q": "Quina associació entre patró i forma o propagació és CORRECTA?",
+   "o": [
+    "Topogràfic: a pulsacions, amb múltiples focus",
+    "De vent: rodó, a pulsacions",
+    "Convectiu: ascendent i moderat",
+    "De vent: allargat, amb focus secundaris"
+   ],
+   "a": 3,
+   "e": "Patrons de propagació:\n• Topogràfic: ascendent i moderat. De vent: ràpid i molt allargat. ✔\n• Convectiu: a pulsacions, amb múltiples focus.",
+   "p": "16-21",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g184",
+   "tema": 25,
+   "of": null,
+   "q": "Quin fenomen és propi d'un incendi convectiu?",
+   "o": [
+    "Vents d'aspiració cap al pirocúmul",
+    "Flancs molt llargs i cua molt lenta",
+    "Baixada del foc de nit cap a la vall",
+    "Vents topogràfics que canvien amb l'hora"
+   ],
+   "a": 0,
+   "e": "Incendi convectiu:\n• El pirocúmul aspira aire (indraft) i accelera el front. ✔\n• Vents topogràfics: patró topogràfic. Flancs llargs: patró de vent.",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g185",
+   "tema": 25,
+   "of": null,
+   "q": "Una tempesta propera comença a descarregar. Què fa el vent a prop de l'incendi?",
+   "o": [
+    "Entra cap al nucli de la tempesta",
+    "Es calma fins que para de ploure",
+    "Surt cap a fora en moltes direccions",
+    "Bufa només en la direcció del front"
+   ],
+   "a": 2,
+   "e": "Incendi amb tempesta propera:\n• Mentre es forma: els vents entren cap al nucli i «atreuen» el foc.\n• Quan descarrega: corrents descendents en múltiples direccions. ✔",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g186",
+   "tema": 25,
+   "of": null,
+   "q": "Quina lectura de la columna de fum és CORRECTA?",
+   "o": [
+    "Partida: vent fort i constant",
+    "Partida: vent canviant o tempesta propera",
+    "Inclinada: poc efecte del vent",
+    "Vertical: vent dominant fort"
+   ],
+   "a": 1,
+   "e": "Inclinació de la columna:\n• Vertical: poc vent. Inclinada: vent dominant i eix de propagació.\n• Partida: vents canviants o inestabilitat. ✔",
+   "p": "21-22",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g187",
+   "tema": 25,
+   "of": null,
+   "q": "Quina associació entre color de la columna i combustible forestal és CORRECTA?",
+   "o": [
+    "Blanca: molt sec i disponible",
+    "Grisa: només estructures",
+    "Negra: verd o humit",
+    "Blanca: verd o humit"
+   ],
+   "a": 3,
+   "e": "Color de la columna:\n• Blanca: vegetació verda o humida, vapor d'aigua. ✔\n• Grisa: humitat mitjana. Negra: combustible sec, risc elevat.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g188",
+   "tema": 25,
+   "of": null,
+   "q": "Quina maniobra és d'atac indirecte?",
+   "o": [
+    "La descàrrega aèria sobre el cap",
+    "El contrafoc",
+    "L'estesa de mànegues sobre la flama",
+    "L'ús de batefocs sobre la flama"
+   ],
+   "a": 1,
+   "e": "Atac directe i indirecte:\n• Directe: aigua, eines manuals i mitjans aeris sobre el front.\n• Indirecte: maquinària pesada, foc tècnic i retardants, a distància. ✔",
+   "p": "28-31",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g189",
+   "tema": 25,
+   "of": null,
+   "q": "Quina diferència hi ha entre una crema d'eixamplament i un contrafoc?",
+   "o": [
+    "El contrafoc envia un nou front contra el principal",
+    "El contrafoc només elimina combustible a tocar d'un ancoratge",
+    "La crema d'eixamplament es fa amb més intensitat i risc",
+    "La crema d'eixamplament envia un nou front contra el principal"
+   ],
+   "a": 0,
+   "e": "Foc tècnic:\n• Eixamplament: crema el combustible entre l'ancoratge i el front.\n• Contrafoc: un altre front competeix pel mateix combustible, amb alta intensitat i risc. ✔",
+   "p": "31-32",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g190",
+   "tema": 25,
+   "of": null,
+   "q": "Què distingeix la línia de defensa de l'obertura de caixa?",
+   "o": [
+    "L'obertura de caixa es fa amb foc tècnic",
+    "L'obertura de caixa arriba fins al sòl mineral",
+    "La línia de defensa arriba fins al sòl mineral",
+    "La línia de defensa només es fa amb maquinària"
+   ],
+   "a": 2,
+   "e": "Maniobres amb eines manuals:\n• Obertura de caixa: elimina matollar i part dels arbres.\n• Línia de defensa: obertura contínua fins a sòl mineral. ✔",
+   "p": "29",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g191",
+   "tema": 25,
+   "of": null,
+   "q": "Quina diferència hi ha entre un retardant i un escumogen?",
+   "o": [
+    "L'escumogen es basa en fosfats amònics",
+    "El retardant manté l'efecte quan l'aigua s'evapora",
+    "L'escumogen manté l'efecte durant més hores",
+    "El retardant només aïlla de l'oxigen mentre és humit"
+   ],
+   "a": 1,
+   "e": "Productes afegits a l'aigua:\n• Retardant: fosfats amònics, efecte perdurable. ✔\n• Escumogen: efecte curt, aïlla de l'oxigen i ajuda a penetrar.",
+   "p": "32",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g192",
+   "tema": 25,
+   "of": null,
+   "q": "Quin objectiu té cada etapa de l'extinció?",
+   "o": [
+    "Remat, vigilar amb patrulles; rereguarda, estabilitzar",
+    "Rereguarda, crear ancoratges; atac, vigilar",
+    "Atac, estabilitzar; remat, eliminar focus calents",
+    "Atac, eliminar focus calents; remat, estabilitzar"
+   ],
+   "a": 2,
+   "e": "Etapes de l'extinció:\n• Atac: frenar la propagació i aconseguir ancoratges.\n• Remat: eliminar punts calents dins del perímetre. ✔\n• Rereguarda: vigilar amb patrulles fins a l'extinció.",
+   "p": "33-34",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g193",
+   "tema": 25,
+   "of": null,
+   "q": "Què significa la doble A del protocol LACES?",
+   "o": [
+    "Ancoratge i consciència de situació",
+    "Ancoratge i alarma",
+    "Accés i consciència de situació",
+    "Anàlisi i ancoratge"
+   ],
+   "a": 0,
+   "e": "Protocol LACES:\n• L: guaita. A: punt d'ancoratge i consciència de situació (awareness). ✔\n• C: comunicacions. E: rutes d'escapament. S: zones segures.",
+   "p": "38",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g194",
+   "tema": 25,
+   "of": null,
+   "q": "Les flames fan 5 m d'alçada. Quin radi ha de tenir la zona de seguretat, amb la correcció de la Guia?",
+   "o": [
+    "40 m",
+    "15 m",
+    "10 m",
+    "20 m"
+   ],
+   "a": 3,
+   "e": "Zona de seguretat:\n• El radi és 4 vegades l'alçada de la flama: 4 × 5 = 20 m. ✔",
+   "p": "39",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g195",
+   "tema": 25,
+   "of": null,
+   "q": "Una dotació queda atrapada en fase crítica. Quin missatge correspon, segons la Guia corregida?",
+   "o": [
+    "«Mayday, dotacions atrapades al flanc de l'incendi»",
+    "«Silenci ràdio, dotació en emergència i sense aigua»",
+    "«Codi vermell, dotacions atrapades en fase crítica»",
+    "«Prioritari, dotacions en repòs a la zona de seguretat»"
+   ],
+   "a": 2,
+   "e": "Comunicació d'un atrapament, amb la correcció de la Guia:\n• Situació 2: marcació d'alarma «codi vermell» quan hi ha atrapament en zona d'emergència.\n• Situació 3: «codi vermell, dotacions atrapades en fase crítica». ✔",
+   "p": "40",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g196",
+   "tema": 25,
+   "of": null,
+   "q": "Un incendi crema 0,8 ha de matoll. Com es classifica segons l'afectació?",
+   "o": [
+    "Gran incendi forestal",
+    "Conat",
+    "Incendi forestal",
+    "Incendi de vegetació urbana"
+   ],
+   "a": 1,
+   "e": "Classificació segons l'extensió:\n• Conat: no supera una hectàrea. ✔\n• Gran incendi forestal: supera la capacitat d'extinció o afecta grans superfícies.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g197",
+   "tema": 25,
+   "of": null,
+   "q": "Quin eix ajuda a predir cap on anirà el foc?",
+   "o": [
+    "El que segueix la carretera més propera",
+    "El que uneix els dos flancs",
+    "El que uneix la cua amb el focus secundari",
+    "El que uneix l'inici amb el cap"
+   ],
+   "a": 3,
+   "e": "Eix de propagació:\n• Línia imaginària entre el punt d'inici i el cap. ✔\n• Indica la direcció principal i les zones que es poden veure afectades.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g198",
+   "tema": 25,
+   "of": null,
+   "q": "Un foc puja de nit per un vessant nord amb el vent a favor. Quina alineació té i què pot fer-la empitjorar?",
+   "o": [
+    "2/3, i arribaria a 3/3 si entrés en un vessant sud al migdia",
+    "1/3, i arribaria a 2/3 si entrés en un vessant sud al migdia",
+    "3/3, i ja no pot empitjorar en cap punt del recorregut",
+    "2/3, i arribaria a 3/3 si entrés en un vessant encara més ombrívol"
+   ],
+   "a": 0,
+   "e": "Alineació de forces (CPS):\n• Pendent: puja, +1. Vent: a favor, +1. Orientació: obaga i de nit, 0. Total 2/3.\n• Amb l'orientació calenta s'hi sumaria el tercer punt. ✔",
+   "p": "24-25",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g199",
+   "tema": 25,
+   "of": null,
+   "q": "Com s'ha de col·locar l'autobomba en la fase d'autoprotecció amb el vehicle com a eina?",
+   "o": [
+    "A 45-60º del front, amb la cabina a l'ombra del foc",
+    "A 90º del front, amb la cabina a l'ombra del foc",
+    "Paral·lela al front, amb la bomba de cara al foc",
+    "A 45-60º del front, amb la cabina de cara al foc"
+   ],
+   "a": 0,
+   "e": "Situació 2 de l'autoprotecció:\n• Orientació de 45º a 60º respecte al front i cabina a l'ombra. ✔\n• Línia de 25 mm pressuritzada, i s'eviten els corrents d'aire calent per sota.",
+   "p": "39",
+   "niv": "D"
+  },
+  {
+   "id": "t25-g200",
+   "tema": 25,
+   "of": null,
+   "q": "Quan es passa de la situació 2 a la 3 en un atrapament amb autobomba?",
+   "o": [
+    "Quan el comandament localitza una zona segura",
+    "Quan el front de flames és a 100 metres",
+    "Quan s'activen els ruixadors de la cabina",
+    "Quan l'interior de la cabina és insostenible"
+   ],
+   "a": 3,
+   "e": "Fases de l'autoprotecció:\n• 1. Prevenció. 2. Dotació a la cabina, amb els ruixadors en acostar-se el front.\n• 3. Fase crítica, amb sortida del vehicle. ✔",
+   "p": "39-40",
+   "niv": "D"
   }
  ]
 }

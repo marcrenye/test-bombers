@@ -3400,6 +3400,550 @@
    "e": "Sistemes d'informació geogràfica (SIG):\n• Cada capa té dades d'un tema, com camins, hidrografia o vehicles, i se superposa a un mapa base. ✔\n• Així només es mostra la informació necessària.",
    "p": "35",
    "niv": "N"
+  },
+  {
+   "id": "t14-g145",
+   "tema": 14,
+   "of": null,
+   "q": "En un mapa 1:25.000 amb equidistància de 10 m, un camí creua 8 corbes en 4 cm. Quin pendent mitjà té?",
+   "o": [
+    "4 %",
+    "20 %",
+    "8 %",
+    "32 %"
+   ],
+   "a": 2,
+   "e": "Pendent = desnivell / distància horitzontal:\n• Desnivell: 8 × 10 = 80 m. Distància: 4 cm × 250 m = 1.000 m.\n• 80 / 1.000 = 8 %. ✔",
+   "p": "11-13",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g146",
+   "tema": 14,
+   "of": null,
+   "q": "En un mapa amb equidistància de 20 m, quin desnivell hi ha entre la primera i la tercera corba mestra d'un vessant?",
+   "o": [
+    "300 m",
+    "200 m",
+    "40 m",
+    "60 m"
+   ],
+   "a": 1,
+   "e": "Corbes mestres:\n• Hi ha una corba mestra cada 5 corbes: 5 × 20 = 100 m.\n• De la primera a la tercera hi ha 2 intervals: 200 m. ✔\n• 300 m surt de comptar les corbes i no els intervals.",
+   "p": "11-13",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g147",
+   "tema": 14,
+   "of": null,
+   "q": "Dos punts separats 3 km es veuen a 12 cm en un mapa. A quina escala és?",
+   "o": [
+    "1:36.000",
+    "1:250.000",
+    "1:4.000",
+    "1:25.000"
+   ],
+   "a": 3,
+   "e": "Escala = distància real / distància al mapa:\n• 3 km = 300.000 cm, i 300.000 / 12 = 25.000. ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g148",
+   "tema": 14,
+   "of": null,
+   "q": "Una parcel·la quadrada fa 2 cm de costat en un mapa 1:25.000. Quina superfície real té?",
+   "o": [
+    "25 hectàrees",
+    "10 hectàrees",
+    "5 hectàrees",
+    "100 hectàrees"
+   ],
+   "a": 0,
+   "e": "Superfície real:\n• 2 cm × 250 m = 500 m de costat.\n• 500 × 500 = 250.000 m² = 25 ha. ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g149",
+   "tema": 14,
+   "of": null,
+   "q": "Un mapa 1:25.000 es fotocopia reduït a la meitat. Què continua sent vàlid?",
+   "o": [
+    "Totes dues escales",
+    "Cap de les dues escales",
+    "L'escala numèrica, però no la gràfica",
+    "L'escala gràfica, però no la numèrica"
+   ],
+   "a": 3,
+   "e": "Reduir o ampliar un mapa:\n• L'escala gràfica es redueix igual que el mapa i segueix sent vàlida. ✔\n• La numèrica queda malament: el mapa seria 1:50.000.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g150",
+   "tema": 14,
+   "of": null,
+   "q": "Quin mapa té l'escala més gran i quin representa més territori en un full igual?",
+   "o": [
+    "1:10.000, escala més gran i més territori",
+    "1:50.000, escala més gran; 1:10.000, més territori",
+    "1:10.000, escala més gran; 1:50.000, més territori",
+    "1:50.000, escala més gran i més territori"
+   ],
+   "a": 2,
+   "e": "Escala gran i escala petita:\n• Escala gran: menys reducció, més detall i menys territori (1:10.000). ✔\n• Escala petita: més reducció i més territori (1:50.000).",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g151",
+   "tema": 14,
+   "of": null,
+   "q": "Un punt té les coordenades UTM 31T (460000, 4600000). On és respecte al meridià central i a l'equador?",
+   "o": [
+    "460 km a l'est i 4.600 km al nord",
+    "40 km a l'oest i 4.600 km al nord",
+    "40 km a l'oest i 5.400 km al sud",
+    "40 km a l'est i 4.600 km al nord"
+   ],
+   "a": 1,
+   "e": "Lectura de coordenades UTM:\n• Meridià central: X = 500.000. 460.000 és 40.000 m a l'oest.\n• Hemisferi nord: Y és la distància a l'equador, 4.600 km. ✔",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g152",
+   "tema": 14,
+   "of": null,
+   "q": "Dos punts del fus 31T tenen la mateixa Y i les X 398000 i 402500. Quina distància hi ha i quin és més a l'est?",
+   "o": [
+    "4,5 km, i és més a l'est el de 402500",
+    "450 m, i és més a l'est el de 398000",
+    "45 km, i és més a l'est el de 402500",
+    "4,5 km, i és més a l'est el de 398000"
+   ],
+   "a": 0,
+   "e": "Coordenada X:\n• 402.500 − 398.000 = 4.500 m = 4,5 km.\n• La X creix cap a l'est. ✔",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g153",
+   "tema": 14,
+   "of": null,
+   "q": "Dos parcs són separats 3 km en direcció est i 4 km en direcció nord. Quina distància hi ha en línia recta?",
+   "o": [
+    "3,5 km",
+    "5 km",
+    "12 km",
+    "7 km"
+   ],
+   "a": 1,
+   "e": "Teorema de Pitàgores:\n• √(3² + 4²) = √25 = 5 km. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g154",
+   "tema": 14,
+   "of": null,
+   "q": "Quina parella de coordenades UTM de Catalunya està donada en metres, completa i en l'ordre (X, Y)?",
+   "o": [
+    "(425, 4594)",
+    "(425888, 459484)",
+    "(4594842, 425888)",
+    "(425888, 4594842)"
+   ],
+   "a": 3,
+   "e": "Comprovació de coordenades UTM a Catalunya:\n• X, 6 xifres; Y, 7 xifres, en metres. ✔\n• (4594842, 425888) està girada, a (425888, 459484) li falta una xifra i (425, 4594) és en quilòmetres.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g155",
+   "tema": 14,
+   "of": null,
+   "q": "Quina associació és CORRECTA?",
+   "o": [
+    "Meridians: longitud, respecte a l'equador",
+    "Paral·lels: longitud, respecte a Greenwich",
+    "Paral·lels: latitud, respecte a l'equador",
+    "Meridians: latitud, respecte a l'equador"
+   ],
+   "a": 2,
+   "e": "Coordenades geogràfiques:\n• Paral·lels: mesuren la latitud, l'angle respecte a l'equador. ✔\n• Meridians: mesuren la longitud, l'angle respecte a Greenwich.",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g156",
+   "tema": 14,
+   "of": null,
+   "q": "Què pot passar si es llegeixen coordenades ED50 en un mapa ETRS89?",
+   "o": [
+    "Un error de fins a 200 m",
+    "Cap error, perquè són datums equivalents",
+    "Un error de pocs centímetres",
+    "Un error de fins a 2 km"
+   ],
+   "a": 0,
+   "e": "El datum:\n• ED50 i WGS84 difereixen fins a 200 m. ✔\n• ETRS89 i WGS84 són gairebé idèntics.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g157",
+   "tema": 14,
+   "of": null,
+   "q": "Quina afirmació sobre els mapes digitals és CORRECTA?",
+   "o": [
+    "L'ortofoto és un tipus de mapa vectorial",
+    "El ràster ocupa menys i no es píxela",
+    "El vectorial ocupa més i es píxela",
+    "El vectorial ocupa menys i no es píxela"
+   ],
+   "a": 3,
+   "e": "Mapes ràster i vectorials:\n• Ràster: imatge, ocupa més i es píxela en ampliar. Les ortofotos en són un cas.\n• Vectorial: entitats geomètriques, ocupa menys i no es píxela. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g158",
+   "tema": 14,
+   "of": null,
+   "q": "Què indica un camí que és gairebé paral·lel a una corba de nivell?",
+   "o": [
+    "Que segueix un curs d'aigua",
+    "Que passa per una carena",
+    "Que és quasi pla",
+    "Que té molt de pendent"
+   ],
+   "a": 2,
+   "e": "Camins i corbes de nivell:\n• Paral·lel a la corba: no guanya ni perd alçada. ✔\n• Si creua corbes, té pendent. Els cursos d'aigua les creuen perpendicularment.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g159",
+   "tema": 14,
+   "of": null,
+   "q": "Un curs d'aigua creua una corba de nivell. Com ho fa si és natural i per què?",
+   "o": [
+    "Perpendicularment, perquè segueix el màxim pendent",
+    "En paral·lel, perquè segueix la mateixa cota",
+    "Perpendicularment, perquè segueix la carena",
+    "En paral·lel, perquè segueix el màxim pendent"
+   ],
+   "a": 0,
+   "e": "Cursos d'aigua:\n• Els naturals segueixen la línia de màxim pendent. ✔\n• Els canals artificials no, i poden anar gairebé paral·lels a la corba.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g160",
+   "tema": 14,
+   "of": null,
+   "q": "Quina associació entre element del mapa i tipus és CORRECTA?",
+   "o": [
+    "Pou: lineal; ferrocarril: puntual",
+    "Pou: puntual; ferrocarril: lineal",
+    "Llac: lineal; cim: puntual",
+    "Bosc: puntual; riu: àrea"
+   ],
+   "a": 1,
+   "e": "Tipus d'elements:\n• Puntuals: cims, pous, punts quilomètrics. Lineals: rius, camins, ferrocarrils. ✔\n• Àrees: mar, llacs, boscos i construccions.",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g161",
+   "tema": 14,
+   "of": null,
+   "q": "El 10 de juliol, a quina hora oficial és el sol exactament al sud?",
+   "o": [
+    "A les 12:00",
+    "A les 14:00",
+    "A les 13:00",
+    "A les 10:00"
+   ],
+   "a": 1,
+   "e": "Hora oficial i hora solar:\n• El sol és al sud a les 12:00 solars.\n• A l'estiu, l'hora oficial va dues hores avançada: 14:00. ✔",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g162",
+   "tema": 14,
+   "of": null,
+   "q": "El 15 de gener, a les 16:00 h oficials, on és aproximadament el sol?",
+   "o": [
+    "A l'oest",
+    "Al sud-est",
+    "Al sud-oest",
+    "Al sud"
+   ],
+   "a": 2,
+   "e": "Hora oficial i hora solar:\n• A l'hivern es resta una hora: les 16:00 són les 15:00 solars.\n• A les 15:00 solars, el sol és al SO. ✔",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g163",
+   "tema": 14,
+   "of": null,
+   "q": "Veus una columna de fum amb un azimut de 225º. Cap a on és i quin rumb té qui et mira des del foc?",
+   "o": [
+    "Al sud-oest, i 45º",
+    "Al nord-oest, i 315º",
+    "Al sud-est, i 45º",
+    "Al sud-oest, i 135º"
+   ],
+   "a": 0,
+   "e": "Azimuts:\n• 225º és el sud-oest (180º sud, 270º oest).\n• El rumb invers es calcula restant 180º: 45º. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g164",
+   "tema": 14,
+   "of": null,
+   "q": "Dos observadors miren el mateix fum: l'un, amb azimut 90º; l'altre, situat més al nord i més a l'est, amb azimut 180º. On és el foc?",
+   "o": [
+    "A l'oest de tots dos observadors",
+    "Al nord de l'observador del nord i a la latitud de l'altre",
+    "A l'est de l'observador del nord i a la seva latitud",
+    "Al sud de l'observador del nord i a la latitud de l'altre"
+   ],
+   "a": 3,
+   "e": "Triangulació:\n• 90º: el foc és a l'est, a la mateixa Y que el primer.\n• 180º: el foc és just al sud del segon. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g165",
+   "tema": 14,
+   "of": null,
+   "q": "Quins són els passos per trobar al terreny un rumb que ens donen?",
+   "o": [
+    "Posar el nord al limbe i girar el mapa fins que l'agulla marqui el rumb",
+    "Posar el rumb al limbe i girar la brúixola fins que l'agulla marqui el nord",
+    "Girar el limbe fins que l'agulla marqui el rumb i caminar cap al nord",
+    "Apuntar a l'objecte i girar el limbe fins que l'agulla marqui el nord"
+   ],
+   "a": 1,
+   "e": "Ús de la brúixola:\n• Seguir un rumb donat: es posa al limbe i es gira la brúixola sencera. ✔\n• Obtenir un azimut: s'apunta a l'objecte i es gira el limbe.",
+   "p": "17-18",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g166",
+   "tema": 14,
+   "of": null,
+   "q": "Quina referència natural d'orientació és CORRECTA?",
+   "o": [
+    "Molsa dels arbres: sol créixer cap al sud",
+    "Lluna minvant: el costat il·luminat mira a l'oest",
+    "Altar de les esglésies: sol mirar cap a l'oest",
+    "Lluna creixent: el costat il·luminat mira a l'oest"
+   ],
+   "a": 3,
+   "e": "Referències aproximades:\n• Lluna creixent: oest. Lluna minvant: est. ✔\n• Molsa: nord. Altar de les esglésies: est. Plaques solars: sud.",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g167",
+   "tema": 14,
+   "of": null,
+   "q": "A quina distància és l'Estrella Polar de les dues estrelles de l'extrem del Carro?",
+   "o": [
+    "Al mig de totes dues",
+    "A dues vegades la separació entre totes dues",
+    "A quatre vegades la separació entre totes dues",
+    "A deu vegades la separació entre totes dues"
+   ],
+   "a": 2,
+   "e": "Com trobar l'Estrella Polar:\n• Les dues estrelles de l'extrem de la «cullera» de l'Ossa Major hi apunten, a quatre vegades la distància que les separa. ✔\n• També serveix la bisectriu dels angles de la W de Cassiopea.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g168",
+   "tema": 14,
+   "of": null,
+   "q": "Quants satèl·lits calen com a mínim per a una posició en 3D i quin mètode es fa servir?",
+   "o": [
+    "Quatre, per trilateració",
+    "Quatre, per triangulació",
+    "Tres, per trilateració",
+    "Tres, per triangulació"
+   ],
+   "a": 0,
+   "e": "Càlcul de la posició GNSS:\n• Trilateració: es basa en distàncies, a partir del temps del senyal, amb un mínim de quatre satèl·lits. ✔\n• La triangulació es basa en angles.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g169",
+   "tema": 14,
+   "of": null,
+   "q": "Un GPS dona una posició errònia al peu d'una paret de roca perquè el senyal hi rebota. Quin error és?",
+   "o": [
+    "La geometria dels satèl·lits",
+    "L'error intencionat",
+    "L'efecte multicamí",
+    "La propagació atmosfèrica"
+   ],
+   "a": 2,
+   "e": "Fonts d'error del GNSS:\n• Multicamí: els rebots allarguen el recorregut del senyal i la distància calculada. ✔\n• Propagació atmosfèrica: ionosfera i troposfera.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g170",
+   "tema": 14,
+   "of": null,
+   "q": "Quin sistema de navegació per satèl·lit NO té cobertura global?",
+   "o": [
+    "Galileo",
+    "GLONASS",
+    "BeiDou",
+    "NavIC"
+   ],
+   "a": 3,
+   "e": "Sistemes GNSS:\n• Globals: GPS (EUA), GLONASS (Rússia), Galileo (UE) i BeiDou (Xina).\n• NavIC cobreix l'Índia i la seva regió. ✔",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g171",
+   "tema": 14,
+   "of": null,
+   "q": "Què perd un mòbil sense dades mòbils, si té el GPS actiu?",
+   "o": [
+    "La posició i també els mapes descarregats",
+    "La descàrrega de mapes en línia, però no la posició",
+    "La posició, però no els mapes en línia",
+    "Els mapes descarregats, però no la posició"
+   ],
+   "a": 1,
+   "e": "GNSS i cobertura mòbil:\n• El senyal dels satèl·lits no depèn de la cobertura mòbil. ✔\n• Els mapes fora de línia, descarregats abans, segueixen funcionant.",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g172",
+   "tema": 14,
+   "of": null,
+   "q": "Quines característiques té la COE?",
+   "o": [
+    "Escala 1:25.000, equidistància de 10 m i ETRS89",
+    "Escala 1:25.000, equidistància de 20 m i ED50",
+    "Escala 1:50.000, equidistància de 20 m i ETRS89",
+    "Escala 1:10.000, equidistància de 5 m i WGS84"
+   ],
+   "a": 0,
+   "e": "Cartografia Operativa d'Emergències:\n• Escala 1:25.000, equidistància de 10 m, datum ETRS89, coordenades UTM i geogràfiques, i codi SOC. ✔",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g173",
+   "tema": 14,
+   "of": null,
+   "q": "Un camí fa 4 m d'amplada i té eixamplaments de 5,5 m cada 120 m. Quin tipus és segons la COE?",
+   "o": [
+    "Terciari",
+    "Secundari",
+    "Primari",
+    "No accessible a BRP"
+   ],
+   "a": 1,
+   "e": "Xarxa de camins de la COE:\n• Primari: mínim 6 m, creuament en qualsevol punt.\n• Secundari: de 3 a 5 m, amb sobreamples cada 100-150 m. ✔\n• Terciari: mínim 3 m, sense creuament segur.",
+   "p": "27",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g174",
+   "tema": 14,
+   "of": null,
+   "q": "Què significa que un camí de la COE sigui «no classificat»?",
+   "o": [
+    "Que no s'ha revisat i no se'n coneixen les característiques",
+    "Que és un corriol i no hi passen vehicles",
+    "Que no hi pot passar un camió per falta d'amplada",
+    "Que està tallat o en mal estat"
+   ],
+   "a": 0,
+   "e": "Camins no classificats:\n• Encara no s'han revisat: potser hi passa un camió, però no se sap. ✔\n• Els que no admeten camió són els no accessibles a BRP, amb vores vermelles.",
+   "p": "27-28",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g175",
+   "tema": 14,
+   "of": null,
+   "q": "Quines condicions ha de complir un punt d'aigua per ser PAIF?",
+   "o": [
+    "Més de 50 m³ i accés per a helicòpters i vehicles terrestres",
+    "Més de 1.000 m³ i accés només per a vehicles terrestres",
+    "Més de 200 m³ i accés per a helicòpters i vehicles terrestres",
+    "Més de 200 m³ i accés només per a helicòpters"
+   ],
+   "a": 2,
+   "e": "Punts d'aigua de la xarxa bàsica:\n• Capacitat superior a 200 m³ (o 120 m³ amb l'antic criteri), accés aeri i terrestre, i manteniment garantit. ✔",
+   "p": "28",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g176",
+   "tema": 14,
+   "of": null,
+   "q": "Un punt és a la secció 13 d'un quadrant SOC. A quina secció es trobarà 1 km més al sud?",
+   "o": [
+    "A la 14",
+    "A la 8",
+    "A la 23",
+    "A la 18"
+   ],
+   "a": 3,
+   "e": "Seccions del codi SOC, en 5 files de 5:\n• Es numeren d'oest a est i de nord a sud: una fila més al sud suma 5.\n• 13 + 5 = 18. ✔\n• La 14 és 1 km a l'est, i la 8, 1 km al nord.",
+   "p": "32",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g177",
+   "tema": 14,
+   "of": null,
+   "q": "Un vehicle és a la posició SOC 22AP10 i avança 1 km cap a l'est. A quin codi arriba?",
+   "o": [
+    "Al 22AQ06",
+    "Al 22AP11",
+    "Al 23AP11",
+    "Al 23AP06"
+   ],
+   "a": 3,
+   "e": "Codi SOC:\n• La secció 10 és l'última de la segona fila: cap a l'est es passa al quadrant següent.\n• Els números del quadrant creixen d'oest a est: 22 → 23, i la segona fila comença per la secció 06. ✔",
+   "p": "32",
+   "niv": "D"
+  },
+  {
+   "id": "t14-g178",
+   "tema": 14,
+   "of": null,
+   "q": "Quina superfície té la secció i quantes n'hi ha en un quadrant del codi SOC?",
+   "o": [
+    "100 hectàrees, i n'hi ha 25",
+    "100 hectàrees, i n'hi ha 5",
+    "25 hectàrees, i n'hi ha 100",
+    "10 hectàrees, i n'hi ha 25"
+   ],
+   "a": 0,
+   "e": "Seccions del codi SOC:\n• 1 × 1 km = 1.000.000 m² = 100 ha.\n• Un quadrant de 5 × 5 km en té 25. ✔",
+   "p": "32",
+   "niv": "D"
   }
  ]
 }

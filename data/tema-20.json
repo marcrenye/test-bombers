@@ -2265,6 +2265,278 @@
    "e": "Trencar la cadena de transmissió dels contaminants:\n• Manipular-lo amb guants, encapsular-lo si cal i respectar les zones netes i brutes. ✔\n• Espolsar-lo o barrejar-lo amb el net escampa els contaminants.",
    "p": "25",
    "niv": "N"
+  },
+  {
+   "id": "t20-g125",
+   "tema": 20,
+   "of": null,
+   "q": "Un ERA de 6,8 litres a 300 bar i amb una reserva del 25 %. Quina autonomia operativa té un bomber que gasta 60 l/min?",
+   "o": [
+    "30,6 minuts",
+    "34 minuts",
+    "8,5 minuts",
+    "25,5 minuts"
+   ],
+   "a": 3,
+   "e": "Autonomia = aire disponible / consum:\n• Capacitat: 6,8 × 300 = 2.040 l. Sense la reserva: 2.040 × 0,75 = 1.530 l.\n• 1.530 / 60 = 25,5 minuts. ✔\n• 34 minuts surt d'oblidar la reserva.",
+   "p": "20-22",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g126",
+   "tema": 20,
+   "of": null,
+   "q": "Una ampolla de 6,8 litres baixa de 290 a 240 bar en 5 minuts. Quin consum té el bomber?",
+   "o": [
+    "34 l/min",
+    "340 l/min",
+    "68 l/min",
+    "50 l/min"
+   ],
+   "a": 2,
+   "e": "Consum = diferència de pressió × capacitat / temps:\n• 50 × 6,8 = 340 litres.\n• 340 / 5 = 68 l/min. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g127",
+   "tema": 20,
+   "of": null,
+   "q": "Un bomber que gasta 50 l/min porta una ampolla de 6 litres i el manòmetre marca 110 bar. Quant triga a sonar l'alarma de reserva?",
+   "o": [
+    "6 minuts",
+    "13 minuts",
+    "1 minut",
+    "3 minuts"
+   ],
+   "a": 0,
+   "e": "De 110 bar a l'alarma de reserva, a 60 bar:\n• (110 − 60) × 6 = 300 litres.\n• 300 / 50 = 6 minuts. ✔\n• 13 minuts surt de comptar fins a 0 bar.",
+   "p": "19-21",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g128",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre pressió de l'ERA i avís és CORRECTA?",
+   "o": [
+    "170 bar: iniciar la sortida",
+    "110 bar: iniciar la sortida",
+    "110 bar: meitat del temps de treball",
+    "60 bar: meitat del temps de treball"
+   ],
+   "a": 1,
+   "e": "Avisos de l'ERA:\n• 170 bar: meitat del temps de treball.\n• 110 bar: sortir de la zona calenta. ✔\n• 60 bar: so continu, reserva.",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g129",
+   "tema": 20,
+   "of": null,
+   "q": "Dos bombers entren amb la mateixa pressió, 300 bar. Un gasta 40 l/min i l'altre, 80 l/min. Qui arriba abans als 110 bar?",
+   "o": [
+    "Tots dos, perquè porten la mateixa pressió",
+    "El de 40 l/min, en la meitat de temps que l'altre",
+    "El de 80 l/min, en la meitat de temps que l'altre",
+    "El de 80 l/min, en la quarta part de temps que l'altre"
+   ],
+   "a": 2,
+   "e": "Consum i autonomia:\n• Amb la mateixa ampolla, el doble de consum redueix el temps a la meitat. ✔\n• El binomi surt junt, i per tant mana qui més gasta.",
+   "p": "19-21",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g130",
+   "tema": 20,
+   "of": null,
+   "q": "Un bomber porta 35 segons quiet i torna a moure's. Què passa amb l'alarma d'immobilitat?",
+   "o": [
+    "S'havia activat, però encara no estava fixada",
+    "S'havia fixat i cal desactivar-la manualment",
+    "S'havia fixat i s'atura sola en moure's",
+    "No s'havia activat, perquè calen 60 segons"
+   ],
+   "a": 0,
+   "e": "Alarma d'immobilitat:\n• 30 segons sense moviment: s'activa.\n• 10 segons més sense moviment: queda fixada i només es para manualment. ✔",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g131",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre equip i categoria és INCORRECTA?",
+   "o": [
+    "Protecció auditiva: categoria II",
+    "Guants dielèctrics: categoria II",
+    "Mascareta autofiltrant: categoria III",
+    "Ulleres de sol: categoria I"
+   ],
+   "a": 1,
+   "e": "Categories dels EPI:\n• I: riscos mínims. II: riscos intermedis.\n• III: riscos greus o mortals, com l'electricitat. ✔",
+   "p": "4",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g132",
+   "tema": 20,
+   "of": null,
+   "q": "Uns guants per manipular nitrogen líquid a −196 °C són de categoria:",
+   "o": [
+    "No tenen categoria",
+    "II",
+    "I",
+    "III"
+   ],
+   "a": 3,
+   "e": "EPI per a temperatures extremes:\n• Categoria III: per sobre de 100 °C o per sota de −50 °C. ✔",
+   "p": "4",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g133",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre norma i equip és CORRECTA?",
+   "o": [
+    "EN 15090: guants",
+    "EN 443: casc forestal",
+    "EN 16471: casc forestal",
+    "EN 659: botes"
+   ],
+   "a": 2,
+   "e": "Normes dels EPI de bombers:\n• EN 443: casc estructural. EN 16471: casc forestal. ✔\n• EN 16473: casc de rescat. EN 15090: calçat. EN 659: guants.",
+   "p": "5-6",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g134",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre norma i vestit és CORRECTA?",
+   "o": [
+    "EN 469: forestal; EN ISO 15384: estructural",
+    "EN 469: estructural; EN ISO 15384: forestal",
+    "EN 659: estructural; EN 469: rescat tècnic",
+    "EN 443: estructural; EN 469: forestal"
+   ],
+   "a": 1,
+   "e": "Normes de vestuari:\n• EN 469: incendis estructurals, multicapa.\n• EN ISO 15384: incendis forestals, més lleuger i transpirable. ✔",
+   "p": "5-6",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g135",
+   "tema": 20,
+   "of": null,
+   "q": "Quina característica és del vestit d'intervenció lleuger?",
+   "o": [
+    "Categoria II i flames directes breus",
+    "Categoria III i flames directes breus",
+    "Categoria II i calor radiant intensa",
+    "Categoria III i tres capes"
+   ],
+   "a": 0,
+   "e": "Vestits d'intervenció:\n• Pesant: categoria III, tres capes i calor radiant intensa.\n• Lleuger: categoria II, flames breus, brases i calor moderada. ✔",
+   "p": "7-8",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g136",
+   "tema": 20,
+   "of": null,
+   "q": "Quin guant és de categoria III?",
+   "o": [
+    "El de jardineria",
+    "El de teixit ignífug per a vegetació",
+    "El rentavaixelles",
+    "El de cuir amb aramida i Kevlar"
+   ],
+   "a": 3,
+   "e": "Guants d'intervenció:\n• Pesant: cuir, categoria III. ✔\n• Vegetació: teixit ignífug, categoria II. Jardineria i rentavaixelles: categoria I.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g137",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre pictograma de la bota i propietat és CORRECTA?",
+   "o": [
+    "P: plantilla antiperforació",
+    "P: puntera reforçada",
+    "F: resistència al fred",
+    "A: aïllament elèctric"
+   ],
+   "a": 0,
+   "e": "Pictogrames de les botes:\n• F: resistència al foc. A: propietat antiestàtica.\n• P: plantilla antiperforació. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g138",
+   "tema": 20,
+   "of": null,
+   "q": "Quina diferència hi ha entre les botes forestals i les d'intervenció de cuir?",
+   "o": [
+    "Les forestals tenen més protecció tèrmica",
+    "Les forestals no poden portar plantilla antiperforació",
+    "Les forestals tenen puntera i plantilla menys robustes",
+    "Les forestals no resisteixen els hidrocarburs"
+   ],
+   "a": 2,
+   "e": "Botes de bombers:\n• Forestals: lleugeres i flexibles; poden portar puntera i plantilla, de menor robustesa. ✔\n• Totes dues tenen la sola resistent a hidrocarburs.",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g139",
+   "tema": 20,
+   "of": null,
+   "q": "Quina associació entre part de l'ERA i funció és CORRECTA?",
+   "o": [
+    "Regulador: baixa l'alta pressió de l'ampolla",
+    "Regulador: dona aire a demanda en inspirar",
+    "Manòmetre: evita les sobrepressions",
+    "Manoreductor: dona aire a demanda en inspirar"
+   ],
+   "a": 1,
+   "e": "Parts de l'ERA:\n• Manoreductor: passa d'alta a baixa pressió i porta vàlvules de seguretat.\n• Regulador: connectat a la màscara, dona aire a demanda. ✔\n• Manòmetre: indica la pressió restant.",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g140",
+   "tema": 20,
+   "of": null,
+   "q": "Què passa amb l'autonomia del bomber que connecta la caputxa de rescat a una víctima?",
+   "o": [
+    "No canvia, perquè la caputxa porta ampolla pròpia",
+    "Augmenta, perquè el bomber treballa menys",
+    "No canvia, perquè la caputxa filtra el fum",
+    "Es redueix, perquè comparteixen l'aire"
+   ],
+   "a": 3,
+   "e": "Caputxa de rescat:\n• Es connecta a l'ERA del bomber: l'aire es reparteix i cal sortir de seguida. ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t20-g141",
+   "tema": 20,
+   "of": null,
+   "q": "Una jaqueta ha tingut un producte molt tòxic i al parc no hi ha mitjans per netejar-la. Quina gestió correspon?",
+   "o": [
+    "Avançada o fora del parc",
+    "In situ",
+    "A parc, a la zona bruta",
+    "A parc, a la zona neta"
+   ],
+   "a": 0,
+   "e": "Gestió dels contaminants:\n• In situ: al mateix lloc. A parc: si no n'hi ha hagut prou.\n• Avançada: si calen maquinària o coneixements que el parc no té. ✔",
+   "p": "25-26",
+   "niv": "D"
   }
  ]
 }

@@ -4753,6 +4753,646 @@
    "e": "Llances d'escuma segons l'expansió:\n• Baixa: poc aire, més distància i bona adherència.\n• Mitjana: més aire, més volum i menys distància. ✔\n• L'aigua sola arriba més lluny que qualsevol escuma.",
    "p": "48",
    "niv": "N"
+  },
+  {
+   "id": "t13-g196",
+   "tema": 13,
+   "of": null,
+   "q": "L'aigua passa d'una mànega de 70 mm a una de 35 mm sense canviar de cabal. Què fa la velocitat?",
+   "o": [
+    "Es multiplica per 4",
+    "Es multiplica per 8",
+    "Es multiplica per 2",
+    "Es divideix per 4"
+   ],
+   "a": 0,
+   "e": "Equació de continuïtat, S₁ × v₁ = S₂ × v₂:\n• Amb la meitat de diàmetre, la secció és 4 vegades més petita i la velocitat, 4 vegades més gran. ✔\n• ×2 surt d'oblidar que la secció va amb el quadrat del diàmetre.",
+   "p": "13-14",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g197",
+   "tema": 13,
+   "of": null,
+   "q": "Quin cabal passa per una secció de 5 cm² si l'aigua circula a 4 m/s?",
+   "o": [
+    "1.200 l/min",
+    "120 l/min",
+    "20 l/min",
+    "200 l/min"
+   ],
+   "a": 1,
+   "e": "Cabal = secció × velocitat:\n• 0,0005 m² × 4 m/s = 0,002 m³/s = 2 l/s.\n• 2 × 60 = 120 l/min. ✔",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g198",
+   "tema": 13,
+   "of": null,
+   "q": "Una línia amb 600 l/min es bifurca en dues d'iguals i una d'elles, en dues més d'iguals. Quin cabal porta cadascuna d'aquestes últimes?",
+   "o": [
+    "200 l/min",
+    "100 l/min",
+    "150 l/min",
+    "300 l/min"
+   ],
+   "a": 2,
+   "e": "La suma dels cabals de sortida és igual al d'entrada:\n• Primera bifurcació: 300 + 300 l/min.\n• Segona bifurcació: 150 + 150 l/min. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g199",
+   "tema": 13,
+   "of": null,
+   "q": "Si la velocitat de l'aigua passa de 5 a 10 m/s, què fa la pressió dinàmica?",
+   "o": [
+    "Es multiplica per 2, de 0,5 a 1 bar",
+    "Es multiplica per 2, de 0,25 a 0,5 bar",
+    "Es multiplica per 4, de 0,5 a 2 bar",
+    "Es multiplica per 4, de 0,125 a 0,5 bar"
+   ],
+   "a": 3,
+   "e": "Pressió dinàmica = ½ × ρ × v²:\n• A 5 m/s: 500 × 25 = 12.500 Pa = 0,125 bar.\n• A 10 m/s: 500 × 100 = 50.000 Pa = 0,5 bar. ✔",
+   "p": "15-18",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g200",
+   "tema": 13,
+   "of": null,
+   "q": "En un tub horitzontal ideal, la pressió total és de 4 bar i l'aigua va a 10 m/s. Quina pressió marca un manòmetre?",
+   "o": [
+    "3,5 bar",
+    "4,5 bar",
+    "4 bar",
+    "3 bar"
+   ],
+   "a": 0,
+   "e": "Pressió total = estàtica + dinàmica:\n• Dinàmica: ½ × 1.000 × 10² = 50.000 Pa = 0,5 bar.\n• El manòmetre mesura l'estàtica: 4 − 0,5 = 3,5 bar. ✔",
+   "p": "15-19",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g201",
+   "tema": 13,
+   "of": null,
+   "q": "Si el cabal d'una línia passa de 200 a 600 l/min, què fan les pèrdues de càrrega?",
+   "o": [
+    "Es multipliquen per 6",
+    "Es multipliquen per 27",
+    "Es multipliquen per 3",
+    "Es multipliquen per 9"
+   ],
+   "a": 3,
+   "e": "Les pèrdues van amb el quadrat del cabal:\n• El cabal es multiplica per 3, i les pèrdues, per 3² = 9. ✔",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g202",
+   "tema": 13,
+   "of": null,
+   "q": "Es dobla la longitud d'una línia i es redueix el cabal a la meitat. Què fan les pèrdues de càrrega?",
+   "o": [
+    "Es redueixen a la quarta part",
+    "Es redueixen a la meitat",
+    "Es dupliquen",
+    "Es queden igual"
+   ],
+   "a": 1,
+   "e": "Dos efectes alhora:\n• Longitud doble: pèrdues ×2.\n• Meitat de cabal: pèrdues ×¼. En total, 2 × ¼ = ½. ✔",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g203",
+   "tema": 13,
+   "of": null,
+   "q": "Si el diàmetre d'una canonada es duplica amb el mateix cabal, en quina proporció baixen les pèrdues lineals?",
+   "o": [
+    "Es divideixen per 10",
+    "Es divideixen per 2",
+    "Es divideixen per 32",
+    "Es divideixen per 5"
+   ],
+   "a": 2,
+   "e": "Pèrdues inversament proporcionals a la cinquena potència del diàmetre:\n• 2⁵ = 32. ✔\n• 10 surt de multiplicar 2 × 5 en comptes de fer la potència.",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g204",
+   "tema": 13,
+   "of": null,
+   "q": "Una línia de 800 l/min se substitueix per dues d'iguals en paral·lel, amb el mateix cabal total. Què fan les pèrdues?",
+   "o": [
+    "Es redueixen a la meitat",
+    "No canvien, perquè el cabal total és el mateix",
+    "Es dupliquen, perquè hi ha dues línies",
+    "Es redueixen a la quarta part"
+   ],
+   "a": 3,
+   "e": "Mànegues en paral·lel:\n• Cada línia porta la meitat del cabal: 400 l/min.\n• Les pèrdues van amb el quadrat: (½)² = ¼. ✔",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g205",
+   "tema": 13,
+   "of": null,
+   "q": "Una línia té 4 mànegues de 70 mm i 2 de 45 mm. Amb 700 l/min perden 0,2 i 1,8 bar per mànega. Quina pèrdua total hi ha?",
+   "o": [
+    "6 bar",
+    "7,6 bar",
+    "4,4 bar",
+    "2 bar"
+   ],
+   "a": 2,
+   "e": "En sèrie, les pèrdues se sumen:\n• 4 × 0,2 = 0,8 bar i 2 × 1,8 = 3,6 bar.\n• 0,8 + 3,6 = 4,4 bar. ✔",
+   "p": "23-24",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g206",
+   "tema": 13,
+   "of": null,
+   "q": "Calen 6 bar a la llança, que és 30 m per sobre de la bomba. Hi ha 5 mànegues que perden 0,4 bar cadascuna. Quina pressió ha de donar la bomba?",
+   "o": [
+    "5 bar",
+    "11 bar",
+    "9 bar",
+    "8 bar"
+   ],
+   "a": 1,
+   "e": "Pressió a la bomba = llança + desnivell + pèrdues:\n• Desnivell: 30 m = 3 bar. Pèrdues: 5 × 0,4 = 2 bar.\n• 6 + 3 + 2 = 11 bar. ✔",
+   "p": "18-24",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g207",
+   "tema": 13,
+   "of": null,
+   "q": "Una llança treballa 40 m per sota de la bomba, amb 3 bar de pèrdues. La bomba dona 7 bar. Quina pressió hi arriba?",
+   "o": [
+    "8 bar",
+    "10 bar",
+    "14 bar",
+    "0 bar"
+   ],
+   "a": 0,
+   "e": "En baixar, el desnivell suma:\n• 7 + 4 − 3 = 8 bar. ✔\n• 0 bar surt de restar el desnivell.",
+   "p": "18-24",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g208",
+   "tema": 13,
+   "of": null,
+   "q": "A quina velocitat surt l'aigua per un forat situat 5 m per sota del nivell d'un dipòsit obert? (g = 10 m/s²)",
+   "o": [
+    "7 m/s",
+    "10 m/s",
+    "50 m/s",
+    "100 m/s"
+   ],
+   "a": 1,
+   "e": "Teorema de Torricelli, v = √(2 × g × h):\n• √(2 × 10 × 5) = √100 = 10 m/s. ✔",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g209",
+   "tema": 13,
+   "of": null,
+   "q": "L'alçada d'aigua sobre el forat d'un dipòsit es redueix a la quarta part. Què fa la velocitat de sortida?",
+   "o": [
+    "Es redueix a la meitat",
+    "Es redueix a la vuitena part",
+    "No canvia si el forat és el mateix",
+    "Es redueix a la quarta part"
+   ],
+   "a": 0,
+   "e": "Teorema de Torricelli:\n• La velocitat depèn de l'arrel quadrada de l'alçada: √¼ = ½. ✔\n• No depèn de la mida del forat.",
+   "p": "26",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g210",
+   "tema": 13,
+   "of": null,
+   "q": "Quina equivalència de pressions és INCORRECTA?",
+   "o": [
+    "1 bar = 100.000 Pa",
+    "1 atm = 1,013 bar",
+    "1 mmHg = 133,3 Pa",
+    "1 psi = 101.325 Pa"
+   ],
+   "a": 3,
+   "e": "Equivalències de pressió:\n• 1 psi = 6.895 Pa. 101.325 Pa és 1 atm. ✔\n• Les altres tres són correctes.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g211",
+   "tema": 13,
+   "of": null,
+   "q": "Quina d'aquestes pressions és la més alta?",
+   "o": [
+    "5 bar",
+    "45 m.c.a.",
+    "80 psi",
+    "400.000 Pa"
+   ],
+   "a": 2,
+   "e": "Totes en bar:\n• 80 psi × 6.895 = 551.600 Pa = 5,5 bar. ✔\n• 5 bar, 4 bar i 4,5 bar, respectivament.",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g212",
+   "tema": 13,
+   "of": null,
+   "q": "Una bomba és a 1.500 m d'altitud. Quina alçada d'aspiració teòrica s'hi perd aproximadament?",
+   "o": [
+    "0,2 m",
+    "1,3 m",
+    "15 m",
+    "1,9 m"
+   ],
+   "a": 3,
+   "e": "Per cada 100 m d'ascens es perden uns 0,129 m.c.a.:\n• 15 × 0,129 = 1,94 m. ✔",
+   "p": "9",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g213",
+   "tema": 13,
+   "of": null,
+   "q": "Un vacuòmetre marca −0,6 bar a l'aspiració, a nivell del mar. Quina és la pressió absoluta i fins a quina alçada pot haver pujat l'aigua?",
+   "o": [
+    "0,4 bar absoluts i uns 4 m",
+    "0,6 bar absoluts i uns 4 m",
+    "0,4 bar absoluts i uns 6 m",
+    "1,6 bar absoluts i uns 6 m"
+   ],
+   "a": 2,
+   "e": "Pressió absoluta = relativa + atmosfèrica:\n• −0,6 + 1 = 0,4 bar. ✔\n• La diferència amb l'atmosfera, 0,6 bar, equival a una columna d'uns 6 m.",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g214",
+   "tema": 13,
+   "of": null,
+   "q": "Quina pressió relativa hi ha a 20 m de fondària en aigua de mar? (ρ = 1.025 kg/m³, g = 10 m/s²)",
+   "o": [
+    "2,05 bar",
+    "3,05 bar",
+    "2 bar",
+    "20,5 bar"
+   ],
+   "a": 0,
+   "e": "Llei de Stevin, P = ρ × g × h:\n• 1.025 × 10 × 20 = 205.000 Pa = 2,05 bar. ✔\n• 3,05 bar seria, aproximadament, la pressió absoluta.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g215",
+   "tema": 13,
+   "of": null,
+   "q": "Un tub obert té 2 m d'oli de densitat relativa 0,8 sobre 3 m d'aigua. Quina pressió relativa hi ha al fons? (g = 10 m/s²)",
+   "o": [
+    "0,14 bar",
+    "0,46 bar",
+    "0,4 bar",
+    "0,5 bar"
+   ],
+   "a": 1,
+   "e": "Les pressions de cada capa se sumen:\n• Oli: 800 × 10 × 2 = 16.000 Pa. Aigua: 1.000 × 10 × 3 = 30.000 Pa.\n• Total: 46.000 Pa = 0,46 bar. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g216",
+   "tema": 13,
+   "of": null,
+   "q": "En un gat hidràulic, els èmbols tenen 2 cm i 20 cm de diàmetre. Amb 100 N al petit, quina força fa el gran?",
+   "o": [
+    "40.000 N",
+    "2.000 N",
+    "1.000 N",
+    "10.000 N"
+   ],
+   "a": 3,
+   "e": "Principi de Pascal:\n• La força es multiplica per la relació de superfícies, que és el quadrat de la de diàmetres: 10² = 100.\n• 100 × 100 = 10.000 N. ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g217",
+   "tema": 13,
+   "of": null,
+   "q": "Un cotxe de 1.200 kg enfonsat desplaça 200 litres d'aigua dolça. Quin pes aparent té? (g = 10 m/s²)",
+   "o": [
+    "10.000 N",
+    "2.000 N",
+    "12.000 N",
+    "14.000 N"
+   ],
+   "a": 0,
+   "e": "Principi d'Arquímedes:\n• Pes: 12.000 N. Empenta: 1.000 × 10 × 0,2 = 2.000 N.\n• 12.000 − 2.000 = 10.000 N. ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g218",
+   "tema": 13,
+   "of": null,
+   "q": "Quina part d'un tronc de densitat 600 kg/m³ queda fora de l'aigua dolça quan sura?",
+   "o": [
+    "El 6 %",
+    "El 16 %",
+    "El 40 %",
+    "El 60 %"
+   ],
+   "a": 2,
+   "e": "Flotació:\n• La part submergida és la relació de densitats: 600 / 1.000 = 60 %.\n• Queda fora el 40 %. ✔",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g219",
+   "tema": 13,
+   "of": null,
+   "q": "Quina parella de líquid i viscositat dinàmica és CORRECTA?",
+   "o": [
+    "Oli vegetal: 5 Pa·s",
+    "Aigua: 0,001 Pa·s",
+    "Aigua: 0,1 Pa·s",
+    "Mel: 0,065 Pa·s"
+   ],
+   "a": 1,
+   "e": "Viscositats orientatives:\n• Aigua: 0,001 Pa·s. ✔\n• Oli vegetal: de 0,065 a 0,1 Pa·s. Mel: més de 5 Pa·s.",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g220",
+   "tema": 13,
+   "of": null,
+   "q": "Com varia la viscositat en augmentar la temperatura?",
+   "o": [
+    "Baixa tant en líquids com en gasos",
+    "Puja en els líquids i baixa en els gasos",
+    "Puja tant en líquids com en gasos",
+    "Baixa en els líquids i puja en els gasos"
+   ],
+   "a": 3,
+   "e": "Viscositat i temperatura:\n• Líquids: disminueix en escalfar-se.\n• Gasos: a l'inrevés, augmenta. ✔",
+   "p": "6",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g221",
+   "tema": 13,
+   "of": null,
+   "q": "Quin d'aquests canvis NO redueix les pèrdues de càrrega lineals?",
+   "o": [
+    "Baixar el cabal amb la mateixa mànega",
+    "Escurçar la instal·lació amb el mateix cabal",
+    "Pujar la pressió de la bomba amb el mateix cabal i mànega rígida",
+    "Fer servir una mànega més llisa per dins"
+   ],
+   "a": 2,
+   "e": "De què depenen les pèrdues lineals:\n• Longitud, cabal, diàmetre i rugositat.\n• En una conducció rígida, no depenen de la pressió. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g222",
+   "tema": 13,
+   "of": null,
+   "q": "Quina relació entre fenomen i causa és CORRECTA?",
+   "o": [
+    "Cavitació: la pressió baixa fins a formar vapor",
+    "Cavitació: es tanca una vàlvula de cop",
+    "Cop d'ariet: s'obre una vàlvula a poc a poc",
+    "Cop d'ariet: la pressió baixa fins a formar vapor"
+   ],
+   "a": 0,
+   "e": "Dos fenòmens que es confonen:\n• Cop d'ariet: sobrepressió per una reducció brusca del cabal.\n• Cavitació: depressió amb bombolles de vapor que després col·lapsen. ✔",
+   "p": "27-28",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g223",
+   "tema": 13,
+   "of": null,
+   "q": "Quin d'aquests efectes és del cop d'ariet i NO de la cavitació?",
+   "o": [
+    "La pèrdua de rendiment hidràulic",
+    "El desplaçament brusc de les mànegues",
+    "L'arrencada de material del rodet",
+    "Les vibracions a l'entrada de la bomba"
+   ],
+   "a": 1,
+   "e": "Efectes de cada fenomen:\n• Cop d'ariet: ruptura de canonades, danys a vàlvules i mànegues que es mouen de cop. ✔\n• Cavitació: erosió, vibracions, soroll i menys rendiment.",
+   "p": "28",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g224",
+   "tema": 13,
+   "of": null,
+   "q": "Què passa si es tanca la sortida mentre la bomba funciona?",
+   "o": [
+    "La centrífuga perd l'encebament; la volumètrica puja el cabal",
+    "La centrífuga s'atura o descarrega; la volumètrica escalfa l'aigua",
+    "La centrífuga escalfa l'aigua; la volumètrica s'atura o descarrega",
+    "La centrífuga inverteix el sentit; la volumètrica gira en buit"
+   ],
+   "a": 2,
+   "e": "Sortida tancada:\n• Centrífuga: el rodet segueix girant, dona només pressió i l'aigua s'escalfa. ✔\n• Volumètrica: s'atura o necessita un by-pass o una vàlvula de sobrepressió.",
+   "p": "29-31",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g225",
+   "tema": 13,
+   "of": null,
+   "q": "Quina bomba és volumètrica i rotativa?",
+   "o": [
+    "La de pistó",
+    "La peristàltica",
+    "La turbobomba",
+    "La de membrana"
+   ],
+   "a": 1,
+   "e": "Classificació de les bombes:\n• Volumètriques rotatives: engranatges, lòbuls, paletes i peristàltica. ✔\n• Volumètriques alternatives: pistó i membrana.\n• La turbobomba és centrífuga.",
+   "p": "31-33",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g226",
+   "tema": 13,
+   "of": null,
+   "q": "Segons les corbes del manual, a 2.400 rpm la bomba dona 300 l/min a 20 bar. Què passa si se'n treuen 400 l/min a les mateixes rpm?",
+   "o": [
+    "La pressió cau a 10 bar",
+    "La pressió puja a 30 bar",
+    "La pressió cau a 15 bar",
+    "La pressió es manté a 20 bar"
+   ],
+   "a": 0,
+   "e": "Corba P/Q de la bomba centrífuga:\n• A 2.400 rpm i 400 l/min: 10 bar. ✔\n• Per mantenir 20 bar amb 400 l/min, cal pujar a 2.800 rpm.",
+   "p": "35",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g227",
+   "tema": 13,
+   "of": null,
+   "q": "Segons les corbes del manual, a quines revolucions cal posar la bomba per tenir 300 l/min a 30 bar?",
+   "o": [
+    "A gairebé 2.400 rpm",
+    "A gairebé 3.600 rpm",
+    "A gairebé 1.800 rpm",
+    "A gairebé 3.000 rpm"
+   ],
+   "a": 3,
+   "e": "Lectura de les corbes de la bomba:\n• 1.800 rpm: 30 bar, però només a cabal zero.\n• 2.400 rpm: 300 l/min a 20 bar.\n• Gairebé 3.000 rpm: 300 l/min a 30 bar. ✔",
+   "p": "35",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g228",
+   "tema": 13,
+   "of": null,
+   "q": "Un hidrant marca 5 bar en estàtic i un altre, 3 bar. Quin és millor?",
+   "o": [
+    "El de 3 bar, perquè tindrà menys pèrdues",
+    "No es pot saber sense mirar el cabal que donen",
+    "El de 5 bar, perquè donarà més cabal",
+    "Són iguals, perquè la bomba compensa la pressió"
+   ],
+   "a": 1,
+   "e": "Corba característica d'un hidrant:\n• La pressió estàtica no indica el cabal: pot caure en picat en obrir. ✔\n• Interessa la capacitat de donar cabal, perquè la pressió la posa la bomba.",
+   "p": "36",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g229",
+   "tema": 13,
+   "of": null,
+   "q": "La mateixa instal·lació passa de ser horitzontal a pujar 100 m, sense canviar les rpm. Com canvia el punt de funcionament?",
+   "o": [
+    "Més pressió i menys cabal",
+    "Més pressió i el mateix cabal",
+    "10 bar més i el mateix cabal",
+    "Menys pressió i més cabal"
+   ],
+   "a": 0,
+   "e": "Punt de funcionament:\n• Horitzontal: 17 bar i 340 l/min. Amb 100 m: 22 bar i 270 l/min. ✔\n• La pressió no puja 10 bar, perquè el cabal baixa i també les pèrdues.",
+   "p": "38",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g230",
+   "tema": 13,
+   "of": null,
+   "q": "Quanta aigua cal per omplir una línia de 3 mànegues de 70 mm i 2 de 45 mm, de 20 metres cadascuna?",
+   "o": [
+    "231 litres",
+    "385 litres",
+    "291 litres",
+    "251 litres"
+   ],
+   "a": 2,
+   "e": "Capacitat de les mànegues de 20 m:\n• 70 mm: 3 × 77 = 231 litres. 45 mm: 2 × 30 = 60 litres.\n• Total: 291 litres. ✔",
+   "p": "40-41",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g231",
+   "tema": 13,
+   "of": null,
+   "q": "Quina associació entre mànega i plegat o desplegament és CORRECTA?",
+   "o": [
+    "45 mm: madeixa i desplegament per tracció",
+    "25 mm: només rotlle simple i desplegament per tracció",
+    "70 mm: rotlle doble i desplegament per llançament",
+    "70 mm: rotlle simple i desplegament per tracció"
+   ],
+   "a": 3,
+   "e": "Plegat de les mànegues:\n• 25 mm: simple, doble o madeixa; desplegament per llançament.\n• 45 mm: simple; per llançament o tracció.\n• 70 mm: simple; per tracció. ✔",
+   "p": "40-41",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g232",
+   "tema": 13,
+   "of": null,
+   "q": "Quina diferència hi ha entre una mànega i un manegot?",
+   "o": [
+    "El manegot és flexible i porta ràcord Barcelona",
+    "El manegot és semirígid i porta ràcord Storz",
+    "El manegot és flexible i porta ràcord Storz",
+    "El manegot és semirígid i porta ràcord Barcelona"
+   ],
+   "a": 1,
+   "e": "Mànega i manegot:\n• Mànega: flexible, col·lapsa amb depressió, ràcord Barcelona.\n• Manegot: semirígid, amb espires d'acer, per aspirar i amb ràcord Storz. ✔",
+   "p": "42",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g233",
+   "tema": 13,
+   "of": null,
+   "q": "Amb la mateixa pressió i el mateix cabal, quin raig exigeix menys força al bomber?",
+   "o": [
+    "El raig tens",
+    "El con d'atac de 30º",
+    "El con d'atac de 50º",
+    "La cortina de protecció"
+   ],
+   "a": 3,
+   "e": "Reacció del raig segons la forma:\n• Raig tens: tota la força és cap endavant i la reacció és màxima.\n• Con molt obert: les components laterals es contraresten i la reacció és la mínima. ✔",
+   "p": "44-45",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g234",
+   "tema": 13,
+   "of": null,
+   "q": "Quina associació entre llança i regulació és CORRECTA?",
+   "o": [
+    "Cabal variable: cabal i forma del raig, per separat",
+    "Automàtica: manté constant el cabal",
+    "Selectora: cabal i forma del raig, per separat",
+    "Selectora: cabal i forma del raig, alhora"
+   ],
+   "a": 2,
+   "e": "Tipus de llança:\n• Cabal variable: el capçal canvia alhora cabal i forma.\n• Selectora: comandaments independents. ✔\n• Automàtica: intenta mantenir constant la pressió a la punta.",
+   "p": "45-47",
+   "niv": "D"
+  },
+  {
+   "id": "t13-g235",
+   "tema": 13,
+   "of": null,
+   "q": "Per què un monitor portàtil no pot treballar per sota de 30º o 35º?",
+   "o": [
+    "Perquè la reacció el faria lliscar cap enrere",
+    "Perquè el raig perdria tota la pressió",
+    "Perquè la reacció l'enfonsaria al terra",
+    "Perquè la turbina d'oscil·lació s'aturaria"
+   ],
+   "a": 0,
+   "e": "Estabilitat del monitor portàtil:\n• Per sobre d'aquest angle, la component vertical de la reacció el prem contra el terra.\n• Per sota, domina l'horitzontal i podria lliscar enrere. ✔",
+   "p": "48",
+   "niv": "D"
   }
  ]
 }

@@ -2901,6 +2901,294 @@
    "e": "Manteniment dels EPI (RD 773/1997):\n• Ús, emmagatzematge, manteniment, neteja, desinfecció i reparació segons les instruccions del fabricant. ✔\n• Els delegats i la Inspecció en poden vigilar el compliment, però no en dicten les instruccions.",
    "p": "23",
    "niv": "N"
+  },
+  {
+   "id": "t03-g141",
+   "tema": 3,
+   "of": null,
+   "q": "Una empresa té 49 treballadors fixos i un de contractat durant 150 dies en l'últim any. Quants delegats de prevenció li corresponen?",
+   "o": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 2,
+   "e": "Càlcul dels delegats (art. 35 de la Llei 31/1995):\n• Cada 200 dies treballats o fracció compten com un treballador més: 49 + 1 = 50.\n• De 50 a 100 treballadors: 2 delegats. ✔\n• De 31 a 49 en seria 1.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g142",
+   "tema": 3,
+   "of": null,
+   "q": "Com es compta, per fixar el nombre de delegats, un treballador amb contracte de 18 mesos?",
+   "o": [
+    "Segons els dies treballats durant l'any anterior",
+    "No es compta, perquè no és indefinit",
+    "Com mig treballador, per ser temporal",
+    "Com un treballador fix de plantilla"
+   ],
+   "a": 3,
+   "e": "Còmput de temporals (art. 35):\n• Contracte de més d'un any: com a fix. ✔\n• Contracte de fins a un any: un treballador per cada 200 dies o fracció.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g143",
+   "tema": 3,
+   "of": null,
+   "q": "Una empresa de 40 treballadors ha de tenir:",
+   "o": [
+    "Dos delegats de prevenció i cap comitè de seguretat i salut",
+    "Un delegat de prevenció i cap comitè de seguretat i salut",
+    "Dos delegats de prevenció i un comitè de seguretat i salut",
+    "Un delegat de prevenció i un comitè de seguretat i salut"
+   ],
+   "a": 1,
+   "e": "Òrgans segons la plantilla:\n• De 31 a 49 treballadors: 1 delegat de prevenció. ✔\n• El comitè és obligatori a partir de 50 treballadors.",
+   "p": "13-15",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g144",
+   "tema": 3,
+   "of": null,
+   "q": "Quina composició i freqüència de reunió té el comitè de seguretat i salut?",
+   "o": [
+    "Paritari, amb reunió trimestral i quan ho demani una part",
+    "Amb majoria de delegats, amb reunió trimestral",
+    "Amb majoria de l'empresa, amb reunió semestral",
+    "Paritari, amb reunió mensual i quan ho demani una part"
+   ],
+   "a": 0,
+   "e": "Comitè de seguretat i salut:\n• Tants delegats de prevenció com representants de l'empresa. ✔\n• Es reuneix cada trimestre i sempre que ho sol·liciti una de les parts.",
+   "p": "15",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g145",
+   "tema": 3,
+   "of": null,
+   "q": "Quina associació entre tipus de roba química i protecció és CORRECTA?",
+   "o": [
+    "Tipus 6: pols i partícules sòlides en suspensió",
+    "Tipus 4: líquids polvoritzats en forma d'esprai",
+    "Tipus 5: líquids a broll en forma de raig a pressió",
+    "Tipus 3: petites esquitxades de líquids"
+   ],
+   "a": 1,
+   "e": "Tipus de roba de protecció química:\n• 3: raig a pressió. 4: polvoritzacions. ✔\n• 5: partícules sòlides. 6: petites esquitxades.\n• 1 i 2: gasos i vapors, amb costures estanques o no.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g146",
+   "tema": 3,
+   "of": null,
+   "q": "Quina norma correspon a la roba química de tipus 5?",
+   "o": [
+    "UNE-EN ISO 13982-1",
+    "UNE-EN 13034",
+    "UNE-EN 943-1",
+    "UNE-EN 14605"
+   ],
+   "a": 0,
+   "e": "Normes de la roba química:\n• Tipus 1 i 2: UNE-EN 943-1 (i 943-2 per al tipus 1).\n• Tipus 3 i 4: UNE-EN 14605.\n• Tipus 5: UNE-EN ISO 13982-1. ✔\n• Tipus 6: UNE-EN 13034.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g147",
+   "tema": 3,
+   "of": null,
+   "q": "Quins dos tipus de roba química comparteixen la norma UNE-EN 14605?",
+   "o": [
+    "El 1 i el 2",
+    "El 4 i el 5",
+    "El 3 i el 4",
+    "El 5 i el 6"
+   ],
+   "a": 2,
+   "e": "Normes de la roba química:\n• 14605: tipus 3 (broll) i tipus 4 (polvorització). ✔\n• 943-1: tipus 1 i 2.\n• 13982-1: tipus 5. 13034: tipus 6.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g148",
+   "tema": 3,
+   "of": null,
+   "q": "Quins vestits químics són de material transpirable segons el temari?",
+   "o": [
+    "Els de tipus 3 i 4",
+    "Els de tipus 2 i 3",
+    "Els de tipus 1 i 2",
+    "Els de tipus 5 i 6"
+   ],
+   "a": 3,
+   "e": "Materials de la roba química:\n• Tipus 1, 2 i 3: no transpirables.\n• Tipus 4: pot ser transpirable o no.\n• Tipus 5 i 6: transpirables. ✔",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g149",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la INT.SEGU.001, quin vestit correspon al nivell 2 de risc mitjà?",
+   "o": [
+    "L'equip del nivell 0 pesat amb ERA",
+    "El químic i biològic de tipus 5",
+    "El químic i biològic de tipus 3",
+    "El químic i biològic de tipus 1"
+   ],
+   "a": 2,
+   "e": "Nivell 2 de protecció:\n• Bàsic i risc baix: tipus 5.\n• Risc mitjà i risc alt: tipus 3. ✔\n• Nivell 3: tipus 1. Nivell 1: nivell 0 pesat amb ERA.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g150",
+   "tema": 3,
+   "of": null,
+   "q": "Què diferencia el risc alt del risc mitjà dins del nivell 2 de protecció?",
+   "o": [
+    "Que cal un vestit de tipus 1 en lloc de tipus 3",
+    "Que hi ha a més risc d'incendi, tall o estructural",
+    "Que només es fan tasques auxiliars amb risc biològic",
+    "Que el producte pot entrar en contacte amb la pell"
+   ],
+   "a": 1,
+   "e": "Nivell 2 (INT.SEGU.001):\n• Risc mitjà: possible contacte amb el producte, tipus 3.\n• Risc alt: el mateix, amb risc d'incendi, tall o estructural, també tipus 3. ✔\n• Tasques auxiliars amb risc biològic: nivell 2 bàsic, tipus 5.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g151",
+   "tema": 3,
+   "of": null,
+   "q": "Quin d'aquests riscos és de categoria I d'EPI?",
+   "o": [
+    "El contacte amb superfícies calentes de menys de 50 °C",
+    "El contacte amb superfícies calentes de menys de 100 °C",
+    "L'exposició a sorolls que poden ser nocius",
+    "El tall amb una serra de cadena accionada a mà"
+   ],
+   "a": 0,
+   "e": "Categories d'EPI (Reglament UE 2016/425):\n• I: lesions superficials, neteja feble, superfícies de menys de 50 °C, llum solar i temps no extrem. ✔\n• III: riscos molt greus, com sorolls nocius, serres de cadena o caigudes d'altura.",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g152",
+   "tema": 3,
+   "of": null,
+   "q": "A partir de quines temperatures equivalents de l'aire un EPI és de categoria III?",
+   "o": [
+    "Des de 250 °C o des de -50 °C cap avall",
+    "Des de 100 °C o des de -20 °C cap avall",
+    "Des de 50 °C o des de -100 °C cap avall",
+    "Des de 100 °C o des de -50 °C cap avall"
+   ],
+   "a": 3,
+   "e": "Riscos tèrmics de categoria III:\n• Ambients calorosos: efectes comparables a 100 °C o més.\n• Ambients freds: efectes comparables a -50 °C o menys. ✔\n• Els 50 °C són el límit de superfícies calentes de la categoria I.",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g153",
+   "tema": 3,
+   "of": null,
+   "q": "Quina classificació dels EPI dels bombers és CORRECTA?",
+   "o": [
+    "Guants mecànics: tipus A, B i C",
+    "Calçat de bomber: nivells de l'1 al 5",
+    "Guants químics: tipus A, B i C",
+    "Guants químics: tipus F1, F2 i F3"
+   ],
+   "a": 2,
+   "e": "Classificacions pròpies de cada EPI:\n• Guants mecànics: nivells de l'1 al 5.\n• Guants químics: tipus A, B i C. ✔\n• Calçat de bomber: F1, F2 i F3.",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g154",
+   "tema": 3,
+   "of": null,
+   "q": "Fins quan està protegit contra l'acomiadament un treballador designat per a la prevenció?",
+   "o": [
+    "Fins al dia que acaba les seves funcions",
+    "Fins a un any després d'acabar les seves funcions",
+    "Fins a sis mesos després d'acabar les seves funcions",
+    "Fins a dos anys després d'acabar les seves funcions"
+   ],
+   "a": 1,
+   "e": "Garanties dels treballadors designats:\n• Durant l'exercici de les funcions i fins un any després. ✔\n• També tenen prioritat de permanència a l'empresa.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g155",
+   "tema": 3,
+   "of": null,
+   "q": "En quin d'aquests casos cal la presència dels recursos preventius?",
+   "o": [
+    "Quan l'empresa supera els 50 treballadors",
+    "Quan ho demana un treballador qualsevol",
+    "Quan hi ha una visita d'un client",
+    "Quan ho exigeix la Inspecció de Treball"
+   ],
+   "a": 3,
+   "e": "Presència de recursos preventius (art. 32):\n• Riscos que es poden agreujar, processos perillosos o requeriment de la ITSS. ✔\n• Els 50 treballadors són el llindar del comitè de seguretat i salut.",
+   "p": "12",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g156",
+   "tema": 3,
+   "of": null,
+   "q": "Quan és obligatori el reconeixement mèdic, sense consentiment del treballador?",
+   "o": [
+    "Quan és imprescindible per avaluar els efectes de la feina",
+    "Quan el demana el comitè de seguretat i salut",
+    "Quan el treballador fa menys d'un any que hi treballa",
+    "Quan l'empresa el fa cada any a tota la plantilla"
+   ],
+   "a": 0,
+   "e": "Vigilància de la salut (art. 22):\n• Regla general: voluntària, amb el consentiment del treballador.\n• Excepció: reconeixements imprescindibles, per exemple per verificar si l'estat de salut és un perill. ✔",
+   "p": "8",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g157",
+   "tema": 3,
+   "of": null,
+   "q": "Quina afirmació sobre l'acció preventiva és INCORRECTA?",
+   "o": [
+    "Cal prioritzar la protecció individual sobre la col·lectiva",
+    "Cal tenir en compte l'evolució de la tècnica",
+    "Cal adaptar la feina a la persona",
+    "Cal substituir el que és perillós pel que ho és menys"
+   ],
+   "a": 0,
+   "e": "Principis de l'acció preventiva (art. 15):\n• Té prioritat la protecció col·lectiva; l'individual arriba quan aquella no és suficient. ✔\n• Substituir el que és perillós, seguir la tècnica i adaptar la feina són principis de la llei.",
+   "p": "3-5",
+   "niv": "D"
+  },
+  {
+   "id": "t03-g158",
+   "tema": 3,
+   "of": null,
+   "q": "Quin d'aquests elements es considera EPI segons el temari?",
+   "o": [
+    "L'uniforme de feina corrent",
+    "El material esportiu",
+    "L'equip d'autodefensa",
+    "La crema de protecció solar"
+   ],
+   "a": 3,
+   "e": "Definició d'EPI (RD 773/1997):\n• Les cremes de protecció i les pomades figuren a l'annex I com a protecció de la pell. ✔\n• Roba corrent, material d'autodefensa i material esportiu en queden exclosos.",
+   "p": "24",
+   "niv": "D"
   }
  ]
 }

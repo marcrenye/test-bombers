@@ -1410,6 +1410,150 @@
    "e": "Àrees funcionals del SISCOM:\n• Operacions: dirigeix els recursos operatius sobre el terreny. ✔\n• Planificació: recull i difon la informació, i prepara el pla.\n• Logística: materials i serveis.\n• Suport: engloba la planificació i la logística.",
    "p": "10",
    "niv": "N"
+  },
+  {
+   "id": "t22-g073",
+   "tema": 22,
+   "of": null,
+   "q": "El cap d'intervenció dirigeix 4 línies i l'incendi es torna violent i molt canviant. Què ha de fer amb el tram de control?",
+   "o": [
+    "Mantenir-lo, perquè és entre 3 i 5",
+    "Ampliar-lo, fins a un màxim de 7 línies",
+    "Reduir-lo, delegant en altres comandaments",
+    "Ampliar-lo, assumint més línies"
+   ],
+   "a": 2,
+   "e": "Tram de control:\n• La majoria de vegades és d'entre 3 i 5 línies directes.\n• Si l'incident és d'evolució ràpida o complex, cal reduir-lo al mínim. ✔\n• Si la situació és estable, es pot ampliar.",
+   "p": "8-9",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g074",
+   "tema": 22,
+   "of": null,
+   "q": "Un cap ha de supervisar 12 equips amb trams de control de 4. Quants comandaments intermedis li calen?",
+   "o": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "a": 3,
+   "e": "Tram de control:\n• 12 equips / 4 equips per comandament = 3 comandaments. ✔\n• El cap passa de 12 línies directes a només 3.",
+   "p": "8-9",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g075",
+   "tema": 22,
+   "of": null,
+   "q": "Un bomber demana una eina al binomi del costat per ràdio. Trenca la cadena de comandament?",
+   "o": [
+    "No, perquè compartir o demanar informació és permès",
+    "Sí, perquè ho ha de demanar al cap d'intervenció",
+    "No, perquè la cadena només afecta els comandaments",
+    "Sí, perquè cada unitat només parla amb el seu superior"
+   ],
+   "a": 0,
+   "e": "Cadena de comandament:\n• Ordena qui dona ordres i a qui es reporta.\n• No ha d'impedir que el personal es comuniqui directament entre si. ✔",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g076",
+   "tema": 22,
+   "of": null,
+   "q": "Quin principi trenca un equip que rep ordres contradictòries de dos comandaments?",
+   "o": [
+    "L'estructura modular",
+    "La línia de comandament",
+    "La planificació per objectius",
+    "El tram de control"
+   ],
+   "a": 1,
+   "e": "Principis +1/−1:\n• Línia: cada unitat respon davant d'un únic superior. ✔\n• Cadena: cada comandament dirigeix només els seus.\n• Tram de control: nombre de línies que supervisa cada comandament.",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g077",
+   "tema": 22,
+   "of": null,
+   "q": "En un incendi forestal, un comandament dirigeix el flanc dret amb comunicacions pròpies. Què està dirigint?",
+   "o": [
+    "Una àrea funcional",
+    "Una zona",
+    "Un sector",
+    "Un grup"
+   ],
+   "a": 2,
+   "e": "Organització dels recursos:\n• Grup: diversos equips al voltant d'una maniobra.\n• Sector: àrea geogràfica o funció, amb un comandament i, si cal, un canal propi. ✔\n• Zona: inclou diversos sectors.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g078",
+   "tema": 22,
+   "of": null,
+   "q": "Quina associació entre concepte i exemple és CORRECTA?",
+   "o": [
+    "Equip: un binomi; tasca: obrir una porta",
+    "Equip: tres binomis; tasca: ventilar tot l'edifici",
+    "Grup: un sol binomi; maniobra: una zona de l'incident",
+    "Maniobra: un vehicle; grup: una tasca concreta"
+   ],
+   "a": 0,
+   "e": "Organització dels recursos:\n• Equip: un sol recurs, com un binomi o un vehicle. Tasca: acció pràctica i concreta. ✔\n• Maniobra: conjunt coordinat d'accions tàctiques.\n• Grup: diversos equips.",
+   "p": "11",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g079",
+   "tema": 22,
+   "of": null,
+   "q": "Falta gasoil, cal actualitzar el mapa i ordenar un atac pel flanc. A quines àrees correspon, per aquest ordre?",
+   "o": [
+    "Planificació, logística i operacions",
+    "Logística, planificació i operacions",
+    "Logística, operacions i planificació",
+    "Operacions, planificació i logística"
+   ],
+   "a": 1,
+   "e": "Àrees funcionals del SISCOM:\n• Logística: combustible, avituallament, transport i comunicacions.\n• Planificació: informació, mapes i documentació del PAI.\n• Operacions: executa el PAI. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g080",
+   "tema": 22,
+   "of": null,
+   "q": "Qui estableix l'estratègia, qui documenta el PAI i qui l'executa?",
+   "o": [
+    "Comandament, operacions i planificació",
+    "Planificació, comandament i operacions",
+    "Operacions, logística i comandament",
+    "Comandament, planificació i operacions"
+   ],
+   "a": 3,
+   "e": "El PAI i les àrees del SISCOM:\n• Comandament: estratègia, objectius i prioritats.\n• Planificació: prepara i documenta el PAI. Operacions: l'executa. ✔",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t22-g081",
+   "tema": 22,
+   "of": null,
+   "q": "En un servei petit no s'ha desplegat l'àrea de logística. Qui n'assumeix les funcions?",
+   "o": [
+    "La sala de control",
+    "L'àrea de planificació",
+    "Ningú, perquè no calen",
+    "El cap d'intervenció"
+   ],
+   "a": 3,
+   "e": "Estructura modular:\n• Només es despleguen les posicions necessàries.\n• El cap d'intervenció assumeix les funcions que no s'han desplegat. ✔",
+   "p": "8-10",
+   "niv": "D"
   }
  ]
 }

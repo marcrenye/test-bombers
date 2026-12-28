@@ -2962,6 +2962,294 @@
    "e": "Divulgació i autoprotecció:\n• Ensenya a la població com protegir-se, amb coneixements senzills però vitals. ✔\n• No substitueix els serveis d'emergència ni la planificació.",
    "p": "33",
    "niv": "N"
+  },
+  {
+   "id": "t21-g146",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre fase del cicle i acció és CORRECTA?",
+   "o": [
+    "Reducció: prohibir construir en zona inundable",
+    "Preparació: reforçar una estructura vulnerable",
+    "Reducció: fer un simulacre d'evacuació",
+    "Resposta: actualitzar els plans amb l'experiència"
+   ],
+   "a": 0,
+   "e": "Fases del cicle d'emergències:\n• Reducció: regulació urbanística, barreres i reforç d'estructures. ✔\n• Preparació: plans, formació i simulacres. Resposta: rescat, evacuació i avisos.\n• Recuperació: reconstruir, avaluar i actualitzar plans.",
+   "p": "5-7",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g147",
+   "tema": 21,
+   "of": null,
+   "q": "Després d'un incendi, s'avalua l'actuació i es modifiquen els protocols. A quina fase correspon?",
+   "o": [
+    "Preparació",
+    "Reducció",
+    "Resposta",
+    "Recuperació"
+   ],
+   "a": 3,
+   "e": "Avaluar i actualitzar plans:\n• És part de la recuperació, el moment d'incorporar l'experiència viscuda. ✔\n• La redacció inicial i la implantació dels plans són de la preparació.",
+   "p": "6-7",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g148",
+   "tema": 21,
+   "of": null,
+   "q": "Un barri es trasllada fora d'una zona inundable. Quin factor del risc s'ha reduït?",
+   "o": [
+    "El perill",
+    "La vulnerabilitat",
+    "L'exposició",
+    "La probabilitat"
+   ],
+   "a": 2,
+   "e": "Risc = perill × vulnerabilitat × exposició:\n• El riu es pot continuar desbordant igual: el perill no canvia.\n• Ja no hi ha ningú en contacte amb el perill: baixa l'exposició. ✔",
+   "p": "8-9",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g149",
+   "tema": 21,
+   "of": null,
+   "q": "Es reforcen els edificis d'una zona sísmica i no se'n mou ningú. Quin factor canvia i quin no?",
+   "o": [
+    "Baixen el perill i l'exposició",
+    "Baixa la vulnerabilitat, i l'exposició no canvia",
+    "Baixa el perill, i la vulnerabilitat no canvia",
+    "Baixa l'exposició, i la vulnerabilitat no canvia"
+   ],
+   "a": 1,
+   "e": "Components del risc:\n• Vulnerabilitat: capacitat de resistir l'impacte. ✔\n• Exposició: nombre d'elements en contacte amb el perill i durant quant de temps.",
+   "p": "8-9",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g150",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre risc i classificació és CORRECTA?",
+   "o": [
+    "Pandèmia: natural",
+    "Accident d'autocar: tecnològic",
+    "Concert massiu: tecnològic",
+    "Allau: antròpic"
+   ],
+   "a": 0,
+   "e": "Classificació dels riscos:\n• Naturals: meteorològics, geològics i biològics, com les pandèmies. ✔\n• Tecnològics: químics, nuclears i industrials.\n• Antròpics: accidents col·lectius i grans aglomeracions.",
+   "p": "9-10",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g151",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre norma i matèria és CORRECTA?",
+   "o": [
+    "Llei 17/2015: prevenció i extinció d'incendis de Catalunya",
+    "Llei 4/1997: Sistema Nacional de Protecció Civil",
+    "Llei 5/1994: protecció civil de Catalunya",
+    "Llei 4/1997: protecció civil de Catalunya"
+   ],
+   "a": 3,
+   "e": "Marc legal:\n• Llei 5/1994: serveis de prevenció i extinció d'incendis i salvaments de Catalunya.\n• Llei 4/1997: protecció civil de Catalunya. ✔\n• Llei 17/2015: Sistema Nacional de Protecció Civil.",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g152",
+   "tema": 21,
+   "of": null,
+   "q": "En una emergència d'interès nacional, qui en té la direcció i qui, la direcció operativa?",
+   "o": [
+    "La UME i el ministre de Defensa",
+    "El conseller d'Interior i la UME",
+    "El ministre de l'Interior i la UME",
+    "El president del Govern i la Guàrdia Civil"
+   ],
+   "a": 2,
+   "e": "Emergència d'interès nacional:\n• La UME n'assumeix la direcció operativa, sota la direcció del ministre de l'Interior. ✔",
+   "p": "15-16",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g153",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació sobre el mecanisme europeu és CORRECTA?",
+   "o": [
+    "ECPP: sistema de vigilància per satèl·lit",
+    "ERCC: centre de Brussel·les actiu les 24 hores",
+    "Copernicus: centre que rep les peticions d'ajuda",
+    "ERCC: base de dades de mòduls certificats"
+   ],
+   "a": 1,
+   "e": "Mecanisme Europeu de Protecció Civil:\n• ERCC: rep les peticions i coordina les ajudes. ✔\n• ECPP: registre dels mòduls disponibles. Copernicus: eina de vigilància i alerta.",
+   "p": "16-18",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g154",
+   "tema": 21,
+   "of": null,
+   "q": "Un accident ferroviari amb molts ferits: quin pla té previst Catalunya, segons la Guia corregida?",
+   "o": [
+    "Un pla d'actuació del PROCICAT",
+    "El TRANSCAT, com a pla especial",
+    "Un pla d'autoprotecció de l'operador",
+    "El FERROCAT, com a pla especial"
+   ],
+   "a": 0,
+   "e": "Emergències ferroviàries:\n• La Guia va suprimir el FERROCAT de la llista de plans especials.\n• Hi ha el PROCICAT-ferrocarril, un pla d'actuació del PROCICAT. ✔",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g155",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre pla i risc és INCORRECTA?",
+   "o": [
+    "TRANSCAT: transport de mercaderies perilloses",
+    "CAMCAT: contaminació de rius",
+    "PLASEQTA: químic a Tarragona",
+    "RADCAT: risc radiològic"
+   ],
+   "a": 1,
+   "e": "Plans especials:\n• CAMCAT: contaminació del medi marí. ✔\n• La contaminació de rius té un pla d'actuació del PROCICAT.",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g156",
+   "tema": 21,
+   "of": null,
+   "q": "Quina diferència hi ha entre el PAM i el PBEM d'un municipi?",
+   "o": [
+    "El PAM l'aprova la Generalitat; el PBEM, l'Estat",
+    "El PAM és per a empreses; el PBEM, per a edificis públics",
+    "El PAM és per a un risc especial; el PBEM, per als no especials",
+    "El PAM és per als riscos no especials; el PBEM, per a un d'especial"
+   ],
+   "a": 2,
+   "e": "Plans municipals, integrats en el DUPROCIM:\n• PAM: desenvolupa un pla especial al municipi, com l'INFOCAT.\n• PBEM: multirisc, per als riscos no especials. ✔",
+   "p": "19-20",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g157",
+   "tema": 21,
+   "of": null,
+   "q": "Cada quant s'ha de revisar com a mínim un pla de protecció civil i en quina etapa del seu cicle?",
+   "o": [
+    "Cada 10 anys, en l'aprovació",
+    "Cada 4 anys, en la implantació",
+    "Cada 2 anys, en el manteniment",
+    "Cada 4 anys, en el manteniment"
+   ],
+   "a": 3,
+   "e": "Cicle de vida d'un pla:\n• Redacció, aprovació, implantació, manteniment, i simulacres i avaluació.\n• Manteniment: revisió periòdica, com a mínim cada 4 anys. ✔",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g158",
+   "tema": 21,
+   "of": null,
+   "q": "Quina funció correspon al gabinet d'informació i no al consell assessor?",
+   "o": [
+    "Aportar criteri d'alts càrrecs dels organismes",
+    "Declarar l'activació del pla",
+    "Canalitzar la informació a la població",
+    "Donar suport a la direcció en la valoració"
+   ],
+   "a": 2,
+   "e": "Comitè d'emergències:\n• Consell assessor: alts càrrecs i especialistes que assessoren la direcció.\n• Gabinet d'informació: comunicació a la ciutadania. ✔\n• Activar el pla és funció de la direcció.",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g159",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre grup actuant i coordinador és CORRECTA?",
+   "o": [
+    "Sanitari: Creu Roja",
+    "Logístic: DG de Protecció Civil",
+    "Ordre: policies locals",
+    "Logístic: Creu Roja"
+   ],
+   "a": 1,
+   "e": "Coordinadors dels grups actuants:\n• Intervenció: Bombers. Sanitari: SEM. Ordre: Mossos d'Esquadra.\n• Logístic: Direcció General de Protecció Civil. ✔",
+   "p": "24-26",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g160",
+   "tema": 21,
+   "of": null,
+   "q": "Qui fa la funció d'atenció psicològica als afectats, segons els plans?",
+   "o": [
+    "El grup sanitari",
+    "El grup d'experts",
+    "El grup logístic",
+    "El grup d'ordre"
+   ],
+   "a": 0,
+   "e": "Grup sanitari, coordinat pel SEM:\n• Assistència, transport sanitari i atenció psicològica. ✔\n• El grup logístic atén la població afectada amb acollida i subministraments.",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g161",
+   "tema": 21,
+   "of": null,
+   "q": "Un núvol tòxic arriba a un poble en pocs minuts. Quina mesura és la més adequada, en general?",
+   "o": [
+    "Portar-la a les parts altes",
+    "Evacuar-la per carretera",
+    "Concentrar-la en una plaça oberta",
+    "Confinar la població"
+   ],
+   "a": 3,
+   "e": "Confinament o evacuació:\n• Núvol tòxic, risc radiològic o fum dens: confinament. ✔\n• La població és especialment vulnerable mentre se l'evacua.\n• Les parts altes són zona segura en inundacions.",
+   "p": "28",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g162",
+   "tema": 21,
+   "of": null,
+   "q": "Quina associació entre centre i àmbit és CORRECTA?",
+   "o": [
+    "CECAT: lloc del sinistre; CECOPAL: Catalunya",
+    "CECAT: municipi; CECOPAL: Catalunya",
+    "CECAT: Catalunya; CECOPAL: municipi",
+    "CECAT: Estat; CECOPAL: comarca"
+   ],
+   "a": 2,
+   "e": "Centres de coordinació:\n• CECAT: Generalitat, a Barcelona, amb sala secundària a Tarragona.\n• CECOPAL: municipal, es constitueix en activar el pla. ✔\n• Al lloc del sinistre hi ha el CCA.",
+   "p": "29-30",
+   "niv": "D"
+  },
+  {
+   "id": "t21-g163",
+   "tema": 21,
+   "of": null,
+   "q": "Quantes sales de coordinació té Bombers de la Generalitat?",
+   "o": [
+    "Sis de territorials i una de central",
+    "Quatre de territorials i una de central",
+    "Set de territorials i cap de central",
+    "Una per parc i una de central"
+   ],
+   "a": 0,
+   "e": "Sales de Bombers de la Generalitat:\n• Sis sales de coordinació territorial i, per sobre, la Sala Central. ✔\n• Bombers de Barcelona té la seva pròpia sala.",
+   "p": "30",
+   "niv": "D"
   }
  ]
 }

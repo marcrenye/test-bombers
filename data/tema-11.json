@@ -3294,6 +3294,406 @@
    "e": "Resistència del cos humà:\n• La humitat de la pell la redueix i, per la llei d'Ohm, augmenta el corrent. ✔\n• Per això la tensió de seguretat baixa de 50 V a 25 V en ambient humit.",
    "p": "24",
    "niv": "N"
+  },
+  {
+   "id": "t11-g136",
+   "tema": 11,
+   "of": null,
+   "q": "Tres receptors de 6 Ω, 3 Ω i 2 Ω es connecten en paral·lel a 12 V. Quina intensitat total subministra la font?",
+   "o": [
+    "12 A",
+    "6 A",
+    "4 A",
+    "1,1 A"
+   ],
+   "a": 0,
+   "e": "Connexió en paral·lel:\n• Branques: 12/6 = 2 A, 12/3 = 4 A i 12/2 = 6 A.\n• Total: 2 + 4 + 6 = 12 A. ✔\n• 1,1 A surt de sumar les resistències com si fossin en sèrie.",
+   "p": "13-14",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g137",
+   "tema": 11,
+   "of": null,
+   "q": "Una resistència de 8 Ω es connecta en sèrie amb dues de 8 Ω en paral·lel. Quina intensitat hi circula a 24 V?",
+   "o": [
+    "6 A",
+    "3 A",
+    "2 A",
+    "1 A"
+   ],
+   "a": 2,
+   "e": "Circuit mixt:\n• Dues de 8 Ω en paral·lel: 4 Ω.\n• Total: 8 + 4 = 12 Ω, i 24 / 12 = 2 A. ✔",
+   "p": "14",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g138",
+   "tema": 11,
+   "of": null,
+   "q": "Dues làmpades de 100 Ω i 300 Ω es connecten en sèrie a 200 V. Quina té més caiguda de tensió i de quant és?",
+   "o": [
+    "Totes dues, amb 100 V",
+    "La de 300 Ω, amb 150 V",
+    "La de 300 Ω, amb 200 V",
+    "La de 100 Ω, amb 150 V"
+   ],
+   "a": 1,
+   "e": "Connexió en sèrie:\n• Intensitat: 200 / 400 = 0,5 A.\n• Caigudes: 0,5 × 100 = 50 V i 0,5 × 300 = 150 V. ✔",
+   "p": "13",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g139",
+   "tema": 11,
+   "of": null,
+   "q": "Un allargador de 0,5 Ω alimenta un aparell que consumeix 10 A. Quina potència es perd en calor al cable?",
+   "o": [
+    "200 W",
+    "25 W",
+    "5 W",
+    "50 W"
+   ],
+   "a": 3,
+   "e": "Efecte Joule al cable: P = I² × R.\n• 10² × 0,5 = 50 W. ✔\n• 5 W surt d'oblidar el quadrat de la intensitat.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g140",
+   "tema": 11,
+   "of": null,
+   "q": "Una línia transporta la mateixa potència a una tensió 10 vegades més alta. Què passa amb les pèrdues per efecte Joule?",
+   "o": [
+    "Es divideixen per 10",
+    "No canvien",
+    "Es multipliquen per 10",
+    "Es divideixen per 100"
+   ],
+   "a": 3,
+   "e": "Transport a alta tensió:\n• La intensitat es divideix per 10.\n• Les pèrdues depenen de la intensitat al quadrat: es divideixen per 100. ✔",
+   "p": "10-11",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g141",
+   "tema": 11,
+   "of": null,
+   "q": "Quina calor genera en 1 minut una resistència de 23 Ω connectada a 230 V?",
+   "o": [
+    "317 kJ",
+    "138 kJ",
+    "2,3 kJ",
+    "13,8 kJ"
+   ],
+   "a": 1,
+   "e": "Efecte Joule, Q = I² × R × t:\n• I = 230 / 23 = 10 A.\n• Q = 100 × 23 × 60 = 138.000 J = 138 kJ. ✔\n• 2,3 kJ és la calor d'un sol segon.",
+   "p": "10",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g142",
+   "tema": 11,
+   "of": null,
+   "q": "Una bateria de 22 V i 5 Ah alimenta una eina que consumeix 220 W. Quant dura, com a màxim?",
+   "o": [
+    "30 minuts",
+    "5 minuts",
+    "2 hores",
+    "10 minuts"
+   ],
+   "a": 0,
+   "e": "Energia i potència:\n• 22 × 5 = 110 Wh.\n• 110 / 220 = 0,5 h = 30 minuts. ✔",
+   "p": "8-10",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g143",
+   "tema": 11,
+   "of": null,
+   "q": "Dos focus de 1.000 W i un de 500 W es connecten a un grup electrogen de 230 V. Quina intensitat subministra aproximadament?",
+   "o": [
+    "13 A",
+    "6,5 A",
+    "10,9 A",
+    "4,3 A"
+   ],
+   "a": 2,
+   "e": "Càrregues resistives en paral·lel:\n• Potència total: 2.500 W.\n• 2.500 / 230 = 10,9 A. ✔",
+   "p": "8-10",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g144",
+   "tema": 11,
+   "of": null,
+   "q": "Un grup de 10 kVA alimenta bombes amb un factor de potència de 0,8. Quina potència activa dona i quina intensitat a 230 V monofàsics?",
+   "o": [
+    "8 kW i 35 A",
+    "12,5 kW i 54 A",
+    "8 kW i 43 A",
+    "10 kW i 43 A"
+   ],
+   "a": 2,
+   "e": "Potència aparent i activa:\n• P = 10 × 0,8 = 8 kW.\n• La intensitat depèn de la potència aparent: 10.000 / 230 = 43 A. ✔\n• 35 A surt de dividir la potència activa.",
+   "p": "20-21",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g145",
+   "tema": 11,
+   "of": null,
+   "q": "Un motor consumeix 3 kW de potència activa i 4 kvar de reactiva. Quina potència aparent i quin factor de potència té?",
+   "o": [
+    "5 kVA i 0,8",
+    "1 kVA i 0,75",
+    "7 kVA i 0,43",
+    "5 kVA i 0,6"
+   ],
+   "a": 3,
+   "e": "Triangle de potències:\n• S = √(3² + 4²) = 5 kVA.\n• Factor de potència: 3 / 5 = 0,6. ✔",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g146",
+   "tema": 11,
+   "of": null,
+   "q": "Quina associació entre tipus de potència i unitat és CORRECTA?",
+   "o": [
+    "Reactiva: var",
+    "Aparent: W",
+    "Reactiva: VA",
+    "Activa: VA"
+   ],
+   "a": 0,
+   "e": "Potències en corrent altern:\n• Activa (P): W. Reactiva (Q): var. ✔\n• Aparent (S): VA.",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g147",
+   "tema": 11,
+   "of": null,
+   "q": "Quina associació entre càrrega i comportament en corrent altern és CORRECTA?",
+   "o": [
+    "Motor: la intensitat s'avança a la tensió",
+    "Condensador: la intensitat s'avança a la tensió",
+    "Transformador: la intensitat i la tensió van en fase",
+    "Estufa: la intensitat s'endarrereix respecte a la tensió"
+   ],
+   "a": 1,
+   "e": "Desfasament segons la càrrega:\n• Resistiva (estufa): en fase.\n• Inductiva (motor, transformador): la intensitat s'endarrereix.\n• Capacitiva (condensador): la intensitat s'avança. ✔",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g148",
+   "tema": 11,
+   "of": null,
+   "q": "Quin aparell és una càrrega inductiva?",
+   "o": [
+    "Un fluorescent amb balast",
+    "Una torradora",
+    "Una bombeta incandescent",
+    "Un llum LED"
+   ],
+   "a": 0,
+   "e": "Tipus de càrrega:\n• Inductives: motors, transformadors, solenoides i fluorescents amb balast. ✔\n• Capacitives: LED i fonts d'alimentació.\n• Resistives: bombetes incandescents i torradores.",
+   "p": "19",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g149",
+   "tema": 11,
+   "of": null,
+   "q": "Quina associació entre tensió eficaç i tensió de pic de la xarxa europea és CORRECTA?",
+   "o": [
+    "230 V entre fase i neutre: 400 V de pic",
+    "230 V entre fase i neutre: 325 V de pic",
+    "400 V entre fases: 325 V de pic",
+    "400 V entre fases: 690 V de pic"
+   ],
+   "a": 1,
+   "e": "Tensió de pic = tensió eficaç × √2:\n• Monofàsica: 230 V i 325 V. ✔\n• Trifàsica entre fases: 400 V i 566 V.",
+   "p": "17-18",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g150",
+   "tema": 11,
+   "of": null,
+   "q": "Un sistema trifàsic equilibrat té 10 A per fase, amb càrregues resistives a 230 V entre fase i neutre. Quina potència total consumeix?",
+   "o": [
+    "12 kW",
+    "2,3 kW",
+    "6,9 kW",
+    "4 kW"
+   ],
+   "a": 2,
+   "e": "Potència trifàsica equilibrada = 3 × potència d'una fase:\n• Una fase: 230 × 10 = 2.300 W.\n• Total: 3 × 2.300 = 6.900 W. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g151",
+   "tema": 11,
+   "of": null,
+   "q": "Quina freqüència té un corrent altern que tarda 10 ms a completar un cicle?",
+   "o": [
+    "1.000 Hz",
+    "50 Hz",
+    "10 Hz",
+    "100 Hz"
+   ],
+   "a": 3,
+   "e": "Freqüència = 1 / període:\n• 1 / 0,010 = 100 Hz. ✔\n• La xarxa europea, amb 50 Hz, fa un cicle cada 20 ms.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g152",
+   "tema": 11,
+   "of": null,
+   "q": "Quina conversió fa cada dispositiu?",
+   "o": [
+    "L'inversor, d'altern a altern; el rectificador, d'altern a continu",
+    "L'inversor, d'altern a continu; el rectificador, de continu a altern",
+    "L'inversor, de continu a continu; el rectificador, de continu a altern",
+    "L'inversor, de continu a altern; el rectificador, d'altern a continu"
+   ],
+   "a": 3,
+   "e": "Conversions de corrent:\n• Rectificació: AC → DC, amb díodes.\n• Inversió: DC → AC. ✔\n• Els convertidors DC/DC i AC/AC canvien la tensió o la freqüència.",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g153",
+   "tema": 11,
+   "of": null,
+   "q": "Un cotxe elèctric amb motor de corrent altern es carrega amb plaques solars. Quina conversió cal fer?",
+   "o": [
+    "De la bateria al motor, d'altern a continu",
+    "De les plaques a la bateria, de continu a altern",
+    "De la bateria al motor, de continu a altern",
+    "De les plaques a la bateria, d'altern a continu"
+   ],
+   "a": 2,
+   "e": "Corrent continu i altern:\n• Les plaques i la bateria treballen en continu.\n• El motor de corrent altern necessita un inversor. ✔",
+   "p": "22",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g154",
+   "tema": 11,
+   "of": null,
+   "q": "Un transformador té 2.300 espires al primari i 120 al secundari. Quina tensió surt si hi entren 230 V?",
+   "o": [
+    "12 V",
+    "4.408 V",
+    "19 V",
+    "24 V"
+   ],
+   "a": 0,
+   "e": "Relació de transformació:\n• 230 × 120 / 2.300 = 12 V. ✔\n• 4.408 V surt d'invertir la relació.",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g155",
+   "tema": 11,
+   "of": null,
+   "q": "Què passa si es connecta una bateria de 24 V al primari d'un transformador?",
+   "o": [
+    "Surten 24 V al secundari, perquè el corrent és continu",
+    "No surt tensió al secundari, perquè cal corrent altern",
+    "Surt corrent altern al secundari, a la mateixa tensió",
+    "Surt una tensió doble al secundari, sigui quina sigui la relació"
+   ],
+   "a": 1,
+   "e": "Transformadors:\n• Necessiten un camp magnètic variable, que el corrent continu no crea. ✔",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g156",
+   "tema": 11,
+   "of": null,
+   "q": "Una persona amb una resistència de 1.000 Ω toca una fase de 230 V i el terra. Quin corrent la travessa i quin efecte pot tenir?",
+   "o": [
+    "23 mA, per sota del llindar de fibril·lació",
+    "4,3 A, amb cremades immediates",
+    "230 mA, molt per sobre del llindar de fibril·lació",
+    "30 mA, just al llindar de fibril·lació"
+   ],
+   "a": 2,
+   "e": "Llei d'Ohm aplicada al cos:\n• 230 / 1.000 = 0,23 A = 230 mA.\n• El llindar crític és de 30 mA a 50 Hz. ✔",
+   "p": "7-24",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g157",
+   "tema": 11,
+   "of": null,
+   "q": "Quina resistència total mínima cal per no superar 30 mA amb una tensió de 230 V?",
+   "o": [
+    "Uns 770 Ω",
+    "Uns 7.700 Ω",
+    "Uns 77.000 Ω",
+    "Uns 6.900 Ω"
+   ],
+   "a": 1,
+   "e": "Llei d'Ohm:\n• 230 / 0,030 = 7.667 Ω. ✔\n• Els equips aïllants hi afegeixen una resistència molt més gran, en sèrie amb el cos.",
+   "p": "24",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g158",
+   "tema": 11,
+   "of": null,
+   "q": "En quina situació el corrent que ens travessa depèn de la resistència dels altres camins?",
+   "o": [
+    "Quan som part del circuit, en paral·lel",
+    "Quan som el circuit, en sèrie",
+    "Quan no formem part del circuit",
+    "Quan toquem dues fases alhora"
+   ],
+   "a": 0,
+   "e": "El cos en el circuit:\n• En sèrie: només el limita la nostra resistència, com en tocar dues fases.\n• En paral·lel: es reparteix segons la resistència de cada camí. ✔",
+   "p": "25",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g159",
+   "tema": 11,
+   "of": null,
+   "q": "Prop d'un cable caigut a terra, en quina posició és més gran la tensió de pas?",
+   "o": [
+    "Amb els peus separats i lluny del cable",
+    "Amb els peus junts i a prop del cable",
+    "Amb els peus junts i lluny del cable",
+    "Amb els peus separats i a prop del cable"
+   ],
+   "a": 3,
+   "e": "Tensió de pas:\n• Creix com més separats estan els punts de contacte i com més a prop del cable. ✔\n• Per això cal fer passos petits, amb els peus junts.",
+   "p": "25-26",
+   "niv": "D"
+  },
+  {
+   "id": "t11-g160",
+   "tema": 11,
+   "of": null,
+   "q": "Quina equivalència del símil hidràulic és INCORRECTA?",
+   "o": [
+    "Motor elèctric: turbina",
+    "Interruptor obert: vàlvula oberta",
+    "Caiguda de tensió: pèrdua de càrrega",
+    "Càrrega elèctrica: volum d'aigua"
+   ],
+   "a": 1,
+   "e": "Símil hidràulic:\n• Circuit obert equival a vàlvula tancada, i circuit tancat, a vàlvula oberta. ✔\n• La resta d'equivalències són correctes.",
+   "p": "15",
+   "niv": "D"
   }
  ]
 }

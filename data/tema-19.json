@@ -2636,6 +2636,262 @@
    "e": "Arribada al parc:\n• Els vehicles de nova generació queden endollats per mantenir la càrrega del vehicle i dels equips. ✔\n• També cal garantir prou combustible i AdBlue.",
    "p": "24",
    "niv": "N"
+  },
+  {
+   "id": "t19-g138",
+   "tema": 19,
+   "of": null,
+   "q": "A quina velocitat màxima es pot bloquejar cada diferencial en marxa i en línia recta?",
+   "o": [
+    "Central, 5 km/h; posterior, 40 km/h",
+    "Central, 40 km/h; posterior, 5 km/h",
+    "Central i posterior, 40 km/h",
+    "Central, 20 km/h; posterior, 10 km/h"
+   ],
+   "a": 1,
+   "e": "Bloqueig en moviment:\n• Central: fins a 40 km/h.\n• Posterior i anterior: fins a 5 km/h. ✔",
+   "p": "18",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g139",
+   "tema": 19,
+   "of": null,
+   "q": "Un 4×4 opcional circula en 2H a 30 km/h en línia recta. Què pot fer sense aturar-se?",
+   "o": [
+    "Passar a 4H",
+    "Passar a 4L si és al punt mort",
+    "Passar a 4L",
+    "Posar la reductora"
+   ],
+   "a": 0,
+   "e": "Caixa de transferència en 4×4 opcional:\n• De 2H a 4H: en marxa, a menys de 40 km/h i en línia recta. ✔\n• Per anar a 4L (reductora), cal aturar-se del tot i passar per punt mort.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g140",
+   "tema": 19,
+   "of": null,
+   "q": "Quin canvi exigeix sempre aturar el vehicle?",
+   "o": [
+    "De 4H a 2H",
+    "Cap dels tres",
+    "De 2H a 4H",
+    "De 4L a 4H"
+   ],
+   "a": 3,
+   "e": "Caixa de transferència:\n• Entre 4H i 4L, en qualsevol sentit: aturat i en punt mort. ✔\n• De 2H a 4H: en marxa a menys de 40 km/h. De 4H a 2H: no cal aturar-se.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g141",
+   "tema": 19,
+   "of": null,
+   "q": "Per què un 4×4 opcional no pot anar amb la reductora sobre asfalt i un de permanent sí?",
+   "o": [
+    "Perquè en l'opcional la reductora bloqueja el fre motor",
+    "Perquè el permanent bloqueja els diferencials alhora",
+    "Perquè en l'opcional la reductora va lligada a la tracció total",
+    "Perquè el permanent no té caixa de transferència"
+   ],
+   "a": 2,
+   "e": "Reductora i adherència:\n• Opcional: sobre terreny adherent hi pot haver trencaments. ✔\n• Permanent: la reductora és independent dels bloquejos i no augmenta el risc.",
+   "p": "16",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g142",
+   "tema": 19,
+   "of": null,
+   "q": "El camió ja està encallat en el fang. Què NO s'ha de fer?",
+   "o": [
+    "Bloquejar els diferencials",
+    "Demanar suport d'un altre vehicle",
+    "Buscar un punt d'ancoratge per remolcar-lo",
+    "Aturar-se i valorar la situació"
+   ],
+   "a": 0,
+   "e": "Bloqueig de diferencials:\n• Sempre abans d'entrar a la zona complicada; un cop encallat, es poden danyar els mecanismes. ✔",
+   "p": "9-17",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g143",
+   "tema": 19,
+   "of": null,
+   "q": "Un vehicle queda recolzat per sota en creuar la cresta d'un turonet. Quin angle era insuficient?",
+   "o": [
+    "El de gir",
+    "El de sortida",
+    "El d'atac",
+    "El ventral"
+   ],
+   "a": 3,
+   "e": "Angles del vehicle:\n• Atac: part frontal, en iniciar una pujada.\n• Sortida: part posterior, en acabar una baixada.\n• Ventral o de panxa: obstacle central. ✔",
+   "p": "18-19",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g144",
+   "tema": 19,
+   "of": null,
+   "q": "Quina associació entre tipus de molla i característica és CORRECTA?",
+   "o": [
+    "Pneumàtica: és la que necessita menys manteniment",
+    "De fulla: és la més còmoda per al conductor",
+    "Pneumàtica: permet regular l'alçada i la duresa",
+    "Helicoïdal: és la que suporta més càrrega"
+   ],
+   "a": 2,
+   "e": "Tipus de molles:\n• De fulla (ballestes): molta càrrega i poc confort.\n• Helicoïdals: còmodes, no per a càrregues extremes.\n• Pneumàtiques: regulables, però complexes i amb més manteniment. ✔",
+   "p": "14-15",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g145",
+   "tema": 19,
+   "of": null,
+   "q": "Un camió s'inclina massa en les corbes, però no rebota després dels sotracs. Quin element falla, probablement?",
+   "o": [
+    "L'amortidor",
+    "La barra estabilitzadora",
+    "El palier",
+    "El pont diferencial"
+   ],
+   "a": 1,
+   "e": "Elements de la suspensió:\n• Barra estabilitzadora: redueix el balanceig en corbes. ✔\n• Amortidor: si falla, el vehicle continua rebotant.",
+   "p": "14-16",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g146",
+   "tema": 19,
+   "of": null,
+   "q": "Quina llista té només elements de seguretat activa?",
+   "o": [
+    "ABS, pneumàtics i control de tracció",
+    "eCall, detecció d'angle mort i ABS",
+    "ABS, airbag i control d'estabilitat",
+    "Reposacaps, frens i suspensió"
+   ],
+   "a": 0,
+   "e": "Seguretat activa i passiva:\n• Activa: evita l'accident. Frens, pneumàtics, suspensió, ABS, ESP i control de tracció. ✔\n• Passiva: redueix les lesions. Airbag, reposacaps, cinturó, eCall i vidres laminats.",
+   "p": "20-22",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g147",
+   "tema": 19,
+   "of": null,
+   "q": "Quina associació entre sistema i any d'obligatorietat a la UE és CORRECTA?",
+   "o": [
+    "ABS: 2014",
+    "eCall: 2018",
+    "ESP: 2004",
+    "Airbag: 2018"
+   ],
+   "a": 1,
+   "e": "Anys d'obligatorietat:\n• ABS: 2004. Airbag: 2006.\n• ESP: 2014. eCall: 2018. ✔",
+   "p": "21-22",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g148",
+   "tema": 19,
+   "of": null,
+   "q": "Un vehicle patina en accelerar sobre gel. Quin sistema actua?",
+   "o": [
+    "L'ABS",
+    "El control d'estabilitat",
+    "El control de tracció",
+    "El pretensor"
+   ],
+   "a": 2,
+   "e": "Sistemes electrònics:\n• Control de tracció: en acceleració. ✔\n• ABS: en frenada. Control d'estabilitat: en derrapatges i corbes.",
+   "p": "21",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g149",
+   "tema": 19,
+   "of": null,
+   "q": "Quan té prioritat de pas efectiva un vehicle de bombers?",
+   "o": [
+    "Només amb la sirena",
+    "Només amb els llums blaus",
+    "Sempre que vagi a un servei",
+    "Amb els llums i la sirena alhora"
+   ],
+   "a": 3,
+   "e": "Vehicle prioritari:\n• Cal que els senyals lluminosos i acústics estiguin activats simultàniament. ✔",
+   "p": "7",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g150",
+   "tema": 19,
+   "of": null,
+   "q": "Quina norma sobre conducció amb neu és CORRECTA?",
+   "o": [
+    "No passar de 40 o 50 km/h amb cadenes i treure-les a l'asfalt",
+    "Fer servir marxes curtes i no trepitjar les roderes d'altres vehicles",
+    "No passar de 80 km/h amb cadenes i mantenir-les a l'asfalt",
+    "Posar les cadenes al davant en els camions i no revisar-ne la tensió"
+   ],
+   "a": 0,
+   "e": "Conducció amb neu i gel:\n• Cadenes: abans de la zona, al darrere en vehicles pesants i fins a 40 o 50 km/h. ✔\n• També cal usar marxes llargues i seguir les roderes d'altres vehicles.",
+   "p": "11-12",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g151",
+   "tema": 19,
+   "of": null,
+   "q": "S'encén un testimoni vermell i, més tard, un de taronja. Què exigeix cadascun?",
+   "o": [
+    "Tots dos, aturar-se immediatament",
+    "Vermell, aturar-se; taronja, seguir amb precaució",
+    "Vermell, seguir amb precaució; taronja, aturar-se",
+    "Tots dos, seguir i avisar en tornar al parc"
+   ],
+   "a": 1,
+   "e": "Alertes del quadre:\n• Vermell: aturar el vehicle immediatament.\n• Taronja: continuar amb precaució i revisar-ho aviat. ✔",
+   "p": "20",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g152",
+   "tema": 19,
+   "of": null,
+   "q": "Qui decideix si la dotació es posa tot l'EPI abans de sortir, i què no pot portar el conductor?",
+   "o": [
+    "Cadascú, i les botes d'intervenció",
+    "El cap de sortida, i el cinturó sobre l'EPI",
+    "El cap de sortida, i taps a les orelles",
+    "El conductor, i taps a les orelles"
+   ],
+   "a": 2,
+   "e": "Seguretat durant el trajecte:\n• El cap de sortida valora si cal portar tot l'EPI.\n• El conductor no pot fer servir taps ni protectors d'oïda. ✔",
+   "p": "23",
+   "niv": "D"
+  },
+  {
+   "id": "t19-g153",
+   "tema": 19,
+   "of": null,
+   "q": "Què passa en un vehicle sense bloqueig quan una roda motriu perd l'adherència?",
+   "o": [
+    "Tota la força va a la roda que agafa",
+    "La força es reparteix a parts iguals",
+    "El motor s'atura per protecció",
+    "Tota la força va a la roda que patina"
+   ],
+   "a": 3,
+   "e": "Diferencial sense bloqueig:\n• La força se'n va a la roda sense adherència i el vehicle queda aturat. ✔\n• El bloqueig fa girar les dues rodes solidàriament.",
+   "p": "17",
+   "niv": "D"
   }
  ]
 }
