@@ -1993,6 +1993,294 @@
    "e": "Apartat 5.3 (Vehicles de suport logístic). Els tipus són:\n• 5.3.1 Vehicles de transport de personal i càrrega (UPC, segons la guia de correccions)\n• 5.3.2 Vehicles de transport de material\n• 5.3.3 Unitats logístiques\n• 5.3.4 Vehicles de gran càrrega\nLa UCM és un vehicle de comandament (apartat 5.2) i el FSV és un vehicle especial de salvament (apartat 4.3), no vehicles de suport logístic; i la llista de tres s'ha deixat les unitats logístiques.",
    "p": "19-20",
    "niv": "D"
+  },
+  {
+   "id": "t18-g106",
+   "tema": 18,
+   "of": null,
+   "q": "Un vehicle té el codi 3.05.10. Què indiquen els números 05?",
+   "o": [
+    "La tipologia del vehicle",
+    "L'any de matriculació",
+    "El parc, la seu o el grup al qual pertany",
+    "La regió, divisió o subdirecció d'adscripció"
+   ],
+   "a": 2,
+   "e": "Codi de 5 dígits dels vehicles de la DGPEIS:\n• Primer dígit: subdirecció o regió.\n• Segon i tercer: parc, seu o grup operatiu. ✔\n• Quart i cinquè: tipologia del vehicle.",
+   "p": "4",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g107",
+   "tema": 18,
+   "of": null,
+   "q": "Quina funció té el vehicle identificat com a FSV?",
+   "o": [
+    "Salvaments",
+    "Extinció forestal",
+    "Risc químic",
+    "Transport sanitari"
+   ],
+   "a": 0,
+   "e": "Acrònims dels vehicles terrestres:\n• FSV: furgó de salvaments varis. ✔\n• FRQ: furgó de risc químic.\n• AMB: ambulància.\n• BRP: bomba rural, per a extinció.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g108",
+   "tema": 18,
+   "of": null,
+   "q": "Quin acrònim correspon a l'autoescala automàtica?",
+   "o": [
+    "BNP",
+    "UPC",
+    "AMB",
+    "AEA"
+   ],
+   "a": 3,
+   "e": "Acrònims dels vehicles terrestres:\n• AEA: autoescala automàtica. ✔\n• AMB: ambulància.\n• BNP: bomba nodrissa pesada.\n• UPC: unitat de personal i càrrega.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g109",
+   "tema": 18,
+   "of": null,
+   "q": "Quin mitjà és més adequat per a un incendi forestal de gran abast, pel volum que pot llançar?",
+   "o": [
+    "L'helicòpter de salvament",
+    "L'avió d'extinció",
+    "La bomba urbana lleugera",
+    "L'autoescala automàtica"
+   ],
+   "a": 1,
+   "e": "Mitjans aeris:\n• Avió d'extinció: gran capacitat d'aigua o retardant. ✔\n• Helicòpter de salvament: grua de rescat i cabina per a ferits.\n• La BUL és per a entorns urbans, i l'autoescala, per a treballs en alçada.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g110",
+   "tema": 18,
+   "of": null,
+   "q": "Què cal respectar sempre en acostar-se a un helicòpter o baixar-ne?",
+   "o": [
+    "Les ordres del bomber més antic de la dotació",
+    "Les indicacions del vehicle que fa llum",
+    "L'ordre alfabètic dels membres de l'equip",
+    "Els protocols d'embarcament i desembarcament"
+   ],
+   "a": 3,
+   "e": "Treball amb mitjans aeris:\n• Els protocols són molt estrictes, i no s'ha d'entrar a la zona sense autorització. ✔\n• La comunicació amb el pilot es fa per freqüències específiques.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g111",
+   "tema": 18,
+   "of": null,
+   "q": "Quina és la funció principal d'una autobomba?",
+   "o": [
+    "Transportar i subministrar aigua i agents extintors",
+    "Dirigir la intervenció com a centre de comandament",
+    "Traslladar ferits fins als hospitals propers",
+    "Fer treballs en alçada amb una escala telescòpica"
+   ],
+   "a": 0,
+   "e": "Vehicles segons la funció:\n• Autobomba: aigua, agents extintors i equips per als incendis. ✔\n• Ambulància: ferits.\n• Autoescala: treballs en alçada.\n• UCL, UCM i UCP: comandament.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g112",
+   "tema": 18,
+   "of": null,
+   "q": "Quina autobomba és més adequada per entrar en un nucli antic de carrers estrets?",
+   "o": [
+    "La BRP",
+    "La BUL",
+    "La BUP",
+    "La BNP"
+   ],
+   "a": 1,
+   "e": "Autobombes i entorns:\n• BUL: compacta i maniobrable, per a cascs antics i carrers estrets. ✔\n• BUP: serveis urbans, però menys maniobrable.\n• BRP: tot terreny, menys maniobrable en ciutat.\n• BNP: gran volum, necessita espai.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g113",
+   "tema": 18,
+   "of": null,
+   "q": "Un incendi és en una zona sense hidrants. Quin vehicle permet mantenir el subministrament d'aigua?",
+   "o": [
+    "La unitat de comandament",
+    "La bomba urbana lleugera",
+    "La bomba nodrissa pesada",
+    "El furgó de salvaments"
+   ],
+   "a": 2,
+   "e": "Bomba nodrissa pesada (BNP):\n• Porta entre 7.000 i 10.000 litres i alimenta altres vehicles, essencial en zones sense hidrants. ✔\n• La BUL només en porta entre 1.000 i 1.650.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g114",
+   "tema": 18,
+   "of": null,
+   "q": "Una BNP amb 10.000 litres alimenta una línia de 500 l/min. Quant temps dura l'aigua?",
+   "o": [
+    "5 minuts",
+    "2 minuts",
+    "50 minuts",
+    "20 minuts"
+   ],
+   "a": 3,
+   "e": "Durada de l'aigua = volum / cabal:\n• 10.000 / 500 = 20 minuts. ✔",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g115",
+   "tema": 18,
+   "of": null,
+   "q": "Quin d'aquests serveis pot fer una bomba rural pesada, a més dels incendis de vegetació?",
+   "o": [
+    "Incendis urbans i accidents de trànsit",
+    "Salvaments en alçada amb cistella",
+    "Només incendis en masies molt aïllades",
+    "Només alimentació d'altres vehicles"
+   ],
+   "a": 0,
+   "e": "Bomba rural pesada (BRP):\n• És polivalent: incendis urbans, de vegetació i agrícoles, accidents i assistències tècniques. ✔\n• Alimentar vehicles és pròpia de la BNP, i els salvaments en alçada, de l'autoescala.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g116",
+   "tema": 18,
+   "of": null,
+   "q": "Com ha de ser el terreny per emplaçar una autoescala?",
+   "o": [
+    "Sobre tapes de clavegueram",
+    "Ferm i pla, o amb poca inclinació",
+    "En una rampa, encarada avall",
+    "Sobre una vorera ampla, alta i regular"
+   ],
+   "a": 1,
+   "e": "Emplaçament de l'autoescala:\n• Base sòlida i plana, o inclinada dins d'uns límits. ✔\n• No s'ha de posar sobre voreres, tapes de clavegueram, rampes inestables ni pendents pronunciats.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g117",
+   "tema": 18,
+   "of": null,
+   "q": "En quin d'aquests serveis es pot fer servir una autoescala com a assistència tècnica?",
+   "o": [
+    "En un salvament en un col·lapse",
+    "En un incendi d'habitatge",
+    "En el sanejament d'una façana",
+    "En una evacuació sanitària amb llitera"
+   ],
+   "a": 2,
+   "e": "Serveis de l'autoescala:\n• Assistències tècniques: sanejament de façanes, obertura d'habitatges, inspecció en alçada i grua pesada. ✔\n• Extinció: incendis urbans.\n• Salvament: persones en incendis i col·lapses, i evacuacions amb llitera.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g118",
+   "tema": 18,
+   "of": null,
+   "q": "Per què l'autoescala té més risc de balanceig en les corbes que altres camions?",
+   "o": [
+    "Perquè té el centre de gravetat molt alt",
+    "Perquè té tracció a les quatre rodes",
+    "Perquè té les rodes més petites",
+    "Perquè porta la cisterna mig buida"
+   ],
+   "a": 0,
+   "e": "Conducció de l'autoescala:\n• Centre de gravetat alt: més balanceig en girs i corbes. ✔\n• També és llarga i té voladissos davant i darrere, i cal vigilar en espais estrets.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g119",
+   "tema": 18,
+   "of": null,
+   "q": "En quin servei és més característic el furgó de salvaments (FSV)?",
+   "o": [
+    "En un transport programat de pacients",
+    "En un accident de trànsit amb atrapats",
+    "En una reunió del centre de comandament",
+    "En un incendi de vegetació amb vent"
+   ],
+   "a": 1,
+   "e": "Furgó de salvament (FSV):\n• Rescat tècnic, accidents de trànsit, apuntalaments i persones atrapades. ✔\n• Sovint actua coordinat amb les autobombes.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g120",
+   "tema": 18,
+   "of": null,
+   "q": "Un ferit necessita suport vital avançat. Quin tipus d'ambulància correspon?",
+   "o": [
+    "Tipus B",
+    "Tipus A2",
+    "Tipus C",
+    "Tipus A1"
+   ],
+   "a": 2,
+   "e": "Vehicles sanitaris:\n• C: suport vital avançat, amb TES i infermer/a (i metge/ssa). ✔\n• B: suport vital bàsic, amb 2 TES.\n• A1: transport en llitera.\n• A2: transport col·lectiu no urgent.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g121",
+   "tema": 18,
+   "of": null,
+   "q": "Quin vehicle de comandament és un tot terreny lleuger i ràpid?",
+   "o": [
+    "La UCP",
+    "La UPC",
+    "La UCM",
+    "La UCL"
+   ],
+   "a": 3,
+   "e": "Unitats de comandament:\n• UCL: tot terreny 4x4, primer punt de comandament. ✔\n• UCM: furgó, per a emergències mitjanes.\n• UCP: camió, per a grans emergències.\n• UPC no és de comandament: és personal i càrrega.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g122",
+   "tema": 18,
+   "of": null,
+   "q": "Què cal comprovar al tauler del vehicle durant la revisió diària, amb el motor engegat?",
+   "o": [
+    "Que el dipòsit d'aigua és buit",
+    "Que el quilometratge és el correcte",
+    "Que el rellotge està en hora",
+    "Que no s'encén cap llum d'error"
+   ],
+   "a": 3,
+   "e": "Revisió diària, funcionament mecànic:\n• Uns minuts al ralentí, sense accelerar en fred, i cap llum d'error a la cabina. ✔\n• També es prova la bomba d'aigua.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t18-g123",
+   "tema": 18,
+   "of": null,
+   "q": "Per què es fa la inspecció visual abans d'engegar el vehicle?",
+   "o": [
+    "Per detectar fuites o anomalies visibles",
+    "Per carregar la bateria auxiliar",
+    "Per comprovar la pressió de la bomba",
+    "Per deixar refredar el motor i els frens"
+   ],
+   "a": 0,
+   "e": "Revisió diària:\n• Primer, inspecció visual exterior i interior: fuites i anomalies. ✔\n• Després, amb el motor en marxa, el funcionament mecànic i la bomba d'aigua.",
+   "p": "22",
+   "niv": "N"
   }
  ]
 }

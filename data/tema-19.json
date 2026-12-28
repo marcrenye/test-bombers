@@ -2316,6 +2316,326 @@
    "e": "Apartat 5.8 (Manteniment mínim i detecció d'avaries). Els símptomes més habituals són:\n• Sons estranys com cops o grinyols\n• Vibracions o canvis en la resposta del volant\n• Fum de color anòmal (blau, blanc o negre)\n• Pèrdua sobtada de potència\n• Temperatura del motor més alta del normal\n• Olor de cremat\nUn consum de combustible més baix no figura entre els símptomes (substitueix l'olor de cremat); el símptoma és una temperatura del motor més ALTA del normal, no més baixa; i la llista de cinc s'ha deixat la pèrdua sobtada de potència.",
    "p": "20",
    "niv": "D"
+  },
+  {
+   "id": "t19-g118",
+   "tema": 19,
+   "of": null,
+   "q": "Es pot fer servir la sirena en un desplaçament sense urgència?",
+   "o": [
+    "No, tret que sigui de nit",
+    "Sí, sempre que hi hagi trànsit",
+    "Sí, si ho decideix el conductor",
+    "No, només en serveis d'urgència"
+   ],
+   "a": 3,
+   "e": "Senyalització acústica:\n• Només es pot usar en serveis d'urgència i sempre juntament amb els llums. ✔\n• De nit i en zones escolars, a més, cal reduir-ne l'ús.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g119",
+   "tema": 19,
+   "of": null,
+   "q": "Un vehicle de bombers va a un servei urgent només amb els llums encesos. Té prioritat de pas?",
+   "o": [
+    "Sí, amb els llums n'hi ha prou",
+    "No, també ha de portar la sirena",
+    "Sí, si circula per autopista",
+    "No, si no va en comboi"
+   ],
+   "a": 1,
+   "e": "Prioritat de pas d'un vehicle d'emergència:\n• Només és efectiva amb els senyals lluminosos i acústics activats alhora. ✔\n• Això no depèn del tipus de via ni de si circula en comboi.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g120",
+   "tema": 19,
+   "of": null,
+   "q": "Quina és una raó per arribar sense sirenes a un avís de possible temptativa de suïcidi?",
+   "o": [
+    "Reduir l'impacte emocional de l'arribada",
+    "Poder sentir millor la sala de control",
+    "Impedir que s'hi acosti gent curiosa",
+    "Evitar una sanció per contaminació acústica"
+   ],
+   "a": 0,
+   "e": "Aproximació discreta en avisos de conducta d'autòlisi:\n• Redueix l'impacte emocional i la tensió. ✔\n• Es fa en la fase final i només si no compromet la seguretat viària.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g121",
+   "tema": 19,
+   "of": null,
+   "q": "Quin sacrifici comporta fer servir la reductora?",
+   "o": [
+    "Es perd capacitat de frenada",
+    "Es perd força",
+    "Es perd velocitat",
+    "Es perd tracció"
+   ],
+   "a": 2,
+   "e": "Reductora:\n• Augmenta la força del vehicle a canvi de velocitat. ✔\n• És útil en pendents pronunciades, fang o zones molt trencades, i s'activa amb el vehicle aturat.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g122",
+   "tema": 19,
+   "of": null,
+   "q": "Quan s'han de bloquejar els diferencials davant d'un tram de fang?",
+   "o": [
+    "Quan el vehicle ja patina",
+    "Quan el vehicle ja està encallat",
+    "Abans d'entrar-hi",
+    "Quan ja s'ha sortit del fang"
+   ],
+   "a": 2,
+   "e": "Ús dels bloquejadors de diferencial:\n• Sempre abans d'entrar en la zona complicada. ✔\n• Fer-ho amb el vehicle encallat pot danyar els mecanismes.\n• En sortir a asfalt o bona adherència, s'han de desbloquejar.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g123",
+   "tema": 19,
+   "of": null,
+   "q": "Per què convé no aturar-se a mitja pujada en un camí forestal?",
+   "o": [
+    "Perquè està prohibit per la normativa",
+    "Perquè pot costar reprendre la marxa",
+    "Perquè els frens se sobreescalfen",
+    "Perquè la bomba d'aigua es desceba"
+   ],
+   "a": 1,
+   "e": "Tècnica de conducció en camins forestals:\n• Reprendre la marxa en pujada pot ser complicat, i un vehicle encallat bloqueja la resta. ✔\n• Els frens se sobreescalfen en les baixades llargues, i per això s'hi usa el fre motor.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g124",
+   "tema": 19,
+   "of": null,
+   "q": "Com s'ha de conduir en un tram de sorra o fang?",
+   "o": [
+    "Amb frenades seques abans del tram",
+    "Amb la mateixa distància que en asfalt",
+    "Amb acceleracions fortes i curtes",
+    "Amb suavitat i més distància de seguretat"
+   ],
+   "a": 3,
+   "e": "Zones amb risc en camins forestals:\n• Fang, gel o sorra: més distància de seguretat i suavitat. ✔\n• Les acceleracions i frenades brusques fan perdre l'adherència.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g125",
+   "tema": 19,
+   "of": null,
+   "q": "Per què s'han d'evitar els llums llargs amb pluja intensa o boira?",
+   "o": [
+    "Perquè la llum es reflecteix i es veu pitjor",
+    "Perquè escalfen massa els fars",
+    "Perquè només els pot dur la policia",
+    "Perquè consumeixen massa bateria"
+   ],
+   "a": 0,
+   "e": "Il·luminació amb mala visibilitat:\n• L'aigua reflecteix la llum llarga i enlluerna el conductor. ✔\n• Amb pluja: llums curts i, si cal, antiboira posteriors.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g126",
+   "tema": 19,
+   "of": null,
+   "q": "Per on convé conduir en una carretera nevada?",
+   "o": [
+    "Per la neu verge del voral",
+    "Per la zona amb més gel",
+    "Per les roderes d'altres vehicles",
+    "Pel centre, entre les roderes"
+   ],
+   "a": 2,
+   "e": "Conducció amb neu i gel:\n• Se segueixen les roderes d'altres vehicles, amb marxes llargues i sense frenades brusques. ✔\n• El gel, sobretot el negre, pot causar una pèrdua total d'adherència.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g127",
+   "tema": 19,
+   "of": null,
+   "q": "Quin efecte pot tenir un cop de vent lateral sobre un camió en un pont?",
+   "o": [
+    "Bloquejar-li els diferencials",
+    "Sobreescalfar-li els frens",
+    "Reduir-li la força del motor",
+    "Desplaçar-lo o fer-lo bolcar"
+   ],
+   "a": 3,
+   "e": "Conducció amb vent fort:\n• El vent lateral pot desplaçar o bolcar vehicles grans. ✔\n• Cal reduir la velocitat, preveure els cops de vent i agafar bé el volant.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g128",
+   "tema": 19,
+   "of": null,
+   "q": "Quin element de la cadena cinemàtica genera l'energia?",
+   "o": [
+    "El motor",
+    "La caixa de canvis",
+    "El diferencial",
+    "L'embragatge"
+   ],
+   "a": 0,
+   "e": "Cadena cinemàtica:\n• Motor: genera l'energia. ✔\n• Embragatge: connecta o desconnecta el motor de la transmissió.\n• Caixa de canvis: adapta força i velocitat.\n• Diferencial: reparteix el gir entre les rodes de l'eix.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g129",
+   "tema": 19,
+   "of": null,
+   "q": "Quin tipus de tracció és el més indicat per a camins amb fang o neu?",
+   "o": [
+    "La posterior",
+    "La total (4x4)",
+    "La de dues rodes amb ABS",
+    "La davantera"
+   ],
+   "a": 1,
+   "e": "Sistemes de tracció:\n• Total (4x4): el moviment arriba a les quatre rodes. ✔\n• Davantera: vehicles lleugers.\n• Posterior: habitual en vehicles pesants.\n• L'ABS és un sistema de frenada, no de tracció.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g130",
+   "tema": 19,
+   "of": null,
+   "q": "En una baixada llarga, per què s'utilitza el fre motor?",
+   "o": [
+    "Per augmentar la força a les rodes",
+    "Per activar el control d'estabilitat",
+    "Per gastar menys oli de motor",
+    "Per no sobrecarregar els frens"
+   ],
+   "a": 3,
+   "e": "Sistema de frenada:\n• El fre motor redueix la velocitat sense sobreescalfar els frens. ✔\n• En vehicles pesants també hi ha el retardador o intarder.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g131",
+   "tema": 19,
+   "of": null,
+   "q": "En una frenada, el vehicle se'n va cap a un costat. Què pot indicar?",
+   "o": [
+    "Un excés d'oli al motor",
+    "Pastilles gastades o pressions desiguals",
+    "Que la reductora està connectada",
+    "Que l'embragatge patina"
+   ],
+   "a": 1,
+   "e": "Símptomes de problemes de frenada:\n• Desviació del vehicle, sorolls, pedal tou o dur i pèrdua de resposta. ✔\n• Aquests símptomes no tenen relació amb l'oli, l'embragatge ni la reductora.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g132",
+   "tema": 19,
+   "of": null,
+   "q": "En una corba, quina roda d'un mateix eix fa més recorregut?",
+   "o": [
+    "L'exterior",
+    "La interior",
+    "La que porta més pes",
+    "Totes dues igual"
+   ],
+   "a": 0,
+   "e": "Diferencial:\n• La roda exterior dibuixa un radi més gran i ha de fer més voltes que la interior. ✔\n• El diferencial permet aquesta diferència i alhora transmet el parell motor.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g133",
+   "tema": 19,
+   "of": null,
+   "q": "Quin mecanisme permet moure la bomba d'aigua amb el motor del camió?",
+   "o": [
+    "La caixa de transferència",
+    "La barra estabilitzadora",
+    "La presa de força",
+    "El control de tracció"
+   ],
+   "a": 2,
+   "e": "Mecanismes del vehicle:\n• Presa de força: aprofita l'energia de la cadena cinemàtica per moure elements auxiliars. ✔\n• Caixa de transferència: reparteix el parell entre els eixos.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g134",
+   "tema": 19,
+   "of": null,
+   "q": "Qui ha de solucionar una avaria mecànica del vehicle?",
+   "o": [
+    "El cap de sortida",
+    "El cap de parc",
+    "El conductor",
+    "El taller"
+   ],
+   "a": 3,
+   "e": "Responsabilitats davant d'una avaria:\n• Taller: la repara. ✔\n• Conductor: l'ha de saber detectar, descriure i actuar de manera segura.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g135",
+   "tema": 19,
+   "of": null,
+   "q": "Quin d'aquests elements és de seguretat activa?",
+   "o": [
+    "El reposacaps",
+    "El cinturó de seguretat",
+    "El control d'estabilitat",
+    "El coixí de seguretat"
+   ],
+   "a": 2,
+   "e": "Seguretat del vehicle:\n• Activa: evita l'accident, com els frens, els pneumàtics, l'ABS o el control d'estabilitat (ESP). ✔\n• Passiva: redueix les lesions, com el cinturó, el reposacaps o l'airbag.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g136",
+   "tema": 19,
+   "of": null,
+   "q": "On es produeixen molts dels accidents de trànsit de Bombers?",
+   "o": [
+    "En trajectes en comboi",
+    "En trajectes no urgents",
+    "En trajectes amb sirena",
+    "En maniobres dins del parc"
+   ],
+   "a": 1,
+   "e": "Ús del cinturó de seguretat:\n• Molts accidents passen en trajectes no urgents, i per això el cinturó és obligatori sempre i per a tothom. ✔\n• Durant el retorn al parc tampoc no es pot abaixar la concentració.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t19-g137",
+   "tema": 19,
+   "of": null,
+   "q": "Què cal fer amb els vehicles de nova generació quan són a la cotxera?",
+   "o": [
+    "Deixar-los endollats",
+    "Deixar-los amb el motor engegat",
+    "Buidar-ne la cisterna",
+    "Desconnectar-ne la bateria"
+   ],
+   "a": 0,
+   "e": "Arribada al parc:\n• Els vehicles de nova generació queden endollats per mantenir la càrrega del vehicle i dels equips. ✔\n• També cal garantir prou combustible i AdBlue.",
+   "p": "24",
+   "niv": "N"
   }
  ]
 }

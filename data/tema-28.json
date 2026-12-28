@@ -3227,6 +3227,678 @@
    "e": "Classificació d'edat de la víctima corregida per la Guia orientativa (punt 2.1 d):\n• Nadó o nounat: immediatament després del part.\n• Lactant: fins a 1 any.\n• Nen/a: d'1 a 12 anys.\n• Adolescent: de 13 a 18 anys.\n• Adult/a: a partir dels 18 anys o persona considerada adulta pel reanimador.\nL'opció de quatre categories és el text original ja corregit (sense adolescent); «fins a 1 mes» i «fins a 2 anys» no són les franges; i la categoria «jove» no existeix.",
    "p": "9",
    "niv": "D"
+  },
+  {
+   "id": "t28-g126",
+   "tema": 28,
+   "of": null,
+   "q": "En quin escenari és especialment valuosa l'assistència sanitària dels bombers?",
+   "o": [
+    "En llocs de difícil accés per als serveis mèdics",
+    "En les consultes dels centres d'atenció primària",
+    "En els trasllats programats entre dos hospitals",
+    "En els hospitals quan hi ha molta demanda de llits"
+   ],
+   "a": 0,
+   "e": "Assistència sanitària de Bombers:\n• Muntanya, medi aquàtic, incendis o accidents, on els sanitaris triguen més a arribar. ✔",
+   "p": "4",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g127",
+   "tema": 28,
+   "of": null,
+   "q": "Què ha de fer primer un testimoni que veu una persona caure inconscient al carrer?",
+   "o": [
+    "Donar-li aigua i esperar que es desperti",
+    "Buscar-li la documentació per avisar la família",
+    "Trucar al 112 i començar l'ajuda bàsica",
+    "Portar-la en el seu cotxe a l'hospital"
+   ],
+   "a": 2,
+   "e": "Primera baula de la cadena assistencial:\n• Els testimonis alerten i fan els primers gestos, que poden ser decisius. ✔\n• Després hi arriben els serveis d'emergència i els equips especialitzats.",
+   "p": "5",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g128",
+   "tema": 28,
+   "of": null,
+   "q": "Per què cal usar el DEA tan aviat com es pugui?",
+   "o": [
+    "Perquè la bateria només dura uns quants minuts oberta",
+    "Perquè així no cal fer cap mena de compressió toràcica",
+    "Perquè després de cinc minuts ja no analitza el ritme",
+    "Perquè augmenta la probabilitat de recuperar el batec"
+   ],
+   "a": 3,
+   "e": "Cadena de supervivència:\n• RCP i desfibril·lació precoces: mantenen la circulació i afavoreixen la recuperació del ritme. ✔\n• Les compressions continuen sent imprescindibles.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g129",
+   "tema": 28,
+   "of": null,
+   "q": "Un bomber diu que la ferida és al braç dret. Dret respecte de qui?",
+   "o": [
+    "Del bomber que mira",
+    "De la víctima",
+    "De la porta d'entrada",
+    "Del cap de la dotació"
+   ],
+   "a": 1,
+   "e": "Termes topogràfics:\n• Dret i esquerre es refereixen sempre al cos de la víctima. ✔",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g130",
+   "tema": 28,
+   "of": null,
+   "q": "Quin moviment és l'abducció d'un braç?",
+   "o": [
+    "Acostar-lo al cos",
+    "Doblegar-ne el colze",
+    "Allunyar-lo del cos",
+    "Girar-ne el palmell"
+   ],
+   "a": 2,
+   "e": "Moviments articulars:\n• Abducció: allunyar de la línia mitjana. ✔\n• Adducció: acostar-hi.\n• Flexió: doblegar.\n• Pronació i supinació: girar l'avantbraç.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g131",
+   "tema": 28,
+   "of": null,
+   "q": "Com està una persona en decúbit pron?",
+   "o": [
+    "Estirada de bocaterrosa",
+    "Estirada de panxa enlaire",
+    "Asseguda amb les cames rectes",
+    "Estirada sobre el costat dret"
+   ],
+   "a": 0,
+   "e": "Postures:\n• Decúbit pron: de bocaterrosa. ✔\n• Decúbit supí: de panxa enlaire.\n• Decúbit lateral: de costat.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g132",
+   "tema": 28,
+   "of": null,
+   "q": "Quan comença la valoració d'una víctima?",
+   "o": [
+    "Quan arriba el metge",
+    "Quan se li pren el pols",
+    "En pujar-la a l'ambulància",
+    "Abans de tocar-la"
+   ],
+   "a": 3,
+   "e": "Fases de la valoració:\n• Primera impressió: comença abans del contacte, observant l'escena, la postura i el color. ✔\n• Després venen la valoració primària i la secundària.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g133",
+   "tema": 28,
+   "of": null,
+   "q": "Quin signe fa pensar en una hemorràgia massiva?",
+   "o": [
+    "Una crosta seca al voltant de la ferida",
+    "Sang que surt a batecs i xopa la roba",
+    "Una esgarrapada que degota lentament",
+    "Un hematoma petit i dur al tou de la cama"
+   ],
+   "a": 1,
+   "e": "Pas X, hemorràgia massiva:\n• Sang pulsàtil, sagnat abundant que impregna la roba o el terra, o amputació. ✔",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g134",
+   "tema": 28,
+   "of": null,
+   "q": "Què s'ha de mirar dins la boca en valorar la via aèria?",
+   "o": [
+    "Si hi ha sang, vòmits o cossos estranys",
+    "Si la temperatura és superior a 38 ºC",
+    "Si la llengua és blanca o té alguna taca",
+    "Si hi falten dents o hi ha alguna càries"
+   ],
+   "a": 0,
+   "e": "Via aèria (A):\n• Sang, vòmits o objectes visibles la poden obstruir i s'han de retirar. ✔",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g135",
+   "tema": 28,
+   "of": null,
+   "q": "De quin color és la pell en la cianosi?",
+   "o": [
+    "Groga",
+    "Blanca",
+    "Blava",
+    "Vermella"
+   ],
+   "a": 2,
+   "e": "Coloració de la pell:\n• Cianosi: blavosa a llavis o dits, per manca d'oxigen. ✔\n• Pal·lidesa: mala perfusió.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g136",
+   "tema": 28,
+   "of": null,
+   "q": "Què vol dir que una víctima no pugui acabar cap frase parlant?",
+   "o": [
+    "Que té la via aèria perfectament oberta",
+    "Que té un nivell de sucre molt elevat",
+    "Que té una lesió a la columna lumbar",
+    "Que té una dificultat respiratòria greu"
+   ],
+   "a": 3,
+   "e": "Signes de fatiga respiratòria:\n• Respiració costosa, pauses i incapacitat per parlar indiquen esgotament. ✔",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g137",
+   "tema": 28,
+   "of": null,
+   "q": "On es palpa el pols radial?",
+   "o": [
+    "Al coll",
+    "Al canell",
+    "Al turmell",
+    "A l'engonal"
+   ],
+   "a": 1,
+   "e": "Punts per palpar el pols:\n• Radial: al canell, a la cara del radi. ✔\n• Carotidi: al coll.\n• Femoral: a l'engonal.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g138",
+   "tema": 28,
+   "of": null,
+   "q": "Què s'observa quan es pren el pols, a més de la freqüència?",
+   "o": [
+    "El color i la temperatura",
+    "El ritme i la força",
+    "La mida i la simetria",
+    "L'olor i la textura"
+   ],
+   "a": 1,
+   "e": "Valoració del pols:\n• Freqüència, ritme (regular o irregular) i força. ✔\n• Color i temperatura es valoren a la pell; mida i simetria, a les pupil·les.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g139",
+   "tema": 28,
+   "of": null,
+   "q": "Com es comprova l'ompliment capil·lar?",
+   "o": [
+    "Pessigant la galta i mirant si la víctima obre els ulls",
+    "Aixecant la cama i mirant si es posa morada de seguida",
+    "Pressionant l'abdomen i mirant si la víctima es queixa",
+    "Pressionant l'ungla i mirant quan recupera el color"
+   ],
+   "a": 3,
+   "e": "Ompliment capil·lar:\n• Es prem la punta del dit o l'ungla fins que es torna pàl·lida i es deixa anar. ✔\n• Normal: menys de 2 segons.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g140",
+   "tema": 28,
+   "of": null,
+   "q": "Què pot indicar una sudoració freda?",
+   "o": [
+    "Dolor intens o pèrdua de volum de sang",
+    "Una digestió pesada després d'un àpat",
+    "Una temperatura corporal massa elevada",
+    "Una bona circulació a la pell de la víctima"
+   ],
+   "a": 0,
+   "e": "Estat de la pell:\n• La suor freda pot ser resposta al dolor, a la hipovolèmia o a la dificultat respiratòria. ✔\n• Amb febre o cop de calor, la pell és calenta.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g141",
+   "tema": 28,
+   "of": null,
+   "q": "En l'escala AVDN, què vol dir la lletra A?",
+   "o": [
+    "Que la víctima està absent",
+    "Que la víctima està agitada",
+    "Que la víctima està alerta",
+    "Que la víctima té una al·lèrgia"
+   ],
+   "a": 2,
+   "e": "Escala AVDN:\n• A: alerta. ✔\n• V: respon a la veu.\n• D: respon al dolor.\n• N: no respon.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g142",
+   "tema": 28,
+   "of": null,
+   "q": "Una víctima té els ulls tancats, però els obre quan li parlem. Quin nivell té en l'escala AVDN?",
+   "o": [
+    "N",
+    "A",
+    "D",
+    "V"
+   ],
+   "a": 3,
+   "e": "Escala AVDN:\n• V: respon quan se li parla, obrint els ulls, amb sons o amb moviments. ✔\n• A: obre els ulls espontàniament.\n• D: només respon al dolor.\n• N: no respon.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g143",
+   "tema": 28,
+   "of": null,
+   "q": "Com són les pupil·les d'una persona sana?",
+   "o": [
+    "Iguals i fixes davant la llum",
+    "Una més gran que l'altra",
+    "Iguals i reactives a la llum",
+    "Molt petites en la foscor"
+   ],
+   "a": 2,
+   "e": "Valoració de les pupil·les:\n• Mida similar i s'adapten a la llum. ✔\n• Qualsevol alteració és un signe d'alerta, sobretot si baixa la consciència.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g144",
+   "tema": 28,
+   "of": null,
+   "q": "Per a què es destapa la víctima en el pas E de la valoració primària?",
+   "o": [
+    "Per facilitar-ne la respiració",
+    "Per trobar lesions ocultes",
+    "Per posar-li roba neta i seca",
+    "Per fer-li baixar la tensió"
+   ],
+   "a": 1,
+   "e": "Exposició (E):\n• Es descobreix el cos per buscar ferides, cremades o deformitats, i després es torna a tapar. ✔\n• Cal evitar la hipotèrmia i preservar la intimitat.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g145",
+   "tema": 28,
+   "of": null,
+   "q": "Quina d'aquestes temperatures corporals és normal?",
+   "o": [
+    "36,8 ºC",
+    "38,4 ºC",
+    "35,0 ºC",
+    "34,5 ºC"
+   ],
+   "a": 0,
+   "e": "Temperatura corporal:\n• Normal: de 36 a 37,5 ºC. ✔\n• Hipertèrmia: a partir de 38 ºC.\n• Hipotèrmia: 35 ºC o menys.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g146",
+   "tema": 28,
+   "of": null,
+   "q": "Quina pregunta correspon a la lletra M de l'anamnesi SPUMA?",
+   "o": [
+    "Té al·lèrgia a algun medicament?",
+    "Quan ha menjat per última vegada?",
+    "Quines malalties ha tingut abans?",
+    "Quins medicaments pren?"
+   ],
+   "a": 3,
+   "e": "Anamnesi SPUMA:\n• S: succés. P: patologies prèvies. U: última ingesta.\n• M: medicació habitual. ✔\n• A: al·lèrgies.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g147",
+   "tema": 28,
+   "of": null,
+   "q": "Per què és important saber si una víctima pren anticoagulants?",
+   "o": [
+    "Perquè no pot rebre oxigen",
+    "Perquè pot sagnar molt més",
+    "Perquè no se li pot fer la RCP",
+    "Perquè pot tenir molta set"
+   ],
+   "a": 1,
+   "e": "Medicació habitual:\n• Els anticoagulants augmenten el risc d'hemorràgia en un traumatisme. ✔\n• La dada s'ha de transmetre als serveis sanitaris.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g148",
+   "tema": 28,
+   "of": null,
+   "q": "Amb quina escala pot dir una víctima com és d'intens el seu dolor?",
+   "o": [
+    "De l'1 al 5",
+    "Del 3 al 15",
+    "Del 0 al 10",
+    "Del 0 al 100"
+   ],
+   "a": 2,
+   "e": "Valoració del dolor:\n• Intensitat de 0 a 10, i també localització, tipus i evolució. ✔\n• De 3 a 15 és l'escala de coma de Glasgow.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g149",
+   "tema": 28,
+   "of": null,
+   "q": "Quin color de pell indica una hemorràgia interna localitzada?",
+   "o": [
+    "El d'un hematoma",
+    "El de la rosàcia",
+    "El de la pal·lidesa",
+    "El de la cianosi"
+   ],
+   "a": 0,
+   "e": "Inspecció de la pell:\n• Hematoma: sang acumulada sota la pell. ✔\n• Cianosi: manca d'oxigen.\n• Pal·lidesa: mala perfusió.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g150",
+   "tema": 28,
+   "of": null,
+   "q": "Quina pregunta serveix per comprovar l'orientació d'una víctima?",
+   "o": [
+    "«On som ara?»",
+    "«Li fa mal el cap?»",
+    "«Pren medicaments?»",
+    "«Té fred o calor?»"
+   ],
+   "a": 0,
+   "e": "Valoració neurològica ampliada:\n• Es pregunta qui és, on és, què feia i quin dia és. ✔\n• Les altres preguntes valoren símptomes o antecedents.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g151",
+   "tema": 28,
+   "of": null,
+   "q": "Quin d'aquests és un signe de traumatisme cranioencefàlic?",
+   "o": [
+    "Tenir set després de l'esforç",
+    "No poder doblegar un dit",
+    "No recordar què ha passat",
+    "Tenir picor a tota la pell"
+   ],
+   "a": 2,
+   "e": "Signes de TCE:\n• Amnèsia, confusió, pèrdua de consciència encara que sigui breu i vòmits en escopeta. ✔",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g152",
+   "tema": 28,
+   "of": null,
+   "q": "Amb què es pot fer pressió directa sobre una ferida que sagna si no hi ha gases?",
+   "o": [
+    "Amb cotó esfilagarsat",
+    "Amb una bossa de plàstic",
+    "Amb un tros de paper",
+    "Amb un drap net"
+   ],
+   "a": 3,
+   "e": "Control d'hemorràgies:\n• Gasa, drap net o la mà amb guant sobre la ferida. ✔\n• Quan el sagnat s'atura, es fa un embenat compressiu.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g153",
+   "tema": 28,
+   "of": null,
+   "q": "Què acostuma a obstruir la via aèria d'una persona inconscient estirada de panxa enlaire?",
+   "o": [
+    "La dent del seny",
+    "La llengua",
+    "Les amígdales",
+    "La saliva seca"
+   ],
+   "a": 1,
+   "e": "Obertura de la via aèria:\n• Amb la pèrdua de to muscular, la llengua cau enrere i bloqueja el pas de l'aire. ✔\n• Per això cal obrir la via aèria amb la maniobra adequada.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g154",
+   "tema": 28,
+   "of": null,
+   "q": "Una víctima ennuegada perd la consciència. Què s'ha de fer?",
+   "o": [
+    "Començar la RCP",
+    "Continuar amb la maniobra de Heimlich",
+    "Posar-la en posició lateral de seguretat",
+    "Continuar amb els cops a l'esquena"
+   ],
+   "a": 0,
+   "e": "Obstrucció de la via aèria (OVACE):\n• Conscient: cops a l'esquena i compressions abdominals.\n• Inconscient: RCP 30:2, i retirar els cossos estranys visibles. ✔",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g155",
+   "tema": 28,
+   "of": null,
+   "q": "Per què només es treuen de la boca els objectes que es veuen?",
+   "o": [
+    "Per no perdre temps si són petits",
+    "Per no trencar les dents de la víctima",
+    "Per no empènyer-los més endins",
+    "Per no provocar una reacció al·lèrgica"
+   ],
+   "a": 2,
+   "e": "Cossos estranys a la via aèria:\n• Buscar a cegues amb el dit pot empènyer l'objecte cap endins. ✔",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g156",
+   "tema": 28,
+   "of": null,
+   "q": "Què es fa amb les compressions mentre es col·loquen els pegats del DEA?",
+   "o": [
+    "S'aturen del tot",
+    "Es continuen fent",
+    "Es fan més lentes",
+    "S'alternen amb descàrregues"
+   ],
+   "a": 1,
+   "e": "RCP amb DEA:\n• No s'aturen mentre es col·loquen els pegats, es rasura o s'eixuga el tòrax. ✔\n• Només s'interrompen quan el DEA ho indica, per analitzar o fer la descàrrega.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g157",
+   "tema": 28,
+   "of": null,
+   "q": "Què s'ha de fer amb el tòrax moll d'un ofegat abans de posar els pegats del DEA?",
+   "o": [
+    "Untar-lo amb gel",
+    "Tapar-lo amb un plàstic",
+    "Mullar-lo del tot",
+    "Eixugar-lo"
+   ],
+   "a": 3,
+   "e": "Ús del DEA:\n• El tòrax ha d'estar sec perquè els pegats s'enganxin i la descàrrega sigui eficaç. ✔",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g158",
+   "tema": 28,
+   "of": null,
+   "q": "En quina víctima està indicada la posició lateral de seguretat?",
+   "o": [
+    "Inconscient que respira",
+    "Conscient amb una fractura",
+    "Inconscient que no respira",
+    "Conscient amb dolor al pit"
+   ],
+   "a": 0,
+   "e": "Posició lateral de seguretat (PLS):\n• Inconscient amb respiració normal i sense sospita de lesió vertebral. ✔\n• Si no respira, s'inicia la RCP.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g159",
+   "tema": 28,
+   "of": null,
+   "q": "Amb què es neteja una ferida lleu?",
+   "o": [
+    "Amb aigua oxigenada",
+    "Amb sèrum fisiològic",
+    "Amb alcohol de cremar",
+    "Amb lleixiu molt diluït"
+   ],
+   "a": 1,
+   "e": "Tractament de ferides:\n• Sèrum fisiològic o aigua neta, assecar suaument i cobrir amb apòsit estèril. ✔",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g160",
+   "tema": 28,
+   "of": null,
+   "q": "Per què no es dona cap beguda calenta a una víctima d'hipotèrmia adormida o confosa?",
+   "o": [
+    "Perquè li fa venir més set",
+    "Perquè li baixa el sucre",
+    "Perquè refreda els pulmons",
+    "Perquè es pot ennuegar"
+   ],
+   "a": 3,
+   "e": "Accions davant la hipotèrmia:\n• Amb la consciència alterada hi ha risc d'aspiració. ✔\n• Cal abrigar-la, aïllar-la del fred i reescalfar-la progressivament.",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g161",
+   "tema": 28,
+   "of": null,
+   "q": "Com se sap que un excursionista pot patir un cop de calor i no un simple cansament?",
+   "o": [
+    "Té tremolors i els llavis blaus",
+    "Té la pell freda i molta gana",
+    "Té la pell calenta i està confós",
+    "Té butllofes i mal de peus"
+   ],
+   "a": 2,
+   "e": "Cop de calor:\n• Pell calenta i seca, confusió, convulsions o pèrdua de consciència. ✔\n• És una emergència vital, i cal refredar-lo de seguida.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g162",
+   "tema": 28,
+   "of": null,
+   "q": "Com es col·loca una llitera de cullera sota la víctima?",
+   "o": [
+    "S'obre en dues meitats i es tanca per sota",
+    "S'infla i es fa lliscar des dels peus",
+    "Es plega en tres parts i se subjecta amb cordes",
+    "Es posa a terra i s'hi fa rodar la víctima"
+   ],
+   "a": 0,
+   "e": "Llitera de cullera:\n• S'obre longitudinalment, una meitat a cada costat, i es tanca per sota del pacient. ✔\n• Així gairebé no cal moure'l.",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g163",
+   "tema": 28,
+   "of": null,
+   "q": "Qui dona l'ordre d'aixecar en la maniobra del pont?",
+   "o": [
+    "El conductor de l'ambulància",
+    "El rescatador situat al cap",
+    "El que introdueix la fusta espinal",
+    "El rescatador situat als peus"
+   ],
+   "a": 1,
+   "e": "Mobilització amb pont:\n• Qui controla el cap dirigeix la maniobra i tots eleven alhora i en recta. ✔",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g164",
+   "tema": 28,
+   "of": null,
+   "q": "Què es fa amb les constants vitals en una immobilització?",
+   "o": [
+    "Es controlen només al final",
+    "No cal controlar-les",
+    "Es controlen abans i després",
+    "Es controlen l'endemà"
+   ],
+   "a": 2,
+   "e": "Immobilització de la víctima:\n• Constants abans i després de la maniobra, protecció del fred i comunicació tranquil·la. ✔",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g165",
+   "tema": 28,
+   "of": null,
+   "q": "Quin transport és adequat per moure una víctima un tram curt fins a un lloc segur?",
+   "o": [
+    "El transport en ambulància",
+    "El transport amb helicòpter",
+    "El transport en vehicle propi",
+    "El transport manual"
+   ],
+   "a": 3,
+   "e": "Transport manual:\n• A braços, a l'espatlla, amb cadira improvisada, lliteres o mantes, en trams curts o difícils. ✔",
+   "p": "30",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g166",
+   "tema": 28,
+   "of": null,
+   "q": "Què s'ha de fer després d'explorar el cos d'una víctima?",
+   "o": [
+    "Fer-li una fotografia",
+    "Tornar-lo a tapar",
+    "Ruixar-lo amb aigua",
+    "Deixar-lo descobert"
+   ],
+   "a": 1,
+   "e": "Protecció de la víctima:\n• Es cobreix per conservar la calor i preservar la intimitat i la dignitat. ✔",
+   "p": "30",
+   "niv": "N"
+  },
+  {
+   "id": "t28-g167",
+   "tema": 28,
+   "of": null,
+   "q": "Què pot fer un bomber afectat per una intervenció amb nens ferits?",
+   "o": [
+    "Amagar-ho als companys",
+    "Evitar parlar-ne amb ningú",
+    "Deixar el servei a la meitat",
+    "Demanar suport psicològic"
+   ],
+   "a": 3,
+   "e": "Comunicació i control emocional:\n• En situacions d'alt impacte es pot demanar suport psicològic. ✔",
+   "p": "31",
+   "niv": "N"
   }
  ]
 }

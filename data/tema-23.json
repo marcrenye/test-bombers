@@ -3495,6 +3495,582 @@
    "e": "Segons l'apartat 4.2.6, els sistemes d'extinció automàtica es distingeixen per l'agent:\n• Sistemes fixos d'aigua: ruixadors, aigua polvoritzada, nebulitzada i aigua-escuma.\n• Sistemes fixos d'agents gasosos: CO2, agents inerts i agents nets.\n• Sistemes fixos de pols: pols polivalent.\nQuè falla als distractors:\n• Columna seca i BIE: són instal·lacions d'ús manual, no extinció automàtica.\n• Escuma física com a grup propi: l'aigua-escuma ja és dins dels sistemes d'aigua.",
    "p": "25",
    "niv": "N"
+  },
+  {
+   "id": "t23-g127",
+   "tema": 23,
+   "of": null,
+   "q": "Quina d'aquestes és una mesura de protecció activa?",
+   "o": [
+    "Una paret resistent al foc",
+    "Una escala especialment protegida",
+    "Una boca d'incendi equipada",
+    "Una porta tallafoc"
+   ],
+   "a": 2,
+   "e": "Mesures de protecció contra incendis:\n• Activa: equips i instal·lacions que actuen sobre l'incendi, com BIE, extintors, ruixadors i detecció. ✔\n• Passiva: disseny i materials de l'edifici, com portes, parets i escales protegides.",
+   "p": "4",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g128",
+   "tema": 23,
+   "of": null,
+   "q": "Per què la protecció passiva funciona sense que ningú faci res?",
+   "o": [
+    "Perquè la posen en marxa els bombers en arribar",
+    "Perquè només cal quan l'edifici és buit",
+    "Perquè s'activa amb un sensor automàtic de temperatura",
+    "Perquè forma part del disseny i els materials de l'edifici"
+   ],
+   "a": 3,
+   "e": "Protecció passiva:\n• L'edifici l'ofereix per si mateix gràcies al disseny i als materials. ✔\n• La protecció activa, en canvi, necessita una acció humana o automàtica.",
+   "p": "4",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g129",
+   "tema": 23,
+   "of": null,
+   "q": "Quin reglament regula les instal·lacions de protecció contra incendis i les empreses que les mantenen?",
+   "o": [
+    "El RSCIEI",
+    "El RIPCI",
+    "El REBT",
+    "El CTE"
+   ],
+   "a": 1,
+   "e": "Normativa de seguretat contra incendis:\n• RIPCI (RD 513/2017): instal·lacions de protecció i empreses instal·ladores i mantenidores. ✔\n• RSCIEI: establiments industrials.\n• CTE: edificis en general.\n• REBT: instal·lacions elèctriques de baixa tensió.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g130",
+   "tema": 23,
+   "of": null,
+   "q": "Quina normativa de seguretat contra incendis s'aplica a una fàbrica?",
+   "o": [
+    "El RSCIEI",
+    "El CTE DB SUA",
+    "El Reglament de càmpings",
+    "La Llei 5/1994"
+   ],
+   "a": 0,
+   "e": "Àmbit de les normes:\n• RSCIEI: establiments industrials i magatzems. ✔\n• CTE: edificis d'habitatges, oficines, comerços i altres usos.\n• Llei 5/1994: serveis de prevenció i extinció i Cos de Bombers.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g131",
+   "tema": 23,
+   "of": null,
+   "q": "Un edifici antic compleix la norma vigent quan es va construir. Se li aplica automàticament una norma nova?",
+   "o": [
+    "Sí, tots els edificis s'hi han d'adaptar en un any",
+    "No, els edificis antics no han de complir cap norma",
+    "No, les normes noves no són retroactives en general",
+    "Sí, encara que no s'hi faci cap reforma"
+   ],
+   "a": 2,
+   "e": "Aplicació de la normativa en el temps:\n• Depèn de la data de construcció, reforma, canvi d'ús o legalització, i les noves no s'apliquen automàticament. ✔\n• Es mantenen les obligacions de manteniment, inspecció i seguretat.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g132",
+   "tema": 23,
+   "of": null,
+   "q": "Quin d'aquests elements dificulta l'arribada dels vehicles de bombers a l'edifici?",
+   "o": [
+    "Una pilona amb clau no normalitzada",
+    "Una façana amb balcons i finestres",
+    "Un hidrant de columna a la vorera",
+    "Un vial amb doble sentit de circulació"
+   ],
+   "a": 0,
+   "e": "Obstacles als vials d'aproximació:\n• Pilones amb claus no normalitzades, vehicles mal estacionats, contenidors, obres o carrers tallats. ✔\n• Els hidrants ajuden l'extinció i les obertures de façana permeten accedir-hi.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g133",
+   "tema": 23,
+   "of": null,
+   "q": "Què és l'espai de maniobra davant d'un edifici?",
+   "o": [
+    "El recorregut interior fins a la sortida",
+    "La zona per emplaçar els vehicles de bombers",
+    "La franja sense vegetació del voltant",
+    "El punt de reunió exterior dels ocupants evacuats"
+   ],
+   "a": 1,
+   "e": "Accés des de l'exterior:\n• Espai de maniobra: on se situen els vehicles, davant de la façana accessible. ✔\n• Vial d'aproximació: el carrer per on arriben.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g134",
+   "tema": 23,
+   "of": null,
+   "q": "Per què no s'hi poden guardar mobles en una escala protegida?",
+   "o": [
+    "Perquè l'escala és d'ús exclusiu dels equips de bombers",
+    "Perquè el fum hi ha de poder entrar de seguida",
+    "Perquè el pes pot fer caure els esglaons",
+    "Perquè la càrrega de foc hi ha de ser molt baixa"
+   ],
+   "a": 3,
+   "e": "Vies d'evacuació protegides:\n• Només es destinen a la circulació de persones, amb una càrrega de foc molt baixa. ✔\n• Han d'estar lliures d'obstacles, i també les utilitzen els ocupants.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g135",
+   "tema": 23,
+   "of": null,
+   "q": "En la classificació B-s1,d0, què valora la lletra «s»?",
+   "o": [
+    "La resistència mecànica",
+    "La velocitat del foc",
+    "La caiguda de gotes",
+    "L'opacitat del fum"
+   ],
+   "a": 3,
+   "e": "Classificació de reacció al foc:\n• s (smoke): producció de fum, d's1 a s3. ✔\n• d (drop): gotes o partícules inflamades, de d0 a d2.\n• La lletra majúscula, d'A1 a F, indica la contribució al foc.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g136",
+   "tema": 23,
+   "of": null,
+   "q": "En una paret EI 60, què vol dir la lletra I?",
+   "o": [
+    "Integritat",
+    "Impermeabilitat",
+    "Aïllament tèrmic",
+    "Capacitat portant"
+   ],
+   "a": 2,
+   "e": "Resistència al foc:\n• R: capacitat portant.\n• E: integritat, sense pas de flames ni gasos.\n• I: aïllament tèrmic, sense pas de la calor. ✔\n• 60: minuts que la manté.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g137",
+   "tema": 23,
+   "of": null,
+   "q": "Quant de temps aguanta la seva funció un pilar R 90 en l'assaig normalitzat?",
+   "o": [
+    "90 segons",
+    "90 minuts",
+    "9 hores",
+    "Fins a 90 ºC"
+   ],
+   "a": 1,
+   "e": "Resistència al foc:\n• El número indica els minuts que l'element manté la funció. ✔\n• R és la capacitat portant, pròpia de pilars i bigues.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g138",
+   "tema": 23,
+   "of": null,
+   "q": "Una paret que separa dos sectors però no suporta càrregues ha de complir:",
+   "o": [
+    "E i I",
+    "Només R",
+    "R i E",
+    "Només E"
+   ],
+   "a": 0,
+   "e": "Resistència al foc segons la funció:\n• Separadors no portants: integritat (E) i aïllament (I). ✔\n• Separadors portants: també R, és a dir, REI.\n• Pilars i bigues sense funció separadora: només R.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g139",
+   "tema": 23,
+   "of": null,
+   "q": "Què s'aconsegueix dividint un edifici en sectors d'incendi?",
+   "o": [
+    "Ventilar el fum cap a l'exterior",
+    "Confinar el foc durant un temps",
+    "Evitar que el foc s'iniciï",
+    "Apagar el foc de manera automàtica"
+   ],
+   "a": 1,
+   "e": "Sectorització:\n• El foc queda confinat un temps, i això facilita l'evacuació i l'extinció i limita els danys. ✔\n• No evita l'inici ni apaga el foc; això ho fan la prevenció i els sistemes automàtics.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g140",
+   "tema": 23,
+   "of": null,
+   "q": "Per on es pot propagar un incendi d'una planta a la de sobre per l'exterior de l'edifici?",
+   "o": [
+    "Per la xarxa de sanejament",
+    "Pels fonaments i la solera de l'edifici",
+    "Per la porta del carrer",
+    "Per les finestres de la façana"
+   ],
+   "a": 3,
+   "e": "Propagació exterior:\n• Per façana, a través d'obertures no resistents al foc; per això hi ha distàncies mínimes. ✔\n• També per la mitgera i per la coberta.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g141",
+   "tema": 23,
+   "of": null,
+   "q": "Qui pot fer una part del manteniment de les instal·lacions contra incendis, a més de l'empresa autoritzada?",
+   "o": [
+    "El personal del titular de l'establiment",
+    "Només el fabricant dels equips",
+    "Només els bombers del parc de bombers més proper",
+    "Qualsevol veí de l'immoble afectat"
+   ],
+   "a": 0,
+   "e": "Manteniment segons el RIPCI:\n• Una part la pot fer el personal de l'usuari o titular. ✔\n• La resta, una empresa mantenidora autoritzada, que n'expedeix el certificat.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g142",
+   "tema": 23,
+   "of": null,
+   "q": "Com es renova l'aire en un aparcament amb ventilació natural?",
+   "o": [
+    "Per ventiladors que creen una depressió constant",
+    "Per la impulsió d'aire des de la columna seca",
+    "Per l'acció del vent o la diferència de temperatura",
+    "Per l'aire comprimit dels ruixadors automàtics"
+   ],
+   "a": 2,
+   "e": "Ventilació d'aparcaments:\n• Natural: obertures a l'exterior, amb el vent o el gradient tèrmic. ✔\n• Forçada: ventiladors.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g143",
+   "tema": 23,
+   "of": null,
+   "q": "Quina funció tenen els hidrants de la via pública?",
+   "o": [
+    "Subministrar aigua als vehicles de bombers",
+    "Protegir una sola nau industrial",
+    "Regar els parcs i jardins municipals",
+    "Alimentar les BIE de tots els edificis propers"
+   ],
+   "a": 0,
+   "e": "Hidrants:\n• Via pública: omplen els camions i es connecten a la xarxa pública. ✔\n• Propis o d'impulsió directa: protegeixen un establiment industrial.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g144",
+   "tema": 23,
+   "of": null,
+   "q": "Quin tipus d'hidrant queda sota el nivell del terra?",
+   "o": [
+    "El de columna seca",
+    "El d'impulsió elevada",
+    "El d'arqueta",
+    "El de columna humida"
+   ],
+   "a": 2,
+   "e": "Tipus d'hidrants:\n• D'arqueta: soterrat, dins d'una caixa amb tapa. ✔\n• De columna seca: es buida després d'usar-lo, i és adequat per a gelades.\n• De columna humida: sempre ple d'aigua.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g145",
+   "tema": 23,
+   "of": null,
+   "q": "Qui ha de tenir les mànegues i llances per a un hidrant propi d'una indústria?",
+   "o": [
+    "La companyia d'aigües",
+    "L'ajuntament del municipi",
+    "El parc de bombers més proper",
+    "El mateix establiment"
+   ],
+   "a": 3,
+   "e": "Hidrants d'impulsió directa:\n• L'establiment ha de disposar del material necessari per utilitzar-los. ✔\n• Han d'estar connectats a la xarxa contra incendis pròpia.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g146",
+   "tema": 23,
+   "of": null,
+   "q": "Quina característica tenen les vàlvules de la columna seca?",
+   "o": [
+    "Són de rosca amb volant extraïble",
+    "Són de bola amb palanca incorporada",
+    "Són automàtiques amb un fusible",
+    "Són de comporta amb motor elèctric"
+   ],
+   "a": 1,
+   "e": "Columna seca:\n• Vàlvules de bola amb palanca, i una vàlvula de seccionament cada 4 plantes. ✔\n• Les boques se situen a 90 cm del terra.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g147",
+   "tema": 23,
+   "of": null,
+   "q": "Un edifici té 12 plantes. Cada quantes hi ha una vàlvula de seccionament a la columna seca?",
+   "o": [
+    "Cada 6",
+    "Cada 8",
+    "Cada 2",
+    "Cada 4"
+   ],
+   "a": 3,
+   "e": "Columna seca:\n• Vàlvula de seccionament cada 4 plantes, per sobre de la sortida corresponent. ✔\n• Permet donar aigua a les plantes baixes sense omplir tota la columna.",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g148",
+   "tema": 23,
+   "of": null,
+   "q": "Per a què serveix la bomba jockey d'un abastament contra incendis?",
+   "o": [
+    "Per omplir els camions de bombers",
+    "Per substituir la bomba principal en l'incendi",
+    "Per mantenir la pressió de la instal·lació",
+    "Per buidar la xarxa en cas de gelada"
+   ],
+   "a": 2,
+   "e": "Sistema de bombeig contra incendis:\n• Bomba auxiliar o jockey: manté la pressió i compensa petites pèrdues. ✔\n• Bomba principal: dona el cabal i la pressió durant l'incendi.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g149",
+   "tema": 23,
+   "of": null,
+   "q": "Quina d'aquestes és una font d'aigua inesgotable per a un abastament contra incendis?",
+   "o": [
+    "Un riu",
+    "Un dipòsit",
+    "Una xarxa pública",
+    "Un camió cisterna"
+   ],
+   "a": 0,
+   "e": "Fonts de subministrament d'aigua:\n• Inesgotables: rius, llacs, mar, canals i pous. ✔\n• També pot ser la xarxa pública o un dipòsit de reserva.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g150",
+   "tema": 23,
+   "of": null,
+   "q": "Què obre el pas de l'aigua en un ruixador automàtic?",
+   "o": [
+    "El senyal de dues zones de detecció",
+    "El trencament del fusible per la calor",
+    "L'arribada dels bombers a l'edifici",
+    "La pulsació d'un botó de la central"
+   ],
+   "a": 1,
+   "e": "Sistemes d'extinció automàtica:\n• Ruixador: el fusible es trenca amb la temperatura i surt l'aigua. ✔\n• Gas o pols: normalment depenen de la detecció, sovint de dues zones.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g151",
+   "tema": 23,
+   "of": null,
+   "q": "Quan dispara el gas un sistema d'extinció amb dues zones de detecció?",
+   "o": [
+    "Quan la pressió de les ampolles baixa",
+    "Quan una persona obre la porta del recinte",
+    "Quan rep senyal de totes dues alhora",
+    "Quan rep senyal de qualsevol de les dues"
+   ],
+   "a": 2,
+   "e": "Sistemes d'extinció per agents gasosos:\n• Cal el senyal simultani de les dues zones, per evitar activacions accidentals. ✔\n• Abans hi ha un retard per advertir les persones perquè surtin.",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g152",
+   "tema": 23,
+   "of": null,
+   "q": "Què és el Catàleg d'elements de risc (CER)?",
+   "o": [
+    "Un inventari dels vehicles i equips dels parcs de bombers",
+    "Un recull d'edificis i instal·lacions d'especial risc",
+    "Una llista de productes químics prohibits",
+    "Un registre dels incendis de l'últim any"
+   ],
+   "a": 1,
+   "e": "Prevenció operativa:\n• CER: edificis, instal·lacions i infraestructures de risc, com hospitals, túnels o edificis de gran alçada. ✔\n• Cada element es visita periòdicament i té una FOER.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g153",
+   "tema": 23,
+   "of": null,
+   "q": "Per què una urbanització que toca el bosc és un element de risc?",
+   "o": [
+    "Perquè un incendi forestal la pot afectar",
+    "Perquè no pot tenir hidrants propis",
+    "Perquè sempre emmagatzema gas",
+    "Perquè no té mai accés per a vehicles pesants"
+   ],
+   "a": 0,
+   "e": "Catàleg d'elements de risc:\n• Inclou urbanitzacions que limiten amb terreny forestal, perquè el foc hi pot arribar o sortir-ne. ✔\n• També hi ha indústries Seveso, hospitals i túnels.",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g154",
+   "tema": 23,
+   "of": null,
+   "q": "Quin és l'objectiu essencial d'una FOER?",
+   "o": [
+    "Registrar les hores de feina de la dotació en el servei",
+    "Sancionar els establiments que incompleixen",
+    "Autoritzar l'obertura d'una activitat",
+    "Donar informació del que es trobarà en el sinistre"
+   ],
+   "a": 3,
+   "e": "Fitxa operativa d'elements de risc (FOER):\n• Dona als bombers informació tècnica de l'establiment abans d'intervenir. ✔\n• No és un document sancionador ni una llicència.",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g155",
+   "tema": 23,
+   "of": null,
+   "q": "Quina és la primera fase per elaborar una FOER?",
+   "o": [
+    "Validar el contingut",
+    "Introduir les dades al SIG",
+    "Preparar la visita",
+    "Distribuir la fitxa als parcs"
+   ],
+   "a": 2,
+   "e": "Cicle de la FOER:\n• 1. Preparació de la visita: recollir dades i concertar data. ✔\n• 2. Visita.\n• 3. Elaboració i introducció de dades.\n• Després: validació, distribució i manteniment.",
+   "p": "30",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g156",
+   "tema": 23,
+   "of": null,
+   "q": "Què indica la ruta d'aproximació d'una FOER?",
+   "o": [
+    "El trajecte de l'aigua des de l'hidrant",
+    "El camí més ràpid i segur fins a l'establiment",
+    "La distància entre els edificis veïns",
+    "El recorregut d'evacuació dels ocupants"
+   ],
+   "a": 1,
+   "e": "Informació gràfica de la FOER:\n• Ruta d'aproximació: arribada més ràpida i segura. ✔\n• Hidrants propers i façana accessible també hi consten, però per separat.",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g157",
+   "tema": 23,
+   "of": null,
+   "q": "Què indica la façana accessible en una FOER?",
+   "o": [
+    "On hi ha el quadre elèctric",
+    "On es reuneixen els evacuats",
+    "On hi ha la porta de servei",
+    "On es pot situar l'autoescala"
+   ],
+   "a": 3,
+   "e": "Informació gràfica de la FOER:\n• Façana accessible: zones possibles per emplaçar l'autoescala. ✔\n• Hidrants propers: subministrament d'aigua.",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g158",
+   "tema": 23,
+   "of": null,
+   "q": "On es poden consultar les FOER en format digital durant un servei?",
+   "o": [
+    "A la tauleta del vehicle",
+    "Al web públic del Departament",
+    "Al quadre de l'edifici",
+    "A l'emissora portàtil"
+   ],
+   "a": 0,
+   "e": "Suports de les FOER:\n• Digital: a l'aplicació GIS, a l'ordinador del parc i a les tauletes dels vehicles. ✔\n• Paper: a parc i vehicles.",
+   "p": "33",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g159",
+   "tema": 23,
+   "of": null,
+   "q": "Quina recomanació de seguretat a la llar fan els Bombers per avisar d'un incendi mentre dormim?",
+   "o": [
+    "Tancar la clau general del gas cada nit",
+    "Instal·lar detectors autònoms de fum",
+    "Dormir amb el telèfon apagat",
+    "Deixar totes les portes obertes"
+   ],
+   "a": 1,
+   "e": "Divulgació de la seguretat a la llar:\n• Els detectors autònoms de fum avisen des del primer moment. ✔\n• Les portes tancades frenen la propagació del fum.",
+   "p": "35",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g160",
+   "tema": 23,
+   "of": null,
+   "q": "Què cal fer, si és possible i segur, abans d'apagar un foc en un equip elèctric?",
+   "o": [
+    "Cobrir-lo amb una manta humida",
+    "Obrir-ne la carcassa metàl·lica",
+    "Desconnectar-ne l'alimentació",
+    "Mullar els cables amb aigua"
+   ],
+   "a": 2,
+   "e": "Focs en equips elèctrics:\n• Primer es desconnecta l'alimentació. ✔\n• Mentre hi hagi tensió, no es pot usar aigua a raig i cal triar bé l'agent extintor.",
+   "p": "36",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g161",
+   "tema": 23,
+   "of": null,
+   "q": "Quina característica fa augmentar les exigències de protecció contra incendis d'un edifici com més gran és?",
+   "o": [
+    "L'alçada d'evacuació",
+    "El nombre de balcons",
+    "La superfície del solar",
+    "L'amplada de la façana"
+   ],
+   "a": 0,
+   "e": "Alçada d'evacuació:\n• Com més gran és, tant ascendent com descendent, més mesures de protecció activa i passiva calen. ✔",
+   "p": "39",
+   "niv": "N"
+  },
+  {
+   "id": "t23-g162",
+   "tema": 23,
+   "of": null,
+   "q": "Per a què es calcula l'ocupació d'un local?",
+   "o": [
+    "Per fixar el preu de les entrades",
+    "Per calcular el consum d'aigua",
+    "Per determinar la potència elèctrica",
+    "Per dimensionar els mitjans d'evacuació"
+   ],
+   "a": 3,
+   "e": "Ocupació i aforament:\n• Ocupació: càlcul amb densitats per determinar el nombre i l'amplada de les sortides. ✔\n• Aforament: nombre màxim de persones autoritzades.",
+   "p": "40",
+   "niv": "N"
   }
  ]
 }

@@ -63,6 +63,7 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .chk input{flex:none;width:20px;height:20px;accent-color:var(--red)}
 .chk.on{border-color:var(--red)}
 .chk small{margin-inline-start:auto;color:var(--mute)}
+.grid .chk{gap:8px;padding:10px}.grid .chk>span{flex:1;min-width:0}.grid .chk small{float:right;margin-inline-start:6px}
 .chk.dis{opacity:.45}
 .seg{display:flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{flex:1;border:0;background:var(--card);padding:12px 6px;min-height:48px;font-weight:600}
@@ -452,7 +453,7 @@ function viewSetup(){
   </div>
   <div class="sec"><h2>Temes</h2>
     <div class="row" style="margin-bottom:10px"><button class="pill" id="allT">${all?"Desmarcar tots":"Marcar tots"}</button></div>
-    <div class="grid">${Object.entries(TEMES).map(([t,n])=>`<label class="chk ${cfg.temes.has(+t)?"on":""}" title="${esc(n)}"><input type="checkbox" data-t="${t}" ${cfg.temes.has(+t)?"checked":""}><span><b>Tema ${tLab(t)}</b><br><span class="hint">${esc(n)}</span></span><small>${temaCount(t)}</small></label>`).join("")}</div>
+    <div class="grid">${Object.entries(TEMES).map(([t,n])=>`<label class="chk ${cfg.temes.has(+t)?"on":""}" title="${esc(n)}"><input type="checkbox" data-t="${t}" ${cfg.temes.has(+t)?"checked":""}><span><small>${temaCount(t)}</small><b>Tema ${tLab(t)}</b><br><span class="hint">${esc(n)}</span></span></label>`).join("")}</div>
     <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>

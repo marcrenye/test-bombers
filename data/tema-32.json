@@ -2572,6 +2572,566 @@
    "e": "Apartat 3.2.6 b) (Mecanismes generals de lesió):\n• Flexió: fractures transversals\n• Extensió: fractures transversals i luxacions\n• Tracció: estrips cutanis i musculars i luxacions\n• Compressió: fractures comminutes\n• Torsió: fractures espiroides\nEl cisallament no figura entre els mecanismes i substitueix la torsió. Una altra opció omet la tracció. Capcineig i balanceig són moviments del vehicle en ordre de marxa (2.1.3), no mecanismes de lesió.",
    "p": "23-24",
    "niv": "D"
+  },
+  {
+   "id": "t32-g134",
+   "tema": 32,
+   "of": null,
+   "q": "Quins accidents compten en les estadístiques d'accidents amb víctimes?",
+   "o": [
+    "Els que només passen a l'autopista",
+    "Els que només tenen danys a la xapa",
+    "Els que tenen ferits o morts",
+    "Els que impliquen més de dos vehicles"
+   ],
+   "a": 2,
+   "e": "Accidents amb víctimes:\n• Tant en zona urbana com interurbana, si hi ha persones ferides o mortes. ✔",
+   "p": "4",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g135",
+   "tema": 32,
+   "of": null,
+   "q": "Què tenen d'especial els accidents d'autocar per als bombers?",
+   "o": [
+    "Només passen dins de la ciutat",
+    "Hi pot haver moltes víctimes",
+    "No necessiten estabilització",
+    "El vehicle no té vidres laterals"
+   ],
+   "a": 1,
+   "e": "Accidents amb vehicles col·lectius:\n• Poden implicar desenes de víctimes i demanen gestió ràpida de l'atenció i l'extracció. ✔",
+   "p": "5",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g136",
+   "tema": 32,
+   "of": null,
+   "q": "Quina peça del cotxe es talla o es retira per treure la víctima per dalt?",
+   "o": [
+    "El sostre",
+    "El parafang",
+    "El capó",
+    "El maleter"
+   ],
+   "a": 0,
+   "e": "Sostre del vehicle:\n• Tallar-lo o retirar-lo permet una extracció vertical de la víctima. ✔",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g137",
+   "tema": 32,
+   "of": null,
+   "q": "Amb quines peces es mouen les portes d'un cotxe respecte del muntant?",
+   "o": [
+    "Amb els pretensors",
+    "Amb els estreps",
+    "Amb els amortidors",
+    "Amb les frontisses"
+   ],
+   "a": 3,
+   "e": "Portes del vehicle:\n• S'articulen amb les frontisses, un dels punts per on es poden forçar o tallar. ✔",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g138",
+   "tema": 32,
+   "of": null,
+   "q": "Per què cal saber com es propulsa un cotxe accidentat?",
+   "o": [
+    "Perquè sense aquesta dada no es pot obrir la porta",
+    "Perquè cada sistema té riscos diferents",
+    "Perquè el sistema canvia la forma del sostre",
+    "Perquè determina el color dels cables interiors"
+   ],
+   "a": 1,
+   "e": "Sistemes de propulsió:\n• Benzina, gas, elèctric o hidrogen tenen riscos i maniobres diferents. ✔",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g139",
+   "tema": 32,
+   "of": null,
+   "q": "Quina d'aquestes situacions és una bolcada total d'un cotxe?",
+   "o": [
+    "Queda amb les rodes a terra",
+    "Queda recolzat de costat",
+    "Queda amb el sostre a terra",
+    "Queda encastat sota un camió"
+   ],
+   "a": 2,
+   "e": "Posicions del vehicle:\n• Bolcada total: sobre el sostre. ✔\n• Bolcada lateral: de costat.\n• Ordre de marxa: sobre les rodes.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g140",
+   "tema": 32,
+   "of": null,
+   "q": "Quan actua la seguretat activa d'un vehicle?",
+   "o": [
+    "Durant el xoc, per protegir els ocupants",
+    "Després del xoc, per avisar el 112",
+    "En el rescat, per facilitar els talls",
+    "Abans de l'accident, per evitar-lo"
+   ],
+   "a": 3,
+   "e": "Seguretat del vehicle:\n• Activa o primària: evita l'accident, com l'ABS. ✔\n• Passiva o secundària: protegeix durant el xoc, com l'airbag.\n• Terciària: actua després, com l'eCall.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g141",
+   "tema": 32,
+   "of": null,
+   "q": "On es porta normalment l'equipatge en un autocar?",
+   "o": [
+    "A la bodega inferior",
+    "Al costat del conductor",
+    "A la cabina de descans",
+    "Al sostre exterior"
+   ],
+   "a": 0,
+   "e": "Autocars:\n• Bodegues a la part inferior, un espai que també s'ha de tenir en compte en el rescat. ✔",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g142",
+   "tema": 32,
+   "of": null,
+   "q": "Per què cal revisar el lavabo i la cabina de descans d'un autocar accidentat?",
+   "o": [
+    "Perquè hi ha les eines de tall del vehicle",
+    "Perquè hi pot haver una persona atrapada",
+    "Perquè hi ha sempre el quadre elèctric",
+    "Perquè hi ha el dipòsit de combustible"
+   ],
+   "a": 1,
+   "e": "Espais interiors de l'autocar:\n• Són punts cecs on pot quedar algú sense que es vegi. ✔",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g143",
+   "tema": 32,
+   "of": null,
+   "q": "Per on es pot sortir d'un autocar si les portes estan bloquejades?",
+   "o": [
+    "Pel tub d'escapament i el radiador",
+    "Pel dipòsit i la caixa de canvis",
+    "Per la bodega i el compartiment motor",
+    "Per les finestres i les claraboies"
+   ],
+   "a": 3,
+   "e": "Vies d'evacuació d'un autocar:\n• Finestres i claraboies tenen sistemes d'obertura d'emergència. ✔",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g144",
+   "tema": 32,
+   "of": null,
+   "q": "Per què un xoc amb un camió sol ser tan greu?",
+   "o": [
+    "Per la seva gran massa",
+    "Per la seva gran velocitat",
+    "Pel seu tipus de vidres",
+    "Per la seva poca alçada"
+   ],
+   "a": 0,
+   "e": "Vehicles pesants:\n• Una gran massa vol dir molta energia cinètica, fins i tot a velocitat moderada. ✔",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g145",
+   "tema": 32,
+   "of": null,
+   "q": "Quin camió transporta aliments que s'han de mantenir freds?",
+   "o": [
+    "La plataforma",
+    "La cisterna",
+    "El frigorífic",
+    "El bolquet"
+   ],
+   "a": 2,
+   "e": "Tipus de camió segons l'ús:\n• Frigorífic: amb sistema de refrigeració. ✔\n• Cisterna: líquids o gasos.\n• Bolquet: àrids.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g146",
+   "tema": 32,
+   "of": null,
+   "q": "Quin camió pot ser especialment perillós pel seu contingut inflamable o tòxic?",
+   "o": [
+    "El camió cisterna",
+    "El camió portacotxes",
+    "El camió de mudances",
+    "El camió frigorífic"
+   ],
+   "a": 0,
+   "e": "Camions cisterna:\n• Porten líquids o gasos que poden ser inflamables, tòxics o corrosius. ✔",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g147",
+   "tema": 32,
+   "of": null,
+   "q": "Per què es bascula la cabina d'alguns camions?",
+   "o": [
+    "Per descarregar la caixa",
+    "Per dormir-hi millor",
+    "Per accedir al motor",
+    "Per reduir el consum"
+   ],
+   "a": 2,
+   "e": "Cabina del camió:\n• Pot ser rígida o basculant, i la basculant deixa el motor al descobert. ✔\n• En un rescat s'ha d'assegurar perquè no es mogui.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g148",
+   "tema": 32,
+   "of": null,
+   "q": "Quin perill pot tenir la càrrega d'un camió bolcat per als bombers?",
+   "o": [
+    "Que perdi el valor comercial que tenia",
+    "Que tapi la matrícula del vehicle bolcat",
+    "Que augmenti de pes amb el pas del temps",
+    "Que es desplaci i els caigui a sobre"
+   ],
+   "a": 3,
+   "e": "Alliberament de càrrega:\n• Pot quedar desplaçada, comprimida o bolcada i caure sobre el personal. ✔",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g149",
+   "tema": 32,
+   "of": null,
+   "q": "Què fa la locomotora d'un tren?",
+   "o": [
+    "Porta la càrrega més pesant",
+    "Aporta la potència de tracció",
+    "Frena només el darrer vagó",
+    "Transporta els passatgers"
+   ],
+   "a": 1,
+   "e": "Composició d'un tren:\n• Locomotora o cap de tren: tracció. ✔\n• Cotxes: viatgers.\n• Vagons: càrrega.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g150",
+   "tema": 32,
+   "of": null,
+   "q": "Per què un tren tarda molt més a aturar-se que un cotxe?",
+   "o": [
+    "Perquè les vies sempre fan baixada",
+    "Perquè no té cap sistema de fre",
+    "Per la seva gran massa i inèrcia",
+    "Perquè el maquinista no veu la via"
+   ],
+   "a": 2,
+   "e": "Frenada dels trens:\n• La massa i la inèrcia fan la distància de frenada molt superior. ✔",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g151",
+   "tema": 32,
+   "of": null,
+   "q": "Quin perill mortal pot haver-hi en una via de tren electrificada?",
+   "o": [
+    "La catenària amb tensió",
+    "Les travesses de formigó",
+    "La grava entre els rails",
+    "La llum dels semàfors"
+   ],
+   "a": 0,
+   "e": "Risc elèctric ferroviari:\n• La catenària funciona amb alta tensió, i és mortal si cau o es toca. ✔\n• Cal confirmar-ne el tall abans d'intervenir.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g152",
+   "tema": 32,
+   "of": null,
+   "q": "Què ha de fer el comandament en arribar a un accident de trànsit?",
+   "o": [
+    "Prendre declaració als conductors implicats",
+    "Retirar els vehicles perquè torni el trànsit",
+    "Començar a tallar el sostre immediatament",
+    "Comprovar la informació i delimitar la zona"
+   ],
+   "a": 3,
+   "e": "Anticipació i avaluació de riscos:\n• Corroborar la informació, establir l'AGO, coordinar-se i detectar perills. ✔",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g153",
+   "tema": 32,
+   "of": null,
+   "q": "Un cotxe colpeja una persona que creuava el carrer. Com se'n diu, d'aquest accident?",
+   "o": [
+    "Precipitació",
+    "Atropellament",
+    "Encastament",
+    "Descarrilament"
+   ],
+   "a": 1,
+   "e": "Tipus d'accident:\n• Atropellament: contacte d'un vehicle amb un vianant. ✔\n• Precipitació: caiguda del vehicle per un desnivell.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g154",
+   "tema": 32,
+   "of": null,
+   "q": "Per què s'han d'evitar moviments innecessaris de la víctima dins del cotxe?",
+   "o": [
+    "Perquè poden retardar la feina de la policia",
+    "Perquè poden activar els llums del cotxe",
+    "Perquè poden agreujar-ne les lesions",
+    "Perquè poden fer malbé la tapisseria"
+   ],
+   "a": 2,
+   "e": "Prioritat de la víctima:\n• La via més fàcil no sempre és la millor si hi ha lesions, per exemple de columna. ✔",
+   "p": "22",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g155",
+   "tema": 32,
+   "of": null,
+   "q": "Per a què serveix conèixer com ha estat el xoc?",
+   "o": [
+    "Per saber quin conductor tenia preferència",
+    "Per preveure les lesions de les víctimes",
+    "Per calcular el valor dels vehicles",
+    "Per triar el color de la senyalització"
+   ],
+   "a": 1,
+   "e": "Biomecànica de l'accident:\n• El tipus d'impacte permet anticipar les lesions possibles. ✔",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g156",
+   "tema": 32,
+   "of": null,
+   "q": "Per què s'estabilitza un vehicle abans de treballar-hi?",
+   "o": [
+    "Perquè no es mogui durant el rescat",
+    "Perquè no se'l pugui emportar ningú",
+    "Perquè es puguin inflar les rodes",
+    "Perquè es refredi abans el motor"
+   ],
+   "a": 0,
+   "e": "Estabilització:\n• Es fixa el vehicle en la posició en què s'ha trobat. ✔\n• Protegeix les víctimes i els bombers de moviments imprevistos.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g157",
+   "tema": 32,
+   "of": null,
+   "q": "Què cal mirar abans de trencar un vidre del cotxe?",
+   "o": [
+    "Quina matrícula hi ha gravada a la cantonada",
+    "Quin fabricant l'ha fet i en quin any",
+    "Quina temperatura té i si està entelat",
+    "Quin tipus de vidre és i com està fixat"
+   ],
+   "a": 3,
+   "e": "Gestió dels vidres:\n• Laminat o temperat, enganxat o amb goma: la tècnica canvia. ✔",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g158",
+   "tema": 32,
+   "of": null,
+   "q": "Quina és la primera opció per accedir a la víctima d'un cotxe?",
+   "o": [
+    "Les portes",
+    "El maleter",
+    "El terra",
+    "El sostre"
+   ],
+   "a": 0,
+   "e": "Obertura de portes:\n• Són la via preferent d'accés i, sovint, d'extracció. ✔\n• Si no s'obren, es forcen o es busca una altra via.",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g159",
+   "tema": 32,
+   "of": null,
+   "q": "Quin avantatge té desmuntar tot el lateral d'un cotxe?",
+   "o": [
+    "Permet no fer servir cap eina hidràulica",
+    "Evita haver d'estabilitzar el vehicle",
+    "Deixa el sostre a punt per tornar-lo a usar",
+    "Dona accés alhora a davant i a darrere"
+   ],
+   "a": 3,
+   "e": "Desmunt lateral:\n• Crea una gran obertura cap a les places davanteres i posteriors. ✔",
+   "p": "28",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g160",
+   "tema": 32,
+   "of": null,
+   "q": "Què es fa servir per treballar a l'alçada de les finestres d'un autocar?",
+   "o": [
+    "Una escala de corda",
+    "Una plataforma de treball",
+    "Una cadira plegable",
+    "Una llitera de cullera"
+   ],
+   "a": 1,
+   "e": "Treball en alçada en vehicles pesants:\n• En autocars, camions o trens es valoren plataformes o vehicles amb escala o cistella. ✔",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g161",
+   "tema": 32,
+   "of": null,
+   "q": "Un conductor té el volant contra el pit després d'un xoc frontal. Quina maniobra l'allibera?",
+   "o": [
+    "Desplaçar cap a fora el muntant del mig",
+    "Abatre el respatller del seient del darrere",
+    "Desplaçar el volant i la columna de direcció",
+    "Treure la porta del darrere del vehicle"
+   ],
+   "a": 2,
+   "e": "Maniobres d'excarceració:\n• Desplaçament de volant i columna: xocs frontals amb intrusió. ✔\n• Desplaçament de muntant B: xocs laterals.",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g162",
+   "tema": 32,
+   "of": null,
+   "q": "Quina eina empeny un muntant enfonsat fins que torna a lloc?",
+   "o": [
+    "La serra de sabre",
+    "La cisalla hidràulica",
+    "El punxó trencavidres",
+    "El pistó hidràulic"
+   ],
+   "a": 3,
+   "e": "Eines d'excarceració:\n• Pistó: empeny i recupera espai. ✔\n• Cisalla i serra: tallen.\n• Punxó: trenca vidre temperat.",
+   "p": "32",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g163",
+   "tema": 32,
+   "of": null,
+   "q": "Amb què es pot senyalitzar la zona d'un accident a la carretera?",
+   "o": [
+    "Amb cons, balises i llums",
+    "Amb cordes, mosquetons i arnesos",
+    "Amb pintura, guix i cartrons",
+    "Amb mànegues, bidons i sorra"
+   ],
+   "a": 0,
+   "e": "Senyalització de la zona:\n• Cons, balises, llums rotatives i vehicles de protecció. ✔\n• Redueix el risc d'atropellament.",
+   "p": "34",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g164",
+   "tema": 32,
+   "of": null,
+   "q": "Qui pot entrar a la zona on es fa el rescat d'un accident de trànsit?",
+   "o": [
+    "Els periodistes que tinguin una acreditació de premsa",
+    "Qualsevol persona que vulgui ajudar en el rescat",
+    "Només els equips actuants amb la protecció adequada",
+    "Els familiars de les víctimes i els altres conductors"
+   ],
+   "a": 2,
+   "e": "Zona calenta:\n• Personal de rescat i sanitari, degudament equipat. ✔",
+   "p": "34",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g165",
+   "tema": 32,
+   "of": null,
+   "q": "Quin perill hi ha si dos cossos no es coordinen en un accident?",
+   "o": [
+    "Que els vehicles accidentats es moguin sols",
+    "Que es dupliquin feines o hi hagi conflictes",
+    "Que l'accident no surti a les estadístiques",
+    "Que la víctima hagi de triar qui l'atén"
+   ],
+   "a": 1,
+   "e": "Coordinació amb altres serveis:\n• Responsabilitats clares i informació compartida entre Bombers, SEM i policies. ✔",
+   "p": "35",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g166",
+   "tema": 32,
+   "of": null,
+   "q": "Quina protecció cal en trencar els vidres d'un cotxe?",
+   "o": [
+    "Botes d'aigua i armilla",
+    "Arnès i casc d'escalada",
+    "Taps i cinturó",
+    "Ulleres i mascareta"
+   ],
+   "a": 3,
+   "e": "EPI per a la gestió dels vidres:\n• Casc, guants, ulleres i mascareta, per les projeccions i la pols de vidre. ✔",
+   "p": "35",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g167",
+   "tema": 32,
+   "of": null,
+   "q": "Què es fa amb les vores afilades que queden després de tallar la xapa?",
+   "o": [
+    "Es llimen amb una llima",
+    "Es cobreixen amb proteccions",
+    "Es mullen amb aigua",
+    "Es deixen al descobert"
+   ],
+   "a": 1,
+   "e": "Vidres, xapes i talls:\n• Les proteccions toves i dures eviten talls a la víctima i als bombers. ✔",
+   "p": "36",
+   "niv": "N"
+  },
+  {
+   "id": "t32-g168",
+   "tema": 32,
+   "of": null,
+   "q": "Què cal fer amb les eines hidràuliques abans d'utilitzar-les?",
+   "o": [
+    "Greixar-ne les mànegues",
+    "Escalfar-les uns minuts",
+    "Revisar-ne l'estat",
+    "Mullar-les amb aigua"
+   ],
+   "a": 2,
+   "e": "Manipulació d'eines:\n• Revisió prèvia i comunicació constant, perquè són eines amb molta força. ✔",
+   "p": "36",
+   "niv": "N"
   }
  ]
 }

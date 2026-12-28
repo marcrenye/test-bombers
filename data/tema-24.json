@@ -2080,6 +2080,662 @@
    "e": "Segons l'apartat 5.3, el control d'accessos i control ERA té tres protocols:\n• Autocontrol i revisió mútua de l'EPI i l'ERA (especialment el nivell d'aire).\n• Punt de control d'accés a la zona calenta.\n• Control d'accés i control d'equips ERA (hora, binomi, zona i tasca).\nQuè falla als distractors:\n• Activació de l'equip SOS: és del codi vermell.\n• Delimitació de la zona calenta: és de l'estructura de la intervenció, no d'aquest control.",
    "p": "33",
    "niv": "D"
+  },
+  {
+   "id": "t24-g106",
+   "tema": 24,
+   "of": null,
+   "q": "Quina diferència principal té un incendi estructural respecte d'un en espai obert?",
+   "o": [
+    "Els ocupants no corren cap risc a l'interior",
+    "Els gasos calents i el fum queden confinats",
+    "El fum s'escampa i es dissipa més de pressa",
+    "El foc sempre té menys càrrega de combustible"
+   ],
+   "a": 1,
+   "e": "Incendis estructurals:\n• L'edifici confina la calor i el fum, i en condiciona la propagació. ✔\n• A més, hi pot haver víctimes a l'interior i risc de col·lapse.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g107",
+   "tema": 24,
+   "of": null,
+   "q": "Quin avantatge té un incendi en un habitatge unifamiliar respecte d'un bloc de pisos?",
+   "o": [
+    "L'accés acostuma a ser a nivell de carrer",
+    "No cal delimitar cap zona de seguretat",
+    "No hi pot haver mai víctimes a l'interior",
+    "El fum sempre surt cap a l'exterior"
+   ],
+   "a": 0,
+   "e": "Habitatges:\n• Unifamiliars: accés a nivell de carrer i riscos de propagació més limitats. ✔\n• Plurifamiliars: persones en diferents plantes i maniobres simultànies de recerca i extinció.",
+   "p": "6",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g108",
+   "tema": 24,
+   "of": null,
+   "q": "Quin risc estructural és alt en l'incendi d'una nau industrial?",
+   "o": [
+    "La caiguda pel forat d'escala",
+    "La propagació pel celobert",
+    "L'atrapament a l'ascensor",
+    "El col·lapse de l'estructura"
+   ],
+   "a": 3,
+   "e": "Naus industrials:\n• Grans càrregues de foc, propagació ràpida i risc alt de col·lapse. ✔\n• Els forats d'escala, ascensors i celoberts són propis dels edificis d'habitatges.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g109",
+   "tema": 24,
+   "of": null,
+   "q": "Quin repte afegit té un incendi en una residència de gent gran?",
+   "o": [
+    "Treballar sempre en espais sense cap finestra",
+    "Extingir productes químics perillosos",
+    "Evacuar moltes persones no autosuficients",
+    "Trobar una columna seca a cada habitació"
+   ],
+   "a": 2,
+   "e": "Centres educatius, sanitaris i residencials:\n• Hi ha moltes persones vulnerables, i cal decidir ràpidament si s'evacuen o es confinen. ✔\n• Els productes químics són propis de la indústria.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g110",
+   "tema": 24,
+   "of": null,
+   "q": "Cap on es desplacen els fums en un edifici de gran alçada?",
+   "o": [
+    "Cap als aparcaments soterranis",
+    "Cap a l'exterior directament",
+    "Cap a les plantes superiors",
+    "Cap a les plantes inferiors"
+   ],
+   "a": 2,
+   "e": "Edificis de gran alçada:\n• Fums i gasos pugen i creen males condicions lluny del focus. ✔\n• Les distàncies llargues d'accés i evacuació compliquen la intervenció.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g111",
+   "tema": 24,
+   "of": null,
+   "q": "Per què és tan perillós l'interior d'un vaixell en un incendi?",
+   "o": [
+    "Perquè és un espai obert i molt ventilat",
+    "Perquè l'aigua del mar no serveix per extingir focs",
+    "Perquè no es pot fer servir l'ERA a bord",
+    "Perquè té passadissos estrets i poca ventilació"
+   ],
+   "a": 3,
+   "e": "Interior de grans vaixells:\n• Espais compartimentats, passadissos estrets i atmosferes irrespirables molt ràpid. ✔\n• L'ERA, precisament, hi és imprescindible.",
+   "p": "7",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g112",
+   "tema": 24,
+   "of": null,
+   "q": "Quina és la façana C d'un edifici de planta quadrada?",
+   "o": [
+    "L'oposada a la façana A",
+    "La de la dreta de la A",
+    "La que té més finestres",
+    "La de l'esquerra de la A"
+   ],
+   "a": 0,
+   "e": "Nomenclatura de façanes, en el sentit de les agulles del rellotge:\n• A: la principal o d'accés.\n• B: a l'esquerra.\n• C: l'oposada a l'A. ✔\n• D: a la dreta.",
+   "p": "8",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g113",
+   "tema": 24,
+   "of": null,
+   "q": "Quan comença l'avaluació inicial d'un incendi estructural?",
+   "o": [
+    "En acabar l'extinció",
+    "En rebre l'avís",
+    "En arribar a la planta incendi",
+    "En obrir la porta del pis"
+   ],
+   "a": 1,
+   "e": "Elements d'avaluació inicial:\n• Comença amb la recepció de l'avís i s'amplia contínuament amb el que s'observa. ✔\n• Inclou el tipus d'estructura, les plantes, els accessos, les flames i els ocupants.",
+   "p": "9",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g114",
+   "tema": 24,
+   "of": null,
+   "q": "Un incendi és a la planta baixa d'un edifici de sis plantes. Què suposa per a la resta?",
+   "o": [
+    "Un risc nul per a les plantes superiors",
+    "Un potencial de propagació cap als soterranis",
+    "Un risc només per a la primera planta",
+    "Un gran potencial de propagació cap amunt"
+   ],
+   "a": 3,
+   "e": "Nombre de plantes i planta afectada:\n• Quantes més plantes hi ha per sobre, més propagació vertical i més víctimes possibles. ✔\n• El foc i el fum tendeixen a pujar.",
+   "p": "10",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g115",
+   "tema": 24,
+   "of": null,
+   "q": "Per què no s'han d'usar els ascensors durant la fase activa de l'incendi?",
+   "o": [
+    "Perquè una fallada elèctrica pot atrapar les persones",
+    "Perquè el seu motor pot fer augmentar l'incendi",
+    "Perquè estan reservats per als equips sanitaris",
+    "Perquè el pes dels equips supera sempre el límit de càrrega"
+   ],
+   "a": 0,
+   "e": "Ús d'ascensors en un incendi:\n• Una fallada elèctrica comprometria la seguretat de qui hi hagués dins. ✔\n• Per això l'evacuació es fa per les escales.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g116",
+   "tema": 24,
+   "of": null,
+   "q": "Què significa «llegir el fum» en arribar a un incendi?",
+   "o": [
+    "Mesurar-ne la concentració amb un detector",
+    "Interpretar-ne el color, la densitat i la velocitat",
+    "Registrar-ne l'hora d'aparició en un informe",
+    "Identificar-ne els gasos en un laboratori"
+   ],
+   "a": 1,
+   "e": "Lectura de la columna de fum:\n• Color, densitat, velocitat i turbulència donen informació de la fase i la ubicació del foc. ✔\n• Ajuda a anticipar el comportament de l'incendi.",
+   "p": "11",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g117",
+   "tema": 24,
+   "of": null,
+   "q": "Què sol indicar el punt per on surt el fum d'un edifici?",
+   "o": [
+    "El nombre de víctimes a l'interior",
+    "El tipus d'estructura de l'edifici",
+    "La ubicació aproximada del focus",
+    "El consum d'aigua que caldrà"
+   ],
+   "a": 2,
+   "e": "Direcció i localització del fum:\n• Mostra on és el focus o el camí que segueix el fum per dins. ✔\n• No informa del nombre d'ocupants ni de l'estructura.",
+   "p": "12",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g118",
+   "tema": 24,
+   "of": null,
+   "q": "Què pot anunciar que el fum es torni de cop més dens i més calent?",
+   "o": [
+    "Una bona ventilació",
+    "La manca de combustible a l'interior",
+    "El final de l'extinció",
+    "Un agreujament de l'incendi"
+   ],
+   "a": 3,
+   "e": "Evolució de la columna de fum:\n• Més dens, més calent o canvi sobtat de color: escalada del risc. ✔\n• Si l'incendi es controla, el fum tendeix a aclarir-se.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g119",
+   "tema": 24,
+   "of": null,
+   "q": "Una cortina s'encén sense que la flama la toqui. Quin mecanisme de propagació ho explica?",
+   "o": [
+    "El degoteig de material",
+    "La radiació de calor",
+    "La conducció pel terra",
+    "El contacte directe"
+   ],
+   "a": 1,
+   "e": "Mecanismes de propagació en estructures:\n• Radiació: pot inflamar superfícies sense contacte. ✔\n• Flama directa: crema els materials que toca.\n• Fums calents: per convecció, cap amunt.\n• Caiguda de material encès: cap avall.",
+   "p": "13",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g120",
+   "tema": 24,
+   "of": null,
+   "q": "Per quins espais pugen més fàcilment els fums dins d'un edifici?",
+   "o": [
+    "Pels patis i forats d'escala",
+    "Pels envans de guix entre els pisos",
+    "Pels desguassos de la cuina",
+    "Pels armaris encastats"
+   ],
+   "a": 0,
+   "e": "Propagació per fums calents (convecció):\n• Forats, patis, escales i altres espais verticals fan de xemeneia. ✔\n• A les plantes superiors poden provocar noves ignicions.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g121",
+   "tema": 24,
+   "of": null,
+   "q": "A qui convé preguntar primer si hi ha persones dins d'un edifici en flames?",
+   "o": [
+    "A la companyia elèctrica",
+    "Al personal del registre civil",
+    "Als veïns, familiars o al conserge",
+    "Als periodistes que han arribat al lloc"
+   ],
+   "a": 2,
+   "e": "Informació sobre els ocupants:\n• Testimonis directes: familiars, veïns, responsables, conserges o vigilants. ✔\n• També s'observen indicis, com llums, vehicles aparcats o crits.",
+   "p": "14",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g122",
+   "tema": 24,
+   "of": null,
+   "q": "A quina hora és més probable trobar un bloc d'habitatges ple de gent?",
+   "o": [
+    "A mig matí",
+    "A l'hora de dinar",
+    "A primera hora de la tarda",
+    "A la nit"
+   ],
+   "a": 3,
+   "e": "Ocupació segons l'ús i l'hora:\n• Habitatges: plens a la nit i més buits en horari laboral. ✔\n• Escoles: en horari lectiu.\n• Centres comercials: tardes i caps de setmana.",
+   "p": "15",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g123",
+   "tema": 24,
+   "of": null,
+   "q": "Quin tipus de maniobra és entrar amb una línia d'aigua per apagar el focus?",
+   "o": [
+    "Ofensiva",
+    "Defensiva",
+    "De ventilació",
+    "De contenció"
+   ],
+   "a": 0,
+   "e": "Tipologia de maniobres:\n• Ofensives: des de l'interior o a prop del motor del foc, per extingir-lo. ✔\n• Defensives: des de fora o a distància, per contenir-lo.",
+   "p": "16",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g124",
+   "tema": 24,
+   "of": null,
+   "q": "Què passa si el cabal d'aigua és insuficient per a l'incendi?",
+   "o": [
+    "Que la mànega es torna massa pesant",
+    "Que el foc progressa i els gasos no es refreden",
+    "Que augmenten els danys per l'aigua",
+    "Que es genera un gran excés de vapor a l'interior"
+   ],
+   "a": 1,
+   "e": "Cabal operatiu:\n• Insuficient: extinció ineficaç i risc d'ignició dels gasos. ✔\n• Excessiu: més vapor, menys confort tèrmic, danys per aigua i menys maniobrabilitat.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g125",
+   "tema": 24,
+   "of": null,
+   "q": "Quin raig convé per refredar els gasos calents durant l'avanç?",
+   "o": [
+    "El con de protecció",
+    "El raig tens",
+    "El con d'atac",
+    "El raig d'escuma"
+   ],
+   "a": 2,
+   "e": "Patrons de la llança:\n• Con d'atac: refreda. ✔\n• Raig tens: distància i penetració.\n• Con de protecció: pantalla per al binomi.",
+   "p": "17",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g126",
+   "tema": 24,
+   "of": null,
+   "q": "Com s'anomena el tram de mànega que puja per l'escala fins a la planta incendi?",
+   "o": [
+    "Tram vertical",
+    "Tram de retorn",
+    "Tram d'aproximació",
+    "Tram d'atac"
+   ],
+   "a": 0,
+   "e": "Trams de la línia d'aigua interior:\n• Aproximació: del subministrament a l'edifici.\n• Vertical: per l'escala o el pati fins a la planta. ✔\n• Atac: fins al focus.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g127",
+   "tema": 24,
+   "of": null,
+   "q": "Quina part de la línia interior arriba fins on es llança l'aigua sobre el foc?",
+   "o": [
+    "El tram d'alimentació",
+    "El tram d'atac",
+    "El tram vertical",
+    "El tram d'aproximació"
+   ],
+   "a": 1,
+   "e": "Trams de la línia d'aigua interior:\n• Atac: l'últim, fins al punt de llançament. ✔\n• Vertical: per escales, passadissos o patis.\n• Aproximació: fins a l'accés de l'edifici.",
+   "p": "18",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g128",
+   "tema": 24,
+   "of": null,
+   "q": "Per què són perillosos els gasos calents acumulats al sostre?",
+   "o": [
+    "Perquè apaguen les llanternes",
+    "Perquè pesen més que l'aire",
+    "Perquè es poden inflamar de cop",
+    "Perquè redueixen la calor"
+   ],
+   "a": 2,
+   "e": "Control de gasos calents:\n• Acumulen energia, són tòxics i inflamables i treuen visibilitat. ✔\n• Per això es refreden amb aigua durant la progressió.",
+   "p": "19",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g129",
+   "tema": 24,
+   "of": null,
+   "q": "Quin mitjà permet atacar des de dalt un incendi molt desenvolupat sense entrar-hi?",
+   "o": [
+    "La línia de 25 mm",
+    "El ventilador de pressió",
+    "La boca d'incendi equipada",
+    "L'autoescala amb canó"
+   ],
+   "a": 3,
+   "e": "Grans cabals a distància:\n• Autoescala amb canó: ataca des de l'alçada i protegeix edificis adjacents. ✔\n• Monitors: des d'una posició segura a terra.\n• S'usen si hi ha risc d'esfondrament o un foc generalitzat.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g130",
+   "tema": 24,
+   "of": null,
+   "q": "Per a què serveixen les línies exteriors col·locades davant de la façana?",
+   "o": [
+    "Per alimentar els vehicles autobomba",
+    "Per limitar la propagació a altres pisos",
+    "Per marcar el límit exterior de la zona freda",
+    "Per evacuar el fum de l'interior"
+   ],
+   "a": 1,
+   "e": "Control de la propagació:\n• Refreden zones no afectades i eviten que el foc passi a altres pisos. ✔\n• L'evacuació del fum correspon a la ventilació.",
+   "p": "20",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g131",
+   "tema": 24,
+   "of": null,
+   "q": "Quina maniobra senzilla dels bombers crea una barrera contra el fum i el foc?",
+   "o": [
+    "Engegar l'ascensor",
+    "Trencar els vidres",
+    "Tancar les portes",
+    "Obrir les finestres"
+   ],
+   "a": 2,
+   "e": "Contenció de la propagació:\n• Tancar portes confina el foc i protegeix les zones no afectades. ✔\n• Obrir o trencar finestres aporta aire i pot avivar l'incendi.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g132",
+   "tema": 24,
+   "of": null,
+   "q": "Quin objectiu té classificar els espais segons la probabilitat de supervivència?",
+   "o": [
+    "Decidir quines parets es poden enderrocar",
+    "Calcular el cabal d'aigua de cada planta",
+    "Assignar els equips de relleu per antiguitat",
+    "Buscar primer on es poden salvar més vides"
+   ],
+   "a": 3,
+   "e": "Classificació dels espais:\n• Optimitza la recerca i maximitza el nombre de vides salvades. ✔\n• Té en compte el risc tèrmic i el tòxic.",
+   "p": "21",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g133",
+   "tema": 24,
+   "of": null,
+   "q": "Què cal mantenir sempre quan es fa la recerca amb fum dens?",
+   "o": [
+    "El contacte amb una paret, la línia o un altre punt fix",
+    "El silenci total per no gastar aire de l'ERA",
+    "La llanterna apuntant a l'exterior de l'edifici",
+    "Una distància de cinc metres amb el company"
+   ],
+   "a": 0,
+   "e": "Orientació en la recerca:\n• Punts de referència: parets, marcs, baranes o la línia d'aigua, per poder tornar enrere. ✔\n• El binomi va junt i es comunica contínuament.",
+   "p": "23",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g134",
+   "tema": 24,
+   "of": null,
+   "q": "Per a què és molt útil la càmera tèrmica en un incendi interior?",
+   "o": [
+    "Per detectar gasos tòxics que no es veuen",
+    "Per mesurar l'oxigen de l'ambient",
+    "Per comunicar-se amb l'exterior",
+    "Per localitzar víctimes sense visibilitat"
+   ],
+   "a": 3,
+   "e": "Càmera tèrmica:\n• Ajuda a trobar víctimes, el focus i les diferències de temperatura. ✔\n• No mesura gasos ni oxigen; això ho fan els detectors.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g135",
+   "tema": 24,
+   "of": null,
+   "q": "Quin avantatge té avançar a tocar de terra en un espai ple de fum?",
+   "o": [
+    "S'avança més ràpid que dempeus",
+    "No cal portar la línia d'aigua",
+    "Hi ha menys calor i menys risc de caiguda",
+    "Es consumeix sempre molt menys aire de l'ERA"
+   ],
+   "a": 2,
+   "e": "Progressió arran de terra:\n• Redueix l'exposició tèrmica i evita caigudes. ✔\n• És més lenta que el desplaçament a mitja alçada, que només es fa si hi ha visibilitat.",
+   "p": "24",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g136",
+   "tema": 24,
+   "of": null,
+   "q": "Per què cal revisar les plantes superiors si l'escala és plena de fum?",
+   "o": [
+    "Perquè l'aigua s'hi acumula",
+    "Perquè hi pot haver persones atrapades",
+    "Perquè hi ha sempre els comptadors de gas",
+    "Perquè el foc sempre comença a dalt"
+   ],
+   "a": 1,
+   "e": "Escales plenes de fum:\n• Fan de xemeneia i porten el fum a les plantes altes, on hi pot haver persones en risc. ✔\n• Els comptadors solen ser a la planta baixa o a cada replà.",
+   "p": "25",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g137",
+   "tema": 24,
+   "of": null,
+   "q": "Què pot provocar una ventilació mal coordinada?",
+   "o": [
+    "Un augment sobtat de l'incendi",
+    "Una pèrdua de pressió a la bomba",
+    "Una baixada brusca de temperatura",
+    "Una extinció massa ràpida"
+   ],
+   "a": 0,
+   "e": "Riscos de la ventilació:\n• L'aire aporta oxigen i pot causar una propagació sobtada o una deflagració. ✔\n• Ben feta, redueix la temperatura i el fum i millora la visibilitat.",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g138",
+   "tema": 24,
+   "of": null,
+   "q": "Com surt el fum en la ventilació natural?",
+   "o": [
+    "Empès per un ventilador des de l'accés",
+    "Aspirat per un ventilador a l'interior",
+    "Per convecció, per portes i finestres obertes",
+    "Arrossegat per l'aigua de la llança"
+   ],
+   "a": 2,
+   "e": "Tipus de ventilació:\n• Natural: es creen obertures controlades i el fum surt sol. ✔\n• Pressió positiva: un ventilador empeny aire net.\n• Pressió negativa: s'aspira o s'arrossega el fum.",
+   "p": "26",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g139",
+   "tema": 24,
+   "of": null,
+   "q": "Què fa el ventilador en la ventilació per pressió positiva?",
+   "o": [
+    "Tanca les portes amb la pressió",
+    "Aspira el fum des de l'interior de la planta",
+    "Refreda els gasos amb aigua",
+    "Introdueix aire net a l'estructura"
+   ],
+   "a": 3,
+   "e": "Ventilació mecànica:\n• Positiva (VPP): introdueix aire i crea una sobrepressió que empeny el fum cap a una sortida. ✔\n• Negativa (VPN): aspira el fum cap a fora.",
+   "p": "27",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g140",
+   "tema": 24,
+   "of": null,
+   "q": "Quin subministrament s'ha de tallar de manera preventiva si fa olor de gas?",
+   "o": [
+    "El de gas, i també es controla l'elèctric",
+    "Només el d'aigua, per evitar la pressió",
+    "Cap, fins que arribi la companyia",
+    "El d'aigua, i també el de telefonia"
+   ],
+   "a": 0,
+   "e": "Control de serveis en un incendi:\n• Gas i electricitat: tall preventiu per evitar deflagracions i electrocucions. ✔\n• Aigua: es talla si hi ha trencaments o inundació, i es vigilen les instal·lacions de protecció.",
+   "p": "29",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g141",
+   "tema": 24,
+   "of": null,
+   "q": "Quina mesura redueix el risc de cop de calor dels bombers en un incendi?",
+   "o": [
+    "Treballar més hores seguides",
+    "Torns curts de treball i hidratació",
+    "Beure només en acabar el servei",
+    "Treure's l'EPI a la zona calenta"
+   ],
+   "a": 1,
+   "e": "Risc de cops de calor i deshidratació:\n• Relleus curts, descans, hidratació regular i supervisió de l'estat físic. ✔\n• L'EPI no es pot treure mai a la zona calenta.",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g142",
+   "tema": 24,
+   "of": null,
+   "q": "Quina protecció és clau davant la caiguda de vidres d'una façana?",
+   "o": [
+    "El casc amb visera",
+    "Els guants dielèctrics",
+    "El cinturó de rescat",
+    "Els taps per a les orelles"
+   ],
+   "a": 0,
+   "e": "Risc per caiguda d'objectes o vidres:\n• Casc i protecció facial sempre posats, i atenció en ventilar i extingir. ✔\n• Els guants dielèctrics són per al risc elèctric.",
+   "p": "31",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g143",
+   "tema": 24,
+   "of": null,
+   "q": "Què cal evitar a la zona lliure davant de la façana?",
+   "o": [
+    "Mantenir-hi oberta la via d'evacuació",
+    "Emplaçar-hi l'autoescala si cal",
+    "Fer-hi salvaments des de les finestres altes",
+    "Bloquejar-la amb vehicles no essencials"
+   ],
+   "a": 3,
+   "e": "Zona lliure davant de la façana:\n• Es reserva per a l'autoescala, els salvaments i les evacuacions, i no s'ha d'obstruir. ✔",
+   "p": "32",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g144",
+   "tema": 24,
+   "of": null,
+   "q": "Per a què serveix registrar els bombers que entren a l'interior amb ERA?",
+   "o": [
+    "Per saber qui ha fet malbé el material durant el servei",
+    "Per decidir qui farà la neteja dels equips en tornar cap al parc",
+    "Per controlar els relleus i localitzar-los en cas d'accident",
+    "Per calcular-ne el sou i les hores extraordinàries fetes"
+   ],
+   "a": 2,
+   "e": "Control d'accés i control d'ERA:\n• Permet gestionar els relleus i actuar de seguida si es perd el contacte. ✔\n• Es fa amb fitxes, pissarres o aplicacions.",
+   "p": "33",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g145",
+   "tema": 24,
+   "of": null,
+   "q": "Què cal comprovar en una porta abans d'obrir-la en un incendi?",
+   "o": [
+    "Si té el pany encastat o sobreposat",
+    "Si està calenta o en surt fum",
+    "Si porta el número de l'habitatge",
+    "Si és d'obertura cap a la dreta"
+   ],
+   "a": 1,
+   "e": "Avaluació de la porta en l'entrada segura:\n• Fum per les escletxes, temperatura i presència de flama. ✔\n• Després: obertura parcial amb pols d'aigua i entrada, si el fum es comporta de manera estable.",
+   "p": "35",
+   "niv": "N"
+  },
+  {
+   "id": "t24-g146",
+   "tema": 24,
+   "of": null,
+   "q": "Per què el binomi tanca la porta darrere seu en entrar al recinte de l'incendi?",
+   "o": [
+    "Per no deixar sortir les víctimes",
+    "Per poder-hi recolzar l'esquena",
+    "Per no perdre la línia d'aigua",
+    "Per no aportar més aire al foc"
+   ],
+   "a": 3,
+   "e": "Entrada segura:\n• L'aire exterior podria reactivar el foc, i el fum passaria a altres zones. ✔\n• La mànega queda passada per la porta ajustada.",
+   "p": "36",
+   "niv": "N"
   }
  ]
 }
