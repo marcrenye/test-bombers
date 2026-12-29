@@ -75,9 +75,15 @@
     "4 delegats."
    ],
    "a": 0,
-   "e": "Escala de delegats de prevenció (art. 35):\n• 1-30 treballadors: el delegat de personal.\n• 31-49: 1 · 50-100: 2 · 101-500: 3 · 501-1.000: 4.\n• 1.001-2.000: 5. ✔\n• 2.001-3.000: 6 · 3.001-4.000: 7 · 4.001-5.000: 8.\nL'enunciat de l'examen oficial deia per errata «Llei 31/1985»: s'ha corregit a 31/1995.",
+   "e": "Amb 1.500 treballadors ets al tram de 1.001 a 2.000: 5 delegats. ✔\nL'enunciat de l'examen oficial deia per errata «Llei 31/1985»: s'ha corregit a 31/1995.",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "del",
+     5
+    ]
+   ]
   },
   {
    "id": "t03-o005",
@@ -113,9 +119,15 @@
     "8 delegats"
    ],
    "a": 1,
-   "e": "Escala de delegats de prevenció (art. 35):\n• 501-1.000 treballadors: 4.\n• 1.001-2.000: 5.\n• 2.001-3.000: 6. ✔\n• 3.001-4.000: 7.\n• 4.001-5.000: 8.",
+   "e": "Tram de 2.001 a 3.000 treballadors: 6 delegats. ✔",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "del",
+     6
+    ]
+   ]
   },
   {
    "id": "t03-o007",
@@ -675,9 +687,15 @@
     "1"
    ],
    "a": 3,
-   "e": "Escala de delegats de prevenció (art. 35):\n• 1-30 treballadors: el delegat de prevenció és el delegat de personal.\n• 31-49: 1. ✔\n• 50-100: 2.\n• 101-500: 3.",
+   "e": "Amb 45 treballadors ets al tram de 31 a 49: 1 delegat. ✔",
    "p": "13",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "del",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g029",
@@ -723,9 +741,15 @@
     "30 hores"
    ],
    "a": 2,
-   "e": "Crèdit horari mensual dels delegats de prevenció segons la plantilla:\n• Fins a 100 treballadors: 15 h.\n• 101-250: 20 h. ✔\n• 251-500: 30 h.\n• 501-750: 35 h.\n• 751 o més: 40 h.",
+   "e": "Amb 200 treballadors ets al tram de 101 a 250: 20 hores. ✔",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cre",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g032",
@@ -773,7 +797,13 @@
    "a": 1,
    "e": "El Comitè de Seguretat i Salut és obligatori a partir de 50 treballadors. En les empreses que no en tenen, les seves competències les exerceixen els delegats de prevenció.",
    "p": "14 i 15",
-   "niv": "F"
+   "niv": "F",
+   "t": [
+    [
+     "com",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g035",
@@ -787,9 +817,15 @@
     "6 membres: 3 delegats de prevenció i 3 representants de l’empresa"
    ],
    "a": 3,
-   "e": "El Comitè de Seguretat i Salut és paritari: tants delegats de prevenció com representants de l’empresa.\n• 50-100 treballadors: 2 + 2 = 4 membres.\n• 101-500: 3 + 3 = 6 membres. ✔\n• 501-1.000: 4 + 4 = 8 membres.\n• Només delegats: fals; no seria paritari.",
+   "e": "El comitè és paritari: tants delegats de prevenció com representants de l'empresa.\n• Amb 300 treballadors: 3 + 3 = 6 membres. ✔\n• Només delegats: fals, no seria paritari.",
    "p": "15",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "com",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g036",
@@ -917,7 +953,13 @@
    "a": 0,
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Categoria I (riscos mínims): lesions mecàniques superficials, aigua o neteja d’acció dèbil, superfícies calentes de menys de 50 °C, llum solar i condicions atmosfèriques no extremes. ✔\n• Categoria II: la resta de riscos que no són ni de la I ni de la III.\n• Categoria III: riscos molt greus (mort o danys irreversibles).\n• Categoria IV: no existeix.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g044",
@@ -933,7 +975,13 @@
    "a": 3,
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Categoria III: riscos molt greus, com temperatures de l’aire d’almenys 100 °C o de -50 °C o menys. ✔\n• Categoria I: riscos mínims (superfícies calentes de menys de 50 °C, per exemple).\n• Categoria II: riscos que no són ni de la I ni de la III.\n• Categoria especial per a bombers: no existeix.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g045",
@@ -949,7 +997,13 @@
    "a": 0,
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Sorolls nocius: categoria III (com les caigudes d’altura o les atmosferes amb falta d’oxigen). ✔\n• Contacte perllongat amb aigua: categoria I.\n• Lesions mecàniques superficials: categoria I.\n• Lesions oculars per llum solar: categoria I.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "cat",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g046",
@@ -965,7 +1019,13 @@
    "a": 3,
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Categoria II: riscos diferents dels de les categories I i III (categoria residual). ✔\n• Categoria I: riscos mínims, de disseny senzill.\n• Categoria III: riscos mortals o de danys irreversibles.\n• Riscos exclusivament tèrmics: no defineixen cap categoria.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g047",
@@ -1013,7 +1073,13 @@
    "a": 3,
    "e": "Vestits químics hermètics a gasos i vapors (tipus 1, UNE-EN 943):\n• Tipus 1a: l’ERA va dins del vestit. ✔\n• Tipus 1b: l’ERA va a l’exterior.\n• Tipus 1c: connectat a una línia d’aire respirable.\n• Tipus 2: com el 1c, però ventilat i no hermètic a gasos (costures no estanques).",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "qui",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g050",
@@ -1029,7 +1095,13 @@
    "a": 2,
    "e": "Roba de protecció química segons el tipus:\n• Tipus 3: líquids a raig a pressió (a broll). ✔\n• Tipus 4: polvoritzacions de líquids (esprai).\n• Tipus 5: pols i partícules sòlides.\n• Tipus 6: petites esquitxades (protecció limitada).",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "qui",
+     4
+    ]
+   ]
   },
   {
    "id": "t03-g051",
@@ -1045,7 +1117,13 @@
    "a": 0,
    "e": "Roba de protecció química segons el tipus:\n• Tipus 5: pols i partícules sòlides, amb materials transpirables. ✔\n• Tipus 1: gasos i vapors (hermètics).\n• Tipus 6: petites esquitxades de líquids.\n• Tipus 3: líquids a raig a pressió.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "qui",
+     6
+    ]
+   ]
   },
   {
    "id": "t03-g052",
@@ -1061,7 +1139,13 @@
    "a": 1,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• N1 (incendis urbans): N0 pesat més ERA. ✔\n• N0 lleuger: equipació forestal (incendis de vegetació, recerques i salvaments).\n• N2: roba química de tipus 5 (risc baix o biològic) o de tipus 3 (risc mitjà o alt).\n• N3 (alt risc amb matèries perilloses): roba química de tipus 1.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "niv",
+     4
+    ]
+   ]
   },
   {
    "id": "t03-g053",
@@ -1077,7 +1161,13 @@
    "a": 2,
    "e": "Avaluació de la conformitat segons la categoria de l’EPI (art. 19 del Reglament 2016/425):\n• Categoria I: control intern de la producció. ✔\n• Categoria II: examen UE de tipus seguit de conformitat basada en el control intern.\n• Categoria III: examen UE de tipus més control supervisat a intervals aleatoris o assegurament de la qualitat del procés.",
    "p": "21",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "con",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g054",
@@ -1603,9 +1693,15 @@
     "L’empresari o la persona que designi"
    ],
    "a": 0,
-   "e": "De 1 a 30 treballadors, el delegat de prevenció és el delegat de personal.",
+   "e": "De 1 a 30 treballadors, el delegat de prevenció és el delegat de personal. ✔",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "del",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g087",
@@ -1619,9 +1715,15 @@
     "6 delegats de prevenció"
    ],
    "a": 1,
-   "e": "De 4.001 a 5.000 treballadors corresponen 8 delegats de prevenció.",
+   "e": "Amb 4.500 treballadors ets al tram de 4.001 a 5.000: 8 delegats. ✔",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "del",
+     8
+    ]
+   ]
   },
   {
    "id": "t03-g088",
@@ -1667,9 +1769,15 @@
     "40 hores"
    ],
    "a": 2,
-   "e": "De 501 a 750 treballadors el crèdit és de 35 hores mensuals.",
+   "e": "Amb 600 treballadors ets al tram de 501 a 750: 35 hores. ✔",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cre",
+     3
+    ]
+   ]
   },
   {
    "id": "t03-g091",
@@ -1699,9 +1807,15 @@
     "10"
    ],
    "a": 3,
-   "e": "Comitè de Seguretat i Salut paritari: delegats de prevenció + el mateix nombre de representants de l’empresa.\n• 501-1.000 treballadors: 4 + 4 = 8.\n• 1.001-2.000: 5 + 5 = 10. ✔\n• 2.001-3.000: 6 + 6 = 12.\n• 5: són els delegats, no el total del comitè.",
+   "e": "El comitè és paritari: tants delegats de prevenció com representants de l'empresa.\n• Amb 1.500 treballadors: 5 + 5 = 10 membres. ✔\n• 5 són només els delegats, no tot el comitè.",
    "p": "15",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "com",
+     3
+    ]
+   ]
   },
   {
    "id": "t03-g093",
@@ -1797,7 +1911,13 @@
    "a": 2,
    "e": "Les lesions oculars causades per llum solar són un risc de categoria I.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g099",
@@ -1813,7 +1933,13 @@
    "a": 2,
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Talls per serres de cadena accionades a mà: categoria III. ✔\n• Condicions atmosfèriques no extremes: categoria I.\n• Lesions mecàniques superficials: categoria I.\n• Contacte perllongat amb aigua: categoria I.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g100",
@@ -1845,7 +1971,13 @@
    "a": 1,
    "e": "Vestits químics hermètics a gasos i vapors (tipus 1, UNE-EN 943):\n• Tipus 1c: connectat a una línia d’aire respirable. ✔\n• Tipus 1a: l’ERA va dins del vestit.\n• Tipus 1b: l’ERA va a l’exterior.\n• Tipus 2: com el 1c, però amb costures no estanques.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g102",
@@ -1861,7 +1993,13 @@
    "a": 0,
    "e": "Roba de protecció química segons el tipus:\n• Tipus 6: protecció limitada davant petits esquitxos. ✔\n• Tipus 3: líquids a raig a pressió.\n• Tipus 4: polvoritzacions (esprai).\n• Tipus 5: pols i partícules sòlides.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "qui",
+     7
+    ]
+   ]
   },
   {
    "id": "t03-g103",
@@ -1893,7 +2031,13 @@
    "a": 3,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• N0 lleuger: incendis de vegetació, recerques i salvaments (equipació forestal). ✔\n• N0 pesat: accidents de trànsit i zona tèbia d’incendis urbans.\n• N0+: atmosferes nocives per agents patògens.\n• N3: actuacions d’alt risc amb matèries perilloses.",
    "p": "20",
-   "niv": "F"
+   "niv": "F",
+   "t": [
+    [
+     "niv",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g105",
@@ -1909,7 +2053,13 @@
    "a": 0,
    "e": "Avaluació de la conformitat segons la categoria de l’EPI (art. 19 del Reglament 2016/425):\n• Categoria II: examen UE de tipus seguit de conformitat basada en el control intern de la producció. ✔\n• Categoria I: només control intern de la producció.\n• Categoria III: examen UE de tipus més control supervisat aleatori o assegurament de la qualitat.\n• Declaració del distribuïdor sense documentació: no és cap procediment.",
    "p": "21",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "con",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g106",
@@ -2091,7 +2241,17 @@
    "a": 2,
    "e": "Cal combinar dues escales diferents:\n• Delegats (art. 35): 501-1.000 treballadors → 4; a partir de 1.001 → 5.\n• Crèdit horari: 501-750 → 35 h; 751 o més → 40 h.\nAmb 900 treballadors: 4 delegats i 40 hores. ✔",
    "p": "13, 14",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "del",
+     4
+    ],
+    [
+     "cre",
+     4
+    ]
+   ]
   },
   {
    "id": "t03-d007",
@@ -2176,7 +2336,13 @@
    "a": 1,
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Contacte perllongat amb aigua: categoria I. ✔\n• Raigs d’alta pressió: categoria III.\n• Atmosferes amb falta d’oxigen: categoria III.\n• Agents biològics nocius: categoria III.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-d012",
@@ -2193,7 +2359,13 @@
    "a": 0,
    "e": "El llindar de categoria III per al fred és una temperatura de l'aire de -50 °C o menys; per a la calor, almenys 100 °C. El distractor de -100 °C aprofita la xifra de la calor.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cat",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-d013",
@@ -2227,7 +2399,13 @@
    "a": 2,
    "e": "Diferències entre els vestits químics de tipus 1 i 2:\n• Tipus 2: com el 1c, però amb costures no estanques. ✔\n• Portar l’ERA a dins: és el tipus 1a.\n• Material transpirable: fals; el tipus 2 és de material no transpirable.\n• Sense resistència a la permeació: fals; sí que en té.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     3
+    ]
+   ]
   },
   {
    "id": "t03-d015",
@@ -2244,7 +2422,13 @@
    "a": 1,
    "e": "Roba de protecció química segons el tipus:\n• Tipus 4: polvoritzacions de líquids (esprai); el material pot ser transpirable o no. ✔\n• Tipus 3: líquids a broll (raig a pressió).\n• Tipus 5: pols i partícules sòlides.\n• Tipus 6: petites esquitxades.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     5
+    ]
+   ]
   },
   {
    "id": "t03-d016",
@@ -2261,7 +2445,13 @@
    "a": 3,
    "e": "Avaluació de la conformitat segons la categoria de l’EPI (art. 19 del Reglament 2016/425):\n• Categoria III: examen UE de tipus i, a més, control supervisat aleatori o assegurament de la qualitat. ✔\n• Categoria II: examen UE de tipus i conformitat basada només en el control intern.\n• Categoria I: control intern de la producció, sense examen de tipus.\n• Declaració del fabricant sense organisme notificat: no basta per a la categoria III.",
    "p": "21",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "con",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-d017",
@@ -2278,7 +2468,16 @@
    "a": 2,
    "e": "Què exigeix cada categoria d’EPI:\n• Categoria I: n’hi ha prou amb la declaració de conformitat.\n• Categoria II: examen UE de tipus per un organisme notificat.\n• Categoria III: examen UE de tipus i, a més, el marcatge CE va seguit del número de l’organisme notificat.\nPer tant, l’examen UE de tipus és per a les categories II i III. ✔",
    "p": "21, 22",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "con",
+     [
+      1,
+      2
+     ]
+    ]
+   ]
   },
   {
    "id": "t03-d018",
@@ -2642,9 +2841,15 @@
     "15 hores"
    ],
    "a": 3,
-   "e": "Crèdit horari mensual segons els treballadors:\n• Fins a 100: 15 hores. ✔\n• De 101 a 250: 20 hores.\n• De 251 a 500: 30 hores.\n• De 501 a 750: 35 hores. Més de 751: 40 hores.",
+   "e": "Amb 80 treballadors ets al primer tram, fins a 100: 15 hores. ✔",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "cre",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g125",
@@ -2658,9 +2863,15 @@
     "10 membres"
    ],
    "a": 1,
-   "e": "El comitè és paritari: té el doble de membres que delegats de prevenció:\n• De 50 a 100 treballadors: 2 delegats i 4 membres.\n• De 101 a 500: 3 delegats i 6 membres.\n• De 501 a 1.000: 4 delegats i 8 membres. ✔\n• De 1.001 a 2.000: 5 delegats i 10 membres.",
+   "e": "El comitè és paritari: té el doble de membres que de delegats.\n• Amb 700 treballadors: 4 + 4 = 8 membres. ✔",
    "p": "15",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "com",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g126",
@@ -2756,7 +2967,13 @@
    "a": 1,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• 0 pesat: accidents de trànsit i zona tèbia d'incendis urbans (equip d'intervenció sense ERA). ✔\n• 0 lleuger: incendis de vegetació, recerques i salvaments.\n• 0+: atmosferes amb agents patògens.\n• 1: incendis urbans, amb ERA.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "niv",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g132",
@@ -2772,7 +2989,13 @@
    "a": 2,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• 0+: atmosferes amb agents patògens; equip 0 pesat amb mascareta FFP2, guants de nitril i ulleres. ✔\n• 0 pesat: accidents de trànsit.\n• 1: incendis urbans, amb ERA.\n• 3: actuacions d'alt risc amb matèries perilloses.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "niv",
+     3
+    ]
+   ]
   },
   {
    "id": "t03-g133",
@@ -2788,7 +3011,13 @@
    "a": 3,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nVestits de protecció segons el nivell de la INT.SEGU.001:\n• Nivell 3 (alt risc): tipus 1, hermètic a gasos. ✔\n• Nivell 2 de risc mitjà i alt: tipus 3.\n• Nivell 2 bàsic i de risc baix: tipus 5.\n• El tipus 6 protegeix de petits esquitxos i no s'assigna a cap d'aquests nivells.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "niv",
+     9
+    ]
+   ]
   },
   {
    "id": "t03-g134",
@@ -2804,7 +3033,13 @@
    "a": 0,
    "e": "Vestits hermètics a gasos de tipus 1 (UNE-EN 943):\n• Tipus 1b: l'ERA va a l'exterior del vestit. ✔\n• Tipus 1a: l'ERA va a dins.\n• Tipus 1c: connectat a una línia d'aire respirable.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "qui",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g135",
@@ -2820,7 +3055,16 @@
    "a": 0,
    "e": "Material segons el tipus de roba de protecció química:\n• Tipus 5 (partícules sòlides) i tipus 6 (petits esquitxos): materials transpirables. ✔\n• Tipus 1, 2 i 3: materials no transpirables.\n• Tipus 4: el material pot ser transpirable o no.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "qui",
+     [
+      6,
+      7
+     ]
+    ]
+   ]
   },
   {
    "id": "t03-g136",
@@ -2836,7 +3080,13 @@
    "a": 3,
    "e": "Requisits segons la categoria de l'EPI:\n• Categoria I (disseny senzill): només la declaració de conformitat, amb control intern de la producció. ✔\n• Categoria II: examen UE de tipus i control intern.\n• Categoria III: examen UE de tipus i un control addicional, amb el número de l'organisme notificat.",
    "p": "21",
-   "niv": "N"
+   "niv": "N",
+   "t": [
+    [
+     "con",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g137",
@@ -2916,7 +3166,13 @@
    "a": 2,
    "e": "Càlcul dels delegats (art. 35 de la Llei 31/1995):\n• Cada 200 dies treballats o fracció compten com un treballador més: 49 + 1 = 50.\n• De 50 a 100 treballadors: 2 delegats. ✔\n• De 31 a 49 en seria 1.",
    "p": "13",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "del",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g142",
@@ -2948,7 +3204,13 @@
    "a": 1,
    "e": "Òrgans segons la plantilla:\n• De 31 a 49 treballadors: 1 delegat de prevenció. ✔\n• El comitè és obligatori a partir de 50 treballadors.",
    "p": "13-15",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "del",
+     1
+    ]
+   ]
   },
   {
    "id": "t03-g144",
@@ -2980,7 +3242,13 @@
    "a": 1,
    "e": "Tipus de roba de protecció química:\n• 3: raig a pressió. 4: polvoritzacions. ✔\n• 5: partícules sòlides. 6: petites esquitxades.\n• 1 i 2: gasos i vapors, amb costures estanques o no.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     5
+    ]
+   ]
   },
   {
    "id": "t03-g146",
@@ -2996,7 +3264,13 @@
    "a": 0,
    "e": "Normes de la roba química:\n• Tipus 1 i 2: UNE-EN 943-1 (i 943-2 per al tipus 1).\n• Tipus 3 i 4: UNE-EN 14605.\n• Tipus 5: UNE-EN ISO 13982-1. ✔\n• Tipus 6: UNE-EN 13034.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     6
+    ]
+   ]
   },
   {
    "id": "t03-g147",
@@ -3012,7 +3286,16 @@
    "a": 2,
    "e": "Normes de la roba química:\n• 14605: tipus 3 (broll) i tipus 4 (polvorització). ✔\n• 943-1: tipus 1 i 2.\n• 13982-1: tipus 5. 13034: tipus 6.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     [
+      4,
+      5
+     ]
+    ]
+   ]
   },
   {
    "id": "t03-g148",
@@ -3028,7 +3311,16 @@
    "a": 3,
    "e": "Materials de la roba química:\n• Tipus 1, 2 i 3: no transpirables.\n• Tipus 4: pot ser transpirable o no.\n• Tipus 5 i 6: transpirables. ✔",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "qui",
+     [
+      6,
+      7
+     ]
+    ]
+   ]
   },
   {
    "id": "t03-g149",
@@ -3044,7 +3336,13 @@
    "a": 2,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivell 2 de protecció:\n• Bàsic i risc baix: tipus 5.\n• Risc mitjà i risc alt: tipus 3. ✔\n• Nivell 3: tipus 1. Nivell 1: nivell 0 pesat amb ERA.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "niv",
+     7
+    ]
+   ]
   },
   {
    "id": "t03-g150",
@@ -3060,7 +3358,13 @@
    "a": 1,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivell 2 (INT.SEGU.001):\n• Risc mitjà: possible contacte amb el producte, tipus 3.\n• Risc alt: el mateix, amb risc d'incendi, tall o estructural, també tipus 3. ✔\n• Tasques auxiliars amb risc biològic: nivell 2 bàsic, tipus 5.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "niv",
+     8
+    ]
+   ]
   },
   {
    "id": "t03-g151",
@@ -3076,7 +3380,13 @@
    "a": 0,
    "e": "Categories d'EPI (Reglament UE 2016/425):\n• I: lesions superficials, neteja feble, superfícies de menys de 50 °C, llum solar i temps no extrem. ✔\n• III: riscos molt greus, com sorolls nocius, serres de cadena o caigudes d'altura.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "cat",
+     0
+    ]
+   ]
   },
   {
    "id": "t03-g152",
@@ -3092,7 +3402,13 @@
    "a": 3,
    "e": "Riscos tèrmics de categoria III:\n• Ambients calorosos: efectes comparables a 100 °C o més.\n• Ambients freds: efectes comparables a -50 °C o menys. ✔\n• Els 50 °C són el límit de superfícies calentes de la categoria I.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [
+    [
+     "cat",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g153",
@@ -3203,7 +3519,16 @@
    ],
    "a": 1,
    "e": "Cal comptar bé la plantilla i creuar dues taules:\n• Pas 1: cada 200 dies o fracció compten com un treballador més. Amb 210 dies, cada temporal compta com 2: 499 + 4 = 503.\n• Pas 2: amb 503 treballadors, 4 delegats.\n• Pas 3: amb 503 treballadors, 35 hores mensuals cadascun. ✔",
-   "t": [{"c": "Delegats de prevenció (art. 35)", "h": ["Treballadors", "Delegats"], "f": [["1 a 30", "El delegat de personal"], ["31 a 49", "1"], ["50 a 100", "2"], ["101 a 500", "3"], ["501 a 1.000", "4"], ["1.001 a 2.000", "5"], ["2.001 a 3.000", "6"], ["3.001 a 4.000", "7"], ["4.001 a 5.000", "8"]], "ok": 4}, {"c": "Crèdit d'hores mensual", "h": ["Treballadors", "Hores"], "f": [["Fins a 100", "15"], ["101 a 250", "20"], ["251 a 500", "30"], ["501 a 750", "35"], ["751 o més", "40"]], "ok": 3}],
+   "t": [
+    [
+     "del",
+     4
+    ],
+    [
+     "cre",
+     3
+    ]
+   ],
    "p": "13-14",
    "niv": "M"
   },
@@ -3221,7 +3546,13 @@
    "a": 3,
    "e": "Cal creuar el nombre de delegats amb la majoria:\n• Pas 1: de 101 a 500 treballadors hi ha 3 delegats de prevenció.\n• Pas 2: l'acord es pren per majoria: 2 de 3.\n• Pas 3: l'autoritat laboral anul·la o ratifica en 24 hores. ✔\n• 15 dies és el termini dels informes dels delegats.",
    "p": "7-13",
-   "niv": "M"
+   "niv": "M",
+   "t": [
+    [
+     "del",
+     3
+    ]
+   ]
   },
   {
    "id": "t03-g161",
@@ -3253,7 +3584,13 @@
    "a": 0,
    "e": "Crèdit horari dels delegats:\n• Pas 1: de 251 a 500 treballadors, 30 hores mensuals.\n• Pas 2: les reunions del comitè són temps de treball i no es descompten del crèdit. ✔\n• 26 surt de restar les 4 hores; 20 és el crèdit de 101 a 250 treballadors.",
    "p": "14-15",
-   "niv": "M"
+   "niv": "M",
+   "t": [
+    [
+     "cre",
+     2
+    ]
+   ]
   },
   {
    "id": "t03-g163",
@@ -3269,7 +3606,17 @@
    "a": 3,
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nCal passar del nivell al tipus de vestit i del tipus a la norma:\n• Pas 1: nivell 2 de risc mitjà, vestit de tipus 3.\n• Pas 2: els tipus 3 i 4 segueixen la UNE-EN 14605. ✔\n• 943-1: tipus 1 i 2. 13982-1: tipus 5 (nivell 2 bàsic). 13034: tipus 6.",
    "p": "20",
-   "niv": "M"
+   "niv": "M",
+   "t": [
+    [
+     "niv",
+     7
+    ],
+    [
+     "qui",
+     4
+    ]
+   ]
   },
   {
    "id": "t03-g164",
@@ -3339,5 +3686,299 @@
    "niv": "D",
    "img": "img/q/t03-02.jpg"
   }
- ]
+ ],
+ "taules": {
+  "del": {
+   "c": "Delegats de prevenció (art. 35)",
+   "h": [
+    "Treballadors",
+    "Delegats"
+   ],
+   "f": [
+    [
+     "1 a 30",
+     "El delegat de personal"
+    ],
+    [
+     "31 a 49",
+     "1"
+    ],
+    [
+     "50 a 100",
+     "2"
+    ],
+    [
+     "101 a 500",
+     "3"
+    ],
+    [
+     "501 a 1.000",
+     "4"
+    ],
+    [
+     "1.001 a 2.000",
+     "5"
+    ],
+    [
+     "2.001 a 3.000",
+     "6"
+    ],
+    [
+     "3.001 a 4.000",
+     "7"
+    ],
+    [
+     "4.001 a 5.000",
+     "8"
+    ]
+   ]
+  },
+  "cre": {
+   "c": "Crèdit d'hores mensual",
+   "h": [
+    "Treballadors",
+    "Hores"
+   ],
+   "f": [
+    [
+     "Fins a 100",
+     "15"
+    ],
+    [
+     "101 a 250",
+     "20"
+    ],
+    [
+     "251 a 500",
+     "30"
+    ],
+    [
+     "501 a 750",
+     "35"
+    ],
+    [
+     "751 o més",
+     "40"
+    ]
+   ]
+  },
+  "com": {
+   "c": "Comitè de seguretat i salut",
+   "h": [
+    "Treballadors",
+    "Delegats",
+    "Membres"
+   ],
+   "f": [
+    [
+     "50 a 100",
+     "2",
+     "4"
+    ],
+    [
+     "101 a 500",
+     "3",
+     "6"
+    ],
+    [
+     "501 a 1.000",
+     "4",
+     "8"
+    ],
+    [
+     "1.001 a 2.000",
+     "5",
+     "10"
+    ],
+    [
+     "2.001 a 3.000",
+     "6",
+     "12"
+    ],
+    [
+     "3.001 a 4.000",
+     "7",
+     "14"
+    ],
+    [
+     "4.001 a 5.000",
+     "8",
+     "16"
+    ]
+   ]
+  },
+  "cat": {
+   "c": "Categories d'EPI (Reglament UE 2016/425)",
+   "h": [
+    "Categoria",
+    "Riscos"
+   ],
+   "f": [
+    [
+     "I",
+     "Lesions mecàniques superficials; neteja d'acció dèbil o contacte perllongat amb aigua; superfícies de menys de 50 °C; llum solar; condicions atmosfèriques no extremes"
+    ],
+    [
+     "II",
+     "Riscos diferents dels de les categories I i III"
+    ],
+    [
+     "III",
+     "Riscos molt greus (mort o danys irreversibles): aire d'almenys 100 °C o de -50 °C o menys; substàncies perilloses; falta d'oxigen; agents biològics nocius; radiacions ionitzants; serres de cadena accionades a mà; descàrregues elèctriques; ofegament; caigudes d'altura; raigs d'alta pressió; ferides de bala o arma blanca; sorolls nocius"
+    ]
+   ]
+  },
+  "qui": {
+   "c": "Roba de protecció química",
+   "h": [
+    "Tipus",
+    "Protecció",
+    "Material",
+    "Norma"
+   ],
+   "f": [
+    [
+     "1a",
+     "Gasos i vapors. ERA dins del vestit",
+     "No transpirable",
+     "UNE-EN 943-1 i 943-2"
+    ],
+    [
+     "1b",
+     "Gasos i vapors. ERA a l'exterior",
+     "No transpirable",
+     "UNE-EN 943-1 i 943-2"
+    ],
+    [
+     "1c",
+     "Gasos i vapors. Línia d'aire respirable",
+     "No transpirable",
+     "UNE-EN 943-1 i 943-2"
+    ],
+    [
+     "2",
+     "Ventilat, no hermètic a gasos",
+     "No transpirable",
+     "UNE-EN 943-1"
+    ],
+    [
+     "3",
+     "Líquids a broll (raig a pressió)",
+     "No transpirable",
+     "UNE-EN 14605"
+    ],
+    [
+     "4",
+     "Líquids polvoritzats (esprai)",
+     "Transpirable o no",
+     "UNE-EN 14605"
+    ],
+    [
+     "5",
+     "Pols i partícules sòlides",
+     "Transpirable",
+     "UNE-EN ISO 13982-1"
+    ],
+    [
+     "6",
+     "Petites esquitxades de líquids",
+     "Transpirable",
+     "UNE-EN 13034"
+    ]
+   ]
+  },
+  "niv": {
+   "c": "Nivells de protecció (INT.SEGU.001)",
+   "h": [
+    "Nivell",
+    "Actuacions",
+    "Vestuari bàsic"
+   ],
+   "f": [
+    [
+     "Bàsic",
+     "Coneixement del territori, zona freda d'incendis forestals",
+     "Pantaló, polo, botes (modalitat diària)"
+    ],
+    [
+     "0 lleuger",
+     "Incendis de vegetació, recerques i salvaments",
+     "Equipació forestal"
+    ],
+    [
+     "0 pesat",
+     "Accidents de trànsit, zona tèbia en incendis urbans",
+     "Equip d'intervenció sense ERA"
+    ],
+    [
+     "0+",
+     "Atmosferes nocives per agents patògens",
+     "0 pesat + FFP2, guants de nitril i ulleres"
+    ],
+    [
+     "1",
+     "Incendis urbans",
+     "0 pesat + ERA"
+    ],
+    [
+     "2 bàsic",
+     "Tasques auxiliars amb risc biològic",
+     "Tipus 5"
+    ],
+    [
+     "2 risc baix",
+     "Substàncies nocives de risc baix",
+     "Tipus 5"
+    ],
+    [
+     "2 risc mitjà",
+     "Substàncies nocives, amb possible contacte",
+     "Tipus 3"
+    ],
+    [
+     "2 risc alt",
+     "Com el mitjà, amb risc d'incendi, tall o estructural",
+     "Tipus 3"
+    ],
+    [
+     "3",
+     "Alt risc amb matèries perilloses",
+     "Tipus 1"
+    ]
+   ]
+  },
+  "con": {
+   "c": "Què cal per al marcatge CE",
+   "h": [
+    "Categoria",
+    "Documentació tècnica",
+    "Examen CE de tipus",
+    "Declaració de conformitat i marcat CE",
+    "Control dels EPI fabricats"
+   ],
+   "f": [
+    [
+     "I",
+     "Sí",
+     "No",
+     "Sí",
+     "No"
+    ],
+    [
+     "II",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "III",
+     "Sí",
+     "Sí",
+     "Sí",
+     "Sí"
+    ]
+   ]
+  }
+ }
 }
