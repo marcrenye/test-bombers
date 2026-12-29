@@ -3085,7 +3085,7 @@
    "id": "t34-g170",
    "tema": 34,
    "of": null,
-   "q": "Es preveuen 45 mm en 30 minuts, amb una probabilitat mitjana. Quin grau de perill té l'avís?",
+   "q": "El Servei Meteorològic de Catalunya preveu 45 mm de pluja en 30 minuts, amb una probabilitat mitjana. Quin grau de perill té l'avís?",
    "o": [
     "5",
     "2",
@@ -3095,8 +3095,7 @@
    "a": 0,
    "e": "Cal fer servir primer la taula i després la matriu:\n• Pas 1: 45 mm en 30 minuts supera els 40 mm, llindar alt.\n• Pas 2: llindar alt i probabilitat mitjana, grau 5. ✔\n• Amb el llindar baix seria un 2.",
    "p": "11-12",
-   "niv": "D",
-   "img": "img/q/t34-02.jpg"
+   "niv": "D"
   },
   {
    "id": "t34-g171",
