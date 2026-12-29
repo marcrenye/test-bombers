@@ -57,6 +57,9 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .sec{margin-bottom:22px}
 .sec h2{font-size:22px;margin-bottom:10px}
+.tx{display:inline-block;vertical-align:top;margin:4px 16px 12px 0;max-width:100%;overflow-x:auto}
+.tx table{border-collapse:collapse;font-size:15px}.tx caption{text-align:left;font-weight:600;padding-bottom:4px}
+.tx th,.tx td{border:1px solid var(--line);padding:5px 12px;text-align:left}.tx td:first-child{white-space:nowrap}.tx tr.ok td{background:var(--card);font-weight:700}.tx tr.ok b{color:var(--ok)}
 .hint{color:var(--mute);font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .chk{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:48px;background:var(--card)}
@@ -260,6 +263,7 @@ if(!store.gone)store.gone={};if(!store.presets||typeof store.presets!=="object")
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}if(sync.linked){clearTimeout(pushT);pushT=setTimeout(()=>{if(tokenOk())syncNow()},1500)}};
 const DAY=864e5;
 const today0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
+const taules=q=>(q.t||[]).map(t=>`<div class="tx"><table><caption>${esc(t.c)}</caption><thead><tr>${t.h.map(x=>`<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${t.f.map((r,i)=>`<tr${i===t.ok?' class="ok"':""}>${r.map((x,j)=>`<td>${esc(x)}${i===t.ok&&j===r.length-1?' <b aria-label="correcta">✔</b>':""}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`).join("");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const L="ABCD";
@@ -543,7 +547,7 @@ function viewQ(){
     ${imgQ(q)}
     ${it.order.map((oi,k)=>{let c="opt";if(done){if(oi===q.a)c+=" ok";else if(oi===it.pick)c+=" ko"}else if(oi===it.pick)c+=" sel";
       return oRow(it,oi,`<button class="${c}" data-o="${oi}" ${done?"disabled":""}><span class="l">${L[k]}</span><span>${esc(q.o[oi])}</span></button>`,!done)}).join("")}
-    ${done?`${fb}<p style="white-space:pre-line">${esc(q.e)}</p>${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
+    ${done?`${fb}<p style="white-space:pre-line">${esc(q.e)}</p>${taules(q)}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${extra}<span class="ref">Temari: Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`:`<div id="padSlot"></div>`}
   </div>`;
   if(!done){app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const v=+b.dataset.o;if(isX(it,v))return;it.pick=v;viewQ()});bindX(it,viewQ)}
   if(!done)mountPad(run.items[run.i]);
@@ -708,7 +712,7 @@ function viewExamResult(f){
       return `<div class="rev"><div class="tags"><span class="tag">Pregunta ${i+1}</span>${x.res?`<span class="tag of">Reserva</span>`:""}${st}${n?`<span class="tag">Fallada ${n} ${n===1?"vegada":"vegades"} en total</span>`:""}</div>
         <p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
         <div class="mini">${x.order.map((oi,k)=>`<div class="${oi===q.a?"ok":oi===x.pick?"ko":""}"><b>${L[k]}</b> ${esc(q.o[oi])}${oi===x.pick?" <span class=\"hint\">← la teva</span>":""}</div>`).join("")}</div>
-        ${q.e?`<p class="hint" style="white-space:pre-line">${esc(q.e)}</p>`:""}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
+        ${q.e?`<p class="hint" style="white-space:pre-line">${esc(q.e)}</p>${taules(q)}`:""}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema del manual" loading="lazy"></a>`:""}${q.tema?`<span class="ref">Tema ${q.tema}${q.p?", pàg. "+esc(q.p):""}</span>`:""}</div>`}).join("")
       :`<p class="hint">No n'hi ha cap.</p>`}
   </div>`;
   app.querySelectorAll("[data-rf]").forEach(b=>b.onclick=()=>viewExamResult(b.dataset.rf));
@@ -739,7 +743,7 @@ function viewResult(){
   <div class="card"><h2 style="font-size:22px">Repàs: ${bad.length?bad.length+" preguntes per revisar":"cap error, perfecte!"}</h2>
     ${bad.map(x=>{const q=byId[x.id];return `<div class="rev"><div class="tags">${tagHtml(q)}</div><p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
       ${x.pick!==null?`<p style="color:var(--ko)">La teva: ${esc(q.o[x.pick])}</p>`:`<p class="hint">En blanc</p>`}
-      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint" style="white-space:pre-line">${esc(q.e)}</p><span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
+      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint" style="white-space:pre-line">${esc(q.e)}</p>${taules(q)}<span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
     ${bad.length?`<p class="hint" style="margin-top:12px">Totes aquestes preguntes ja són a l'apartat Errors.</p>`:""}
   </div>`;
   barIn.innerHTML=`<button class="btn s" id="er">Anar a errors</button><button class="btn p" id="nw">Nou test</button>`;

@@ -3202,7 +3202,8 @@
     "3 delegats i 35 hores"
    ],
    "a": 1,
-   "e": "Cal comptar bé la plantilla i creuar dues taules:\n• Pas 1: cada 200 dies o fracció compten com un treballador més. Els temporals fan passar la plantilla de 500.\n• Pas 2: de 501 a 1.000 treballadors, 4 delegats.\n• Pas 3: de 501 a 750 treballadors, 35 hores mensuals. ✔",
+   "e": "Cal comptar bé la plantilla i creuar dues taules:\n• Pas 1: cada 200 dies o fracció compten com un treballador més. Amb 210 dies, cada temporal compta com 2: 499 + 4 = 503.\n• Pas 2: amb 503 treballadors, 4 delegats.\n• Pas 3: amb 503 treballadors, 35 hores mensuals cadascun. ✔",
+   "t": [{"c": "Delegats de prevenció (art. 35)", "h": ["Treballadors", "Delegats"], "f": [["1 a 30", "El delegat de personal"], ["31 a 49", "1"], ["50 a 100", "2"], ["101 a 500", "3"], ["501 a 1.000", "4"], ["1.001 a 2.000", "5"], ["2.001 a 3.000", "6"], ["3.001 a 4.000", "7"], ["4.001 a 5.000", "8"]], "ok": 4}, {"c": "Crèdit d'hores mensual", "h": ["Treballadors", "Hores"], "f": [["Fins a 100", "15"], ["101 a 250", "20"], ["251 a 500", "30"], ["501 a 750", "35"], ["751 o més", "40"]], "ok": 3}],
    "p": "13-14",
    "niv": "M"
   },
