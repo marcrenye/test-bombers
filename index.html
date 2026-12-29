@@ -58,6 +58,8 @@ main{max-width:760px;margin:auto;padding:14px max(4vw,14px) 120px}
 .sec{margin-bottom:22px}
 .sec h2{font-size:22px;margin-bottom:10px}
 .tx{display:inline-block;vertical-align:top;margin:4px 16px 12px 0;max-width:100%;overflow-x:auto}
+.txd{margin:4px 0 12px}.txd summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;cursor:pointer;list-style:none}
+.txd summary::-webkit-details-marker{display:none}.txd summary::before{content:"▸"}.txd[open] summary::before{content:"▾"}.txd .tx{display:block;margin:10px 0 0}
 .tx table{border-collapse:collapse;font-size:15px}.tx caption{text-align:left;font-weight:600;padding-bottom:4px}
 .tx th,.tx td{border:1px solid var(--line);padding:5px 12px;text-align:left}.tx td:first-child{white-space:nowrap}.tx tr.ok td{background:var(--card);font-weight:700}.tx tr.ok b{color:var(--ok)}
 .tx th,.tx td{border-color:color-mix(in srgb,var(--mute) 45%,transparent)}
@@ -267,7 +269,10 @@ const DAY=864e5;
 const today0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
 const TAU={},okF=(t,i)=>Array.isArray(t.ok)?t.ok.includes(i):i===t.ok;
 /* q.t = [[clau, fila o files correctes], …]; les taules són a "taules" del fitxer del tema */
-const taules=q=>(q.t||[]).filter(([k])=>TAU[q.tema]&&TAU[q.tema][k]).map(([k,ok])=>({...TAU[q.tema][k],ok})).map(t=>`<div class="tx"><table><caption>${esc(t.c)}</caption><thead><tr>${t.h.map(x=>`<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${t.f.map((r,i)=>`<tr${okF(t,i)?' class="ok"':""}>${r.map((x,j)=>`<td>${esc(x)}${okF(t,i)&&j===r.length-1?' <b aria-label="correcta">✔</b>':""}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`).join("");
+const taules=q=>(q.t||[]).filter(([k])=>TAU[q.tema]&&TAU[q.tema][k]).map(([k,ok])=>({...TAU[q.tema][k],ok})).map(t=>{
+  const tb=`<table>${t.g?"":`<caption>${esc(t.c)}</caption>`}<thead><tr>${t.h.map(x=>`<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${t.f.map((r,i)=>`<tr${okF(t,i)?' class="ok"':""}>${r.map((x,j)=>`<td>${esc(x)}${okF(t,i)&&j===r.length-1?' <b aria-label="correcta">✔</b>':""}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  /* t.g: taula gran, plegada darrere d'un botó */
+  return t.g?`<details class="txd"><summary>Taula: ${esc(t.c)}</summary><div class="tx">${tb}</div></details>`:`<div class="tx">${tb}</div>`}).join("");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const L="ABCD";
