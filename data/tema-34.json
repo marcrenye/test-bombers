@@ -3101,7 +3101,7 @@
    "id": "t34-g171",
    "tema": 34,
    "of": null,
-   "q": "Hi ha dos avisos. El primer: 220 mm en 24 h, amb probabilitat baixa. El segon: 30 mm en 30 minuts, amb probabilitat alta. Quin és més perillós?",
+   "q": "El Servei Meteorològic de Catalunya emet dos avisos per pluja. El primer: 220 mm en 24 h, amb probabilitat baixa. El segon: 30 mm en 30 minuts, amb probabilitat alta. Quin és més perillós?",
    "o": [
     "El segon: grau 6 davant del 4 del primer",
     "Iguals: tots dos tenen grau 3",
@@ -3111,8 +3111,7 @@
    "a": 3,
    "e": "Cal calcular el grau de cada avís:\n• Primer: 220 mm en 24 h supera els 200, llindar alt. Amb probabilitat baixa, grau 4.\n• Segon: 30 mm en 30 minuts supera els 20 però no els 40, llindar baix. Amb probabilitat alta, grau 3.\n• El primer és més perillós. ✔",
    "p": "11-12",
-   "niv": "M",
-   "img": "img/q/t34-02.jpg"
+   "niv": "M"
   },
   {
    "id": "t34-g172",
