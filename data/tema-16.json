@@ -913,7 +913,8 @@
    "a": 1,
    "e": "Taula orientativa d'eines segons el tipus de porta:\n• Fullola: radiografia, palanca i mall (actuació ràpida i mínima).\n• Fusta massissa: palanca i mall.\n• Blindada: palanca gran, escamotejadora i ariet (buscar punts febles).\n• Cuirassada: serra o talladora, o accés alternatiu (evitar la porta com a via primària). ✔",
    "p": "22",
-   "niv": "N"
+   "niv": "N",
+   "t": [["por", [[3, 1]]]]
   },
   {
    "id": "t16-g058",
@@ -1761,7 +1762,8 @@
    "a": 2,
    "e": "Taula orientativa d'eines segons el tipus de porta:\n• Fullola: actuació ràpida i mínima (radiografia, palanca i mall).\n• Fusta massissa: accés raonablement fàcil (palanca i mall).\n• Blindada: buscar-ne els punts febles (palanca gran, escamotejadora i ariet). ✔\n• Cuirassada: evitar la porta com a via primària (serra o talladora, o accés alternatiu).",
    "p": "22",
-   "niv": "N"
+   "niv": "N",
+   "t": [["por", 2]]
   },
   {
    "id": "t16-g111",
@@ -2112,7 +2114,8 @@
    "a": 0,
    "e": "Taula orientativa d'eines segons el tipus de porta:\n• Fullola: radiografia, palanca i mall. ✔\n• Fusta massissa: palanca i mall.\n• Blindada: palanca gran, escamotejadora i ariet.\n• Cuirassada: serra o talladora, o accés alternatiu.",
    "p": "22",
-   "niv": "N"
+   "niv": "N",
+   "t": [["por", [[0, 1]]]]
   },
   {
    "id": "t16-d016",
@@ -2183,7 +2186,8 @@
    "a": 0,
    "e": "Segons l'apartat 4.3, els tipus de porta són:\n• Fullola: interior, poc resistent\n• Fusta massissa: exterior robusta, amb diversos punts de tancament\n• Blindada: fusta massissa amb reforços metàl·lics puntuals\n• Cuirassada: estructura interior totalment metàl·lica\nLa «metàl·lica de doble fulla» no és cap tipus, una opció omet la fusta massissa i encastat/sobreposat és la classificació dels panys.",
    "p": "21",
-   "niv": "N"
+   "niv": "N",
+   "t": [["por", [0, 1, 2, 3]]]
   },
   {
    "id": "t16-d020",
@@ -2843,7 +2847,8 @@
    "a": 1,
    "e": "Eines segons la porta:\n• Fullola: radiografia, palanca o mall. Fusta massissa: palanca o mall.\n• Blindada: palanca gran, escamotejadora o ariet. ✔\n• Cuirassada: serra o talladora, o accés alternatiu.",
    "p": "22",
-   "niv": "D"
+   "niv": "D",
+   "t": [["por", [[2, 1]]]]
   },
   {
    "id": "t16-g156",
@@ -2907,7 +2912,8 @@
    "a": 2,
    "e": "Cal creuar la urgència, el tipus de porta i les opcions d'entrada:\n• Persona inconscient: salvament urgent, obertura immediata.\n• Porta cuirassada: alta resistència; la taula recomana evitar-la com a via primària.\n• L'accés per finestres o balcons amb escales és una de les opcions previstes. ✔",
    "p": "19-20-22",
-   "niv": "M"
+   "niv": "M",
+   "t": [["por", 3]]
   },
   {
    "id": "t16-g160",
@@ -3211,7 +3217,8 @@
    "e": "Porta blindada:\n• És de fusta amb reforços metàl·lics: al dibuix 2 es veu la planxa d'acer sota la fusta. ✔\n• S'han de buscar els punts febles.\n• La radiografia és per a portes de fullola, i la serra o talladora, per a les cuirassades.",
    "p": "20, 22",
    "niv": "D",
-   "img": "img/q/t16-15.jpg"
+   "img": "img/q/t16-15.jpg",
+   "t": [["por", [[2, 1]]]]
   },
   {
    "id": "t16-g178",
@@ -3230,5 +3237,8 @@
    "niv": "N",
    "img": "img/q/t16-11.jpg"
   }
- ]
+ ],
+ "taules": {
+  "por": {"c": "Eines segons la porta", "g": 1, "h": ["Porta", "Eina recomanada", "Observacions"], "f": [["Fullola", "Radiografia, palanca, mall", "Estructura molt feble: actuació ràpida i mínima"], ["Fusta massissa", "Palanca, mall", "Pot tenir pestells o panys dobles; accés raonablement fàcil"], ["Blindada", "Palanca gran, escamotejadora, ariet", "Reforços metàl·lics puntuals: buscar-ne els punts febles"], ["Cuirassada", "Serra o talladora, accés alternatiu", "Alta resistència: evitar-la com a via primària si és possible"]]}
+ }
 }

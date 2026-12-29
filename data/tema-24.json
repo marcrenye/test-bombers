@@ -484,7 +484,8 @@
    "a": 1,
    "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida).\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada). ✔\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sup", 1]]
   },
   {
    "id": "t24-g030",
@@ -500,7 +501,8 @@
    "a": 2,
    "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida). ✔\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sup", 0]]
   },
   {
    "id": "t24-g031",
@@ -516,7 +518,8 @@
    "a": 2,
    "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida).\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc). ✔\nEl text original deia «<5%»; la Guia el corregeix per «< 6 min».",
    "p": "22",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sup", 3]]
   },
   {
    "id": "t24-g032",
@@ -1316,7 +1319,8 @@
    "a": 1,
    "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida).\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta). ✔\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sup", 2]]
   },
   {
    "id": "t24-g082",
@@ -1332,7 +1336,8 @@
    "a": 2,
    "e": "Taula de supervivència de l'apartat 4.3.1, segons la Guia de correccions:\n• Alta: espai protegit per dues portes tancades o una porta EI; supervivència quasi il·limitada (habitació llunyana i protegida). ✔\n• Mitja: separat per una sola porta tancada; més de 10 min (habitació propera però tancada).\n• Baixa: porta oberta cap al focus; 6-10 min (habitació contigua amb porta oberta).\n• Mínima: dins el recinte de l'incendi; menys de 6 min (sector on s'ha iniciat el foc).",
    "p": "22",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sup", 0]]
   },
   {
    "id": "t24-g083",
@@ -2751,7 +2756,8 @@
    "a": 1,
    "e": "Prioritat de recerca:\n• 1. Baixa (B). 2. Mitja (A). 3. Mínima, el recinte del foc. 4. Alta (C). ✔\n• Primer es va on el temps s'acaba, però encara hi ha possibilitats.",
    "p": "22",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sup", [2, 1, 0]]]
   },
   {
    "id": "t24-g148",
@@ -2767,7 +2773,8 @@
    "a": 3,
    "e": "Prioritat de recerca:\n• Mínima: dins del recinte del foc; només si no hi ha altres opcions o hi ha indicis clars de víctimes. ✔\n• Alta: l'última, perquè està protegida.",
    "p": "22",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sup", 3]]
   },
   {
    "id": "t24-g149",
@@ -3135,7 +3142,8 @@
    "a": 1,
    "e": "Supervivència, amb la correcció de la Guia:\n• Dues portes tancades o una porta EI: quasi il·limitada.\n• Una porta tancada: més de 10 minuts. ✔\n• Porta oberta al foc: de 6 a 10 minuts. Dins del recinte: menys de 6.",
    "p": "22",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sup", 1]]
   },
   {
    "id": "t24-g174",
@@ -3414,7 +3422,8 @@
    "e": "Classificació dels espais:\n• 3, porta oberta cap al focus: baixa, de 6 a 10 minuts. ✔\n• 2, recinte de l'incendi: mínima, menys de 6 minuts.\n• 1 i 4, una porta tancada: mitja, més de 10 minuts. 5, dues portes tancades: alta, quasi il·limitada.",
    "p": "22",
    "niv": "D",
-   "img": "img/q/t24-08.jpg"
+   "img": "img/q/t24-08.jpg",
+   "t": [["sup", 2]]
   },
   {
    "id": "t24-g191",
@@ -3518,5 +3527,8 @@
    "niv": "N",
    "img": "img/q/t24-10.jpg"
   }
- ]
+ ],
+ "taules": {
+  "sup": {"c": "Supervivència (Guia corregida)", "g": 1, "h": ["Categoria", "Característiques", "Supervivència estimada", "Exemple"], "f": [["Alta", "Dues portes tancades o una porta EI", "Quasi il·limitada", "Habitació llunyana i protegida"], ["Mitja", "Una sola porta tancada", "Més de 10 min", "Habitació propera però tancada"], ["Baixa", "Porta oberta cap al focus", "6 a 10 min", "Habitació contigua amb porta oberta"], ["Mínima", "Dins el recinte de l'incendi", "Menys de 6 min", "Sector on s'ha iniciat el foc"]]}
+ }
 }

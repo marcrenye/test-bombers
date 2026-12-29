@@ -305,7 +305,8 @@
    "a": 1,
    "e": "Cada marcador té un moment concret en la comunicació (apartats 3.2-3.3 i annex 1):\n• ENDAVANT + indicatiu de l'emissor: el receptor està preparat per rebre el missatge («Endavant 10.40»). ✔\n• REBUT PER + indicatiu propi: confirma la recepció d'un missatge ja rebut.\n• ATENT: demana l'atenció d'una unitat a un missatge important.\n• CANVI: tanca un missatge i cedeix el torn de paraula.",
    "p": "10",
-   "niv": "D"
+   "niv": "D",
+   "t": [["mar", 2]]
   },
   {
    "id": "t17-g020",
@@ -321,7 +322,8 @@
    "a": 0,
    "e": "Segons l'apartat 3.3, la recepció es confirma amb REBUT PER i l'indicatiu de qui rep («Rebut per 06.40»):\n• REBUT PER + indicatiu propi: és la fórmula correcta. ✔\n• REBUT PER + indicatiu de l'emissor: no; l'indicatiu ha de ser el de qui confirma.\n• ENDAVANT: indica que s'està llest per escoltar, no confirma res.\n• AFIRMATIU + CANVI I TALLO: AFIRMATIU confirma una instrucció i CANVI I TALLO tanca la conversa; no és la fórmula de confirmació.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 3]]
   },
   {
    "id": "t17-g021",
@@ -353,7 +355,8 @@
    "a": 0,
    "e": "Cada marcador de tancament té una funció diferent (apartats 3.3-3.4 i annex 1):\n• CANVI I TALLO: finalitza la conversa; no s'espera resposta. ✔\n• CANVI: tanca el missatge propi i cedeix el torn; sí que s'espera resposta.\n• REBUT: confirma que s'ha rebut el missatge correctament.\n• FINALITZAT: comunica la fi d'una acció, servei o comunicació d'alerta, no la de la conversa.",
    "p": "11 i 26",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 5]]
   },
   {
    "id": "t17-g023",
@@ -385,7 +388,8 @@
    "a": 0,
    "e": "A l'alfabet radiofònic, Q = Quebec (K = Kilo).",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["alf", 16]]
   },
   {
    "id": "t17-g025",
@@ -401,7 +405,8 @@
    "a": 2,
    "e": "A l'alfabet radiofònic internacional (apartat 3.5.2) cada lletra té una paraula:\n• N: November. ✔\n• M: Mike.\n• O: Oscar.\n• V: Victor.",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["alf", 13]]
   },
   {
    "id": "t17-g026",
@@ -881,7 +886,8 @@
    "a": 1,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• RECTIFICO: corregeix una informació anterior donada de forma errònia. ✔\n• REPETEIXI: demana repetir un missatge que no s'ha entès o rebut bé.\n• RECEPCIÓ NEGATIVA: comunica que no s'ha rebut correctament o no s'ha entès el missatge anterior.\n• INTERROGO: inicia una pregunta o demana confirmació.",
    "p": "27",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 18]]
   },
   {
    "id": "t17-g056",
@@ -897,7 +903,8 @@
    "a": 3,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• A TOTA LA MALLA: el missatge va dirigit a totes les unitats del canal. ✔\n• TRANSMET: demana que l'interlocutor faci arribar el missatge a una altra unitat.\n• PRIORITARI: el missatge és urgent i s'ha d'escoltar immediatament.\n• ATENT: demana l'atenció d'una unitat a un missatge important.",
    "p": "27",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 32]]
   },
   {
    "id": "t17-g057",
@@ -913,7 +920,8 @@
    "a": 0,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• AVALUANT: informació pendent de confirmació o comprovació. ✔\n• CONFIRMADA: una acció ja està completa.\n• SENSE NOVETAT: no hi ha canvis ni incidències destacables.\n• EN TRAJECTE: la unitat és de camí cap a una destinació.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 26]]
   },
   {
    "id": "t17-g058",
@@ -929,7 +937,8 @@
    "a": 3,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• CODI VERMELL: l'emissor té un aspecte crític de seguretat (p. ex., un bomber desaparegut). ✔\n• INCIDÈNCIA: informa d'un fet rellevant no previst.\n• SILENCI RÀDIO: limita les comunicacions a l'estrictament operatiu.\n• PRIORITARI: el missatge és urgent i s'ha d'escoltar immediatament.",
    "p": "27",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 33]]
   },
   {
    "id": "t17-g059",
@@ -945,7 +954,8 @@
    "a": 2,
    "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris. ✔\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.",
    "p": "28",
-   "niv": "N"
+   "niv": "N",
+   "t": [["zul", 1]]
   },
   {
    "id": "t17-g060",
@@ -961,7 +971,8 @@
    "a": 0,
    "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu. ✔\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.\nParany: el doble 5 indica que el ferit greu és un bomber.",
    "p": "28",
-   "niv": "D"
+   "niv": "D",
+   "t": [["zul", 3]]
   },
   {
    "id": "t17-g061",
@@ -977,7 +988,8 @@
    "a": 2,
    "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus. ✔\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.",
    "p": "28",
-   "niv": "N"
+   "niv": "N",
+   "t": [["zul", 4]]
   },
   {
    "id": "t17-g062",
@@ -1201,7 +1213,8 @@
    "a": 1,
    "e": "Segons l'apartat 3.2 i l'annex 1, DEMANANT és un format alternatiu per indicar l'emissor i reforça que es tracta d'una petició de comunicació.",
    "p": "10 i 26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 1]]
   },
   {
    "id": "t17-g076",
@@ -1217,7 +1230,8 @@
    "a": 2,
    "e": "L'apartat 3.3 diu que el missatge es tanca amb CANVI, indicant que s'espera resposta; CANVI I TALLO és quan no se n'espera.",
    "p": "10",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 4]]
   },
   {
    "id": "t17-g077",
@@ -1265,7 +1279,8 @@
    "a": 0,
    "e": "A la taula de l'apartat 3.5.2, la X correspon a X-ray.",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["alf", 23]]
   },
   {
    "id": "t17-g080",
@@ -1681,7 +1696,8 @@
    "a": 2,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• ATENT: demana l'atenció d'una unitat a un missatge important. ✔\n• ENDAVANT: indica que s'està llest per escoltar el missatge.\n• TRANSMET: demana que l'interlocutor faci arribar el missatge a una altra unitat.\n• INTERROGO: inicia una pregunta o demana confirmació.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 17]]
   },
   {
    "id": "t17-g106",
@@ -1697,7 +1713,8 @@
    "a": 2,
    "e": "Segons l'annex 1, cal distingir marcadors semblants:\n• RECEPCIÓ NEGATIVA: no s'ha rebut bé o no s'ha entès el missatge anterior. ✔\n• NEGATIU: resposta negativa o denegació d'una petició.\n• ESPERI: demana mantenir la comunicació en espera quan no es pot atendre la crida.\nLa manca de cobertura de RESCAT no s'indica amb cap marcador de l'annex.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 14]]
   },
   {
    "id": "t17-g107",
@@ -1713,7 +1730,8 @@
    "a": 3,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• CANVI D'ACTUACIÓ: indica a una unitat que se li canvia l'actuació assignada. ✔\n• NOVA ACTUACIÓ: indica que s'activa un parc o una unitat per a una actuació.\n• INFORME DE SITUACIÓ: dona informació sobre la situació de l'incident.\n• CANVI I TALLO: finalitza la conversa; no s'espera resposta.",
    "p": "26",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 16]]
   },
   {
    "id": "t17-g108",
@@ -1729,7 +1747,8 @@
    "a": 1,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• TRANSMET: demana que l'interlocutor rebi un missatge i el faci arribar a una altra unitat. ✔\n• INTERROGO: inicia una pregunta o demana confirmació.\n• A TOTA LA MALLA: el missatge va dirigit a totes les unitats del canal.\n• REPETEIXI: demana repetir un missatge que no s'ha entès o rebut bé.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 25]]
   },
   {
    "id": "t17-g109",
@@ -1745,7 +1764,8 @@
    "a": 2,
    "e": "Segons l'annex 1, la diferència és el contingut de l'informe:\n• INFORME DE PROGRÉS: informa el superior del progrés d'una maniobra o tasca assignada («la línia d'aigua ha arribat a la carena»). ✔\n• INFORME DE SITUACIÓ: informa de la situació de l'incident («incendi estabilitzat»).\nEl manual no els distingeix pel canal, pel destinatari ni pel format escrit.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", [27, 28]]]
   },
   {
    "id": "t17-g110",
@@ -1777,7 +1797,8 @@
    "a": 1,
    "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva. ✔\n• ZULU ALFA: intent d'autòlisi.",
    "p": "28",
-   "niv": "N"
+   "niv": "N",
+   "t": [["zul", 5]]
   },
   {
    "id": "t17-d001",
@@ -1930,7 +1951,8 @@
    "a": 2,
    "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu. ✔\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi.\nCODI VERMELL no és un codi ZULU: és un marcador de l'annex 1 per a un aspecte crític de seguretat.",
    "p": "28",
-   "niv": "D"
+   "niv": "D",
+   "t": [["zul", 3]]
   },
   {
    "id": "t17-d010",
@@ -1947,7 +1969,8 @@
    "a": 0,
    "e": "Segons l'annex 1, cada marcador té una funció:\n• INCIDÈNCIA: informa d'un fet rellevant no previst (p. ex., una cadena que tanca un accés). ✔\n• PRIORITARI: missatge urgent que cal escoltar immediatament.\n• CODI VERMELL: aspecte crític de seguretat.\n• SENSE NOVETAT: no hi ha canvis ni incidències destacables.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 22]]
   },
   {
    "id": "t17-d011",
@@ -1964,7 +1987,8 @@
    "a": 2,
    "e": "Segons l'annex 2, els codis ZULU identifiquen:\n• ZULU PAPA: serveis policials.\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.\n• ZULU ALFA: intent d'autòlisi. ✔",
    "p": "28",
-   "niv": "N"
+   "niv": "N",
+   "t": [["zul", 6]]
   },
   {
    "id": "t17-d012",
@@ -2302,7 +2326,8 @@
    "a": 1,
    "e": "Marcadors bàsics:\n• CANVI: acabo de parlar i cedeixo el torn. ✔\n• CANVI I TALLO: final de la conversa.\n• ENDAVANT: estic a punt per escoltar.\n• REBUT: he rebut el missatge.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 4]]
   },
   {
    "id": "t17-g120",
@@ -2318,7 +2343,8 @@
    "a": 1,
    "e": "Alfabet radiofònic internacional:\n• G: Golf; A: Alfa; S: Sierra. ✔\n• Zulu correspon a la Z.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["alf", [6, 0, 18]]]
   },
   {
    "id": "t17-g121",
@@ -2334,7 +2360,8 @@
    "a": 0,
    "e": "Alfabet radiofònic internacional:\n• F: Foxtrot. ✔\n• Altres exemples: E, Echo; G, Golf; H, Hotel.\n• Les altres paraules no en formen part.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["alf", 5]]
   },
   {
    "id": "t17-g122",
@@ -2350,7 +2377,8 @@
    "a": 2,
    "e": "Alfabet radiofònic internacional:\n• T: Tango. ✔\n• D: Delta.\n• G: Golf.\n• N: November.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["alf", 19]]
   },
   {
    "id": "t17-g123",
@@ -2382,7 +2410,8 @@
    "a": 0,
    "e": "Escala de qualitat del senyal:\n• 5: perfectament intel·ligible, fort i clar. ✔\n• 3: intel·ligible amb dificultat.\n• 2: intel·ligible de manera intermitent.\n• 1: inintel·ligible.",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 11]]
   },
   {
    "id": "t17-g125",
@@ -2558,7 +2587,8 @@
    "a": 3,
    "e": "Marcadors de comunicació (annex 1):\n• REPETEIXI: demana repetir un missatge. ✔\n• RECTIFICO: corregeix una informació errònia pròpia.\n• INTERROGO: inicia una pregunta.\n• ESPERI: demana mantenir-se en espera.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 9]]
   },
   {
    "id": "t17-g136",
@@ -2574,7 +2604,8 @@
    "a": 0,
    "e": "Marcadors de comunicació (annex 1):\n• PRIORITARI: missatge urgent, com una fuita de gas activa. ✔\n• ATENT: demana l'atenció d'una unitat.\n• INCIDÈNCIA: informa d'un fet no previst.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 13]]
   },
   {
    "id": "t17-g137",
@@ -2590,7 +2621,8 @@
    "a": 2,
    "e": "Marcadors de comunicació (annex 1):\n• VISUAL: s'ha detectat visualment un element o situació, com una columna de fum. ✔\n• AVALUANT: la informació encara està pendent de comprovar.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 23]]
   },
   {
    "id": "t17-g138",
@@ -2606,7 +2638,8 @@
    "a": 1,
    "e": "Marcadors de comunicació (annex 1):\n• EN TRAJECTE: de camí cap a una destinació. ✔\n• SORTIDA: surt del parc.\n• ARRIBADA A LLOC: ja hi és.\n• FINALITZAT: fi de l'acció o el servei.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 20]]
   },
   {
    "id": "t17-g139",
@@ -2622,7 +2655,8 @@
    "a": 3,
    "e": "Marcadors de comunicació (annex 1):\n• SENSE NOVETAT: cap canvi ni incidència. ✔\n• CONFIRMADA: una acció ja està feta.\n• FINALITZAT: fi de l'acció o el servei.\n• NEGATIU: resposta negativa.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 21]]
   },
   {
    "id": "t17-g140",
@@ -2638,7 +2672,8 @@
    "a": 1,
    "e": "Codis de l'annex 2:\n• ZULU PAPA: serveis policials. ✔\n• ZULU MIKE: serveis sanitaris.\n• ZULU 5: ferit greu.\n• ZULU 6: persona èxitus.",
    "p": "28",
-   "niv": "N"
+   "niv": "N",
+   "t": [["zul", 0]]
   },
   {
    "id": "t17-g141",
@@ -2654,7 +2689,8 @@
    "a": 2,
    "e": "Codis de l'annex 2:\n• ZULU 5: ferit greu. ✔\n• ZULU 55: bomber ferit greu.\n• ZULU 6: persona èxitus.\n• ZULU DELTA: situació delictiva.",
    "p": "28",
-   "niv": "N"
+   "niv": "N",
+   "t": [["zul", 2]]
   },
   {
    "id": "t17-g142",
@@ -2750,7 +2786,8 @@
    "a": 0,
    "e": "Marcadors:\n• Canvi: finalitza l'enunciat propi i espera resposta.\n• Canvi i tallo: finalitza la conversa. ✔",
    "p": "9-11",
-   "niv": "D"
+   "niv": "D",
+   "t": [["mar", [4, 5]]]
   },
   {
    "id": "t17-g148",
@@ -2766,7 +2803,8 @@
    "a": 3,
    "e": "Alfabet radiofònic internacional:\n• B: Bravo. M: Mike. N: November. ✔\n• D: Delta. V: Victor.",
    "p": "11",
-   "niv": "D"
+   "niv": "D",
+   "t": [["alf", [1, 12, 13]]]
   },
   {
    "id": "t17-g149",
@@ -2782,7 +2820,8 @@
    "a": 1,
    "e": "Alfabet radiofònic internacional:\n• La S és Sierra. ✔\n• Kilo, Quebec i X-ray són correctes.",
    "p": "11",
-   "niv": "D"
+   "niv": "D",
+   "t": [["alf", 18]]
   },
   {
    "id": "t17-g150",
@@ -3006,7 +3045,8 @@
    "a": 3,
    "e": "Codis de l'annex 2:\n• ZULU MIKE: serveis sanitaris. Els policials són ZULU PAPA. ✔\n• ZULU 5: ferit greu. ZULU 55: bomber ferit greu. ZULU 6: èxitus.",
    "p": "28",
-   "niv": "D"
+   "niv": "D",
+   "t": [["zul", 1]]
   },
   {
    "id": "t17-g165",
@@ -3022,7 +3062,8 @@
    "a": 2,
    "e": "Marcadors que es confonen:\n• Informe de progrés: avenç d'una maniobra o tasca assignada. ✔\n• Informe de situació: estat general de l'incident.\n• Incidència: fet rellevant no previst.",
    "p": "26-27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["mar", 27]]
   },
   {
    "id": "t17-g166",
@@ -3038,7 +3079,8 @@
    "a": 0,
    "e": "Marcadors:\n• Rectifico: corregeix una informació pròpia errònia. ✔\n• Negatiu: resposta negativa. Repeteixi: demana que es repeteixi un missatge.\n• Avaluant: informació pendent de confirmar.",
    "p": "26-27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["mar", 18]]
   },
   {
    "id": "t17-g167",
@@ -3102,7 +3144,8 @@
    "a": 0,
    "e": "Cal descodificar i triar el servei:\n• Zulu Delta: situació delictiva. Cal la policia, Zulu Papa.\n• Zulu 5: ferit greu. Calen els serveis sanitaris, Zulu Mike. ✔\n• Zulu Alfa és un intent d'autòlisi, no un servei.",
    "p": "28",
-   "niv": "M"
+   "niv": "M",
+   "t": [["zul", [5, 2, 0, 1]]]
   },
   {
    "id": "t17-g171",
@@ -3239,5 +3282,10 @@
    "niv": "N",
    "img": "img/q/t17-05.jpg"
   }
- ]
+ ],
+ "taules": {
+  "alf": {"c": "Alfabet radiofònic", "g": 1, "h": ["Lletra", "Paraula"], "f": [["A", "Alfa"], ["B", "Bravo"], ["C", "Charlie"], ["D", "Delta"], ["E", "Echo"], ["F", "Foxtrot"], ["G", "Golf"], ["H", "Hotel"], ["I", "Índia"], ["J", "Juliet"], ["K", "Kilo"], ["L", "Lima"], ["M", "Mike"], ["N", "November"], ["O", "Oscar"], ["P", "Papa"], ["Q", "Quebec"], ["R", "Romeo"], ["S", "Sierra"], ["T", "Tango"], ["U", "Uniform"], ["V", "Victor"], ["W", "Whiskey"], ["X", "X-ray"], ["Y", "Yankee"], ["Z", "Zulu"]]},
+  "mar": {"c": "Marcadors de l'annex 1", "g": 1, "h": ["Marcador", "Què indica"], "f": [["PER / DE / AQUÍ", "Qui és l'emissor"], ["DEMANANT", "Format alternatiu per dir qui és l'emissor"], ["ENDAVANT", "S'està llest per escoltar"], ["REBUT", "El missatge s'ha rebut correctament"], ["CANVI", "Fi de l'enunciat propi; cedeix el torn"], ["CANVI I TALLO", "Fi de la conversa; no s'espera resposta"], ["NEGATIU", "Resposta negativa o denegació"], ["AFIRMATIU", "Confirma una instrucció o informació"], ["ESPERI", "Demana mantenir la comunicació en espera"], ["REPETEIXI", "Demana repetir un missatge no entès"], ["COMPROVACIÓ", "Es fa una prova de comunicació"], ["CINC SOBRE CINC", "Qualitat de recepció (d'1 a 5)"], ["SILENCI RÀDIO", "Limitar les comunicacions a l'estrictament operatiu"], ["PRIORITARI", "Missatge urgent que s'ha d'escoltar immediatament"], ["RECEPCIÓ NEGATIVA", "El missatge no s'ha rebut bé o no s'ha entès"], ["NOVA ACTUACIÓ", "S'activa un parc o una unitat"], ["CANVI D'ACTUACIÓ", "Es canvia l'actuació assignada a una unitat"], ["ATENT", "Demana l'atenció d'una unitat"], ["RECTIFICO", "Corregeix una informació anterior errònia"], ["LLETREJO", "Es dirà una paraula lletra a lletra"], ["EN TRAJECTE", "Una unitat va cap a una destinació"], ["SENSE NOVETAT", "No hi ha canvis ni incidències destacables"], ["INCIDÈNCIA", "Fet rellevant no previst"], ["VISUAL", "S'ha localitzat visualment un element o una situació"], ["FINALITZAT", "Fi d'una acció, servei o alerta"], ["TRANSMET", "Demana fer arribar el missatge a una altra unitat"], ["AVALUANT", "Informació pendent de confirmar"], ["INFORME DE PROGRÉS", "Progrés d'una maniobra o tasca assignada"], ["INFORME DE SITUACIÓ", "Situació de l'incident"], ["CONFIRMADA", "Una acció ja és completa"], ["ARRIBADA A LLOC", "S'ha arribat a l'actuació assignada"], ["SORTIDA", "Una unitat surt del parc"], ["A TOTA LA MALLA", "Missatge per a totes les unitats del canal"], ["CODI VERMELL", "L'emissor té un aspecte crític de seguretat"]]},
+  "zul": {"c": "Codis de l'annex 2", "h": ["Codi", "Què identifica"], "f": [["ZULU PAPA", "Serveis policials"], ["ZULU MIKE", "Serveis sanitaris"], ["ZULU 5", "Ferit greu"], ["ZULU 55", "Bomber ferit greu"], ["ZULU 6", "Persona èxitus"], ["ZULU DELTA", "Situació delictiva"], ["ZULU ALFA", "Intent d'autòlisi"]]}
+ }
 }

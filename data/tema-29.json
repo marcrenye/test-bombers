@@ -673,7 +673,8 @@
    "a": 2,
    "e": "Segons el manual (2.5.1), els mètodes de triatge s'agrupen en tres categories:\n• Funcionals: START i CareFlight (Austràlia). ✔\n• Basats en lesions: TSI i RTS.\n• Mixtos: SALT.\nEls «hospitalaris» no són cap categoria: és la fase on s'usen sovint els basats en lesions.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["met", [[2, 1]]]]
   },
   {
    "id": "t29-g043",
@@ -689,7 +690,8 @@
    "a": 1,
    "e": "Segons el manual (2.5.1), cada mètode pertany a una categoria:\n• SALT: mixt, combina funcions vitals i tipus de lesions. ✔\n• TSI: basat en lesions.\n• START: funcional.\n• CareFlight: funcional.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["met", [[1, 1]]]]
   },
   {
    "id": "t29-g044",
@@ -705,7 +707,8 @@
    "a": 0,
    "e": "Segons la taula comparativa de mètodes de triatge (2.5.2), cada mètode té el seu inconvenient:\n• CareFlight: no valora l'estat mental. ✔\n• START: pot sobrevalorar o infravalorar casos.\n• SALT: més lent i tècnic.\n• TSI / RTS: requereix dades clíniques i temps.\n«Només a l'hospital» no és cap inconvenient de la taula: els TSI/RTS tenen com a aplicació típica hospitals i triatge avançat.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["met", [[2, 4]]]]
   },
   {
    "id": "t29-g045",
@@ -721,7 +724,8 @@
    "a": 2,
    "e": "Segons el manual (2.5.1), cada tipus de mètode té el seu moment d'ús:\n• Basats en lesions (TSI, RTS): s'usen habitualment en fase hospitalària o en triatge avançat. ✔\n• Funcionals (START, CareFlight): útils en la fase inicial.\n• CareFlight: és funcional i la seva aplicació típica són les emergències prehospitalàries.\n• «A l'hospital no es fa triatge»: és fals.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["met", 3]]
   },
   {
    "id": "t29-g046",
@@ -961,7 +965,8 @@
    "a": 1,
    "e": "La filiació recau principalment en els cossos policials i el SEM; els bombers sovint ajuden a les fases inicials.",
    "p": "19",
-   "niv": "N"
+   "niv": "N",
+   "t": [["fil", [0, 1, 2]]]
   },
   {
    "id": "t29-g061",
@@ -1601,7 +1606,8 @@
    "a": 1,
    "e": "Segons la taula comparativa de mètodes de triatge (2.5.2), cada mètode té el seu inconvenient:\n• START: pot sobrevalorar o infravalorar casos. ✔\n• SALT: més lent i tècnic.\n• CareFlight: no valora l'estat mental.\n• TSI / RTS: requereix dades clíniques i temps.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["met", [[0, 4]]]]
   },
   {
    "id": "t29-g101",
@@ -1617,7 +1623,8 @@
    "a": 3,
    "e": "Segons la taula comparativa de mètodes de triatge (2.5.2):\n• CareFlight: molt ràpid, perquè fa la valoració per mobilitat (però no valora l'estat mental). ✔\n• Dades clíniques: les requereixen el TSI i el RTS.\n• Cremades: són un tipus de lesió que valoren els mètodes basats en lesions.\n• Edat i sexe: només són dades que poden constar a la targeta de triatge.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["met", [[2, 3]]]]
   },
   {
    "id": "t29-g102",
@@ -1975,7 +1982,8 @@
    "a": 2,
    "e": "Segons la taula comparativa de mètodes de triatge (2.5.2):\n• SALT (mixt): incidents complexos amb personal format; més complet i estructurat, però més lent i tècnic. ✔\n• START (funcional): primera intervenció extrahospitalària; pot sobrevalorar o infravalorar casos.\n• CareFlight (funcional): emergències prehospitalàries; no valora l'estat mental.\n• TSI / RTS (per lesions): hospitals i triatge avançat; requereix dades clíniques i temps.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["met", 1]]
   },
   {
    "id": "t29-d007",
@@ -2043,7 +2051,8 @@
    "a": 2,
    "e": "Segons la taula comparativa de mètodes de triatge (2.5.2), l'aplicació típica és:\n• START: primera intervenció extrahospitalària.\n• CareFlight: emergències prehospitalàries.\n• SALT: incidents complexos amb personal format.\n• TSI / RTS: hospitals i triatge avançat.\nOpció correcta: START a la primera intervenció extrahospitalària i CareFlight a les emergències prehospitalàries. ✔ Els distractors barregen aquestes aplicacions.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["met", [[0, 2], [2, 2]]]]
   },
   {
    "id": "t29-d011",
@@ -2167,7 +2176,8 @@
    "a": 0,
    "e": "Segons el manual (2.5.1), els mètodes de triatge s'agrupen en tres categories:\n• Funcionals: START, CareFlight.\n• Basats en lesions: TSI, RTS.\n• Mixtos: SALT.\nQuè falla als distractors: els «hospitalaris» no són una categoria, sinó la fase on s'usen sovint els basats en lesions; bàsic/avançat és la distinció START/META; i els pediàtrics s'esmenten com a àmbit específic, no com a quarta categoria.",
    "p": "13-14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["met", [0, 1, 2, 3]]]
   },
   {
    "id": "t29-d018",
@@ -2537,7 +2547,8 @@
    "a": 3,
    "e": "Mètodes de triatge:\n• Funcionals: START i CareFlight. Basats en lesions: TSI i RTS.\n• Mixtos: SALT. ✔",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["met", [[1, 1]]]]
   },
   {
    "id": "t29-g140",
@@ -2766,7 +2777,8 @@
    "e": "Filiació de víctimes:\n• Il·lesos no atesos pel SEM: grup d'ordre. Classificats com a verds, grocs i vermells: el SEM. ✔\n• Dels classificats com a negres, el grup d'ordre en fa el recompte.",
    "p": "19",
    "niv": "N",
-   "img": "img/q/t29-05.jpg"
+   "img": "img/q/t29-05.jpg",
+   "t": [["fil", [0, 1]]]
   },
   {
    "id": "t29-g154",
@@ -2785,5 +2797,9 @@
    "niv": "N",
    "img": "img/q/t29-04.jpg"
   }
- ]
+ ],
+ "taules": {
+  "met": {"c": "Mètodes de triatge", "g": 1, "h": ["Mètode", "Tipus", "Aplicació típica", "Avantatges", "Inconvenients"], "f": [["START", "Funcional", "Primera intervenció extrahospitalària", "Molt ràpid i senzill", "Pot sobrevalorar o infravalorar casos"], ["SALT", "Mixt", "Incidents complexos amb personal format", "Més complet i estructurat", "Més lent i tècnic"], ["CareFlight", "Funcional", "Emergències prehospitalàries", "Molt ràpid (valoració per mobilitat)", "No valora l'estat mental"], ["TSI / RTS", "Per lesions", "Hospitals, triatge avançat", "Alta precisió mèdica", "Requereix dades clíniques i temps"]]},
+  "fil": {"c": "Filiació de víctimes", "h": ["Persones", "Qui fa la filiació"], "f": [["Il·lesos no atesos pel SEM", "Grup d'ordre"], ["Verds, grocs i vermells", "SEM"], ["Negres", "El grup d'ordre fa el recompte de morts"]]}
+ }
 }

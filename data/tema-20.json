@@ -532,7 +532,8 @@
    "a": 2,
    "e": "Segons la taula de vestits de protecció química (apartat 2.4.4):\n• Tipus 1: hermètic a gasos o vapors; reutilitzable. ✔\n• Tipus 2: aspecte com el tipus 1, però amb punts penetrables i costures no estanques; reutilitzable.\n• Tipus 3: hermètic a líquids aplicats a pressió; no reutilitzable.\n• Tipus 4: hermètic a líquids en forma d'esprai.\n• Tipus 5: hermètic a sòlids pulverulents; no reutilitzable.\n• Tipus 6: hermètic a líquids en forma d'esquitxades.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ves", 0]]
   },
   {
    "id": "t20-g033",
@@ -564,7 +565,8 @@
    "a": 1,
    "e": "Segons la taula de vestits de protecció química (apartat 2.4.4):\n• Tipus 1: hermètic a gasos o vapors; reutilitzable.\n• Tipus 2: aspecte com el tipus 1, però amb punts penetrables i costures no estanques; reutilitzable.\n• Tipus 3: hermètic a líquids aplicats a pressió; no reutilitzable.\n• Tipus 4: hermètic a líquids en forma d'esprai.\n• Tipus 5: hermètic a sòlids pulverulents; no reutilitzable. ✔\n• Tipus 6: hermètic a líquids en forma d'esquitxades.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ves", 4]]
   },
   {
    "id": "t20-g035",
@@ -1412,7 +1414,8 @@
    "a": 0,
    "e": "Segons la taula de vestits de protecció química (apartat 2.4.4):\n• Tipus 1: hermètic a gasos o vapors; reutilitzable.\n• Tipus 2: aspecte com el tipus 1, però amb punts penetrables i costures no estanques; reutilitzable. ✔\n• Tipus 3: hermètic a líquids aplicats a pressió; no reutilitzable.\n• Tipus 4: hermètic a líquids en forma d'esprai.\n• Tipus 5: hermètic a sòlids pulverulents; no reutilitzable.\n• Tipus 6: hermètic a líquids en forma d'esquitxades.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ves", 1]]
   },
   {
    "id": "t20-g088",
@@ -1428,7 +1431,8 @@
    "a": 1,
    "e": "Segons la taula de vestits de protecció química (apartat 2.4.4):\n• Tipus 1: hermètic a gasos o vapors; reutilitzable.\n• Tipus 2: aspecte com el tipus 1, però amb punts penetrables i costures no estanques; reutilitzable.\n• Tipus 3: hermètic a líquids aplicats a pressió; no reutilitzable.\n• Tipus 4: hermètic a líquids en forma d'esprai. ✔\n• Tipus 5: hermètic a sòlids pulverulents; no reutilitzable.\n• Tipus 6: hermètic a líquids en forma d'esquitxades.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ves", 3]]
   },
   {
    "id": "t20-g089",
@@ -2600,7 +2604,8 @@
    "a": 2,
    "e": "Els tipus van de més a menys exigència, i el superior inclou els inferiors:\n• Tipus 3: raig de líquid a pressió. Tipus 4: esprai. Tipus 6: petites esquitxades.\n• El tipus 4 aguanta l'esprai i, per tant, també les esquitxades, però no arriba al tipus 3. ✔\n• Els gasos i vapors demanen els tipus 1 o 2.",
    "p": "13",
-   "niv": "M"
+   "niv": "M",
+   "t": [["ves", 3]]
   },
   {
    "id": "t20-g146",
@@ -2668,7 +2673,8 @@
    "e": "Pictogrames dels vestits de protecció química:\n• 1, sòlids pulverulents: tipus 5. 3, esquitxades: tipus 6.\n• 2, raig a pressió: tipus 3. ✔\n• 4, líquids en forma d'esprai: tipus 4.",
    "p": "13",
    "niv": "D",
-   "img": "img/q/t20-07.jpg"
+   "img": "img/q/t20-07.jpg",
+   "t": [["ves", 2]]
   },
   {
    "id": "t20-g150",
@@ -2874,5 +2880,8 @@
    "niv": "D",
    "img": "img/q/t20-09.jpg"
   }
- ]
+ ],
+ "taules": {
+  "ves": {"c": "Vestits de protecció química", "h": ["Tipus", "Hermètic a", "Reutilitzable"], "f": [["1", "Gasos o vapors", "Sí"], ["2", "Com el tipus 1, però amb punts penetrables i costures no estanques", "Sí"], ["3", "Líquids aplicats a pressió", "No"], ["4", "Líquids en forma d'esprai", "No"], ["5", "Sòlids pulverulents", "No"], ["6", "Líquids en forma d'esquitxades", "No"]]}
+ }
 }

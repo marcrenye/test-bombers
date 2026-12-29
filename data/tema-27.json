@@ -20,7 +20,8 @@
    "a": 1,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 323: líquid inflamable (3) que reacciona amb l'aigua i desprèn gasos inflamables. ✔\n• 333 (sense X): segons la taula és una matèria líquida pirofòrica; la X davant indicaria a més reacció violenta amb l'aigua.\n• 223: comença per 2, per tant el perill principal és un gas, no un líquid.\n• 423: comença per 4, per tant és un sòlid inflamable.",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 1]]
   },
   {
    "id": "t27-o002",
@@ -39,7 +40,8 @@
    "a": 1,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Groc (reactivitat): el 2 indica que és possible un canvi químic violent a temperatures i pressions elevades. ✔\n• Blau (salut): aquí aniria el «perill per a la salut».\n• Blanc (riscos específics): aquí s'indica, per exemple, que no s'ha d'usar aigua.\n«Provoca o afavoreix la combustió» descriu un comburent, no el valor 2 del groc.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["nfp", [[2, 3]]]]
   },
   {
    "id": "t27-o003",
@@ -193,7 +195,8 @@
    "a": 0,
    "e": "L'exemple del manual: placa «33/1203» = gasolina, substància altament inflamable.",
    "p": "11-12",
-   "niv": "F"
+   "niv": "F",
+   "t": [["xif", 2]]
   },
   {
    "id": "t27-o011",
@@ -212,7 +215,8 @@
    "a": 3,
    "e": "Al rombe NFPA 704 cada color és un tipus de perill:\n• Groc (reactivitat): l'1 indica inestable en cas d'escalfament. ✔\n• Blau (salut): l'1 seria «poc perillós per a la salut».\n• Vermell (inflamabilitat): l'1 seria inflamable per sobre de 93 ºC.\n• Blanc (risc específic): és on aniria el risc corrosiu.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["nfp", [[3, 3]]]]
   },
   {
    "id": "t27-o012",
@@ -231,7 +235,8 @@
    "a": 0,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 423: 4 = sòlid inflamable (perill principal) que amb l'aigua desprèn gasos (2) inflamables (3). ✔\n• A la taula del manual apareix com a X423; la X indica que la reacció amb l'aigua és violenta.\nEl codi no indica sublimació ni estats trifàsics: el primer número diu que és un sòlid.",
    "p": "11-12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["xif", [3, 1, 2]]]
   },
   {
    "id": "t27-o013",
@@ -288,7 +293,8 @@
    "a": 2,
    "e": "El panell taronja ADR té dues parts i unes regles de lectura:\n• X davant del codi: reacció violenta amb l'aigua (incompatible amb l'aigua). ✔\n• Primer número: perill principal.\n• Número repetit: increment del perill.\nLa corrosivitat és el número 8 i la toxicitat el 6, no la X.",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["xif", 9]]
   },
   {
    "id": "t27-o016",
@@ -703,7 +709,8 @@
    "a": 2,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 333: matèria líquida pirofòrica. ✔\n• 323: líquid inflamable que reacciona amb l'aigua.\n• 22: gas refrigerat.\n«Líquid molt inflamable» seria el 33 (inflamabilitat repetida), no el 333.",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 2]]
   },
   {
    "id": "t27-g021",
@@ -719,7 +726,8 @@
    "a": 3,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 606: matèria infecciosa. ✔\n• 90: matèria perillosa diversa.\n• 539: peròxid orgànic inflamable.\nEl 66 indicaria toxicitat incrementada (6 repetit), no infecció.",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["adr", 6]]
   },
   {
    "id": "t27-g022",
@@ -735,7 +743,8 @@
    "a": 2,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 99: matèria perillosa diversa transportada en calent. ✔\n• 90: matèria perillosa diversa (sense cap altre risc afegit).\n• 606: matèria infecciosa.\nLes matèries radioactives són la classe 7 de l'ADR.",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 8]]
   },
   {
    "id": "t27-g023",
@@ -751,7 +760,8 @@
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 44: sòlid inflamable que, a temperatura elevada, es troba en estat fos. ✔\n• X423: sòlid inflamable que reacciona violentament amb l'aigua.\n• 539: peròxid orgànic inflamable.\n• 22: gas refrigerat.",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 4]]
   },
   {
    "id": "t27-g024",
@@ -767,7 +777,8 @@
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 22: gas refrigerat. ✔\n• 99: matèria perillosa diversa transportada en calent.\n• 33: líquid molt inflamable (3 repetit); a l'exemple, 33/1203 és la gasolina.\n• 20: gas sense perill afegit; no és a la taula.",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["adr", 0]]
   },
   {
    "id": "t27-g025",
@@ -863,7 +874,8 @@
    "a": 0,
    "e": "Al rombe NFPA 704, el quadrant blau (salut) té aquests nivells:\n• 4: mortal. ✔\n• 3: molt perillós.\n• 2: perillós.\n• 1: poc perillós.\n• 0: sense risc.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["nfp", [[0, 1]]]]
   },
   {
    "id": "t27-g031",
@@ -879,7 +891,8 @@
    "a": 0,
    "e": "Al rombe NFPA 704, el quadrant vermell (inflamabilitat) té aquests nivells:\n• 4: inflamable per sota de 25 ºC. ✔\n• 3: per sota de 37 ºC.\n• 2: per sota de 93 ºC.\n• 1: per sobre de 93 ºC.\n• 0: no s'inflama.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["nfp", [[0, 2]]]]
   },
   {
    "id": "t27-g032",
@@ -1071,7 +1084,8 @@
    "a": 3,
    "e": "Segons les maniobres de contenció i mitigació (Tema 27, apartat 4.2):\n• Embridament: mordasses, collarets o pinces sobre una canonada o conducte trencat. ✔\n• Taponament: falques i coixins en l'esquerda d'un recipient amb líquid a pressió atmosfèrica.\n• Transvasament: transferir el producte a un altre contenidor segur.\n• Despressurització: obrir controladament una vàlvula de fase gas.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [["man", 2]]
   },
   {
    "id": "t27-g044",
@@ -1247,7 +1261,8 @@
    "a": 3,
    "e": "Es redueix la pressió obrint controladament una vàlvula de fase gas del dipòsit.",
    "p": "25",
-   "niv": "N"
+   "niv": "N",
+   "t": [["man", 12]]
   },
   {
    "id": "t27-g055",
@@ -1759,7 +1774,8 @@
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• 539: peròxid orgànic inflamable. ✔\n• 606: matèria infecciosa.\n• 99: matèria perillosa diversa transportada en calent.\nLes matèries radioactives són la classe 7, no un codi 5xx.",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["adr", 5]]
   },
   {
    "id": "t27-g087",
@@ -2047,7 +2063,8 @@
    "a": 3,
    "e": "Despressuritzar busca reduir la pressió a l'interior del recipient i reduir la probabilitat de fallada mecànica del continent, obrint controladament una vàlvula de fase gas.",
    "p": "25",
-   "niv": "N"
+   "niv": "N",
+   "t": [["man", 12]]
   },
   {
    "id": "t27-g105",
@@ -2607,7 +2624,8 @@
    "a": 3,
    "e": "Segons la taula resum de maniobres (Tema 27, pàg. 27):\n• Mitigació: abatiment de núvol, supressió de vapors, diluir, absorbir i ventilació ✔.\n• Contenció: embridament, taponament, transvasament, reducció de fuita, tancament/aïllament, despressuritzar i contenció i reconducció.\n• Protecció: confinament i evacuació.",
    "p": "27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["man", 11]]
   },
   {
    "id": "t27-g140",
@@ -2725,7 +2743,8 @@
    "a": 2,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 623: tòxic (6, perill principal) que amb l'aigua emet gasos (2) inflamables (3). ✔\n• 638: tòxic, inflamable i corrosiu.\n• 630: tòxic i inflamable.\n• 266: gas molt tòxic (6 repetit).",
    "p": "12-13",
-   "niv": "D"
+   "niv": "D",
+   "t": [["xif", [5, 1, 2]]]
   },
   {
    "id": "t27-o023",
@@ -2898,7 +2917,8 @@
    "a": 2,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 23: gas (2) inflamable (3). ✔\n• Líquid inflamable: el codi començaria per 3 (ex.: 30).\n• Gas comburent: portaria un 5 (comburent).\nEl codi no té cap xifra per a «gas explosiu».",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["xif", [1, 2]]]
   },
   {
    "id": "t27-o032",
@@ -2917,7 +2937,8 @@
    "a": 0,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 268: gas (2) tòxic (6) i corrosiu (8). ✔\n• Gas tòxic i comburent: portaria un 5, no un 8.\n• Gas molt tòxic: el 6 hauria d'estar repetit (266).\n• Líquid tòxic i corrosiu: començaria per 6, no per 2.",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["xif", [1, 5, 7]]]
   },
   {
    "id": "t27-o033",
@@ -2975,7 +2996,8 @@
    "a": 3,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 386: 3 líquid inflamable (perill principal), 8 corrosiu i 6 tòxic. ✔\n• Matèria líquida tòxica i inflamable: començaria per 6 (perill principal tòxic).\n• Sòlid inflamable: començaria per 4.\n• Gas tòxic corrosiu: començaria per 2 (ex.: 268).",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["xif", [2, 7, 5]]]
   },
   {
    "id": "t27-o036",
@@ -3033,7 +3055,8 @@
    "a": 0,
    "e": "En el codi de perill ADR, la primera xifra és el perill principal i cada xifra té un significat (2 gas, 3 líquid inflamable, 4 sòlid inflamable, 5 comburent, 6 tòxic, 8 corrosiu, 9 reacció violenta espontània):\n• 239: gas (2) inflamable (3) amb risc de reacció violenta espontània (9). ✔\n• 238: gas inflamable i corrosiu (8).\n• 233: gas molt inflamable (3 repetit).\n• 223: gas amb el perill de gas incrementat (2 repetit) i inflamable.",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["xif", [1, 2, 8]]]
   },
   {
    "id": "t27-o039",
@@ -3052,7 +3075,8 @@
    "a": 1,
    "e": "Lectura del panell 669/1541:\n• Part superior 669: 66 = toxicitat repetida (molt tòxic) i 9 = reacció violenta espontània. ✔\n• Part inferior 1541: número ONU, que identifica la substància (cianhidrina d'acetona).\nNo hi ha cap 8 (corrosiu) ni 5 (comburent), i amb el 6 repetit no és «poc tòxic».",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["xif", [5, 8]]]
   },
   {
    "id": "t27-o040",
@@ -3122,7 +3146,8 @@
    "a": 3,
    "e": "Metodologia inversa: s'actua en l'ordre contrari al de la propagació (Tema 27, apartat 3.2.1):\n• Protegir les dianes: confinament, evacuació, avís a la població, ús d'EPI i zones segures.\n• Contenir el flux: abatiment del núvol tòxic, barreres, ventilació.\nL'abatiment del núvol és una acció sobre el flux, no de protecció de dianes. ✔",
    "p": "17-18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["man", 5]]
   },
   {
    "id": "t27-d004",
@@ -3139,7 +3164,8 @@
    "a": 1,
    "e": "Segons la taula de combinacions de números de perill del manual (Tema 27, pàg. 12):\n• X423: sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables. ✔\n• 423 (sense X): no expressa la reacció violenta; queda incomplet.\n• 323: líquid inflamable que reacciona amb l'aigua.\n• 44: sòlid inflamable en estat fos a temperatura elevada.",
    "p": "11-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 3]]
   },
   {
    "id": "t27-d005",
@@ -3224,7 +3250,8 @@
    "a": 3,
    "e": "Segons la taula resum de maniobres (Tema 27, pàg. 27):\n• Contenció: despressuritzar ✔, embridament, taponament, transvasament, reducció de fuita, tancament i contenció i reconducció.\n• Mitigació: abatiment de núvol, supressió de vapors, diluir, absorbir i ventilació.",
    "p": "27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["man", 12]]
   },
   {
    "id": "t27-d010",
@@ -3792,7 +3819,8 @@
    "a": 2,
    "e": "Maniobres de protecció:\n• Evacuació: treure la població de la zona de perill. ✔\n• Confinament: mantenir-la dins dels edificis.\n• Embridament i transvasament són maniobres sobre la font.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [["man", 1]]
   },
   {
    "id": "t27-g162",
@@ -3920,7 +3948,8 @@
    "a": 3,
    "e": "Número de perill ADR:\n• El 3 és líquid inflamable; un 0 al final vol dir que no hi ha perill secundari.\n• Repetir la xifra augmenta el perill. ✔\n• La reacció violenta amb l'aigua s'indica amb una X al davant.",
    "p": "11-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["xif", [2, 0]]]
   },
   {
    "id": "t27-g170",
@@ -3936,7 +3965,8 @@
    "a": 0,
    "e": "Codi X423:\n• X: reacciona violentament amb l'aigua.\n• 423: sòlid inflamable que desprèn gasos inflamables en contacte amb l'aigua. ✔",
    "p": "11-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 3]]
   },
   {
    "id": "t27-g171",
@@ -3952,7 +3982,8 @@
    "a": 2,
    "e": "Panell taronja ADR:\n• A dalt, número de perill: 606 és matèria infecciosa.\n• A baix, número ONU de quatre xifres, que identifica la substància. ✔",
    "p": "11-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["adr", 6]]
   },
   {
    "id": "t27-g172",
@@ -4048,7 +4079,8 @@
    "a": 3,
    "e": "Maniobres de contenció:\n• Embridament: mordasses o collars en canonades o tubs.\n• Taponament: falques o coixins en un recipient a pressió atmosfèrica. ✔",
    "p": "21",
-   "niv": "D"
+   "niv": "D",
+   "t": [["man", [2, 3]]]
   },
   {
    "id": "t27-g178",
@@ -4112,7 +4144,8 @@
    "a": 3,
    "e": "Resum de maniobres:\n• Protecció: confinament i evacuació.\n• Contenció: embridament, taponament, transvasament i tancament.\n• Mitigació: abatiment de núvol, dilució, absorció i ventilació. ✔",
    "p": "27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["man", 5]]
   },
   {
    "id": "t27-g182",
@@ -4240,7 +4273,8 @@
    "a": 3,
    "e": "Cal aplicar les regles del panell taronja:\n• El primer número és el perill principal: 3, líquid inflamable.\n• Repetir-lo indica més intensitat: 33, molt inflamable. El 8 indica corrosió.\n• La X davant indica reacció perillosa amb l'aigua: X338. ✔\n• 833 tindria la corrosió com a perill principal.",
    "p": "11-12",
-   "niv": "M"
+   "niv": "M",
+   "t": [["xif", [9, 2, 7]]]
   },
   {
    "id": "t27-g190",
@@ -4321,7 +4355,8 @@
    "e": "Placa taronja ADR:\n• La X al davant del codi vol dir que reacciona violentament amb l'aigua. X423: sòlid inflamable que desprèn gasos inflamables. ✔\n• 33: un número repetit indica més perill, líquid molt inflamable.\n• El número de baix, l'ONU, només identifica la substància. 1203 és gasolina.",
    "p": "11-12",
    "niv": "D",
-   "img": "img/q/t27-06.jpg"
+   "img": "img/q/t27-06.jpg",
+   "t": [["xif", 9]]
   },
   {
    "id": "t27-g195",
@@ -4406,7 +4441,8 @@
    "e": "Cal mirar el quadre groc:\n• Reactivitat 3: pot explotar en cas de xoc o escalfament. ✔\n• Blau, 3: molt perillós per a la salut. Vermell, 4: molt inflamable.\n• El blanc buit vol dir que no té cap risc específic, com ser incompatible amb l'aigua.",
    "p": "13-14",
    "niv": "D",
-   "img": "img/q/t27-08.jpg"
+   "img": "img/q/t27-08.jpg",
+   "t": [["nfp", [[1, 3]]]]
   },
   {
    "id": "t27-g200",
@@ -4525,7 +4561,8 @@
    "e": "Panell taronja ADR:\n• A dalt, codi de perill: 3 és inflamabilitat de líquids i la repetició n'indica un increment. A baix, número ONU: identifica la matèria concreta. ✔\n• La classe de perill va a les etiquetes en forma de rombe.",
    "p": "11",
    "niv": "N",
-   "img": "img/q/t27-11.jpg"
+   "img": "img/q/t27-11.jpg",
+   "t": [["xif", 2]]
   },
   {
    "id": "t27-g207",
@@ -4544,5 +4581,11 @@
    "niv": "D",
    "img": "img/q/t27-12.jpg"
   }
- ]
+ ],
+ "taules": {
+  "adr": {"c": "Combinacions de números de perill", "g": 1, "h": ["Número", "Significat"], "f": [["22", "Gas refrigerat"], ["323", "Líquid inflamable que reacciona amb l'aigua i desprèn gasos inflamables"], ["333", "Matèria líquida pirofòrica"], ["X423", "Sòlid inflamable que reacciona violentament amb l'aigua i desprèn gasos inflamables"], ["44", "Sòlid inflamable que a una temperatura elevada es troba en estat fos"], ["539", "Peròxid orgànic inflamable"], ["606", "Matèria infecciosa"], ["90", "Matèria perillosa diversa"], ["99", "Matèria perillosa diversa transportada en calent"]]},
+  "xif": {"c": "Xifres del codi de perill", "g": 1, "h": ["Xifra", "Perill"], "f": [["0", "Risc simple"], ["2", "Emissió de gasos"], ["3", "Inflamabilitat de líquids"], ["4", "Inflamabilitat de sòlids"], ["5", "Afavoridor de la combustió"], ["6", "Toxicitat"], ["7", "Radioactivitat"], ["8", "Corrosivitat"], ["9", "Reacció violenta espontània"], ["X", "Reacció violenta amb l'aigua"]]},
+  "nfp": {"c": "Rombe NFPA 704", "g": 1, "h": ["Valor", "Salut (blau)", "Inflamabilitat (vermell)", "Reactivitat (groc)"], "f": [["4", "Mortal", "Per sota de 25 ºC", "Pot explotar súbitament"], ["3", "Molt perillós", "Per sota de 37 ºC", "Pot explotar en cas de xoc o escalfament"], ["2", "Perillós", "Per sota de 93 ºC", "Inestable en cas de canvi químic violent"], ["1", "Poc perillós", "Per sobre de 93 ºC", "Inestable en cas d'escalfament"], ["0", "Sense risc", "No s'inflama", "Estable"]]},
+  "man": {"c": "Resum de maniobres", "g": 1, "h": ["Maniobra", "Tipus", "Objectiu", "Com es fa"], "f": [["Confinament", "Protecció", "Reduir l'exposició de la població", "Persones a l'interior amb portes i finestres tancades"], ["Evacuació", "Protecció", "Allunyar la població del perill", "Trasllat controlat cap a zona segura"], ["Embridament", "Contenció", "Aturar el flux en canonades o tubs", "Mordasses o collars sobre la fuita"], ["Taponament", "Contenció", "Obturar una esquerda en un recipient", "Falques o materials absorbents ajustats"], ["Transvasament", "Contenció", "Eliminar el risc traslladant el producte", "Transferència a un contenidor segur"], ["Abatiment de núvol", "Mitigació", "Reduir la dispersió de gasos o vapors", "Cortina d'aigua amb polvoritzadors o monitor"], ["Supressió de vapors", "Mitigació", "Evitar l'emissió de vapors d'un vessament", "Lones o escuma segons la polaritat"], ["Reducció de fuita", "Contenció", "Limitar l'emissió de gas liquat", "Refredar o cobrir el recipient amb lona"], ["Tancament o aïllament", "Contenció", "Tallar el flux del producte", "Tancar vàlvules o claus de pas"], ["Diluir", "Mitigació", "Reduir la concentració d'un líquid perillós", "Aigua aplicada al producte (si és soluble)"], ["Absorbir", "Mitigació", "Facilitar la recollida d'un líquid vessat", "Sepiolita o sorra absorbent"], ["Ventilació", "Mitigació", "Eliminar vapors d'espais tancats", "Ventiladors o obertura estratègica"], ["Despressuritzar", "Contenció", "Reduir la pressió interna d'un dipòsit", "Obrir una vàlvula de forma controlada"], ["Contenció i reconducció", "Contenció", "Evitar la propagació d'un vessament", "Dics, tapes, embassaments de fortuna"]]}
+ }
 }

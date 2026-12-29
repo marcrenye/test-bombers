@@ -145,7 +145,8 @@
    "a": 2,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2. ✔\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències.\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)",
    "p": "130",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pos", 2]]
   },
   {
    "id": "t07-g010",
@@ -161,7 +162,8 @@
    "a": 1,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2. ✔\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències.\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)",
    "p": "130",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[2, 3]]]]
   },
   {
    "id": "t07-g011",
@@ -177,7 +179,8 @@
    "a": 0,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO. ✔\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2.\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències.\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)",
    "p": "130",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[0, 4]]]]
   },
   {
    "id": "t07-g012",
@@ -209,7 +212,8 @@
    "a": 3,
    "e": "L'àmbit de coordinació té tres centres (rang, torn rotatori dels caps, modalitat):\n• Sala Central de Bombers (SCB): centre superior de coordinació; cap de coordinació de la SCB (I); DI. Responsable de la guàrdia de Catalunya.\n• Sales de control territorial (SCT): centre de la guàrdia; caps de coordinació territorial (I-SI); DI. Responsables de la guàrdia de la seva SCT.\n• Parcs: unitat territorial bàsica; caps de torn (S-C-B1); DI. Màxims responsables de la guàrdia del parc i dels seus recursos.\nEl CECAT, el 112 i el Centre de Comandament de Bombers no són centres de l'àmbit de coordinació. ✔",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cen", [0, 1, 2]]]
   },
   {
    "id": "t07-g014",
@@ -225,7 +229,8 @@
    "a": 2,
    "e": "L'àmbit de coordinació té tres centres (rang, torn rotatori dels caps, modalitat):\n• Sala Central de Bombers (SCB): centre superior de coordinació; cap de coordinació de la SCB (I); DI. Responsable de la guàrdia de Catalunya.\n• Sales de control territorial (SCT): centre de la guàrdia; caps de coordinació territorial (I-SI); DI. Responsables de la guàrdia de la seva SCT.\n• Parcs: unitat territorial bàsica; caps de torn (S-C-B1); DI. Màxims responsables de la guàrdia del parc i dels seus recursos. ✔",
    "p": "131",
-   "niv": "F"
+   "niv": "F",
+   "t": [["cen", [[2, 1]]]]
   },
   {
    "id": "t07-g015",
@@ -241,7 +246,8 @@
    "a": 1,
    "e": "L'àmbit de coordinació té tres centres (rang, torn rotatori dels caps, modalitat):\n• Sala Central de Bombers (SCB): centre superior de coordinació; cap de coordinació de la SCB (I); DI. Responsable de la guàrdia de Catalunya. ✔\n• Sales de control territorial (SCT): centre de la guàrdia; caps de coordinació territorial (I-SI); DI. Responsables de la guàrdia de la seva SCT.\n• Parcs: unitat territorial bàsica; caps de torn (S-C-B1); DI. Màxims responsables de la guàrdia del parc i dels seus recursos.",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cen", [[0, 5]]]]
   },
   {
    "id": "t07-g016",
@@ -529,7 +535,8 @@
    "a": 0,
    "e": "El SISCOM té cinc nivells de comandament, de menys a més gravetat:\n• Nivell 1: cap de sortida.\n• Nivell 2: sotscap territorial.\n• Nivell 3: cap territorial.\n• Nivell 4: cap operatiu. ✔\n• Nivell 5: subdirector general operatiu (SGO).",
    "p": "135",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[0, 5]]]]
   },
   {
    "id": "t07-g034",
@@ -641,7 +648,8 @@
    "a": 2,
    "e": "L'article 37 del Decret 12/2023 reparteix la direcció així:\n• Divisions i regions: direcció estratègica (decidir què fer).\n• Àrees (centrals o regionals): direcció tàctica (decidir com fer-ho). ✔\n• Unitats (centrals o regionals): direcció operativa (fer-ho a la pràctica).\n• Grups i parcs: supervisió i execució directa de tasques.",
    "p": "138",
-   "niv": "D"
+   "niv": "D",
+   "t": [["org", 1]]
   },
   {
    "id": "t07-g041",
@@ -964,7 +972,8 @@
    "a": 1,
    "e": "L'àmbit operatiu té quatre posicions, de més a menys nivell:\n• Cap operatiu (nivell 4).\n• Cap territorial (nivell 3).\n• Sotscap territorial (nivell 2).\n• Cap de sortida (nivell 1).\nCap de torn i caps de coordinació són posicions de l'àmbit de coordinació; cap de parc o cap de regió no són posicions de guàrdia.",
    "p": "130",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [0, 1, 2, 3]]]
   },
   {
    "id": "t07-o002",
@@ -1059,7 +1068,8 @@
    "a": 2,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2.\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències.\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)\nNomés és correcta la del sotscap territorial (SI-O-S). ✔\nEl cap operatiu és només I, el cap territorial no inclou oficials i el cap de sortida no inclou bombers de l'escala bàsica.",
    "p": "130",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pos", 2]]
   },
   {
    "id": "t07-o007",
@@ -1212,7 +1222,8 @@
    "a": 0,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3. ✔\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2.\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències.\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)",
    "p": "130",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[1, 1]]]]
   },
   {
    "id": "t07-g066",
@@ -1228,7 +1239,8 @@
    "a": 0,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2.\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències. ✔\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)",
    "p": "130",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[3, 2]]]]
   },
   {
    "id": "t07-g067",
@@ -1244,7 +1256,8 @@
    "a": 3,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2.\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències. ✔\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)",
    "p": "130",
-   "niv": "F"
+   "niv": "F",
+   "t": [["pos", [[3, 4]]]]
   },
   {
    "id": "t07-g068",
@@ -1260,7 +1273,8 @@
    "a": 0,
    "e": "Quadre de l'àmbit operatiu (rang, torn rotatori, modalitat, nivell):\n• Cap operatiu: màxim comandament operatiu; I; DLMI-DI; nivell 4. Lloc de disponibilitat segons ordre interna del SGO.\n• Cap territorial: alt comandament operatiu; I-SI; DLMI-DI; nivell 3.\n• Sotscap territorial: comandament operatiu intermedi; SI-O-S; DI; nivell 2.\n• Cap de sortida: comandament operatiu bàsic; S-C-B1; DI; nivell 1. Lloc: parcs o altres dependències.\n(I = inspector, SI = sotsinspector, O = oficial, S = sergent, C = caporal, B1 = bomber de primera.)\nTenen DLMI-DI el cap operatiu i el cap territorial. ✔",
    "p": "130",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[0, 3], [1, 3]]]]
   },
   {
    "id": "t07-g069",
@@ -1308,7 +1322,8 @@
    "a": 0,
    "e": "L'àmbit de coordinació té tres centres (rang, torn rotatori dels caps, modalitat):\n• Sala Central de Bombers (SCB): centre superior de coordinació; cap de coordinació de la SCB (I); DI. Responsable de la guàrdia de Catalunya. ✔\n• Sales de control territorial (SCT): centre de la guàrdia; caps de coordinació territorial (I-SI); DI. Responsables de la guàrdia de la seva SCT.\n• Parcs: unitat territorial bàsica; caps de torn (S-C-B1); DI. Màxims responsables de la guàrdia del parc i dels seus recursos.",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cen", [[0, 1]]]]
   },
   {
    "id": "t07-g072",
@@ -1580,7 +1595,8 @@
    "a": 2,
    "e": "L'article 37 del Decret 12/2023 reparteix la direcció així:\n• Divisions i regions: direcció estratègica (decidir què fer). ✔\n• Àrees (centrals o regionals): direcció tàctica (decidir com fer-ho).\n• Unitats (centrals o regionals): direcció operativa (fer-ho a la pràctica).\n• Grups i parcs: supervisió i execució directa de tasques.",
    "p": "138",
-   "niv": "D"
+   "niv": "D",
+   "t": [["org", 0]]
   },
   {
    "id": "t07-g089",
@@ -1933,7 +1949,8 @@
    "a": 1,
    "e": "L'àmbit de coordinació té tres centres (rang, torn rotatori dels caps, modalitat):\n• Sala Central de Bombers (SCB): centre superior de coordinació; cap de coordinació de la SCB (I); DI. Responsable de la guàrdia de Catalunya.\n• Sales de control territorial (SCT): centre de la guàrdia; caps de coordinació territorial (I-SI); DI. Responsables de la guàrdia de la seva SCT. ✔\n• Parcs: unitat territorial bàsica; caps de torn (S-C-B1); DI. Màxims responsables de la guàrdia del parc i dels seus recursos.\nSI-O-S és el torn del sotscap territorial, i S-C-B1 el del cap de sortida i dels caps de torn.",
    "p": "131",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cen", [[1, 3]]]]
   },
   {
    "id": "t07-d002",
@@ -2223,7 +2240,8 @@
    "a": 2,
    "e": "El SISCOM té cinc nivells de comandament, de menys a més gravetat:\n• Nivell 1: cap de sortida.\n• Nivell 2: sotscap territorial.\n• Nivell 3: cap territorial.\n• Nivell 4: cap operatiu.\n• Nivell 5: subdirector general operatiu (SGO).\nFalla: una opció intercanvia el cap territorial i el sotscap territorial; i el cap de torn i el cap de coordinació de la SCB són posicions de l'àmbit de coordinació, no nivells del SISCOM.",
    "p": "135",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pos", [0, 1, 2, 3]]]
   },
   {
    "id": "t07-d019",
@@ -2313,7 +2331,8 @@
    "a": 3,
    "e": "Apartat 1.1.2, Àmbit de coordinació: tres centres (SCB, SCT i parcs) i tres posicions:\n• Cap de coordinació de la SCB: responsable de la guàrdia de Catalunya\n• Caps de coordinació territorial: responsables de la guàrdia de la seva SCT\n• Caps de torn: màxims responsables de la guàrdia del parc\nFalla: el cap de sortida, el cap territorial i el cap operatiu són posicions de l'àmbit operatiu, no de l'àmbit de coordinació.",
    "p": "131",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cen", [0, 1, 2]]]
   },
   {
    "id": "t07-g110",
@@ -2361,7 +2380,8 @@
    "a": 2,
    "e": "Responsables de l'àmbit de coordinació:\n• Cap de coordinació territorial: responsable de la guàrdia de la seva SCT. ✔\n• Cap de coordinació de la SCB: responsable de la guàrdia de Catalunya.\n• Cap de torn: màxim responsable de la guàrdia del parc.",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cen", [[1, 5]]]]
   },
   {
    "id": "t07-g113",
@@ -2377,7 +2397,8 @@
    "a": 1,
    "e": "Torns rotatoris de l'àmbit de coordinació:\n• Cap de torn: S-C-B1 (sergent, caporal i bomber de primera). ✔\n• Cap de coordinació territorial: I-SI (inspector i sotsinspector).",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cen", [[2, 3]]]]
   },
   {
    "id": "t07-g114",
@@ -2505,7 +2526,8 @@
    "a": 3,
    "e": "Nivells de comandament del SISCOM, de menys a més gravetat:\n• 1: cap de sortida.\n• 2: sotscap territorial. ✔\n• 3: cap territorial.\n• 4: cap operatiu.\n• 5: subdirector general operatiu.",
    "p": "135",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pos", [[2, 5]]]]
   },
   {
    "id": "t07-g122",
@@ -2537,7 +2559,8 @@
    "a": 0,
    "e": "Nivells de l'estructura organitzativa (Decret 12/2023):\n• Divisions i regions: direcció estratègica (què fer).\n• Àrees: direcció tàctica (com fer-ho).\n• Unitats: direcció operativa (fer-ho a la pràctica). ✔\n• Grups: supervisió i execució directa de tasques.",
    "p": "138",
-   "niv": "N"
+   "niv": "N",
+   "t": [["org", 2]]
   },
   {
    "id": "t07-g124",
@@ -2745,7 +2768,8 @@
    "a": 3,
    "e": "Àmbit operatiu, categories del torn:\n• Cap operatiu: inspector.\n• Cap territorial: inspector i sotsinspector.\n• Sotscap territorial: sotsinspector, oficial i sergent. ✔\n• Cap de sortida: sergent, caporal i bomber de primera.",
    "p": "130",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pos", [[2, 2]]]]
   },
   {
    "id": "t07-g137",
@@ -2761,7 +2785,8 @@
    "a": 1,
    "e": "Modalitats de guàrdia:\n• Sotscap territorial i cap de sortida: DI. ✔\n• Cap operatiu i cap territorial: DLMI-DI.\n• Subdirector general operatiu: DLMI permanent.",
    "p": "130",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pos", [[2, 3]]]]
   },
   {
    "id": "t07-g138",
@@ -2777,7 +2802,8 @@
    "a": 2,
    "e": "Rang i nivell de comandament:\n• Cap operatiu: màxim comandament, 4.\n• Cap territorial: alt comandament, 3. ✔\n• Sotscap territorial: intermedi, 2.\n• Cap de sortida: bàsic, 1.",
    "p": "130",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pos", 1]]
   },
   {
    "id": "t07-g139",
@@ -2793,7 +2819,8 @@
    "a": 0,
    "e": "Àmbit de coordinació:\n• Cap de coordinació de la SCB: inspector, DI. ✔\n• Caps de coordinació territorial: inspector i sotsinspector, DI.\n• Caps de torn: sergent, caporal i bomber de primera, DI.",
    "p": "131",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cen", 0]]
   },
   {
    "id": "t07-g140",
@@ -2809,7 +2836,8 @@
    "a": 1,
    "e": "Centres de guàrdia:\n• Sala Central de Bombers: centre superior de coordinació.\n• Sales de control territorial: centre de la guàrdia territorial.\n• Parcs: unitat territorial bàsica. ✔",
    "p": "131",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cen", [0, 1, 2]]]
   },
   {
    "id": "t07-g141",
@@ -2937,7 +2965,8 @@
    "a": 1,
    "e": "Estructura del cos de Bombers:\n• Divisió o regió: estratègica (què fer).\n• Àrea: tàctica (com fer-ho). ✔\n• Unitat: operativa (a la pràctica).",
    "p": "138",
-   "niv": "D"
+   "niv": "D",
+   "t": [["org", 1]]
   },
   {
    "id": "t07-g149",
@@ -3081,7 +3110,8 @@
    "a": 1,
    "e": "Cal creuar els torns de l'àmbit operatiu i del de coordinació:\n• Sotscap territorial: sotsinspector, oficial i sergent.\n• Cap de sortida: sergent, caporal i bomber de primera.\n• Cap de torn: sergent, caporal i, excepcionalment, bomber de primera.\n• El sergent és a tots tres torns. ✔ El cap territorial és inspector o sotsinspector.",
    "p": "131-132",
-   "niv": "M"
+   "niv": "M",
+   "t": [["pos", [[2, 2], [3, 2]]], ["cen", [[2, 3]]]]
   },
   {
    "id": "t07-g158",
@@ -3097,7 +3127,8 @@
    "a": 2,
    "e": "Torns rotatoris de cada posició:\n• Cap territorial: inspector i sotsinspector.\n• Sotscap territorial: sotsinspector, oficial i sergent. ✔\n• Cap de sortida i cap de torn: sergent, caporal i bomber de primera.",
    "p": "131-132",
-   "niv": "M"
+   "niv": "M",
+   "t": [["pos", [[2, 2]]]]
   },
   {
    "id": "t07-g159",
@@ -3264,5 +3295,10 @@
    "niv": "D",
    "img": "img/q/t07-01.jpg"
   }
- ]
+ ],
+ "taules": {
+  "pos": {"c": "Posicions de l'àmbit operatiu", "g": 1, "h": ["Posició", "Rang", "Torn rotatori", "Modalitat", "Lloc de disponibilitat", "Nivell"], "f": [["Cap operatiu", "Màxim comandament operatiu", "I", "DLMI-DI", "Segons ordre interna del SGO", "4"], ["Cap territorial", "Alt comandament operatiu", "I-SI", "DLMI-DI", "Segons ordre interna del SGO", "3"], ["Sotscap territorial", "Comandament operatiu intermedi", "SI-O-S", "DI", "Segons ordre interna del SGO", "2"], ["Cap de sortida", "Comandament operatiu bàsic", "S-C-B1", "DI", "Parcs o altres dependències", "1"]]},
+  "cen": {"c": "Centres de l'àmbit de coordinació", "g": 1, "h": ["Centre", "Rang", "Posició", "Torn rotatori", "Modalitat", "Responsable de"], "f": [["SCB", "Centre superior de coordinació", "Cap de coordinació de la SCB", "I", "DI", "La guàrdia de Catalunya"], ["SCT", "Centre territorial de la guàrdia", "Cap de coordinació territorial", "I-SI", "DI", "La guàrdia de la seva SCT"], ["Parcs", "Unitat territorial bàsica", "Cap de torn", "S-C-B1", "DI", "La guàrdia del parc, els recursos humans i els materials"]]},
+  "org": {"c": "Estructura del cos de Bombers", "h": ["Òrgan central", "Òrgan territorial", "Direcció"], "f": [["Divisió", "Regió", "Estratègica: què fer"], ["Àrea central", "Àrea regional", "Tàctica: com fer-ho"], ["Unitat central", "Unitat regional", "Operativa: fer-ho a la pràctica"], ["Grup", "Parc", "Supervisió i execució directa"]]}
+ }
 }

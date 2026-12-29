@@ -97,7 +97,8 @@
    "a": 2,
    "e": "Segons la classificació per sistema de propulsió o combustible (apartat 2.2.2, amb la correcció de la guia):\n• GLP: risc d'explosions tipus BLEVE. ✔\n• GNC: flames invisibles a simple vista (la correcció el treu del risc de BLEVE).\n• Hidrogen: flames invisibles a simple vista.\n• GNL: risc de fred criogènic i evaporació sobtada.",
    "p": "5",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 2]]
   },
   {
    "id": "t26-g007",
@@ -113,7 +114,8 @@
    "a": 1,
    "e": "Segons la classificació per sistema de propulsió o combustible (apartat 2.2.2, amb la correcció de la guia):\n• GNC i hidrogen: flames invisibles a simple vista. ✔\n• GLP: risc d'explosions tipus BLEVE.\n• GNL: risc de fred criogènic i evaporació sobtada.\n• Benzina i dièsel (convencionals): incendis ràpids i intensos, vessaments i fums tòxics.",
    "p": "5",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", [3, 5]]]
   },
   {
    "id": "t26-g008",
@@ -129,7 +131,8 @@
    "a": 3,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GNL: risc criogènic (fred extrem) i evaporació sobtada amb formació de núvol inflamable. ✔\n• Thermal runaway de les bateries: és dels vehicles elèctrics i híbrids.\n• Vapors inflamables a més de 62 ºC: és del dièsel.\n• Electrocució per circuits d'alt voltatge: és dels vehicles elèctrics i híbrids.",
    "p": "5 i 9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 4]]
   },
   {
    "id": "t26-g009",
@@ -273,7 +276,8 @@
    "a": 3,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Dièsel: combustió persistent, fum dens i tòxic i vapors inflamables a més de 62 ºC (perill a l'estiu). ✔\n• Gasolina: vapors molt inflamables, incendis ràpids i violents i trencament o fusió del dipòsit.\n• GLP: BLEVE, efecte torxa i gas pesant acumulable en zones baixes.\n• GNL: risc criogènic, núvol inflamable per evaporació i perill en espais poc ventilats.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 1]]
   },
   {
    "id": "t26-g018",
@@ -289,7 +293,8 @@
    "a": 0,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GLP: gas pesant, acumulable en zones baixes (a més de BLEVE i efecte torxa). ✔\n• GNC: alta pressió, ruptura violenta, flama invisible en torxa i atmosfera inflamable en espais confinats.\n• Hidrogen: inflamabilitat molt elevada, alta pressió i flama invisible.\n• GNL: risc criogènic i evaporació sobtada amb núvol inflamable.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 2]]
   },
   {
    "id": "t26-g019",
@@ -305,7 +310,8 @@
    "a": 0,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Hidrogen: inflamabilitat molt elevada (rang d'ignició ampli), alta pressió, flama invisible i risc alt en espais confinats. ✔\n• GNL: risc criogènic i evaporació sobtada.\n• Dièsel: combustió persistent i vapors inflamables a més de 62 ºC.\n• Elèctrics: alt voltatge, thermal runaway, flama persistent i reignició.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 5]]
   },
   {
    "id": "t26-g020",
@@ -321,7 +327,8 @@
    "a": 3,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Elèctrics i híbrids: bateries d'ions de liti amb risc de thermal runaway, alt voltatge, flama persistent i reignició. ✔\n• Dièsel: combustió persistent i vapors inflamables a més de 62 ºC.\n• GLP: BLEVE, efecte torxa i gas pesant (la doble boca de càrrega és un indicador per identificar-lo).\n• GNC: alta pressió i ruptura violenta (les vàlvules tèrmiques són els dispositius d'alleujament de pressió).",
    "p": "9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["pro", 6]]
   },
   {
    "id": "t26-g021",
@@ -369,7 +376,8 @@
    "a": 0,
    "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• Gasolina: boca de càrrega més estreta i etiqueta E5, E10, E85 o «unleaded». ✔\n• Dièsel: boca més ampla i etiqueta B7, B10, XTL o «diesel».\n• Gas (GLP, GNC, GNL): doble boca de càrrega i etiqueta LPG, CNG o LNG; adhesiu a la part posterior.\n• Elèctric: absència de tub d'escapament.",
    "p": "10",
-   "niv": "F"
+   "niv": "F",
+   "t": [["ind", 0]]
   },
   {
    "id": "t26-g024",
@@ -385,7 +393,8 @@
    "a": 1,
    "e": "Segons els indicadors externs per identificar el combustible (Tema 26, apartat 2.6):\n• B7, B10 o XTL: dièsel (boca de càrrega més ampla). ✔\n• E5, E10 o E85: gasolina.\n• LPG, CNG o LNG: vehicles de gas.\n• «EV», «Hybrid» o «Plug-in»: inscripcions d'híbrids i elèctrics.",
    "p": "10",
-   "niv": "F"
+   "niv": "F",
+   "t": [["ind", 1]]
   },
   {
    "id": "t26-g025",
@@ -1217,7 +1226,8 @@
    "a": 0,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Gasolina: trencament o fusió del dipòsit per calor amb vessament sobtat; vapors molt inflamables i incendis ràpids. ✔\n• Dièsel: combustió persistent i vapors inflamables a més de 62 ºC.\n• GNL: risc criogènic i evaporació sobtada.\n• Hidrogen: alta pressió, inflamabilitat molt elevada i flama invisible.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 0]]
   },
   {
    "id": "t26-g077",
@@ -1233,7 +1243,8 @@
    "a": 2,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• Dièsel: combustió persistent, fum dens i tòxic i vapors inflamables a més de 62 ºC. ✔\n• Gasolina: vapors molt inflamables i incendis ràpids i violents.\n• GLP: BLEVE, efecte torxa i gas pesant.\n• GNC: alta pressió, ruptura violenta i flama invisible en torxa.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 1]]
   },
   {
    "id": "t26-g078",
@@ -1249,7 +1260,8 @@
    "a": 1,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GNC: alta pressió dels dipòsits, ruptura violenta sobtada amb projecció de fragments, flama invisible en torxa. ✔\n• GLP: BLEVE si s'escalfa el dipòsit, efecte torxa i gas pesant.\n• GNL: risc criogènic i evaporació sobtada.\n• Dièsel: combustió persistent i fum dens.",
    "p": "9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 3]]
   },
   {
    "id": "t26-g079",
@@ -1265,7 +1277,8 @@
    "a": 3,
    "e": "Per als elèctrics i híbrids, la taula indica:\n• Possibilitat de reignició hores o dies després de l'extinció. ✔\n• Circuits d'alt voltatge amb risc d'electrocució.\n• Bateries d'ions de liti amb risc de thermal runaway.\n• Flama persistent i difícil d'extingir.\nPer això cal refredar i monitoritzar la temperatura almenys una hora, i traslladar el vehicle a una zona segura.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pro", 6]]
   },
   {
    "id": "t26-g080",
@@ -1796,7 +1809,8 @@
    "a": 1,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GLP: BLEVE, possibilitat d'efecte torxa i gas pesant acumulable en zones baixes. ✔\n• Alta pressió dels dipòsits: GNC (i hidrogen).\n• Atmosfera inflamable en espais confinats: GNC.\n• Evaporació sobtada amb núvol inflamable: GNL.",
    "p": "9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 2]]
   },
   {
    "id": "t26-d004",
@@ -1813,7 +1827,8 @@
    "a": 2,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2):\n• GNL: risc criogènic, evaporació sobtada amb núvol inflamable i perill en espais poc ventilats. ✔\n• GNC: «atmosfera inflamable en espais confinats».\n• Hidrogen: «risc especialment alt en espais confinats».\n• GLP: gas pesant, acumulable en zones baixes.\nParany: GNC i hidrogen tenen formulacions semblants, però el risc criogènic només el té el GNL.",
    "p": "9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 4]]
   },
   {
    "id": "t26-d005",
@@ -1966,7 +1981,8 @@
    "a": 2,
    "e": "Segons la taula de riscos per sistema de propulsió (Tema 26, apartat 2.4.2): Elèctrics i híbrids:\n• Circuits d'alt voltatge amb risc d'electrocució.\n• Bateries d'ions de liti amb risc de thermal runaway.\n• Flama persistent i difícil d'extingir.\n• Reignició hores o dies després.\nLa flama invisible i difícil detecció és de l'hidrogen (i la flama invisible en torxa, del GNC). ✔",
    "p": "9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 6]]
   },
   {
    "id": "t26-d014",
@@ -2379,7 +2395,8 @@
    "a": 1,
    "e": "Comportament dels gasos:\n• GLP (propà i butà): més pesant que l'aire, s'acumula a baix. ✔\n• GNC (metà) i hidrogen: més lleugers que l'aire, s'acumulen a dalt.",
    "p": "9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 2]]
   },
   {
    "id": "t26-g128",
@@ -2395,7 +2412,8 @@
    "a": 2,
    "e": "Riscos per propulsió, amb la correcció de la Guia:\n• BLEVE: només s'atribueix al GLP. ✔\n• GNC: alta pressió i ruptura violenta amb projecció de fragments.",
    "p": "5-9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pro", 2]]
   },
   {
    "id": "t26-g129",
@@ -2411,7 +2429,8 @@
    "a": 2,
    "e": "Etiquetes del dipòsit:\n• Dièsel: B7, B10 i XTL. ✔\n• Benzina: E5, E10 i E85. Gas: LPG, CNG i LNG.",
    "p": "10",
-   "niv": "D"
+   "niv": "D",
+   "t": [["ind", 1]]
   },
   {
    "id": "t26-g130",
@@ -2740,5 +2759,9 @@
    "niv": "D",
    "img": "img/q/t26-05.jpg"
   }
- ]
+ ],
+ "taules": {
+  "pro": {"c": "Riscos segons la propulsió", "g": 1, "h": ["Propulsió", "Riscos principals"], "f": [["Gasolina", "Vapors molt inflamables; incendis ràpids i violents; trencament o fusió del dipòsit amb vessament sobtat"], ["Dièsel", "Combustió persistent; fum dens i tòxic; vapors inflamables a més de 62 ºC"], ["GLP", "BLEVE si s'escalfa el dipòsit; efecte torxa; gas pesant, acumulable en zones baixes"], ["GNC", "Alta pressió; ruptura violenta amb projecció de fragments; flama invisible en forma de torxa; atmosfera inflamable en espais confinats"], ["GNL", "Risc criogènic; evaporació sobtada amb núvol inflamable; perill en espais poc ventilats"], ["Hidrogen", "Inflamabilitat molt elevada (rang d'ignició ampli); alta pressió; flama invisible; risc molt alt en espais confinats"], ["Elèctrics i híbrids", "Alt voltatge; bateries d'ions de liti (thermal runaway); flama persistent; reignició hores o dies després"]]},
+  "ind": {"c": "Indicadors del combustible", "h": ["Combustible", "Boca de càrrega", "Etiqueta a la tapa"], "f": [["Gasolina", "Més estreta", "E5, E10, E85, «unleaded»"], ["Dièsel", "Més ampla", "B7, B10, XTL, «diesel»"]]}
+ }
 }

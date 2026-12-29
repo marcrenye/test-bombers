@@ -673,7 +673,8 @@
    "a": 3,
    "e": "Escala de coma de Glasgow per adults (ocular fins a 4, verbal fins a 5, motora fins a 6; total de 3 a 15):\n• Resposta ocular: màxim 4 punts.\n• Resposta verbal: màxim 5 punts.\n• Resposta motora: màxim 6 punts. ✔",
    "p": "19-20",
-   "niv": "N"
+   "niv": "N",
+   "t": [["gla", [[0, 3]]]]
   },
   {
    "id": "t28-g043",
@@ -689,7 +690,8 @@
    "a": 1,
    "e": "Resposta motora de l'escala de Glasgow:\n• 6: obeeix ordres.\n• 5: localitza el dolor. ✔\n• 4: es retira davant l'estímul dolorós.\n• 3: flexió anormal (decorticació).\n• 2: extensió anormal (descerebració).\n• 1: cap resposta.",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [["gla", [[1, 3]]]]
   },
   {
    "id": "t28-g044",
@@ -705,7 +707,8 @@
    "a": 2,
    "e": "Interpretació de l'escala de Glasgow segons el manual:\n• TCE lleu: ≥ 13 punts.\n• TCE moderat: 9-12 punts → 10 punts. ✔\n• TCE greu: ≤ 8 punts (risc vital).",
    "p": "20",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tce", 1]]
   },
   {
    "id": "t28-g045",
@@ -2947,7 +2950,8 @@
    "a": 2,
    "e": "Escala de coma de Glasgow per adults (ocular fins a 4, verbal fins a 5, motora fins a 6; total de 3 a 15):\n• Pas 1: obre els ulls al dolor → 2.\n• Pas 2: sons incomprensibles → 2.\n• Pas 3: es retira davant l'estímul dolorós → 4.\n• Pas 4: total 8 punts → TCE greu (≤ 8); el moderat va de 9 a 12. ✔\nParany: el límit entre greu i moderat.",
    "p": "19-20",
-   "niv": "M"
+   "niv": "M",
+   "t": [["gla", [[4, 1], [4, 2], [2, 3]]], ["tce", 2]]
   },
   {
    "id": "t28-d003",
@@ -2964,7 +2968,8 @@
    "a": 2,
    "e": "Resposta motora de l'escala de Glasgow:\n• 4: es retira davant l'estímul dolorós.\n• 3: flexió anormal (decorticació). ✔\n• 2: extensió anormal (descerebració).\nEls distractors intercanvien els noms o desplacen la puntuació un nivell.",
    "p": "20",
-   "niv": "D"
+   "niv": "D",
+   "t": [["gla", [[3, 3]]]]
   },
   {
    "id": "t28-d004",
@@ -3914,7 +3919,8 @@
    "a": 2,
    "e": "Escala de Glasgow:\n• Ocular, a la veu: 3. Verbal, confusa: 4. Motora, localitza: 5.\n• 3 + 4 + 5 = 12, traumatisme moderat. ✔",
    "p": "19-20",
-   "niv": "D"
+   "niv": "D",
+   "t": [["gla", [[3, 1], [2, 2], [1, 3]]]]
   },
   {
    "id": "t28-g169",
@@ -3946,7 +3952,8 @@
    "a": 1,
    "e": "Escala de Glasgow:\n• Cada resposta val, com a mínim, 1 punt: 1 + 1 + 1 = 3. ✔\n• Màxim: 4 + 5 + 6 = 15.",
    "p": "19-20",
-   "niv": "D"
+   "niv": "D",
+   "t": [["gla", 5]]
   },
   {
    "id": "t28-g171",
@@ -4394,7 +4401,8 @@
    "a": 1,
    "e": "Cal aplicar les dues escales:\n• AVDN: no està alerta, però respon a la veu: V.\n• Glasgow: ulls a la veu, 3; paraules inadequades, 3; obeeix ordres, 6. Total, 12.\n• De 9 a 12 punts, TCE moderat; a partir de 13, lleu. ✔",
    "p": "16-17-20",
-   "niv": "M"
+   "niv": "M",
+   "t": [["gla", [[3, 1], [3, 2], [0, 3]]], ["tce", 1]]
   },
   {
    "id": "t28-g200",
@@ -4579,5 +4587,9 @@
    "niv": "N",
    "img": "img/q/t28-06.jpg"
   }
- ]
+ ],
+ "taules": {
+  "gla": {"c": "Escala de Glasgow (adults)", "g": 1, "h": ["Punts", "Ocular", "Verbal", "Motora"], "f": [["6", "–", "–", "Obeeix ordres"], ["5", "–", "Orientat, conversa coherent", "Localitza el dolor"], ["4", "Obre els ulls espontàniament", "Confús o desorientat", "Es retira davant l'estímul dolorós"], ["3", "En resposta a estímuls verbals", "Paraules inadequades", "Flexió anormal (decorticació)"], ["2", "Al dolor", "Sons incomprensibles", "Extensió anormal (descerebració)"], ["1", "No obre els ulls", "Cap resposta verbal", "Cap resposta motora"]]},
+  "tce": {"c": "Interpretació del Glasgow", "h": ["Punts", "TCE"], "f": [["13 o més", "Lleu"], ["9 a 12", "Moderat"], ["8 o menys", "Greu (risc vital)"]]}
+ }
 }

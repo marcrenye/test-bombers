@@ -659,7 +659,8 @@
    "a": 3,
    "e": "Tipus d’assetjament segons la direcció (Protocol):\n• Vertical ascendent: sobre una persona amb superioritat jeràrquica. ✔\n• Vertical descendent: l’exerceix el superior jeràrquic.\n• Horitzontal: entre persones de la mateixa categoria o grup de treball.\n• Transversal: no és cap tipus del Protocol.",
    "p": "12",
-   "niv": "F"
+   "niv": "F",
+   "t": [["dir", 1]]
   },
   {
    "id": "t04-g035",
@@ -1475,7 +1476,8 @@
    "a": 2,
    "e": "Conceptes d’assetjament del Protocol, a més del sexual:\n• Per raó de la identitat sexual: envers les persones transsexuals o en procés de reassignació. ✔\n• Per raó de l’orientació sexual: per l’orientació sexual de la persona.\n• Per raó del sexe: en l’accés, la promoció o la formació en el lloc de treball.\n• Discriminació de segon ordre: és un concepte de la Llei 19/2020, no un tipus d’assetjament del Protocol.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["con", 2]]
   },
   {
    "id": "t04-g086",
@@ -1491,7 +1493,8 @@
    "a": 0,
    "e": "Tipus d’assetjament segons la direcció (Protocol):\n• Horitzontal: entre persones de la mateixa categoria o grup de treball. ✔\n• Vertical descendent: l’exerceix el superior.\n• Vertical ascendent: sobre una persona amb superioritat jeràrquica.\n• Transversal: no és cap tipus del Protocol.",
    "p": "12",
-   "niv": "F"
+   "niv": "F",
+   "t": [["dir", 2]]
   },
   {
    "id": "t04-g087",
@@ -2377,7 +2380,8 @@
    "a": 1,
    "e": "Tipus d’assetjament segons la direcció de la interacció (Protocol):\n• Vertical descendent: l’exerceix una persona amb superioritat jeràrquica.\n• Vertical ascendent: l’exerceixen una o més persones sobre una amb superioritat jeràrquica.\n• Horitzontal: entre persones de la mateixa categoria o grup de treball.\nFalla: «transversal» i «mixt» no hi figuren, i una opció oblida el vertical ascendent.",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["dir", [0, 1, 2]]]
   },
   {
    "id": "t04-d022",
@@ -2467,7 +2471,8 @@
    "a": 2,
    "e": "A més de l’assetjament sexual, el Protocol defineix tres conceptes:\n• Per raó del sexe: en l’accés, la promoció o la formació en el lloc de treball.\n• Per raó de l’orientació sexual.\n• Per raó de la identitat sexual: envers les persones transsexuals o en procés de reassignació.\nFalla: l’edat i l’origen no són conceptes del Protocol (són motius de la Llei 19/2020), i una opció oblida l’orientació sexual.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["con", [0, 1, 2]]]
   },
   {
    "id": "t04-g120",
@@ -2675,7 +2680,8 @@
    "a": 1,
    "e": "Conceptes sobre l'assetjament del Protocol:\n• Per raó del sexe: en l'accés, la promoció o la formació en el lloc de treball. ✔\n• Per raó de l'orientació sexual: per l'orientació de la persona.\n• Per raó de la identitat sexual: envers persones transsexuals o en procés de reassignació.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["con", 0]]
   },
   {
    "id": "t04-g133",
@@ -2691,7 +2697,8 @@
    "a": 2,
    "e": "Tipus d'assetjament segons la direcció de les interaccions:\n• Vertical descendent: qui assetja és superior jeràrquic. ✔\n• Vertical ascendent: qui assetja té una categoria inferior.\n• Horitzontal: entre persones de la mateixa categoria.\n• «Transversal» no és cap dels tres tipus del Protocol.",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["dir", 0]]
   },
   {
    "id": "t04-g134",
@@ -3267,7 +3274,8 @@
    "a": 2,
    "e": "Tipus d'assetjament segons la direcció:\n• Vertical descendent: d'un superior a un subordinat.\n• Vertical ascendent: d'un o més subordinats a un superior. ✔\n• Horitzontal: entre persones de la mateixa categoria.",
    "p": "11",
-   "niv": "D"
+   "niv": "D",
+   "t": [["dir", 1]]
   },
   {
    "id": "t04-g170",
@@ -3459,7 +3467,8 @@
    "a": 1,
    "e": "Cal creuar la llei i el protocol:\n• Motiu: el maltracten per defensar una persona discriminada, segon ordre.\n• Direcció: són de la mateixa categoria, assetjament horitzontal. ✔\n• Vertical: quan hi ha diferència jeràrquica.",
    "p": "12-19",
-   "niv": "M"
+   "niv": "M",
+   "t": [["dir", 2]]
   },
   {
    "id": "t04-g183",
@@ -3475,7 +3484,8 @@
    "a": 3,
    "e": "Cal comprovar tres condicions del protocol:\n• Un sol fet n'hi ha prou si és prou greu.\n• Fora de l'horari també compta, si té relació amb la feina.\n• D'un superior a una subordinada: vertical descendent. ✔",
    "p": "11-12",
-   "niv": "M"
+   "niv": "M",
+   "t": [["dir", 0]]
   },
   {
    "id": "t04-g184",
@@ -3575,5 +3585,9 @@
    "niv": "D",
    "img": "img/q/t04-01.jpg"
   }
- ]
+ ],
+ "taules": {
+  "dir": {"c": "Assetjament segons la direcció", "h": ["Tipus", "Qui assetja a qui"], "f": [["Vertical descendent", "Un superior, a una o més persones treballadores"], ["Vertical ascendent", "Una persona o un grup, a un superior"], ["Horitzontal", "Una persona o un grup, a algú de la mateixa categoria o grup"]]},
+  "con": {"c": "Conceptes d'assetjament", "h": ["Per raó de", "En què consisteix"], "f": [["Sexe", "En l'accés, la promoció o la formació en el lloc de treball"], ["Orientació sexual", "Per l'orientació sexual d'una persona"], ["Identitat sexual", "Envers persones transsexuals o en procés de reassignació de gènere o de sexe"]]}
+ }
 }

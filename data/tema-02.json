@@ -1096,7 +1096,8 @@
    "a": 3,
    "e": "Increment màxim sobre la retribució principal per activitats compatibles (Llei 21/1987), segons el grup:\n• Grup A: 30%.\n• Grup B: 35%.\n• Grup C: 40%. ✔\n• Grup D: 45%.\n• Grup E: 50%.",
    "p": "23",
-   "niv": "D"
+   "niv": "D",
+   "t": [["inc", 2]]
   },
   {
    "id": "t02-g054",
@@ -1160,7 +1161,8 @@
    "a": 0,
    "e": "La separació del servei només es pot imposar per faltes molt greus i sempre requereix l’informe previ de la Comissió Tècnica de la Funció Pública.",
    "p": "23 i 26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[0, 1]]]]
   },
   {
    "id": "t02-g058",
@@ -1240,7 +1242,8 @@
    "a": 3,
    "e": "Durada de la suspensió de funcions segons la falta:\n• Molt greus: més d’1 any i menys de 6.\n• Greus: més de 15 dies i fins a 1 any. ✔\n• Lleus: fins a 15 dies.\n• Entre 1 i 3 anys: no correspon a cap tipus.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[1, 2]]]]
   },
   {
    "id": "t02-g063",
@@ -1256,7 +1259,8 @@
    "a": 1,
    "e": "Cada sanció disciplinària s’aplica a uns tipus de falta:\n• Trasllat dins la mateixa localitat: només faltes greus. ✔\n• Trasllat amb canvi de residència: només faltes molt greus.\n• Separació del servei: només faltes molt greus (amb informe previ de la Comissió Tècnica).\n• Amonestació: només faltes lleus.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[4, 2]]]]
   },
   {
    "id": "t02-g064",
@@ -1272,7 +1276,8 @@
    "a": 1,
    "e": "Per una falta molt greu són 3 anys; per una de greu, 2 anys. Els mateixos terminis s’apliquen a la rescissió del nomenament d’interí.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[3, 1]]]]
   },
   {
    "id": "t02-g065",
@@ -1288,7 +1293,8 @@
    "a": 2,
    "e": "El trasllat amb canvi de residència (només per faltes molt greus) comporta no poder tornar a concursar durant un període màxim de dos anys.",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["san", [[2, 1]]]]
   },
   {
    "id": "t02-g066",
@@ -1320,7 +1326,8 @@
    "a": 0,
    "e": "Prescripció segons el TREBEP:\n• Faltes molt greus: 3 anys; les seves sancions, també 3 anys.\n• Faltes greus: 2 anys; les seves sancions, també 2 anys.\n• Faltes lleus: 6 mesos; les seves sancions, 1 any. ✔\nParany: a les lleus, la falta i la sanció no prescriuen al mateix temps.",
    "p": "27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pre", 2]]
   },
   {
    "id": "t02-g068",
@@ -2472,7 +2479,8 @@
    "a": 1,
    "e": "La pèrdua de graus personals és de dos a tres graus per faltes molt greus i d'un o dos graus per faltes greus.",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["san", [[6, 1]]]]
   },
   {
    "id": "t02-g140",
@@ -2760,7 +2768,8 @@
    "a": 0,
    "e": "La rescissió del nomenament d’interí es pot imposar per faltes greus i molt greus:\n• Falta greu: no pot tornar a ser interí a la Generalitat durant 2 anys. ✔\n• Falta molt greu: durant 3 anys.\n• Informe previ de la Comissió Tècnica: només el demana la separació del servei.\n• Només per faltes molt greus: fals; també per greus.",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["san", [[3, 2]]]]
   },
   {
    "id": "t02-d017",
@@ -2777,7 +2786,8 @@
    "a": 1,
    "e": "Prescripció segons el TREBEP:\n• Faltes molt greus i les seves sancions: 3 anys. ✔\n• Faltes greus i les seves sancions: 2 anys.\n• Faltes lleus: 6 mesos; les seves sancions, 1 any.",
    "p": "27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pre", 0]]
   },
   {
    "id": "t02-d018",
@@ -3254,7 +3264,8 @@
    "a": 2,
    "e": "Durada de la suspensió de funcions segons la falta:\n• Molt greu: més d'1 any i menys de 6. ✔\n• Greu: més de 15 dies i fins a 1 any.\n• Lleu: fins a 15 dies.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[1, 1]]]]
   },
   {
    "id": "t02-g163",
@@ -3286,7 +3297,8 @@
    "a": 1,
    "e": "Sancions segons la gravetat de la falta:\n• Amonestació: només lleus. ✔\n• Suspensió: molt greus, greus i lleus, amb durades diferents.\n• Trasllat dins la mateixa localitat: només greus.\n• Pèrdua de graus: molt greus i greus.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[5, 3]]]]
   },
   {
    "id": "t02-g165",
@@ -3302,7 +3314,8 @@
    "a": 0,
    "e": "Sancions segons la gravetat de la falta:\n• Només molt greus: separació del servei i trasllat amb canvi de residència. ✔\n• Molt greus i greus: destitució del comandament, rescissió d'interí i pèrdua de graus.\n• Només greus: trasllat dins la mateixa localitat.\n• Només lleus: amonestació.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[0, 1], [2, 1]]]]
   },
   {
    "id": "t02-g166",
@@ -3318,7 +3331,8 @@
    "a": 3,
    "e": "Efectes de la destitució del càrrec de comandament:\n• Falta greu: 2 anys sense poder obtenir un nou càrrec. ✔\n• Falta molt greu: 3 anys.\n• 1 any i 6 anys: són els límits de la suspensió de funcions per falta molt greu.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[3, 2]]]]
   },
   {
    "id": "t02-g167",
@@ -3334,7 +3348,8 @@
    "a": 2,
    "e": "Pèrdua de graus personals (demèrit):\n• Falta greu: d'un a dos graus. ✔\n• Falta molt greu: de dos a tres graus.\n• Falta lleu: no se'n poden perdre.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["san", [[6, 2]]]]
   },
   {
    "id": "t02-g168",
@@ -3382,7 +3397,8 @@
    "a": 0,
    "e": "Prescripció de les faltes i de les sancions (RDL 5/2015):\n• Molt greus: falta 3 anys, sanció 3 anys.\n• Greus: falta 2 anys, sanció 2 anys. ✔\n• Lleus: falta 6 mesos, sanció 1 any.",
    "p": "27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pre", [[1, 1]]]]
   },
   {
    "id": "t02-g171",
@@ -3558,7 +3574,8 @@
    "a": 2,
    "e": "Prescripció (falta / sanció):\n• Molt greus: 3 anys / 3 anys.\n• Greus: 2 anys / 2 anys.\n• Lleus: 6 mesos / 1 any. ✔",
    "p": "27",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pre", 2]]
   },
   {
    "id": "t02-g182",
@@ -3894,7 +3911,8 @@
    "a": 1,
    "e": "Límit d'increment (Llei 21/1987):\n• A 30 %, B 35 %, C 40 %, D 45 % i E 50 %. ✔\n• El percentatge puja a mesura que baixa el grup.",
    "p": "23",
-   "niv": "D"
+   "niv": "D",
+   "t": [["inc", [0, 1, 2]]]
   },
   {
    "id": "t02-g203",
@@ -3958,7 +3976,8 @@
    "a": 0,
    "e": "Suspensió de funcions:\n• Lleus: fins a 15 dies.\n• Greus: més de 15 dies i fins a 1 any.\n• Molt greus: més d'1 any i menys de 6. ✔",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["san", [[1, 1], [1, 2]]]]
   },
   {
    "id": "t02-g211",
@@ -3974,7 +3993,8 @@
    "a": 0,
    "e": "Cal tipificar la falta i després buscar la sanció:\n• Pas 1: a partir de 10 hores en un mes natural, la falta és greu.\n• Pas 2: la suspensió per falta greu va de més de 15 dies fins a 1 any. ✔\n• De més d'1 any a menys de 6 és per a les molt greus.",
    "p": "25-26-27",
-   "niv": "M"
+   "niv": "M",
+   "t": [["san", [[1, 2]]]]
   },
   {
    "id": "t02-g212",
@@ -3990,7 +4010,8 @@
    "a": 1,
    "e": "Falta i prescripció:\n• Pas 1: no complir els serveis mínims és una falta molt greu.\n• Pas 2: les faltes molt greus prescriuen als 3 anys, comptats des que es cometen. ✔\n• 30 mesos són dos anys i mig: encara no ha prescrit.",
    "p": "24-27",
-   "niv": "M"
+   "niv": "M",
+   "t": [["pre", [[0, 1]]]]
   },
   {
    "id": "t02-g213",
@@ -4006,7 +4027,8 @@
    "a": 3,
    "e": "Falta i prescripció:\n• Pas 1: un dia sense justificar és falta lleu.\n• Pas 2: les faltes lleus prescriuen als 6 mesos, i ja n'han passat 8. ✔\n• 1 any és el termini de les sancions lleus, no de les faltes.",
    "p": "25-27",
-   "niv": "M"
+   "niv": "M",
+   "t": [["pre", [[2, 1]]]]
   },
   {
    "id": "t02-g214",
@@ -4038,7 +4060,8 @@
    "a": 1,
    "e": "Tres sancions per falta greu en un any són una falta molt greu:\n• Separació del servei: només per faltes molt greus. ✔\n• Trasllat dins la localitat i pèrdua d'un grau: són sancions de les greus.\n• Destitució del comandament: ja era possible amb una falta greu.",
    "p": "24-25-26",
-   "niv": "M"
+   "niv": "M",
+   "t": [["san", [[0, 1]]]]
   },
   {
    "id": "t02-g216",
@@ -4137,5 +4160,10 @@
    "niv": "N",
    "img": "img/q/t02-01.jpg"
   }
- ]
+ ],
+ "taules": {
+  "inc": {"c": "Màxim sobre la retribució principal", "h": ["Grup", "Màxim"], "f": [["A", "30 %"], ["B", "35 %"], ["C", "40 %"], ["D", "45 %"], ["E", "50 %"]]},
+  "pre": {"c": "Prescripció (TREBEP)", "h": ["Tipus", "Falta", "Sanció"], "f": [["Molt greu", "3 anys", "3 anys"], ["Greu", "2 anys", "2 anys"], ["Lleu", "6 mesos", "1 any"]]},
+  "san": {"c": "Sancions segons la falta", "g": 1, "h": ["Sanció", "Molt greu", "Greu", "Lleu"], "f": [["Separació del servei", "Amb informe previ de la Comissió Tècnica de la Funció Pública", "–", "–"], ["Suspensió de funcions", "Més d'1 any i menys de 6", "Més de 15 dies i fins a 1 any", "Fins a 15 dies"], ["Trasllat amb canvi de residència", "Sense poder concursar durant 2 anys", "–", "–"], ["Destitució de comandament o interí", "Sense nou càrrec durant 3 anys", "Sense nou càrrec durant 2 anys", "–"], ["Trasllat en la mateixa localitat", "–", "Sí", "–"], ["Amonestació", "–", "–", "Sí"], ["Pèrdua de graus", "2 o 3 graus", "1 o 2 graus", "–"]]}
+ }
 }

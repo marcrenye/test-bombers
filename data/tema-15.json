@@ -20,7 +20,8 @@
    "a": 1,
    "e": "A flexió una peça es corba i treballa alhora a compressió i a tracció, així que cal un material que resisteixi les dues:\n• Acer: s'hi comporta bé.\n• Fusta: s'hi comporta bé.\n• Formigó armat: s'hi comporta bé, perquè l'acer absorbeix la tracció.\n• Formigó sense armar: resisteix molt poc a tracció (< 25 kg/cm²) i treballa malament a flexió. ✔",
    "p": "8-9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", [[2, 1]]]]
   },
   {
    "id": "t15-o002",
@@ -39,7 +40,8 @@
    "a": 1,
    "e": "Els arcs i les voltes (de ceràmica) treballen a compressió, esforç que la ceràmica suporta molt bé.",
    "p": "8-9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esf", 1]]
   },
   {
    "id": "t15-o003",
@@ -267,7 +269,8 @@
    "a": 2,
    "e": "La compressió apareix a pilars, parets de càrrega, arcs, voltes i fonaments.",
    "p": "8-9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", 1]]
   },
   {
    "id": "t15-o015",
@@ -286,7 +289,8 @@
    "a": 3,
    "e": "Segons la taula de tensions de ruptura, el formigó resisteix fins a 1000 kg/cm² a compressió però menys de 25 kg/cm² a tracció.",
    "p": "9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["rup", 0]]
   },
   {
    "id": "t15-o016",
@@ -362,7 +366,8 @@
    "a": 2,
    "e": "Resistència orientativa a compressió segons la taula de tensions de ruptura:\n• Acer: de 2.800 a més de 7.000 kg/cm², la més alta. ✔\n• Formigó: fins a 1.000 kg/cm².\n• Fusta: de 400 a 700 kg/cm².\n• Fàbrica de maó: fins a 300 kg/cm².",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["rup", [[1, 2]]]]
   },
   {
    "id": "t15-o020",
@@ -419,7 +424,8 @@
    "a": 2,
    "e": "La flexió combina compressió i tracció, i el formigó sense armar té una resistència a tracció molt baixa (< 25 kg/cm²).",
    "p": "8-9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["rup", [[0, 1]]]]
   },
   {
    "id": "t15-o023",
@@ -610,7 +616,8 @@
    "a": 1,
    "e": "La tracció estira l'element; els tirants i cables hi treballen. Acer i fusta la resisteixen molt bé.",
    "p": "8-9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", [[0, 2]]]]
   },
   {
    "id": "t15-g007",
@@ -626,7 +633,8 @@
    "a": 3,
    "e": "Materials fràgils però resistents com la pedra, la ceràmica, el formigó o la terra suporten molt bé la compressió.",
    "p": "8",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", [[1, 1]]]]
   },
   {
    "id": "t15-g008",
@@ -658,7 +666,8 @@
    "a": 0,
    "e": "La major part de bigues, jàsseres i mènsules treballen bàsicament a flexió.",
    "p": "8",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", [[2, 2]]]]
   },
   {
    "id": "t15-g010",
@@ -674,7 +683,8 @@
    "a": 3,
    "e": "La torsió apareix en mastelers, banderes, cèrcols perimetrals i elements asimètrics; pot fer fallar sobtadament si es perd rigidesa.",
    "p": "8-9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[4, 2]]]]
   },
   {
    "id": "t15-g011",
@@ -722,7 +732,8 @@
    "a": 0,
    "e": "Resistència orientativa a tracció segons la taula de tensions de ruptura:\n• Fàbrica de maó: menys de 10 kg/cm². ✔\n• Formigó: menys de 25 kg/cm².\n• Fusta: de 700 a 900 kg/cm².\n• Acer: de 3.000 a 7.500 kg/cm².\nParany: fins a 300 kg/cm² és la resistència de la fàbrica de maó a compressió.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["rup", [[3, 1]]]]
   },
   {
    "id": "t15-g014",
@@ -738,7 +749,8 @@
    "a": 1,
    "e": "Resistència orientativa a tracció segons la taula de tensions de ruptura:\n• Fusta: de 700 a 900 kg/cm². ✔\n• Formigó: menys de 25 kg/cm².\n• Fàbrica de maó: menys de 10 kg/cm².\n• Acer: de 3.000 a 7.500 kg/cm².",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["rup", [[2, 1]]]]
   },
   {
    "id": "t15-g015",
@@ -770,7 +782,8 @@
    "a": 2,
    "e": "Quadre comparatiu dels conglomerants:\n• Guix: expansivitat, resistència baixa i flexibilitat baixa; revestiments interiors. ✔\n• Calç: neutra, resistència mitja i flexibilitat alta; revestiments exteriors.\n• Ciment: retracció, resistència alta i flexibilitat baixa; formigons estructurals i morters.\nEl formigó armat no és un conglomerant.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cog", 0]]
   },
   {
    "id": "t15-g017",
@@ -786,7 +799,8 @@
    "a": 3,
    "e": "Quadre comparatiu dels conglomerants:\n• Calç: neutra, resistència mitja i flexibilitat alta. ✔\n• Guix: expansivitat, resistència baixa i flexibilitat baixa.\n• Ciment: retracció, resistència alta i flexibilitat baixa.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cog", [[1, 3]]]]
   },
   {
    "id": "t15-g018",
@@ -802,7 +816,8 @@
    "a": 3,
    "e": "Ús més comú de cada conglomerant:\n• Guix: revestiments interiors.\n• Calç: revestiments exteriors.\n• Ciment: formigons estructurals i morters. ✔",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["cog", [[2, 4]]]]
   },
   {
    "id": "t15-g019",
@@ -1410,7 +1425,8 @@
    "a": 2,
    "e": "Cada esforç apareix en uns elements concrets:\n• Compressió: pilars, parets de càrrega, arcs, voltes i fonaments. ✔\n• Tracció: tirants, cables i barres de coberts.\n• Tallant: mènsules, perns i unions cargolades.\n• Torsió: mastelers, banderes i cèrcols perimetrals.",
    "p": "8",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", [[1, 2]]]]
   },
   {
    "id": "t15-g057",
@@ -1426,7 +1442,8 @@
    "a": 1,
    "e": "La torsió la resisteixen bé l'acer i, segons la secció, la fusta.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[4, 1]]]]
   },
   {
    "id": "t15-g058",
@@ -1442,7 +1459,8 @@
    "a": 2,
    "e": "Cada esforç apareix en uns elements concrets:\n• Tallant: mènsules, unions cargolades o perns i bigues prop del suport. ✔\n• Vinclament: pilars esvelts, parets altes i barres de jàssera en gelosia.\n• Tracció: tirants, cables i barres de coberts lleugers.\n• Compressió: arcs, voltes i fonaments.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[3, 2]]]]
   },
   {
    "id": "t15-g059",
@@ -1474,7 +1492,8 @@
    "a": 1,
    "e": "Resistència orientativa a compressió segons la taula:\n• Formigó: fins a 1.000 kg/cm². ✔\n• Fusta: de 400 a 700 kg/cm².\n• Fàbrica de maó: fins a 300 kg/cm².\n• Menys de 25 kg/cm² és la resistència del formigó a tracció.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["rup", [[0, 2]]]]
   },
   {
    "id": "t15-g061",
@@ -1490,7 +1509,8 @@
    "a": 1,
    "e": "Resistència de la fusta segons la taula de tensions de ruptura:\n• A compressió: de 400 a 700 kg/cm². ✔\n• A tracció: de 700 a 900 kg/cm².\nParany: la fusta resisteix més a tracció que a compressió. Fins a 1.000 és el formigó i 2.800-7.000, l'acer.",
    "p": "9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["rup", [[2, 2]]]]
   },
   {
    "id": "t15-g062",
@@ -1506,7 +1526,8 @@
    "a": 1,
    "e": "El quadre indica que l'acer i la fusta també treballen a compressió, però cal vigilar el vinclament.",
    "p": "9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esf", [[1, 1]]]]
   },
   {
    "id": "t15-g063",
@@ -1538,7 +1559,8 @@
    "a": 1,
    "e": "Quadre comparatiu dels conglomerants:\n• Ciment: retracció, resistència alta i flexibilitat baixa. ✔\n• Guix: expansivitat, resistència baixa i flexibilitat baixa.\n• Calç: neutra, resistència mitja i flexibilitat alta.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cog", 2]]
   },
   {
    "id": "t15-g065",
@@ -1554,7 +1576,8 @@
    "a": 3,
    "e": "Ús més comú de cada conglomerant:\n• Guix: revestiments interiors. ✔\n• Calç: revestiments exteriors.\n• Ciment: formigons estructurals i morters.",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["cog", [[0, 4]]]]
   },
   {
    "id": "t15-g066",
@@ -2168,7 +2191,8 @@
    "a": 3,
    "e": "Segons el quadre esforç-material, la fusta treballa bé tant a tracció com a compressió (tensions de ruptura orientatives de 700-900 i 400-700 kg/cm²). No és bona conductora: el manual de teoria del foc la cita com a bon aïllant.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["rup", 2]]
   },
   {
    "id": "t15-o030",
@@ -2225,7 +2249,8 @@
    "a": 1,
    "e": "Al quadre comparatiu dels conglomerants:\n• Guix: expansivitat, resistència baixa i flexibilitat baixa; per això s'usa en revestiments interiors.\n• Per tant, «resistent» és la propietat que no li correspon. ✔\n• Calç: resistència mitja; ciment: resistència alta.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cog", [[0, 2]]]]
   },
   {
    "id": "t15-o033",
@@ -2447,7 +2472,8 @@
    "a": 3,
    "e": "Materials que millor resisteixen cada esforç segons el manual:\n• Compressió: pedra, ceràmica, formigó i terra. Correcta.\n• Flexió: acer, fusta i formigó armat. Correcta.\n• Torsió: acer i, segons la secció, fusta. Correcta.\n• Tracció: l'acer i la fusta; la pedra i la ceràmica són fràgils i no la resisteixen. INCORRECTA. ✔",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[0, 1]]]]
   },
   {
    "id": "t15-d004",
@@ -2464,7 +2490,8 @@
    "a": 0,
    "e": "Cada esforç afecta uns elements concrets:\n• Vinclament: pilars, parets altes, barres de jàssera i elements en gelosia. ✔\n• Torsió: pals, banderes, cèrcols perimetrals i elements asimètrics.\n• Tallant: mènsules, unions i bigues prop del suport.\n• Tracció: tirants i cables.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[5, 2]]]]
   },
   {
    "id": "t15-d005",
@@ -2839,7 +2866,8 @@
    "a": 3,
    "e": "Esforços habituals dels elements estructurals:\n• Pilars, murs i fonaments: compressió. ✔\n• Tirants i cables: tracció.\n• Bigues i jàsseres: flexió.\n• Zona dels recolzaments de les bigues: tallant.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[1, 2]]]]
   },
   {
    "id": "t15-g107",
@@ -2871,7 +2899,8 @@
    "a": 1,
    "e": "Esforços habituals dels elements estructurals:\n• Bigues, jàsseres i forjats: flexió. ✔\n• Cables i tirants: tracció.\n• Arcs, voltes i fonaments: compressió.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[2, 2]]]]
   },
   {
    "id": "t15-g109",
@@ -2887,7 +2916,8 @@
    "a": 0,
    "e": "Vinclament: deformació lateral d'una peça comprimida.\n• Augmenta amb l'esveltesa, és a dir, com més llarg i prim és l'element. ✔\n• Un cable treballa a tracció i no pot vinclar.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esf", [[5, 2]]]]
   },
   {
    "id": "t15-g110",
@@ -3239,7 +3269,8 @@
    "a": 0,
    "e": "Esforços i elements:\n• Tracció: tirants, cables i barres.\n• Compressió: pilars, parets, arcs, voltes i fonaments.\n• Flexió: bigues, jàsseres i mènsules. ✔",
    "p": "8",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esf", [[0, 2], [2, 2]]]]
   },
   {
    "id": "t15-g132",
@@ -3303,7 +3334,8 @@
    "a": 0,
    "e": "Resistència dels materials:\n• Compressió: pedra, ceràmica, formigó i terra. ✔\n• Flexió: acer, fusta i formigó armat.",
    "p": "8",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esf", [[1, 1]]]]
   },
   {
    "id": "t15-g136",
@@ -3576,7 +3608,8 @@
    "e": "Esforços del dibuix:\n• 5, tallant: una part vol lliscar respecte de l'altra. Cal vigilar-lo a prop dels suports. ✔\n• 3, flexió: és màxima cap al mig de la biga. 4, torsió: gir.",
    "p": "7-8",
    "niv": "D",
-   "img": "img/q/t15-12.jpg"
+   "img": "img/q/t15-12.jpg",
+   "t": [["esf", 3]]
   },
   {
    "id": "t15-g153",
@@ -3593,7 +3626,8 @@
    "e": "Vinclament:\n• Un element llarg i comprimit es corba de cop cap a un costat. ✔\n• Depèn de l'esveltesa: com més llarg i prim, més risc.",
    "p": "7-8",
    "niv": "N",
-   "img": "img/q/t15-12.jpg"
+   "img": "img/q/t15-12.jpg",
+   "t": [["esf", 5]]
   },
   {
    "id": "t15-g154",
@@ -3729,7 +3763,8 @@
    "e": "Cal creuar el tipus de sostre amb l'esforç:\n• 4, volta: les peces s'aixafen les unes contra les altres i porten la càrrega cap als costats. ✔\n• 1, 2 i 3 tenen bigues, de formigó, d'acer i de fusta: treballen a flexió.",
    "p": "8-23",
    "niv": "D",
-   "img": "img/q/t15-07.jpg"
+   "img": "img/q/t15-07.jpg",
+   "t": [["esf", 1]]
   },
   {
    "id": "t15-g162",
@@ -3935,5 +3970,10 @@
    "niv": "N",
    "img": "img/q/t15-13.jpg"
   }
- ]
+ ],
+ "taules": {
+  "esf": {"c": "Esforç, material i estructura", "g": 1, "h": ["Esforç", "Material que hi treballa bé", "Element representatiu"], "f": [["Tracció", "Acer i fusta", "Tirants"], ["Compressió", "Pedra, ceràmica, terra i formigó (en massa o armat); acer i fusta, vigilant el vinclament", "Pilars, parets de càrrega, fonaments, arcs, voltes i cúpules"], ["Flexió", "Acer, fusta i formigó armat", "Bigues, jàsseres i mènsules (balcons)"], ["Tallant", "Acer i fusta", "Mènsules, perns i cargols d'unió; bigues, a prop del recolzament"], ["Torsió", "Acer i fusta (segons la secció)", "Màstils de cartells o banderes, cèrcols perimetrals i elements a flexió asimètrics"], ["Vinclament", "Depèn de l'esveltesa: en general, pedra, ceràmica, terra i formigó", "Elements a compressió: pilars, parets, barres d'una jàssera en gelosia"]]},
+  "rup": {"c": "Tensions de ruptura (kg/cm²)", "h": ["Material", "Tracció", "Compressió"], "f": [["Formigó", "Menys de 25", "Fins a 1.000"], ["Acer", "3.000 a 7.500", "2.800 a més de 7.000"], ["Fusta", "700 a 900", "400 a 700"], ["Fàbrica de maó", "Menys de 10", "Fins a 300"]]},
+  "cog": {"c": "Conglomerants", "g": 1, "h": ["Conglomerant", "Retracció o expansivitat", "Resistència", "Flexibilitat", "Ús més comú"], "f": [["Guix", "Expansivitat", "Baixa", "Baixa", "Revestiments interiors"], ["Calç", "Neutra", "Mitja", "Alta", "Revestiments exteriors"], ["Ciment", "Retracció", "Alta", "Baixa", "Formigons estructurals i morters"]]}
+ }
 }

@@ -1887,7 +1887,8 @@
    "a": 2,
    "e": "La majoria absoluta, la qualificada (3/5) i la reforçada (2/3) es calculen sobre la totalitat dels diputats. La majoria simple es calcula sobre els assistents.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["maj", [2, 3]]]
   },
   {
    "id": "t01-g069",
@@ -3024,7 +3025,8 @@
    "a": 1,
    "e": "Les majories es distingeixen per la fracció i per la base de càlcul:\n• Majoria simple: 50% + 1 dels diputats assistents. ✔\n• Majoria absoluta: 50% + 1 de la totalitat dels diputats.\n• Majoria qualificada: 3/5 de la totalitat.\n• Majoria reforçada: 2/3 de la totalitat.\nEls distractors mantenen la fracció però canvien la base (assistents o totalitat).",
    "p": "8",
-   "niv": "D"
+   "niv": "D",
+   "t": [["maj", 1]]
   },
   {
    "id": "t01-d002",
@@ -4464,5 +4466,8 @@
    "niv": "N",
    "img": "img/q/t01-01.jpg"
   }
- ]
+ ],
+ "taules": {
+  "maj": {"c": "Tipus de majoria", "h": ["Majoria", "Què cal"], "f": [["Absoluta", "50 % + 1 de la totalitat dels diputats/ades"], ["Simple", "50 % + 1 dels diputats/ades assistents"], ["Qualificada", "3/5 de la totalitat dels diputats/ades"], ["Reforçada", "2/3 de la totalitat dels diputats/ades"]]}
+ }
 }

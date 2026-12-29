@@ -1327,7 +1327,8 @@
    "a": 0,
    "e": "Segons la taula de temperatures crítiques:\n• Diòxid de carboni: 30,1 °C (Pc 72,9 atm). ✔\n• Metà: −82,1 °C.\n• Butà: 152,0 °C.\n• Aigua: 374,4 °C.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cri", 6]]
   },
   {
    "id": "t10-g034",
@@ -1615,7 +1616,8 @@
    "a": 3,
    "e": "Segons la taula de densitats relatives respecte de l'aigua:\n• Gasolina: 0,72. ✔\n• Alcohol: 0,79.\n• Oli: 0,92.\n• Aigua: 1.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["den", 3]]
   },
   {
    "id": "t10-g052",
@@ -2079,7 +2081,8 @@
    "a": 3,
    "e": "Segons la taula de temperatures crítiques:\n• Aigua: 374,4 °C, la més alta. ✔\n• Butà: 152,0 °C.\n• Acetilè: 35,2 °C.\n• Metà: −82,1 °C.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cri", 7]]
   },
   {
    "id": "t10-g081",
@@ -2095,7 +2098,8 @@
    "a": 0,
    "e": "Només es pot liquar per pressió si la temperatura és inferior a la crítica (Tc):\n• Butà: Tc 152 °C; a 20 °C és per sota i es pot liquar. ✔\n• Metà: Tc −82,1 °C; a 20 °C és per sobre, no es pot liquar.\n• Oxigen: Tc −118,4 °C; no es pot liquar.\n• Hidrogen: Tc −239,9 °C; no es pot liquar.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cri", 5]]
   },
   {
    "id": "t10-g082",
@@ -2111,7 +2115,8 @@
    "a": 1,
    "e": "Classificació física dels gasos segons la temperatura crítica:\n• Tc inferior a −10 °C: gas comprimit (l'oxigen, amb −118,4 °C). ✔\n• Tc entre −10 i 70 °C: gas liquat.\nDissolt i refrigerat no són categories d'aquesta classificació.",
    "p": "18-19",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cri", 2]]
   },
   {
    "id": "t10-g083",
@@ -2917,7 +2922,8 @@
    "a": 2,
    "e": "Valors de la taula de densitats relatives:\n• Aigua: 1.\n• Oli: 0,92.\n• Alcohol: 0,79.\n• Gasolina: 0,72.\nOrdre correcte: aigua, oli, alcohol, gasolina. ✔ Tots tres són menys densos que l'aigua, i per això l'oli no hi pot anar davant.",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["den", [0, 1, 2, 3]]]
   },
   {
    "id": "t10-d015",
@@ -3461,7 +3467,8 @@
    "a": 0,
    "e": "Temperatures crítiques de la taula del manual:\n• Metà: -82,1 ºC. ✔\n• Diòxid de carboni: 30,1 ºC.\n• Butà: 152 ºC.\n• Hidrogen: -239,9 ºC.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cri", 4]]
   },
   {
    "id": "t10-g131",
@@ -3477,7 +3484,8 @@
    "a": 3,
    "e": "Classificació física dels gasos segons la temperatura crítica (Tc):\n• Comprimits: Tc inferior a -10 ºC, com el nitrogen (-146,8 ºC). ✔\n• Liquats: Tc entre -10 i 70 ºC, com el CO2 (30,1 ºC) o l'acetilè (35,2 ºC).",
    "p": "19",
-   "niv": "N"
+   "niv": "N",
+   "t": [["cri", 3]]
   },
   {
    "id": "t10-g132",
@@ -3717,7 +3725,8 @@
    "a": 1,
    "e": "Massa = densitat × volum:\n• 0,72 g/cm³ = 0,72 kg/l.\n• 0,72 × 200 = 144 kg. ✔\n• 278 surt de dividir en lloc de multiplicar.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["den", 3]]
   },
   {
    "id": "t10-g147",
@@ -4021,7 +4030,8 @@
    "a": 1,
    "e": "Punt crític: per sobre d'aquesta temperatura no es pot liquar.\n• Acetilè: 35,2 ºC, encara es pot liquar. ✔\n• CO₂: 30,1 ºC. Metà: −82,1 ºC. Oxigen: −118,4 ºC.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cri", 8]]
   },
   {
    "id": "t10-g166",
@@ -4037,7 +4047,8 @@
    "a": 3,
    "e": "Temperatures crítiques:\n• Butà 152,0 ºC, acetilè 35,2 ºC, CO₂ 30,1 ºC i metà −82,1 ºC. ✔",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cri", [5, 8, 6, 4]]]
   },
   {
    "id": "t10-g167",
@@ -4053,7 +4064,8 @@
    "a": 1,
    "e": "Pressions crítiques:\n• Heli 3,3 atm. ✔\n• Hidrogen 12,8. Nitrogen 33,5. Butà 37,5 atm.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["cri", 1]]
   },
   {
    "id": "t10-g168",
@@ -4181,7 +4193,8 @@
    "a": 1,
    "e": "Massa = densitat × volum:\n• Gasolina: 720 kg. Alcohol: 395 kg.\n• Total: 1.115 kg. ✔",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["den", [3, 2]]]
   },
   {
    "id": "t10-g176",
@@ -4373,7 +4386,8 @@
    "a": 1,
    "e": "Cal que el producte suri i que no es dissolgui:\n• Gasolina (0,72) i oli (0,92): menys densos que l'aigua i no polars. ✔\n• Alcohol (0,79): és menys dens, però polar, i es dissol en l'aigua.",
    "p": "7-26",
-   "niv": "M"
+   "niv": "M",
+   "t": [["den", [3, 1]]]
   },
   {
    "id": "t10-g188",
@@ -4527,5 +4541,9 @@
    "niv": "N",
    "img": "img/q/t10-07.jpg"
   }
- ]
+ ],
+ "taules": {
+  "cri": {"c": "Temperatures i pressions crítiques", "h": ["Compost", "Tc (ºC)", "Pc (atm)"], "f": [["Hidrogen", "−239,9", "12,8"], ["Heli", "−267,9", "3,3"], ["Oxigen", "−118,4", "49,8"], ["Nitrogen", "−146,8", "33,5"], ["Metà", "−82,1", "45,8"], ["Butà", "152,0", "37,5"], ["Diòxid de carboni", "30,1", "72,9"], ["Aigua", "374,4", "218,3"], ["Acetilè", "35,2", "61,6"]]},
+  "den": {"c": "Densitat de líquids", "h": ["Substància", "Densitat (g/cm³)", "Densitat relativa"], "f": [["Aigua", "1", "1"], ["Oli", "0,92", "0,92"], ["Alcohol", "0,79", "0,79"], ["Gasolina", "0,72", "0,72"]]}
+ }
 }

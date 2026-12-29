@@ -753,7 +753,8 @@
    "a": 3,
    "e": "Segons el CPS, cada factor favorable suma 1 punt i la suma dona l'alineació:\n• 0/3: fora d'alineació (comportament mínim).\n• 1/3: poca alineació.\n• 2/3: mitja alineació. ✔\n• 3/3: plena alineació (comportament màxim).",
    "p": "25",
-   "niv": "F"
+   "niv": "F",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-g048",
@@ -769,7 +770,8 @@
    "a": 3,
    "e": "Exemple del manual (Tema 25, pàg. 25): es valora cada factor del CPS:\n• Pendent: el foc és a la base i pot pujar → +1.\n• Vent: del sud, a favor del front → +1.\n• Orientació: sud al migdia, combustible calent → +1.\nTotal 3/3: plena alineació. ✔",
    "p": "25",
-   "niv": "F"
+   "niv": "F",
+   "t": [["ali", 3]]
   },
   {
    "id": "t25-g049",
@@ -817,7 +819,8 @@
    "a": 2,
    "e": "Al pas 2 del CPS, la suma d'alineació indica el comportament relatiu d'aquell incendi:\n• 0/3 (fora d'alineació): comportament mínim d'aquell incendi. ✔\n• 3/3 (alineació màxima): comportament màxim d'aquell incendi.\n0/3 no vol dir que el foc no es pugui propagar ni que estigui extingit: només que cap factor l'afavoreix.",
    "p": "26",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ali", 0]]
   },
   {
    "id": "t25-g052",
@@ -1665,7 +1668,8 @@
    "a": 2,
    "e": "Segons la taula comparativa de patrons de propagació (Tema 25, pàg. 21), cada patró té un risc principal:\n• Topogràfic: acceleració sobtada en vessant ascendent. ✔\n• De vent: focs secundaris.\n• Convectiu: el foc genera les seves condicions meteorològiques pròpies, alta intensitat fora de capacitat d'extinció i col·lapse de la columna.\n• Tempesta: canvi sobtat de la direcció i la intensitat.",
    "p": "21",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pat", [[0, 3]]]]
   },
   {
    "id": "t25-g105",
@@ -1761,7 +1765,8 @@
    "a": 1,
    "e": "Exemple del manual (Tema 25, pàg. 25): es valora cada factor del CPS:\n• Pendent: el foc és a la base i pot pujar → +1.\n• Orientació: nord, no és calenta → 0.\n• Vent: topogràfic en contra → 0.\nTotal 1/3: poca alineació. ✔",
    "p": "25",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ali", 1]]
   },
   {
    "id": "t25-g111",
@@ -2146,7 +2151,8 @@
    "a": 1,
    "e": "Al CPS es valora cada factor per separat (0 o 1):\n• Pendent: el foc puja → +1.\n• Vent: bufa a favor del front → +1.\n• Orientació: nord (obaga), freda fins i tot al migdia → 0.\nTotal 2/3: mitja alineació ✔. Per arribar a 3/3 caldria una orientació calenta (solell).",
    "p": "24-25",
-   "niv": "D"
+   "niv": "D",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-d002",
@@ -2316,7 +2322,8 @@
    "a": 1,
    "e": "Segons la taula comparativa de patrons de propagació (Tema 25, pàg. 21), cada patró té un factor dominant i una propagació típica:\n• Topogràfic: el dominen el pendent, l'orientació i els vents topogràfics, i la propagació és ascendent i moderada. ✔\n• De vent: el domina el vent general, i la propagació és ràpida i extensa.\n• Convectiu: el domina el combustible acumulat, i la propagació és en múltiples focus, a pulsacions.\n• Tempesta: la domina una tempesta propera, i la propagació té canvis sobtats de direcció.\nEls distractors intercanvien aquestes associacions: atribueixen al vent la propagació del convectiu, al convectiu la de la tempesta i a la tempesta la del vent.",
    "p": "21",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pat", [[0, 2]]]]
   },
   {
    "id": "t25-d012",
@@ -2544,7 +2551,8 @@
    "a": 1,
    "e": "Segons la taula comparativa de patrons de propagació (Tema 25, pàg. 21), cada patró té un risc principal:\n• Convectiu: el foc genera les seves pròpies condicions meteorològiques, alta intensitat fora de capacitat d'extinció i col·lapse de la columna. ✔\n• Topogràfic: acceleració sobtada en vessant ascendent.\n• De vent: focs secundaris.\n• Tempesta: canvi sobtat de la direcció i la intensitat.",
    "p": "21",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pat", [[2, 3]]]]
   },
   {
    "id": "t25-d025",
@@ -2561,7 +2569,8 @@
    "a": 3,
    "e": "Segons la taula comparativa de patrons de propagació (Tema 25, pàg. 21), cada patró té un risc principal:\n• De vent: focs secundaris. ✔\n• Topogràfic: acceleració sobtada en vessant ascendent.\n• Convectiu: el foc genera les seves pròpies condicions meteorològiques, alta intensitat fora de capacitat d'extinció i col·lapse de la columna.\n• Tempesta: canvi sobtat de la direcció i la intensitat.",
    "p": "21",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pat", [[1, 3]]]]
   },
   {
    "id": "t25-d026",
@@ -2578,7 +2587,8 @@
    "a": 1,
    "e": "Segons la taula comparativa de patrons de propagació (Tema 25, pàg. 21), cada patró té un risc principal:\n• Tempesta: canvi sobtat de la direcció i la intensitat. ✔\n• Topogràfic: acceleració sobtada en vessant ascendent.\n• De vent: focs secundaris.\n• Convectiu: el foc genera les seves pròpies condicions meteorològiques, alta intensitat fora de capacitat d'extinció i col·lapse de la columna.",
    "p": "21",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pat", [[3, 3]]]]
   },
   {
    "id": "t25-g134",
@@ -2962,7 +2972,8 @@
    "a": 0,
    "e": "Alineació de forces del CPS, un punt per factor favorable:\n• Pendent a favor: 1. Orientació calenta: 1. Vent en contra: 0.\n• Total: 2/3, mitja alineació. ✔",
    "p": "24",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-g158",
@@ -3378,7 +3389,8 @@
    "a": 3,
    "e": "Patrons de propagació:\n• Topogràfic: ascendent i moderat. De vent: ràpid i molt allargat. ✔\n• Convectiu: a pulsacions, amb múltiples focus.",
    "p": "16-21",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pat", 1]]
   },
   {
    "id": "t25-g184",
@@ -3602,7 +3614,8 @@
    "a": 0,
    "e": "Alineació de forces (CPS):\n• Pendent: puja, +1. Vent: a favor, +1. Orientació: obaga i de nit, 0. Total 2/3.\n• Amb l'orientació calenta s'hi sumaria el tercer punt. ✔",
    "p": "24-25",
-   "niv": "D"
+   "niv": "D",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-g199",
@@ -3682,7 +3695,8 @@
    "a": 3,
    "e": "Cal valorar cada factor:\n• Orientació: vessant sud al migdia, combustible calent: +1.\n• Pendent: el foc baixa: 0.\n• Vent: en un vessant sud, baixar és anar cap al sud, i el vent del nord hi empeny: +1. Total, 2/3. ✔",
    "p": "24-25",
-   "niv": "M"
+   "niv": "M",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-g204",
@@ -3698,7 +3712,8 @@
    "a": 0,
    "e": "Cal valorar cada factor de nit:\n• Pendent: el foc puja: +1.\n• Vent: de nit, els vents topogràfics són descendents, en contra: 0.\n• Orientació: de nit no hi ha sol, el combustible no és calent: 0. Total, 1/3. ✔",
    "p": "17-24-25",
-   "niv": "M"
+   "niv": "M",
+   "t": [["ali", 1]]
   },
   {
    "id": "t25-g205",
@@ -3881,7 +3896,8 @@
    "e": "Es compta 1 punt per cada factor favorable (vent, pendent i orientació):\n• 2: puja, té el vent a favor i crema el vessant assolellat. 3/3, plena alineació. ✔\n• 1: puja amb el vent a favor, però a l'ombra. 2/3.\n• 3: puja a l'ombra i amb el vent en contra. 1/3.",
    "p": "24-25",
    "niv": "D",
-   "img": "img/q/t25-03.jpg"
+   "img": "img/q/t25-03.jpg",
+   "t": [["ali", 3]]
   },
   {
    "id": "t25-g216",
@@ -3898,7 +3914,8 @@
    "e": "Cal valorar els tres factors un per un:\n• Pendent: el foc puja, +1. Vent: bufa en el mateix sentit que el foc, +1.\n• Orientació: crema el vessant ombrívol, 0.\n• Total, 2/3, mitja alineació. ✔",
    "p": "24-25",
    "niv": "M",
-   "img": "img/q/t25-03.jpg"
+   "img": "img/q/t25-03.jpg",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-g217",
@@ -3932,7 +3949,8 @@
    "e": "Cal combinar la gràfica amb els altres dos factors:\n• Pendent: puja, +1. Vent a favor, +1.\n• Orientació: a les 8 h la corba de l'oest encara és a zero, vessant fred, 0.\n• Total, 2/3. A la tarda, el mateix foc arribaria a 3/3. ✔",
    "p": "24-25",
    "niv": "M",
-   "img": "img/q/t25-01.jpg"
+   "img": "img/q/t25-01.jpg",
+   "t": [["ali", 2]]
   },
   {
    "id": "t25-g219",
@@ -4017,7 +4035,8 @@
    "e": "Incendi convectiu:\n• Genera molts focus secundaris alhora i gairebé tot el front és en plena alineació (fletxes vermelles). ✔\n• Els de vent són allargats, amb els flancs estesos i la cua lenta.\n• En els topogràfics mana el pendent, l'orientació i els vents de vall.",
    "p": "18-19",
    "niv": "D",
-   "img": "img/q/t25-11.jpg"
+   "img": "img/q/t25-11.jpg",
+   "t": [["pat", 2]]
   },
   {
    "id": "t25-g224",
@@ -4053,5 +4072,9 @@
    "niv": "D",
    "img": "img/q/t25-14.jpg"
   }
- ]
+ ],
+ "taules": {
+  "pat": {"c": "Patrons de propagació", "g": 1, "h": ["Patró", "Factor dominant", "Propagació típica", "Risc principal"], "f": [["Topogràfic", "Pendent, orientació i vents topogràfics", "Ascendent, moderada", "Acceleració sobtada en vessant ascendent"], ["De vent", "Vent general", "Ràpida i extensa", "Focs secundaris"], ["Convectiu", "Combustible acumulat", "Múltiples focus, a pulsacions", "Crea les seves condicions meteorològiques, intensitat fora de capacitat d'extinció, col·lapse de la columna"], ["Tempesta", "Tempesta propera", "Canvis sobtats de direcció", "Canvi sobtat de la direcció i la intensitat"]]},
+  "ali": {"c": "Alineació de forces", "h": ["Alineació", "Valoració"], "f": [["0/3", "Fora d'alineació"], ["1/3", "Poca alineació"], ["2/3", "Mitja alineació"], ["3/3", "Plena alineació"]]}
+ }
 }

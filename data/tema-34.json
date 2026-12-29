@@ -369,7 +369,8 @@
    "a": 3,
    "e": "Segons la taula del manual, la probabilitat anual és l'invers del període de retorn:\n• 10 anys: 10%; inundació freqüent.\n• 50 anys: 2%; episodis importants, no excepcionals. ✔\n• 100 anys: 1%; greus, utilitzats en planificació urbanística.\n• 500 anys: 0,2%; molt excepcionals, però possibles.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ret", 1]]
   },
   {
    "id": "t34-g024",
@@ -385,7 +386,8 @@
    "a": 2,
    "e": "Segons la taula del manual, la probabilitat anual és l'invers del període de retorn:\n• 10 anys: 10%; inundació freqüent.\n• 50 anys: 2%; episodis importants, no excepcionals.\n• 100 anys: 1%; greus, utilitzats en planificació urbanística. ✔\n• 500 anys: 0,2%; molt excepcionals, però possibles.\n1.000 anys no surt a la taula.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ret", 2]]
   },
   {
    "id": "t34-g025",
@@ -401,7 +403,8 @@
    "a": 0,
    "e": "El període de retorn no és una predicció: amb T100 hi ha un 1% de probabilitat cada any, i podria passar dos anys seguits o no passar en 200 anys.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ret", 2]]
   },
   {
    "id": "t34-g026",
@@ -417,7 +420,8 @@
    "a": 0,
    "e": "Segons la taula del manual, la probabilitat anual és l'invers del període de retorn:\n• 10 anys: 10%; inundació freqüent.\n• 50 anys: 2%; episodis importants, no excepcionals.\n• 100 anys: 1%; greus, utilitzats en planificació urbanística.\n• 500 anys: 0,2%; molt excepcionals, però possibles. ✔\nTruc: probabilitat = 100 / anys (100/500 = 0,2%).",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ret", 3]]
   },
   {
    "id": "t34-g027",
@@ -817,7 +821,8 @@
    "a": 0,
    "e": "S'ha d'evitar l'entrada de no especialitzats amb onatge superior a 2,5 m al mar, graus superiors a 3 en rius i durant maniobres de desembossament.",
    "p": "23",
-   "niv": "N"
+   "niv": "N",
+   "t": [["dou", 5]]
   },
   {
    "id": "t34-g052",
@@ -1851,7 +1856,8 @@
    "a": 3,
    "e": "Segons la taula del manual, la probabilitat anual és l'invers del període de retorn:\n• 10 anys: 10%; inundació freqüent.\n• 50 anys: 2%; episodis importants, no excepcionals.\n• 100 anys: 1%; greus, utilitzats en planificació urbanística.\n• 500 anys: 0,2%; molt excepcionals, però possibles.\nLa INCORRECTA és «500 anys: 0,5%». ✔ Un 0,5% correspondria a 200 anys.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ret", 3]]
   },
   {
    "id": "t34-d002",
@@ -2389,7 +2395,8 @@
    "a": 2,
    "e": "Període de retorn:\n• No és una predicció: cada any hi ha un 1 % de probabilitat. ✔",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["ret", 2]]
   },
   {
    "id": "t34-g125",
@@ -2885,7 +2892,8 @@
    "a": 1,
    "e": "Límits per a personal no especialitzat:\n• Onatge superior a 2,5 m, graus superiors a 3 i maniobres de desembossament. ✔",
    "p": "23",
-   "niv": "D"
+   "niv": "D",
+   "t": [["dou", 5]]
   },
   {
    "id": "t34-g158",
@@ -2949,7 +2957,8 @@
    "a": 1,
    "e": "Cada any és independent, amb un 10 % de probabilitat:\n• Pas 1: no inundar-se un any, 90 %. Dos anys seguits, 0,9 × 0,9 = 81 %.\n• Pas 2: almenys una vegada, 100 − 81 = 19 %. ✔\n• Sumar 10 + 10 compta dues vegades el cas que s'inundi tots dos anys.",
    "p": "10",
-   "niv": "M"
+   "niv": "M",
+   "t": [["ret", 0]]
   },
   {
    "id": "t34-g162",
@@ -3095,7 +3104,8 @@
    "a": 0,
    "e": "Cal fer servir primer la taula i després la matriu:\n• Pas 1: 45 mm en 30 minuts supera els 40 mm, llindar alt.\n• Pas 2: llindar alt i probabilitat mitjana, grau 5. ✔\n• Amb el llindar baix seria un 2.",
    "p": "11-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["smc", [[0, 2]]], ["mat", [[0, 2]]]]
   },
   {
    "id": "t34-g171",
@@ -3111,7 +3121,8 @@
    "a": 3,
    "e": "Cal calcular el grau de cada avís:\n• Primer: 220 mm en 24 h supera els 200, llindar alt. Amb probabilitat baixa, grau 4.\n• Segon: 30 mm en 30 minuts supera els 20 però no els 40, llindar baix. Amb probabilitat alta, grau 3.\n• El primer és més perillós. ✔",
    "p": "11-12",
-   "niv": "M"
+   "niv": "M",
+   "t": [["smc", [[0, 1], [1, 2]]], ["mat", [[0, 1], [1, 3]]]]
   },
   {
    "id": "t34-g172",
@@ -3162,7 +3173,8 @@
    "e": "Cal creuar el límit de seguretat amb la taula Douglas:\n• Els no especialitzats han d'evitar entrar al mar amb onatge superior a 2,5 m.\n• El primer grau que supera els 2,5 m és el 5, maregassa. ✔\n• El 4, forta maror, arriba fins als 2,5 m.",
    "p": "23",
    "niv": "M",
-   "img": "img/q/t34-03.jpg"
+   "img": "img/q/t34-03.jpg",
+   "t": [["dou", 5]]
   },
   {
    "id": "t34-g175",
@@ -3181,5 +3193,11 @@
    "niv": "N",
    "img": "img/q/t34-06.jpg"
   }
- ]
+ ],
+ "taules": {
+  "ret": {"c": "Període de retorn", "h": ["Període", "Probabilitat anual", "Explicació"], "f": [["10 anys", "10 %", "Freqüent: pot passar en qualsevol moment"], ["50 anys", "2 %", "Episodis importants, però no excepcionals"], ["100 anys", "1 %", "Greus; s'usa en planificació urbanística"], ["500 anys", "0,2 %", "Molt excepcionals, però possibles"]]},
+  "smc": {"c": "Llindars de pluja", "h": ["Meteor", "Llindar baix", "Llindar alt"], "f": [["Intensitat", "Més de 20 mm en 30 minuts", "Més de 40 mm en 30 minuts"], ["Acumulació", "Més de 100 mm en 24 hores", "Més de 200 mm en 24 hores"]]},
+  "mat": {"c": "Grau de perill segons la probabilitat", "h": ["Llindar", "Baixa", "Mitjana", "Alta"], "f": [["Alt", "4", "5", "6"], ["Baix", "1", "2", "3"]]},
+  "dou": {"c": "Escala Douglas", "g": 1, "h": ["Grau", "Estat de la mar", "Altura de les onades"], "f": [["0", "Mar plana", "0 m"], ["1", "Mar arrissada", "0 a 10 cm"], ["2", "Marejol", "10 a 50 cm"], ["3", "Maror", "0,5 a 1,25 m"], ["4", "Forta maror", "1,25 a 2,5 m"], ["5", "Maregassa", "2,5 a 4 m"], ["6", "Mar brava", "4 a 6 m"], ["7", "Mar desfeta", "6 a 9 m"], ["8", "Mar molt alta", "9 a 14 m"], ["9", "Mar enorme", "Més de 14 m"]]}
+ }
 }

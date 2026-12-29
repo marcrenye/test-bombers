@@ -81,7 +81,8 @@
    "a": 1,
    "e": "1 CV (cavall de vapor) = 735,5 W.",
    "p": "7",
-   "niv": "N"
+   "niv": "N",
+   "t": [["equ", 10]]
   },
   {
    "id": "t09-g006",
@@ -97,7 +98,8 @@
    "a": 0,
    "e": "1 bar = 100.000 Pa. A la pràctica, 1 bar ≈ 1 kg/cm² ≈ 10 mca.",
    "p": "7",
-   "niv": "F"
+   "niv": "F",
+   "t": [["equ", 6]]
   },
   {
    "id": "t09-g007",
@@ -113,7 +115,8 @@
    "a": 3,
    "e": "10,2 mca = 1 bar i 1,02 kg/cm² = 1 bar; a la pràctica s'aproxima a 10 mca.",
    "p": "7",
-   "niv": "N"
+   "niv": "N",
+   "t": [["equ", 8]]
   },
   {
    "id": "t09-g008",
@@ -129,7 +132,8 @@
    "a": 2,
    "e": "1 kgf = 9,8 N, i a la pràctica es fa l'equivalència aproximada 1 kgf ≈ 10 N (≈ 1 daN).",
    "p": "7-8",
-   "niv": "F"
+   "niv": "F",
+   "t": [["equ", 9]]
   },
   {
    "id": "t09-g009",
@@ -145,7 +149,8 @@
    "a": 2,
    "e": "1 rad = 57,3º.",
    "p": "7",
-   "niv": "N"
+   "niv": "N",
+   "t": [["equ", 11]]
   },
   {
    "id": "t09-g010",
@@ -161,7 +166,8 @@
    "a": 1,
    "e": "T(K) = T(ºC) + 273, per tant 25 + 273 = 298 K.",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["equ", 2]]
   },
   {
    "id": "t09-g011",
@@ -177,7 +183,8 @@
    "a": 0,
    "e": "1 Ha = 10.000 m².",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["equ", 3]]
   },
   {
    "id": "t09-g012",
@@ -193,7 +200,8 @@
    "a": 3,
    "e": "Segons la taula de prefixos del SI, cada prefix indica una potència de 10:\n• Micro (μ): 0,000001 (10⁻⁶). ✔\n• Mili (m): 0,001 (10⁻³).\n• Nano (n): 0,000000001 (10⁻⁹).\n• Mega (M): 1.000.000 (10⁶).",
    "p": "7",
-   "niv": "F"
+   "niv": "F",
+   "t": [["pre", 8]]
   },
   {
    "id": "t09-g013",
@@ -321,7 +329,8 @@
    "a": 1,
    "e": "Alçada = 30 · sin(30º) = 30 · 0,5 = 15 m. Amb 60º serien uns 26 m.",
    "p": "13-14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tri", [[1, 1]]]]
   },
   {
    "id": "t09-g021",
@@ -337,7 +346,8 @@
    "a": 1,
    "e": "Segons la taula de trigonometria bàsica del manual:\n• 1: tg 45º. ✔\n• 0,5: sin 30º (i cos 60º).\n• 0,7: sin 45º i cos 45º (≈ √2/2).\n• 1,7: tg 60º (≈ √3).",
    "p": "13",
-   "niv": "F"
+   "niv": "F",
+   "t": [["tri", [[2, 3]]]]
   },
   {
    "id": "t09-g022",
@@ -545,7 +555,8 @@
    "a": 3,
    "e": "Només treballa la component en la direcció del moviment: 2.000 · cos 60º = 1.000 N; W = 1.000 · 10 = 10.000 J.",
    "p": "23",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tri", [[3, 2]]]]
   },
   {
    "id": "t09-g035",
@@ -1061,7 +1072,8 @@
    "a": 2,
    "e": "La unitat de força del SI és el newton (N).\n• Newton: força. ✔\n• Pascal: pressió.\n• kg·cm/s² i g·cm/s²: barregen unitats que no són del SI (el newton és kg·m/s²).",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["der", 4]]
   },
   {
    "id": "t09-o013",
@@ -1080,7 +1092,8 @@
    "a": 3,
    "e": "Segons el manual:\n• Newton: força, no pressió. ✔\n• Pascal: unitat de pressió del SI.\n• Bar: pressió (1 bar = 100.000 Pa).\n• Atmosfera: també és una unitat de pressió.",
    "p": "6-7",
-   "niv": "F"
+   "niv": "F",
+   "t": [["der", 4]]
   },
   {
    "id": "t09-o014",
@@ -1612,7 +1625,8 @@
    "a": 3,
    "e": "El treball per unitat de temps és la potència.\n• Watt (W): unitat de potència del SI. ✔\n• Joule per segon: equival a un watt, però no és el nom de la unitat.\n• Volt: unitat de tensió elèctrica.\n• Newton: unitat de força.",
    "p": "6 i 27",
-   "niv": "N"
+   "niv": "N",
+   "t": [["der", 8]]
   },
   {
    "id": "t09-o042",
@@ -2341,7 +2355,8 @@
    "a": 1,
    "e": "A la taula de magnituds derivades, els angles (α, β) es mesuren en radiants (rad).\n• Radiants: unitat del SI. ✔\n• Graus sexagesimals: unitat comuna però no del SI (1 rad = 57,3º).\n• Graus centesimals: no apareixen al manual.\n• Revolucions: el manual només cita les rpm per a la velocitat angular (1 rad/s = 9,55 rpm).",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["der", 9]]
   },
   {
    "id": "t09-g057",
@@ -2357,7 +2372,8 @@
    "a": 0,
    "e": "La taula d'altres unitats comunes indica 1 L = 0,001 m³ = 1000 cm³.",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["equ", 4]]
   },
   {
    "id": "t09-g058",
@@ -2373,7 +2389,8 @@
    "a": 2,
    "e": "Segons la taula d'equivalències del manual:\n• 9,55 rpm: equival a 1 rad/s. ✔\n• 57,3: són els graus d'1 radiant (1 rad = 57,3º).\n• 6,28 (2π): són els radiants d'una volta completa.\n• 60: són els segons d'un minut, no l'equivalència.",
    "p": "7",
-   "niv": "D"
+   "niv": "D",
+   "t": [["equ", 12]]
   },
   {
    "id": "t09-g059",
@@ -2405,7 +2422,8 @@
    "a": 0,
    "e": "Segons la taula de prefixos del SI:\n• Hecto (h): × 100. ✔\n• Deca (da): × 10.\n• Kilo (k): × 1.000.\n• Centi (c): × 0,01 (divideix per 100).",
    "p": "7",
-   "niv": "F"
+   "niv": "F",
+   "t": [["pre", 3]]
   },
   {
    "id": "t09-g061",
@@ -2565,7 +2583,8 @@
    "a": 3,
    "e": "Segons la taula de trigonometria bàsica:\n• 0,866: cos 30º (= √3/2). ✔\n• 0,5: cos 60º.\n• 0,7: cos 45º.\n• 0,57: tg 30º.",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tri", [[1, 2]]]]
   },
   {
    "id": "t09-g071",
@@ -3045,7 +3064,8 @@
    "a": 0,
    "e": "F = P · sin α = 2.000 · sin 30º = 2.000 · 0,5 = 1.000 N.",
    "p": "31",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tri", [[1, 1]]]]
   },
   {
    "id": "t09-g101",
@@ -3061,7 +3081,8 @@
    "a": 3,
    "e": "Si puja rodolant, la resistència al rodolament és negligible i només cal vèncer la component del pes: F = 20.000 · sin 45º ≈ 20.000 · 0,7 = 14.000 N, que no supera els 15.000 N del tràctel.",
    "p": "32-33",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", [[2, 1]]]]
   },
   {
    "id": "t09-g102",
@@ -3284,7 +3305,8 @@
    "a": 1,
    "e": "La taula del manual dona valors exactes i, a part, unes aproximacions pràctiques:\n• 1 bar = 1,02 kg/cm²: valor de la taula (exacte). ✔\n• 1 bar ≈ 1 kg/cm²: aproximació pràctica.\n• 1 kgf ≈ 10 N: aproximació pràctica (el valor de la taula és 9,8 N).\n• 1 bar ≈ 10 mca: aproximació pràctica (el valor de la taula és 10,2 mca).",
    "p": "7",
-   "niv": "D"
+   "niv": "D",
+   "t": [["equ", 7]]
   },
   {
    "id": "t09-d002",
@@ -3301,7 +3323,8 @@
    "a": 2,
    "e": "El prefix deca (da) multiplica per 10, i 1 kgf ≈ 10 N:\n• 10 N ≈ 1 kgf: correcta. ✔\n• 0,1 N: seria deci (d).\n• 100 N: seria hecto (h).\n• 10 N ≈ 0,1 kgf: els newtons són bons, però l'equivalència en kgf és errònia.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pre", 4]]
   },
   {
    "id": "t09-d003",
@@ -3318,7 +3341,8 @@
    "a": 3,
    "e": "Segons la taula de magnituds derivades:\n• Potència: watt (W), no joule. ✔\n• Pressió: pascal (Pa).\n• Treball: joule (J).\n• Acceleració: metre per segon quadrat (m/s²).\nParany: treball i energia comparteixen el joule, però la potència no.",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["der", 8]]
   },
   {
    "id": "t09-d004",
@@ -3369,7 +3393,8 @@
    "a": 3,
    "e": "Segons la taula de trigonometria bàsica:\n• sin 30º = cos 60º = 0,5: correcta. ✔\n• cos 45º ≈ 0,7; només tg 45º = 1.\n• sin 60º = 0,866, però tg 60º ≈ 1,7.\n• cos 60º = 0,5, però tg 30º ≈ 0,57.\nCada distractor iguala dos valors que a la taula són diferents.",
    "p": "13",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", [[1, 1], [3, 2]]]]
   },
   {
    "id": "t09-d007",
@@ -3386,7 +3411,8 @@
    "a": 3,
    "e": "El braç és la hipotenusa (20 m):\n• Distància a la façana (costat adjacent): 20 · cos 60º = 20 · 0,5 = 10 m.\n• Alçada (costat oposat): 20 · sin 60º = 20 · 0,866 ≈ 17,3 m.\nResultat: 10 m de la façana i uns 17,3 m d'alçada. ✔\nEls distractors intercanvien sinus i cosinus, o fan servir 0,7, que és el valor de 45º.",
    "p": "14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", 3]]
   },
   {
    "id": "t09-d008",
@@ -3693,7 +3719,8 @@
    "a": 1,
    "e": "Unitats derivades del SI:\n• Joule (J): energia i treball. ✔\n• Watt (W): potència.\n• Newton (N): força.\n• Pascal (Pa): pressió.",
    "p": "6",
-   "niv": "N"
+   "niv": "N",
+   "t": [["der", [6, 7]]]
   },
   {
    "id": "t09-g105",
@@ -3725,7 +3752,8 @@
    "a": 2,
    "e": "Conversió de pressió:\n• 1 bar = 100.000 Pa.\n• 8 × 100.000 = 800.000 Pa. ✔",
    "p": "6",
-   "niv": "N"
+   "niv": "N",
+   "t": [["equ", 6]]
   },
   {
    "id": "t09-g107",
@@ -3741,7 +3769,8 @@
    "a": 1,
    "e": "Conversió de temperatura:\n• ºC = K - 273.\n• 373 - 273 = 100 ºC, la temperatura d'ebullició de l'aigua. ✔",
    "p": "6",
-   "niv": "N"
+   "niv": "N",
+   "t": [["equ", 2]]
   },
   {
    "id": "t09-g108",
@@ -3757,7 +3786,8 @@
    "a": 0,
    "e": "Conversió de potència:\n• 1 CV = 735,5 W = 0,7355 kW.\n• 400 × 0,7355 = 294 kW. ✔\n• 544 surt de dividir en lloc de multiplicar.",
    "p": "6",
-   "niv": "N"
+   "niv": "N",
+   "t": [["equ", 10]]
   },
   {
    "id": "t09-g109",
@@ -3805,7 +3835,8 @@
    "a": 2,
    "e": "Prefixos del SI:\n• Mega (M): × 1.000.000. ✔\n• Kilo (k): × 1.000.\n• Giga (G): × 1.000.000.000.\n• Hecto (h): × 100.",
    "p": "7",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pre", 1]]
   },
   {
    "id": "t09-g112",
@@ -3821,7 +3852,8 @@
    "a": 1,
    "e": "Conversió de prefixos:\n• 1 MW = 1.000 kW.\n• 5 × 1.000 = 5.000 kW. ✔\n• 5.000.000 seria el valor en watts.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pre", 1]]
   },
   {
    "id": "t09-g113",
@@ -3965,7 +3997,8 @@
    "a": 3,
    "e": "Funció sinus = alçada / longitud:\n• sin 30º = 0,5.\n• Longitud = 12 / 0,5 = 24 m. ✔",
    "p": "13",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tri", [[1, 1]]]]
   },
   {
    "id": "t09-g122",
@@ -4637,7 +4670,8 @@
    "a": 2,
    "e": "Components d'una força:\n• Horitzontal: 2.000 × cos 60º = 2.000 × 0,5 = 1.000 N.\n• Vertical: 2.000 × sin 60º = 2.000 × 0,866 = 1.732 N. ✔",
    "p": "10-14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", 3]]
   },
   {
    "id": "t09-g164",
@@ -4653,7 +4687,8 @@
    "a": 3,
    "e": "Equilibri de forces verticals:\n• 2 × T × cos 60º = 1.000, i T = 1.000 / (2 × 0,5) = 1.000 N. ✔\n• 500 N només seria si les cordes fossin verticals.",
    "p": "10-14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", [[3, 2]]]]
   },
   {
    "id": "t09-g165",
@@ -4669,7 +4704,8 @@
    "a": 1,
    "e": "Trigonometria:\n• Distància a la façana: 10 × cos 60º = 5 m. ✔\n• Alçada a què arriba: 10 × sin 60º = 8,66 m.",
    "p": "13-14",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", [[3, 2]]]]
   },
   {
    "id": "t09-g166",
@@ -4733,7 +4769,8 @@
    "a": 0,
    "e": "Només treballa la component en la direcció del moviment:\n• 3.000 × cos 60º = 1.500 N.\n• W = 1.500 × 20 = 30.000 J = 30 kJ. ✔",
    "p": "22-23",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", [[3, 2]]]]
   },
   {
    "id": "t09-g170",
@@ -4829,7 +4866,8 @@
    "a": 2,
    "e": "Equilibri en un pla inclinat: μ ha de ser com a mínim la tangent de l'angle.\n• tg 45º = 1. ✔\n• 0,7 és el valor aproximat del sinus i del cosinus de 45º.",
    "p": "26",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tri", [[2, 3]]]]
   },
   {
    "id": "t09-g176",
@@ -5069,7 +5107,8 @@
    "a": 2,
    "e": "Pla inclinat i polispast:\n• Pas 1: component del pes, 20.000 × sin 30º = 10.000 N.\n• Pas 2: avantatge mecànic de 4: 10.000 / 4 = 2.500 N.\n• Pas 3: es recull quatre vegades el recorregut: 5 × 4 = 20 m. ✔",
    "p": "31-35",
-   "niv": "M"
+   "niv": "M",
+   "t": [["tri", [[1, 1]]]]
   },
   {
    "id": "t09-g191",
@@ -5085,7 +5124,8 @@
    "a": 1,
    "e": "El moment és el pes per la distància horitzontal:\n• Pas 1: a 60º, la distància és L × cos 60º = 0,5 L.\n• Pas 2: a 30º, és L × cos 30º = 0,866 L.\n• Pas 3: 0,866 / 0,5 = 1,73. ✔",
    "p": "13-21",
-   "niv": "M"
+   "niv": "M",
+   "t": [["tri", [[1, 2], [3, 2]]]]
   },
   {
    "id": "t09-g192",
@@ -5264,7 +5304,8 @@
    "e": "L'alçada és el catet oposat a l'angle de 60º:\n• 30 × sin 60º = 30 × 0,87 = 26 m. ✔\n• 15 m, amb el cosinus, és la distància horitzontal.\n• 34 m surt de dividir en lloc de multiplicar.",
    "p": "13-14",
    "niv": "D",
-   "img": "img/q/t09-07.jpg"
+   "img": "img/q/t09-07.jpg",
+   "t": [["tri", [[3, 1]]]]
   },
   {
    "id": "t09-g203",
@@ -5281,7 +5322,8 @@
    "e": "Cal trobar la component que va en la direcció del vehicle:\n• És el catet contigu a l'angle: 1.000 × cos 60º = 500 N. ✔\n• 870 N és la component lateral, que l'estira de costat.",
    "p": "23",
    "niv": "D",
-   "img": "img/q/t09-10.jpg"
+   "img": "img/q/t09-10.jpg",
+   "t": [["tri", [[3, 2]]]]
   },
   {
    "id": "t09-g204",
@@ -5555,5 +5597,11 @@
    "niv": "N",
    "img": "img/q/t09-13.jpg"
   }
- ]
+ ],
+ "taules": {
+  "der": {"c": "Magnituds derivades", "g": 1, "h": ["Magnitud", "Símbol", "Unitat del SI", "Símbol de la unitat"], "f": [["Superfície o àrea", "S o A", "metre quadrat", "m²"], ["Volum", "V", "metre cúbic", "m³"], ["Velocitat", "v", "metre per segon", "m/s"], ["Acceleració", "a", "metre per segon quadrat", "m/s²"], ["Força", "F", "newton", "N"], ["Pressió", "P", "pascal", "Pa"], ["Treball", "W", "joule", "J"], ["Energia", "E", "joule", "J"], ["Potència", "P", "watt", "W"], ["Angles", "α, β", "radiant", "rad"]]},
+  "equ": {"c": "Altres unitats i equivalències", "g": 1, "h": ["Unitat", "Símbol", "Magnitud", "Equivalència"], "f": [["Minut", "min", "Temps", "1 min = 60 s"], ["Hora", "h", "Temps", "1 h = 3.600 s"], ["Grau Celsius", "ºC", "Temperatura", "T(K) = T(ºC) + 273"], ["Hectàrea", "ha", "Superfície", "1 ha = 10.000 m²"], ["Litre", "l o L", "Volum", "1 L = 0,001 m³ = 1.000 cm³"], ["Quilòmetre per hora", "km/h", "Velocitat", "1 m/s = 3,6 km/h"], ["Bar", "bar", "Pressió", "1 bar = 100.000 Pa"], ["Quilogram per cm²", "kg/cm²", "Pressió", "1,02 kg/cm² = 1 bar"], ["Metre de columna d'aigua", "mca", "Pressió", "10,2 mca = 1 bar"], ["Quilogram de força", "kgf", "Força", "1 kgf = 9,8 N"], ["Cavall de vapor", "CV", "Potència", "1 CV = 735,5 W"], ["Grau sexagesimal", "º", "Angle", "1 rad = 57,3º"], ["Revolucions per minut", "rpm", "Velocitat angular", "1 rad/s = 9,55 rpm"]]},
+  "pre": {"c": "Prefixos del SI", "g": 1, "h": ["Prefix", "Símbol", "Factor"], "f": [["Giga", "G", "1.000.000.000"], ["Mega", "M", "1.000.000"], ["Kilo", "k", "1.000"], ["Hecto", "h", "100"], ["Deca", "da", "10"], ["Deci", "d", "0,1"], ["Centi", "c", "0,01"], ["Mil·li", "m", "0,001"], ["Micro", "μ", "0,000001"], ["Nano", "n", "0,000000001"]]},
+  "tri": {"c": "Trigonometria bàsica", "h": ["Angle", "sin", "cos", "tg"], "f": [["0º", "0", "1", "0"], ["30º", "0,5", "0,866", "0,57"], ["45º", "0,7", "0,7", "1"], ["60º", "0,866", "0,5", "1,7"], ["90º", "1", "0", "∞"]]}
+ }
 }

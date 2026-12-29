@@ -822,7 +822,8 @@
    "a": 3,
    "e": "Símil hidràulic del manual:\n• Intensitat: cabal. ✔\n• Tensió: pressió de l'aigua.\n• Resistència: escanyament o rugositat de la canonada.\n• Generador: bomba d'aigua.",
    "p": "15",
-   "niv": "F"
+   "niv": "F",
+   "t": [["sim", 1]]
   },
   {
    "id": "t11-g025",
@@ -838,7 +839,8 @@
    "a": 3,
    "e": "Símil hidràulic (atenció, és contraintuïtiu):\n• Vàlvula oberta: hi ha circulació, equival a un circuit tancat. ✔\n• Vàlvula tancada: no hi ha circulació, equival a un circuit obert.\n• Un interruptor obert també talla el corrent: equival a una vàlvula tancada.",
    "p": "15",
-   "niv": "F"
+   "niv": "F",
+   "t": [["sim", 11]]
   },
   {
    "id": "t11-g026",
@@ -1670,7 +1672,8 @@
    "a": 0,
    "e": "Símil hidràulic del manual:\n• Resistència: escanyament o rugositat de la canonada. ✔\n• Energia: volum total d'aigua circulat en un temps.\n• Generador: bomba d'aigua.\n• Tensió: pressió (alçada de la columna d'aigua).",
    "p": "15",
-   "niv": "F"
+   "niv": "F",
+   "t": [["sim", 2]]
   },
   {
    "id": "t11-g078",
@@ -1686,7 +1689,8 @@
    "a": 0,
    "e": "Símil hidràulic del manual:\n• Caiguda de tensió: pèrdua de càrrega. ✔\n• Intensitat: cabal.\n• Motor: turbina.\n• Circuit obert: vàlvula tancada.",
    "p": "15",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sim", 3]]
   },
   {
    "id": "t11-g079",
@@ -3149,7 +3153,8 @@
    "a": 2,
    "e": "Símil hidràulic de l'electricitat:\n• Voltatge: diferència de pressió. ✔\n• Intensitat: cabal.\n• Resistència: escanyament o rugositat.\n• Circuit obert: vàlvula tancada.",
    "p": "15",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sim", 0]]
   },
   {
    "id": "t11-g127",
@@ -3693,7 +3698,8 @@
    "a": 1,
    "e": "Símil hidràulic:\n• Circuit obert equival a vàlvula tancada, i circuit tancat, a vàlvula oberta. ✔\n• La resta d'equivalències són correctes.",
    "p": "15",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sim", 10]]
   },
   {
    "id": "t11-g161",
@@ -4061,5 +4067,8 @@
    "niv": "D",
    "img": "img/q/t11-12.jpg"
   }
- ]
+ ],
+ "taules": {
+  "sim": {"c": "Símil hidràulic", "g": 1, "h": ["Concepte elèctric", "Equivalent hidràulic"], "f": [["Tensió (V)", "Pressió de l'aigua"], ["Intensitat (A)", "Cabal"], ["Resistència (Ω)", "Escanyament o rugositat de la canonada"], ["Caiguda de tensió (V)", "Pèrdua de càrrega"], ["Càrrega elèctrica (C)", "Quantitat o volum d'aigua"], ["Potència (W, kW)", "Reacció del raig d'aigua (pressió × cabal)"], ["Energia (kWh)", "Volum total d'aigua que ha circulat en un temps"], ["Generador", "Bomba d'aigua"], ["Interruptor", "Vàlvula"], ["Motor", "Turbina"], ["Circuit obert", "Vàlvula tancada: no hi circula aigua"], ["Circuit tancat", "Vàlvula oberta: hi circula aigua"]]}
+ }
 }

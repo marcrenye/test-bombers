@@ -134,7 +134,8 @@
    "a": 0,
    "e": "L'article 15 estructura el cos en quatre escales:\n• Escala superior: inspector/a (A1).\n• Escala executiva: sotsinspector/a (A2). ✔\n• Escala tècnica: oficial/a, sergent/a, caporal/a i bomber/a de primera (C1).\n• Escala bàsica: bomber/a (desapareixerà quan tothom passi a bomber/a de primera).\nParany: oficial, sergent, caporal i bomber de primera són de la tècnica, no de l'executiva.",
    "p": "118",
-   "niv": "F"
+   "niv": "F",
+   "t": [["acc", [6, 7]]]
   },
   {
    "id": "t06-o008",
@@ -324,7 +325,8 @@
    "a": 0,
    "e": "Segons el quadre d'escales de la Llei 5/1994, només dues escales exerceixen com a cap de guàrdia:\n• Escala superior: direcció i comandament quan exerceix com a cap de guàrdia.\n• Escala executiva: comandament quan exerceix com a cap de guàrdia.\n• Escala tècnica: inspecció i comandament d'unitats operatives i logístiques, però no fa de cap de guàrdia.\nPer tant, la resposta és superior i executiva. ✔",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esc", [0, 1]]]
   },
   {
    "id": "t06-o018",
@@ -343,7 +345,8 @@
    "a": 0,
    "e": "L'article 15 estructura el cos en quatre escales:\n• Escala superior: inspector/a (A1).\n• Escala executiva: sotsinspector/a (A2).\n• Escala tècnica: oficial/a, sergent/a, caporal/a i bomber/a de primera (C1). ✔\n• Escala bàsica: bomber/a (desapareixerà quan tothom passi a bomber/a de primera).\nParany: sotsinspector és de l'executiva, i oblidar el bomber de primera fa incompleta la llista.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", [4, 5]]]
   },
   {
    "id": "t06-o019",
@@ -533,7 +536,8 @@
    "a": 1,
    "e": "Cada pla especial de la Generalitat cobreix un risc concret:\n• PLASEQCAT: emergències químiques (accidents greus amb substàncies perilloses). ✔\n• NEUCAT: nevades.\n• INFOCAT: incendis forestals.\n• QUIMICAT: no existeix.",
    "p": "126",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esp", 7]]
   },
   {
    "id": "t06-o029",
@@ -940,7 +944,8 @@
    "a": 2,
    "e": "Segons el quadre d'escales de la Llei 5/1994:\n• Escala superior: direcció, coordinació i orientació d'unitats tècniques i operatives, a nivell superior.\n• Escala executiva: coordinació i comandament d'unitats tècniques i operatives, a nivell intermedi. ✔\n• Escala tècnica: funcions operatives de prevenció, extinció i salvaments, i suport sanitari; inspecció i comandament d'unitats operatives i logístiques.\n• Escala de suport: suport operatiu i funcions auxiliars o complementàries.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esc", 1]]
   },
   {
    "id": "t06-g011",
@@ -956,7 +961,8 @@
    "a": 1,
    "e": "Segons el quadre d'accés del temari:\n• TECOR, TEOV i TELOG: escala de suport, grup C1 (batxillerat o grau mitjà). ✔\n• EPAF: escala de suport, grup C2 (ESO). ✔\n• Bomber/a de 1a, caporal/a, sergent/a i oficial/a: escala tècnica, grup C1.\n• Sotsinspector/a: escala executiva, grup A2 (la Llei encara diu B).\n• Inspector/a: escala superior, grup A1.\nLes quatre categories són, doncs, de l'escala de suport.",
    "p": "118",
-   "niv": "F"
+   "niv": "F",
+   "t": [["acc", [0, 1, 3, 2]]]
   },
   {
    "id": "t06-g012",
@@ -972,7 +978,8 @@
    "a": 3,
    "e": "Segons el quadre d'accés del temari:\n• TECOR, TEOV i TELOG: escala de suport, grup C1 (batxillerat o grau mitjà).\n• EPAF: escala de suport, grup C2 (ESO). ✔\n• Bomber/a de 1a, caporal/a, sergent/a i oficial/a: escala tècnica, grup C1.\n• Sotsinspector/a: escala executiva, grup A2 (la Llei encara diu B).\n• Inspector/a: escala superior, grup A1.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", 2]]
   },
   {
    "id": "t06-g013",
@@ -1004,7 +1011,8 @@
    "a": 3,
    "e": "Per a la promoció interna dins l'escala tècnica cal una antiguitat de 2 anys i un curs selectiu. Per a sotsinspector i inspector en calen 3.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", 5]]
   },
   {
    "id": "t06-g015",
@@ -1020,7 +1028,8 @@
    "a": 1,
    "e": "Es pot reservar fins a un 65% de les places per als membres del cos amb un mínim de 3 anys d'antiguitat en la categoria immediatament inferior.",
    "p": "118-119",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", [7, 9]]]
   },
   {
    "id": "t06-g016",
@@ -1516,7 +1525,8 @@
    "a": 1,
    "e": "Segons el quadre resum dels tipus de plans:\n• PROCICAT i plans especials de la Generalitat: informe previ de la CPCC, aprovació del Govern i homologació de la CNPC. ✔\n• Plans municipals (PBEM, PAM i PEM): aprovació del ple municipal i homologació de la CPCC.\n• Plans d'autoprotecció: homologació de la CPCC, amb l'informe previ de l'ajuntament.\nLa comissió municipal (CPCM) només fa l'informe previ dels plans municipals, si n'hi ha.",
    "p": "126",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tra", [0, 2]]]
   },
   {
    "id": "t06-g047",
@@ -1548,7 +1558,8 @@
    "a": 1,
    "e": "Cada pla especial de la Generalitat cobreix un risc concret:\n• INUNCAT: inundacions. ✔\n• NEUCAT: nevades.\n• CAMCAT: contaminació del mar.\n• SISMICAT: terratrèmols.",
    "p": "126",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esp", 4]]
   },
   {
    "id": "t06-g049",
@@ -1804,7 +1815,8 @@
    "a": 1,
    "e": "Segons el capítol VI de la Llei 4/1997:\n• Infraccions molt greus: fins a 601.012 €. ✔\n• Infraccions greus: fins a 150.253 €.\n• Infraccions lleus: fins a 6.010 €.\nPotestat sancionadora:\n• Alcalde d'un municipi de menys de 20.000 habitants: fins a 12.020 €.\n• Alcalde d'un municipi de més de 20.000 habitants: fins a 60.101 €.\n• Conseller/a d'Interior: fins a 150.253 €.\n• Govern: fins a 601.012 €.",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["inf", 0]]
   },
   {
    "id": "t06-g065",
@@ -1820,7 +1832,8 @@
    "a": 3,
    "e": "Segons el capítol VI de la Llei 4/1997:\n• Infraccions molt greus: fins a 601.012 €.\n• Infraccions greus: fins a 150.253 €.\n• Infraccions lleus: fins a 6.010 €.\nPotestat sancionadora:\n• Alcalde d'un municipi de menys de 20.000 habitants: fins a 12.020 €.\n• Alcalde d'un municipi de més de 20.000 habitants: fins a 60.101 €. ✔\n• Conseller/a d'Interior: fins a 150.253 €.\n• Govern: fins a 601.012 €.",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pot", 1]]
   },
   {
    "id": "t06-g066",
@@ -1948,7 +1961,8 @@
    "a": 0,
    "e": "Segons el quadre d'estructura del cos de Bombers, cada escala té les seves funcions:\n• Escala superior: direcció, coordinació i orientació d'unitats tècniques i operatives. Comandament: direcció i comandament quan exerceix com a cap de guàrdia. ✔\n• Escala executiva: coordinació i comandament d'unitats tècniques i operatives. Comandament: quan exerceix com a cap de guàrdia.\n• Escala tècnica: funcions operatives de prevenció, extinció i salvaments, i suport sanitari en emergències. Comandament: inspecció i comandament d'unitats operatives i logístiques.\n• Escala de suport: suport operatiu en prevenció, extinció i salvaments, i funcions auxiliars o complementàries.",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esc", 0]]
   },
   {
    "id": "t06-g074",
@@ -1964,7 +1978,8 @@
    "a": 1,
    "e": "Segons el quadre d'estructura del cos de Bombers, cada escala té les seves funcions:\n• Escala superior: direcció, coordinació i orientació d'unitats tècniques i operatives. Comandament: direcció i comandament quan exerceix com a cap de guàrdia.\n• Escala executiva: coordinació i comandament d'unitats tècniques i operatives. Comandament: quan exerceix com a cap de guàrdia.\n• Escala tècnica: funcions operatives de prevenció, extinció i salvaments, i suport sanitari en emergències. Comandament: inspecció i comandament d'unitats operatives i logístiques. ✔\n• Escala de suport: suport operatiu en prevenció, extinció i salvaments, i funcions auxiliars o complementàries.\nParany: fer de cap de guàrdia és de les escales superior i executiva.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esc", 2]]
   },
   {
    "id": "t06-g075",
@@ -1996,7 +2011,8 @@
    "a": 3,
    "e": "El temari aclareix que, com que exigeix titulació universitària, la categoria de sotsinspector/a s'ha d'entendre integrada en el subgrup A2. L'A1 correspon a inspector/a.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", [6, 7]]]
   },
   {
    "id": "t06-g077",
@@ -2012,7 +2028,8 @@
    "a": 0,
    "e": "Per a la promoció interna dins l'escala tècnica el curs de l'ISPC és selectiu. El curs selectiu més pràctiques és el de les convocatòries d'accés lliure.",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["acc", 5]]
   },
   {
    "id": "t06-g078",
@@ -2028,7 +2045,8 @@
    "a": 2,
    "e": "Les categories de l'escala de suport tenen convocatòria lliure per concurs-oposició, amb curs selectiu i pràctiques a l'ISPC.",
    "p": "118",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", [0, 1, 3, 2]]]
   },
   {
    "id": "t06-g079",
@@ -2044,7 +2062,8 @@
    "a": 3,
    "e": "Es pot reservar fins al 65% de les places per a membres del cos amb un mínim de 3 anys d'antiguitat en la categoria immediatament inferior. Trampa: 2 anys és el requisit per a caporal, sergent i oficial.",
    "p": "118-119",
-   "niv": "N"
+   "niv": "N",
+   "t": [["acc", [7, 9]]]
   },
   {
    "id": "t06-g080",
@@ -2428,7 +2447,8 @@
    "a": 2,
    "e": "L'aprovació dels plans especials correspon al Govern, amb l'informe previ de la Comissió de Protecció Civil de Catalunya; la CNPC els homologa.",
    "p": "125",
-   "niv": "N"
+   "niv": "N",
+   "t": [["tra", 2]]
   },
   {
    "id": "t06-g104",
@@ -2476,7 +2496,8 @@
    "a": 1,
    "e": "Cada pla especial de la Generalitat cobreix un risc concret:\n• TRANSCAT: transport de mercaderies perilloses. ✔\n• PLASEQCAT: emergències químiques.\n• RADCAT: emergències radiològiques.\n• SISMICAT: terratrèmols.",
    "p": "126",
-   "niv": "F"
+   "niv": "F",
+   "t": [["esp", 10]]
   },
   {
    "id": "t06-g107",
@@ -2655,7 +2676,8 @@
    "a": 2,
    "e": "Segons la Llei 5/1994, la categoria de sotsinspector/a forma part de l'escala executiva (grup A2), mentre que la d'inspector/a és de l'escala superior. Una escala sotsexecutiva no existeix.",
    "p": "118",
-   "niv": "F"
+   "niv": "F",
+   "t": [["acc", [6, 7]]]
   },
   {
    "id": "t06-o043",
@@ -2708,7 +2730,8 @@
    "a": 1,
    "e": "Segons el quadre resum, cada òrgan té un paper diferent en el PBEM:\n• Comissió de Protecció Civil de Catalunya (CPCC): l'homologa. ✔\n• Ple municipal: l'aprova.\n• Comissió municipal de protecció civil: només en fa l'informe previ, si n'hi ha.\n• Comissió Nacional de Protecció Civil: homologa el PROCICAT i els plans especials de la Generalitat, no els municipals.",
    "p": "126",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tra", 1]]
   },
   {
    "id": "t06-d003",
@@ -2742,7 +2765,8 @@
    "a": 2,
    "e": "El quadre indica que el RADCAT cobreix les emergències radiològiques però no les de les centrals nuclears, que corresponen al PENTA. Les opcions que hi inclouen les centrals o el fan compartir amb el PENTA inverteixen aquesta exclusió, i les emergències químiques són del PLASEQCAT.",
    "p": "126",
-   "niv": "N"
+   "niv": "N",
+   "t": [["esp", 8]]
   },
   {
    "id": "t06-d005",
@@ -2827,7 +2851,8 @@
    "a": 1,
    "e": "Segons el capítol VI de la Llei 4/1997:\n• Infraccions molt greus: fins a 601.012 €.\n• Infraccions greus: fins a 150.253 €.\n• Infraccions lleus: fins a 6.010 €.\nPotestat sancionadora:\n• Alcalde d'un municipi de menys de 20.000 habitants: fins a 12.020 €.\n• Alcalde d'un municipi de més de 20.000 habitants: fins a 60.101 €.\n• Conseller/a d'Interior: fins a 150.253 €. ✔\n• Govern: fins a 601.012 €.\nEl límit del conseller/a coincideix amb el de les infraccions greus; 120.202 € no surt al quadre.",
    "p": "131",
-   "niv": "N"
+   "niv": "N",
+   "t": [["pot", 2]]
   },
   {
    "id": "t06-d010",
@@ -3014,7 +3039,8 @@
    "a": 0,
    "e": "Segons el quadre d'accés del temari:\n• Bomber/a de 1a: grup C1, convocatòria lliure per oposició o concurs-oposició, amb curs selectiu i pràctiques. ✔\n• EPAF: grup C2 (escala de suport).\n• Sergent/a i oficial/a: promoció interna amb 2 anys d'antiguitat i curs selectiu.\nEl distractor «només concurs-oposició, sense pràctiques» no és el que diu el quadre.",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["acc", 4]]
   },
   {
    "id": "t06-d021",
@@ -3538,7 +3564,8 @@
    "a": 0,
    "e": "Tràmit dels plans de protecció civil:\n• Municipals (PBEM, PAM i PEM): aprovació del ple municipal i homologació de la CPCC. ✔\n• Generalitat (PROCICAT i especials): aprovació del Govern i homologació de la CNPC.",
    "p": "126",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tra", 3]]
   },
   {
    "id": "t06-g143",
@@ -3554,7 +3581,8 @@
    "a": 1,
    "e": "Tràmit del PROCICAT:\n• Informe previ de la Comissió de Protecció Civil de Catalunya, aprovació del Govern i homologació de la Comissió Nacional. ✔\n• El Parlament només en rep informació anual.",
    "p": "126",
-   "niv": "D"
+   "niv": "D",
+   "t": [["tra", 0]]
   },
   {
    "id": "t06-g144",
@@ -3570,7 +3598,8 @@
    "a": 3,
    "e": "Plans especials de la Generalitat:\n• CAMCAT: contaminació del mar. ✔\n• AEROCAT: emergències aeronàutiques; allaus, ALLAUCAT.\n• RADCAT: riscos radiològics; les centrals nuclears tenen el PENTA.\n• TRANSCAT: transport de matèries perilloses.",
    "p": "126",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esp", 2]]
   },
   {
    "id": "t06-g145",
@@ -3586,7 +3615,8 @@
    "a": 2,
    "e": "Plans municipals segons el risc:\n• PAM: aplica al municipi un pla especial de la Generalitat. ✔\n• PEM: risc concret sense pla especial.\n• PBEM: aplica el PROCICAT, amb caràcter general.\n• PAU: l'autoprotecció del mateix centre.",
    "p": "126",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esp", 7]]
   },
   {
    "id": "t06-g146",
@@ -3634,7 +3664,8 @@
    "a": 0,
    "e": "Potestat sancionadora (Llei 4/1997):\n• Alcalde, menys de 20.000 habitants: fins a 12.020 €. ✔\n• Alcalde, més de 20.000: fins a 60.101 €.\n• Conseller: fins a 150.253 €. Govern: fins a 601.012 €.",
    "p": "131",
-   "niv": "D"
+   "niv": "D",
+   "t": [["pot", 0]]
   },
   {
    "id": "t06-g150",
@@ -3650,7 +3681,8 @@
    "a": 3,
    "e": "Sancions de protecció civil:\n• Lleus: fins a 6.010 €. Greus: fins a 150.253 €. Molt greus: fins a 601.012 €. ✔\n• 12.020 i 60.101 € són els límits dels alcaldes.",
    "p": "131",
-   "niv": "D"
+   "niv": "D",
+   "t": [["inf", [0, 1, 2]]]
   },
   {
    "id": "t06-g151",
@@ -3762,7 +3794,8 @@
    "a": 2,
    "e": "Quadre de promoció interna:\n• Caporal, sergent i oficial: escala tècnica, C1, 2 anys. ✔\n• Sotsinspector i inspector: grau universitari i 3 anys.",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["acc", 5]]
   },
   {
    "id": "t06-g158",
@@ -3778,7 +3811,8 @@
    "a": 3,
    "e": "Quadre de categories:\n• Escala superior: inspector (A1).\n• Escala executiva: sotsinspector (A2). ✔\n• Escala tècnica: oficial, sergent, caporal i bomber de primera (C1).",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["acc", [6, 7]]]
   },
   {
    "id": "t06-g159",
@@ -3794,7 +3828,8 @@
    "a": 2,
    "e": "Escala de suport:\n• TECOR, TEOV i TELOG: grup C1, batxillerat o grau mitjà.\n• EPAF: grup C2, amb l'ESO. ✔",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["acc", 2]]
   },
   {
    "id": "t06-g160",
@@ -3810,7 +3845,8 @@
    "a": 0,
    "e": "Funcions de cada escala:\n• Superior: direcció, coordinació i orientació.\n• Executiva: coordinació i comandament. ✔\n• Tècnica: tasques operatives, inspecció i comandament d'unitats operatives i logístiques.",
    "p": "118",
-   "niv": "D"
+   "niv": "D",
+   "t": [["esc", 1]]
   },
   {
    "id": "t06-g161",
@@ -3922,7 +3958,8 @@
    "a": 1,
    "e": "Cal aplicar l'agreujant:\n• Pas 1: negar-se a fer prestacions personals és una infracció greu.\n• Pas 2: si durant un pla activat posa la vida en perill, passa a molt greu.\n• Pas 3: molt greu, fins a 601.012 €, i en aquesta quantia només arriba el Govern. ✔",
    "p": "131",
-   "niv": "M"
+   "niv": "M",
+   "t": [["inf", 0], ["pot", 3]]
   },
   {
    "id": "t06-g169",
@@ -3954,7 +3991,8 @@
    "a": 3,
    "e": "Encadenament de plans:\n• Pas 1: el PEM existeix mentre no hi ha pla especial; després passa a ser un PAM.\n• Pas 2: tots els plans municipals els homologa la CPCC. ✔\n• La CNPC homologa els de la Generalitat.",
    "p": "125-126-127",
-   "niv": "M"
+   "niv": "M",
+   "t": [["tra", 3]]
   },
   {
    "id": "t06-g171",
@@ -4018,7 +4056,16 @@
    "a": 0,
    "e": "Promoció interna a sotsinspector:\n• Pas 1: fins al 65 % de les places: 40 × 0,65 = 26.\n• Pas 2: 3 anys d'antiguitat en la categoria immediatament inferior, la d'oficial. ✔\n• 2 anys és l'antiguitat de caporal, sergent i oficial.",
    "p": "118-119",
-   "niv": "M"
+   "niv": "M",
+   "t": [["acc", 7]]
   }
- ]
+ ],
+ "taules": {
+  "esc": {"c": "Escales del cos de Bombers", "g": 1, "h": ["Escala", "Funcions", "Nivell", "Comandament"], "f": [["Superior", "Direcció, coordinació i orientació d'unitats tècniques i operatives", "Superior", "Direcció i comandament quan exerceix de cap de guàrdia"], ["Executiva", "Coordinació i comandament d'unitats tècniques i operatives", "Intermedi", "Comandament quan exerceix de cap de guàrdia"], ["Tècnica", "Operatives en prevenció, extinció i salvaments; suport sanitari", "–", "Inspecció i comandament d'unitats operatives i logístiques"], ["Suport", "Suport operatiu, i funcions auxiliars o complementàries", "–", "–"]]},
+  "acc": {"c": "Accés i promoció interna", "g": 1, "h": ["Categoria", "Escala", "Grup", "Titulació", "Antiguitat", "Curs ISPC", "Convocatòria"], "f": [["TECOR", "Suport", "C1", "BTX o grau mitjà", "–", "Selectiu i pràctiques", "Lliure, concurs oposició"], ["TEOV", "Suport", "C1", "BTX o grau mitjà", "–", "Selectiu i pràctiques", "Lliure, concurs oposició"], ["EPAF", "Suport", "C2", "ESO", "–", "Selectiu i pràctiques", "Lliure, concurs oposició"], ["TELOG", "Suport", "C1", "BTX o grau mitjà", "–", "Selectiu i pràctiques", "Lliure, concurs oposició"], ["Bomber/a 1a", "Tècnica", "C1", "BTX o grau mitjà", "–", "Selectiu i pràctiques", "Lliure, oposició o concurs oposició"], ["Caporal/a, sergent/a i oficial/a", "Tècnica", "C1", "BTX o grau mitjà", "2 anys", "Selectiu", "Interna, concurs oposició"], ["Sotsinspector/a (lliure)", "Executiva", "A2/B", "Grau universitari", "–", "Selectiu i pràctiques", "Lliure, concurs oposició"], ["Sotsinspector/a (interna)", "Executiva", "A2/B", "Grau universitari", "3 anys", "Selectiu", "Interna, concurs oposició (65 %)"], ["Inspector/a (lliure)", "Superior", "A1", "Grau universitari", "–", "Selectiu i pràctiques", "Lliure, concurs oposició"], ["Inspector/a (interna)", "Superior", "A1", "Grau universitari", "3 anys", "Selectiu", "Interna, concurs oposició (65 %)"]]},
+  "tra": {"c": "Tràmits dels plans de protecció civil", "h": ["Pla", "Informe previ", "Aprovació", "Homologació"], "f": [["PROCICAT", "CPCC", "Govern", "CNPC"], ["PBEM", "CPCM (si n'hi ha)", "Ple municipal", "CPCC"], ["Especials de la Generalitat", "CPCC", "Govern", "CNPC"], ["PAM", "CPCM (si n'hi ha)", "Ple municipal", "CPCC"], ["PEM", "CPCM (si n'hi ha)", "Ple municipal", "CPCC"]]},
+  "esp": {"c": "Plans especials de la Generalitat", "g": 1, "h": ["Pla", "Risc"], "f": [["AEROCAT", "Emergències aeronàutiques"], ["ALLAUCAT", "Allaus"], ["CAMCAT", "Contaminació del mar"], ["INFOCAT", "Incendis forestals"], ["INUNCAT", "Inundacions"], ["NEUCAT", "Nevades"], ["Pandèmies", "Emergències per pandèmies"], ["PLASEQCAT i PLASEQTA", "Emergències químiques"], ["RADCAT", "Emergències radiològiques (no centrals nuclears, PENTA)"], ["SISMICAT", "Terratrèmols"], ["TRANSCAT", "Transport de matèries perilloses"], ["VENTCAT", "Vent"]]},
+  "inf": {"c": "Sancions de la Llei 4/1997", "h": ["Infracció", "Fins a"], "f": [["Molt greu", "601.012 €"], ["Greu", "150.253 €"], ["Lleu", "6.010 €"]]},
+  "pot": {"c": "Potestat sancionadora", "h": ["Qui sanciona", "Fins a"], "f": [["Alcalde, menys de 20.000 hab.", "12.020 €"], ["Alcalde, més de 20.000 hab.", "60.101 €"], ["Conseller/a", "150.253 €"], ["Govern", "601.012 €"]]}
+ }
 }

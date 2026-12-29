@@ -689,7 +689,8 @@
    "a": 0,
    "e": "Cal marcar el punt amb una gran V d'uns 50 cm, que indica la presència d'una víctima potencial, viva o morta, sense confirmar.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 0]]
   },
   {
    "id": "t30-g044",
@@ -705,7 +706,8 @@
    "a": 1,
    "e": "Segons el manual (5), sota la V de marcatge s'anota:\n• L - n: nombre de víctimes vives confirmades.\n• D - n: nombre de víctimes mortes confirmades. «D - 2» vol dir dues víctimes mortes confirmades. ✔",
    "p": "18",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 2]]
   },
   {
    "id": "t30-g045",
@@ -721,7 +723,8 @@
    "a": 1,
    "e": "Segons el manual (5), el marcatge s'actualitza a mesura que avança el rescat:\n• Pas 1: ratllar la línia anterior («L - 2»).\n• Pas 2: escriure el nombre que queda pendent («L - 1»). ✔\nNo s'afegeix «L + 1», no s'esborra la V i no s'espera al final.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 3]]
   },
   {
    "id": "t30-g046",
@@ -737,7 +740,8 @@
    "a": 0,
    "e": "Quan totes les línies han estat ratllades, s'entén que totes les víctimes detectades han estat evacuades i la zona queda revisada ('Clear').",
    "p": "18",
-   "niv": "F"
+   "niv": "F",
+   "t": [["mar", 4]]
   },
   {
    "id": "t30-g047",
@@ -1581,7 +1585,8 @@
    "a": 0,
    "e": "La V d'uns 50 cm indica la presència d'una víctima potencial, tant viva com morta, encara sense confirmar.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["mar", 0]]
   },
   {
    "id": "t30-g095",
@@ -2009,7 +2014,8 @@
    "a": 0,
    "e": "Segons el manual (5), el marcatge s'actualitza ratllant la línia i escrivint el que queda pendent:\n• L - 3: de 3 vives se'n rescaten 2 → es ratlla i s'escriu «L - 1».\n• D - 1: la víctima morta encara no s'ha evacuat → es manté.\nCorrecta: ratllar «L - 3», escriure «L - 1» i mantenir «D - 1». ✔ La zona només és «Clear» quan totes les línies L i D estan ratllades, i la V no s'esborra.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["mar", 3]]
   },
   {
    "id": "t30-d010",
@@ -2651,7 +2657,8 @@
    "a": 1,
    "e": "Marcatge de víctimes:\n• L: vives. D: mortes. Una línia ratllada ja no val.\n• Es queden pendents les línies sense ratllar: 1 viva i 2 mortes. ✔",
    "p": "17-18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["mar", [1, 2, 3]]]
   },
   {
    "id": "t30-g138",
@@ -2811,7 +2818,8 @@
    "a": 2,
    "e": "El marcatge s'actualitza ratllant la línia anterior i escrivint-ne una de nova:\n• Vives: de 3 en surten 2 i l'altra mor: no en queda cap. Totes les línies L es ratllen.\n• Mortes: n'hi havia 1 i ara n'hi ha 2: es ratlla «D - 1» i s'escriu «D - 2». ✔",
    "p": "18",
-   "niv": "M"
+   "niv": "M",
+   "t": [["mar", 2]]
   },
   {
    "id": "t30-g148",
@@ -3065,5 +3073,8 @@
    "niv": "D",
    "img": "img/q/t30-09.jpg"
   }
- ]
+ ],
+ "taules": {
+  "mar": {"c": "Marcatge de víctimes", "h": ["Marca", "Què vol dir"], "f": [["V", "Lloc amb víctimes potencials, sense confirmar"], ["L - n", "Nombre de víctimes vives confirmades"], ["D - n", "Nombre de víctimes mortes confirmades"], ["Línia ratllada", "S'ha rescatat algú: s'escriu el nombre nou"], ["Tot ratllat", "Totes les víctimes detectades han estat rescatades"]]}
+ }
 }

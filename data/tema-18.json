@@ -113,7 +113,8 @@
    "a": 0,
    "e": "A la taula resum dels vehicles terrestres (apartat 2.1) cada acrònim té una funció:\n• FRQ: furgó de risc químic (funció NRBQ). ✔\n• NRBQ: no és l'acrònim d'un vehicle, sinó el tipus de risc.\n• FSV: furgó de salvaments varis.\n• UPC: unitat de personal i càrrega.",
    "p": "6",
-   "niv": "F"
+   "niv": "F",
+   "t": [["res", 5]]
   },
   {
    "id": "t18-g008",
@@ -209,7 +210,8 @@
    "a": 2,
    "e": "La BUL té una capacitat d'aigua d'entre 1.000 i 1.650 litres.",
    "p": "8-9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[0, 1]]]]
   },
   {
    "id": "t18-g014",
@@ -241,7 +243,8 @@
    "a": 3,
    "e": "Segons les fitxes del capítol 3, cada autobomba té les seves limitacions:\n• BUL: capacitat d'extinció limitada. ✔\n• BUP: menys maniobrable en entorns molt estrets o d'accés difícil.\n• BRP: menys maniobrable en ciutat.\n• BNP: poca capacitat d'accés en terrenys difícils, baixa maniobrabilitat i poc material.\nParany: la BUL és justament la més compacta i maniobrable.",
    "p": "9",
-   "niv": "F"
+   "niv": "F",
+   "t": [["aut", [[0, 5]]]]
   },
   {
    "id": "t18-g016",
@@ -273,7 +276,8 @@
    "a": 2,
    "e": "Segons les fitxes del capítol 3, cada autobomba té les seves limitacions:\n• BUL: capacitat d'extinció limitada.\n• BUP: menys maniobrable en entorns molt estrets o d'accés difícil. ✔\n• BRP: menys maniobrable en ciutat.\n• BNP: poca capacitat d'accés en terrenys difícils, baixa maniobrabilitat i poc material.",
    "p": "10",
-   "niv": "F"
+   "niv": "F",
+   "t": [["aut", [[1, 5]]]]
   },
   {
    "id": "t18-g018",
@@ -337,7 +341,8 @@
    "a": 0,
    "e": "Segons les fitxes del capítol 3, la tracció de cada autobomba és:\n• BUL: 4x2 (alguns models amb 4x4).\n• BUP: 4x2 (alguns models amb 4x4).\n• BRP: 4x4 reforçada, amb suspensió elevada. ✔\n• BNP: 4x2 o 6x4.",
    "p": "10-11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["aut", [[2, 3]]]]
   },
   {
    "id": "t18-g022",
@@ -353,7 +358,8 @@
    "a": 1,
    "e": "La BNP té una capacitat d'aigua entre 7.000 i 10.000 litres.",
    "p": "11-12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[3, 1]]]]
   },
   {
    "id": "t18-g023",
@@ -401,7 +407,8 @@
    "a": 3,
    "e": "La fitxa de la BNP indica 2 a 3 bombers, a diferència de les altres autobombes (3 a 6).",
    "p": "12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[3, 2]]]]
   },
   {
    "id": "t18-g026",
@@ -657,7 +664,8 @@
    "a": 3,
    "e": "Segons la taula de vehicles sanitaris (apartat 5.1):\n• A1 o convencionals: transport de pacients en llitera; 1 TES.\n• A2 o transport col·lectiu: transport no urgent; 1 TES.\n• B: suport vital bàsic; 2 TES. ✔\n• C: suport vital avançat; 1 TES + 1 infermer/a (+1 metge/essa).\n• VIR: atenció sanitària, sense transport; 1 TES + 1 metge/essa.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sani", 2]]
   },
   {
    "id": "t18-g042",
@@ -673,7 +681,8 @@
    "a": 0,
    "e": "Segons la taula de vehicles sanitaris (apartat 5.1):\n• A1 o convencionals: transport de pacients en llitera; 1 TES.\n• A2 o transport col·lectiu: transport no urgent; 1 TES.\n• B: suport vital bàsic; 2 TES.\n• C: suport vital avançat; 1 TES + 1 infermer/a (+1 metge/essa).\n• VIR: atenció sanitària, sense transport; 1 TES + 1 metge/essa. ✔",
    "p": "17-18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sani", 4]]
   },
   {
    "id": "t18-g043",
@@ -1121,7 +1130,8 @@
    "a": 1,
    "e": "Segons les fitxes del capítol 3, la tracció de cada autobomba és:\n• BUL: 4x2 (alguns models amb 4x4). ✔\n• BUP: 4x2 (alguns models amb 4x4).\n• BRP: 4x4 reforçada, amb suspensió elevada.\n• BNP: 4x2 o 6x4.\nCap autobomba té tracció 6x6 ni 6x4 en tots els models.",
    "p": "9",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[0, 3]]]]
   },
   {
    "id": "t18-g071",
@@ -1137,7 +1147,8 @@
    "a": 1,
    "e": "Segons les descripcions del capítol 3, la capacitat d'aigua de cada autobomba és:\n• BUL: entre 1.000 i 1.650 litres.\n• BUP: entre 3.000 i 4.000 litres. ✔\n• BRP: entre 3.000 i 4.000 litres.\n• BNP: entre 7.000 i 10.000 litres.",
    "p": "9-10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[1, 1]]]]
   },
   {
    "id": "t18-g072",
@@ -1185,7 +1196,8 @@
    "a": 1,
    "e": "Segons les fitxes del capítol 3, cada autobomba té uns punts forts:\n• BUL: maniobrabilitat i rapidesa d'accés en entorns urbans.\n• BUP: gran capacitat de càrrega i potència de bomba. ✔\n• BRP: gran polivalència, accessibilitat fora d'asfalt i capacitat de treball en pendents.\n• BNP: gran capacitat d'aigua, fonamental en serveis llargs o amb manca d'hidrants.",
    "p": "10",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[1, 4]]]]
   },
   {
    "id": "t18-g075",
@@ -1233,7 +1245,8 @@
    "a": 1,
    "e": "Segons les descripcions del capítol 3, la capacitat d'aigua de cada autobomba és:\n• BUL: entre 1.000 i 1.650 litres.\n• BUP: entre 3.000 i 4.000 litres.\n• BRP: entre 3.000 i 4.000 litres. ✔\n• BNP: entre 7.000 i 10.000 litres.",
    "p": "10-11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[2, 1]]]]
   },
   {
    "id": "t18-g078",
@@ -1249,7 +1262,8 @@
    "a": 3,
    "e": "Segons les fitxes del capítol 3, cada autobomba té les seves limitacions:\n• BUL: capacitat d'extinció limitada.\n• BUP: menys maniobrable en entorns molt estrets o d'accés difícil.\n• BRP: menys maniobrable en ciutat. ✔\n• BNP: poca capacitat d'accés en terrenys difícils, baixa maniobrabilitat i poc material.",
    "p": "11",
-   "niv": "F"
+   "niv": "F",
+   "t": [["aut", [[2, 5]]]]
   },
   {
    "id": "t18-g079",
@@ -1297,7 +1311,8 @@
    "a": 0,
    "e": "Segons les fitxes del capítol 3, la tracció de cada autobomba és:\n• BUL: 4x2 (alguns models amb 4x4).\n• BUP: 4x2 (alguns models amb 4x4).\n• BRP: 4x4 reforçada, amb suspensió elevada.\n• BNP: 4x2 o 6x4. ✔",
    "p": "12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", [[3, 3]]]]
   },
   {
    "id": "t18-g082",
@@ -1313,7 +1328,8 @@
    "a": 0,
    "e": "Segons la fitxa de la BNP:\n• Limitacions: poca capacitat d'accés en terrenys difícils, baixa maniobrabilitat i poc material.\n• Punt fort: gran capacitat d'aigua (7.000-10.000 litres).\nPer tant, «escassa capacitat d'aigua» no és cap limitació seva. ✔",
    "p": "12",
-   "niv": "F"
+   "niv": "F",
+   "t": [["aut", 3]]
   },
   {
    "id": "t18-g083",
@@ -1359,9 +1375,10 @@
     "Extinció"
    ],
    "a": 1,
-   "e": "Segons el quadre de serveis de l'AEA (apartat 4.2):\n• Salvament: salvament de persones en incendis, en col·lapses, evacuacions sanitàries amb llitera i salvaments amb grua lleugera. ✔\n• Extinció: incendis urbans (habitatge i industrials), sanejament de façanes i obertura d'habitatges.\n• Assistències tècniques: grua pesada, inspecció i revisió en alçada, sanejament de façanes i obertura d'habitatges.\nLa logística no és cap grup del quadre.",
+   "e": "Segons el quadre de serveis de l'AEA (apartat 4.2):\n• Salvament: salvament de persones en incendis, en col·lapses, evacuacions sanitàries amb llitera i salvaments amb grua lleugera. ✔\n• Extinció: incendis urbans (habitatge i industrials).\n• Assistències tècniques: grua pesada, inspecció i revisió en alçada, sanejament de façanes i obertura d'habitatges.\nLa logística no és cap grup del quadre.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aea", 0]]
   },
   {
    "id": "t18-g086",
@@ -1489,7 +1506,8 @@
    "a": 0,
    "e": "Segons la taula de vehicles sanitaris (apartat 5.1):\n• A1 o convencionals: transport de pacients en llitera; 1 TES.\n• A2 o transport col·lectiu: transport no urgent; 1 TES.\n• B: suport vital bàsic; 2 TES.\n• C: suport vital avançat; 1 TES + 1 infermer/a (+1 metge/essa). ✔\n• VIR: atenció sanitària, sense transport; 1 TES + 1 metge/essa.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sani", 3]]
   },
   {
    "id": "t18-g094",
@@ -1505,7 +1523,8 @@
    "a": 2,
    "e": "Segons la taula de vehicles sanitaris (apartat 5.1):\n• A1 o convencionals: transport de pacients en llitera; 1 TES.\n• A2 o transport col·lectiu: transport no urgent; 1 TES. ✔\n• B: suport vital bàsic; 2 TES.\n• C: suport vital avançat; 1 TES + 1 infermer/a (+1 metge/essa).\n• VIR: atenció sanitària, sense transport; 1 TES + 1 metge/essa.",
    "p": "18",
-   "niv": "F"
+   "niv": "F",
+   "t": [["sani", 1]]
   },
   {
    "id": "t18-g095",
@@ -1698,7 +1717,8 @@
    "a": 2,
    "e": "Segons el manual, el personal transportat és:\n• Mitjans terrestres en general: habitualment de 2 a 6 efectius.\n• Autobombes (característiques comunes), i també BUL, BUP i BRP: entre 3 i 6 bombers.\n• BNP: de 2 a 3 bombers.\nPer tant, la parella INCORRECTA és la que dona a la BNP entre 3 i 6 bombers. ✔",
    "p": "5, 8-9 i 12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", [[3, 2]]]]
   },
   {
    "id": "t18-d002",
@@ -1715,7 +1735,8 @@
    "a": 0,
    "e": "Segons les fitxes del capítol 3, la tracció de cada autobomba és:\n• BUL: 4x2 (alguns models amb 4x4).\n• BUP: 4x2 (alguns models amb 4x4).\n• BRP: 4x4 reforçada, amb suspensió elevada.\n• BNP: 4x2 o 6x4.\nPer tant, és INCORRECTA l'opció que atribueix a la BUP la tracció 4x4 reforçada amb suspensió elevada, que és la de la BRP; la resta de dades són correctes. ✔",
    "p": "9-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", [[1, 3]]]]
   },
   {
    "id": "t18-d003",
@@ -1732,7 +1753,8 @@
    "a": 3,
    "e": "Segons les descripcions del capítol 3, la capacitat d'aigua de cada autobomba és:\n• BUL: entre 1.000 i 1.650 litres.\n• BUP: entre 3.000 i 4.000 litres.\n• BRP: entre 3.000 i 4.000 litres.\n• BNP: entre 7.000 i 10.000 litres.\nL'opció INCORRECTA és la que dona a la BUL entre 1.650 i 3.000 litres: la BUL no supera els 1.650 litres. ✔",
    "p": "8-12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[0, 1]]]]
   },
   {
    "id": "t18-d004",
@@ -1749,7 +1771,8 @@
    "a": 1,
    "e": "Segons les fitxes del capítol 3, cada autobomba té uns punts forts:\n• BUL: maniobrabilitat i rapidesa d'accés en entorns urbans.\n• BUP: gran capacitat de càrrega i potència de bomba.\n• BRP: gran polivalència, accessibilitat fora d'asfalt i capacitat de treball en pendents. ✔\n• BNP: gran capacitat d'aigua, fonamental en serveis llargs o amb manca d'hidrants.",
    "p": "9-12",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[2, 4]]]]
   },
   {
    "id": "t18-d005",
@@ -1764,9 +1787,10 @@
     "Tant salvament com extinció."
    ],
    "a": 2,
-   "e": "Segons el quadre de serveis de l'AEA (apartat 4.2):\n• Salvament: salvament de persones en incendis, en col·lapses, evacuacions sanitàries amb llitera i salvaments amb grua lleugera.\n• Extinció: incendis urbans (habitatge i industrials), sanejament de façanes i obertura d'habitatges.\n• Assistències tècniques: grua pesada, inspecció i revisió en alçada, sanejament de façanes i obertura d'habitatges. ✔\nParany: la grua lleugera és salvament, però la grua pesada és assistència tècnica.",
+   "e": "Segons el quadre de serveis de l'AEA (apartat 4.2):\n• Salvament: salvament de persones en incendis, en col·lapses, evacuacions sanitàries amb llitera i salvaments amb grua lleugera.\n• Extinció: incendis urbans (habitatge i industrials).\n• Assistències tècniques: grua pesada, inspecció i revisió en alçada, sanejament de façanes i obertura d'habitatges. ✔\nParany: la grua lleugera és salvament, però la grua pesada és assistència tècnica.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aea", 2]]
   },
   {
    "id": "t18-d006",
@@ -1817,7 +1841,8 @@
    "a": 1,
    "e": "Segons la taula de vehicles sanitaris (apartat 5.1):\n• A1 o convencionals: transport de pacients en llitera; 1 TES.\n• A2 o transport col·lectiu: transport no urgent; 1 TES.\n• B: suport vital bàsic; 2 TES.\n• C: suport vital avançat; 1 TES + 1 infermer/a (+1 metge/essa).\n• VIR: atenció sanitària, sense transport; 1 TES + 1 metge/essa. ✔",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sani", 4]]
   },
   {
    "id": "t18-d009",
@@ -1834,7 +1859,8 @@
    "a": 2,
    "e": "Segons la taula de vehicles sanitaris (apartat 5.1):\n• A1 o convencionals: transport de pacients en llitera; 1 TES.\n• A2 o transport col·lectiu: transport no urgent; 1 TES.\n• B: suport vital bàsic; 2 TES.\n• C: suport vital avançat; 1 TES + 1 infermer/a (+1 metge/essa).\n• VIR: atenció sanitària, sense transport; 1 TES + 1 metge/essa.\nL'opció INCORRECTA atribueix el suport vital bàsic a l'A1; és del tipus B. ✔",
    "p": "17-18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sani", 0]]
   },
   {
    "id": "t18-d010",
@@ -1851,7 +1877,8 @@
    "a": 1,
    "e": "Segons la taula resum dels vehicles terrestres (apartat 2.1):\n• BNP: alimentació i extinció. ✔\n• AEA: incendis i salvaments.\n• BUL: extinció, salvaments i assistències tècniques d'àmbit urbà.\n• FRQ: risc NRBQ.",
    "p": "6",
-   "niv": "D"
+   "niv": "D",
+   "t": [["res", 3]]
   },
   {
    "id": "t18-d011",
@@ -2024,7 +2051,8 @@
    "a": 0,
    "e": "Acrònims dels vehicles terrestres:\n• FSV: furgó de salvaments varis. ✔\n• FRQ: furgó de risc químic.\n• AMB: ambulància.\n• BRP: bomba rural, per a extinció.",
    "p": "6",
-   "niv": "N"
+   "niv": "N",
+   "t": [["res", 4]]
   },
   {
    "id": "t18-g108",
@@ -2040,7 +2068,8 @@
    "a": 3,
    "e": "Acrònims dels vehicles terrestres:\n• AEA: autoescala automàtica. ✔\n• AMB: ambulància.\n• BNP: bomba nodrissa pesada.\n• UPC: unitat de personal i càrrega.",
    "p": "6",
-   "niv": "N"
+   "niv": "N",
+   "t": [["res", 6]]
   },
   {
    "id": "t18-g109",
@@ -2104,7 +2133,8 @@
    "a": 1,
    "e": "Autobombes i entorns:\n• BUL: compacta i maniobrable, per a cascs antics i carrers estrets. ✔\n• BUP: serveis urbans, però menys maniobrable.\n• BRP: tot terreny, menys maniobrable en ciutat.\n• BNP: gran volum, necessita espai.",
    "p": "8",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", 0]]
   },
   {
    "id": "t18-g113",
@@ -2120,7 +2150,8 @@
    "a": 2,
    "e": "Bomba nodrissa pesada (BNP):\n• Porta entre 7.000 i 10.000 litres i alimenta altres vehicles, essencial en zones sense hidrants. ✔\n• La BUL només en porta entre 1.000 i 1.650.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", 3]]
   },
   {
    "id": "t18-g114",
@@ -2136,7 +2167,8 @@
    "a": 3,
    "e": "Durada de l'aigua = volum / cabal:\n• 10.000 / 500 = 20 minuts. ✔",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aut", [[3, 1]]]]
   },
   {
    "id": "t18-g115",
@@ -2184,7 +2216,8 @@
    "a": 2,
    "e": "Serveis de l'autoescala:\n• Assistències tècniques: sanejament de façanes, obertura d'habitatges, inspecció en alçada i grua pesada. ✔\n• Extinció: incendis urbans.\n• Salvament: persones en incendis i col·lapses, i evacuacions amb llitera.",
    "p": "14",
-   "niv": "N"
+   "niv": "N",
+   "t": [["aea", 2]]
   },
   {
    "id": "t18-g118",
@@ -2232,7 +2265,8 @@
    "a": 2,
    "e": "Vehicles sanitaris:\n• C: suport vital avançat, amb TES i infermer/a (i metge/ssa). ✔\n• B: suport vital bàsic, amb 2 TES.\n• A1: transport en llitera.\n• A2: transport col·lectiu no urgent.",
    "p": "18",
-   "niv": "N"
+   "niv": "N",
+   "t": [["sani", 3]]
   },
   {
    "id": "t18-g121",
@@ -2296,7 +2330,8 @@
    "a": 1,
    "e": "Capacitats de la taula resum del manual:\n• BUL: 1.000 l. BUP: 4.000 l.\n• BRP: 3.000 l. BNP: 10.000 l. ✔",
    "p": "6",
-   "niv": "D"
+   "niv": "D",
+   "t": [["res", 2]]
   },
   {
    "id": "t18-g125",
@@ -2312,7 +2347,8 @@
    "a": 0,
    "e": "Personal transportat:\n• BUL, BUP i BRP: entre 3 i 6 bombers.\n• BNP: 2 o 3 bombers. ✔",
    "p": "8-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", [[3, 2]]]]
   },
   {
    "id": "t18-g126",
@@ -2328,7 +2364,8 @@
    "a": 3,
    "e": "Elecció de l'autobomba:\n• BNP: de 7.000 a 10.000 l i fins a 5.000 l/min a 10 bar. ✔\n• BRP i BUP: de 3.000 a 4.000 l. BUL: de 1.000 a 1.650 l.",
    "p": "9-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", 3]]
   },
   {
    "id": "t18-g127",
@@ -2360,7 +2397,8 @@
    "a": 2,
    "e": "Temps = volum / cabal:\n• 10.000 / 2.500 = 4 minuts. ✔\n• 2 minuts seria al cabal màxim de la bomba, 5.000 l/min.",
    "p": "11-12",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", [[3, 1]]]]
   },
   {
    "id": "t18-g129",
@@ -2376,7 +2414,8 @@
    "a": 0,
    "e": "Limitacions:\n• BUL: poca capacitat d'extinció. ✔\n• BUP: menys maniobrable en llocs estrets. BRP: menys maniobrable en ciutat.\n• BNP: mal accés en terreny difícil i poc material.",
    "p": "8-9",
-   "niv": "D"
+   "niv": "D",
+   "t": [["aut", [[0, 5]]]]
   },
   {
    "id": "t18-g130",
@@ -2424,7 +2463,8 @@
    "a": 0,
    "e": "Vehicles sanitaris:\n• A1 i A2: un TES. B: dos TES, suport vital bàsic.\n• C: un TES i un infermer, i també pot portar metge; suport vital avançat. ✔\n• VIR: un TES i un metge.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sani", [2, 3]]]
   },
   {
    "id": "t18-g134",
@@ -2440,7 +2480,8 @@
    "a": 2,
    "e": "Vehicles sanitaris:\n• A1: transport de pacients en llitera.\n• A2: transport col·lectiu no urgent. ✔\n• B: suport vital bàsic. C: suport vital avançat.",
    "p": "18",
-   "niv": "D"
+   "niv": "D",
+   "t": [["sani", 1]]
   },
   {
    "id": "t18-g135",
@@ -2584,7 +2625,8 @@
    "a": 0,
    "e": "Dotació de cada vehicle:\n• VIR: 1 tècnic i 1 metge; dona atenció sanitària, però no trasllada.\n• Tipus B, suport vital bàsic: 2 tècnics, i sí que trasllada.\n• Total: 3 tècnics i 1 metge. ✔",
    "p": "18",
-   "niv": "M"
+   "niv": "M",
+   "t": [["sani", [4, 2]]]
   },
   {
    "id": "t18-g144",
@@ -2600,7 +2642,8 @@
    "a": 2,
    "e": "Cal creuar punts forts i limitacions:\n• BRP: 4x4 reforçada, fora d'asfalt i en pendents, amb 3.000-4.000 litres.\n• BNP: 7.000-10.000 litres per a llocs sense hidrants, però amb poca capacitat d'accés en terreny difícil. ✔\n• BUL i BUP: són urbanes, normalment 4x2.",
    "p": "10-11-12",
-   "niv": "M"
+   "niv": "M",
+   "t": [["aut", [2, 3]]]
   },
   {
    "id": "t18-g145",
@@ -2617,7 +2660,8 @@
    "e": "Vehicles dibuixats:\n• 2, bomba nodrissa pesada (BNP): tres eixos i cabina curta. Reforç d'aigua on no hi ha hidrants. ✔\n• 1, bomba urbana pesada (BUP): entre 3.000 i 4.000 litres.\n• 3, furgó de salvament (FSV): porta material de rescat.",
    "p": "11-12",
    "niv": "D",
-   "img": "img/q/t18-01.jpg"
+   "img": "img/q/t18-01.jpg",
+   "t": [["aut", [[3, 1]]]]
   },
   {
    "id": "t18-g146",
@@ -2738,5 +2782,11 @@
    "niv": "D",
    "img": "img/q/t18-07.jpg"
   }
- ]
+ ],
+ "taules": {
+  "res": {"c": "Principals vehicles terrestres", "g": 1, "h": ["Acrònim", "Vehicle", "Aigua", "Funció"], "f": [["BUL", "Bomba urbana lleugera", "1.000 l", "Extinció, salvaments i assistències tècniques d'àmbit urbà"], ["BUP", "Bomba urbana pesada", "4.000 l", "Extinció, salvaments i assistències tècniques d'àmbit urbà"], ["BRP", "Bomba rural pesada", "3.000 l", "Extinció, salvaments i assistències tècniques d'àmbit urbà i forestal (4x4)"], ["BNP", "Bomba nodrissa pesada", "10.000 l", "Alimentació i extinció"], ["FSV", "Furgó de salvaments varis", "–", "Salvaments"], ["FRQ", "Furgó de risc químic", "–", "NRBQ"], ["AEA", "Autoescala automàtica", "–", "Incendis i salvaments"], ["UPC", "Unitat de personal i càrrega", "–", "Comandament"], ["AMB", "Ambulància", "–", "Sanitari"]]},
+  "aut": {"c": "Fitxes de les autobombes", "g": 1, "h": ["Vehicle", "Aigua", "Personal", "Tracció", "Punts forts", "Limitacions"], "f": [["BUL", "1.000 a 1.650 l", "3 a 6", "4x2 (alguns 4x4)", "Maniobrabilitat i rapidesa d'accés en entorns urbans", "Capacitat d'extinció limitada"], ["BUP", "3.000 a 4.000 l", "3 a 6", "4x2 (alguns 4x4)", "Gran capacitat de càrrega i potència de bomba", "Menys maniobrable en entorns molt estrets o d'accés difícil"], ["BRP", "3.000 a 4.000 l", "3 a 6", "4x4 reforçada, suspensió elevada", "Gran polivalència, accessibilitat fora d'asfalt, treball en pendents", "Menys maniobrable en ciutat"], ["BNP", "7.000 a 10.000 l", "2 a 3", "4x2 o 6x4", "Gran capacitat d'aigua, fonamental en serveis llargs o sense hidrants", "Poc accés en terrenys difícils, baixa maniobrabilitat, poc material"]]},
+  "sani": {"c": "Vehicles sanitaris", "h": ["Tipus", "Funció", "Personal"], "f": [["A1 o convencional", "Transport de pacients en llitera", "1 TES"], ["A2 o col·lectiu", "Transport no urgent", "1 TES"], ["B", "Suport vital bàsic", "2 TES"], ["C", "Suport vital avançat", "1 TES + 1 infermer/a (+1 metge/essa)"], ["VIR", "Atenció sanitària, sense transport", "1 TES + 1 metge/essa"]]},
+  "aea": {"c": "Serveis de l'autoescala", "h": ["Grup", "Serveis"], "f": [["Salvament", "Persones en incendis, col·lapses, evacuacions sanitàries amb llitera, salvaments amb grua lleugera"], ["Extinció", "Incendis urbans (habitatge i industrials)"], ["Assistències tècniques", "Sanejament de façanes, obertura d'habitatges, grua pesada, inspecció i revisió en alçada"]]}
+ }
 }
