@@ -752,7 +752,7 @@ function viewResult(){
   <div class="card"><h2 style="font-size:22px">Repàs: ${bad.length?bad.length+" preguntes per revisar":"cap error, perfecte!"}</h2>
     ${bad.map(x=>{const q=byId[x.id];return `<div class="rev"><div class="tags">${tagHtml(q)}</div><p><b>${esc(q.q)}</b></p>${q.img?`<details><summary class="lnk">🖼 Veure imatge</summary><img class="qimg" src="${esc(imgSrc(q.img))}" alt="Imatge de la pregunta" loading="lazy"></details>`:""}
       ${x.pick!==null?`<p style="color:var(--ko)">La teva: ${esc(q.o[x.pick])}</p>`:`<p class="hint">En blanc</p>`}
-      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint" style="white-space:pre-line">${esc(q.e)}</p>${taules(q)}<span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
+      <p style="color:var(--ok)">Correcta: ${esc(q.o[q.a])}</p><p class="hint" style="white-space:pre-line">${esc(q.e)}</p>${taules(q)}${q.eimg?`<a href="${esc(imgSrc(q.eimg))}" target="_blank" rel="noopener" title="Obrir l'esquema a mida completa"><img class="qimg" style="margin:4px 0 10px" src="${esc(imgSrc(q.eimg))}" alt="Esquema de l'explicació" loading="lazy"></a>`:""}<span class="ref">Tema ${q.tema}, pàg. ${esc(q.p)}</span></div>`}).join("")}
     ${bad.length?`<p class="hint" style="margin-top:12px">Totes aquestes preguntes ja són a l'apartat Errors.</p>`:""}
   </div>`;
   barIn.innerHTML=`<button class="btn s" id="er">Anar a errors</button><button class="btn p" id="nw">Nou test</button>`;

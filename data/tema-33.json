@@ -1121,7 +1121,8 @@
     "Quan el nombre de politges sigui parell, l'inici de la corda el fixarem a la càrrega."
    ],
    "a": 3,
-   "e": "Resposta oficial: amb nombre parell de politges, l'inici de la corda es fixa a la càrrega. El punt on es fixa l'inici de la corda determina quants trams sostenen la càrrega, així que és fals que l'avantatge mecànic no en depengui.",
+   "e": "L'avantatge mecànic és el nombre de trams de corda que aguanten la càrrega, i depèn d'on es fixa l'inici de la corda:\n• Nombre parell: l'inici va a la càrrega. Amb 2 politges, 3:1; al punt fix només seria 2:1. ✔\n• Nombre senar: l'inici va al punt fix. Amb 3 politges, 4:1; a la càrrega només seria 3:1.",
+   "eimg": "img/q/t33-e01.svg",
    "p": "7 i 10",
    "niv": "D"
   },
