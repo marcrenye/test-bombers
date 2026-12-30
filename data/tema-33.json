@@ -1064,7 +1064,8 @@
     "No es podrà muntar el polispast."
    ],
    "a": 1,
-   "e": "Un polispast combina politges fixes i mòbils. Si l'extrem de la corda es fixa a la politja mòbil, la càrrega queda sostinguda per 3 trams de corda: avantatge mecànic màxim de 3 (la configuració 2:1 no és la màxima).",
+   "e": "L'avantatge mecànic és el nombre de trams de corda que aguanten la càrrega:\n• Inici de la corda a la càrrega (o a la politja mòbil): 3 trams, avantatge de 3. ✔\n• Inici al punt fix: 2 trams, avantatge de 2; és més còmode perquè s'estira cap avall, però no és el màxim.",
+   "eimg": "img/q/t33-e02.svg",
    "p": "7 i 10",
    "niv": "D"
   },

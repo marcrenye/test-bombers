@@ -1681,7 +1681,8 @@
     "No es podrà muntar el polispast."
    ],
    "a": 1,
-   "e": "Amb una fixa i una mòbil, si la corda s'ancora a la politja mòbil la càrrega penja de 3 trams: AM = 3.",
+   "e": "L'avantatge mecànic és el nombre de trams de corda que aguanten la càrrega:\n• Inici de la corda a la càrrega (o a la politja mòbil): 3 trams, avantatge de 3. ✔\n• Inici al punt fix: 2 trams, avantatge de 2; és més còmode perquè s'estira cap avall, però no és el màxim.",
+   "eimg": "img/q/t33-e02.svg",
    "p": "35",
    "niv": "D"
   },
@@ -2004,7 +2005,8 @@
     "Serà R/4."
    ],
    "a": 0,
-   "e": "La força depèn de quants trams de corda sostenen la càrrega, i això depèn d'on s'ancora l'extrem fix (2 o 3 trams).",
+   "e": "La força depèn de quants trams de corda aguanten la càrrega, i això depèn d'on s'ancora l'extrem fix: ✔\n• A la càrrega (o a la politja mòbil): 3 trams, F = R/3.\n• Al sostre: 2 trams, F = R/2.\nR/2 només és certa en un dels dos casos, i no es pot assegurar.",
+   "eimg": "img/q/t33-e03.svg",
    "p": "35",
    "niv": "D"
   },
