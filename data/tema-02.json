@@ -248,7 +248,8 @@
    "a": 0,
    "e": "Cada norma regula una matèria diferent:\n• Llei 21/1987: incompatibilitats del personal al servei de la Generalitat. ✔\n• Decret 243/1995: reglament de règim disciplinari.\n• Llei 8/2006: conciliació de la vida personal, familiar i laboral.\n• Jornada i horaris: no és el que regula la Llei 21/1987.",
    "p": "4 i 21",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t02-g001",
@@ -4163,6 +4164,74 @@
    "p": "18-19",
    "niv": "N",
    "img": "img/q/t02-01.jpg"
+  },
+  {
+   "id": "t02-g222",
+   "tema": 2,
+   "of": null,
+   "q": "Segons l'article 1 del TREBEP, quin és l'objecte d'aquest Estatut pel que fa als funcionaris públics?",
+   "o": [
+    "Ordenar-ne la selecció a cada comunitat.",
+    "Regular-ne els horaris i les retribucions.",
+    "Fixar-ne el règim d'incompatibilitats.",
+    "Establir les bases del seu règim estatutari."
+   ],
+   "a": 3,
+   "e": "El TREBEP té dos objectes (article 1):\n• Funcionaris: establir les bases del règim estatutari. ✔\n• Personal laboral: determinar les normes que se li apliquen.\nTruc: l'Estat posa les bases i la Generalitat hi edifica a sobre amb el DL 1/1997.",
+   "p": "5",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t02-g223",
+   "tema": 2,
+   "of": null,
+   "q": "A més de les bases del règim estatutari dels funcionaris, quin altre objecte té el TREBEP?",
+   "o": [
+    "Determinar les normes aplicables al personal de les empreses concessionàries.",
+    "Determinar les normes aplicables al personal laboral de les administracions públiques.",
+    "Determinar les normes aplicables a les pensions dels empleats públics.",
+    "Determinar les normes aplicables als alts càrrecs i als membres del Govern."
+   ],
+   "a": 1,
+   "e": "El TREBEP té dos objectes (article 1):\n• Establir les bases del règim estatutari dels funcionaris públics.\n• Determinar les normes aplicables al personal laboral al servei de les administracions públiques. ✔\nEls alts càrrecs, les empreses concessionàries i les pensions no són objecte del TREBEP.",
+   "p": "5",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t02-g224",
+   "tema": 2,
+   "of": null,
+   "q": "Quin és l'objecte del Decret legislatiu 1/1997?",
+   "o": [
+    "Establir les bases del règim estatutari dels funcionaris de totes les administracions públiques.",
+    "Establir l'ordenació i la regulació de la funció pública de l'Administració de la Generalitat.",
+    "Establir les incompatibilitats del personal al servei de l'Administració de la Generalitat.",
+    "Establir el reglament disciplinari de la funció pública de l'Administració de la Generalitat."
+   ],
+   "a": 1,
+   "e": "Cada norma té el seu objecte:\n• DL 1/1997: ordenació i regulació de la funció pública de la Generalitat. ✔\n• TREBEP: bases del règim estatutari dels funcionaris.\n• Llei 21/1987: incompatibilitats.\n• Decret 243/1995: règim disciplinari.",
+   "p": "4-5",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t02-g225",
+   "tema": 2,
+   "of": null,
+   "q": "El Decret legislatiu 1/1997 ordena i regula la funció pública de la Generalitat en exercici de les competències que fixa:",
+   "o": [
+    "L'Estatut d'autonomia.",
+    "El TREBEP.",
+    "La Llei 31/1995.",
+    "El Parlament Europeu."
+   ],
+   "a": 0,
+   "e": "L'objecte del DL 1/1997 és l'ordenació i la regulació de la funció pública de la Generalitat, en exercici de les competències fixades per l'Estatut. ✔\nEl TREBEP és la llei estatal de bases, no la font de les competències de la Generalitat.",
+   "p": "5",
+   "niv": "F",
+   "ll": "obj"
   }
  ],
  "taules": {

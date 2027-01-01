@@ -379,7 +379,7 @@ function updBadge(){const b=document.getElementById("errBadge");const n=dueList(
 
 let cfg={temes:new Set(),tipus:"totes",n:20,sel:"noves",psel:new Set(),niv:new Set(),dm:"barra",dif:3};
 try{const v=+localStorage.getItem("bombers_dif");if([1,2,3,4,5].includes(v))cfg.dif=v;if(localStorage.getItem("bombers_dm")==="tria")cfg.dm="tria"}catch(e){}
-/* Tipus: totes · oficials · generades. Dificultat: "tria" = els nivells marcats (cap = tots) · "barra" = tots els nivells, barrejats segons MIX.
+/* Tipus: totes · oficials · generades · imatge · lleis (q.ll: "def" = definicions, "obj" = objecte i finalitat). Dificultat: "tria" = els nivells marcats (cap = tots) · "barra" = tots els nivells, barrejats segons MIX.
    Nivell: camp "niv" (F, N, D, M). Els temes encara sense nivell fan servir la marca antiga d:1 com a Difícil. */
 const NIV={F:"Fàcil",N:"Normal",D:"Difícil",M:"Molt difícil"};
 const nivOf=q=>q.niv||(q.d?"D":""),dura=q=>nivOf(q)==="D"||nivOf(q)==="M";
@@ -394,7 +394,7 @@ function repart(P,n){
   falta.forEach(([i,m])=>[0,1,2,3].filter(j=>j!==i).sort((a,b)=>Math.abs(a-i)-Math.abs(b-i)||(cfg.dif>=3?b-a:a-b)).forEach(j=>{const d=Math.min(m,hi[j]-c[j]);c[j]+=d;m-=d}));
   return K.map((k,i)=>[k,c[i],hi[i]]);
 }
-const filtT=q=>cfg.tipus==="imatge"?!!q.img:cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?!q.of:true;
+const filtT=q=>cfg.tipus==="lleis"?!!q.ll:cfg.tipus==="lleisdef"?q.ll==="def":cfg.tipus==="lleisobj"?q.ll==="obj":cfg.tipus==="imatge"?!!q.img:cfg.tipus==="oficials"?!!q.of:cfg.tipus==="generades"?!q.of:true;
 const filt=q=>filtT(q)&&(cfg.dm==="barra"||!cfg.niv.size||cfg.niv.has(nivOf(q)));
 let uiSave=false,uiDel=null,justDragged=false;
 const presetList=()=>Object.entries(store.presets).filter(([,v])=>!v.del).sort((a,b)=>(a[1].o??1e15+(a[1].c||0))-(b[1].o??1e15+(b[1].c||0)));
@@ -476,8 +476,9 @@ function viewSetup(){
     <p class="hint">El número indica quantes preguntes hi ha de cada tema amb el filtre actual.</p>
   </div>
   <div class="sec"><h2>Tipus de preguntes</h2>
-    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["imatge","Amb imatge"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>
-    <p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari.",imatge:"Preguntes amb una imatge que cal mirar per contestar: figures del temari i dibuixos de càlcul. N'hi ha a tots els temes menys el 5 i el 6."}[cfg.tipus]}</p>
+    <div class="seg wrap">${[["totes","Totes"],["oficials","Oficials"],["generades","Generades"],["imatge","Amb imatge"],["lleis","Lleis"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k||k==="lleis"&&cfg.tipus.startsWith("lleis")}">${l}</button>`).join("")}</div>
+    ${cfg.tipus.startsWith("lleis")?`<div class="seg wrap" style="margin-top:8px" role="group" aria-label="Preguntes de lleis">${[["lleis","Tot"],["lleisdef","Definicions"],["lleisobj","Objecte i finalitat"]].map(([k,l])=>`<button data-k="${k}" aria-pressed="${cfg.tipus===k}">${l}</button>`).join("")}</div>`:""}
+    <p class="hint">${{totes:"Totes les preguntes del banc.",oficials:"Preguntes d'exàmens oficials anteriors.",generades:"Preguntes elaborades a partir del temari.",imatge:"Preguntes amb una imatge que cal mirar per contestar: figures del temari i dibuixos de càlcul. N'hi ha a tots els temes menys el 5 i el 6.",lleis:"Definicions i objecte o finalitat de les lleis. N'hi ha als temes 2 a 6.",lleisdef:"Definicions de les lleis 31/1995 (tema 3), 19/2020 i 17/2015 (tema 4).",lleisobj:"Objecte i finalitats de les lleis dels temes 2 a 6."}[cfg.tipus]}</p>
   </div>
   <div class="sec" id="secDif"><h2>Dificultat</h2>
     <div class="seg">${[["barra","Barra de dificultat"],["tria","Triar nivells"]].map(([k,l])=>`<button data-dm="${k}" aria-pressed="${cfg.dm===k}">${l}</button>`).join("")}</div>

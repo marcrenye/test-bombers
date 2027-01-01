@@ -17,7 +17,8 @@
    "a": 1,
    "e": "L'article 1 diu que l'objecte de la Llei és el desenvolupament de l'article 3 de l'Estatut d'autonomia de Catalunya. La trampa és confondre-ho amb l'article 3 de la Constitució.",
    "p": "1",
-   "niv": "D"
+   "niv": "D",
+   "ll": "obj"
   },
   {
    "id": "t05-g002",
@@ -33,7 +34,8 @@
    "a": 3,
    "e": "Segons l'article 1, la Llei té quatre objectius principals, i cap no és substituir el castellà:\n• Assegurar l'extensió del coneixement del català a tothom: és un dels objectius.\n• Normalitzar i fomentar l'ús del català en l'Administració i l'ensenyament: és un dels objectius (també els mitjans de comunicació, les indústries culturals i el món socioeconòmic).\n• Donar efectivitat a l'ús oficial del català i del castellà sense discriminació: és un dels objectius.\n• Substituir progressivament el castellà: no hi és. El castellà també és llengua oficial (art. 3). ✔",
    "p": "1",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t05-g003",
@@ -49,7 +51,8 @@
    "a": 0,
    "e": "L'article 1 hi afegeix l'objectiu d'assolir la igualtat dels drets i deures lingüístics, promovent les accions necessàries i eliminant els obstacles que la dificulten.",
    "p": "1",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t05-g004",
@@ -551,7 +554,7 @@
    "id": "t05-g035",
    "tema": 5,
    "of": null,
-   "q": "Segons l'article 1 de la Llei 1/1998, a més d'emprar, fomentar i normalitzar l'ús del català, l'objecte de la Llei inclou l'ús de l'aranès:",
+   "q": "Segons l'article 1 de la Llei 1/1998, a més d'emparar, fomentar i normalitzar l'ús del català, l'objecte de la Llei inclou l'ús de l'aranès:",
    "o": [
     "A la Vall d'Aran",
     "A tot el territori de Catalunya",
@@ -559,9 +562,10 @@
     "Només en l'ensenyament"
    ],
    "a": 0,
-   "e": "L'article 1 fixa com a objecte, entre altres, l'ús de l'aranès a la Vall d'Aran, no a tot Catalunya ni a les comarques pirinenques en general.",
+   "e": "L'article 1 fixa com a objecte, entre altres, l'ús de l'aranès a la Vall d'Aran, no a tot Catalunya ni a les comarques pirinenques en general.\nNOTA FORA DEL TEMARI: EL TEMARI DIU «EMPRAR», PERÒ LA LLEI DIU «EMPARAR» (PROTEGIR).",
    "p": "1",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t05-g036",
@@ -950,7 +954,8 @@
    "a": 2,
    "e": "L'article 1 esmenta aquests àmbits on cal normalitzar i fomentar l'ús del català:\n• L'Administració i l'ensenyament.\n• Els mitjans de comunicació social.\n• Les indústries culturals.\n• El món socioeconòmic.\nLes relacions familiars no hi figuren: l'article 3 permet emprar les dues llengües indistintament en les activitats privades. ✔",
    "p": "1",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t05-d006",
@@ -1029,15 +1034,16 @@
    "enum": 1,
    "q": "Segons l'article 1 de la Llei 1/1998, quins són els objectius principals de la Llei?",
    "o": [
-    "Empènyer i fomentar l'ús del català per tothom, donar efectivitat a l'ús oficial del català i del castellà, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i assegurar l'extensió del seu coneixement a tothom.",
-    "Empènyer i fomentar l'ús del català per tothom, donar efectivitat a l'ús oficial del català i del castellà, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i garantir-ne l'ús preferent entre particulars.",
-    "Empènyer i fomentar l'ús del català per tothom, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i assegurar l'extensió del seu coneixement a tothom.",
-    "Empènyer i fomentar l'ús del català per tothom, donar efectivitat a l'ús oficial del català i del castellà, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i vetllar per la unitat de la llengua."
+    "Emparar i fomentar l'ús del català per tothom, donar efectivitat a l'ús oficial del català i del castellà, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i assegurar l'extensió del seu coneixement a tothom.",
+    "Emparar i fomentar l'ús del català per tothom, donar efectivitat a l'ús oficial del català i del castellà, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i garantir-ne l'ús preferent entre particulars.",
+    "Emparar i fomentar l'ús del català per tothom, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i assegurar l'extensió del seu coneixement a tothom.",
+    "Emparar i fomentar l'ús del català per tothom, donar efectivitat a l'ús oficial del català i del castellà, normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic, i vetllar per la unitat de la llengua."
    ],
    "a": 0,
-   "e": "Art. 1 de la Llei 1/1998: els objectius principals són:\n• Empènyer i fomentar l'ús del català per tots els ciutadans i ciutadanes\n• Donar efectivitat a l'ús oficial del català i del castellà, sense discriminació\n• Normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans de comunicació social, les indústries culturals i el món socioeconòmic\n• Assegurar l'extensió del coneixement del català a tots els ciutadans i ciutadanes\nFalla: l'ús preferent del català entre particulars no és cap objectiu de la llei; falta donar efectivitat a l'ús oficial de les dues llengües; i vetllar per la unitat de la llengua és un mandat de l'art. 6, no un dels objectius de l'art. 1.",
+   "e": "Art. 1 de la Llei 1/1998: els objectius principals són:\n• Emparar i fomentar l'ús del català per tots els ciutadans i ciutadanes\n• Donar efectivitat a l'ús oficial del català i del castellà, sense discriminació\n• Normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans de comunicació social, les indústries culturals i el món socioeconòmic\n• Assegurar l'extensió del coneixement del català a tots els ciutadans i ciutadanes\nFalla: l'ús preferent del català entre particulars no és cap objectiu de la llei; falta donar efectivitat a l'ús oficial de les dues llengües; i vetllar per la unitat de la llengua és un mandat de l'art. 6, no un dels objectius de l'art. 1.\nNOTA FORA DEL TEMARI: EL TEMARI DIU «EMPÈNYER», PERÒ LA LLEI DIU «EMPARAR» (PROTEGIR).",
    "p": "1",
-   "niv": "D"
+   "niv": "D",
+   "ll": "obj"
   },
   {
    "id": "t05-d011",
@@ -1154,6 +1160,74 @@
    "e": "Cada document té la seva regla:\n• Documents privats (art. 15): són vàlids en qualsevol idioma. ✔\n• Talonaris de bancs i formularis dels registres: com a mínim, en català.\n• Relacions entre administracions catalanes (art. 9): en català.",
    "p": "3-5",
    "niv": "M"
+  },
+  {
+   "id": "t05-g061",
+   "tema": 5,
+   "of": null,
+   "q": "Segons l'article 1 de la Llei 1/1998, l'objecte de la Llei és desenvolupar l'article 3 de l'Estatut per tal de:",
+   "o": [
+    "Unificar, difondre i regular l'ús de la llengua catalana en tots els àmbits.",
+    "Emparar, imposar i fiscalitzar l'ús de la llengua catalana en tots els àmbits.",
+    "Emparar, fomentar i normalitzar l'ús de la llengua catalana només a l'Administració.",
+    "Emparar, fomentar i normalitzar l'ús de la llengua catalana en tots els àmbits."
+   ],
+   "a": 3,
+   "e": "Objecte de la Llei 1/1998 (article 1):\n• Emparar, fomentar i normalitzar l'ús del català en tots els àmbits. ✔\n• També l'ús de l'aranès a la Vall d'Aran.\n• I garantir l'ús normal i oficial del català i del castellà.\nNOTA FORA DEL TEMARI: EL TEMARI DIU «EMPRAR», PERÒ LA LLEI DIU «EMPARAR» (PROTEGIR).",
+   "p": "1",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t05-g062",
+   "tema": 5,
+   "of": null,
+   "q": "Quin ús del català i del castellà vol garantir l'article 1 de la Llei 1/1998?",
+   "o": [
+    "L'ús oficial del català i el privat del castellà.",
+    "L'ús preferent del castellà a l'Administració.",
+    "L'ús alternatiu de cada llengua segons la comarca.",
+    "L'ús normal i oficial de totes dues llengües."
+   ],
+   "a": 3,
+   "e": "L'article 1 de la Llei 1/1998 vol garantir l'ús normal i oficial del català i del castellà. ✔\nTotes dues llengües són oficials (article 3). El català, a més, és la llengua pròpia de Catalunya (article 2).",
+   "p": "1",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t05-g063",
+   "tema": 5,
+   "of": null,
+   "q": "Un dels objectius de la Llei 1/1998 és donar efectivitat a l'ús oficial del català i del castellà:",
+   "o": [
+    "Només en les relacions amb la Generalitat.",
+    "Sense cap discriminació per als ciutadans i ciutadanes.",
+    "Durant un període transitori de deu anys.",
+    "Amb prioritat per a les persones nascudes a Catalunya."
+   ],
+   "a": 1,
+   "e": "Objectius de la Llei 1/1998 (article 1):\n• Emparar i fomentar l'ús del català per tothom.\n• Donar efectivitat a l'ús oficial del català i del castellà, sense cap discriminació. ✔\n• Normalitzar i fomentar l'ús del català en l'Administració, l'ensenyament, els mitjans, les indústries culturals i el món socioeconòmic.\n• Assegurar l'extensió del coneixement del català a tothom.",
+   "p": "1",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t05-g064",
+   "tema": 5,
+   "of": null,
+   "q": "Què vol assegurar la Llei 1/1998 respecte del coneixement del català, segons l'article 1?",
+   "o": [
+    "La seva extensió només al personal de l'Administració.",
+    "La seva avaluació cada any als centres educatius.",
+    "La seva acreditació a totes les empreses privades.",
+    "La seva extensió a tots els ciutadans i ciutadanes."
+   ],
+   "a": 3,
+   "e": "Un dels objectius de l'article 1 de la Llei 1/1998 és assegurar l'extensió del coneixement del català a tots els ciutadans i ciutadanes. ✔\nNo es limita a l'Administració, a les empreses ni als centres educatius.",
+   "p": "1",
+   "niv": "F",
+   "ll": "obj"
   }
  ]
 }

@@ -670,7 +670,8 @@
    "a": 1,
    "e": "L'article 1 defineix la protecció civil com les accions destinades a protegir les persones, els béns i el medi ambient davant situacions de greu risc col·lectiu, catàstrofes i calamitats públiques.",
    "p": "121",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t06-o036",
@@ -784,7 +785,8 @@
    "a": 1,
    "e": "La Llei 4/1997 regula l'objecte i l'àmbit d'aplicació (art. 1), els principis generals (art. 2) i les finalitats bàsiques (art. 3) de la protecció civil.",
    "p": "121-122",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t06-g001",
@@ -1397,7 +1399,8 @@
    "a": 2,
    "e": "La Llei s'aplica a totes les situacions d'emergència a Catalunya, sens perjudici de la legislació de l'Estat per a les emergències declarades d'interès nacional.",
    "p": "121",
-   "niv": "N"
+   "niv": "N",
+   "ll": "obj"
   },
   {
    "id": "t06-g039",
@@ -1897,7 +1900,8 @@
    "a": 0,
    "e": "L'article 1 de la Llei 5/1994 en fixa l'objecte:\n• L'ordenació general dels serveis de prevenció i extinció d'incendis i de salvaments.\n• La fixació de l'estructura i el règim estatutari del cos de Bombers de la Generalitat.\n• La regulació del finançament d'aquests serveis.\nEls plans especials de protecció civil són matèria de la Llei 4/1997, no d'aquesta. ✔",
    "p": "116",
-   "niv": "N"
+   "niv": "N",
+   "ll": "obj"
   },
   {
    "id": "t06-g070",
@@ -2303,7 +2307,8 @@
    "a": 0,
    "e": "L'article 3 de la Llei 4/1997 defineix les finalitats bàsiques:\n• Previsió: anàlisi objectiva dels riscs greus i localització al territori.\n• Prevenció: disminució dels riscs i detecció immediata mitjançant la vigilància. ✔\n• Planificació: resposta davant greu risc col·lectiu i emergències, amb la coordinació, les comunicacions, el comandament i el control.\n• Intervenció: anul·lar les causes i pal·liar, corregir i minimitzar els efectes.\nTambé hi ha el restabliment, la preparació dels grups d'intervenció i la informació i formació.",
    "p": "122",
-   "niv": "D"
+   "niv": "D",
+   "ll": "obj"
   },
   {
    "id": "t06-g095",
@@ -2783,7 +2788,8 @@
    "a": 3,
    "e": "Cal comparar les dues columnes del quadre del temari:\n• Previsió, prevenció, planificació, intervenció i informació i formació: són alhora finalitat (art. 3) i actuació bàsica (capítol III).\n• Restabliment: és la finalitat que, com a actuació bàsica, s'anomena rehabilitació.\n• Preparació de les persones dels grups d'intervenció: és finalitat, però no té actuació bàsica pròpia. ✔",
    "p": "122",
-   "niv": "M"
+   "niv": "M",
+   "ll": "obj"
   },
   {
    "id": "t06-d006",
@@ -4058,6 +4064,176 @@
    "p": "118-119",
    "niv": "M",
    "t": [["acc", 7]]
+  },
+  {
+   "id": "t06-g175",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 1 de la Llei 5/1994, quin és l'objecte de la Llei?",
+   "o": [
+    "L'ordenació general dels plans i els recursos de protecció civil davant de catàstrofes i calamitats a Catalunya.",
+    "La coordinació dels cossos de policia, d'emergències mèdiques i de bombers en les emergències de Catalunya.",
+    "La regulació de les condicions de seguretat contra incendis dels edificis i dels establiments industrials.",
+    "L'ordenació general de les accions i els serveis de prevenció i extinció d'incendis i de salvaments a Catalunya."
+   ],
+   "a": 3,
+   "e": "Objecte de la Llei 5/1994 (article 1):\n• Ordenació general de les accions i els serveis de prevenció i extinció d'incendis i de salvaments. ✔\n• Estructura i règim estatutari del Cos de Bombers de la Generalitat.\n• Finançament d'aquests serveis.\nLa protecció civil és objecte de la Llei 4/1997.",
+   "p": "116",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g176",
+   "tema": 6,
+   "of": null,
+   "q": "A més de l'ordenació general dels serveis, què fixa i regula la Llei 5/1994 segons l'article 1?",
+   "o": [
+    "L'estructura del Centre 112, i el finançament dels serveis d'emergències mèdiques.",
+    "El règim estatutari dels agents rurals, i la prevenció dels incendis forestals.",
+    "L'estructura i el règim estatutari del Cos de Bombers, i el finançament dels serveis.",
+    "L'estructura i el règim estatutari del Cos de Bombers, i els plans de protecció civil."
+   ],
+   "a": 2,
+   "e": "Objecte de la Llei 5/1994 (article 1), en tres parts:\n• Ordenació general de les accions i els serveis.\n• Estructura i règim estatutari del Cos de Bombers. ✔\n• Finançament dels serveis. ✔\nEls plans de protecció civil són de la Llei 4/1997.",
+   "p": "116",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g177",
+   "tema": 6,
+   "of": null,
+   "q": "Davant de quines situacions ha de protegir les persones, els béns i el medi ambient la protecció civil, segons l'article 1 de la Llei 4/1997?",
+   "o": [
+    "Alteracions de l'ordre públic i delictes greus.",
+    "Qualsevol accident, avaria o incident domèstic.",
+    "Incendis, accidents de trànsit i salvaments.",
+    "Greu risc col·lectiu, catàstrofes i calamitats públiques."
+   ],
+   "a": 3,
+   "e": "Objecte de la Llei 4/1997 (article 1):\n• Protegir les persones, els béns i el medi ambient davant situacions de greu risc col·lectiu, de catàstrofes i de calamitats públiques. ✔\nEls serveis ordinaris d'incendis i salvaments són de la Llei 5/1994.",
+   "p": "121",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g178",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 3 de la Llei 4/1997, quina finalitat de la protecció civil consisteix en l'anàlisi objectiva dels riscos greus i la seva localització en el territori?",
+   "o": [
+    "La planificació",
+    "La prevenció",
+    "La preparació",
+    "La previsió"
+   ],
+   "a": 3,
+   "e": "Finalitats de la protecció civil (article 3 de la Llei 4/1997):\n• La previsió: analitzar els riscos i localitzar-los. ✔\n• La prevenció: disminuir els riscos i detectar-los amb vigilància.\n• La planificació: preparar les respostes, el comandament i el control.\n• La preparació: de les persones dels grups d'intervenció.",
+   "p": "122",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g179",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 3 de la Llei 4/1997, quina finalitat de la protecció civil consisteix en la definició de les respostes, la coordinació, les comunicacions, el comandament i el control dels organismes que actuen?",
+   "o": [
+    "La previsió",
+    "La planificació",
+    "La preparació",
+    "La intervenció"
+   ],
+   "a": 1,
+   "e": "Finalitats de la protecció civil (article 3 de la Llei 4/1997):\n• La planificació: preparar les respostes, el comandament i el control. ✔\n• La previsió: analitzar els riscos i localitzar-los.\n• La intervenció: anul·lar les causes i minimitzar els efectes.\n• La preparació: de les persones dels grups d'intervenció.",
+   "p": "122",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g180",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 3 de la Llei 4/1997, quina finalitat de la protecció civil consisteix a anul·lar les causes i pal·liar, corregir i minimitzar els efectes de les catàstrofes i les calamitats?",
+   "o": [
+    "La intervenció",
+    "La planificació",
+    "El restabliment",
+    "La prevenció"
+   ],
+   "a": 0,
+   "e": "Finalitats de la protecció civil (article 3 de la Llei 4/1997):\n• La intervenció: anul·lar les causes i minimitzar els efectes. ✔\n• El restabliment: recuperar els serveis essencials.\n• La prevenció: disminuir els riscos i detectar-los amb vigilància.\n• La planificació: preparar les respostes, el comandament i el control.",
+   "p": "122",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g181",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 3 de la Llei 4/1997, quina finalitat de la protecció civil consisteix a tornar a posar en marxa els serveis essencials i fer plans de recuperació de la normalitat?",
+   "o": [
+    "El restabliment",
+    "La previsió",
+    "La preparació",
+    "La intervenció"
+   ],
+   "a": 0,
+   "e": "Finalitats de la protecció civil (article 3 de la Llei 4/1997):\n• El restabliment: recuperar els serveis essencials. ✔\n• La intervenció: anul·lar les causes i minimitzar els efectes.\n• La preparació: de les persones dels grups d'intervenció.\n• La previsió: analitzar els riscos i localitzar-los.",
+   "p": "122",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g182",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 3 de la Llei 4/1997, quina finalitat de la protecció civil busca que les persones dels grups d'intervenció estiguin a punt, de manera adequada?",
+   "o": [
+    "La planificació",
+    "La preparació",
+    "La intervenció",
+    "La informació i la formació"
+   ],
+   "a": 1,
+   "e": "Finalitats de la protecció civil (article 3 de la Llei 4/1997):\n• La preparació: de les persones dels grups d'intervenció. ✔\n• La informació i la formació: de les persones que puguin resultar afectades.\n• La planificació: preparar les respostes, el comandament i el control.\n• La intervenció: anul·lar les causes i minimitzar els efectes.",
+   "p": "122",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g183",
+   "tema": 6,
+   "of": null,
+   "q": "Segons l'article 3 de la Llei 4/1997, quina finalitat de la protecció civil busca que les persones i els col·lectius que puguin resultar afectats sàpiguen què han de fer?",
+   "o": [
+    "La prevenció",
+    "La preparació",
+    "La informació i la formació",
+    "La previsió"
+   ],
+   "a": 2,
+   "e": "Finalitats de la protecció civil (article 3 de la Llei 4/1997):\n• La informació i la formació: de les persones que puguin resultar afectades. ✔\n• La preparació: de les persones dels grups d'intervenció.\n• La prevenció: disminuir els riscos i detectar-los amb vigilància.\n• La previsió: analitzar els riscos i localitzar-los.",
+   "p": "122",
+   "niv": "N",
+   "ll": "obj"
+  },
+  {
+   "id": "t06-g184",
+   "tema": 6,
+   "of": null,
+   "q": "Quines són les finalitats bàsiques de la protecció civil, segons l'article 3 de la Llei 4/1997?",
+   "o": [
+    "Previsió, prevenció, planificació, intervenció, restabliment, sanció, i informació i formació.",
+    "Previsió, prevenció, planificació, intervenció, restabliment, preparació, i informació i formació.",
+    "Previsió, prevenció, planificació, intervenció, rehabilitació, i informació i formació.",
+    "Previsió, prevenció, planificació, restabliment, preparació, i informació i formació."
+   ],
+   "a": 1,
+   "e": "Les set finalitats de l'article 3 de la Llei 4/1997:\n• Previsió, prevenció, planificació, intervenció, restabliment, preparació, i informació i formació. ✔\nFalla:\n• La llista amb «rehabilitació» i sense «preparació» és la de les actuacions bàsiques del capítol III.\n• La sanció no n'és cap finalitat.\n• L'última llista oblida la intervenció.",
+   "p": "122",
+   "niv": "D",
+   "ll": "obj"
   }
  ],
  "taules": {

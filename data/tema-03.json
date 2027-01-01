@@ -20,7 +20,8 @@
    "a": 0,
    "e": "Segons l’art. 4 de la Llei 31/1995, el risc greu i imminent ha de complir tres condicions alhora:\n• Probable racionalment (no «segur»).\n• Que es materialitzi en un futur immediat (no «mediat»).\n• I que pugui suposar un dany greu per a la salut (unides per «i», no per «o»).\nCada distractor canvia una sola d’aquestes paraules.",
    "p": "4",
-   "niv": "D"
+   "niv": "D",
+   "ll": "def"
   },
   {
    "id": "t03-o002",
@@ -78,12 +79,7 @@
    "e": "Amb 1.500 treballadors ets al tram de 1.001 a 2.000: 5 delegats. ✔\nL'enunciat de l'examen oficial deia per errata «Llei 31/1985»: s'ha corregit a 31/1995.",
    "p": "13",
    "niv": "N",
-   "t": [
-    [
-     "del",
-     5
-    ]
-   ]
+   "t": [["del", 5]]
   },
   {
    "id": "t03-o005",
@@ -122,12 +118,7 @@
    "e": "Tram de 2.001 a 3.000 treballadors: 6 delegats. ✔",
    "p": "13",
    "niv": "N",
-   "t": [
-    [
-     "del",
-     6
-    ]
-   ]
+   "t": [["del", 6]]
   },
   {
    "id": "t03-o007",
@@ -257,7 +248,8 @@
    "a": 1,
    "e": "Són dret necessari mínim indisponible: els convenis col·lectius no les poden empitjorar, però sí millorar-les i desenvolupar-les.",
    "p": "3",
-   "niv": "N"
+   "niv": "N",
+   "ll": "obj"
   },
   {
    "id": "t03-g002",
@@ -321,7 +313,8 @@
    "a": 2,
    "e": "El risc laboral és la possibilitat que un treballador pateixi un dany derivat del treball. La seva gravetat es qualifica valorant conjuntament la probabilitat i la severitat del dany.",
    "p": "4",
-   "niv": "F"
+   "niv": "F",
+   "ll": "def"
   },
   {
    "id": "t03-g006",
@@ -337,7 +330,8 @@
    "a": 3,
    "e": "L’art. 4 defineix els danys derivats del treball com les malalties, patologies o lesions sofertes amb motiu o ocasió de la feina.",
    "p": "4",
-   "niv": "F"
+   "niv": "F",
+   "ll": "def"
   },
   {
    "id": "t03-g007",
@@ -353,7 +347,8 @@
    "a": 1,
    "e": "Definicions de l’art. 4 de la Llei 31/1995:\n• Equip de treball: qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball. ✔\n• EPI: equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d’un o més riscos.\n• Potencialment perillosos: els que, sense mesures preventives específiques, originen riscos.\n• Condició de treball: qualsevol característica del treball que pugui influir significativament en la generació de riscos.",
    "p": "4",
-   "niv": "F"
+   "niv": "F",
+   "ll": "def"
   },
   {
    "id": "t03-g008",
@@ -690,12 +685,7 @@
    "e": "Amb 45 treballadors ets al tram de 31 a 49: 1 delegat. ✔",
    "p": "13",
    "niv": "D",
-   "t": [
-    [
-     "del",
-     1
-    ]
-   ]
+   "t": [["del", 1]]
   },
   {
    "id": "t03-g029",
@@ -744,12 +734,7 @@
    "e": "Amb 200 treballadors ets al tram de 101 a 250: 20 hores. ✔",
    "p": "14",
    "niv": "N",
-   "t": [
-    [
-     "cre",
-     1
-    ]
-   ]
+   "t": [["cre", 1]]
   },
   {
    "id": "t03-g032",
@@ -798,12 +783,7 @@
    "e": "El Comitè de Seguretat i Salut és obligatori a partir de 50 treballadors. En les empreses que no en tenen, les seves competències les exerceixen els delegats de prevenció.",
    "p": "14 i 15",
    "niv": "F",
-   "t": [
-    [
-     "com",
-     0
-    ]
-   ]
+   "t": [["com", 0]]
   },
   {
    "id": "t03-g035",
@@ -820,12 +800,7 @@
    "e": "El comitè és paritari: tants delegats de prevenció com representants de l'empresa.\n• Amb 300 treballadors: 3 + 3 = 6 membres. ✔\n• Només delegats: fals, no seria paritari.",
    "p": "15",
    "niv": "D",
-   "t": [
-    [
-     "com",
-     1
-    ]
-   ]
+   "t": [["com", 1]]
   },
   {
    "id": "t03-g036",
@@ -954,12 +929,7 @@
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Categoria I (riscos mínims): lesions mecàniques superficials, aigua o neteja d’acció dèbil, superfícies calentes de menys de 50 °C, llum solar i condicions atmosfèriques no extremes. ✔\n• Categoria II: la resta de riscos que no són ni de la I ni de la III.\n• Categoria III: riscos molt greus (mort o danys irreversibles).\n• Categoria IV: no existeix.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     0
-    ]
-   ]
+   "t": [["cat", 0]]
   },
   {
    "id": "t03-g044",
@@ -976,12 +946,7 @@
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Categoria III: riscos molt greus, com temperatures de l’aire d’almenys 100 °C o de -50 °C o menys. ✔\n• Categoria I: riscos mínims (superfícies calentes de menys de 50 °C, per exemple).\n• Categoria II: riscos que no són ni de la I ni de la III.\n• Categoria especial per a bombers: no existeix.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     2
-    ]
-   ]
+   "t": [["cat", 2]]
   },
   {
    "id": "t03-g045",
@@ -998,12 +963,7 @@
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Sorolls nocius: categoria III (com les caigudes d’altura o les atmosferes amb falta d’oxigen). ✔\n• Contacte perllongat amb aigua: categoria I.\n• Lesions mecàniques superficials: categoria I.\n• Lesions oculars per llum solar: categoria I.",
    "p": "18",
    "niv": "D",
-   "t": [
-    [
-     "cat",
-     2
-    ]
-   ]
+   "t": [["cat", 2]]
   },
   {
    "id": "t03-g046",
@@ -1020,12 +980,7 @@
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Categoria II: riscos diferents dels de les categories I i III (categoria residual). ✔\n• Categoria I: riscos mínims, de disseny senzill.\n• Categoria III: riscos mortals o de danys irreversibles.\n• Riscos exclusivament tèrmics: no defineixen cap categoria.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     1
-    ]
-   ]
+   "t": [["cat", 1]]
   },
   {
    "id": "t03-g047",
@@ -1074,12 +1029,7 @@
    "e": "Vestits químics hermètics a gasos i vapors (tipus 1, UNE-EN 943):\n• Tipus 1a: l’ERA va dins del vestit. ✔\n• Tipus 1b: l’ERA va a l’exterior.\n• Tipus 1c: connectat a una línia d’aire respirable.\n• Tipus 2: com el 1c, però ventilat i no hermètic a gasos (costures no estanques).",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "qui",
-     0
-    ]
-   ]
+   "t": [["qui", 0]]
   },
   {
    "id": "t03-g050",
@@ -1096,12 +1046,7 @@
    "e": "Roba de protecció química segons el tipus:\n• Tipus 3: líquids a raig a pressió (a broll). ✔\n• Tipus 4: polvoritzacions de líquids (esprai).\n• Tipus 5: pols i partícules sòlides.\n• Tipus 6: petites esquitxades (protecció limitada).",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "qui",
-     4
-    ]
-   ]
+   "t": [["qui", 4]]
   },
   {
    "id": "t03-g051",
@@ -1118,12 +1063,7 @@
    "e": "Roba de protecció química segons el tipus:\n• Tipus 5: pols i partícules sòlides, amb materials transpirables. ✔\n• Tipus 1: gasos i vapors (hermètics).\n• Tipus 6: petites esquitxades de líquids.\n• Tipus 3: líquids a raig a pressió.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "qui",
-     6
-    ]
-   ]
+   "t": [["qui", 6]]
   },
   {
    "id": "t03-g052",
@@ -1140,12 +1080,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• N1 (incendis urbans): N0 pesat més ERA. ✔\n• N0 lleuger: equipació forestal (incendis de vegetació, recerques i salvaments).\n• N2: roba química de tipus 5 (risc baix o biològic) o de tipus 3 (risc mitjà o alt).\n• N3 (alt risc amb matèries perilloses): roba química de tipus 1.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "niv",
-     4
-    ]
-   ]
+   "t": [["niv", 4]]
   },
   {
    "id": "t03-g053",
@@ -1162,12 +1097,7 @@
    "e": "Avaluació de la conformitat segons la categoria de l’EPI (art. 19 del Reglament 2016/425):\n• Categoria I: control intern de la producció. ✔\n• Categoria II: examen UE de tipus seguit de conformitat basada en el control intern.\n• Categoria III: examen UE de tipus més control supervisat a intervals aleatoris o assegurament de la qualitat del procés.",
    "p": "21",
    "niv": "N",
-   "t": [
-    [
-     "con",
-     0
-    ]
-   ]
+   "t": [["con", 0]]
   },
   {
    "id": "t03-g054",
@@ -1295,7 +1225,8 @@
    "a": 0,
    "e": "La Llei regula les actuacions de les administracions públiques, els empresaris, els treballadors i les seves organitzacions representatives.",
    "p": "3",
-   "niv": "F"
+   "niv": "F",
+   "ll": "obj"
   },
   {
    "id": "t03-g062",
@@ -1327,7 +1258,8 @@
    "a": 3,
    "e": "Definicions de l’art. 4 de la Llei 31/1995:\n• Prevenció: activitats o mesures en totes les fases de l’activitat de l’empresa per evitar o disminuir els riscos. ✔\n• Condició de treball: característica del treball que pot influir significativament en la generació de riscos.\n• Avaluació de riscos i planificació preventiva: són els dos instruments del pla de prevenció (art. 16), no aquesta definició.",
    "p": "4",
-   "niv": "N"
+   "niv": "N",
+   "ll": "def"
   },
   {
    "id": "t03-g064",
@@ -1343,7 +1275,8 @@
    "a": 0,
    "e": "Definicions de l’art. 4 de la Llei 31/1995:\n• Potencialment perillosos: originen riscos en absència de mesures preventives específiques. ✔\n• Condició de treball: característica del treball que pot influir significativament en la generació de riscos.\n• Risc greu i imminent: probable racionalment, en un futur immediat i amb possible dany greu.\n• Riscos laborals específics: no és cap definició de l’art. 4.",
    "p": "4",
-   "niv": "N"
+   "niv": "N",
+   "ll": "def"
   },
   {
    "id": "t03-g065",
@@ -1359,7 +1292,8 @@
    "a": 3,
    "e": "Entre les condicions de treball s’inclouen expressament la naturalesa dels agents físics, químics i biològics presents a l’ambient de treball.",
    "p": "4",
-   "niv": "F"
+   "niv": "F",
+   "ll": "def"
   },
   {
    "id": "t03-g066",
@@ -1696,12 +1630,7 @@
    "e": "De 1 a 30 treballadors, el delegat de prevenció és el delegat de personal. ✔",
    "p": "13",
    "niv": "N",
-   "t": [
-    [
-     "del",
-     0
-    ]
-   ]
+   "t": [["del", 0]]
   },
   {
    "id": "t03-g087",
@@ -1718,12 +1647,7 @@
    "e": "Amb 4.500 treballadors ets al tram de 4.001 a 5.000: 8 delegats. ✔",
    "p": "13",
    "niv": "N",
-   "t": [
-    [
-     "del",
-     8
-    ]
-   ]
+   "t": [["del", 8]]
   },
   {
    "id": "t03-g088",
@@ -1772,12 +1696,7 @@
    "e": "Amb 600 treballadors ets al tram de 501 a 750: 35 hores. ✔",
    "p": "14",
    "niv": "N",
-   "t": [
-    [
-     "cre",
-     3
-    ]
-   ]
+   "t": [["cre", 3]]
   },
   {
    "id": "t03-g091",
@@ -1810,12 +1729,7 @@
    "e": "El comitè és paritari: tants delegats de prevenció com representants de l'empresa.\n• Amb 1.500 treballadors: 5 + 5 = 10 membres. ✔\n• 5 són només els delegats, no tot el comitè.",
    "p": "15",
    "niv": "D",
-   "t": [
-    [
-     "com",
-     3
-    ]
-   ]
+   "t": [["com", 3]]
   },
   {
    "id": "t03-g093",
@@ -1912,12 +1826,7 @@
    "e": "Les lesions oculars causades per llum solar són un risc de categoria I.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     0
-    ]
-   ]
+   "t": [["cat", 0]]
   },
   {
    "id": "t03-g099",
@@ -1934,12 +1843,7 @@
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Talls per serres de cadena accionades a mà: categoria III. ✔\n• Condicions atmosfèriques no extremes: categoria I.\n• Lesions mecàniques superficials: categoria I.\n• Contacte perllongat amb aigua: categoria I.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     2
-    ]
-   ]
+   "t": [["cat", 2]]
   },
   {
    "id": "t03-g100",
@@ -1972,12 +1876,7 @@
    "e": "Vestits químics hermètics a gasos i vapors (tipus 1, UNE-EN 943):\n• Tipus 1c: connectat a una línia d’aire respirable. ✔\n• Tipus 1a: l’ERA va dins del vestit.\n• Tipus 1b: l’ERA va a l’exterior.\n• Tipus 2: com el 1c, però amb costures no estanques.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     2
-    ]
-   ]
+   "t": [["qui", 2]]
   },
   {
    "id": "t03-g102",
@@ -1994,12 +1893,7 @@
    "e": "Roba de protecció química segons el tipus:\n• Tipus 6: protecció limitada davant petits esquitxos. ✔\n• Tipus 3: líquids a raig a pressió.\n• Tipus 4: polvoritzacions (esprai).\n• Tipus 5: pols i partícules sòlides.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "qui",
-     7
-    ]
-   ]
+   "t": [["qui", 7]]
   },
   {
    "id": "t03-g103",
@@ -2032,12 +1926,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• N0 lleuger: incendis de vegetació, recerques i salvaments (equipació forestal). ✔\n• N0 pesat: accidents de trànsit i zona tèbia d’incendis urbans.\n• N0+: atmosferes nocives per agents patògens.\n• N3: actuacions d’alt risc amb matèries perilloses.",
    "p": "20",
    "niv": "F",
-   "t": [
-    [
-     "niv",
-     1
-    ]
-   ]
+   "t": [["niv", 1]]
   },
   {
    "id": "t03-g105",
@@ -2054,12 +1943,7 @@
    "e": "Avaluació de la conformitat segons la categoria de l’EPI (art. 19 del Reglament 2016/425):\n• Categoria II: examen UE de tipus seguit de conformitat basada en el control intern de la producció. ✔\n• Categoria I: només control intern de la producció.\n• Categoria III: examen UE de tipus més control supervisat aleatori o assegurament de la qualitat.\n• Declaració del distribuïdor sense documentació: no és cap procediment.",
    "p": "21",
    "niv": "N",
-   "t": [
-    [
-     "con",
-     1
-    ]
-   ]
+   "t": [["con", 1]]
   },
   {
    "id": "t03-g106",
@@ -2156,7 +2040,8 @@
    "a": 3,
    "e": "L'article 2 estableix principis generals sobre la prevenció dels riscos professionals, l'eliminació o disminució dels riscos, la informació, la consulta, la participació equilibrada i la formació dels treballadors. La sanció dels incompliments no figura en aquesta llista.",
    "p": "3",
-   "niv": "N"
+   "niv": "N",
+   "ll": "obj"
   },
   {
    "id": "t03-d002",
@@ -2173,7 +2058,8 @@
    "a": 2,
    "e": "La definició d'EPI inclou qualsevol complement o accessori destinat a protegir, i el temari posa com a exemple precisament el filtre intercanviable d'una màscara. El distractor de l'equip de treball aprofita la definició veïna (màquina, aparell, instrument o instal·lació).",
    "p": "4, 17",
-   "niv": "N"
+   "niv": "N",
+   "ll": "def"
   },
   {
    "id": "t03-d003",
@@ -2242,16 +2128,7 @@
    "e": "Cal combinar dues escales diferents:\n• Delegats (art. 35): 501-1.000 treballadors → 4; a partir de 1.001 → 5.\n• Crèdit horari: 501-750 → 35 h; 751 o més → 40 h.\nAmb 900 treballadors: 4 delegats i 40 hores. ✔",
    "p": "13, 14",
    "niv": "D",
-   "t": [
-    [
-     "del",
-     4
-    ],
-    [
-     "cre",
-     4
-    ]
-   ]
+   "t": [["del", 4], ["cre", 4]]
   },
   {
    "id": "t03-d007",
@@ -2337,12 +2214,7 @@
    "e": "Categories d’EPI del Reglament (UE) 2016/425:\n• Contacte perllongat amb aigua: categoria I. ✔\n• Raigs d’alta pressió: categoria III.\n• Atmosferes amb falta d’oxigen: categoria III.\n• Agents biològics nocius: categoria III.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     0
-    ]
-   ]
+   "t": [["cat", 0]]
   },
   {
    "id": "t03-d012",
@@ -2360,12 +2232,7 @@
    "e": "El llindar de categoria III per al fred és una temperatura de l'aire de -50 °C o menys; per a la calor, almenys 100 °C. El distractor de -100 °C aprofita la xifra de la calor.",
    "p": "18",
    "niv": "N",
-   "t": [
-    [
-     "cat",
-     2
-    ]
-   ]
+   "t": [["cat", 2]]
   },
   {
    "id": "t03-d013",
@@ -2400,12 +2267,7 @@
    "e": "Diferències entre els vestits químics de tipus 1 i 2:\n• Tipus 2: com el 1c, però amb costures no estanques. ✔\n• Portar l’ERA a dins: és el tipus 1a.\n• Material transpirable: fals; el tipus 2 és de material no transpirable.\n• Sense resistència a la permeació: fals; sí que en té.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     3
-    ]
-   ]
+   "t": [["qui", 3]]
   },
   {
    "id": "t03-d015",
@@ -2423,12 +2285,7 @@
    "e": "Roba de protecció química segons el tipus:\n• Tipus 4: polvoritzacions de líquids (esprai); el material pot ser transpirable o no. ✔\n• Tipus 3: líquids a broll (raig a pressió).\n• Tipus 5: pols i partícules sòlides.\n• Tipus 6: petites esquitxades.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     5
-    ]
-   ]
+   "t": [["qui", 5]]
   },
   {
    "id": "t03-d016",
@@ -2446,12 +2303,7 @@
    "e": "Avaluació de la conformitat segons la categoria de l’EPI (art. 19 del Reglament 2016/425):\n• Categoria III: examen UE de tipus i, a més, control supervisat aleatori o assegurament de la qualitat. ✔\n• Categoria II: examen UE de tipus i conformitat basada només en el control intern.\n• Categoria I: control intern de la producció, sense examen de tipus.\n• Declaració del fabricant sense organisme notificat: no basta per a la categoria III.",
    "p": "21",
    "niv": "D",
-   "t": [
-    [
-     "con",
-     2
-    ]
-   ]
+   "t": [["con", 2]]
   },
   {
    "id": "t03-d017",
@@ -2469,15 +2321,7 @@
    "e": "Què exigeix cada categoria d’EPI:\n• Categoria I: n’hi ha prou amb la declaració de conformitat.\n• Categoria II: examen UE de tipus per un organisme notificat.\n• Categoria III: examen UE de tipus i, a més, el marcatge CE va seguit del número de l’organisme notificat.\nPer tant, l’examen UE de tipus és per a les categories II i III. ✔",
    "p": "21, 22",
    "niv": "D",
-   "t": [
-    [
-     "con",
-     [
-      1,
-      2
-     ]
-    ]
-   ]
+   "t": [["con", [1, 2]]]
   },
   {
    "id": "t03-d018",
@@ -2844,12 +2688,7 @@
    "e": "Amb 80 treballadors ets al primer tram, fins a 100: 15 hores. ✔",
    "p": "14",
    "niv": "N",
-   "t": [
-    [
-     "cre",
-     0
-    ]
-   ]
+   "t": [["cre", 0]]
   },
   {
    "id": "t03-g125",
@@ -2866,12 +2705,7 @@
    "e": "El comitè és paritari: té el doble de membres que de delegats.\n• Amb 700 treballadors: 4 + 4 = 8 membres. ✔",
    "p": "15",
    "niv": "N",
-   "t": [
-    [
-     "com",
-     2
-    ]
-   ]
+   "t": [["com", 2]]
   },
   {
    "id": "t03-g126",
@@ -2968,12 +2802,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• 0 pesat: accidents de trànsit i zona tèbia d'incendis urbans (equip d'intervenció sense ERA). ✔\n• 0 lleuger: incendis de vegetació, recerques i salvaments.\n• 0+: atmosferes amb agents patògens.\n• 1: incendis urbans, amb ERA.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "niv",
-     2
-    ]
-   ]
+   "t": [["niv", 2]]
   },
   {
    "id": "t03-g132",
@@ -2990,12 +2819,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivells de protecció de la INT.SEGU.001:\n• 0+: atmosferes amb agents patògens; equip 0 pesat amb mascareta FFP2, guants de nitril i ulleres. ✔\n• 0 pesat: accidents de trànsit.\n• 1: incendis urbans, amb ERA.\n• 3: actuacions d'alt risc amb matèries perilloses.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "niv",
-     3
-    ]
-   ]
+   "t": [["niv", 3]]
   },
   {
    "id": "t03-g133",
@@ -3012,12 +2836,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nVestits de protecció segons el nivell de la INT.SEGU.001:\n• Nivell 3 (alt risc): tipus 1, hermètic a gasos. ✔\n• Nivell 2 de risc mitjà i alt: tipus 3.\n• Nivell 2 bàsic i de risc baix: tipus 5.\n• El tipus 6 protegeix de petits esquitxos i no s'assigna a cap d'aquests nivells.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "niv",
-     9
-    ]
-   ]
+   "t": [["niv", 9]]
   },
   {
    "id": "t03-g134",
@@ -3034,12 +2853,7 @@
    "e": "Vestits hermètics a gasos de tipus 1 (UNE-EN 943):\n• Tipus 1b: l'ERA va a l'exterior del vestit. ✔\n• Tipus 1a: l'ERA va a dins.\n• Tipus 1c: connectat a una línia d'aire respirable.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "qui",
-     1
-    ]
-   ]
+   "t": [["qui", 1]]
   },
   {
    "id": "t03-g135",
@@ -3056,15 +2870,7 @@
    "e": "Material segons el tipus de roba de protecció química:\n• Tipus 5 (partícules sòlides) i tipus 6 (petits esquitxos): materials transpirables. ✔\n• Tipus 1, 2 i 3: materials no transpirables.\n• Tipus 4: el material pot ser transpirable o no.",
    "p": "20",
    "niv": "N",
-   "t": [
-    [
-     "qui",
-     [
-      6,
-      7
-     ]
-    ]
-   ]
+   "t": [["qui", [6, 7]]]
   },
   {
    "id": "t03-g136",
@@ -3081,12 +2887,7 @@
    "e": "Requisits segons la categoria de l'EPI:\n• Categoria I (disseny senzill): només la declaració de conformitat, amb control intern de la producció. ✔\n• Categoria II: examen UE de tipus i control intern.\n• Categoria III: examen UE de tipus i un control addicional, amb el número de l'organisme notificat.",
    "p": "21",
    "niv": "N",
-   "t": [
-    [
-     "con",
-     0
-    ]
-   ]
+   "t": [["con", 0]]
   },
   {
    "id": "t03-g137",
@@ -3167,12 +2968,7 @@
    "e": "Càlcul dels delegats (art. 35 de la Llei 31/1995):\n• Cada 200 dies treballats o fracció compten com un treballador més: 49 + 1 = 50.\n• De 50 a 100 treballadors: 2 delegats. ✔\n• De 31 a 49 en seria 1.",
    "p": "13",
    "niv": "D",
-   "t": [
-    [
-     "del",
-     2
-    ]
-   ]
+   "t": [["del", 2]]
   },
   {
    "id": "t03-g142",
@@ -3205,12 +3001,7 @@
    "e": "Òrgans segons la plantilla:\n• De 31 a 49 treballadors: 1 delegat de prevenció. ✔\n• El comitè és obligatori a partir de 50 treballadors.",
    "p": "13-15",
    "niv": "D",
-   "t": [
-    [
-     "del",
-     1
-    ]
-   ]
+   "t": [["del", 1]]
   },
   {
    "id": "t03-g144",
@@ -3243,12 +3034,7 @@
    "e": "Tipus de roba de protecció química:\n• 3: raig a pressió. 4: polvoritzacions. ✔\n• 5: partícules sòlides. 6: petites esquitxades.\n• 1 i 2: gasos i vapors, amb costures estanques o no.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     5
-    ]
-   ]
+   "t": [["qui", 5]]
   },
   {
    "id": "t03-g146",
@@ -3265,12 +3051,7 @@
    "e": "Normes de la roba química:\n• Tipus 1 i 2: UNE-EN 943-1 (i 943-2 per al tipus 1).\n• Tipus 3 i 4: UNE-EN 14605.\n• Tipus 5: UNE-EN ISO 13982-1. ✔\n• Tipus 6: UNE-EN 13034.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     6
-    ]
-   ]
+   "t": [["qui", 6]]
   },
   {
    "id": "t03-g147",
@@ -3287,15 +3068,7 @@
    "e": "Normes de la roba química:\n• 14605: tipus 3 (broll) i tipus 4 (polvorització). ✔\n• 943-1: tipus 1 i 2.\n• 13982-1: tipus 5. 13034: tipus 6.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     [
-      4,
-      5
-     ]
-    ]
-   ]
+   "t": [["qui", [4, 5]]]
   },
   {
    "id": "t03-g148",
@@ -3312,15 +3085,7 @@
    "e": "Materials de la roba química:\n• Tipus 1, 2 i 3: no transpirables.\n• Tipus 4: pot ser transpirable o no.\n• Tipus 5 i 6: transpirables. ✔",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "qui",
-     [
-      6,
-      7
-     ]
-    ]
-   ]
+   "t": [["qui", [6, 7]]]
   },
   {
    "id": "t03-g149",
@@ -3337,12 +3102,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivell 2 de protecció:\n• Bàsic i risc baix: tipus 5.\n• Risc mitjà i risc alt: tipus 3. ✔\n• Nivell 3: tipus 1. Nivell 1: nivell 0 pesat amb ERA.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "niv",
-     7
-    ]
-   ]
+   "t": [["niv", 7]]
   },
   {
    "id": "t03-g150",
@@ -3359,12 +3119,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nNivell 2 (INT.SEGU.001):\n• Risc mitjà: possible contacte amb el producte, tipus 3.\n• Risc alt: el mateix, amb risc d'incendi, tall o estructural, també tipus 3. ✔\n• Tasques auxiliars amb risc biològic: nivell 2 bàsic, tipus 5.",
    "p": "20",
    "niv": "D",
-   "t": [
-    [
-     "niv",
-     8
-    ]
-   ]
+   "t": [["niv", 8]]
   },
   {
    "id": "t03-g151",
@@ -3381,12 +3136,7 @@
    "e": "Categories d'EPI (Reglament UE 2016/425):\n• I: lesions superficials, neteja feble, superfícies de menys de 50 °C, llum solar i temps no extrem. ✔\n• III: riscos molt greus, com sorolls nocius, serres de cadena o caigudes d'altura.",
    "p": "18",
    "niv": "D",
-   "t": [
-    [
-     "cat",
-     0
-    ]
-   ]
+   "t": [["cat", 0]]
   },
   {
    "id": "t03-g152",
@@ -3403,12 +3153,7 @@
    "e": "Riscos tèrmics de categoria III:\n• Ambients calorosos: efectes comparables a 100 °C o més.\n• Ambients freds: efectes comparables a -50 °C o menys. ✔\n• Els 50 °C són el límit de superfícies calentes de la categoria I.",
    "p": "18",
    "niv": "D",
-   "t": [
-    [
-     "cat",
-     2
-    ]
-   ]
+   "t": [["cat", 2]]
   },
   {
    "id": "t03-g153",
@@ -3519,16 +3264,7 @@
    ],
    "a": 1,
    "e": "Cal comptar bé la plantilla i creuar dues taules:\n• Pas 1: cada 200 dies o fracció compten com un treballador més. Amb 210 dies, cada temporal compta com 2: 499 + 4 = 503.\n• Pas 2: amb 503 treballadors, 4 delegats.\n• Pas 3: amb 503 treballadors, 35 hores mensuals cadascun. ✔",
-   "t": [
-    [
-     "del",
-     4
-    ],
-    [
-     "cre",
-     3
-    ]
-   ],
+   "t": [["del", 4], ["cre", 3]],
    "p": "13-14",
    "niv": "M"
   },
@@ -3547,12 +3283,7 @@
    "e": "Cal creuar el nombre de delegats amb la majoria:\n• Pas 1: de 101 a 500 treballadors hi ha 3 delegats de prevenció.\n• Pas 2: l'acord es pren per majoria: 2 de 3.\n• Pas 3: l'autoritat laboral anul·la o ratifica en 24 hores. ✔\n• 15 dies és el termini dels informes dels delegats.",
    "p": "7-13",
    "niv": "M",
-   "t": [
-    [
-     "del",
-     3
-    ]
-   ]
+   "t": [["del", 3]]
   },
   {
    "id": "t03-g161",
@@ -3585,12 +3316,7 @@
    "e": "Crèdit horari dels delegats:\n• Pas 1: de 251 a 500 treballadors, 30 hores mensuals.\n• Pas 2: les reunions del comitè són temps de treball i no es descompten del crèdit. ✔\n• 26 surt de restar les 4 hores; 20 és el crèdit de 101 a 250 treballadors.",
    "p": "14-15",
    "niv": "M",
-   "t": [
-    [
-     "cre",
-     2
-    ]
-   ]
+   "t": [["cre", 2]]
   },
   {
    "id": "t03-g163",
@@ -3607,16 +3333,7 @@
    "e": "ATENCIÓ: LA INT.SEGU.001 NO ÉS A LES BASES DE LA CONVOCATÒRIA. EL TEMARI NOMÉS LA MENCIONA PERQUÈ CONEGUIS AQUESTS NIVELLS DE PROTECCIÓ.\n\nCal passar del nivell al tipus de vestit i del tipus a la norma:\n• Pas 1: nivell 2 de risc mitjà, vestit de tipus 3.\n• Pas 2: els tipus 3 i 4 segueixen la UNE-EN 14605. ✔\n• 943-1: tipus 1 i 2. 13982-1: tipus 5 (nivell 2 bàsic). 13034: tipus 6.",
    "p": "20",
    "niv": "M",
-   "t": [
-    [
-     "niv",
-     7
-    ],
-    [
-     "qui",
-     4
-    ]
-   ]
+   "t": [["niv", 7], ["qui", 4]]
   },
   {
    "id": "t03-g164",
@@ -3685,6 +3402,244 @@
    "p": "22",
    "niv": "D",
    "img": "img/q/t03-02.jpg"
+  },
+  {
+   "id": "t03-g168",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, què s'entén per prevenció?",
+   "o": [
+    "Possibilitat que un treballador pateixi un determinat dany derivat del treball.",
+    "Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador.",
+    "Conjunt d'activitats o mesures adoptades o previstes en totes les fases d'activitat de l'empresa per evitar o disminuir els riscos derivats del treball.",
+    "Malalties, patologies o lesions sofertes amb motiu o ocasió del treball."
+   ],
+   "a": 2,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Prevenció: activitats o mesures per evitar o disminuir els riscos. ✔\n• Risc laboral: possibilitat de patir un dany derivat del treball.\n• Condició de treball: característica que influeix en la generació de riscos.\n• Danys derivats del treball: malalties, patologies o lesions ja sofertes.",
+   "p": "4",
+   "niv": "N",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g169",
+   "tema": 3,
+   "of": null,
+   "q": "Quin terme de la Llei 31/1995, de prevenció de riscos laborals, correspon a aquesta definició? «Possibilitat que un treballador pateixi un determinat dany derivat del treball».",
+   "o": [
+    "Risc laboral",
+    "Danys derivats del treball",
+    "Risc laboral greu i imminent",
+    "Condició de treball"
+   ],
+   "a": 0,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Risc laboral: possibilitat de patir un dany derivat del treball. ✔\n• Risc laboral greu i imminent: probable, en un futur immediat i amb dany greu.\n• Danys derivats del treball: malalties, patologies o lesions ja sofertes.\n• Condició de treball: característica que influeix en la generació de riscos.",
+   "p": "4",
+   "niv": "F",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g170",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, què s'entén per risc laboral?",
+   "o": [
+    "El que sigui probable racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut dels treballadors.",
+    "Possibilitat que un treballador pateixi un determinat dany derivat del treball.",
+    "Malalties, patologies o lesions sofertes amb motiu o ocasió del treball.",
+    "Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador."
+   ],
+   "a": 1,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Risc laboral: possibilitat de patir un dany derivat del treball. ✔\n• Danys derivats del treball: malalties, patologies o lesions ja sofertes.\n• Risc laboral greu i imminent: probable, en un futur immediat i amb dany greu.\n• Condició de treball: característica que influeix en la generació de riscos.",
+   "p": "4",
+   "niv": "N",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g171",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, quin concepte es defineix així? «Malalties, patologies o lesions sofertes amb motiu o ocasió del treball».",
+   "o": [
+    "Risc laboral greu i imminent",
+    "Condició de treball",
+    "Danys derivats del treball",
+    "Risc laboral"
+   ],
+   "a": 2,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Danys derivats del treball: malalties, patologies o lesions ja sofertes. ✔\n• Risc laboral: possibilitat de patir un dany derivat del treball.\n• Risc laboral greu i imminent: probable, en un futur immediat i amb dany greu.\n• Condició de treball: característica que influeix en la generació de riscos.",
+   "p": "4",
+   "niv": "F",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g172",
+   "tema": 3,
+   "of": null,
+   "q": "Quin terme de la Llei 31/1995, de prevenció de riscos laborals, correspon a aquesta definició? «El que sigui probable racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut dels treballadors».",
+   "o": [
+    "Danys derivats del treball",
+    "Risc laboral greu i imminent",
+    "Risc laboral",
+    "Processos, activitats o equips potencialment perillosos"
+   ],
+   "a": 1,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Risc laboral greu i imminent: probable, en un futur immediat i amb dany greu. ✔\n• Risc laboral: possibilitat de patir un dany derivat del treball.\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques.\n• Danys derivats del treball: malalties, patologies o lesions ja sofertes.",
+   "p": "4",
+   "niv": "F",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g173",
+   "tema": 3,
+   "of": null,
+   "q": "Com defineix la Llei 31/1995, de prevenció de riscos laborals, els processos, activitats, operacions, equips o productes potencialment perillosos?",
+   "o": [
+    "Els que, en absència de mesures preventives específiques, originen riscos per a la seguretat i la salut dels treballadors que els desenvolupen o utilitzen.",
+    "El que sigui probable racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu per a la salut dels treballadors.",
+    "Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador.",
+    "Qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o de diversos riscos que en puguin amenaçar la seguretat o la salut."
+   ],
+   "a": 0,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques. ✔\n• Equip de protecció individual: el porta o el subjecta el treballador.\n• Condició de treball: característica que influeix en la generació de riscos.\n• Risc laboral greu i imminent: probable, en un futur immediat i amb dany greu.",
+   "p": "4",
+   "niv": "N",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g174",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, què s'entén per equip de treball?",
+   "o": [
+    "Els que, en absència de mesures preventives específiques, originen riscos per a la seguretat i la salut dels treballadors que els desenvolupen o utilitzen.",
+    "Qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball.",
+    "Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador.",
+    "Qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o de diversos riscos que en puguin amenaçar la seguretat o la salut."
+   ],
+   "a": 1,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Equip de treball: màquina, aparell, instrument o instal·lació. ✔\n• Equip de protecció individual: el porta o el subjecta el treballador.\n• Condició de treball: característica que influeix en la generació de riscos.\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques.",
+   "p": "4",
+   "niv": "N",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g175",
+   "tema": 3,
+   "of": null,
+   "q": "Quin terme de la Llei 31/1995, de prevenció de riscos laborals, correspon a aquesta definició? «Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador».",
+   "o": [
+    "Equip de treball",
+    "Condició de treball",
+    "Risc laboral",
+    "Processos, activitats o equips potencialment perillosos"
+   ],
+   "a": 1,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Condició de treball: característica que influeix en la generació de riscos. ✔\n• Equip de treball: màquina, aparell, instrument o instal·lació.\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques.\n• Risc laboral: possibilitat de patir un dany derivat del treball.",
+   "p": "4",
+   "niv": "F",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g176",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, què s'entén per condició de treball?",
+   "o": [
+    "Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador.",
+    "Qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball.",
+    "Possibilitat que un treballador pateixi un determinat dany derivat del treball.",
+    "Els que, en absència de mesures preventives específiques, originen riscos per a la seguretat i la salut dels treballadors que els desenvolupen o utilitzen."
+   ],
+   "a": 0,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Condició de treball: característica que influeix en la generació de riscos. ✔\n• Equip de treball: màquina, aparell, instrument o instal·lació.\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques.\n• Risc laboral: possibilitat de patir un dany derivat del treball.",
+   "p": "4",
+   "niv": "N",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g177",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, quin concepte es defineix així? «Qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o de diversos riscos que en puguin amenaçar la seguretat o la salut».",
+   "o": [
+    "Condició de treball",
+    "Equip de protecció individual",
+    "Processos, activitats o equips potencialment perillosos",
+    "Equip de treball"
+   ],
+   "a": 1,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Equip de protecció individual: el porta o el subjecta el treballador. ✔\n• Equip de treball: màquina, aparell, instrument o instal·lació.\n• Condició de treball: característica que influeix en la generació de riscos.\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques.",
+   "p": "4",
+   "niv": "F",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g178",
+   "tema": 3,
+   "of": null,
+   "q": "Segons la Llei 31/1995, de prevenció de riscos laborals, què s'entén per equip de protecció individual?",
+   "o": [
+    "Qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball.",
+    "Qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o de diversos riscos que en puguin amenaçar la seguretat o la salut.",
+    "Els que, en absència de mesures preventives específiques, originen riscos per a la seguretat i la salut dels treballadors que els desenvolupen o utilitzen.",
+    "Qualsevol característica del treball que pugui tenir una influència significativa en la generació de riscos per a la seguretat i la salut del treballador."
+   ],
+   "a": 1,
+   "e": "Definicions de la Llei 31/1995 (article 4):\n• Equip de protecció individual: el porta o el subjecta el treballador. ✔\n• Equip de treball: màquina, aparell, instrument o instal·lació.\n• Condició de treball: característica que influeix en la generació de riscos.\n• Processos, activitats o equips potencialment perillosos: originen riscos si no hi ha mesures preventives específiques.",
+   "p": "4",
+   "niv": "N",
+   "ll": "def"
+  },
+  {
+   "id": "t03-g179",
+   "tema": 3,
+   "of": null,
+   "q": "Segons l'article 2 de la Llei 31/1995, de prevenció de riscos laborals, quin és l'objecte de la Llei?",
+   "o": [
+    "Reparar els danys que pateixen els treballadors amb indemnitzacions i prestacions derivades del treball.",
+    "Regular les condicions de contractació dels treballadors i les activitats de les empreses amb riscos.",
+    "Sancionar les empreses que incompleixen les mesures i les activitats contra els riscos derivats del treball.",
+    "Promoure la seguretat i la salut dels treballadors amb mesures i activitats per prevenir els riscos derivats del treball."
+   ],
+   "a": 3,
+   "e": "Objecte de la Llei 31/1995 (article 2):\n• Promoure la seguretat i la salut dels treballadors amb l'aplicació de mesures i de les activitats necessàries per prevenir els riscos. ✔\nParany: la llei vol prevenir. Reparar, sancionar o contractar no és el seu objecte.",
+   "p": "3",
+   "niv": "F",
+   "ll": "obj"
+  },
+  {
+   "id": "t03-g180",
+   "tema": 3,
+   "of": null,
+   "q": "Sobre quines matèries estableix principis generals la Llei 31/1995, segons l'article 2?",
+   "o": [
+    "Prevenció, eliminació o disminució dels riscos, informació, consulta, participació paritària i formació.",
+    "Prevenció, eliminació o disminució dels riscos, informació, consulta, participació equilibrada i formació.",
+    "Prevenció, eliminació o disminució dels riscos, informació, consulta, participació equilibrada i sancions.",
+    "Prevenció, eliminació o disminució dels riscos, informació, participació equilibrada i formació."
+   ],
+   "a": 1,
+   "e": "Principis generals de l'article 2 de la Llei 31/1995:\n• Prevenció dels riscos professionals.\n• Eliminació o disminució dels riscos.\n• Informació, consulta, participació equilibrada i formació. ✔\nFalla: la participació és «equilibrada», no «paritària»; les sancions no hi són; i una opció oblida la consulta.\nTruc: ICPF (Informació, Consulta, Participació i Formació).",
+   "p": "3",
+   "niv": "D",
+   "ll": "obj"
+  },
+  {
+   "id": "t03-g181",
+   "tema": 3,
+   "of": null,
+   "q": "Quina participació dels treballadors figura entre els principis generals de l'article 2 de la Llei 31/1995?",
+   "o": [
+    "La voluntària.",
+    "La paritària.",
+    "L'equilibrada.",
+    "La delegada."
+   ],
+   "a": 2,
+   "e": "L'article 2 de la Llei 31/1995 parla de participació equilibrada. ✔\n«Paritària» és una paraula de la Llei 17/2015 (cap sexe per sobre del 60 % ni per sota del 40 %), i el Comitè de Seguretat i Salut també és paritari, però no és això.",
+   "p": "3",
+   "niv": "D",
+   "ll": "obj"
   }
  ],
  "taules": {
