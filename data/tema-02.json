@@ -558,17 +558,18 @@
    "id": "t02-g020",
    "tema": 2,
    "of": null,
-   "q": "Segons el TREBEP, el permís per mort, accident o malaltia greu d’un familiar dins del primer grau, quan el fet es produeix en una localitat diferent, és de:",
+   "q": "Segons el TREBEP, quin permís té un funcionari per la mort del seu pare en una altra localitat?",
    "o": [
     "3 dies hàbils",
     "4 dies hàbils",
     "5 dies hàbils",
-    "2 dies hàbils"
+    "10 dies hàbils"
    ],
-   "a": 2,
-   "e": "Permís per mort, accident o malaltia greu d’un familiar (TREBEP):\n• Primer grau, mateixa localitat: 3 dies hàbils.\n• Primer grau, localitat diferent: 5 dies hàbils. ✔\n• Segon grau, mateixa localitat: 2 dies hàbils.\n• Segon grau, localitat diferent: 4 dies hàbils.",
+   "a": 3,
+   "e": "Permís per mort d'un familiar (TREBEP, art. 48):\n• Cònjuge, parella de fet, pares i fills: 10 dies hàbils, sigui quina sigui la localitat. ✔\n• Sogres, germans, avis i nets: 3 dies hàbils, o 5 en una altra localitat.\n• Es pot començar dins de les 4 setmanes posteriors a la mort.\nParany: la localitat només compta en el segon grup.\nNOTA FORA DEL TEMARI: EL TEMARI ENCARA AJUNTA MORT I MALALTIA (1R GRAU, 3 O 5 DIES; 2N GRAU, 2 O 4, SEGONS LA LOCALITAT). LA LLEI VA CANVIAR EL 26/11/2026 (REIAL DECRET LLEI 42/2026).",
    "p": "11 i 29",
-   "niv": "N"
+   "niv": "N",
+   "rev": 1798803952666
   },
   {
    "id": "t02-g021",
@@ -578,13 +579,14 @@
    "o": [
     "3 dies hàbils",
     "4 dies hàbils",
-    "1 dia hàbil",
+    "5 dies hàbils",
     "2 dies hàbils"
    ],
-   "a": 3,
-   "e": "Permís per mort, accident o malaltia greu d’un familiar (TREBEP):\n• Segon grau, mateixa localitat: 2 dies hàbils. ✔\n• Segon grau, localitat diferent: 4 dies hàbils.\n• Primer grau, mateixa localitat: 3 dies hàbils.\n• Primer grau, localitat diferent: 5 dies hàbils.",
+   "a": 1,
+   "e": "Permís per malaltia greu o accident d'un familiar (TREBEP, art. 48), sense distinció de localitat:\n• Cònjuge, parella de fet o primer grau: 5 dies hàbils.\n• Segon grau: 4 dies hàbils. ✔\nParany: els 3 dies hàbils (5 en una altra localitat) són per la mort d'un familiar de segon grau, no per malaltia.\nNOTA FORA DEL TEMARI: EL TEMARI ENCARA AJUNTA MORT I MALALTIA (1R GRAU, 3 O 5 DIES; 2N GRAU, 2 O 4, SEGONS LA LOCALITAT). PER MALALTIA O ACCIDENT, LA LLEI VA CANVIAR EL 2023 (REIAL DECRET LLEI 5/2023); LA REFORMA DEL 26/11/2026 HO MANTÉ I TREU LA MORT A PART.",
    "p": "11",
-   "niv": "N"
+   "niv": "N",
+   "rev": 1798803952666
   },
   {
    "id": "t02-g022",
@@ -670,7 +672,7 @@
    "id": "t02-g027",
    "tema": 2,
    "of": null,
-   "q": "En el permís per part, de les setze setmanes ininterrompudes, quantes han de ser immediatament posteriors al part?",
+   "q": "En el permís per naixement, de les vint setmanes de cada progenitor, quantes són obligatòries, ininterrompudes i immediatament posteriors al part?",
    "o": [
     "Dues setmanes",
     "Sis setmanes",
@@ -678,7 +680,7 @@
     "Quatre setmanes"
    ],
    "a": 1,
-   "e": "El permís per part és de setze setmanes ininterrompudes, sis de les quals han de ser immediatament posteriors al part. N’hi ha dues més per discapacitat del fill o per cada fill a partir del segon en un part múltiple.",
+   "e": "Les 20 setmanes de cada progenitor es reparteixen així (TREBEP, art. 49):\n• 6 setmanes obligatòries i ininterrompudes, just després del part i a jornada completa. ✔\n• 11 setmanes, seguides o no, fins que el fill fa 12 mesos.\n• 3 setmanes, seguides o no, fins que el fill fa 8 anys.\nSi només hi ha un progenitor, en són 34 (6 + 22 + 6).\nNOTA FORA DEL TEMARI: EL TEMARI DIU 16 SETMANES. LA LLEI VA CANVIAR EL 26/11/2026 (REIAL DECRET LLEI 42/2026) I ARA SÓN 20.",
    "p": "12",
    "niv": "F"
   },
@@ -688,15 +690,16 @@
    "of": null,
    "q": "Segons el TREBEP, la durada del permís del progenitor diferent de la mare biològica (paternitat) per naixement, adopció o acolliment és de:",
    "o": [
-    "Dotze setmanes",
-    "Quatre setmanes",
-    "Vuit setmanes",
-    "Setze setmanes"
+    "Setze setmanes",
+    "Vint setmanes",
+    "Dinou setmanes",
+    "Trenta-quatre setmanes"
    ],
-   "a": 3,
-   "e": "El permís del pare o de l’altre progenitor dura setze setmanes, comptades des de la data del naixement.",
+   "a": 1,
+   "e": "Durada del permís per naixement, adopció o acolliment (TREBEP, art. 49):\n• Cada progenitor, també el diferent de la mare biològica: 20 setmanes. ✔\n• Família monoparental: 34 setmanes.\nParany: 16 i 19 setmanes són les durades anteriors.\nNOTA FORA DEL TEMARI: EL TEMARI DIU 16 SETMANES. LA LLEI VA CANVIAR EL 26/11/2026 (REIAL DECRET LLEI 42/2026) I ARA SÓN 20.",
    "p": "12 i 29",
-   "niv": "F"
+   "niv": "F",
+   "rev": 1798803952666
   },
   {
    "id": "t02-g029",
@@ -1717,7 +1720,7 @@
    "id": "t02-g092",
    "tema": 2,
    "of": null,
-   "q": "En el permís per part, la durada de setze setmanes s'amplia en dues setmanes més:",
+   "q": "En el permís per naixement, la durada de vint setmanes per progenitor s'amplia en dues setmanes més, una per a cada progenitor:",
    "o": [
     "En cas de part per cesària o d'ingrés hospitalari de la mare durant més de 7 dies",
     "En cas de discapacitat del fill i per cada fill a partir del segon en part múltiple",
@@ -1725,7 +1728,7 @@
     "Per cada fill a partir del tercer, només en cas de famílies nombroses"
    ],
    "a": 1,
-   "e": "El permís per part és de setze setmanes ininterrompudes, ampliable en dues setmanes més en cas de discapacitat del fill i, per cada fill a partir del segon, en part múltiple.",
+   "e": "Dues setmanes més, una per a cada progenitor (TREBEP, art. 49):\n• En cas de discapacitat del fill. ✔\n• Per cada fill a partir del segon, en part múltiple. ✔\nSi només hi ha un progenitor, les dues setmanes són per a ell.\nNOTA FORA DEL TEMARI: EL TEMARI DIU 16 SETMANES. LA LLEI VA CANVIAR EL 26/11/2026 (REIAL DECRET LLEI 42/2026) I ARA SÓN 20.",
    "p": "12",
    "niv": "N"
   },
@@ -2269,7 +2272,7 @@
     "Dos anys"
    ],
    "a": 2,
-   "e": "En el permís per adopció o similars (setze setmanes ininterrompudes), l'acolliment temporal ha de tenir una durada no inferior a un any.",
+   "e": "En el permís per adopció o acolliment (20 setmanes per a cada adoptant o acollidor, de les quals només les 6 primeres són ininterrompudes), l'acolliment temporal ha de tenir una durada no inferior a un any. ✔\nNOTA FORA DEL TEMARI: EL TEMARI DIU 16 SETMANES. LA LLEI VA CANVIAR EL 26/11/2026 (REIAL DECRET LLEI 42/2026) I ARA SÓN 20.",
    "p": "12",
    "niv": "N"
   },
@@ -2579,7 +2582,7 @@
     "5 dies hàbils"
    ],
    "a": 1,
-   "e": "Permís per mort, accident o malaltia greu d’un familiar (TREBEP):\n• Segon grau, localitat diferent: 4 dies hàbils. ✔\n• Segon grau, mateixa localitat: 2 dies hàbils.\n• Primer grau, mateixa localitat: 3 dies hàbils.\n• Primer grau, localitat diferent: 5 dies hàbils.",
+   "e": "Permís per malaltia greu o accident d'un familiar (TREBEP, art. 48):\n• Segon grau (germà): 4 dies hàbils. ✔\n• Cònjuge, parella de fet o primer grau: 5 dies hàbils.\nParany: el desplaçament no hi afegeix dies, perquè en la malaltia i l'accident la localitat ja no compta. Només compta en la mort de sogres o familiars de segon grau (3 dies hàbils, o 5 en una altra localitat).\nNOTA FORA DEL TEMARI: EL TEMARI ENCARA AJUNTA MORT I MALALTIA (1R GRAU, 3 O 5 DIES; 2N GRAU, 2 O 4, SEGONS LA LOCALITAT). PER MALALTIA O ACCIDENT, LA LLEI VA CANVIAR EL 2023 (REIAL DECRET LLEI 5/2023); LA REFORMA DEL 26/11/2026 HO MANTÉ I TREU LA MORT A PART.",
    "p": "11",
    "niv": "D"
   },
@@ -3555,10 +3558,11 @@
     "5 dies hàbils",
     "4 dies hàbils"
    ],
-   "a": 1,
-   "e": "Permís per mort, accident o malaltia greu d'un familiar:\n• Primer grau: 3 dies hàbils (mateixa localitat) o 5 (localitat diferent).\n• Segon grau: 2 dies hàbils (mateixa localitat) o 4 (localitat diferent). ✔",
+   "a": 0,
+   "e": "Permís per mort d'un familiar (TREBEP, art. 48):\n• Segon grau (avis, germans, nets) o sogres: 3 dies hàbils en la mateixa localitat ✔, o 5 en una altra.\n• Cònjuge, parella de fet, pares i fills: 10 dies hàbils, sigui quina sigui la localitat.\nParany: 4 dies hàbils és el permís per malaltia greu d'un familiar de segon grau.\nNOTA FORA DEL TEMARI: EL TEMARI ENCARA AJUNTA MORT I MALALTIA (1R GRAU, 3 O 5 DIES; 2N GRAU, 2 O 4, SEGONS LA LOCALITAT). LA LLEI VA CANVIAR EL 26/11/2026 (REIAL DECRET LLEI 42/2026).",
    "p": "11",
-   "niv": "D"
+   "niv": "D",
+   "rev": 1798803952666
   },
   {
    "id": "t02-g181",

@@ -251,7 +251,7 @@ async function loadData(){
   /* Temes fusionats: el 21 s'estudia amb el 6. Cada pregunta conserva el seu tema (etiqueta i pàgina) i té un grup (grp) per seleccionar i comptar */
   for(const[a,b]of Object.entries(FUSIO))if(TEMES[a]&&TEMES[b]){TEMES[b]=TEMES[b]+" + "+TEMES[a];delete TEMES[a]}
   BANC.forEach(q=>q.grp=FUSIO[q.tema]||q.tema);
-  byId=Object.fromEntries(BANC.map(q=>[q.id,q]));
+  byId=Object.fromEntries(BANC.map(q=>[q.id,q]));posaRev();
   /* Simulacres no oficials (d'acadèmies): preguntes pròpies, fora del banc general */
   if(idx.simulacres){try{const S=await (await fetch("data/"+idx.simulacres,{cache:"no-cache"})).json();
     SIMS_WEB=S.simulacres||[]}catch(e){SIMS_WEB=[]}}
@@ -277,6 +277,9 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const L="ABCD";
 
+/* q.rev: moment en què va canviar la resposta correcta (p. ex. per una llei nova). El que s'havia contestat abans no compta: la pregunta torna a ser nova i, si era al repàs d'errors, torna al principi */
+const val=h=>{const q=byId[h[1]];return !(q&&q.rev&&h[0]<q.rev)};
+function posaRev(){for(const q of BANC)if(q.rev){const e=store.errors[q.id];if(e&&(e.t||0)<q.rev){e.lvl=0;e.due=Math.min(e.due||0,q.rev)}if(store.gone[q.id]<q.rev)delete store.gone[q.id]}}
 /* Repàs d'errors: nivell 0 = pendent ara; 1 = toca l'endemà; 2 = toca al cap de 4 dies; encert al nivell 2 = surt */
 function markWrong(id){store.errors[id]={lvl:0,due:Date.now(),t:Date.now()};delete store.gone[id];save()}
 function markRightInReview(id){
@@ -344,7 +347,7 @@ async function syncNow(){
   if(busy||!tokenOk())return;busy=true;setSync("");
   try{
     const remote=await pull();
-    if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;store.hist=m.hist;store.tests=m.tests;store.presets=m.presets;store.delT=m.delT;store.sims=m.sims;regSims();try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+    if(remote){const m=merge(store,remote);store.errors=m.errors;store.gone=m.gone;store.hist=m.hist;store.tests=m.tests;store.presets=m.presets;store.delT=m.delT;store.sims=m.sims;regSims();posaRev();try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
     await push();sync.last=Date.now();saveSync();setSync("");
     const sel=id=>document.getElementById(id).getAttribute("aria-selected")==="true";
     if(!run&&sel("tab-err"))viewErrors();else if(!run&&sel("tab-st"))viewStats();else if(!run&&sel("tab-sim"))viewSims();else{updBadge();refreshSyncCard()}
@@ -422,7 +425,7 @@ function defName(){const t=[...cfg.temes].sort((a,b)=>a-b);if(t.length===Object.
   const L=t.map(tLab);if(L.length===1)return "Tema "+L[0];return "Temes "+(L.length>1?L.slice(0,-1).join(", ")+" i "+L[L.length-1]:"")}
 try{const v=localStorage.getItem("bombers_sel");if(v==="aleatori"||v==="noves")cfg.sel=v}catch(e){}
 /* Selecció: "noves" = primer les mai vistes, després les menys vistes; "aleatori" = totalment a l'atzar */
-function seenCount(){const c={};for(const h of store.hist)c[h[1]]=(c[h[1]]||0)+1;return c}
+function seenCount(){const c={};for(const h of store.hist)if(val(h))c[h[1]]=(c[h[1]]||0)+1;return c}
 /* Una mateixa pregunta oficial pot ser a dos temes: en un test només ha de sortir una vegada */
 const dupKey=q=>q.of?q.of.conv+"|"+q.q.toLowerCase().replace(/[^a-z0-9à-ü]+/g," ").trim():q.id;
 const uniq=L=>{const s=new Set();return L.filter(q=>{const k=dupKey(q);if(s.has(k))return false;s.add(k);return true})};
@@ -440,7 +443,7 @@ const app=document.getElementById("app"),bar=document.getElementById("bar"),barI
 
 const pool=()=>uniq(BANC.filter(q=>cfg.temes.has(q.grp)&&filt(q)));
 const tagHtml=q=>(q.tema?`<span class="tag">Tema ${q.tema}</span>`:"")+(q.sim?`<span class="tag">Simulacre ${esc(q.sim)}</span>`:q.of?`<span class="tag of">Oficial · ${esc(q.of.any)}${q.of.conv!==q.of.any?" · Conv. "+esc(q.of.conv):""}</span>`:`<span class="tag">Generada</span>`)+(!q.sim&&nivOf(q)?`<span class="tag n${nivOf(q)}">${NIV[nivOf(q)]}</span>`:"")+`<span class="tag code">${esc(q.id)}</span>`;
-const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id)n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
+const vistaTag=(id,pend)=>{let n=pend?1:0;for(const h of store.hist)if(h[1]===id&&val(h))n++;return `<span class="tag">${n<=1?"1a vegada":"Sortida "+n+" vegades"}</span>`};
 
 function setTab(t){
   document.getElementById("tab-new").setAttribute("aria-selected",t==="new");
@@ -704,7 +707,7 @@ function finishExam(timeout){
 }
 function viewExamResult(f){
   const {N,A,E,B,Q,raw}=run.res,pass=Q>=4,col=pass?"var(--ok)":"var(--ko)",pct=Math.round(Q/8*100);
-  const fails=id=>store.hist.filter(h=>h[1]===id&&h[2]===0).length;
+  const fails=id=>store.hist.filter(h=>h[1]===id&&h[2]===0&&val(h)).length;
   const list=run.items.map((x,i)=>({x,i})).filter(({x})=>f==="tot"||(f==="ko"&&x.scored&&x.state==="ko")||(f==="bl"&&x.scored&&x.state==="bl"));
   app.innerHTML=`
   <div class="card sec"><div class="score">
@@ -861,7 +864,7 @@ try{const v=JSON.parse(localStorage.getItem("bombers_stsort")||"null");if(v&&["e
 const saveSort=()=>{try{localStorage.setItem("bombers_stsort",JSON.stringify(stSort))}catch(e){}};
 function viewStats(){
   run=null;setTab("st");updBadge();bar.hidden=true;topAll=false;
-  const H=store.hist.filter(h=>byId[h[1]]),T=store.tests.filter(t=>t.mode==="test"),now=Date.now(),D14=14*DAY;
+  const H=store.hist.filter(h=>byId[h[1]]&&val(h)),T=store.tests.filter(t=>t.mode==="test"),now=Date.now(),D14=14*DAY;
   const pc=(a,b)=>b?Math.round(a/b*100):0,nf=x=>x==null?"–":x.toFixed(2).replace(".",",");
   const col=p=>p>=70?"var(--ok)":p>=50?"#d98c00":"var(--ko)";
   if(!H.length){app.innerHTML=`<div class="card sec"><h2 style="font-size:26px">Estadístiques</h2><div class="empty">Encara no hi ha dades. Fes un test i aquí veuràs la teva evolució.</div></div>`;return}
